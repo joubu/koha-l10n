@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 23.05.05.003\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-11-11 11:05+0100\n"
-"PO-Revision-Date: 2023-11-13 13:20+0000\n"
+"PO-Revision-Date: 2023-11-13 16:20+0000\n"
 "Last-Translator: vfernandes <vfernandes@keep.pt>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: pt-PT\n"
@@ -11799,9 +11799,9 @@ msgstr "O leitor tem modificações pendentes"
 
 #. %1$s:  patron.dateexpiry | $KohaDates 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patron_messages.inc:24
-#, fuzzy, c-format
+#, c-format
 msgid "Patron's card expires on %s."
-msgstr "O cartão de leitor expira em %s"
+msgstr "O cartão de leitor expira em %s."
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patron_messages.inc:25
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patron_messages.inc:42
@@ -42718,14 +42718,17 @@ msgid "Add MARC record"
 msgstr "Adicionar registo MARC"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/addbiblio.tt:830
-#, fuzzy, c-format
+#, c-format
 msgid "Decoding error:"
-msgstr "Foi encontrado um erro:"
+msgstr "Erro de descodificação:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/addbiblio.tt:830
 #, c-format
 msgid "This record had encoding issues, non-xml characters have been stripped in order to allow editing. Please be cautious when saving that some data may have been removed from the record."
 msgstr ""
+"Este registo tem problemas de codificação, os caracteres não aceites foram "
+"removidos para permitir a edição. Por favor, seja tenha atenção na gravação "
+"que alguma informação pode ter sido removida do registo."
 
 #. %1$s:  IF ( biblionumber ) 
 #. %2$s:  title | $HtmlTags tag="em" 
@@ -43148,9 +43151,8 @@ msgstr "Adicionar item"
 
 #. INPUT type=submit name=add_duplicate_submit
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/additem.tt:280
-#, fuzzy
 msgid "Add and duplicate"
-msgstr "Adicionar & duplicar"
+msgstr "Adicionar e duplicar"
 
 #. INPUT type=button name=add_multiple_copies
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/additem.tt:283
@@ -44372,9 +44374,9 @@ msgstr "O leitor foi automaticamente alterado pela leitura de um número de cart
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:74
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:154
-#, fuzzy, c-format
+#, c-format
 msgid "Note about the accompanying materials: "
-msgstr "Nota sobre os materiais acompanhantes: %s"
+msgstr "Nota sobre os materiais acompanhantes: "
 
 #. %1$s:  alert.ITEM_LOST | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:80
@@ -44419,9 +44421,9 @@ msgid "Staff members are not allowed to discharge borrowers, nor borrowers to re
 msgstr "Os bibliotecários não podem perdoar multas aos leitores, nem os leitores podem fazer um pedido de quitação."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:100
-#, fuzzy, c-format
+#, c-format
 msgid "This is the anonymous patron, so circulation is disabled."
-msgstr "Este é o leitor anónimo, portanto nenhum histórico de circulação é mostrado."
+msgstr "Este é o leitor anónimo, portanto a circulação não está ativa."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:106
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation_batch_checkouts.tt:304
@@ -44708,9 +44710,9 @@ msgid "Yes, check out (Y)"
 msgstr "Sim, emprestar (S)"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:377
-#, fuzzy, c-format
+#, c-format
 msgid "Don't check out, confirm hold, and print slip (P)"
-msgstr "Não emprestar e imprimir talão (P)"
+msgstr "Não emprestar, confirmar a reserva e imprimir talão (P)"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:383
 #, c-format
@@ -44746,27 +44748,27 @@ msgstr "Uso local guardado"
 
 #. %1$s:  INCLUDE 'patron-title.inc' patron=BORROWER 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:427
-#, fuzzy, c-format
+#, c-format
 msgid "Item checked in from: %s"
-msgstr "Exemplar recebido de %s"
+msgstr "Exemplar devolvido de: %s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:430
-#, fuzzy, c-format
+#, c-format
 msgid "Item on hold, please checkin."
-msgstr "Exemplar perdido, não pode ser ser devolvido."
+msgstr "Exemplar reservado, por favor devolva."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:433
-#, fuzzy, c-format
+#, c-format
 msgid "Item claimed returned, please checkin."
-msgstr "O exemplar foi reclamado como retornado."
+msgstr "Exemplar reclamado devolvido, por favor devolva."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:436
 #, c-format
 msgid "Item can fill a recall, please checkin."
-msgstr ""
+msgstr "Exemplar pode preencher uma reclamação, por favor devolva."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:440
-#, fuzzy, c-format
+#, c-format
 msgid "Item was lost, cannot be returned."
 msgstr "Exemplar perdido, não pode ser ser devolvido."
 
@@ -44777,14 +44779,14 @@ msgid "Item was lost, now found."
 msgstr "Exemplar estava perdido, agora encontrado."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:447
-#, fuzzy, c-format
+#, c-format
 msgid "Item was withdrawn, cannot be returned."
-msgstr "O exemplar foi reclamado como retornado."
+msgstr "Exemplar retirado, não pode ser devolvido."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:449
-#, fuzzy, c-format
+#, c-format
 msgid "Item was withdrawn"
-msgstr "Exemplar retirado."
+msgstr "Exemplar retirado"
 
 #. %1$s:  INVALID_DATE | $KohaDates 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:454
@@ -44920,6 +44922,8 @@ msgstr "Exemplar em espera para preencher uma reserva e está em trânsito para 
 #, c-format
 msgid "No open days found while calculating the due date. Check the library calendar."
 msgstr ""
+"Não foram encontrados dias abertos no cálculo da data de término. Verifique "
+"o calendário da biblioteca."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:562
 #, c-format
@@ -45040,7 +45044,7 @@ msgstr "Empréstimo on-site"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:810
 #, c-format
 msgid "%s (%s). %s %s %s. %s Due on %s "
-msgstr "%s (%s). %s %s %s. %s Termina a %s "
+msgstr "%s (%s). %s %s %s. %s Termina em %s "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:810
 #, c-format
@@ -53606,9 +53610,9 @@ msgid "%s Patron details for %s %s &rsaquo; Patrons &rsaquo; Koha "
 msgstr "%s Detalhes do leitor %s %s &rsaquo; Leitores &rsaquo; Koha "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/moremember.tt:56
-#, fuzzy, c-format
+#, c-format
 msgid "This is the anonymous patron."
-msgstr "O exemplar encontra-se em espera para outro leitor."
+msgstr "Este é o leitor anónimo."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/moremember.tt:62
 #, c-format
@@ -57231,7 +57235,7 @@ msgstr "Data da transação"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/cash_register_stats.tt:168
 #, c-format
 msgid "Transaction type"
-msgstr "Tipo da transação"
+msgstr "Tipo de transação"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/cash_register_stats.tt:171
 #, c-format
@@ -65395,9 +65399,9 @@ msgid "Renew existing patrons"
 msgstr "Renovar leitores existentes"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/import_borrowers.tt:317
-#, fuzzy, c-format
+#, c-format
 msgid "using the dateexpiry value in the file, if present"
-msgstr "usando a data de término do ficheiro, caso exista"
+msgstr "usando a data de término presente no ficheiro, caso exista"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/import_borrowers.tt:318
 #, c-format
