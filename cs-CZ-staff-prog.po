@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Koha 22.05.16.000\n"
 "POT-Creation-Date: 2023-11-11 13:15+0100\n"
-"PO-Revision-Date: 2023-11-18 16:44+0000\n"
+"PO-Revision-Date: 2023-11-20 03:13+0000\n"
 "Last-Translator: m23 <black23@gmail.com>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: cs-CZ\n"
@@ -5645,7 +5645,7 @@ msgstr "Přepsat limit prodloužení:"
 #: koha-tmpl/intranet-tmpl/prog/en/includes/checkouts-table.inc:53
 #, c-format
 msgid "Renew as &quot;unseen&quot; if appropriate:"
-msgstr ""
+msgstr "Případně prodloužit jako &quot;nespatřeno&quot;:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/checkouts-table.inc:56
 #, c-format
@@ -5665,7 +5665,7 @@ msgstr "Exportovat výpůjčky ve formátu:"
 #: koha-tmpl/intranet-tmpl/prog/en/includes/checkouts-table.inc:65
 #, c-format
 msgid "MARC with items"
-msgstr "MARCs informacemi o jednotkách"
+msgstr "MARC s informacemi o jednotkách"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/checkouts-table.inc:66
 #, c-format
@@ -20038,13 +20038,12 @@ msgstr "K tomuto fondu existují dceřiné fondy."
 #. A
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/acqui-home.tt:176
 msgid "Spent from this fund"
-msgstr ""
+msgstr "Utraceno z tohoto fondu"
 
 #. SPAN
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/acqui-home.tt:179
-#, fuzzy
 msgid "Spent from this fund and children"
-msgstr "K tomuto fondu existují dceřiné fondy."
+msgstr "Utraceno z tohoto a dceřiných fondů"
 
 #. SPAN
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/acqui-home.tt:188
@@ -20150,7 +20149,7 @@ msgstr "Přidat objednávky z %s (%s připravené dne %s) "
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/addorderiso2709.tt:64
 #, c-format
 msgid "Select to import"
-msgstr "Vyberte záznamy k importu a objednání"
+msgstr "Vyberte k importu:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/addorderiso2709.tt:65
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/addorderiso2709.tt:297
@@ -20298,12 +20297,12 @@ msgstr "Jednotkový záznam %s"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/addorderiso2709.tt:197
 #, c-format
 msgid "homebranch"
-msgstr "Domovská knihovna (homebranch)"
+msgstr "domovská knihovna"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/addorderiso2709.tt:208
 #, c-format
 msgid "holdingbranch"
-msgstr "Aktuální umístění (holdingbranch)"
+msgstr "domovská knihovna"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/addorderiso2709.tt:218
 #, c-format
@@ -20358,7 +20357,7 @@ msgstr "Cena (price)"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/addorderiso2709.tt:271
 #, c-format
 msgid "replacement price"
-msgstr "Cena náhrady (replacement price)"
+msgstr "cena náhrady"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/addorderiso2709.tt:272
 #, c-format
@@ -21474,9 +21473,9 @@ msgid "Add basket group for %s "
 msgstr "Přidat skupinu košíků pro %s "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/basketgroup.tt:158
-#, fuzzy, c-format
+#, c-format
 msgid "Basket grouping "
-msgstr "Seskupování košíků"
+msgstr "Seskupování košíků "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/basketgroup.tt:175
 #, c-format
@@ -21489,9 +21488,9 @@ msgid "Export basket group as CSV"
 msgstr "Exportovat skupinu košíků jako CSV"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/basketgroup.tt:177
-#, fuzzy, c-format
+#, c-format
 msgid "Print basket group in PDF"
-msgstr "Vytisknout tuto skupinu košíků v PDF"
+msgstr "Vytisknout skupinu košíků v PDF"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/basketgroup.tt:179
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/basketgroup.tt:408
@@ -21874,9 +21873,9 @@ msgid "View all baskets"
 msgstr "Nový košík"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/cancelorder.tt:2
-#, fuzzy, c-format
+#, c-format
 msgid "Cancel order &rsaquo; Acquisition &rsaquo; Koha"
-msgstr "Faktura &rsaquo; Akvizice &rsaquo; Koha"
+msgstr "Zrušit objednávku &rsaquo; Aakvizice &rsaquo; Koha"
 
 #. %1$s:  basket.basketname | html 
 #. %2$s:  basket.basketno | html 
@@ -21925,9 +21924,9 @@ msgid "An error has occurred. %s "
 msgstr "Došlo k chybě. %s "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/cancelorder.tt:66
-#, fuzzy, c-format
+#, c-format
 msgid "The order has been cancelled already."
-msgstr "Objednávka byla úspěšně zrušena."
+msgstr "Objednávka byla již zrušena."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/cancelorder.tt:68
 #, fuzzy, c-format
@@ -22781,9 +22780,9 @@ msgid "Closed invoices (%s) "
 msgstr "Otevřené faktury (%s)"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/invoices.tt:145
-#, fuzzy, c-format
+#, c-format
 msgid "Your search returned no open invoices."
-msgstr "Výsledkům hledání neodpovídá žádné aktivní předpatné."
+msgstr "Výsledkům hledání neodpovídá žádná otevřená faktura."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/invoices.tt:154
 #, fuzzy, c-format
@@ -23255,9 +23254,9 @@ msgstr "Upozornění na možnou duplicitu &rsaquo; Košík %s &rsaquo; Akvizice 
 
 #. %1$s:  ordernumber | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/neworderempty.tt:35
-#, fuzzy, c-format
+#, c-format
 msgid "Modify order details (line #%s) "
-msgstr "&rsaquo; %sUpravit detaily objednávky (řádek #%s)%sNová objednávka%s"
+msgstr "Upravit detaily objednávky (řádek #%s) "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/neworderempty.tt:41
 #, c-format
@@ -23673,7 +23672,7 @@ msgstr "Vytvořit nový záznam importováním externího (duplicitního) zázna
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/neworderempty_duplicate.tt:74
 #, fuzzy
 msgid "Create new"
-msgstr "Vytvořit nový"
+msgstr "Vytvořit novou"
 
 #. For the first occurrence,
 #. %1$s:  biblionumber | html 
@@ -23892,9 +23891,9 @@ msgstr "Celkem "
 #. %3$s:  invoice | html 
 #. %4$s:  END 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/orderreceive.tt:11
-#, fuzzy, c-format
+#, c-format
 msgid "Receipt summary for : %s %sinvoice, %s%s &rsaquo; Acquisitions &rsaquo; Koha"
-msgstr "Přehled dokladu pro : %s %sfaktura, %s%s &rsaquo; Akvizice &rsaquo; Koha"
+msgstr "Rekapitulace dokladu pro : %s %sfaktura, %s%s &rsaquo; Akvizice &rsaquo; Koha"
 
 #. %1$s:  name | html 
 #. %2$s:  IF ( invoice ) 
@@ -24038,9 +24037,8 @@ msgstr "Datum přijetí: "
 
 #. OPTGROUP
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/orderreceive.tt:294
-#, fuzzy
 msgid "Current"
-msgstr "Měna"
+msgstr "Aktuální"
 
 #. %1$s:  order.fund.budget_name | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/orderreceive.tt:295
@@ -24131,9 +24129,8 @@ msgstr "%sNeznámé číslo objednávky.%s "
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/orderreceive.tt:466
-#, fuzzy
 msgid "You must receive at least one item"
-msgstr "Je nutné vybrat alespoň jednu položku. "
+msgstr "Je nutné vybrat alespoň jednu položku"
 
 #. %1$s:  IF ( invoiceclosedate ) 
 #. %2$s:  name | html 
@@ -24149,9 +24146,9 @@ msgstr "%s %sUpravit košík '%s'%sVložit košík do %s %s %s &rsaquo; Akvizice
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/parcel.tt:33
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/parcel.tt:68
-#, fuzzy, c-format
+#, c-format
 msgid "Receipt summary for "
-msgstr "%s Seznam objednaných položek k příjmu od "
+msgstr "Rekapitulace účtenky pro "
 
 #. %1$s:  name | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/parcel.tt:43
@@ -24229,7 +24226,7 @@ msgstr "Doklad je uzavřený, již není možné přijímat další objednávky.
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/parcel.tt:139
 #, c-format
 msgid "Reopen it"
-msgstr "Otevřít to znovu"
+msgstr "Znovu otevřít"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/parcel.tt:145
 #, c-format
@@ -63394,9 +63391,9 @@ msgid "Hide preserve value fields"
 msgstr "Skrýt výchozí hodnoty polí"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/import_borrowers.tt:299
-#, c-format, fuzzy
+#, c-format
 msgid "Selected fields will be preserved from original patron record when overwriting existing patron."
-msgstr "Vybraná pole se převezmou ze záznamu původního čtenáře a přepíši existujícího čtenáře."
+msgstr "Při přepisování existujícího čtenáře budou vybraná pole převzata z původního záznamu čtenáře."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/import_borrowers.tt:311
 #, c-format
