@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 23.05.05.003\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-11-23 03:17+0000\n"
-"PO-Revision-Date: 2023-11-27 08:28+0000\n"
+"PO-Revision-Date: 2023-11-29 03:08+0000\n"
 "Last-Translator: plumflower <jeff_lindqvist@hotmail.com>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: sv-SE\n"
@@ -19079,7 +19079,7 @@ msgstr "Serverinformation"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:519
 #, c-format
 msgid "the dedicated wiki page"
-msgstr ""
+msgstr "den dedikerade wiki-sidan"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:527
 #, c-format
@@ -29414,9 +29414,9 @@ msgid "Values that can be entered to fill in the 'Vendor type' field in the acqu
 msgstr "Värden som kan anges i fältet \"Leverantörtyp\" i inköpsmodulen, för att användas i statistiksyfte"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authorised_values.tt:499
-#, fuzzy, c-format
+#, c-format
 msgid "Values that can be entered to fill in the 'Vendor interface type' field in the acquisitions module"
-msgstr "Värden som kan anges i fältet \"Leverantörtyp\" i inköpsmodulen, för att användas i statistiksyfte"
+msgstr "Värden som kan anges för att fylla i fältet 'Gränssnittstyp' i förvärvsmodulen"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authorised_values.tt:501
 #, c-format
@@ -36300,9 +36300,8 @@ msgstr "Begränsningskoden används redan"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/restrictions.tt:209
-#, fuzzy
 msgid "Restriction type label is already in use"
-msgstr "Begränsningskoden används redan"
+msgstr "Begränsningstypen används redan"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/search_filters.tt:6
 #, c-format
@@ -40687,6 +40686,8 @@ msgstr "') | $raw %%]"
 #, c-format
 msgid "[%% item.object.itemnotes.replace('\\n','"
 msgstr ""
+"[%% item.object.itemnotes.replace('\\n"
+"','"
 
 #. %1$s:  item.countanalytics | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/detail.tt:606
@@ -44361,9 +44362,9 @@ msgid "Staff members are not allowed to discharge borrowers, nor borrowers to re
 msgstr "Personal kan inte godkänna begäran om borttagning och låntagare kan inte heller begära att bli borttagna."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:100
-#, fuzzy, c-format
+#, c-format
 msgid "This is the anonymous patron, so circulation is disabled."
-msgstr "Detta är en anonym låntagare, så ingen lånehistorik visas."
+msgstr "Detta är en anonym låntagare, så utlån är inaktiverat."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:106
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation_batch_checkouts.tt:304
@@ -44647,7 +44648,7 @@ msgstr "Ja, låna om (Y)"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:359
 #, c-format
 msgid "Yes, check out (Y)"
-msgstr "Ja, låna ut (Y)"
+msgstr "Ja, låna ut (Alt+Y)"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:377
 #, c-format
@@ -44667,7 +44668,7 @@ msgstr "Nej, låna inte om (N)"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:397
 #, c-format
 msgid "No, don't check out (N)"
-msgstr "Nej, låna inte ut (N)"
+msgstr "Nej, låna inte ut (Alt+N)"
 
 #. %1$s:  INCLUDE 'patron-title.inc' 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:406
@@ -46840,7 +46841,7 @@ msgstr "Reservation funnen (exemplaret väntar redan): "
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:877
 #, c-format
 msgid "Confirm hold (Y) "
-msgstr "Bekräfta reservation "
+msgstr "Bekräfta reservation (Alt+Y) "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:692
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:880
@@ -46848,7 +46849,7 @@ msgstr "Bekräfta reservation "
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:1074
 #, c-format
 msgid "Print slip and confirm (P) "
-msgstr "Skriv ut kvitto och bekräfta (P) "
+msgstr "Skriv ut och bekräfta (Alt+P) "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:695
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:885
@@ -46860,7 +46861,7 @@ msgstr "Ignorera "
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:709
 #, c-format
 msgid "Cancel hold (X) "
-msgstr "Ta bort reservation (X) "
+msgstr "Ta bort reservation (Alt+X) "
 
 #. %1$s:  IF transfer 
 #. %2$s:  Branches.GetName( transfer ) | html 
@@ -46905,13 +46906,13 @@ msgstr "Reservation funnen: "
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:870
 #, c-format
 msgid "Confirm hold and transfer (Y) "
-msgstr "Bekräfta reservation och överföring "
+msgstr "Bekräfta reservation och överföring (Alt+Y) "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:873
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:974
 #, c-format
 msgid "Print slip, transfer, and confirm (P) "
-msgstr "Skriv ut kvitto, överför och bekräfta (P) "
+msgstr "Skriv ut kvitto, överför och bekräfta (Alt+P) "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:902
 #, c-format
@@ -67928,13 +67929,13 @@ msgstr "Är du säker på att du vill ta bort detta rotationsschema?"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/stockrotation.tt:359
 #, c-format
 msgid "%s item is still attached to this rota, that item will remain at its current stage libraries."
-msgstr ""
+msgstr "%s exemplar är fortfarande kopplat till detta schema, det exemplaret kommer att stanna hos nuvarande bibliotek."
 
 #. %1$s:  sritemstotal | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/stockrotation.tt:361
 #, c-format
 msgid "%s items are still attached to this rota, those items will remain at their current stage libraries."
-msgstr ""
+msgstr "%s exemplar är fortfarande kopplade till detta schema, de exemplaren kommer att stanna hos nuvarande bibliotek."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/stockrotation.tt:372
 #, c-format
