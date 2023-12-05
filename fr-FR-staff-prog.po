@@ -4,15 +4,15 @@ msgstr ""
 "Project-Id-Version: Koha 23.05.06.000\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-11-23 03:17+0000\n"
-"PO-Revision-Date: 2023-11-24 03:09+0000\n"
-"Last-Translator: \"ManuB.\" <e.betemps@ville-caluire.fr>\n"
+"PO-Revision-Date: 2023-12-06 03:08+0000\n"
+"Last-Translator: grenier <aurelie.grenier@orleans-metropole.fr>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: fr-FR\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.1.1\n"
+"X-Generator: Weblate 5.3-dev\n"
 "X-Pootle-Revision: 1\n"
 "X-Pootle-Path: /fr/22.11/fr-FR-staff-prog.po\n"
 "X-POOTLE-MTIME: 1697690205.370431\n"
@@ -3715,7 +3715,7 @@ msgstr "%s notices ont bien été réindexées. "
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/update_elastic_index.inc:11
 #, c-format
 msgid "Job data could not be read, see the logs for details "
-msgstr "Les données du traitement n'ont pas pu être lues, voir les logs pour les détails "
+msgstr "Les données du job n'ont pas pu être lues, vérifiez les logs pour plus de détails "
 
 #. %1$s:  END 
 #. %2$s:  SWITCH m.code 
@@ -9059,7 +9059,7 @@ msgstr "Module "
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers.inc:435
 #, c-format
 msgid "Module page "
-msgstr "Page du module "
+msgstr "Page de module "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers.inc:430
 #, c-format
@@ -9082,7 +9082,7 @@ msgstr "Confirmer la suppression"
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers.inc:443
 #, c-format
 msgid "Module page"
-msgstr "Page du module"
+msgstr "Page de module"
 
 #. NAV
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers.inc:451
@@ -18363,9 +18363,9 @@ msgid "Cancel hold and return to: %s"
 msgstr "Annuler la réservation et retourner à : %s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/wrapper-staff-tool-plugin.inc:41
-#, fuzzy, c-format
+#, c-format
 msgid "Plugin"
-msgstr "Plugin :"
+msgstr "Plugin"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/xslt-handler.inc:3
 #, c-format
@@ -19066,19 +19066,19 @@ msgid "You are missing the &lt;template_cache_dir&gt; entry in your koha-conf.xm
 msgstr "Il manque l'entrée &lt;template_cache_dir&gt; dans votre fichier koha-conf.xml. L'activer augmentera la performance."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:518
-#, fuzzy, c-format
+#, c-format
 msgid "The PO directory has not been found. See "
-msgstr "La commande n'a pas pu être trouvée."
+msgstr "Le répertoire PO n'a pas pu être trouvé. Voir "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:519
-#, fuzzy, c-format
+#, c-format
 msgid "for more information. "
-msgstr "Information serveur"
+msgstr "pour plus d'informations. "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:519
 #, c-format
 msgid "the dedicated wiki page"
-msgstr ""
+msgstr "la page wiki dédiée"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:527
 #, c-format
@@ -19156,7 +19156,7 @@ msgstr "La préférence système 'Pseudonymization' est configurée mais il n'y 
 #. %1$s:  w.frameworkcode | html 
 #. %2$s:  w.interface | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:593
-#, fuzzy, c-format
+#, c-format
 msgid "Bibliographic framework \"%s\" has the biblionumber field hidden at the interface %s"
 msgstr "Dans la grille de catalogage \"%s\" le champ biblionumber est caché dans l'interface %s"
 
@@ -19306,9 +19306,9 @@ msgid "EMN (Ecole des Mines de Nantes)"
 msgstr "EMN (Ecole des Mines de Nantes)"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:755
-#, fuzzy, c-format
+#, c-format
 msgid ", France (bibliographic frameworks, MARC authorities, OPAC basket, Serials sponsorship) "
-msgstr ", France (grilles de catalogage MARC, autorités, panier à l'OPAC, bulletinage) "
+msgstr ", France (grilles de catalogage, autorités MARC, panier à l'OPAC, bulletinage) "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:755
 #, c-format
@@ -22465,7 +22465,7 @@ msgstr "Note sur la commande"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/basket.tt:1075
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/lateorders.tt:324
 msgid "(order number %s)"
-msgstr "(commande numéro %s)"
+msgstr "(numéro de commande %s)"
 
 #. For the first occurrence,
 #. SCRIPT
@@ -25242,9 +25242,8 @@ msgstr "(TTC)"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/orderreceive.tt:451
-#, fuzzy
 msgid "Account has been deleted"
-msgstr "Ce compte a été verrouillé"
+msgstr "Ce compte a été supprimé"
 
 #. For the first occurrence,
 #. SCRIPT
@@ -26894,9 +26893,9 @@ msgid "Define patron categories"
 msgstr "Définition des catégories d'adhérents"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/admin-home.tt:96
-#, fuzzy, c-format
+#, c-format
 msgid "Define circulation and fine rules for combinations of libraries, patron categories, and item types"
-msgstr "Définition des règles de circulation et d'amende pour des combinaisons de sites, de catégories d'adhérent et de types de document."
+msgstr "Définition des règles de circulation et d'amende pour des combinaisons de sites, de catégories d'adhérent et de types de document"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/admin-home.tt:100
 #, c-format
@@ -29360,7 +29359,7 @@ msgstr "Codes de fonction (auteur, éditeur, collaborateur, etc.) utilisés dans
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authorised_values.tt:473
 #, c-format
 msgid "List of relator codes and terms"
-msgstr ""
+msgstr "Liste des codes et termes associés"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authorised_values.tt:475
 #, c-format
@@ -29806,14 +29805,14 @@ msgid "MARC frameworks"
 msgstr "Grilles de catalogage MARC"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/biblio_framework.tt:35
-#, fuzzy, c-format
+#, c-format
 msgid "Modify framework text"
-msgstr "Modifier le texte de la grille "
+msgstr "Modifier le texte de la grille"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/biblio_framework.tt:39
-#, fuzzy, c-format
+#, c-format
 msgid "Add framework"
-msgstr "Créer une grille de catalogage "
+msgstr "Créer une grille de catalogage"
 
 #. For the first occurrence,
 #. %1$s:  framework.frameworktext | html 
@@ -30731,9 +30730,9 @@ msgstr "Statistiques"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:220
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:490
-#, fuzzy, c-format
+#, c-format
 msgid "Can be guarantee:"
-msgstr "Peut être une personne à charge"
+msgstr "Peut être une personne à charge :"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:236
 #, c-format
@@ -31017,9 +31016,9 @@ msgid "%sHidden by default%sShown%s"
 msgstr "%sCaché par défaut%sMontré%s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:472
-#, fuzzy, c-format
+#, c-format
 msgid "Lost items in staff interface:"
-msgstr "Exemplaires perdus dans l'interface professionnelle : "
+msgstr "Exemplaires perdus dans l'interface professionnelle :"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:477
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/moremember.tt:492
@@ -34545,9 +34544,9 @@ msgid "A group with the title %s already exists. "
 msgstr "Un groupe portant le nom %s existe déjà."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/library_groups.tt:68
-#, fuzzy, c-format
+#, c-format
 msgid "New group "
-msgstr "Pas de groupe"
+msgstr "Nouveau groupe "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/library_groups.tt:81
 #, c-format
@@ -39375,9 +39374,9 @@ msgstr "Chargement en cours, merci de patienter..."
 #. %1$s:  authid | html 
 #. %2$s:  authtypetext | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/authorities/authorities.tt:373
-#, fuzzy, c-format
+#, c-format
 msgid "Modify authority #%s (%s)"
-msgstr "Modifier l'autorité n° %s %s"
+msgstr "Modifier l'autorité #%s (%s)"
 
 #. For the first occurrence,
 #. %1$s:  authtypetext | html 
@@ -41276,9 +41275,8 @@ msgstr "Cote"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/detail.tt:1816
-#, fuzzy
 msgid "Check in and add to bundle"
-msgstr "Date de retour"
+msgstr "Retourner et ajouter au paquet"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/detail.tt:1816
@@ -41327,7 +41325,7 @@ msgstr "Echec : Exemplaire '%s' non trouvé"
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/detail.tt:1816
 msgid "Ignore holds and add to bundle"
-msgstr ""
+msgstr "Ignorer les réservations et ajouter au paquet"
 
 #. For the first occurrence,
 #. SCRIPT
@@ -41459,9 +41457,9 @@ msgid "Checkin on"
 msgstr "Retour"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/issuehistory.tt:71
-#, fuzzy, c-format
+#, c-format
 msgid "Anonymized"
-msgstr "Autorisé"
+msgstr "Anonymisé"
 
 #. %1$s:  IF checkout.renewals_count 
 #. %2$s:  IF checkout.lastreneweddate 
@@ -41755,7 +41753,7 @@ msgstr "%s %s %s Notice inconnue %s Détails MARC de "
 #. %4$s:  bibliotitle | html 
 #. %5$s:  END 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/labeledMARCdetail.tt:49
-#, fuzzy, c-format
+#, c-format
 msgid "%s Unknown record %s Labeled MARC record : %s ( %s ) %s "
 msgstr "%s Notice inconnue %s Données MARC avec étiquettes : %s ( %s ) %s "
 
@@ -42683,14 +42681,14 @@ msgid "Add MARC record"
 msgstr "Ajout notice MARC"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/addbiblio.tt:830
-#, fuzzy, c-format
+#, c-format
 msgid "Decoding error:"
-msgstr "Une erreur est survenue&nbsp;:"
+msgstr "Décodage de l'erreur :"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/addbiblio.tt:830
 #, c-format
 msgid "This record had encoding issues, non-xml characters have been stripped in order to allow editing. Please be cautious when saving that some data may have been removed from the record."
-msgstr ""
+msgstr "Cette notice a des problèmes d'encodage, des caractères non-xml ont été décodés pour permettre la modification. Vérifiez au moment de sauvegarder que certaines données n'ont pas été supprimées de la notice."
 
 #. %1$s:  IF ( biblionumber ) 
 #. %2$s:  title | $HtmlTags tag="em" 
@@ -43113,7 +43111,6 @@ msgstr "Ajouter un exemplaire"
 
 #. INPUT type=submit name=add_duplicate_submit
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/additem.tt:280
-#, fuzzy
 msgid "Add and duplicate"
 msgstr "Ajouter et dupliquer"
 
@@ -44336,9 +44333,9 @@ msgstr "La fiche d'adhérent a été changée lors de la lecture du code à barr
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:74
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:154
-#, fuzzy, c-format
+#, c-format
 msgid "Note about the accompanying materials: "
-msgstr "Note sur le matériel d'accompagnement&nbsp;: %s"
+msgstr "Note sur le matériel d'accompagnement : "
 
 #. %1$s:  alert.ITEM_LOST | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:80
@@ -44383,9 +44380,9 @@ msgid "Staff members are not allowed to discharge borrowers, nor borrowers to re
 msgstr "Les membres du personnel ne sont pas autorisés à délivrer des quitus, pas plus que les adhérents ne sont autorisés à en demander."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:100
-#, fuzzy, c-format
+#, c-format
 msgid "This is the anonymous patron, so circulation is disabled."
-msgstr "Cet adhérent est anonyme, donc son historique de réservations n'est pas consultable."
+msgstr "Cet adhérent est anonyme, donc la circulation est désactivée."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:106
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation_batch_checkouts.tt:304
@@ -44672,9 +44669,9 @@ msgid "Yes, check out (Y)"
 msgstr "Oui, prêter (Y)"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:377
-#, fuzzy, c-format
+#, c-format
 msgid "Don't check out, confirm hold, and print slip (P)"
-msgstr "Ne pas prêter et imprimer un bordereau (P)"
+msgstr "Ne pas prêter, confirmer la réservation et imprimer un ticket (P)"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:383
 #, c-format
@@ -44710,27 +44707,27 @@ msgstr "Préférences locales enregistrées"
 
 #. %1$s:  INCLUDE 'patron-title.inc' patron=BORROWER 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:427
-#, fuzzy, c-format
+#, c-format
 msgid "Item checked in from: %s"
-msgstr "Exemplaire reçu de %s"
+msgstr "Exemplaire reçu de : %s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:430
-#, fuzzy, c-format
+#, c-format
 msgid "Item on hold, please checkin."
-msgstr "L'exemplaire est perdu, son retour ne peut être enregistré."
+msgstr "Exemplaire réservé, merci de le passer en retour."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:433
-#, fuzzy, c-format
+#, c-format
 msgid "Item claimed returned, please checkin."
-msgstr "L'exemplaire a été déclaré comme rendu."
+msgstr "Exemplaire déclaré rendu, merci de le passer en retour."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:436
 #, c-format
 msgid "Item can fill a recall, please checkin."
-msgstr ""
+msgstr "L'exemplaire peut remplir un rappel, merci de le passer en retour."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:440
-#, fuzzy, c-format
+#, c-format
 msgid "Item was lost, cannot be returned."
 msgstr "L'exemplaire est perdu, son retour ne peut être enregistré."
 
@@ -44741,14 +44738,14 @@ msgid "Item was lost, now found."
 msgstr "L'exemplaire était perdu : retrouvé, statut modifié."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:447
-#, fuzzy, c-format
+#, c-format
 msgid "Item was withdrawn, cannot be returned."
-msgstr "l'exemplaire était en prêt. n'a pas pu être passé en retour."
+msgstr "L'exemplaire a été retiré des collections, il ne peut pas être retourné."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:449
-#, fuzzy, c-format
+#, c-format
 msgid "Item was withdrawn"
-msgstr "Exemplaire retiré des collections."
+msgstr "Exemplaire retiré des collections"
 
 #. %1$s:  INVALID_DATE | $KohaDates 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:454
@@ -44883,7 +44880,7 @@ msgstr "L'exemplaire a été rappelé et est en transfert pour être récupéré
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:557
 #, c-format
 msgid "No open days found while calculating the due date. Check the library calendar."
-msgstr ""
+msgstr "Aucun jour d'ouverture trouvé au moment du calcul de la date de retour. Vérifiez le calendrier de la bibliothèque."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:562
 #, c-format
@@ -45766,7 +45763,7 @@ msgid "The hold has been correctly cancelled."
 msgstr "La réservation a été annulée avec succès."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/pendingreserves.tt:48
-#, fuzzy, c-format
+#, c-format
 msgid "The hold has been placed at the bibliographic record level. It is not possible to determine the item to mark as lost."
 msgstr "La réservation a été faite sur la notice bibliographique. Il est impossible de déterminer l'exemplaire à marquer comme perdu."
 
@@ -47840,9 +47837,8 @@ msgstr "Ou utiliser le biblionumber d'une notice bibliographique"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/course_reserves/add_items-step1.tt:76
-#, fuzzy
 msgid "Please enter only a barcode, or only a biblionumber."
-msgstr "Merci de saisir un numéro de téléphone valide."
+msgstr "Merci de saisir uniquement un code à barres, ou bien uniquement un numéro de notice."
 
 #. %1$s:  IF is_edit || course_reserve 
 #. %2$s:  ELSE 
@@ -48026,9 +48022,8 @@ msgstr "Voir le cours"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/course_reserves/batch_add_items.tt:214
-#, fuzzy
 msgid "Please enter only barcodes, or only biblionumbers."
-msgstr "Merci de ne saisir que des lettres ou des chiffres."
+msgstr "Merci de ne saisir que des codes à barres, ou bien que des numéros de notice."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/course_reserves/batch_rm_items.tt:5
 #, c-format
@@ -53556,9 +53551,9 @@ msgid "%s Patron details for %s %s &rsaquo; Patrons &rsaquo; Koha "
 msgstr "%s Détails de l'adhérent %s %s &rsaquo; Adhérents &rsaquo; Koha "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/moremember.tt:56
-#, fuzzy, c-format
+#, c-format
 msgid "This is the anonymous patron."
-msgstr "Ce document est réservé pour un autre adhérent."
+msgstr "Il s'agit de l'adhérent anonyme."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/moremember.tt:62
 #, c-format
@@ -56541,7 +56536,6 @@ msgstr "Il n'y a pas de rappels à traiter."
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/recalls/recalls_to_pull.tt:160
-#, fuzzy
 msgid "Are you sure you want to remove this recall and return the item to its home library?"
 msgstr "Voulez-vous vraiment supprimer ce rappel et retourner l'exemplaire à sa bibliothèque de rattachement ?"
 
@@ -62694,24 +62688,24 @@ msgid "Are you sure you want to remove the tag from this title?"
 msgstr "Voulez-vous vraiment supprimer le tag sur ce document ?"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tags/review.tt:44
-#, fuzzy, c-format
+#, c-format
 msgid "Displaying all terms"
-msgstr "Afficher"
+msgstr "Afficher tous les termes"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tags/review.tt:45
-#, fuzzy, c-format
+#, c-format
 msgid "Displaying approved terms"
-msgstr "Ordre d'affichage"
+msgstr "Afficher les termes approuvés"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tags/review.tt:46
-#, fuzzy, c-format
+#, c-format
 msgid "Displaying pending terms"
-msgstr "Afficher"
+msgstr "Afficher les termes en attente"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tags/review.tt:47
-#, fuzzy, c-format
+#, c-format
 msgid "Displaying rejected terms"
-msgstr "Ordre d'affichage"
+msgstr "Afficher les termes rejetés"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tags/review.tt:52
 #, c-format
@@ -63126,9 +63120,8 @@ msgstr "Merci de sélectionner un contenu à supprimer."
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/additional-contents.tt:634
-#, fuzzy
 msgid "Please specify a content for 'Default'"
-msgstr "Merci de préciser un titre pour 'Défaut'"
+msgstr "Merci de préciser un contenu pour 'Défaut'"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/additional-contents.tt:634
@@ -65337,7 +65330,7 @@ msgid "Renew existing patrons"
 msgstr "Renouveler les adhérents existants"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/import_borrowers.tt:317
-#, fuzzy, c-format
+#, c-format
 msgid "using the dateexpiry value in the file, if present"
 msgstr "en utilisant la date d'expiration dans le fichier, s'il y en a une"
 
@@ -67945,9 +67938,9 @@ msgid "Create new stage"
 msgstr "Ajouter une nouvelle étape"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/stockrotation.tt:347
-#, fuzzy, c-format
+#, c-format
 msgid "Are you sure you wish to remove this item from its rota"
-msgstr "Voulez-vous vraiment retirer cet exemplaire de sa rotation ?"
+msgstr "Voulez-vous vraiment retirer cet exemplaire de sa rotation"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/stockrotation.tt:356
 #, c-format
@@ -68893,7 +68886,6 @@ msgstr "Notice %s"
 #. A
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/viewlog.tt:354
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/viewlog.tt:356
-#, fuzzy
 msgid "Display detail for this bibliographic record"
 msgstr "Affichage détaillé pour cette notice"
 
@@ -68933,7 +68925,7 @@ msgstr "Notification %s (%s)"
 
 #. %1$s:  ELSE 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/viewlog.tt:372
-#, fuzzy, c-format
+#, c-format
 msgid "%s Bibliographic record-level recall on "
 msgstr "%s Rappel au niveau de la notice sur "
 
