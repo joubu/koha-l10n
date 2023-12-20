@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 23.11.00.000\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-12-15 03:15+0000\n"
-"PO-Revision-Date: 2023-12-15 03:11+0000\n"
+"PO-Revision-Date: 2023-12-22 03:10+0000\n"
 "Last-Translator: Илиян Дамянов <aioiliyan@gmail.com>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: bg-Cyrl\n"
@@ -12,7 +12,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8-bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.3-rc\n"
+"X-Generator: Weblate 5.4-dev\n"
 "X-Pootle-Revision: 1\n"
 "X-Pootle-Path: /bg/22.11/bg-Cyrl-messages-js.po\n"
 "X-POOTLE-MTIME: 1698144447.843008\n"
@@ -85,7 +85,6 @@ msgid "Add"
 msgstr "Добави"
 
 #: koha-tmpl/intranet-tmpl/prog/js/additem.js:201
-#, fuzzy
 msgid "NOTE: Fields listed in the 'UniqueItemFields' system preference will not be copied"
 msgstr "ЗАБЕЛЕЖКА: Полетата изброени в системната настройка 'UniqueItemsFields' няма да бъдат копирани"
 
@@ -1325,9 +1324,8 @@ msgid "You have made changes to system preferences."
 msgstr "Направихте промени в системните настройки."
 
 #: koha-tmpl/intranet-tmpl/prog/js/pages/preferences.js:156
-#, fuzzy
 msgid "Are you sure you want to delete this consent item?"
-msgstr "Сигурни ли сте, че искате да изтриете това изображение на корицата?"
+msgstr "Сигурни ли сте, че искате да изтриете този запис?"
 
 #: koha-tmpl/intranet-tmpl/prog/js/pages/preferences.js:214
 #: koha-tmpl/intranet-tmpl/prog/js/pages/preferences.js:224
@@ -1432,50 +1430,47 @@ msgstr "Описание"
 
 #: koha-tmpl/intranet-tmpl/prog/js/pages/preferences.js:386
 msgid "Requires consent in OPAC"
-msgstr ""
+msgstr "Изисква съгласие в OPAC"
 
 #: koha-tmpl/intranet-tmpl/prog/js/pages/preferences.js:390
 msgid "Requires consent in staff interface"
-msgstr ""
+msgstr "Изисква съгласие в интерфейса на услугата"
 
 #: koha-tmpl/intranet-tmpl/prog/js/pages/preferences.js:394
 msgid "String used to identify cookie name"
-msgstr ""
+msgstr "Низ за идентифициране на бисквитката"
 
 #: koha-tmpl/intranet-tmpl/prog/js/pages/preferences.js:398
 msgid "Cookie domain"
-msgstr ""
+msgstr "Домейна на бисквитките"
 
 #: koha-tmpl/intranet-tmpl/prog/js/pages/preferences.js:402
 msgid "Cookie path"
-msgstr ""
+msgstr "Път на бисквитките"
 
 #: koha-tmpl/intranet-tmpl/prog/js/pages/preferences.js:409
-#, fuzzy
 msgid "Click to expand"
-msgstr "Разширяване на раздела"
+msgstr "Разширяване"
 
 #: koha-tmpl/intranet-tmpl/prog/js/pages/preferences.js:410
-#, fuzzy
 msgid "Click to collapse"
-msgstr "Свиване на раздела"
+msgstr "Свиване"
 
 #: koha-tmpl/intranet-tmpl/prog/js/pages/preferences.js:426
 msgid "You must complete all fields"
-msgstr ""
+msgstr "Трябва да попълните всички полета"
 
 #: koha-tmpl/intranet-tmpl/prog/js/pages/preferences.js:472
 msgid "Unable to Base64 decode value stored in CookieConsentedJS syspref: "
-msgstr ""
+msgstr "Не можа да се декодира Base64 стойността, съдържаща се в системното предпочитание CookieConsentedJS "
 
 #: koha-tmpl/intranet-tmpl/prog/js/pages/preferences.js:480
 msgid "Unable to JSON parse decoded value stored in CookieConsentedJS syspref: "
-msgstr ""
+msgstr "Не може да се декодира стойността на JSON parse, съхранена в CookieConsentedJS syspref: "
 
 #: koha-tmpl/intranet-tmpl/prog/js/pages/preferences.js:490
-#, fuzzy
 msgid "Add new code"
-msgstr "Добавете нов период"
+msgstr "Добавяне на нов код"
 
 #: koha-tmpl/intranet-tmpl/prog/js/pages/results.js:57
 msgid "Coce image from Amazon.com"
@@ -2916,12 +2911,12 @@ msgstr "Лицензът %s е изтрит"
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/LicensesList.vue:206
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/LicensesShow.vue:62
 msgid "Started on"
-msgstr "Започнато на"
+msgstr "Започнат на"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/LicensesList.vue:215
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/LicensesShow.vue:67
 msgid "Ended on"
-msgstr "Приключи на"
+msgstr "Завършено на"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/LicensesShow.vue:5
 #, javascript-format
@@ -2936,98 +2931,91 @@ msgstr "Модулът за управление на електронни ре�
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersFormAdd.vue:14
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsReportsViewer.vue:169
 #: koha-tmpl/intranet-tmpl/prog/js/vue/stores/usage-reports.js:27
-#, fuzzy
 msgid "Data provider"
-msgstr "Редактиране на доставчик %s"
+msgstr "Доставчик на данни"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProviderDetails.vue:6
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersFormAdd.vue:21
-#, fuzzy
 msgid "Data provider name"
-msgstr "Редактиране на доставчик %s"
+msgstr "Име на доставчика на данни"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProviderDetails.vue:24
 msgid "Service Type"
-msgstr ""
+msgstr "Вид услуга"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProviderDetails.vue:30
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersFormAdd.vue:118
 msgid "Report types"
-msgstr ""
+msgstr "Видове доклади"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProviderDetails.vue:37
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersFormAdd.vue:164
 msgid "Sushi credentials"
-msgstr ""
+msgstr "Акредитации за Sushi"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProviderDetails.vue:41
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersFormAdd.vue:175
 msgid "Service URL"
-msgstr ""
+msgstr "URL на услугата"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProviderDetails.vue:47
 msgid "Report Release"
-msgstr ""
+msgstr "Публикация на доклада"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProviderDetails.vue:53
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersFormAdd.vue:221
 msgid "Customer Id"
-msgstr ""
+msgstr "Потребител ID"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProviderDetails.vue:59
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersFormAdd.vue:244
-#, fuzzy
 msgid "Requestor Id"
-msgstr "Задължително"
+msgstr "ID на заявителя"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProviderDetails.vue:65
 msgid "API Key"
-msgstr ""
+msgstr "API ключ"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProviderDetails.vue:71
 msgid "Requestor Name"
-msgstr ""
+msgstr "Име на заявителя"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProviderDetails.vue:77
 msgid "Requestor Email"
-msgstr ""
+msgstr "Имейл на заявителя"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersCounterLogs.vue:13
-#, fuzzy
 msgid "There are no import logs defined"
-msgstr "Няма определени заглавия"
+msgstr "Няма дефинирани записи за импортиране"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersCounterLogs.vue:53
 msgid "Download"
-msgstr ""
+msgstr "Изтегли"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersCounterLogs.vue:93
 msgid "Are you sure you want to remove this file?"
 msgstr "Сигурни ли сте?"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersCounterLogs.vue:106
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "File %s deleted"
-msgstr "Лицензът %s е изтрит"
+msgstr "Файл %s е изтрит"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersCounterLogs.vue:121
-#, fuzzy
 msgid "Filename"
 msgstr "Име на файла"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersCounterLogs.vue:128
-#, fuzzy
 msgid "Import date"
-msgstr "Импортиране"
+msgstr "Дата на импортиране"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersCounterLogs.vue:138
-#, fuzzy
 msgid "Imported by"
-msgstr "Импортиране"
+msgstr "Импортирано от"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersFileImport.vue:4
 msgid "Manual upload:"
-msgstr ""
+msgstr "Ръчно качване:"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersFileImport.vue:30
 #: koha-tmpl/opac-tmpl/bootstrap/js/autofill.js:30
@@ -3037,92 +3025,85 @@ msgstr "Празна форма"
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersFileImport.vue:93
 #, javascript-format
 msgid "<li>Job for uploaded file has been queued, <a href=\"/cgi-bin/koha/admin/background_jobs.pl?op=view&id=%s\" target=\"_blank\">click here</a> to check its progress.</li>"
-msgstr ""
+msgstr "<li>Заданието за качения файл е на опашка, <a href=\"/cgi-bin/koha/admin/background_jobs.pl?op=view&id=%s\" target=\"_blank\">кликнете тук</a>, за да проверите напредъка му.</li>"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersFormAdd.vue:6
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Edit usage data provider #%s"
 msgstr "Редактиране на доставчик %s"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersFormAdd.vue:11
 msgid "New usage data provider"
-msgstr ""
+msgstr "Нов доставчик на данни за използване"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersFormAdd.vue:41
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsReportBuilder.vue:204
 msgid "Type at least two characters to search"
-msgstr ""
+msgstr "Въведете поне два знака за търсене"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersFormAdd.vue:46
-#, fuzzy
 msgid "Searching..."
-msgstr "Запазване…"
+msgstr "Търсене..."
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersFormAdd.vue:67
-#, fuzzy
 msgid "Create manually"
-msgstr "ръчно"
+msgstr "Създаване ръчно"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersFormAdd.vue:75
-#, fuzzy
 msgid "Create from registry"
-msgstr "Импортиране от списък"
+msgstr "Създайте от регистъра"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersFormAdd.vue:93
 msgid "Harvester status"
-msgstr ""
+msgstr "Harvester статус"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersFormAdd.vue:106
-#, fuzzy
 msgid "Service type"
-msgstr "Вид на файла"
+msgstr "Вид услуга"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersFormAdd.vue:145
-#, fuzzy
 msgid "Unselect all"
-msgstr "Избери всички"
+msgstr "Деселектирайте всички"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersFormAdd.vue:198
 msgid "Report release"
-msgstr ""
+msgstr "Публикация на доклада"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersFormAdd.vue:269
 msgid "API key"
-msgstr ""
+msgstr "API ключ"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersFormAdd.vue:286
 msgid "Requestor name"
-msgstr ""
+msgstr "Име на заявителя"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersFormAdd.vue:297
 msgid "Requestor email"
-msgstr ""
+msgstr "Имейл на заявителя"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersFormAdd.vue:308
-#, fuzzy
 msgid "Credentials information"
-msgstr "Информация за ресурса"
+msgstr "Достъп до данни"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersFormAdd.vue:311
 msgid "Customer id info"
-msgstr ""
+msgstr "Информация за потребител ID"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersFormAdd.vue:321
 msgid "Requestor id info"
-msgstr ""
+msgstr "Информация за ID на заявителя"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersFormAdd.vue:331
 msgid "API key info"
-msgstr ""
+msgstr "Информация за API ключа"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersFormAdd.vue:340
-#, fuzzy
 msgid "Please refer to the "
-msgstr "Въведете дума за търсене"
+msgstr "Моля, обърнете се към "
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersFormAdd.vue:342
 msgid "counter registry"
-msgstr ""
+msgstr "БРОЯЧ регистър"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersFormAdd.vue:344
 msgid "for more information."
@@ -3130,32 +3111,28 @@ msgstr "за повече информация."
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersFormAdd.vue:500
 msgid "This provider does not currently support any counter 5 reports via SUSHI."
-msgstr ""
+msgstr "Понастоящем този доставчик не поддържа отчитане на брояч 5 чрез SUSHI."
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersFormAdd.vue:572
-#, fuzzy
 msgid "Data provider updated"
-msgstr "Пакетът е актуализиран"
+msgstr "Актуализиран доставчик на данни"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersFormAdd.vue:588
-#, fuzzy
 msgid "Data provider created"
-msgstr "Пакетът е създаден"
+msgstr "Създаване на доставчик на данни"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:16
 #: koha-tmpl/intranet-tmpl/prog/js/vue/routes/erm.js:329
-#, fuzzy
 msgid "Data providers summary"
-msgstr "Редактиране на доставчик %s"
+msgstr "Преглед на доставчиците на данни"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:32
-#, fuzzy
 msgid "There are no usage data providers defined"
-msgstr "Няма определени заглавия"
+msgstr "Не са създадени доставчици на данни"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:78
 msgid "Run now"
-msgstr ""
+msgstr "Пуснете веднага"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:84
 msgid "Test"
@@ -3167,27 +3144,26 @@ msgid "Are you sure you want to remove this data provider?"
 msgstr "Сигурни ли сте?"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:147
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Data provider %s deleted"
-msgstr "Заглавието %s е изтрито"
+msgstr "Доставчик на данни %s е изтрит"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:166
 msgid "This data provider is set to 'Inactive', do you wish to update the status to 'Active'?"
-msgstr ""
+msgstr "Този доставчик на данни е настроен на \"Неактивен,\" искате ли да актуализирате статуса на \"Активен\"?"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:169
 msgid "Yes, update status"
 msgstr "Да"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:170
-#, fuzzy
 msgid "No, do not update status"
-msgstr "Не, не изтривайте"
+msgstr "Не, не актуализирай статуса"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:192
 #, javascript-format
 msgid "Updated status for usage data provider %s"
-msgstr ""
+msgstr "Обновен статус на доставчика на данни %s"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:209
 msgid "Are you sure you want to run the harvester for this data provider?"
@@ -3195,230 +3171,208 @@ msgstr "Сигурни ли сте?"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:212
 msgid "Yes, run"
-msgstr ""
+msgstr "Да, пускам"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:213
-#, fuzzy
 msgid "No, do not run"
-msgstr "Не, не изтривайте"
+msgstr "Не, не пускам"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:220
-#, fuzzy
 msgid "Begin date"
-msgstr "Крайна дата"
+msgstr "Начална дата"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:249
 #, javascript-format
 msgid "<li>Job for report type <strong>%s</strong> has been queued, <a href=\"/cgi-bin/koha/admin/background_jobs.pl?op=view&id=%s\" target=\"_blank\">click here</a> to check its progress.</li>"
-msgstr ""
+msgstr "<li>Задание за вид отчет <strong>%s</strong> е на опашка, <a href=\"/cgi-bin/koha/admin/background_jobs.pl?op=view&id=%s\" target=\"_blank\">кликнете тук </a>, за да проверите напредъка му.</li>"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:270
 #, javascript-format
 msgid "Harvester connection was successful for usage data provider %s"
-msgstr ""
+msgstr "Връзката Harvester беше успешна за доставчик на данни %s"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:277
 #, javascript-format
 msgid "No connection for usage data provider %s, please check your credentials and try again."
-msgstr ""
+msgstr "Няма връзка за доставчик на данни %s, моля проверете вашите акредитиви и опитайте отново."
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:288
 msgid "This data provider is inactive - connection testing is not possible"
-msgstr ""
+msgstr "Този доставчик на данни е неактивен - не е възможно тестване на връзката"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:329
-#, fuzzy
 msgid "Last run"
-msgstr "Последнa"
+msgstr "Последно стартиран"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:6
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Data provider #%s"
-msgstr "Редактиране на доставчик %s"
+msgstr "Доставчик на данни #%s"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:44
 msgid "Detail"
-msgstr ""
+msgstr "Подробна информация"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:72
 msgid "Manual upload"
-msgstr ""
+msgstr "Ръчно качване"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:84
-#, fuzzy
 msgid "Import logs"
-msgstr "Импортиране"
+msgstr "Импортиране на регистрационни файлове"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:213
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Usage data provider %s deleted"
-msgstr "Заглавието %s е изтрито"
+msgstr "Доставчик на данни %s е изтрит"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersSummary.vue:13
-#, fuzzy
 msgid "Data providers list"
-msgstr "Редактиране на доставчик %s"
+msgstr "Списък на доставчиците на данни"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersSummary.vue:82
 msgid "Provider"
 msgstr "Доставчик"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersSummary.vue:96
-#, fuzzy
 msgid "Start"
-msgstr "Начална дата"
+msgstr "Начало"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersSummary.vue:108
 msgid "End"
-msgstr ""
+msgstr "Завърши"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersToolbar.vue:7
-#, fuzzy
 msgid "New data provider"
-msgstr "Редактиране на доставчик %s"
+msgstr "Нов доставчик на данни"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsReportBuilder.vue:3
 msgid "Build a custom report"
-msgstr ""
+msgstr "Изграждане на потребителски доклад"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsReportBuilder.vue:7
-#, fuzzy
 msgid "Select report data"
-msgstr "Изберете потребител"
+msgstr "Изберете данни от доклада"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsReportBuilder.vue:11
 msgid "Data display"
-msgstr ""
+msgstr "Показване на данните"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsReportBuilder.vue:53
-#, fuzzy
 msgid "Choose data provider"
-msgstr "Редактиране на доставчик %s"
+msgstr "Изберете доставчик на данни"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsReportBuilder.vue:72
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsSavedReports.vue:21
 msgid "Choose report"
-msgstr ""
+msgstr "Избор на доклад"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsReportBuilder.vue:98
-#, fuzzy
 msgid "Choose metric type"
-msgstr "Вид съдържание"
+msgstr "Избор на метричен вид"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsReportBuilder.vue:114
-#, fuzzy
 msgid "Choose access type"
-msgstr "Вид достъп"
+msgstr "Избор на вид достъп"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsReportBuilder.vue:129
-#, fuzzy
 msgid "Start year"
-msgstr "Начална дата"
+msgstr "Начална година"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsReportBuilder.vue:136
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsReportBuilder.vue:168
-#, fuzzy
 msgid "Please enter year in format YYYY"
-msgstr "Въведете дума за търсене"
+msgstr "Моля, въведете година във формат ГГГГ"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsReportBuilder.vue:144
-#, fuzzy
 msgid "Start month"
-msgstr "Започнато на"
+msgstr "Начален месец"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsReportBuilder.vue:162
-#, fuzzy
 msgid "End year"
-msgstr "%s година"
+msgstr "Крайна година"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsReportBuilder.vue:176
-#, fuzzy
 msgid "End month"
-msgstr "%s месец"
+msgstr "Краен месец"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsReportBuilder.vue:194
 msgid "Keyword"
-msgstr ""
+msgstr "Ключова дума"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsReportBuilder.vue:212
 msgid "Select report columns"
-msgstr ""
+msgstr "Избор на колони за доклад"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsReportBuilder.vue:245
-#, fuzzy
 msgid "Select date display method"
-msgstr "Изберете файл"
+msgstr "Избор на метод за показване на датата"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsReportBuilder.vue:250
 msgid "Display data filtered by year"
-msgstr ""
+msgstr "Показване на данните, филтрирани по година"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsReportBuilder.vue:265
 msgid "Yes - Table will be limited to 12 columns (Jan-Dec) with the option to switch between years"
-msgstr ""
+msgstr "Да - Таблицата ще бъде ограничена до 12 колони (Jan-Dec) с възможност за превключване между годините"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsReportBuilder.vue:284
 msgid "No - Table will include one column for every month of data selected"
-msgstr ""
+msgstr "Не - Таблицата ще включва една колона за всеки месец с избрани данни"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsReportBuilder.vue:291
 msgid "Select which months to display"
-msgstr ""
+msgstr "Изберете кои месеци да показвате"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsReportBuilder.vue:346
 msgid "Save report"
-msgstr ""
+msgstr "Запази"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsReportsHome.vue:4
 msgid "Usage statistics reports"
-msgstr ""
+msgstr "Доклади за статистически данни"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsReportsHome.vue:18
-#, fuzzy
 msgid "Saved reports"
-msgstr "Запазено предпочитание %s"
+msgstr "Запазени отчети"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsReportsHome.vue:32
-#, fuzzy
 msgid "Create report"
-msgstr "Създадено на"
+msgstr "Създаване на доклад"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsReportsHome.vue:93
 msgid "No data providers have been created -  no report data will be available"
-msgstr ""
+msgstr "Не са създадени доставчици на данни - няма да има данни за показване"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsReportsViewer.vue:5
 msgid "Display by year"
-msgstr ""
+msgstr "Показване по година"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsReportsViewer.vue:142
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsReportsViewer.vue:269
 msgid "YOP"
-msgstr ""
+msgstr "YOP"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsReportsViewer.vue:158
 msgid "Metric"
-msgstr ""
+msgstr "Метрика"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsReportsViewer.vue:175
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsReportsViewer.vue:332
-#, fuzzy
 msgid "Period total"
-msgstr "Бележка за периода"
+msgstr "Общо за период"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsSavedReports.vue:7
 msgid "You have not saved any reports yet, please create a report."
-msgstr ""
+msgstr "Все още не сте запазили никакви доклади/отчети, моля създайте доклад/отчет."
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsSavedReports.vue:16
-#, fuzzy
 msgid "Select saved report"
-msgstr "Изберете потребител"
+msgstr "Избор на записан доклад/отчет"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsSavedReports.vue:51
-#, fuzzy
 msgid "Delete report"
-msgstr "Изтриване на споразумението"
+msgstr "Изтриване на доклад/отчет"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsSavedReports.vue:100
 msgid "Report deleted successfully"
@@ -3426,7 +3380,7 @@ msgstr "Докладът е изтрит успешно"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsSavedReports.vue:112
 msgid "No report was selected - could not delete"
-msgstr ""
+msgstr "Не е избран доклад/отчет - не може да бъде изтрит"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UserRoles.vue:13
 msgid "Remove this user"
@@ -3448,30 +3402,26 @@ msgstr "Добавете нов потребител"
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsFormAddItem.vue:91
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsFormAddItems.vue:85
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsShow.vue:634
-#, fuzzy
 msgid "Remove"
-msgstr "Изтриване на екземпляр"
+msgstr "Изтриване"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/Main.vue:87
-#, fuzzy
 msgid "The preservation module is disabled, turn on <a href=\"/cgi-bin/koha/admin/preferences.pl?tab=&op=search&searchfield=PreservationModule\">PreservationModule</a> to use it"
-msgstr "Модулът за управление на електронни ресурси е деактивиран, включете <a href=\"/cgi-bin/koha/admin/preferences.pl?tab=&op=search&searchfield=ERMModule\"> ERMModule</a> за да го използвате"
+msgstr "Модулът за запазване не е активиран, моля, променете <a href=\"/cgi-bin/koha/admin/preferences.pl?tab=&op=search&searchfield=PreservationModule\">Module за запазване</a>, за да го използвате"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/Settings.vue:5
-#, fuzzy
 msgid "Edit preservation settings"
-msgstr "Редактиране на действие %s"
+msgstr "Редактиране на настройките за запазване"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/Settings.vue:13
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/Settings.vue:79
-#, fuzzy
 msgid "General settings"
-msgstr "Настройки на таблицата"
+msgstr "Основни настройки"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/Settings.vue:21
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/Settings.vue:84
 msgid "Status for item added to waiting list"
-msgstr ""
+msgstr "Статус на екземпляра, добавен към списъка с чакащите"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/Settings.vue:51
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/Settings.vue:97
@@ -3539,7 +3489,7 @@ msgstr "Атрибути"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessingsFormAdd.vue:49
 msgid "Be careful when removing attributes from this processing: the items using it will be impacted as well!"
-msgstr ""
+msgstr "Имайте предвид, че ако премахнете това свойство, екземплярите, които го използват, също ще бъдат засегнати!"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessingsFormAdd.vue:60
 #, javascript-format
@@ -3807,54 +3757,49 @@ msgstr "Екземпляра е копиран успешно."
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsShow.vue:513
 msgid "Item cannot be copied to a train, it is already in a non-received train."
-msgstr ""
+msgstr "Екземпляра не може да бъде копиран в партида, той вече е в партида, която все още не е получена."
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsShow.vue:678
 msgid "Print slip"
 msgstr "Отпечатване на формуляр"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/WaitingList.vue:4
-#, fuzzy
 msgid "Add items to waiting list"
-msgstr "Добавете заглавие към библиотеката"
+msgstr "Добавяне на екземпляри към списъка с чакащи"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/WaitingList.vue:11
 msgid "Barcode list"
-msgstr ""
+msgstr "Списък с баркод"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/WaitingList.vue:38
-#, fuzzy
 msgid "Add items to a train"
-msgstr "Добавете заглавие към библиотеката"
+msgstr "Добавете екземпляри към партида"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/WaitingList.vue:88
 msgid "You need to configure this module first."
-msgstr ""
+msgstr "Първо трябва да настроите този модул."
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/WaitingList.vue:96
-#, fuzzy
 msgid "Add to waiting list"
-msgstr "Добавяне към количка за книги"
+msgstr "Добавяне към списък с чакащи"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/WaitingList.vue:104
 #, javascript-format
 msgid "Add last %s items to a train"
-msgstr ""
+msgstr "Добавете последните %s екземпляра към партида"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/WaitingList.vue:118
-#, fuzzy
 msgid "There are no items in the waiting list"
-msgstr "Няма определени заглавия"
+msgstr "Списъка е празен"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/WaitingList.vue:217
 #, javascript-format
 msgid "%s new items added."
-msgstr ""
+msgstr "%s нови добавени екземпляри."
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/WaitingList.vue:231
-#, fuzzy
 msgid "No items added"
-msgstr "Брой библиотечни документи за добавяне"
+msgstr "Няма добавени екземпляри"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/WaitingList.vue:248
 msgid "Are you sure you want to remove this item from the waiting list?"
@@ -3862,16 +3807,15 @@ msgstr "Сигурни ли сте?"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/WaitingList.vue:259
 msgid "Item removed from the waiting list"
-msgstr ""
+msgstr "Екземпляра е премахната от списъка на чакащите"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/WaitingList.vue:283
-#, fuzzy
 msgid "Author"
-msgstr "Класификатор"
+msgstr "Автор"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/WaitingList.vue:289
 msgid "Call number"
-msgstr ""
+msgstr "Сигнатура"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/routes/erm.js:37
 msgid "E-resource management"
@@ -3951,31 +3895,27 @@ msgstr "EBSCO"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/routes/erm.js:282
 msgid "eUsage"
-msgstr ""
+msgstr "eUsage"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/routes/erm.js:288
-#, fuzzy
 msgid "Data providers"
-msgstr "Редактиране на доставчик %s"
+msgstr "Доставчици на данни"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/routes/erm.js:305
-#, fuzzy
 msgid "Show provider"
-msgstr "Показване на филтри"
+msgstr "Показване на доставчика"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/routes/erm.js:313
-#, fuzzy
 msgid "Add data provider"
-msgstr "Добавете SMS доставчик"
+msgstr "Добавяне на доставчик на данни"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/routes/erm.js:321
-#, fuzzy
 msgid "Edit data provider"
-msgstr "Редактиране на доставчик %s"
+msgstr "Редактиране на доставчика на данни"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/routes/erm.js:350
 msgid "View report"
-msgstr ""
+msgstr "Преглед на доклада"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/routes/preservation.js:28
 msgid "Preservation"
@@ -3983,60 +3923,51 @@ msgstr "Запазване"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/routes/preservation.js:34
 msgid "Home"
-msgstr ""
+msgstr "Начало"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/routes/preservation.js:39
-#, fuzzy
 msgid "Trains"
-msgstr "Ред"
+msgstr "Партида"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/routes/preservation.js:50
-#, fuzzy
 msgid "Show train"
-msgstr "Показване на 1 рекламация"
+msgstr "Преглед на партида"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/routes/preservation.js:66
-#, fuzzy
 msgid "Add item to train"
-msgstr "Добавете заглавие към библиотеката"
+msgstr "Добавяне на екземпляр към партида"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/routes/preservation.js:72
-#, fuzzy
 msgid "Add items to train"
-msgstr "Добавете заглавие към библиотеката"
+msgstr "Добавете екземплярите към партида"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/routes/preservation.js:78
 msgid "Edit item in train"
-msgstr ""
+msgstr "Редактиране на екземпляр в партида"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/routes/preservation.js:88
-#, fuzzy
 msgid "Add train"
-msgstr "Добавяне към количка за книги"
+msgstr "Добавяне на партида"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/routes/preservation.js:94
-#, fuzzy
 msgid "Edit train"
-msgstr "Редактиране на действие %s"
+msgstr "Редактиране на партида"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/routes/preservation.js:100
 msgid "Waiting list"
 msgstr "Списък на чакащи"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/routes/preservation.js:113
-#, fuzzy
 msgid "Settings"
-msgstr "Настройки на таблицата"
+msgstr "Настройки"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/routes/preservation.js:129
-#, fuzzy
 msgid "Show processing"
-msgstr "Обработване…"
+msgstr "Преглед на обработката"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/routes/preservation.js:135
-#, fuzzy
 msgid "Add processing"
-msgstr "Обработване…"
+msgstr "Добавяне към обработка"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/routes/preservation.js:141
 msgid "Edit processing"
@@ -4079,28 +4010,24 @@ msgid "related to"
 msgstr "свързан с"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/stores/usage-reports.js:39
-#, fuzzy
 msgid "Publisher"
-msgstr "Име на издателя"
+msgstr "Издател"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/stores/usage-reports.js:51
-#, fuzzy
 msgid "Platform"
-msgstr "Изчистване"
+msgstr "Платформа"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/stores/usage-reports.js:63
-#, fuzzy
 msgid "Publisher ID"
-msgstr "Име на издателя"
+msgstr "ID на издателя"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/stores/usage-reports.js:75
 msgid "Online ISSN"
-msgstr ""
+msgstr "Онлайн ISSN"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/stores/usage-reports.js:87
-#, fuzzy
 msgid "Print ISSN"
-msgstr "Печат"
+msgstr "Отпечатване на ISSN"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/stores/usage-reports.js:99
 msgid "DOI"
@@ -4238,7 +4165,7 @@ msgstr "Библиотечният документ не може да бъде 
 
 #: koha-tmpl/opac-tmpl/bootstrap/js/privacy.js:4
 msgid "Warning: Cannot be undone. Please confirm once again"
-msgstr ""
+msgstr "Внимание: Действието не може да се отмени. Моля потвърдете"
 
 #: koha-tmpl/opac-tmpl/bootstrap/js/ratings.js:35
 #, javascript-format
@@ -4253,30 +4180,28 @@ msgstr "Рейтинг: %s (%s гласове)"
 #: koha-tmpl/opac-tmpl/bootstrap/js/tags.js:42
 #: koha-tmpl/opac-tmpl/bootstrap/js/tags.js:96
 msgid "Tags added: "
-msgstr ""
+msgstr "Добавени маркери: "
 
 #: koha-tmpl/opac-tmpl/bootstrap/js/tags.js:43
-#, fuzzy
 msgid "Tags deleted: "
-msgstr "Да"
+msgstr "Изтрити на маркери: "
 
 #: koha-tmpl/opac-tmpl/bootstrap/js/tags.js:44
 #: koha-tmpl/opac-tmpl/bootstrap/js/tags.js:106
-#, fuzzy
 msgid "Errors: "
-msgstr "Грешка:"
+msgstr "Грешки: "
 
 #: koha-tmpl/opac-tmpl/bootstrap/js/tags.js:60
 msgid "Sorry, tags are not enabled on this system."
-msgstr ""
+msgstr "За съжаление маркерите не са активирани."
 
 #: koha-tmpl/opac-tmpl/bootstrap/js/tags.js:61
 msgid "Error! Your tag was entirely markup code.  It was NOT added.  Please try again with plain text."
-msgstr ""
+msgstr "Грешка! Маркерът ви е код.   НЕ е добавен.  Моля, опитайте отново с обикновен текст."
 
 #: koha-tmpl/opac-tmpl/bootstrap/js/tags.js:62
 msgid "Error! Illegal parameter"
-msgstr ""
+msgstr "Грешка! Невалиден параметър"
 
 #: koha-tmpl/opac-tmpl/bootstrap/js/tags.js:63
 msgid "Note: your tag contained markup code that was removed. The tag was added as "
@@ -4284,23 +4209,23 @@ msgstr "Забележка: Маркерът ви съдържа маркиро�
 
 #: koha-tmpl/opac-tmpl/bootstrap/js/tags.js:64
 msgid "Error! Adding tags failed at"
-msgstr ""
+msgstr "Грешка! Добавянето на маркери не е успешно"
 
 #: koha-tmpl/opac-tmpl/bootstrap/js/tags.js:64
 msgid "Note: you can only tag an item with a given term once.  Check 'Tags' to see your current tags."
-msgstr ""
+msgstr "Забележка: можете да маркирате библиотечен документ с даден термин само веднъж. Поставете отметка в 'Маркери', за да видите текущите си маркери."
 
 #: koha-tmpl/opac-tmpl/bootstrap/js/tags.js:65
 msgid "Error! You cannot delete the tag"
-msgstr ""
+msgstr "Грешка! Не можете да изтриете маркера"
 
 #: koha-tmpl/opac-tmpl/bootstrap/js/tags.js:65
 msgid "Note: you can only delete your own tags."
-msgstr ""
+msgstr "Забележка: можете да изтриете само собствените си маркери."
 
 #: koha-tmpl/opac-tmpl/bootstrap/js/tags.js:66
 msgid "You must be logged in to add tags."
-msgstr ""
+msgstr "Трябва да сте влезли в акаунта си, за да добавите маркери."
 
 #: koha-tmpl/opac-tmpl/bootstrap/js/tags.js:126
 msgid "Unable to add one or more tags."
