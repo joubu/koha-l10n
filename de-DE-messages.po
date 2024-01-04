@@ -1,9 +1,9 @@
 # Compendium of de.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 23.11.01.000\n"
+"Project-Id-Version: Koha 23.11.01.002\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-12-15 03:15+0000\n"
+"POT-Creation-Date: 2024-01-04 03:07+0000\n"
 "PO-Revision-Date: 2023-12-28 10:08+0000\n"
 "Last-Translator: Katrin Fischer <katrin.fischer@bsz-bw.de>\n"
 "Language-Team: Koha Translation Team\n"
@@ -3586,18 +3586,6 @@ msgid "Basket name"
 msgstr "Name der Bestellung"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
-msgid "Bookseller name"
-msgstr "Lieferant"
-
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
-msgid "Bookseller physical address"
-msgstr "Physische Adresse des Lieferanten"
-
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
-msgid "Bookseller postal address"
-msgstr "Postadresse des Lieferanten"
-
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 msgid "Contract number"
 msgstr "Vereinbarungsnummer"
 
@@ -3616,6 +3604,21 @@ msgstr "Verkaufspreis, exkl. Steuer"
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 msgid "RRP tax included"
 msgstr "Verkaufspreis, inkl. Steuer"
+
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
+#, fuzzy
+msgid "Vendor name"
+msgstr "Lieferantennotiz"
+
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
+#, fuzzy
+msgid "Vendor physical address"
+msgstr "Physische Adresse des Lieferanten"
+
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
+#, fuzzy
+msgid "Vendor postal address"
+msgstr "Postadresse des Lieferanten"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/lateorders.tt:6
 msgid "BASKET"
@@ -3804,6 +3807,7 @@ msgstr "Reports"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:150
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/transferorder.tt:8
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/uncertainprice.tt:15
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/vendor_issues.tt:23
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/z3950_search.tt:14
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:20
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/admin-home.tt:8
@@ -3845,7 +3849,7 @@ msgstr "Reports"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/koha2marclinks.tt:9
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/library_groups.tt:10
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/localization.tt:8
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marc-overlay-rules.tt:12
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marc-overlay-rules.tt:13
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marc_subfields_structure.tt:29
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marctagstructure.tt:28
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/matching-rules.tt:19
@@ -4049,7 +4053,7 @@ msgstr "Reports"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/moremember-brief.tt:11
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/moremember-print.tt:16
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/moremember.tt:22
-#: koha-tmpl/intranet-tmpl/prog/en/modules/members/notices.tt:13
+#: koha-tmpl/intranet-tmpl/prog/en/modules/members/notices.tt:14
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/pay.tt:16
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/paycollect.tt:32
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/printfeercpt.tt:10
@@ -4469,7 +4473,7 @@ msgstr "Werkzeuge"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/itemtypes.tt:30
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/koha2marclinks.tt:8
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/library_groups.tt:9
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marc-overlay-rules.tt:13
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marc-overlay-rules.tt:14
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marc_subfields_structure.tt:27
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marctagstructure.tt:27
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/matching-rules.tt:18
@@ -4539,6 +4543,7 @@ msgstr "Bestellen"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/addorder.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/cancelorder.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/modordernotes.tt:10
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/vendor_issues.tt:22
 msgid "Acquisition"
 msgstr "Erwerbung"
 
@@ -4781,6 +4786,30 @@ msgstr "Bestellposten mit ungewissen Preisen für Lieferant {vendor}"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/uncertainprice.tt:12
 msgid "Orders with uncertain prices"
 msgstr "Bestellposten mit ungewissen Preisen"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/vendor_issues.tt:11
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/vendor_issues.tt:52
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/vendor_issues.tt:89
+#, fuzzy, perl-brace-format
+msgid "Modify vendor issue {issue_number}"
+msgstr "Benutzerliste '{list_name}' bearbeiten"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/vendor_issues.tt:13
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/vendor_issues.tt:54
+#, fuzzy
+msgid "New vendor issue"
+msgstr "Neuer Kurs"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/vendor_issues.tt:17
+#, fuzzy
+msgid "Confirm deletion of vendor issue"
+msgstr "Löschen der Theke bestätigen"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/vendor_issues.tt:20
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/vendor_issues.tt:43
+#, fuzzy
+msgid "Vendor issues"
+msgstr "Lieferantenpreis"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/z3950_search.tt:8
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/z3950_search.tt:11
@@ -5222,18 +5251,14 @@ msgid "New cash register"
 msgstr "Neue Kasse"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/cash_registers.tt:16
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/cash_registers.tt:59
 #, perl-brace-format
-msgid "Confirm deletion of cash register ''{cash_register}''"
+msgid "Confirm deletion of cash register '{cash_register}'"
 msgstr "Löschen der Kasse '{cash_register}' bestätigen"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/cash_registers.tt:18
 msgid "Cash registers"
 msgstr "Kassen"
-
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/cash_registers.tt:59
-#, perl-brace-format
-msgid "Confirm deletion of cash register '{cash_register}'"
-msgstr "Löschen der Kasse '{cash_register}' bestätigen"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:14
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:58
@@ -5617,11 +5642,11 @@ msgstr "Bibliotheksgruppen"
 msgid "Localization"
 msgstr "Lokalisierung"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marc-overlay-rules.tt:11
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marc-overlay-rules.tt:12
 msgid "Record overlay rules"
 msgstr "Datensatzüberlagerungsregeln"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marc-overlay-rules.tt:85
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marc-overlay-rules.tt:86
 msgctxt "noun"
 msgid "Filter"
 msgstr "Filter"
@@ -6712,7 +6737,7 @@ msgstr "Ausleihnotizen"
 msgid "Checking out to {patron}"
 msgstr "Ausleihe an {patron}"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:849
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:861
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:327
 #, perl-brace-format
 msgid "Bundle of {count} item"
@@ -6778,7 +6803,7 @@ msgstr "Quittung für {borrowernumber} drucken"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/moremember-brief.tt:10
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/moremember-print.tt:15
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/moremember.tt:21
-#: koha-tmpl/intranet-tmpl/prog/en/modules/members/notices.tt:12
+#: koha-tmpl/intranet-tmpl/prog/en/modules/members/notices.tt:13
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/pay.tt:15
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/paycollect.tt:31
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/printfeercpt.tt:9
@@ -7267,7 +7292,7 @@ msgstr "Zusammenfassung von"
 msgid "Patron details for"
 msgstr "Benutzerdetails für"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/members/notices.tt:11
+#: koha-tmpl/intranet-tmpl/prog/en/modules/members/notices.tt:12
 msgid "Sent notices for"
 msgstr "Verschickte Benachrichtigungen an"
 
@@ -8378,6 +8403,13 @@ msgstr[1] "Mitteilungen"
 
 #~ msgid "Biblio number (internal)"
 #~ msgstr "Titelsatznummer (intern)"
+
+#~ msgid "Bookseller name"
+#~ msgstr "Lieferant"
+
+#, perl-brace-format
+#~ msgid "Confirm deletion of cash register ''{cash_register}''"
+#~ msgstr "Löschen der Kasse '{cash_register}' bestätigen"
 
 #, perl-brace-format
 #~ msgid "Holds waiting over {count} days:"
