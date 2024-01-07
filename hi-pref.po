@@ -1,7 +1,7 @@
 # Compendium of hi.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 23.05.06.000\n"
+"Project-Id-Version: Koha 23.05.07.000\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:15-0300\n"
 "PO-Revision-Date: 2023-11-15 08:37+0000\n"
@@ -409,33 +409,41 @@ msgstr "acquisitions.pref#EmailPurchaseSuggestions# कोई नहीं"
 
 # Acquisitions > Policy > MarcFieldsToOrder
 # Acquisitions > Policy
-msgid "acquisitions.pref#MarcFieldsToOrder# <br/>For example:<br/>price: 947$a|947$c<br/>quantity: 969$h<br/>budget_code: 922$a"
+#, fuzzy
+msgid "acquisitions.pref#MarcFieldsToOrder# <p>For example:<br/>price: 947$a|947$c<br/>quantity: 969$h<br/>budget_code: 922$a</p>"
 msgstr "acquisitions.pref # MarcFieldsToOrder # <br/> उदाहरण के लिए: <br/> कीमत: 947$a|947$c<br/> मात्रा: 969$h<br/>budget_code: 922$a"
+
+# Acquisitions > Policy > MarcFieldsToOrder
+# Acquisitions > Policy
+#, fuzzy
+msgid "acquisitions.pref#MarcFieldsToOrder# <p>You can use the following fields: price, replacementprice, quantity, budget_code, discount, sort1, sort2</p>"
+msgstr "acquisitions.pref#MarcFieldsToOrder# मूल्य, मात्रा, बजट कोड, डिस्काउंट, sort1, sort2: आप निम्नलिखित क्षेत्रों उपयोग कर सकते हैं"
 
 # Acquisitions > Policy > MarcFieldsToOrder
 # Acquisitions > Policy
 msgid "acquisitions.pref#MarcFieldsToOrder# Set the mapping values for a new order line created from a MARC record in a staged file."
 msgstr "acquisitions.pref#MarcFieldsToOrder# एक मंचन फ़ाइल में एक मार्क रिकॉर्ड से बनाई गई एक नई व्यवस्था लाइन के लिए मानचित्रण मूल्यों सेट करें."
 
-# Acquisitions > Policy > MarcFieldsToOrder
+# Acquisitions > Policy > MarcItemFieldsToOrder
 # Acquisitions > Policy
-msgid "acquisitions.pref#MarcFieldsToOrder# You can use the following fields: price, quantity, budget_code, discount, sort1, sort2"
-msgstr "acquisitions.pref#MarcFieldsToOrder# मूल्य, मात्रा, बजट कोड, डिस्काउंट, sort1, sort2: आप निम्नलिखित क्षेत्रों उपयोग कर सकते हैं"
+#, fuzzy
+msgid "acquisitions.pref#MarcItemFieldsToOrder# <p>For example:<br/>holdingbranch: 975$b<br/>itype: 975$9|975$z</p>"
+msgstr "acquisitions.pref#MarcItemFieldsToOrder# <br/>उदाहरण के लिए:<br/>holdingbranch: 975$b<br/>itype: 975$9|975$z"
+
+# Acquisitions > Policy > MarcItemFieldsToOrder
+msgid "acquisitions.pref#MarcItemFieldsToOrder# <p>If a field is missing or not mapped, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=MarcFieldsToOrder\">MarcFieldsToOrder</a> will be checked and used for that field (except quantity).</p>"
+msgstr ""
 
 # Acquisitions > Policy > MarcItemFieldsToOrder
 # Acquisitions > Policy
-msgid "acquisitions.pref#MarcItemFieldsToOrder# <br/>For example:<br/>holdingbranch: 975$b<br/>itype: 975$9|975$z"
-msgstr "acquisitions.pref#MarcItemFieldsToOrder# <br/>उदाहरण के लिए:<br/>holdingbranch: 975$b<br/>itype: 975$9|975$z"
+#, fuzzy
+msgid "acquisitions.pref#MarcItemFieldsToOrder# <p>You can use the following fields: homebranch, holdingbranch, itype, nonpublic_note, public_note, loc, ccode, notforloan, uri, copyno, price, replacementprice and itemcallnumber. Special fields: quantity and budget_code</p>"
+msgstr "acquisitions.pref#MarcItemFieldsToOrder# आप निम्नलिखित क्षेत्रों का उपयोग कर सकते हैं: homebranch, holdingbranch, itype, nonpublic_note, public_note, loc, ccode, notforloan, uri, copyno, price, replacementprice and itemcallnumber. Special fields: quantity and budget_code"
 
 # Acquisitions > Policy > MarcItemFieldsToOrder
 # Acquisitions > Policy
 msgid "acquisitions.pref#MarcItemFieldsToOrder# Set the mapping values for new item records created from a MARC record in a staged file."
 msgstr "acquisitions.pref#MarcItemFieldsToOrder# स्टेज फ़ाइल में एक एमएआरसी रिकॉर्ड से बनाए गए नए आइटम रिकॉर्ड के लिए मानचित्रण मान सेट करें."
-
-# Acquisitions > Policy > MarcItemFieldsToOrder
-# Acquisitions > Policy
-msgid "acquisitions.pref#MarcItemFieldsToOrder# You can use the following fields: homebranch, holdingbranch, itype, nonpublic_note, public_note, loc, ccode, notforloan, uri, copyno, price, replacementprice and itemcallnumber. Special fields: quantity and budget_code"
-msgstr "acquisitions.pref#MarcItemFieldsToOrder# आप निम्नलिखित क्षेत्रों का उपयोग कर सकते हैं: homebranch, holdingbranch, itype, nonpublic_note, public_note, loc, ccode, notforloan, uri, copyno, price, replacementprice and itemcallnumber. Special fields: quantity and budget_code"
 
 # Acquisitions > Printing > OrderPdfFormat
 # Acquisitions > Printing
@@ -5992,9 +6000,7 @@ msgstr "दिखाएँ"
 
 # Circulation > Checkout policy > LoadCheckoutsTableDelay
 msgid "circulation.pref#SCOLoadCheckoutsByDefault# the patron's list of current checkouts by default when they log in to the self checkout module."
-msgstr ""
-"जब वे सेल्फ चेकआउट मॉड्यूल में लॉग इन करते हैं, तो वर्तमान चेकआउट की संरक्षक "
-"की सूची।"
+msgstr "जब वे सेल्फ चेकआउट मॉड्यूल में लॉग इन करते हैं, तो वर्तमान चेकआउट की संरक्षक की सूची।"
 
 # Circulation > Self check-out module > SCOMainUserBlock
 # Circulation > Self check-out module
@@ -9728,9 +9734,7 @@ msgstr "प्रतिस्थापन की कीमतों के आ�
 
 # OPAC > Features > OPACShowSavings
 msgid "opac.pref#OPACShowSavings# in user summary box on OPAC homepage (the system preference 'OPACUserSummary' must be enabled)"
-msgstr ""
-"ओपेक होमपेज पर उपयोगकर्ता सारांश बॉक्स में (सिस्टम वरीयता 'opacusersummary' "
-"सक्षम होना चाहिए)"
+msgstr "ओपेक होमपेज पर उपयोगकर्ता सारांश बॉक्स में (सिस्टम वरीयता 'opacusersummary' सक्षम होना चाहिए)"
 
 # OPAC > Features > OPACShowSavings
 msgid "opac.pref#OPACShowSavings# on patron's 'your summary' page"
@@ -9738,9 +9742,7 @@ msgstr "संरक्षक के 'आपका सारांश' पृष
 
 # OPAC > Features > OPACShowSavings
 msgid "opac.pref#OPACShowSavings# on patron's checkout history page (the system preference 'opacreadinghistory' must be enabled)"
-msgstr ""
-"संरक्षृक के चेकआउट हिस्ट्री पेज पर (सिस्टम वरीयता 'OpacreadingHistory' सक्षम "
-"होना चाहिए)"
+msgstr "संरक्षृक के चेकआउट हिस्ट्री पेज पर (सिस्टम वरीयता 'OpacreadingHistory' सक्षम होना चाहिए)"
 
 # OPAC > Appearance > OPACShowUnusedAuthorities
 # OPAC > Appearance

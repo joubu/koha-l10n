@@ -1,7 +1,7 @@
 # Compendium of uk.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 23.05.06.000\n"
+"Project-Id-Version: Koha 23.05.07.000\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:36-0300\n"
 "PO-Revision-Date: 2023-11-13 16:20+0000\n"
@@ -11,8 +11,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
-"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
 "X-Generator: Weblate 5.1.1\n"
 "X-Pootle-Revision: 1\n"
 "X-Pootle-Path: /uk/22.11/uk-UA-pref.po\n"
@@ -409,33 +408,41 @@ msgstr "немає"
 
 # Acquisitions > Policy > MarcFieldsToOrder
 # Acquisitions > Policy
-msgid "acquisitions.pref#MarcFieldsToOrder# <br/>For example:<br/>price: 947$a|947$c<br/>quantity: 969$h<br/>budget_code: 922$a"
+#, fuzzy
+msgid "acquisitions.pref#MarcFieldsToOrder# <p>For example:<br/>price: 947$a|947$c<br/>quantity: 969$h<br/>budget_code: 922$a</p>"
 msgstr "<br/>Для прикладу:<br/>price: 947$a|947$c<br/>quantity: 969$h<br/>budget_code: 922$a"
+
+# Acquisitions > Policy > MarcFieldsToOrder
+# Acquisitions > Policy
+#, fuzzy
+msgid "acquisitions.pref#MarcFieldsToOrder# <p>You can use the following fields: price, replacementprice, quantity, budget_code, discount, sort1, sort2</p>"
+msgstr "Ви можете використовувати наступні поля: price, quantity, budget_code, discount, sort1 та sort2."
 
 # Acquisitions > Policy > MarcFieldsToOrder
 # Acquisitions > Policy
 msgid "acquisitions.pref#MarcFieldsToOrder# Set the mapping values for a new order line created from a MARC record in a staged file."
 msgstr "Встановлення значень зіставлення для нового рядка замовлення, створеного із MARC-запису із заготовленого файлу."
 
-# Acquisitions > Policy > MarcFieldsToOrder
+# Acquisitions > Policy > MarcItemFieldsToOrder
 # Acquisitions > Policy
-msgid "acquisitions.pref#MarcFieldsToOrder# You can use the following fields: price, quantity, budget_code, discount, sort1, sort2"
-msgstr "Ви можете використовувати наступні поля: price, quantity, budget_code, discount, sort1 та sort2."
+#, fuzzy
+msgid "acquisitions.pref#MarcItemFieldsToOrder# <p>For example:<br/>holdingbranch: 975$b<br/>itype: 975$9|975$z</p>"
+msgstr "<br/>Для прикладу:<br/>holdingbranch: 975$b<br/>itype: 975$9|975$z"
+
+# Acquisitions > Policy > MarcItemFieldsToOrder
+msgid "acquisitions.pref#MarcItemFieldsToOrder# <p>If a field is missing or not mapped, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=MarcFieldsToOrder\">MarcFieldsToOrder</a> will be checked and used for that field (except quantity).</p>"
+msgstr ""
 
 # Acquisitions > Policy > MarcItemFieldsToOrder
 # Acquisitions > Policy
-msgid "acquisitions.pref#MarcItemFieldsToOrder# <br/>For example:<br/>holdingbranch: 975$b<br/>itype: 975$9|975$z"
-msgstr "<br/>Для прикладу:<br/>holdingbranch: 975$b<br/>itype: 975$9|975$z"
+#, fuzzy
+msgid "acquisitions.pref#MarcItemFieldsToOrder# <p>You can use the following fields: homebranch, holdingbranch, itype, nonpublic_note, public_note, loc, ccode, notforloan, uri, copyno, price, replacementprice and itemcallnumber. Special fields: quantity and budget_code</p>"
+msgstr "Ви можете використовувати наступні поля: homebranch, holdingbranch, itype, nonpublic_note, public_note, loc, ccode, notforloan, uri, copyno, price, replacementprice та itemcallnumber. Спеціальні поля: quantity та budget_code."
 
 # Acquisitions > Policy > MarcItemFieldsToOrder
 # Acquisitions > Policy
 msgid "acquisitions.pref#MarcItemFieldsToOrder# Set the mapping values for new item records created from a MARC record in a staged file."
 msgstr "Встановлення значень зіставлення для нових примірникових записів, створених з MARC-запису із заготовленого файлу."
-
-# Acquisitions > Policy > MarcItemFieldsToOrder
-# Acquisitions > Policy
-msgid "acquisitions.pref#MarcItemFieldsToOrder# You can use the following fields: homebranch, holdingbranch, itype, nonpublic_note, public_note, loc, ccode, notforloan, uri, copyno, price, replacementprice and itemcallnumber. Special fields: quantity and budget_code"
-msgstr "Ви можете використовувати наступні поля: homebranch, holdingbranch, itype, nonpublic_note, public_note, loc, ccode, notforloan, uri, copyno, price, replacementprice та itemcallnumber. Спеціальні поля: quantity та budget_code."
 
 # Acquisitions > Printing > OrderPdfFormat
 # Acquisitions > Printing
@@ -2721,9 +2728,7 @@ msgstr "Використовувати "
 
 # Cataloging > Record structure > ContentWarningField
 msgid "cataloguing.pref#ContentWarningField# <br/><strong>NOTE:</strong> The field needs to appear in the MARC frameworks to be accessible."
-msgstr ""
-"<br/><strong>Примітка:</strong> щоб поле було доступним, воно має з’явитися "
-"в MARC-структурах."
+msgstr "<br/><strong>Примітка:</strong> щоб поле було доступним, воно має з’явитися в MARC-структурах."
 
 # Cataloging > Record structure > ContentWarningField
 msgid "cataloguing.pref#ContentWarningField# Use MARC field"
