@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 23.11.01.002\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:08-0300\n"
-"PO-Revision-Date: 2024-01-16 03:05+0000\n"
+"PO-Revision-Date: 2024-01-18 07:41+0000\n"
 "Last-Translator: Katrin Fischer <katrin.fischer@bsz-bw.de>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: de-DE\n"
@@ -465,15 +465,13 @@ msgstr "keine Benachrichtigung"
 
 # Acquisitions > Policy > MarcFieldsToOrder
 # Acquisitions > Policy
-#, fuzzy
 msgid "acquisitions.pref#MarcFieldsToOrder# <p>For example:<br/>price: 947$a|947$c<br/>quantity: 969$h<br/>budget_code: 922$a</p>"
-msgstr "<br/>Zum Beispiel:<br/>price: 947$a|947$c<br/>quantity: 969$h<br/>budget_code: 922$a"
+msgstr "<p>Zum Beispiel:<br/>price: 947$a|947$c<br/>quantity: 969$h<br/>budget_code: 922$a</p>"
 
 # Acquisitions > Policy > MarcFieldsToOrder
 # Acquisitions > Policy
-#, fuzzy
 msgid "acquisitions.pref#MarcFieldsToOrder# <p>You can use the following fields: price, replacementprice, quantity, budget_code, discount, sort1, sort2</p>"
-msgstr "Sie können folgende Felder verwenden: price, quantity, budget_code, discount, sort1, sort2"
+msgstr "<p>Sie können folgende Felder verwenden: price, quantity, budget_code, discount, sort1, sort2</p>"
 
 # Acquisitions > Policy > MarcFieldsToOrder
 # Acquisitions > Policy
@@ -482,19 +480,17 @@ msgstr "Mapping-Werte festlegen für neue Bestellposten aus MARC-Datensätzen ei
 
 # Acquisitions > Policy > MarcItemFieldsToOrder
 # Acquisitions > Policy
-#, fuzzy
 msgid "acquisitions.pref#MarcItemFieldsToOrder# <p>For example:<br/>holdingbranch: 975$b<br/>itype: 975$9|975$z</p>"
-msgstr "<br/>Zum Beispiel:<br/>holdingbranch: 975$b<br/>itype: 975$9|975$z"
+msgstr "<p>Zum Beispiel:<br/>holdingbranch: 975$b<br/>itype: 975$9|975$z</p>"
 
 # Acquisitions > Policy > MarcItemFieldsToOrder
 msgid "acquisitions.pref#MarcItemFieldsToOrder# <p>If a field is missing or not mapped, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=MarcFieldsToOrder\">MarcFieldsToOrder</a> will be checked and used for that field (except quantity).</p>"
-msgstr ""
+msgstr "<p>Wenn ein Feld fehlt oder nicht gemappt wurde, wird die Konfiguration aus dem Systemparameter <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=MarcFieldsToOrder\">MarcFieldsToOrder</a> geprüft und für das Feld verwendet (Ausnahme: quantity).</p>"
 
 # Acquisitions > Policy > MarcItemFieldsToOrder
 # Acquisitions > Policy
-#, fuzzy
 msgid "acquisitions.pref#MarcItemFieldsToOrder# <p>You can use the following fields: homebranch, holdingbranch, itype, nonpublic_note, public_note, loc, ccode, notforloan, uri, copyno, price, replacementprice and itemcallnumber. Special fields: quantity and budget_code</p>"
-msgstr "Folgende Felder stehen zur Verfügung: homebranch, holdingbranch, itype, nonpublic_note, public_note, loc, ccode, notforloan, uri, copyno, price, replacementprice und itemcallnumber. Spezialfelder: quantity und budget_code"
+msgstr "<p>Folgende Felder stehen zur Verfügung: homebranch, holdingbranch, itype, nonpublic_note, public_note, loc, ccode, notforloan, uri, copyno, price, replacementprice und itemcallnumber. Spezialfelder: quantity und budget_code</p>"
 
 # Acquisitions > Policy > MarcItemFieldsToOrder
 # Acquisitions > Policy
@@ -6833,70 +6829,60 @@ msgstr "Beispiel: \"itemlost: 1\" um den Verlust-Status (items.itemlost) auf 1 z
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateNotForLoanStatusOnCheckin# &nbsp-1: 0<br/><br/>"
-msgstr "Beispiele:<br/>"
+msgstr "&nbsp-1: 0<br/><br/>"
 
 # Circulation > Checkin policy > UpdateNotForLoanStatusOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateNotForLoanStatusOnCheckin# &nbsp-1: ONLYMESSAGE<br/><br/>"
-msgstr "Kann verwendet werden, um nur die Beschreibung des normierten Werts anzuzeigen. Z. B. '-1: ONLYMESSAGE'.<br>"
+msgstr "&nbsp-1: 0<br/><br/>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateNotForLoanStatusOnCheckin# &nbsp1: 0<br/><br/>"
-msgstr "Beispiele:<br/>"
+msgstr "&nbsp1: 0<br/><br/>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateNotForLoanStatusOnCheckin# <strong>Examples:</strong><br/>"
-msgstr "Beispiele:<br/>"
+msgstr "<strong>Beispiele:</strong><br/>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateNotForLoanStatusOnCheckin# BK:<br/>"
-msgstr "Beispiele:<br/>"
+msgstr "BK<br/>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateNotForLoanStatusOnCheckin# CR:<br/>"
-msgstr "Beispiele:<br/>"
+msgstr "CR:<br/>"
 
 # Circulation > Checkin policy > UpdateNotForLoanStatusOnCheckin
 msgid "circulation.pref#UpdateNotForLoanStatusOnCheckin# Each item type needs to be defined on a separate line on the left side of the colon (:).<br/>Each pair of not for loan values, for that item type, should be listed on separate lines below the item type, each indented by a leading space<br/><br/>"
-msgstr ""
+msgstr "Der Medientyp muss auf einer separate Zeile links vom Doppelpunkt (:) angegeben werden.<br/>Jedes Paar von Nicht-Ausleihbar-Status für diesen Medientyp, muss auf separaten Zeilen unterhalb des Medientypes, eingerückt mit einem Leerzeichen, angegeben werden.<br/><br/>"
 
 # Circulation > Checkin policy > UpdateNotForLoanStatusOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateNotForLoanStatusOnCheckin# ONLYMESSAGE can be used for showing only the not for loan description. E.g. '-1: ONLYMESSAGE'<br/><br/>"
-msgstr "Kann verwendet werden, um nur die Beschreibung des normierten Werts anzuzeigen. Z. B. '-1: ONLYMESSAGE'.<br>"
+msgstr "ONLYMESSAGE kann verwendet werden, um nur die Beschreibung des Nicht-Ausleihbar-Status anzuzeigen Z. B. '-1: ONLYMESSAGE'.<br/><br/>"
 
 # Circulation > Checkin policy > UpdateNotForLoanStatusOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateNotForLoanStatusOnCheckin# This is a list of item types and value pairs.<br/><br/>"
-msgstr "Jedes Wertepaar muss in einer eigenen Zeile stehen.<br>"
+msgstr "Dies ist eine Liste von Medientypen und Wertepaaren.<br/><br/>"
 
 # Circulation > Item bundles > BundleNotLoanValue
-#, fuzzy
 msgid "circulation.pref#UpdateNotForLoanStatusOnCheckin# Valid values are <a href='/cgi-bin/koha/admin/authorised_values.pl?searchfield=NOT_LOAN'>NOT_LOAN</a> authorized values and ONLYMESSAGE.<br/><br/>"
-msgstr "Gültige Werte sind normierte Werte aus <a href='/cgi-bin/koha/admin/authorised_values.pl?searchfield=NOT_LOAN'>NOT_LOAN</a> und ONLYMESSAGE."
+msgstr "Gültige Werte sind normierte Werte aus der Kategorie <a href='/cgi-bin/koha/admin/authorised_values.pl?searchfield=NOT_LOAN'>NOT_LOAN</a> und ONLYMESSAGE."
 
 # Circulation > Checkin policy > UpdateNotForLoanStatusOnCheckin
 msgid "circulation.pref#UpdateNotForLoanStatusOnCheckin# When an item is checked in, if it's item type matches CR then when the value on the left (1) matches the items' not for loan value it will be updated to the value on the right.<br/><br/>The special term _ALL_ is used on the left side of the colon (:) to affect all item types, <strong>this does not override all other rules</strong><br/><br/>"
-msgstr ""
+msgstr "Wenn ein Exemplar zurückgebucht wird, der Medientyp CR ist und der Wert links (1) dem Nicht-Ausleihbar-Status des Exemplars entspricht, wird dieser auf den Wert rechts aktualisiert.<br/><br/>Der Spezialbegriff _ALL_ wird auf der linken Seite des Doppelpunkts (:) verwendet und betrifft alle Medientypen, <strong>überschreibt aber nicht andere Regeln</strong><br/><br/>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateNotForLoanStatusOnCheckin# _ALL_:<br/>"
-msgstr "Beispiele:<br/>"
+msgstr "_ALL:<br/>"
 
 # Circulation > Checkout policy > UpdateNotForLoanStatusOnCheckout
 # Circulation > Checkin policy
@@ -12003,9 +11989,8 @@ msgid "patrons.pref#DefaultPatronSearchMethod# Contains"
 msgstr "Enthält"
 
 # Patrons > General > DefaultPatronSearchMethod
-#, fuzzy
 msgid "patrons.pref#DefaultPatronSearchMethod# Enable this search method to determine whether to use 'starts with' or 'contains' for all patron searches, including auto-complete."
-msgstr "Aktivieren Sie diese Suchmethode um festzulegen, ob bei der Autovervollständigung von Benutzersuchen mit Enthält oder Beginnt mit gesucht wird."
+msgstr "Aktivieren Sie diese Suchmethode um festzulegen, ob bei allen Benutzersuchen, einschließlich der Autovervollständigung, mit 'Enthält' oder 'Beginnt mit' gesucht wird."
 
 # Patrons > General > DefaultPatronSearchMethod
 msgid "patrons.pref#DefaultPatronSearchMethod# Starts with"
