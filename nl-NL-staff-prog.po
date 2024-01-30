@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Koha 22.05.17.000\n"
 "POT-Creation-Date: 2023-11-23 04:45+0000\n"
-"PO-Revision-Date: 2024-01-24 03:19+0000\n"
+"PO-Revision-Date: 2024-01-31 06:41+0000\n"
 "Last-Translator: Ronald Wijlens <r.j.wijlens@saxion.nl>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: nl-NL\n"
@@ -17851,12 +17851,12 @@ msgstr "Het log4perl config bestand kan niet geopend worden."
 #: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:287
 #, c-format
 msgid "One of the logfiles listed in the config file is not writable."
-msgstr ""
+msgstr "Een van de logbestanden genoemd in de config file is niet schrijfbaar."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:288
 #, c-format
 msgid "The Koha::Logger module cannot be initiated correctly (check the log file)."
-msgstr ""
+msgstr "De Koha::Logger module kan niet correct geïnitieerd worden (controleer de logs)."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:295
 #, c-format
@@ -17940,9 +17940,9 @@ msgid "System preference 'EasyAnalyticalRecords' set, but UseControlNumber prefe
 msgstr "Systeemvoorkeur 'EasyAnalyticalRecords' is ingesteld, maar UseControlNumber staat op 'Gebruik'. Stel in op 'Niet gebruiken', anders werken de 'Toon analytics' links in de stafinterface en de OPAC niet."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:314
-#, fuzzy, c-format
+#, c-format
 msgid "System preference 'OPACPrivacy' set, but AnonymousPatron preference is set to '0'. Set it to a valid borrower number or checkins for these patrons will fail."
-msgstr "Systemvoorkeur 'OPACPrivacy' is ingesteld, maar AnonymousPatron voorkeur is op '0' ingesteld.. Stel deze in op een geldig lenernummer om correct te laten werken."
+msgstr "Systemvoorkeur 'OPACPrivacy' is ingesteld, maar de AnonymousPatron voorkeur is ingesteld op '0'. Stel in op een geldig lenernummer anders is inname voor deze leners niet mogelijk."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:317
 #, c-format
@@ -17950,9 +17950,9 @@ msgid "System preference 'AnonSuggestions' set, but AnonymousPatron preference i
 msgstr "Systemvoorkeur 'AnonSuggestions' ingesteld, maar AnonymousPatron voorkeur is op '0' ingesteld.. Stel deze in op een geldig lenernummer om correct te laten werken."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:320
-#, fuzzy, c-format
+#, c-format
 msgid "Some patrons have requested a privacy on returning item but the AnonymousPatron pref is not set correctly. Set it to a valid borrower number or checkins for these patrons will fail."
-msgstr "Enkele leners hebben om privacy verzocht bij inlevering, maar de AnonymousPatron voorkeur is niet correct ingesteld. Stel deze in op een geldig lenernummer om correct te laten werken."
+msgstr "Enkele leners hebben om privacy verzocht bij inlevering, maar de AnonymousPatron voorkeur is niet correct ingesteld. Stel deze in op een geldig lenernummer anders zal inleveren door deze leners niet lukken."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:323
 #, c-format
@@ -17976,7 +17976,7 @@ msgstr "Systeemvoorkeur 'OpacHiddenItems' genereert een waarschuwing en zal onve
 #: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:333
 #, c-format
 msgid "System preference '%s' is '%s', but the file '%s' does not exist."
-msgstr ""
+msgstr "Systeemvoorkeur '%s' is '%s', maar bestand '%s' bestaat niet."
 
 #. %1$s:  p.variable | html 
 #. %2$s:  IF p.value.defined 
@@ -17986,7 +17986,7 @@ msgstr ""
 #: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:338
 #, c-format
 msgid "System preference '%s' must be '0' or '1', but is %s'%s'%sNULL%s."
-msgstr ""
+msgstr "Systeemvoorkeur '%s' moet '0' of '1' zijn, maar is %s'%s'%sNULL%s."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:342
 #, c-format
@@ -18153,9 +18153,9 @@ msgid "You are missing the &lt;tmp_path&gt; entry in your koha-conf.xml file. Pl
 msgstr "De &lt;tmp_path&gt; invoer in het koha-conf.xml-bestand ontbreekt. Voeg deze toe met verwijzing naar de geconfigureerde tijdelijke map voor de Koha uitvoering. De effectieve tijdelijke map is '%s'. "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:498
-#, fuzzy, c-format
+#, c-format
 msgid "You are missing the &lt;encryption_key&gt; entry in your koha-conf.xml file. Please generate a key. We recommend one of at least 32 bytes. (You might use 'pwgen 32' to do so.) "
-msgstr "De &lt;lockdir&gt; invoer in het koha-conf.xml bestand ontbreekt. Voeg deze toe met verwijzing naar Koha's lock dir. "
+msgstr "De &lt;encryption_key&gt; invoer ontbreekt in het koha-conf.xml bestand. Genereer een sleutel. Een sleutel van minimaal 32 bytes wordt aangeraden (gebruik evt. 'pwgen 32'). "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:509
 #, c-format
@@ -18172,9 +18172,9 @@ msgid "The %s, %s, %s issuingrule will fallback to 'days' for 'lengthunit' as it
 msgstr "De %s, %s, %s uitleenregel valt terug op 'dagen' voor 'lengthunit' als deze incorrect gedefinieerd is %s. "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:524
-#, fuzzy, c-format
+#, c-format
 msgid "Records are not indexed in Elasticsearch"
-msgstr "Zoekmachine configuratie (Elasticsearch)"
+msgstr "Records niet geïndexeerd in Elasticsearch"
 
 #. %1$s:  index.missing_count | html 
 #. %2$s:  index.index_count | html 
@@ -18501,9 +18501,9 @@ msgid "C &amp; P Bibliography Services, USA"
 msgstr "C &amp; P Bibliography Services, VS"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:623
-#, fuzzy, c-format
+#, c-format
 msgid "Dataly Tech, Greece"
-msgstr "Athene, Griekenland"
+msgstr "Dataly Tech, Griekenland"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:624
 #, c-format
