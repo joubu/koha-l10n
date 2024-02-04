@@ -1,7 +1,7 @@
 # Compendium of zh_TW.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 23.11.01.003\n"
+"Project-Id-Version: Koha 23.11.02.003\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:37-0300\n"
 "PO-Revision-Date: 2023-11-02 10:05+0000\n"
@@ -7274,9 +7274,16 @@ msgstr "停用"
 msgid "circulation.pref#emailLibrarianWhenHoldIsPlaced# Enable"
 msgstr "啟用"
 
+# Administration > Interface options > AddressForFailedOverdueNotices
+# Administration > Interface options
+#, fuzzy
+msgid "circulation.pref#emailLibrarianWhenHoldIsPlaced# The first email address set from this list will be used: library reply-to, library email, <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault'>ReplytoDefault</a>, <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress'>KohaAdminEmailAddress</a>."
+msgstr "admin.pref#AddressForFailedOverdueNotices# 如果留空, 它會使用在下列清單中第一個定義的地址: 圖書館回信至, 圖書館電子信箱, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">回信至預設</a>以及 <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">Koha管理者電子信箱</a>"
+
 # Circulation > Holds policy > emailLibrarianWhenHoldIsPlaced
 # Circulation > Holds policy
-msgid "circulation.pref#emailLibrarianWhenHoldIsPlaced# sending an email to the Koha administrator email address whenever a hold request is placed."
+#, fuzzy
+msgid "circulation.pref#emailLibrarianWhenHoldIsPlaced# sending an email to the patron's library whenever a hold request is placed."
 msgstr "送出電子郵件，告知 Koha 管理者，有人預約館藏。"
 
 # Circulation > Fines Policy > finesCalendar
@@ -11406,6 +11413,48 @@ msgstr "必備"
 # OPAC > Self registration and modification
 msgid "opac.pref#PatronSelfRegistrationVerifyByEmail# that a self-registering patron verify themselves via email."
 msgstr "自助登錄讀者經由電子郵件確認。"
+
+# OPAC > Policy > PurgeListShareInvitesOlderThan
+msgid "opac.pref#PurgeListShareInvitesOlderThan# </ul>"
+msgstr ""
+
+# OPAC > Policy > PurgeListShareInvitesOlderThan
+msgid "opac.pref#PurgeListShareInvitesOlderThan# <li>First priority: Use the --list-invites parameter when the cleanup_database.pl cronjob is run with a --list-invites parameter defining a number of days.</li>"
+msgstr ""
+
+# OPAC > Policy > PurgeListShareInvitesOlderThan
+msgid "opac.pref#PurgeListShareInvitesOlderThan# <li>Second priority: Use the PurgeListShareInvitesOlderThan system preference when it contains a value.</li>"
+msgstr ""
+
+# OPAC > Policy > PurgeListShareInvitesOlderThan
+msgid "opac.pref#PurgeListShareInvitesOlderThan# <li>Third priority: Use a default of 14 days when the cleanup_database.pl cronjob is run with a --list-invites parameter, but no value AND the PurgeListShareInvitesOlderThan system preference is empty.</li>"
+msgstr ""
+
+# OPAC > Policy > PurgeListShareInvitesOlderThan
+msgid "opac.pref#PurgeListShareInvitesOlderThan# <p><strong>WARNING</strong>: Unaccepted private list shares are deleted using these priorities:"
+msgstr ""
+
+# OPAC > Policy > PurgeListShareInvitesOlderThan
+msgid "opac.pref#PurgeListShareInvitesOlderThan# <p>Example: [14] Deletes unaccepted private list share invites older than 14 days.</p>"
+msgstr ""
+
+# OPAC > Self registration and modification > PatronSelfRegistrationVerifyByEmail
+# OPAC > Self registration and modification
+#, fuzzy
+msgid "opac.pref#PurgeListShareInvitesOlderThan# <strong>NOTE:</strong> This system preference requires the <code>misc/cronjobs/cleanup_database.pl</code> cronjob. Ask your system administrator to schedule it."
+msgstr "<br><strong>說明：</strong> 此系統偏好需要啟用 <code>misc/cronjobs/cleanup_database.pl</code> 工作排程。請洽您的系統管理者。"
+
+# OPAC > Policy > PurgeListShareInvitesOlderThan
+msgid "opac.pref#PurgeListShareInvitesOlderThan# <ul>"
+msgstr ""
+
+# OPAC > Policy > PurgeListShareInvitesOlderThan
+msgid "opac.pref#PurgeListShareInvitesOlderThan# The cleanup_database.pl cronjob automatically deletes unaccepted private list share invites after"
+msgstr ""
+
+# OPAC > Policy > PurgeListShareInvitesOlderThan
+msgid "opac.pref#PurgeListShareInvitesOlderThan# days."
+msgstr ""
 
 # OPAC > Features > QuoteOfTheDay
 # OPAC > Features

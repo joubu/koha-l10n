@@ -1,7 +1,7 @@
 # Compendium of ms.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 23.11.01.003\n"
+"Project-Id-Version: Koha 23.11.02.003\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:24-0300\n"
 "PO-Revision-Date: 2022-05-01 10:50-0300\n"
@@ -7592,9 +7592,17 @@ msgstr "Deaktiviere"
 msgid "circulation.pref#emailLibrarianWhenHoldIsPlaced# Enable"
 msgstr "Aktiviere"
 
+# Authorities > Linker > AutoLinkBiblios
+# Enhanced content > Library Thing
+#, fuzzy
+msgid "circulation.pref#emailLibrarianWhenHoldIsPlaced# The first email address set from this list will be used: library reply-to, library email, <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault'>ReplytoDefault</a>, <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress'>KohaAdminEmailAddress</a>."
+msgstr "enhanced_content.pref#ThingISBN# perkhidmatan ThingISBN perkhidmatan untuk menunjukkan edisi tajuk yang lain (when either <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=FRBRizeEditions\">FRBRizeEditions</a> atau <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACFRBRizeEditions\">OPACFRBRizeEditions</a> dihidupkan). Ini terpisah dari Library Thing untuk Perpustakaan."
+
 # Circulation > Holds policy > emailLibrarianWhenHoldIsPlaced
-msgid "circulation.pref#emailLibrarianWhenHoldIsPlaced# sending an email to the Koha administrator email address whenever a hold request is placed."
-msgstr ""
+# Circulation > Holds policy
+#, fuzzy
+msgid "circulation.pref#emailLibrarianWhenHoldIsPlaced# sending an email to the patron's library whenever a hold request is placed."
+msgstr "Deaktiviere"
 
 # Circulation > Fines Policy > finesCalendar
 # Circulation > Checkout policy
@@ -11896,6 +11904,48 @@ msgstr ""
 
 # OPAC > Self registration and modification > PatronSelfRegistrationVerifyByEmail
 msgid "opac.pref#PatronSelfRegistrationVerifyByEmail# that a self-registering patron verify themselves via email."
+msgstr ""
+
+# OPAC > Policy > PurgeListShareInvitesOlderThan
+msgid "opac.pref#PurgeListShareInvitesOlderThan# </ul>"
+msgstr ""
+
+# OPAC > Policy > PurgeListShareInvitesOlderThan
+msgid "opac.pref#PurgeListShareInvitesOlderThan# <li>First priority: Use the --list-invites parameter when the cleanup_database.pl cronjob is run with a --list-invites parameter defining a number of days.</li>"
+msgstr ""
+
+# OPAC > Policy > PurgeListShareInvitesOlderThan
+msgid "opac.pref#PurgeListShareInvitesOlderThan# <li>Second priority: Use the PurgeListShareInvitesOlderThan system preference when it contains a value.</li>"
+msgstr ""
+
+# OPAC > Policy > PurgeListShareInvitesOlderThan
+msgid "opac.pref#PurgeListShareInvitesOlderThan# <li>Third priority: Use a default of 14 days when the cleanup_database.pl cronjob is run with a --list-invites parameter, but no value AND the PurgeListShareInvitesOlderThan system preference is empty.</li>"
+msgstr ""
+
+# OPAC > Policy > PurgeListShareInvitesOlderThan
+msgid "opac.pref#PurgeListShareInvitesOlderThan# <p><strong>WARNING</strong>: Unaccepted private list shares are deleted using these priorities:"
+msgstr ""
+
+# OPAC > Policy > PurgeListShareInvitesOlderThan
+msgid "opac.pref#PurgeListShareInvitesOlderThan# <p>Example: [14] Deletes unaccepted private list share invites older than 14 days.</p>"
+msgstr ""
+
+# OPAC > Self registration and modification > PatronSelfRegistrationVerifyByEmail
+# Acquisitions > Policy
+#, fuzzy
+msgid "opac.pref#PurgeListShareInvitesOlderThan# <strong>NOTE:</strong> This system preference requires the <code>misc/cronjobs/cleanup_database.pl</code> cronjob. Ask your system administrator to schedule it."
+msgstr "acquisitions.pref#PurgeSuggestionsOlderThan# <br><strong>NOTE:</strong> System preference ini memerlukan <code>misc/cronjobs/purge_suggestions.pl</code> cronjob. Minta pentadbir sistem untuk membuat skedulan."
+
+# OPAC > Policy > PurgeListShareInvitesOlderThan
+msgid "opac.pref#PurgeListShareInvitesOlderThan# <ul>"
+msgstr ""
+
+# OPAC > Policy > PurgeListShareInvitesOlderThan
+msgid "opac.pref#PurgeListShareInvitesOlderThan# The cleanup_database.pl cronjob automatically deletes unaccepted private list share invites after"
+msgstr ""
+
+# OPAC > Policy > PurgeListShareInvitesOlderThan
+msgid "opac.pref#PurgeListShareInvitesOlderThan# days."
 msgstr ""
 
 # OPAC > Features > QuoteOfTheDay
