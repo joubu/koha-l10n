@@ -1,7 +1,7 @@
 # Compendium of en_NZ.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 23.12.00.012\n"
+"Project-Id-Version: Koha 23.12.00.013\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:10-0300\n"
 "PO-Revision-Date: 2023-11-01 01:43+0000\n"
@@ -593,38 +593,6 @@ msgstr "Keep accepted or rejected purchase suggestions for a period of"
 # Acquisitions > Policy
 msgid "acquisitions.pref#PurgeSuggestionsOlderThan# days. Example: [30] Sets purgation of suggestions for those older than 30 days."
 msgstr "days. Example: [30] Sets purgation of suggestions for those older than 30 days."
-
-# Administration > Interface options > AddressForFailedOverdueNotices
-#, fuzzy
-msgid "acquisitions.pref#SerialsDefaultEMailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
-msgstr "If left empty then it will fallback to the first defined address in the following list: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a> and <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>"
-
-# Administration > Interface options > ReplytoDefault
-# Administration > Interface options
-#, fuzzy
-msgid "acquisitions.pref#SerialsDefaultEMailAddress# Use the from email address"
-msgstr " Email address to be set as the replyto in emails: "
-
-# Acquisitions > Policy > ClaimsBccCopy
-# Acquisitions > Policy
-#, fuzzy
-msgid "acquisitions.pref#SerialsDefaultEMailAddress# when sending serial claim notices."
-msgstr "blind copy (BCC) to logged in user when sending serial or acquisitions claims notices."
-
-# Administration > Interface options > AddressForFailedOverdueNotices
-#, fuzzy
-msgid "acquisitions.pref#SerialsDefaultReplyTo# <br>If left empty, it will fall back to the first defined address in the following list: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
-msgstr "If left empty then it will fallback to the first defined address in the following list: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a> and <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>"
-
-# Acquisitions > Policy > SerialsDefaultReplyTo
-msgid "acquisitions.pref#SerialsDefaultReplyTo# Use the reply-to email address"
-msgstr ""
-
-# Acquisitions > Policy > ClaimsBccCopy
-# Acquisitions > Policy
-#, fuzzy
-msgid "acquisitions.pref#SerialsDefaultReplyTo# when sending serial claim notices."
-msgstr "blind copy (BCC) to logged in user when sending serial or acquisitions claims notices."
 
 # Acquisitions > Policy > TaxRates
 # Acquisitions > Policy
@@ -4341,6 +4309,18 @@ msgstr "any time a reserve is placed."
 # Circulation > Fines Policy
 msgid "circulation.pref#HoldFeeMode# only if all items are checked out and the record has at least one hold already."
 msgstr "only if all items are on loan and the record has at least one reserve already."
+
+# Circulation > Holds policy > HoldsSplitQueue
+# Circulation > Holds policy
+#, fuzzy
+msgid "circulation.pref#HoldRatioDefault# ."
+msgstr "."
+
+# Circulation > Interface > HoldsToPullStartDate
+# Circulation > Interface
+#, fuzzy
+msgid "circulation.pref#HoldRatioDefault# Default the holds ratio report to"
+msgstr "Set the default start date for the Reserves to pull list to"
 
 # Circulation > Checkin policy > HoldsAutoFill
 # Circulation > Holds Policy
@@ -13185,6 +13165,11 @@ msgstr "serials.pref"
 msgid "serials.pref Features"
 msgstr "Features"
 
+# Interlibrary loans
+#, fuzzy
+msgid "serials.pref Notifications"
+msgstr "Notices and notifications"
+
 # Serials > Features > OPACSerialIssueDisplayCount
 # Serials
 msgid "serials.pref#OPACSerialIssueDisplayCount# Show the"
@@ -13259,6 +13244,40 @@ msgstr "Use"
 # Serials
 msgid "serials.pref#RoutingSerials# the routing list feature in the serials module."
 msgstr "the routing list feature in the serials module."
+
+# Administration > Interface options > AddressForFailedOverdueNotices
+#, fuzzy
+msgid "serials.pref#SerialsDefaultEMailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
+msgstr "If left empty then it will fallback to the first defined address in the following list: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a> and <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>"
+
+# Administration > Interface options > ReplytoDefault
+# Administration > Interface options
+#, fuzzy
+msgid "serials.pref#SerialsDefaultEMailAddress# Use the from email address"
+msgstr " Email address to be set as the replyto in emails: "
+
+# Acquisitions > Policy > ClaimsBccCopy
+# Acquisitions > Policy
+#, fuzzy
+msgid "serials.pref#SerialsDefaultEMailAddress# when sending serial claim notices."
+msgstr "blind copy (BCC) to logged in user when sending serial or acquisitions claims notices."
+
+# Administration > Interface options > AddressForFailedOverdueNotices
+#, fuzzy
+msgid "serials.pref#SerialsDefaultReplyTo# <br>If left empty, it will fall back to the first defined address in the following list: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
+msgstr "If left empty then it will fallback to the first defined address in the following list: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a> and <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>"
+
+# Administration > Interface options > ReplytoDefault
+# Administration > Interface options
+#, fuzzy
+msgid "serials.pref#SerialsDefaultReplyTo# Use the reply-to email address"
+msgstr " Email address to be set as the replyto in emails: "
+
+# Acquisitions > Policy > ClaimsBccCopy
+# Acquisitions > Policy
+#, fuzzy
+msgid "serials.pref#SerialsDefaultReplyTo# when sending serial claim notices."
+msgstr "blind copy (BCC) to logged in user when sending serial or acquisitions claims notices."
 
 # Serials > Features > OPACSerialIssueDisplayCount
 # Serials

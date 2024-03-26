@@ -1,7 +1,7 @@
 # Compendium of ku.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 23.12.00.012\n"
+"Project-Id-Version: Koha 23.12.00.013\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:21-0300\n"
 "PO-Revision-Date: 2022-05-01 10:36-0300\n"
@@ -606,32 +606,6 @@ msgstr ""
 
 # Acquisitions > Policy > PurgeSuggestionsOlderThan
 msgid "acquisitions.pref#PurgeSuggestionsOlderThan# days. Example: [30] Sets purgation of suggestions for those older than 30 days."
-msgstr ""
-
-# Acquisitions > Policy > SerialsDefaultEMailAddress
-msgid "acquisitions.pref#SerialsDefaultEMailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
-msgstr ""
-
-# Acquisitions > Policy > SerialsDefaultEMailAddress
-msgid "acquisitions.pref#SerialsDefaultEMailAddress# Use the from email address"
-msgstr ""
-
-# Acquisitions > Policy > SerialsDefaultEMailAddress
-msgid "acquisitions.pref#SerialsDefaultEMailAddress# when sending serial claim notices."
-msgstr ""
-
-# Authorities > Linker > AutoLinkBiblios
-# Authorities > General
-#, fuzzy
-msgid "acquisitions.pref#SerialsDefaultReplyTo# <br>If left empty, it will fall back to the first defined address in the following list: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
-msgstr "تۆماره‌ نادیاره‌كانی تایبه‌ت به‌ نوسه‌ر BiblioAddsAuthorities پێویسته‌ بگۆڕدرێن بۆ\"ڕێگه‌دان\" بۆ ئه‌وه‌ی كاریگه‌ربن."
-
-# Acquisitions > Policy > SerialsDefaultReplyTo
-msgid "acquisitions.pref#SerialsDefaultReplyTo# Use the reply-to email address"
-msgstr ""
-
-# Acquisitions > Policy > SerialsDefaultReplyTo
-msgid "acquisitions.pref#SerialsDefaultReplyTo# when sending serial claim notices."
 msgstr ""
 
 # Acquisitions > Policy > TaxRates
@@ -4461,6 +4435,18 @@ msgstr "ئه‌ژمار مه‌كه‌"
 # Circulation > Fines Policy > HoldFeeMode
 msgid "circulation.pref#HoldFeeMode# only if all items are checked out and the record has at least one hold already."
 msgstr ""
+
+# Circulation > Holds policy > HoldsSplitQueue
+# Circulation > Holds Policy
+#, fuzzy
+msgid "circulation.pref#HoldRatioDefault# ."
+msgstr "ڕێسای نۆره‌گرتن"
+
+# Circulation > Interface > HoldsToPullStartDate
+# Circulation > Interface
+#, fuzzy
+msgid "circulation.pref#HoldRatioDefault# Default the holds ratio report to"
+msgstr "دیاری كردنی ڕۆژی ده‌ستپێكردنی ناردنی لیستی نۆره‌كان بۆ"
 
 # Circulation > Checkin policy > HoldsAutoFill
 # Circulation > Holds Policy
@@ -13714,6 +13700,11 @@ msgstr "زنجیره‌كان"
 msgid "serials.pref Features"
 msgstr "خاسیه‌ته‌كان"
 
+# Interlibrary loans
+#, fuzzy
+msgid "serials.pref Notifications"
+msgstr "ئاگادارکردنەوەی خوێنەر:"
+
 # Serials > Features > OPACSerialIssueDisplayCount
 # Serials
 msgid "serials.pref#OPACSerialIssueDisplayCount# Show the"
@@ -13790,6 +13781,42 @@ msgstr "دابنێ"
 # Serials > Features > RoutingSerials
 msgid "serials.pref#RoutingSerials# the routing list feature in the serials module."
 msgstr ""
+
+# Authorities > Linker > AutoLinkBiblios
+# Authorities > General
+#, fuzzy
+msgid "serials.pref#SerialsDefaultEMailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
+msgstr "تۆماره‌ نادیاره‌كانی تایبه‌ت به‌ نوسه‌ر BiblioAddsAuthorities پێویسته‌ بگۆڕدرێن بۆ\"ڕێگه‌دان\" بۆ ئه‌وه‌ی كاریگه‌ربن."
+
+# Serials > Features > opacSerialDefaultTab
+# Serials
+#, fuzzy
+msgid "serials.pref#SerialsDefaultEMailAddress# Use the from email address"
+msgstr "په‌ڕه‌ی كۆمه‌ڵه‌ی زنجیره‌كان"
+
+# OPAC > Features > OPACAcquisitionDetails
+# OPAC > Appearance
+#, fuzzy
+msgid "serials.pref#SerialsDefaultEMailAddress# when sending serial claim notices."
+msgstr "ئایتمه‌ ونبووه‌كان له‌سه‌ر په‌ڕه‌ی گه‌ڕان و په‌ڕه‌ی ورده‌كاریه‌كان."
+
+# Authorities > Linker > AutoLinkBiblios
+# Authorities > General
+#, fuzzy
+msgid "serials.pref#SerialsDefaultReplyTo# <br>If left empty, it will fall back to the first defined address in the following list: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
+msgstr "تۆماره‌ نادیاره‌كانی تایبه‌ت به‌ نوسه‌ر BiblioAddsAuthorities پێویسته‌ بگۆڕدرێن بۆ\"ڕێگه‌دان\" بۆ ئه‌وه‌ی كاریگه‌ربن."
+
+# Serials > Features > opacSerialDefaultTab
+# Serials
+#, fuzzy
+msgid "serials.pref#SerialsDefaultReplyTo# Use the reply-to email address"
+msgstr "په‌ڕه‌ی كۆمه‌ڵه‌ی زنجیره‌كان"
+
+# Serials > Features > opacSerialDefaultTab
+# Serials
+#, fuzzy
+msgid "serials.pref#SerialsDefaultReplyTo# when sending serial claim notices."
+msgstr "په‌ڕه‌ی كۆمه‌ڵه‌ی زنجیره‌كان"
 
 # Serials > Features > OPACSerialIssueDisplayCount
 # Serials

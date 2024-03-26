@@ -1,7 +1,7 @@
 # Compendium of hi.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 23.12.00.012\n"
+"Project-Id-Version: Koha 23.12.00.013\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:15-0300\n"
 "PO-Revision-Date: 2024-03-13 03:00+0000\n"
@@ -590,35 +590,6 @@ msgstr "acquisitions.pref#PurgeSuggestionsOlderThan# की अवधि के 
 # Acquisitions > Policy
 msgid "acquisitions.pref#PurgeSuggestionsOlderThan# days. Example: [30] Sets purgation of suggestions for those older than 30 days."
 msgstr "acquisitions.pref#PurgeSuggestionsOlderThan# दिन. उदाहरण: 30 दिनों से पुराने लोगों के लिए सुझावों का शुद्धीकरण [30] सेट करता है."
-
-# Administration > Interface options > AddressForFailedOverdueNotices
-# Administration > Interface options
-msgid "acquisitions.pref#SerialsDefaultEMailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
-msgstr "<br>यदि खाली छोड़ दिया जाता है, तो यह निम्नलिखित सूची में पहले परिभाषित पते पर वापस आ जाएगा: लाइब्रेरी ईमेल, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>।"
-
-# Administration > Interface options > ReplytoDefault
-# Administration > Interface options
-msgid "acquisitions.pref#SerialsDefaultEMailAddress# Use the from email address"
-msgstr "ईमेल पते से उपयोग करें"
-
-# Acquisitions > Policy > ClaimsBccCopy
-# Acquisitions > Policy
-msgid "acquisitions.pref#SerialsDefaultEMailAddress# when sending serial claim notices."
-msgstr "सीरियल क्लेम नोटिस भेजते समय।"
-
-# Administration > Interface options > AddressForFailedOverdueNotices
-# Administration > Interface options
-msgid "acquisitions.pref#SerialsDefaultReplyTo# <br>If left empty, it will fall back to the first defined address in the following list: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
-msgstr "<br>यदि खाली छोड़ दिया जाता है, तो यह निम्नलिखित सूची में पहले परिभाषित पते पर वापस आ जाएगा: लाइब्रेरी ReplyTo, पुस्तकालय ईमेल, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>।"
-
-# Acquisitions > Policy > SerialsDefaultReplyTo
-msgid "acquisitions.pref#SerialsDefaultReplyTo# Use the reply-to email address"
-msgstr "उत्तर-से ईमेल पते का उपयोग करें"
-
-# Acquisitions > Policy > ClaimsBccCopy
-# Acquisitions > Policy
-msgid "acquisitions.pref#SerialsDefaultReplyTo# when sending serial claim notices."
-msgstr "सीरियल क्लेम नोटिस भेजते समय।"
 
 # Acquisitions > Policy > TaxRates
 # Acquisitions > Policy
@@ -4304,6 +4275,18 @@ msgstr "circulation.pref # HoldFeeMode # किसी भी समय एक �
 # Circulation > Fines Policy
 msgid "circulation.pref#HoldFeeMode# only if all items are checked out and the record has at least one hold already."
 msgstr "circulation.pref # HoldFeeMode # सभी वस्तुओं को बाहर की जाँच कर रहे हैं और रिकॉर्ड पहले से ही कम से कम एक पकड़ है तभी।"
+
+# Circulation > Holds policy > HoldsSplitQueue
+# Circulation > Holds policy
+#, fuzzy
+msgid "circulation.pref#HoldRatioDefault# ."
+msgstr "circulation.pref#HoldsSplitQueue# ."
+
+# Circulation > Interface > HoldsToPullStartDate
+# Circulation > Interface
+#, fuzzy
+msgid "circulation.pref#HoldRatioDefault# Default the holds ratio report to"
+msgstr "circulation.pref # HoldsToPullStartDate # डिफ़ॉल्ट प्रारंभ तिथि निर्धारित करने के लिए सूची खींचने के लिए धारण के लिए"
 
 # Circulation > Checkin policy > HoldsAutoFill
 # Circulation > Checkin policy
@@ -13011,6 +12994,12 @@ msgstr "serials.pref"
 msgid "serials.pref Features"
 msgstr "serials.pref सुविधाएँ"
 
+# Interlibrary loans
+# Patrons > Notices and notifications
+#, fuzzy
+msgid "serials.pref Notifications"
+msgstr "interlibrary_loans.pref अधिसूचना"
+
 # Serials > Features > OPACSerialIssueDisplayCount
 # Serials
 msgid "serials.pref#OPACSerialIssueDisplayCount# Show the"
@@ -13085,6 +13074,41 @@ msgstr "serials.pref # RoutingSerials # का उपयोग करें"
 # Serials
 msgid "serials.pref#RoutingSerials# the routing list feature in the serials module."
 msgstr "सीरियल मॉड्यूल में रूटिंग सूची सुविधा."
+
+# Administration > Interface options > AddressForFailedOverdueNotices
+# Administration > Interface options
+#, fuzzy
+msgid "serials.pref#SerialsDefaultEMailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
+msgstr "<br>यदि खाली छोड़ दिया जाता है, तो यह निम्नलिखित सूची में पहले परिभाषित पते पर वापस आ जाएगा: लाइब्रेरी ईमेल, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>।"
+
+# Administration > Interface options > ReplytoDefault
+# Administration > Interface options
+#, fuzzy
+msgid "serials.pref#SerialsDefaultEMailAddress# Use the from email address"
+msgstr "ईमेल पते से उपयोग करें"
+
+# Acquisitions > Policy > ClaimsBccCopy
+# Acquisitions > Policy
+#, fuzzy
+msgid "serials.pref#SerialsDefaultEMailAddress# when sending serial claim notices."
+msgstr "सीरियल क्लेम नोटिस भेजते समय।"
+
+# Administration > Interface options > AddressForFailedOverdueNotices
+# Administration > Interface options
+#, fuzzy
+msgid "serials.pref#SerialsDefaultReplyTo# <br>If left empty, it will fall back to the first defined address in the following list: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
+msgstr "<br>यदि खाली छोड़ दिया जाता है, तो यह निम्नलिखित सूची में पहले परिभाषित पते पर वापस आ जाएगा: लाइब्रेरी ReplyTo, पुस्तकालय ईमेल, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>।"
+
+# Acquisitions > Policy > SerialsDefaultReplyTo
+#, fuzzy
+msgid "serials.pref#SerialsDefaultReplyTo# Use the reply-to email address"
+msgstr "उत्तर-से ईमेल पते का उपयोग करें"
+
+# Acquisitions > Policy > ClaimsBccCopy
+# Acquisitions > Policy
+#, fuzzy
+msgid "serials.pref#SerialsDefaultReplyTo# when sending serial claim notices."
+msgstr "सीरियल क्लेम नोटिस भेजते समय।"
 
 # Serials > Features > OPACSerialIssueDisplayCount
 # Serials

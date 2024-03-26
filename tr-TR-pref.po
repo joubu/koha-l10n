@@ -1,7 +1,7 @@
 # Compendium of tr.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 23.12.00.012\n"
+"Project-Id-Version: Koha 23.12.00.013\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:35-0300\n"
 "PO-Revision-Date: 2023-03-03 11:28+0000\n"
@@ -600,40 +600,6 @@ msgstr "Kabul edilen veya reddedilen satın alma önerilerini bir süre için sa
 # Acquisitions > Policy
 msgid "acquisitions.pref#PurgeSuggestionsOlderThan# days. Example: [30] Sets purgation of suggestions for those older than 30 days."
 msgstr "Örnek: [30] 30 günden eski olanlara yönelik önerilerin tasfiye edilmesini ayarlar."
-
-# Administration > Interface options > AddressForFailedOverdueNotices
-# Administration > Interface options
-#, fuzzy
-msgid "acquisitions.pref#SerialsDefaultEMailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
-msgstr "Boş bırakılırsa, aşağıdaki listede tanımlanan ilk adrese geri dönecektir: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a> ve <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>"
-
-# Administration > Interface options > ReplytoDefault
-# Administration > Interface options
-#, fuzzy
-msgid "acquisitions.pref#SerialsDefaultEMailAddress# Use the from email address"
-msgstr "E-postalarda cevap olarak ayarlanacak e-posta adresi:"
-
-# Acquisitions > Policy > ClaimsBccCopy
-# Acquisitions > Policy
-#, fuzzy
-msgid "acquisitions.pref#SerialsDefaultEMailAddress# when sending serial claim notices."
-msgstr "Süreli yayın veya sağlama talep bildirimleri gönderirken oturum açan kullanıcıya görünmez kopya (BBC)"
-
-# Administration > Interface options > AddressForFailedOverdueNotices
-# Administration > Interface options
-#, fuzzy
-msgid "acquisitions.pref#SerialsDefaultReplyTo# <br>If left empty, it will fall back to the first defined address in the following list: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
-msgstr "Boş bırakılırsa, aşağıdaki listede tanımlanan ilk adrese geri dönecektir: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a> ve <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>"
-
-# Acquisitions > Policy > SerialsDefaultReplyTo
-msgid "acquisitions.pref#SerialsDefaultReplyTo# Use the reply-to email address"
-msgstr ""
-
-# Acquisitions > Policy > ClaimsBccCopy
-# Acquisitions > Policy
-#, fuzzy
-msgid "acquisitions.pref#SerialsDefaultReplyTo# when sending serial claim notices."
-msgstr "Süreli yayın veya sağlama talep bildirimleri gönderirken oturum açan kullanıcıya görünmez kopya (BBC)"
 
 # Acquisitions > Policy > TaxRates
 # Acquisitions > Policy
@@ -4431,6 +4397,18 @@ msgstr "bir ayırtma yapıldığı herhangi bir zaman."
 # Circulation > Fines Policy
 msgid "circulation.pref#HoldFeeMode# only if all items are checked out and the record has at least one hold already."
 msgstr "Sadece tüm materyaller ödünç verilmiş ve kaydın mevcut en az bir ayırtması varsa."
+
+# Circulation > Holds policy > HoldsSplitQueue
+# Circulation > Holds policy
+#, fuzzy
+msgid "circulation.pref#HoldRatioDefault# ."
+msgstr " ."
+
+# Circulation > Interface > HoldsToPullStartDate
+# Circulation > Interface
+#, fuzzy
+msgid "circulation.pref#HoldRatioDefault# Default the holds ratio report to"
+msgstr "Ayırmadan çekileceklerin listesi için varsayılan başlangıç tarihini ayarlayın"
 
 # Circulation > Checkin policy > HoldsAutoFill
 # Circulation > Checkin policy
@@ -13371,6 +13349,12 @@ msgstr "Süreli Yayın"
 msgid "serials.pref Features"
 msgstr "Özellikler"
 
+# Interlibrary loans
+# Patrons > Notices and notifications
+#, fuzzy
+msgid "serials.pref Notifications"
+msgstr "Bildirimler ve uyarılar"
+
 # Serials > Features > OPACSerialIssueDisplayCount
 # Serials
 msgid "serials.pref#OPACSerialIssueDisplayCount# Show the"
@@ -13445,6 +13429,42 @@ msgstr "Kullan"
 # Serials
 msgid "serials.pref#RoutingSerials# the routing list feature in the serials module."
 msgstr "süreli yayınlar modülünde yönlendirme listesi özelliği."
+
+# Administration > Interface options > AddressForFailedOverdueNotices
+# Administration > Interface options
+#, fuzzy
+msgid "serials.pref#SerialsDefaultEMailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
+msgstr "Boş bırakılırsa, aşağıdaki listede tanımlanan ilk adrese geri dönecektir: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a> ve <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>"
+
+# Administration > Interface options > ReplytoDefault
+# Administration > Interface options
+#, fuzzy
+msgid "serials.pref#SerialsDefaultEMailAddress# Use the from email address"
+msgstr "E-postalarda cevap olarak ayarlanacak e-posta adresi:"
+
+# Acquisitions > Policy > ClaimsBccCopy
+# Acquisitions > Policy
+#, fuzzy
+msgid "serials.pref#SerialsDefaultEMailAddress# when sending serial claim notices."
+msgstr "Süreli yayın veya sağlama talep bildirimleri gönderirken oturum açan kullanıcıya görünmez kopya (BBC)"
+
+# Administration > Interface options > AddressForFailedOverdueNotices
+# Administration > Interface options
+#, fuzzy
+msgid "serials.pref#SerialsDefaultReplyTo# <br>If left empty, it will fall back to the first defined address in the following list: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
+msgstr "Boş bırakılırsa, aşağıdaki listede tanımlanan ilk adrese geri dönecektir: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a> ve <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>"
+
+# Administration > Interface options > ReplytoDefault
+# Administration > Interface options
+#, fuzzy
+msgid "serials.pref#SerialsDefaultReplyTo# Use the reply-to email address"
+msgstr "E-postalarda cevap olarak ayarlanacak e-posta adresi:"
+
+# Acquisitions > Policy > ClaimsBccCopy
+# Acquisitions > Policy
+#, fuzzy
+msgid "serials.pref#SerialsDefaultReplyTo# when sending serial claim notices."
+msgstr "Süreli yayın veya sağlama talep bildirimleri gönderirken oturum açan kullanıcıya görünmez kopya (BBC)"
 
 # Serials > Features > OPACSerialIssueDisplayCount
 # Serials

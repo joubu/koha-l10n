@@ -1,7 +1,7 @@
 # Compendium of nl.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 23.12.00.012\n"
+"Project-Id-Version: Koha 23.12.00.013\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:26-0300\n"
 "PO-Revision-Date: 2022-05-01 11:01-0300\n"
@@ -608,36 +608,6 @@ msgstr ""
 # Acquisitions > Policy > PurgeSuggestionsOlderThan
 msgid "acquisitions.pref#PurgeSuggestionsOlderThan# days. Example: [30] Sets purgation of suggestions for those older than 30 days."
 msgstr ""
-
-# Acquisitions > Policy > SerialsDefaultEMailAddress
-msgid "acquisitions.pref#SerialsDefaultEMailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
-msgstr ""
-
-# Acquisitions > Policy > SerialsDefaultEMailAddress
-msgid "acquisitions.pref#SerialsDefaultEMailAddress# Use the from email address"
-msgstr ""
-
-# Acquisitions > Policy > ClaimsBccCopy
-# Acquisitions > Policy
-#, fuzzy
-msgid "acquisitions.pref#SerialsDefaultEMailAddress# when sending serial claim notices."
-msgstr "blind copy (BCC) naar de aangemelde gebruiker tijdens het sturen van reeks- of aquisitie bon nota's."
-
-# Authorities > Linker > AutoLinkBiblios
-# Authorities > General
-#, fuzzy
-msgid "acquisitions.pref#SerialsDefaultReplyTo# <br>If left empty, it will fall back to the first defined address in the following list: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
-msgstr "ontbrekende elementen records (BiblioAddsAuthorities moet dit \"toestaan\" vooraleer dit effect heeft)."
-
-# Acquisitions > Policy > SerialsDefaultReplyTo
-msgid "acquisitions.pref#SerialsDefaultReplyTo# Use the reply-to email address"
-msgstr ""
-
-# Acquisitions > Policy > ClaimsBccCopy
-# Acquisitions > Policy
-#, fuzzy
-msgid "acquisitions.pref#SerialsDefaultReplyTo# when sending serial claim notices."
-msgstr "blind copy (BCC) naar de aangemelde gebruiker tijdens het sturen van reeks- of aquisitie bon nota's."
 
 # Acquisitions > Policy > TaxRates
 msgid "acquisitions.pref#TaxRates# . Enter in numeric form, 0.12 for 12%. The first item in the list will be selected by default. For more than one value, separate with | (pipe)."
@@ -4470,6 +4440,18 @@ msgstr "Bereken geen"
 # Circulation > Fines Policy > HoldFeeMode
 msgid "circulation.pref#HoldFeeMode# only if all items are checked out and the record has at least one hold already."
 msgstr ""
+
+# Circulation > Holds policy > HoldsSplitQueue
+# Circulation > Holds Policy
+#, fuzzy
+msgid "circulation.pref#HoldRatioDefault# ."
+msgstr "reserveringsbeleid"
+
+# Circulation > Interface > HoldsToPullStartDate
+# Circulation > Interface
+#, fuzzy
+msgid "circulation.pref#HoldRatioDefault# Default the holds ratio report to"
+msgstr "Stel de standaard startdatum voor de reserveringen op de afhaallijst in op"
 
 # Circulation > Checkin policy > HoldsAutoFill
 # Circulation > Holds Policy
@@ -13750,6 +13732,11 @@ msgstr "Reeksen"
 msgid "serials.pref Features"
 msgstr "Kenmerken"
 
+# Interlibrary loans
+#, fuzzy
+msgid "serials.pref Notifications"
+msgstr "Geen aankondigingsmails"
+
 # Serials > Features > OPACSerialIssueDisplayCount
 # Serials
 msgid "serials.pref#OPACSerialIssueDisplayCount# Show the"
@@ -13826,6 +13813,42 @@ msgstr "Plaats een"
 # Serials > Features > RoutingSerials
 msgid "serials.pref#RoutingSerials# the routing list feature in the serials module."
 msgstr ""
+
+# Authorities > Linker > AutoLinkBiblios
+# Authorities > General
+#, fuzzy
+msgid "serials.pref#SerialsDefaultEMailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
+msgstr "ontbrekende elementen records (BiblioAddsAuthorities moet dit \"toestaan\" vooraleer dit effect heeft)."
+
+# Acquisitions > Policy > ClaimsBccCopy
+# Acquisitions > Policy
+#, fuzzy
+msgid "serials.pref#SerialsDefaultEMailAddress# Use the from email address"
+msgstr "blind copy (BCC) naar de aangemelde gebruiker tijdens het sturen van reeks- of aquisitie bon nota's."
+
+# Acquisitions > Policy > ClaimsBccCopy
+# Acquisitions > Policy
+#, fuzzy
+msgid "serials.pref#SerialsDefaultEMailAddress# when sending serial claim notices."
+msgstr "blind copy (BCC) naar de aangemelde gebruiker tijdens het sturen van reeks- of aquisitie bon nota's."
+
+# Authorities > Linker > AutoLinkBiblios
+# Authorities > General
+#, fuzzy
+msgid "serials.pref#SerialsDefaultReplyTo# <br>If left empty, it will fall back to the first defined address in the following list: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
+msgstr "ontbrekende elementen records (BiblioAddsAuthorities moet dit \"toestaan\" vooraleer dit effect heeft)."
+
+# Acquisitions > Policy > ClaimsBccCopy
+# Acquisitions > Policy
+#, fuzzy
+msgid "serials.pref#SerialsDefaultReplyTo# Use the reply-to email address"
+msgstr "blind copy (BCC) naar de aangemelde gebruiker tijdens het sturen van reeks- of aquisitie bon nota's."
+
+# Acquisitions > Policy > ClaimsBccCopy
+# Acquisitions > Policy
+#, fuzzy
+msgid "serials.pref#SerialsDefaultReplyTo# when sending serial claim notices."
+msgstr "blind copy (BCC) naar de aangemelde gebruiker tijdens het sturen van reeks- of aquisitie bon nota's."
 
 # Serials > Features > OPACSerialIssueDisplayCount
 # Serials

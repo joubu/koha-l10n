@@ -1,7 +1,7 @@
 # Compendium of nb.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 23.12.00.012\n"
+"Project-Id-Version: Koha 23.12.00.013\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:25-0300\n"
 "PO-Revision-Date: 2023-11-01 07:42+0000\n"
@@ -595,38 +595,6 @@ msgstr "Behold godtattte eller avviste innkjøpsforslag i en periode på"
 # Acquisitions > Policy
 msgid "acquisitions.pref#PurgeSuggestionsOlderThan# days. Example: [30] Sets purgation of suggestions for those older than 30 days."
 msgstr "dager. For eksempel: [30] aktiverer sletting av forslag eldre enn 30 dager."
-
-# Administration > Interface options > AddressForFailedOverdueNotices
-#, fuzzy
-msgid "acquisitions.pref#SerialsDefaultEMailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
-msgstr "Om denne er tom vil sendingen falle tilbake på den første definerte adressen i denne lista: Bibliotekets \"ReplyTo\", Bibliotekets epost, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a> og <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>"
-
-# Administration > Interface options > ReplytoDefault
-# Administration > Interface options
-#, fuzzy
-msgid "acquisitions.pref#SerialsDefaultEMailAddress# Use the from email address"
-msgstr "E-postadresse som skal angis som Svar til i e-poster: "
-
-# Acquisitions > Policy > ClaimsBccCopy
-# Acquisitions > Policy
-#, fuzzy
-msgid "acquisitions.pref#SerialsDefaultEMailAddress# when sending serial claim notices."
-msgstr "blindkopi (BCC) til den påloggede brukeren når det sendes purringer på pediodika eller innkjøp."
-
-# Administration > Interface options > AddressForFailedOverdueNotices
-#, fuzzy
-msgid "acquisitions.pref#SerialsDefaultReplyTo# <br>If left empty, it will fall back to the first defined address in the following list: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
-msgstr "Om denne er tom vil sendingen falle tilbake på den første definerte adressen i denne lista: Bibliotekets \"ReplyTo\", Bibliotekets epost, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a> og <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>"
-
-# Acquisitions > Policy > SerialsDefaultReplyTo
-msgid "acquisitions.pref#SerialsDefaultReplyTo# Use the reply-to email address"
-msgstr ""
-
-# Acquisitions > Policy > ClaimsBccCopy
-# Acquisitions > Policy
-#, fuzzy
-msgid "acquisitions.pref#SerialsDefaultReplyTo# when sending serial claim notices."
-msgstr "blindkopi (BCC) til den påloggede brukeren når det sendes purringer på pediodika eller innkjøp."
 
 # Acquisitions > Policy > TaxRates
 # Acquisitions > Policy
@@ -4554,6 +4522,18 @@ msgstr "når en reservasjon legges inn."
 # Circulation > Fines Policy
 msgid "circulation.pref#HoldFeeMode# only if all items are checked out and the record has at least one hold already."
 msgstr "kun hvis alle eksemplarer er utlånt og posten allerede har minst én reservasjon."
+
+# Circulation > Holds policy > HoldsSplitQueue
+# Circulation > Holds policy
+#, fuzzy
+msgid "circulation.pref#HoldRatioDefault# ."
+msgstr "åpen"
+
+# Circulation > Interface > HoldsToPullStartDate
+# Circulation > Interface
+#, fuzzy
+msgid "circulation.pref#HoldRatioDefault# Default the holds ratio report to"
+msgstr "Angi standard verdi startdato for listen Reservasjoner som skal plukkes"
 
 # Circulation > Checkin policy > HoldsAutoFill
 # Circulation > Holds Policy
@@ -13838,6 +13818,11 @@ msgstr "Periodika"
 msgid "serials.pref Features"
 msgstr "Funksjoner"
 
+# Interlibrary loans
+#, fuzzy
+msgid "serials.pref Notifications"
+msgstr "Lånere som ber om endringer"
+
 # Serials > Features > OPACSerialIssueDisplayCount
 # Serials
 msgid "serials.pref#OPACSerialIssueDisplayCount# Show the"
@@ -13913,6 +13898,40 @@ msgstr "Bruk"
 # Serials
 msgid "serials.pref#RoutingSerials# the routing list feature in the serials module."
 msgstr "funksjonen for rutingslister i periodikamodulen. "
+
+# Administration > Interface options > AddressForFailedOverdueNotices
+#, fuzzy
+msgid "serials.pref#SerialsDefaultEMailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
+msgstr "Om denne er tom vil sendingen falle tilbake på den første definerte adressen i denne lista: Bibliotekets \"ReplyTo\", Bibliotekets epost, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a> og <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>"
+
+# Administration > Interface options > ReplytoDefault
+# Administration > Interface options
+#, fuzzy
+msgid "serials.pref#SerialsDefaultEMailAddress# Use the from email address"
+msgstr "E-postadresse som skal angis som Svar til i e-poster: "
+
+# Acquisitions > Policy > ClaimsBccCopy
+# Acquisitions > Policy
+#, fuzzy
+msgid "serials.pref#SerialsDefaultEMailAddress# when sending serial claim notices."
+msgstr "blindkopi (BCC) til den påloggede brukeren når det sendes purringer på pediodika eller innkjøp."
+
+# Administration > Interface options > AddressForFailedOverdueNotices
+#, fuzzy
+msgid "serials.pref#SerialsDefaultReplyTo# <br>If left empty, it will fall back to the first defined address in the following list: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
+msgstr "Om denne er tom vil sendingen falle tilbake på den første definerte adressen i denne lista: Bibliotekets \"ReplyTo\", Bibliotekets epost, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a> og <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>"
+
+# Administration > Interface options > ReplytoDefault
+# Administration > Interface options
+#, fuzzy
+msgid "serials.pref#SerialsDefaultReplyTo# Use the reply-to email address"
+msgstr "E-postadresse som skal angis som Svar til i e-poster: "
+
+# Acquisitions > Policy > ClaimsBccCopy
+# Acquisitions > Policy
+#, fuzzy
+msgid "serials.pref#SerialsDefaultReplyTo# when sending serial claim notices."
+msgstr "blindkopi (BCC) til den påloggede brukeren når det sendes purringer på pediodika eller innkjøp."
 
 # Serials > Features > OPACSerialIssueDisplayCount
 # Serials

@@ -1,7 +1,7 @@
 # Compendium of cs.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 23.12.00.012\n"
+"Project-Id-Version: Koha 23.12.00.013\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:07-0300\n"
 "PO-Revision-Date: 2024-03-25 03:00+0000\n"
@@ -618,40 +618,6 @@ msgstr "Uchovat přijaté nebo odmítnuté návrhy na nákup po dobu"
 # Acquisitions > Policy
 msgid "acquisitions.pref#PurgeSuggestionsOlderThan# days. Example: [30] Sets purgation of suggestions for those older than 30 days."
 msgstr "dní. Příklad: [30] Odstraní návrhy na nákup po 30 dnech."
-
-# OPAC > Features > OPACReportProblem
-# Patrons > Notices and notifications
-#, fuzzy
-msgid "acquisitions.pref#SerialsDefaultEMailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
-msgstr "<br><strong>Poznámka: </strong> <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=EnhancedMessagingPreferences\">EnhancedMessagingPreferences</a> musí být zapnuto."
-
-# Administration > Interface options > ReplytoDefault
-# Administration > Interface options
-#, fuzzy
-msgid "acquisitions.pref#SerialsDefaultEMailAddress# Use the from email address"
-msgstr "Výchozí adresa pro odpovědi na emaily bude: "
-
-# Acquisitions > Policy > ClaimsBccCopy
-# Acquisitions > Policy
-#, fuzzy
-msgid "acquisitions.pref#SerialsDefaultEMailAddress# when sending serial claim notices."
-msgstr "přihlášenému knihovníkovi slepou kopii (BCC) e-mailu, který je odesílán čtenářům na seznamu příjemců periodika nebo potvrzení při akvizici."
-
-# Authorities > Linker > AutoLinkBiblios
-# Enhanced content > Library Thing
-#, fuzzy
-msgid "acquisitions.pref#SerialsDefaultReplyTo# <br>If left empty, it will fall back to the first defined address in the following list: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
-msgstr "pokus o automatické propojení záhlaví při ukládání záznamů v modulu katalogizace, dodržuje nastavení <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=LinkerRelink'>LinkerRelink</a> a <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=CatalogModuleRelink'>CatalogModuleRelink</a> přo úpravě záznamů."
-
-# Acquisitions > Policy > SerialsDefaultReplyTo
-msgid "acquisitions.pref#SerialsDefaultReplyTo# Use the reply-to email address"
-msgstr ""
-
-# Acquisitions > Policy > ClaimsBccCopy
-# Acquisitions > Policy
-#, fuzzy
-msgid "acquisitions.pref#SerialsDefaultReplyTo# when sending serial claim notices."
-msgstr "přihlášenému knihovníkovi slepou kopii (BCC) e-mailu, který je odesílán čtenářům na seznamu příjemců periodika nebo potvrzení při akvizici."
 
 # Acquisitions > Policy > TaxRates
 # Acquisitions > Policy
@@ -4621,6 +4587,18 @@ msgstr "když je rezervace vytvořena."
 #, fuzzy
 msgid "circulation.pref#HoldFeeMode# only if all items are checked out and the record has at least one hold already."
 msgstr "Když je rezervace připravena k vyzvednutí."
+
+# Circulation > Holds policy > HoldsSplitQueue
+# Circulation > Holds policy
+#, fuzzy
+msgid "circulation.pref#HoldRatioDefault# ."
+msgstr "Pravidla rezervací"
+
+# Circulation > Interface > HoldsToPullStartDate
+# Circulation > Interface
+#, fuzzy
+msgid "circulation.pref#HoldRatioDefault# Default the holds ratio report to"
+msgstr "Nastavit implicitní počáteční čas na vyzvednutí rezervace na"
 
 # Circulation > Checkin policy > HoldsAutoFill
 # Circulation > Holds Policy
@@ -13940,6 +13918,11 @@ msgstr "Periodika"
 msgid "serials.pref Features"
 msgstr "Vlastnosti"
 
+# Interlibrary loans
+#, fuzzy
+msgid "serials.pref Notifications"
+msgstr "Čtenáří požadující změny v osobních údajích"
+
 # Serials > Features > OPACSerialIssueDisplayCount
 # Serials
 msgid "serials.pref#OPACSerialIssueDisplayCount# Show the"
@@ -14017,6 +14000,42 @@ msgstr "Používat"
 # Serials
 msgid "serials.pref#RoutingSerials# the routing list feature in the serials module."
 msgstr "funkci distribučních seznamů v modulu Periodika."
+
+# OPAC > Features > OPACReportProblem
+# Patrons > Notices and notifications
+#, fuzzy
+msgid "serials.pref#SerialsDefaultEMailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
+msgstr "<br><strong>Poznámka: </strong> <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=EnhancedMessagingPreferences\">EnhancedMessagingPreferences</a> musí být zapnuto."
+
+# Administration > Interface options > ReplytoDefault
+# Administration > Interface options
+#, fuzzy
+msgid "serials.pref#SerialsDefaultEMailAddress# Use the from email address"
+msgstr "Výchozí adresa pro odpovědi na emaily bude: "
+
+# Acquisitions > Policy > ClaimsBccCopy
+# Acquisitions > Policy
+#, fuzzy
+msgid "serials.pref#SerialsDefaultEMailAddress# when sending serial claim notices."
+msgstr "přihlášenému knihovníkovi slepou kopii (BCC) e-mailu, který je odesílán čtenářům na seznamu příjemců periodika nebo potvrzení při akvizici."
+
+# Authorities > Linker > AutoLinkBiblios
+# Enhanced content > Library Thing
+#, fuzzy
+msgid "serials.pref#SerialsDefaultReplyTo# <br>If left empty, it will fall back to the first defined address in the following list: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
+msgstr "pokus o automatické propojení záhlaví při ukládání záznamů v modulu katalogizace, dodržuje nastavení <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=LinkerRelink'>LinkerRelink</a> a <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=CatalogModuleRelink'>CatalogModuleRelink</a> přo úpravě záznamů."
+
+# Administration > Interface options > ReplytoDefault
+# Administration > Interface options
+#, fuzzy
+msgid "serials.pref#SerialsDefaultReplyTo# Use the reply-to email address"
+msgstr "Výchozí adresa pro odpovědi na emaily bude: "
+
+# Acquisitions > Policy > ClaimsBccCopy
+# Acquisitions > Policy
+#, fuzzy
+msgid "serials.pref#SerialsDefaultReplyTo# when sending serial claim notices."
+msgstr "přihlášenému knihovníkovi slepou kopii (BCC) e-mailu, který je odesílán čtenářům na seznamu příjemců periodika nebo potvrzení při akvizici."
 
 # Serials > Features > OPACSerialIssueDisplayCount
 # Serials

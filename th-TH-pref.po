@@ -1,7 +1,7 @@
 # Compendium of th.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 23.12.00.012\n"
+"Project-Id-Version: Koha 23.12.00.013\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:34-0300\n"
 "PO-Revision-Date: 2022-05-01 12:28-0300\n"
@@ -593,38 +593,6 @@ msgstr ""
 # Acquisitions > Policy > PurgeSuggestionsOlderThan
 msgid "acquisitions.pref#PurgeSuggestionsOlderThan# days. Example: [30] Sets purgation of suggestions for those older than 30 days."
 msgstr ""
-
-# Acquisitions > Policy > SerialsDefaultEMailAddress
-msgid "acquisitions.pref#SerialsDefaultEMailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
-msgstr ""
-
-# Administration > Interface options > ReplytoDefault
-# Administration > Interface options
-#, fuzzy
-msgid "acquisitions.pref#SerialsDefaultEMailAddress# Use the from email address"
-msgstr "admin.pref#ReplytoDefault# ที่อยู่อีเมลที่จะตั้งค่าเป็น replyto ในอีเมล:"
-
-# Acquisitions > Policy > ClaimsBccCopy
-# Acquisitions > Policy
-#, fuzzy
-msgid "acquisitions.pref#SerialsDefaultEMailAddress# when sending serial claim notices."
-msgstr "acquisitions.pref#ClaimsBccCopy# สำเนาลับ (BCC) ถึงผู้ใช้ที่ลงชื่อเข้าใช้เมื่อมีการส่งใบทวงวารสารหรือการจัดซื้อ"
-
-# Authorities > Linker > AutoLinkBiblios
-# Authorities > General
-#, fuzzy
-msgid "acquisitions.pref#SerialsDefaultReplyTo# <br>If left empty, it will fall back to the first defined address in the following list: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
-msgstr "autorités.pref#AutoCreateAuthorities# les notices autorités manquantes (BiblioAddsAuthorities doit avoir été fixé à \"allow\" for this to have any effect)."
-
-# Acquisitions > Policy > SerialsDefaultReplyTo
-msgid "acquisitions.pref#SerialsDefaultReplyTo# Use the reply-to email address"
-msgstr ""
-
-# Acquisitions > Policy > ClaimsBccCopy
-# Acquisitions > Policy
-#, fuzzy
-msgid "acquisitions.pref#SerialsDefaultReplyTo# when sending serial claim notices."
-msgstr "acquisitions.pref#ClaimsBccCopy# สำเนาลับ (BCC) ถึงผู้ใช้ที่ลงชื่อเข้าใช้เมื่อมีการส่งใบทวงวารสารหรือการจัดซื้อ"
 
 # Acquisitions > Policy > TaxRates
 msgid "acquisitions.pref#TaxRates# . Enter in numeric form, 0.12 for 12%. The first item in the list will be selected by default. For more than one value, separate with | (pipe)."
@@ -4175,6 +4143,18 @@ msgstr ""
 # Circulation > Fines Policy > HoldFeeMode
 msgid "circulation.pref#HoldFeeMode# only if all items are checked out and the record has at least one hold already."
 msgstr ""
+
+# Circulation > Checkin policy > HoldsAutoFill
+# Acquisitions > Policy
+#, fuzzy
+msgid "circulation.pref#HoldRatioDefault# ."
+msgstr "acquisitions.pref#AcqEnableFiles# ไม่ทำ"
+
+# Circulation > Holds policy > RealTimeHoldsQueue
+# Patrons > Membership expiry
+#, fuzzy
+msgid "circulation.pref#HoldRatioDefault# Default the holds ratio report to"
+msgstr "patrons.pref#BorrowerRenewalPeriodBase# date du jour."
 
 # Circulation > Checkin policy > HoldsAutoFill
 # Acquisitions > Policy
@@ -12610,6 +12590,11 @@ msgstr "สิ่งพิมพ์ต่อเนื่อง"
 msgid "serials.pref Features"
 msgstr "สิ่งพิมพ์ต่อเนื่อง"
 
+# Serials
+#, fuzzy
+msgid "serials.pref Notifications"
+msgstr "สิ่งพิมพ์ต่อเนื่อง"
+
 # Serials > Features > OPACSerialIssueDisplayCount
 msgid "serials.pref#OPACSerialIssueDisplayCount# Show the"
 msgstr ""
@@ -12673,6 +12658,42 @@ msgstr ""
 # Serials > Features > RoutingSerials
 msgid "serials.pref#RoutingSerials# the routing list feature in the serials module."
 msgstr ""
+
+# Authorities > Linker > AutoLinkBiblios
+# Authorities > General
+#, fuzzy
+msgid "serials.pref#SerialsDefaultEMailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
+msgstr "autorités.pref#AutoCreateAuthorities# les notices autorités manquantes (BiblioAddsAuthorities doit avoir été fixé à \"allow\" for this to have any effect)."
+
+# Administration > Interface options > ReplytoDefault
+# Administration > Interface options
+#, fuzzy
+msgid "serials.pref#SerialsDefaultEMailAddress# Use the from email address"
+msgstr "admin.pref#ReplytoDefault# ที่อยู่อีเมลที่จะตั้งค่าเป็น replyto ในอีเมล:"
+
+# Acquisitions > Policy > ClaimsBccCopy
+# Acquisitions > Policy
+#, fuzzy
+msgid "serials.pref#SerialsDefaultEMailAddress# when sending serial claim notices."
+msgstr "acquisitions.pref#ClaimsBccCopy# สำเนาลับ (BCC) ถึงผู้ใช้ที่ลงชื่อเข้าใช้เมื่อมีการส่งใบทวงวารสารหรือการจัดซื้อ"
+
+# Authorities > Linker > AutoLinkBiblios
+# Authorities > General
+#, fuzzy
+msgid "serials.pref#SerialsDefaultReplyTo# <br>If left empty, it will fall back to the first defined address in the following list: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
+msgstr "autorités.pref#AutoCreateAuthorities# les notices autorités manquantes (BiblioAddsAuthorities doit avoir été fixé à \"allow\" for this to have any effect)."
+
+# Administration > Interface options > ReplytoDefault
+# Administration > Interface options
+#, fuzzy
+msgid "serials.pref#SerialsDefaultReplyTo# Use the reply-to email address"
+msgstr "admin.pref#ReplytoDefault# ที่อยู่อีเมลที่จะตั้งค่าเป็น replyto ในอีเมล:"
+
+# Acquisitions > Policy > ClaimsBccCopy
+# Acquisitions > Policy
+#, fuzzy
+msgid "serials.pref#SerialsDefaultReplyTo# when sending serial claim notices."
+msgstr "acquisitions.pref#ClaimsBccCopy# สำเนาลับ (BCC) ถึงผู้ใช้ที่ลงชื่อเข้าใช้เมื่อมีการส่งใบทวงวารสารหรือการจัดซื้อ"
 
 # Serials > Features > SerialsSearchResultsLimit
 msgid "serials.pref#SerialsSearchResultsLimit# Show only the"

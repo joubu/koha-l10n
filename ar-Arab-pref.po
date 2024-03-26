@@ -1,7 +1,7 @@
 # Compendium of ar.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 23.12.00.012\n"
+"Project-Id-Version: Koha 23.12.00.013\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:04-0300\n"
 "PO-Revision-Date: 2022-05-01 08:09-0300\n"
@@ -614,40 +614,6 @@ msgstr "احتفظ بمقترحات الشراء المقبولة أو المر�
 # Acquisitions > Policy
 msgid "acquisitions.pref#PurgeSuggestionsOlderThan# days. Example: [30] Sets purgation of suggestions for those older than 30 days."
 msgstr "يومًا. مثال: [30] تقوم بضبط تنقيح المقترحات الأقدم من 30 يومًا"
-
-# Administration > Interface options > AddressForFailedOverdueNotices
-# Administration > Interface options
-#, fuzzy
-msgid "acquisitions.pref#SerialsDefaultEMailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
-msgstr "إذا تم تركه فارغاً فسيرجع إلى أول عنوان معرّف في القائمة التالية: Library ReplyTo, Library Email, ReplytoDefault and KohaAdminEmailAddress"
-
-# Administration > Interface options > ReplytoDefault
-# Administration > Interface options
-#, fuzzy
-msgid "acquisitions.pref#SerialsDefaultEMailAddress# Use the from email address"
-msgstr "البريد الإلكتروني المُفترض استقبال الردود عليه:"
-
-# Acquisitions > Policy > ClaimsBccCopy
-# Acquisitions > Policy
-#, fuzzy
-msgid "acquisitions.pref#SerialsDefaultEMailAddress# when sending serial claim notices."
-msgstr "نسخة عمياء (BCC) للمستخدم مسجل الدخول عند إرسال إخطارات مطالبة بتزويد أو دورية."
-
-# Administration > Interface options > AddressForFailedOverdueNotices
-# Administration > Interface options
-#, fuzzy
-msgid "acquisitions.pref#SerialsDefaultReplyTo# <br>If left empty, it will fall back to the first defined address in the following list: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
-msgstr "إذا تم تركه فارغاً فسيرجع إلى أول عنوان معرّف في القائمة التالية: Library ReplyTo, Library Email, ReplytoDefault and KohaAdminEmailAddress"
-
-# Acquisitions > Policy > SerialsDefaultReplyTo
-msgid "acquisitions.pref#SerialsDefaultReplyTo# Use the reply-to email address"
-msgstr ""
-
-# Acquisitions > Policy > ClaimsBccCopy
-# Acquisitions > Policy
-#, fuzzy
-msgid "acquisitions.pref#SerialsDefaultReplyTo# when sending serial claim notices."
-msgstr "نسخة عمياء (BCC) للمستخدم مسجل الدخول عند إرسال إخطارات مطالبة بتزويد أو دورية."
 
 # Acquisitions > Policy > TaxRates
 # Acquisitions > Policy
@@ -4539,6 +4505,18 @@ msgstr "أي وقت تم وضع الحجز به"
 # Circulation > Fines Policy
 msgid "circulation.pref#HoldFeeMode# only if all items are checked out and the record has at least one hold already."
 msgstr "فقط إذا كانت جميع المواد معارة وكانت التسجيلة بها حجز واحد على الأقل بالفعل"
+
+# Circulation > Holds policy > HoldsSplitQueue
+# Circulation > Holds policy
+#, fuzzy
+msgid "circulation.pref#HoldRatioDefault# ."
+msgstr ". "
+
+# Circulation > Interface > HoldsToPullStartDate
+# Circulation > Interface
+#, fuzzy
+msgid "circulation.pref#HoldRatioDefault# Default the holds ratio report to"
+msgstr "تحديد موعد للحجوزات المبكرة لمعالجتها"
 
 # Circulation > Checkin policy > HoldsAutoFill
 # Circulation > Checkin policy
@@ -13627,6 +13605,12 @@ msgstr "سياسات الدوريات - "
 msgid "serials.pref Features"
 msgstr " خصائص"
 
+# Interlibrary loans
+# Patrons > Notices and notifications
+#, fuzzy
+msgid "serials.pref Notifications"
+msgstr "الإخطارات والإشعارات"
+
 # Serials > Features > OPACSerialIssueDisplayCount
 # Serials
 msgid "serials.pref#OPACSerialIssueDisplayCount# Show the"
@@ -13701,6 +13685,42 @@ msgstr "استخدام"
 # Serials
 msgid "serials.pref#RoutingSerials# the routing list feature in the serials module."
 msgstr "خاصية قائمة التمرير في نظام الدوريات الفرعي"
+
+# Administration > Interface options > AddressForFailedOverdueNotices
+# Administration > Interface options
+#, fuzzy
+msgid "serials.pref#SerialsDefaultEMailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
+msgstr "إذا تم تركه فارغاً فسيرجع إلى أول عنوان معرّف في القائمة التالية: Library ReplyTo, Library Email, ReplytoDefault and KohaAdminEmailAddress"
+
+# Administration > Interface options > ReplytoDefault
+# Administration > Interface options
+#, fuzzy
+msgid "serials.pref#SerialsDefaultEMailAddress# Use the from email address"
+msgstr "البريد الإلكتروني المُفترض استقبال الردود عليه:"
+
+# Acquisitions > Policy > ClaimsBccCopy
+# Acquisitions > Policy
+#, fuzzy
+msgid "serials.pref#SerialsDefaultEMailAddress# when sending serial claim notices."
+msgstr "نسخة عمياء (BCC) للمستخدم مسجل الدخول عند إرسال إخطارات مطالبة بتزويد أو دورية."
+
+# Administration > Interface options > AddressForFailedOverdueNotices
+# Administration > Interface options
+#, fuzzy
+msgid "serials.pref#SerialsDefaultReplyTo# <br>If left empty, it will fall back to the first defined address in the following list: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
+msgstr "إذا تم تركه فارغاً فسيرجع إلى أول عنوان معرّف في القائمة التالية: Library ReplyTo, Library Email, ReplytoDefault and KohaAdminEmailAddress"
+
+# Administration > Interface options > ReplytoDefault
+# Administration > Interface options
+#, fuzzy
+msgid "serials.pref#SerialsDefaultReplyTo# Use the reply-to email address"
+msgstr "البريد الإلكتروني المُفترض استقبال الردود عليه:"
+
+# Acquisitions > Policy > ClaimsBccCopy
+# Acquisitions > Policy
+#, fuzzy
+msgid "serials.pref#SerialsDefaultReplyTo# when sending serial claim notices."
+msgstr "نسخة عمياء (BCC) للمستخدم مسجل الدخول عند إرسال إخطارات مطالبة بتزويد أو دورية."
 
 # Serials > Features > OPACSerialIssueDisplayCount
 # Serials

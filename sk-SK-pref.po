@@ -1,7 +1,7 @@
 # Compendium of sk.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 23.12.00.012\n"
+"Project-Id-Version: Koha 23.12.00.013\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:31-0300\n"
 "PO-Revision-Date: 2023-11-05 08:51+0000\n"
@@ -620,40 +620,6 @@ msgstr "Uchovávajte prijaté alebo zamietnuté návrhy na nákup po dobu"
 # Acquisitions > Policy
 msgid "acquisitions.pref#PurgeSuggestionsOlderThan# days. Example: [30] Sets purgation of suggestions for those older than 30 days."
 msgstr "dní. Napríklad: [30] Nastaví zmazanie návrhov starších ako 30 dní."
-
-# OPAC > Features > OPACReportProblem
-# OPAC > Features
-#, fuzzy
-msgid "acquisitions.pref#SerialsDefaultEMailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
-msgstr "<strong>POZNÁMKA:</strong> Musíte mať povolenú adresu KohaAdminEmailAddress."
-
-# Administration > Interface options > ReplytoDefault
-# Administration > Interface options
-#, fuzzy
-msgid "acquisitions.pref#SerialsDefaultEMailAddress# Use the from email address"
-msgstr "Emailová adresa, ktorá bude nastavená v emailoch ako správa pre prijímateľa: "
-
-# Acquisitions > Policy > ClaimsBccCopy
-# Acquisitions > Policy
-#, fuzzy
-msgid "acquisitions.pref#SerialsDefaultEMailAddress# when sending serial claim notices."
-msgstr "skrytú kópiu (BCC) prihlásenému užívateľovi pri posielaní oznámení o periodikách alebo reklamáciách akvizícií."
-
-# Authorities > Linker > AutoLinkBiblios
-# Authorities > General
-#, fuzzy
-msgid "acquisitions.pref#SerialsDefaultReplyTo# <br>If left empty, it will fall back to the first defined address in the following list: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
-msgstr "záznamy chýbajúcich autorít (BiblioAddsAuthorities musí byť nastavené na \"povoliť\", aby sa to dialo)."
-
-# Acquisitions > Policy > SerialsDefaultReplyTo
-msgid "acquisitions.pref#SerialsDefaultReplyTo# Use the reply-to email address"
-msgstr ""
-
-# Acquisitions > Policy > ClaimsBccCopy
-# Acquisitions > Policy
-#, fuzzy
-msgid "acquisitions.pref#SerialsDefaultReplyTo# when sending serial claim notices."
-msgstr "skrytú kópiu (BCC) prihlásenému užívateľovi pri posielaní oznámení o periodikách alebo reklamáciách akvizícií."
 
 # Acquisitions > Policy > TaxRates
 # Acquisitions > Policy
@@ -4627,6 +4593,18 @@ msgstr "pri každej rezervácii."
 # Circulation > Fines Policy
 msgid "circulation.pref#HoldFeeMode# only if all items are checked out and the record has at least one hold already."
 msgstr "len ak sú vypožičané všetky exempláre a záznam má už aspoň jednu rezerváciu."
+
+# Circulation > Holds policy > HoldsSplitQueue
+# Circulation > Holds policy
+#, fuzzy
+msgid "circulation.pref#HoldRatioDefault# ."
+msgstr "ničoho"
+
+# Circulation > Interface > HoldsToPullStartDate
+# Circulation > Interface
+#, fuzzy
+msgid "circulation.pref#HoldRatioDefault# Default the holds ratio report to"
+msgstr "Nastavte predvolený počiatočný dátum pre zoznam nevybavených rezervácií pred"
 
 # Circulation > Checkin policy > HoldsAutoFill
 # Circulation > Checkin policy
@@ -13880,6 +13858,12 @@ msgstr "Periodiká"
 msgid "serials.pref Features"
 msgstr "Funkcie"
 
+# Interlibrary loans
+# Patrons > Notices and notifications
+#, fuzzy
+msgid "serials.pref Notifications"
+msgstr "Oznámenia a notifikácie"
+
 # Serials > Features > OPACSerialIssueDisplayCount
 # Serials
 msgid "serials.pref#OPACSerialIssueDisplayCount# Show the"
@@ -13956,6 +13940,42 @@ msgstr "Používať"
 # Serials
 msgid "serials.pref#RoutingSerials# the routing list feature in the serials module."
 msgstr "distribučné zoznamy v module periodík."
+
+# OPAC > Features > OPACReportProblem
+# OPAC > Features
+#, fuzzy
+msgid "serials.pref#SerialsDefaultEMailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
+msgstr "<strong>POZNÁMKA:</strong> Musíte mať povolenú adresu KohaAdminEmailAddress."
+
+# Administration > Interface options > ReplytoDefault
+# Administration > Interface options
+#, fuzzy
+msgid "serials.pref#SerialsDefaultEMailAddress# Use the from email address"
+msgstr "Emailová adresa, ktorá bude nastavená v emailoch ako správa pre prijímateľa: "
+
+# Acquisitions > Policy > ClaimsBccCopy
+# Acquisitions > Policy
+#, fuzzy
+msgid "serials.pref#SerialsDefaultEMailAddress# when sending serial claim notices."
+msgstr "skrytú kópiu (BCC) prihlásenému užívateľovi pri posielaní oznámení o periodikách alebo reklamáciách akvizícií."
+
+# Authorities > Linker > AutoLinkBiblios
+# Authorities > General
+#, fuzzy
+msgid "serials.pref#SerialsDefaultReplyTo# <br>If left empty, it will fall back to the first defined address in the following list: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
+msgstr "záznamy chýbajúcich autorít (BiblioAddsAuthorities musí byť nastavené na \"povoliť\", aby sa to dialo)."
+
+# Administration > Interface options > ReplytoDefault
+# Administration > Interface options
+#, fuzzy
+msgid "serials.pref#SerialsDefaultReplyTo# Use the reply-to email address"
+msgstr "Emailová adresa, ktorá bude nastavená v emailoch ako správa pre prijímateľa: "
+
+# Acquisitions > Policy > ClaimsBccCopy
+# Acquisitions > Policy
+#, fuzzy
+msgid "serials.pref#SerialsDefaultReplyTo# when sending serial claim notices."
+msgstr "skrytú kópiu (BCC) prihlásenému užívateľovi pri posielaní oznámení o periodikách alebo reklamáciách akvizícií."
 
 # Serials > Features > OPACSerialIssueDisplayCount
 # Serials

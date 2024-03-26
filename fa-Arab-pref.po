@@ -1,7 +1,7 @@
 # Compendium of fa.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 23.12.00.012\n"
+"Project-Id-Version: Koha 23.12.00.013\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:12-0300\n"
 "PO-Revision-Date: 2023-10-29 10:30+0000\n"
@@ -595,38 +595,6 @@ msgstr "فراهم آوری.pref#پیشنهادات پاکسازی قدیمی ت
 # Acquisitions > Policy
 msgid "acquisitions.pref#PurgeSuggestionsOlderThan# days. Example: [30] Sets purgation of suggestions for those older than 30 days."
 msgstr "فراهم آوری.pref#پیشنهادات پاکسازی قدیمی تر از# روزها. برای نمونه:[30] تنظیم پاکسازی پیشنهادات برای بیش از 30 روز."
-
-# Administration > Interface options > AddressForFailedOverdueNotices
-#, fuzzy
-msgid "acquisitions.pref#SerialsDefaultEMailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
-msgstr "admin.pref#آدرس برای اخطارهای سررسید ناموفق# اگر خالی بماند، به اولین آدرس تعریف شده در لیست زیر برگشت داده می شود: پاسخ کتابخانه به ایمیل کتابخانه، <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">پاسخ به پیش فرض</a> و <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">آدرس پست الکترونیکی مدیر کوها</a>"
-
-# Administration > Interface options > ReplytoDefault
-# Administration > Interface options
-#, fuzzy
-msgid "acquisitions.pref#SerialsDefaultEMailAddress# Use the from email address"
-msgstr "مدیر.pref#پاسخ به پیش فرض# آدرس ایمیل به عنوان پاسخ در ایمیل ها تنظیم شود: "
-
-# Acquisitions > Policy > ClaimsBccCopy
-# Acquisitions > Policy
-#, fuzzy
-msgid "acquisitions.pref#SerialsDefaultEMailAddress# when sending serial claim notices."
-msgstr "فراهم آوری.pref#رونوشت مطالباتBcc# رونوشت غیراصل (BCC) برای ورود کاربر هنگام ارسال سریال یا یادداشتهای پیگیری سفارش."
-
-# Administration > Interface options > AddressForFailedOverdueNotices
-#, fuzzy
-msgid "acquisitions.pref#SerialsDefaultReplyTo# <br>If left empty, it will fall back to the first defined address in the following list: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
-msgstr "admin.pref#آدرس برای اخطارهای سررسید ناموفق# اگر خالی بماند، به اولین آدرس تعریف شده در لیست زیر برگشت داده می شود: پاسخ کتابخانه به ایمیل کتابخانه، <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">پاسخ به پیش فرض</a> و <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">آدرس پست الکترونیکی مدیر کوها</a>"
-
-# Acquisitions > Policy > SerialsDefaultReplyTo
-msgid "acquisitions.pref#SerialsDefaultReplyTo# Use the reply-to email address"
-msgstr ""
-
-# Acquisitions > Policy > ClaimsBccCopy
-# Acquisitions > Policy
-#, fuzzy
-msgid "acquisitions.pref#SerialsDefaultReplyTo# when sending serial claim notices."
-msgstr "فراهم آوری.pref#رونوشت مطالباتBcc# رونوشت غیراصل (BCC) برای ورود کاربر هنگام ارسال سریال یا یادداشتهای پیگیری سفارش."
 
 # Acquisitions > Policy > TaxRates
 # Acquisitions > Policy
@@ -4341,6 +4309,18 @@ msgstr "circulation.pref#حالت هزینه نگهداری# هر زمان که 
 # Circulation > Fines Policy
 msgid "circulation.pref#HoldFeeMode# only if all items are checked out and the record has at least one hold already."
 msgstr "circulation.pref#حالت هزینه نگهداری# فقط زمانی که همه آیتم ها امانت رفته باشد و سند در حال حاضر فقط یک تمدید دارد."
+
+# Circulation > Holds policy > HoldsSplitQueue
+# Circulation > Holds Policy
+#, fuzzy
+msgid "circulation.pref#HoldRatioDefault# ."
+msgstr "circulation.pref#در نوبت رزرو# ."
+
+# Circulation > Interface > HoldsToPullStartDate
+# Circulation > Interface
+#, fuzzy
+msgid "circulation.pref#HoldRatioDefault# Default the holds ratio report to"
+msgstr "تعیین تاریخ  شروع پیش فرض برای رزروها در فهرست منابع برای"
 
 # Circulation > Checkin policy > HoldsAutoFill
 # Circulation > Checkin Policy
@@ -13121,6 +13101,11 @@ msgstr "پیایندها"
 msgid "serials.pref Features"
 msgstr "serials.pref ویژگی ها"
 
+# Interlibrary loans
+#, fuzzy
+msgid "serials.pref Notifications"
+msgstr "امانت بین کتابخانه ای.pref اعلان ها"
+
 # Serials > Features > OPACSerialIssueDisplayCount
 # Serials
 msgid "serials.pref#OPACSerialIssueDisplayCount# Show the"
@@ -13195,6 +13180,40 @@ msgstr "اضافه کردن"
 # Serials
 msgid "serials.pref#RoutingSerials# the routing list feature in the serials module."
 msgstr "پیایندهای رسیده در فهرست گردش"
+
+# Administration > Interface options > AddressForFailedOverdueNotices
+#, fuzzy
+msgid "serials.pref#SerialsDefaultEMailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
+msgstr "admin.pref#آدرس برای اخطارهای سررسید ناموفق# اگر خالی بماند، به اولین آدرس تعریف شده در لیست زیر برگشت داده می شود: پاسخ کتابخانه به ایمیل کتابخانه، <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">پاسخ به پیش فرض</a> و <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">آدرس پست الکترونیکی مدیر کوها</a>"
+
+# Administration > Interface options > ReplytoDefault
+# Administration > Interface options
+#, fuzzy
+msgid "serials.pref#SerialsDefaultEMailAddress# Use the from email address"
+msgstr "مدیر.pref#پاسخ به پیش فرض# آدرس ایمیل به عنوان پاسخ در ایمیل ها تنظیم شود: "
+
+# Acquisitions > Policy > ClaimsBccCopy
+# Acquisitions > Policy
+#, fuzzy
+msgid "serials.pref#SerialsDefaultEMailAddress# when sending serial claim notices."
+msgstr "فراهم آوری.pref#رونوشت مطالباتBcc# رونوشت غیراصل (BCC) برای ورود کاربر هنگام ارسال سریال یا یادداشتهای پیگیری سفارش."
+
+# Administration > Interface options > AddressForFailedOverdueNotices
+#, fuzzy
+msgid "serials.pref#SerialsDefaultReplyTo# <br>If left empty, it will fall back to the first defined address in the following list: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
+msgstr "admin.pref#آدرس برای اخطارهای سررسید ناموفق# اگر خالی بماند، به اولین آدرس تعریف شده در لیست زیر برگشت داده می شود: پاسخ کتابخانه به ایمیل کتابخانه، <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">پاسخ به پیش فرض</a> و <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">آدرس پست الکترونیکی مدیر کوها</a>"
+
+# Administration > Interface options > ReplytoDefault
+# Administration > Interface options
+#, fuzzy
+msgid "serials.pref#SerialsDefaultReplyTo# Use the reply-to email address"
+msgstr "مدیر.pref#پاسخ به پیش فرض# آدرس ایمیل به عنوان پاسخ در ایمیل ها تنظیم شود: "
+
+# Acquisitions > Policy > ClaimsBccCopy
+# Acquisitions > Policy
+#, fuzzy
+msgid "serials.pref#SerialsDefaultReplyTo# when sending serial claim notices."
+msgstr "فراهم آوری.pref#رونوشت مطالباتBcc# رونوشت غیراصل (BCC) برای ورود کاربر هنگام ارسال سریال یا یادداشتهای پیگیری سفارش."
 
 # Serials > Features > OPACSerialIssueDisplayCount
 # Serials
