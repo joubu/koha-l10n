@@ -1,7 +1,7 @@
 # Compendium of sl.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 23.12.00.014\n"
+"Project-Id-Version: Koha 23.12.00.015\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:31-0300\n"
 "PO-Revision-Date: 2022-05-01 12:02-0300\n"
@@ -1223,7 +1223,7 @@ msgid "admin.pref#timeout# Inactivity timeout in seconds to automatically log ou
 msgstr ""
 
 # Administration > Interface options > virtualshelves
-msgid "admin.pref#virtualshelves# Allow staff and patrons to create and view saved lists of books: "
+msgid "admin.pref#virtualshelves# Allow staff and patrons to create and view saved lists of bibliographic records: "
 msgstr ""
 
 # Administration > Interface options > virtualshelves
@@ -3423,11 +3423,11 @@ msgid "circulation.pref#AutoSwitchPatron# Enable"
 msgstr "Laat de beperking van de leenperiode toe"
 
 # Circulation > Interface > AutoSwitchPatron
-msgid "circulation.pref#AutoSwitchPatron# This should not be enabled if you have overlapping patron and book barcodes."
+msgid "circulation.pref#AutoSwitchPatron# This should not be enabled if you have overlapping patron cardnumbers and item barcodes."
 msgstr ""
 
 # Circulation > Interface > AutoSwitchPatron
-msgid "circulation.pref#AutoSwitchPatron# the automatic redirection to another patron when a patron barcode is scanned instead of a book."
+msgid "circulation.pref#AutoSwitchPatron# the automatic redirection to another patron when a patron cardnumber is scanned instead of an item barcode."
 msgstr ""
 
 # Circulation > Holds policy > AutomaticCheckinAutoFill
@@ -7692,7 +7692,7 @@ msgstr "."
 # Enhanced content > Syndetics > SyndeticsSeries
 # Enhanced content > Open Library
 #, fuzzy
-msgid "enhanced_content.pref#SyndeticsSeries# information on other books in a title's series from Syndetics on item detail pages on the OPAC."
+msgid "enhanced_content.pref#SyndeticsSeries# information on other titles in a series from Syndetics on the record detail pages on the OPAC."
 msgstr "covers van Open Library in de zoekresultaten en de item detail pagina's op de OPAC."
 
 # Enhanced content > Syndetics > SyndeticsSummary
@@ -9126,9 +9126,11 @@ msgstr "Toon"
 msgid "opac.pref#OPACFallback# theme as the fallback theme on the OPAC."
 msgstr ""
 
-# OPAC > Policy > OPACFineNoRenewals
-msgid "opac.pref#OPACFineNoRenewals# Only allow patrons to renew their own books on the OPAC if they have less than"
-msgstr ""
+# OPAC > Policy > OpacRenewalAllowed
+# OPAC > Features
+#, fuzzy
+msgid "opac.pref#OPACFineNoRenewals# Only allow patrons to renew their own checkouts on the OPAC if they have less than"
+msgstr "gebruikersfoto's op de gebruiker informatie pagina van de OPAC."
 
 # OPAC > Policy > OPACFineNoRenewals
 # OPAC > Policy
@@ -10394,7 +10396,7 @@ msgstr "Toon geen"
 # OPAC > Policy > OpacRenewalAllowed
 # OPAC > Features
 #, fuzzy
-msgid "opac.pref#OpacRenewalAllowed# patrons to renew their own books on the OPAC."
+msgid "opac.pref#OpacRenewalAllowed# patrons to renew their own checkouts on the OPAC."
 msgstr "gebruikersfoto's op de gebruiker informatie pagina van de OPAC."
 
 # OPAC > Policy > OpacRenewalBranch
@@ -11107,9 +11109,11 @@ msgstr "niet"
 msgid "opac.pref#opacreadinghistory# Don't allow"
 msgstr "Sta niet toe"
 
-# OPAC > Privacy > opacreadinghistory
-msgid "opac.pref#opacreadinghistory# patrons to see what books they have checked out in the past."
-msgstr ""
+# OPAC > Privacy > OPACHoldsHistory
+# OPAC > Self registration and modification
+#, fuzzy
+msgid "opac.pref#opacreadinghistory# patrons to see what itms they have checked out in the past."
+msgstr "Sta niet toe"
 
 # OPAC > Appearance > opacthemes
 # OPAC > Policy
