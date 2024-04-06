@@ -1,7 +1,7 @@
 # Compendium of de.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 23.12.00.015\n"
+"Project-Id-Version: Koha 23.12.00.017\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:08-0300\n"
 "PO-Revision-Date: 2024-03-19 03:00+0000\n"
@@ -281,16 +281,19 @@ msgstr "wenn ein Bibliotheksmitarbeiter versucht eine Rechnung mit einer bereits
 
 # Administration > Interface options > AddressForFailedOverdueNotices
 # Administration > Interface options
-msgid "acquisitions.pref#AcquisitionsDefaultEMailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
+#, fuzzy
+msgid "acquisitions.pref#AcquisitionsDefaultEmailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
 msgstr "<br>Wenn es frei gelassen wird, wird die erste definierte E-Mail-Adresse in der nachfolgenden Liste verwendet: E-Mail der Bibliothek, searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
 
 # Acquisitions > Policy > AcquisitionsDefaultEMailAddress
-msgid "acquisitions.pref#AcquisitionsDefaultEMailAddress# Use the from email address"
+#, fuzzy
+msgid "acquisitions.pref#AcquisitionsDefaultEmailAddress# Use the from email address"
 msgstr "Verwende als Absender die E-Mail-Adresse"
 
 # Acquisitions > Policy > ClaimsBccCopy
 # Acquisitions > Policy
-msgid "acquisitions.pref#AcquisitionsDefaultEMailAddress# when sending acquisitions order and claim notices."
+#, fuzzy
+msgid "acquisitions.pref#AcquisitionsDefaultEmailAddress# when sending acquisitions order and claim notices."
 msgstr "beim Versand von E-Mail-Benachrichtigungen aus dem Erwerbungmodul (Bestellungen und Reklamationen)."
 
 # Administration > Interface options > AddressForFailedOverdueNotices
@@ -12301,6 +12304,10 @@ msgstr "Aktuelle Bibliothek"
 msgid "searching.pref#DisplayLibraryFacets# home library"
 msgstr "Heimatbibliothek"
 
+# Searching > Features > ESPreventAutoTruncate
+msgid "searching.pref#ESPreventAutoTruncate# List of search fields (separated by | or ,) that should not be autotruncated by Elasticsearch even if <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=QueryAutoTruncate'>QueryAutoTruncate</a> is set to 'Yes':"
+msgstr ""
+
 # Searching > Features > ElasticsearchCrossFields
 # Searching > Features
 msgid "searching.pref#ElasticsearchCrossFields# Disable"
@@ -12601,6 +12608,10 @@ msgstr "MARC-Exemplarfelder (MARC21 952, UNIMARC 995) in den XSLT-Stylesheets f�
 # Searching > Features
 msgid "searching.pref#QueryAutoTruncate# <br />(The * character would be used like so: <cite>Har*</cite> or <cite>*logging</cite>.)"
 msgstr "<br />(Das * wird so verwendet: <cite>Har*</cite> oder <cite>*logging</cite>.)"
+
+# Searching > Features > QueryAutoTruncate
+msgid "searching.pref#QueryAutoTruncate# <strong>NOTE:</strong> Record identifiers (biblionumber, authid) will never be autotruncated."
+msgstr ""
 
 # Searching > Features > QueryAutoTruncate
 # Searching > Features
@@ -13084,19 +13095,19 @@ msgstr "die Funktionen für die Verwaltung von Umlauflisten im Zeitschriftenmodu
 # Administration > Interface options > AddressForFailedOverdueNotices
 # Administration > Interface options
 #, fuzzy
-msgid "serials.pref#SerialsDefaultEMailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
+msgid "serials.pref#SerialsDefaultEmailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
 msgstr "<br>Wenn das Feld freigelassen wird, wird die erste belegte Adresse aus der folgenden Liste verwendet: E-Mail-Adresse der Bibliothek, Systemparameter <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
 
 # Administration > Interface options > ReplytoDefault
 # Administration > Interface options
 #, fuzzy
-msgid "serials.pref#SerialsDefaultEMailAddress# Use the from email address"
+msgid "serials.pref#SerialsDefaultEmailAddress# Use the from email address"
 msgstr "Verwende als Absender die E-Mail-Adresse"
 
 # Acquisitions > Policy > ClaimsBccCopy
 # Acquisitions > Policy
 #, fuzzy
-msgid "serials.pref#SerialsDefaultEMailAddress# when sending serial claim notices."
+msgid "serials.pref#SerialsDefaultEmailAddress# when sending serial claim notices."
 msgstr "für den Versand von Reklamationen im Zeitschriftenmodul."
 
 # Administration > Interface options > AddressForFailedOverdueNotices

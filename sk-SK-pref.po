@@ -1,7 +1,7 @@
 # Compendium of sk.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 23.12.00.015\n"
+"Project-Id-Version: Koha 23.12.00.017\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:31-0300\n"
 "PO-Revision-Date: 2023-11-05 08:51+0000\n"
@@ -294,17 +294,19 @@ msgstr ", keď sa knihovník pokúša vytvoriť faktúru s duplicitným číslom
 # OPAC > Features > OPACReportProblem
 # OPAC > Features
 #, fuzzy
-msgid "acquisitions.pref#AcquisitionsDefaultEMailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
+msgid "acquisitions.pref#AcquisitionsDefaultEmailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
 msgstr "<strong>POZNÁMKA:</strong> Musíte mať povolenú adresu KohaAdminEmailAddress."
 
-# Acquisitions > Policy > AcquisitionsDefaultEMailAddress
-msgid "acquisitions.pref#AcquisitionsDefaultEMailAddress# Use the from email address"
-msgstr ""
+# Administration > Interface options > ReplytoDefault
+# Administration > Interface options
+#, fuzzy
+msgid "acquisitions.pref#AcquisitionsDefaultEmailAddress# Use the from email address"
+msgstr "Emailová adresa, ktorá bude nastavená v emailoch ako správa pre prijímateľa: "
 
 # Acquisitions > Policy > ClaimsBccCopy
 # Acquisitions > Policy
 #, fuzzy
-msgid "acquisitions.pref#AcquisitionsDefaultEMailAddress# when sending acquisitions order and claim notices."
+msgid "acquisitions.pref#AcquisitionsDefaultEmailAddress# when sending acquisitions order and claim notices."
 msgstr "skrytú kópiu (BCC) prihlásenému užívateľovi pri posielaní oznámení o periodikách alebo reklamáciách akvizícií."
 
 # Authorities > Linker > AutoLinkBiblios
@@ -13123,6 +13125,10 @@ msgstr "holdingovú knižnicu"
 msgid "searching.pref#DisplayLibraryFacets# home library"
 msgstr "domácu knižnicu"
 
+# Searching > Features > ESPreventAutoTruncate
+msgid "searching.pref#ESPreventAutoTruncate# List of search fields (separated by | or ,) that should not be autotruncated by Elasticsearch even if <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=QueryAutoTruncate'>QueryAutoTruncate</a> is set to 'Yes':"
+msgstr ""
+
 # Searching > Features > ElasticsearchCrossFields
 # Searching > Features
 #, fuzzy
@@ -13439,6 +13445,10 @@ msgstr ""
 # Searching > Features
 msgid "searching.pref#QueryAutoTruncate# <br />(The * character would be used like so: <cite>Har*</cite> or <cite>*logging</cite>.)"
 msgstr "<br />(Hviezdička * by sa dala použiť takto: <cite>Har*</cite> alebo <cite>*logging</cite>.)"
+
+# Searching > Features > QueryAutoTruncate
+msgid "searching.pref#QueryAutoTruncate# <strong>NOTE:</strong> Record identifiers (biblionumber, authid) will never be autotruncated."
+msgstr ""
 
 # Searching > Features > QueryAutoTruncate
 # Searching > Features
@@ -13951,19 +13961,19 @@ msgstr "distribučné zoznamy v module periodík."
 # OPAC > Features > OPACReportProblem
 # OPAC > Features
 #, fuzzy
-msgid "serials.pref#SerialsDefaultEMailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
+msgid "serials.pref#SerialsDefaultEmailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
 msgstr "<strong>POZNÁMKA:</strong> Musíte mať povolenú adresu KohaAdminEmailAddress."
 
 # Administration > Interface options > ReplytoDefault
 # Administration > Interface options
 #, fuzzy
-msgid "serials.pref#SerialsDefaultEMailAddress# Use the from email address"
+msgid "serials.pref#SerialsDefaultEmailAddress# Use the from email address"
 msgstr "Emailová adresa, ktorá bude nastavená v emailoch ako správa pre prijímateľa: "
 
 # Acquisitions > Policy > ClaimsBccCopy
 # Acquisitions > Policy
 #, fuzzy
-msgid "serials.pref#SerialsDefaultEMailAddress# when sending serial claim notices."
+msgid "serials.pref#SerialsDefaultEmailAddress# when sending serial claim notices."
 msgstr "skrytú kópiu (BCC) prihlásenému užívateľovi pri posielaní oznámení o periodikách alebo reklamáciách akvizícií."
 
 # Authorities > Linker > AutoLinkBiblios

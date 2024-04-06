@@ -1,7 +1,7 @@
 # Compendium of th.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 23.12.00.015\n"
+"Project-Id-Version: Koha 23.12.00.017\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:34-0300\n"
 "PO-Revision-Date: 2022-05-01 12:28-0300\n"
@@ -274,18 +274,22 @@ msgstr "acquisitions.pref#AcqWarnOnDuplicateInvoice# แจ้งเตือน
 msgid "acquisitions.pref#AcqWarnOnDuplicateInvoice# when the librarian tries to create an invoice with a duplicate number."
 msgstr "acquisitions.pref#AcqWarnOnDuplicateInvoice# เมื่อบรรณารักษ์พยายามที่จะสร้างใบแจ้งหนี้ที่มีหมายเลขที่ซ้ำกัน"
 
-# Acquisitions > Policy > AcquisitionsDefaultEMailAddress
-msgid "acquisitions.pref#AcquisitionsDefaultEMailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
-msgstr ""
+# Authorities > Linker > AutoLinkBiblios
+# Authorities > General
+#, fuzzy
+msgid "acquisitions.pref#AcquisitionsDefaultEmailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
+msgstr "autorités.pref#AutoCreateAuthorities# les notices autorités manquantes (BiblioAddsAuthorities doit avoir été fixé à \"allow\" for this to have any effect)."
 
-# Acquisitions > Policy > AcquisitionsDefaultEMailAddress
-msgid "acquisitions.pref#AcquisitionsDefaultEMailAddress# Use the from email address"
-msgstr ""
+# Administration > Interface options > ReplytoDefault
+# Administration > Interface options
+#, fuzzy
+msgid "acquisitions.pref#AcquisitionsDefaultEmailAddress# Use the from email address"
+msgstr "admin.pref#ReplytoDefault# ที่อยู่อีเมลที่จะตั้งค่าเป็น replyto ในอีเมล:"
 
 # Acquisitions > Policy > ClaimsBccCopy
 # Acquisitions > Policy
 #, fuzzy
-msgid "acquisitions.pref#AcquisitionsDefaultEMailAddress# when sending acquisitions order and claim notices."
+msgid "acquisitions.pref#AcquisitionsDefaultEmailAddress# when sending acquisitions order and claim notices."
 msgstr "acquisitions.pref#ClaimsBccCopy# สำเนาลับ (BCC) ถึงผู้ใช้ที่ลงชื่อเข้าใช้เมื่อมีการส่งใบทวงวารสารหรือการจัดซื้อ"
 
 # Authorities > Linker > AutoLinkBiblios
@@ -11987,6 +11991,10 @@ msgstr ""
 msgid "searching.pref#DisplayLibraryFacets# home library"
 msgstr ""
 
+# Searching > Features > ESPreventAutoTruncate
+msgid "searching.pref#ESPreventAutoTruncate# List of search fields (separated by | or ,) that should not be autotruncated by Elasticsearch even if <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=QueryAutoTruncate'>QueryAutoTruncate</a> is set to 'Yes':"
+msgstr ""
+
 # Searching > Features > ElasticsearchCrossFields
 msgid "searching.pref#ElasticsearchCrossFields# Disable"
 msgstr ""
@@ -12235,6 +12243,10 @@ msgstr ""
 
 # Searching > Features > QueryAutoTruncate
 msgid "searching.pref#QueryAutoTruncate# <br />(The * character would be used like so: <cite>Har*</cite> or <cite>*logging</cite>.)"
+msgstr ""
+
+# Searching > Features > QueryAutoTruncate
+msgid "searching.pref#QueryAutoTruncate# <strong>NOTE:</strong> Record identifiers (biblionumber, authid) will never be autotruncated."
 msgstr ""
 
 # Searching > Features > QueryAutoTruncate
@@ -12668,19 +12680,19 @@ msgstr ""
 # Authorities > Linker > AutoLinkBiblios
 # Authorities > General
 #, fuzzy
-msgid "serials.pref#SerialsDefaultEMailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
+msgid "serials.pref#SerialsDefaultEmailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
 msgstr "autorités.pref#AutoCreateAuthorities# les notices autorités manquantes (BiblioAddsAuthorities doit avoir été fixé à \"allow\" for this to have any effect)."
 
 # Administration > Interface options > ReplytoDefault
 # Administration > Interface options
 #, fuzzy
-msgid "serials.pref#SerialsDefaultEMailAddress# Use the from email address"
+msgid "serials.pref#SerialsDefaultEmailAddress# Use the from email address"
 msgstr "admin.pref#ReplytoDefault# ที่อยู่อีเมลที่จะตั้งค่าเป็น replyto ในอีเมล:"
 
 # Acquisitions > Policy > ClaimsBccCopy
 # Acquisitions > Policy
 #, fuzzy
-msgid "serials.pref#SerialsDefaultEMailAddress# when sending serial claim notices."
+msgid "serials.pref#SerialsDefaultEmailAddress# when sending serial claim notices."
 msgstr "acquisitions.pref#ClaimsBccCopy# สำเนาลับ (BCC) ถึงผู้ใช้ที่ลงชื่อเข้าใช้เมื่อมีการส่งใบทวงวารสารหรือการจัดซื้อ"
 
 # Authorities > Linker > AutoLinkBiblios
