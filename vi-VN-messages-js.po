@@ -1,9 +1,9 @@
 # Compendium of vi.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 23.12.00.019\n"
+"Project-Id-Version: Koha 23.12.00.020\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-04-13 03:02+0000\n"
+"POT-Creation-Date: 2024-04-17 03:00+0000\n"
 "PO-Revision-Date: 2022-05-01 12:47-0300\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Koha Translation Team\n"
@@ -1024,9 +1024,14 @@ msgstr "Xác nhận"
 msgid "%s search"
 msgstr "Tìm kiếm:"
 
-#: koha-tmpl/intranet-tmpl/prog/js/elasticsearch-mappings.js:51
+#: koha-tmpl/intranet-tmpl/prog/js/elasticsearch-mappings.js:52
 msgid "This field is mandatory and must have at least one mapping"
 msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/js/elasticsearch-mappings.js:132
+#, fuzzy, javascript-format
+msgid "SearchField '%s' already exist"
+msgstr "Đã có trong CSDL"
 
 #: koha-tmpl/intranet-tmpl/prog/js/holds.js:6
 msgid "This pickup location is not allowed according to circulation rules"
@@ -1688,7 +1693,7 @@ msgid "Place booking"
 msgstr "Đặt mượn"
 
 #: koha-tmpl/intranet-tmpl/prog/js/place_booking_modal.js:85
-#: koha-tmpl/intranet-tmpl/prog/js/staff-global.js:530
+#: koha-tmpl/intranet-tmpl/prog/js/staff-global.js:543
 #, fuzzy
 msgid "years"
 msgstr "%s tuổi"
@@ -1869,7 +1874,13 @@ msgstr "Bạn chắc chắn muốn xóa %s tài liệu đính kèm?"
 msgid "Are you sure you want to delete %s?"
 msgstr "Bạn có chắc chắn muốn xóa %s không?"
 
-#: koha-tmpl/intranet-tmpl/prog/js/staff-global.js:473
+#: koha-tmpl/intranet-tmpl/prog/js/staff-global.js:247
+#: koha-tmpl/opac-tmpl/bootstrap/js/global.js:274
+#, fuzzy
+msgid "Back to top"
+msgstr "Quay lại"
+
+#: koha-tmpl/intranet-tmpl/prog/js/staff-global.js:486
 #, fuzzy
 msgid "An error occurred. Check the logs for details."
 msgstr "Xảy ra lỗi khi cập nhập (các) ánh xạ sau: {message}."
@@ -4389,11 +4400,6 @@ msgstr "Không có tài liệu được thêm vào giỏ tài liệu của bạn
 msgctxt "Bibliographic record"
 msgid "The item has been removed from your cart"
 msgstr "Tài liệu này đã được thêm vào giỏ tài liệu của bạn"
-
-#: koha-tmpl/opac-tmpl/bootstrap/js/global.js:274
-#, fuzzy
-msgid "Back to top"
-msgstr "Quay lại"
 
 #: koha-tmpl/opac-tmpl/bootstrap/js/global.js:274
 msgid "Scroll to the top of the page"
