@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Koha 22.05.20.000\n"
 "POT-Creation-Date: 2023-11-23 04:45+0000\n"
-"PO-Revision-Date: 2024-04-24 08:39+0000\n"
+"PO-Revision-Date: 2024-04-25 08:48+0000\n"
 "Last-Translator: Onur Erdem <onurerdem@sdu.edu.tr>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: tr-TR\n"
@@ -2573,12 +2573,12 @@ msgstr "(Müzikal kompozisyon)"
 #: koha-tmpl/intranet-tmpl/prog/en/includes/authorities-search-results.inc:46
 #, c-format
 msgid "(Broader heading)"
-msgstr "(Daha geniş başlık)"
+msgstr "(Kapsayıcı başlık)"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/authorities-search-results.inc:47
 #, c-format
 msgid "(Narrower heading)"
-msgstr "(Daha dar başlık)"
+msgstr "(Daraltılmış başlık)"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/authorities-search-results.inc:48
 #, c-format
@@ -2921,9 +2921,9 @@ msgstr "%s / %s kayıtları başarıyla silindi ancak bazı hatalar oluştu."
 #. %1$s:  m.authid | html 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/batch_authority_record_deletion.inc:31
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/batch_delete_records.tt:45
-#, fuzzy, c-format
+#, c-format
 msgid "The authority id %s does not exist in the database."
-msgstr "Görüntü içe aktarılamıyor çünkü bu kullanıcı veri tabanında mevcut değil.  %s"
+msgstr "Otorite kimliği %s veritabanında mevcut değil."
 
 #. %1$s:  m.authid | html 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/batch_authority_record_deletion.inc:33
@@ -2989,9 +2989,9 @@ msgstr "%s otorite kaydı başarıyla değiştirildi."
 #. %1$s:  m.biblionumber | html 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/batch_biblio_record_deletion.inc:32
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/batch_delete_records.tt:43
-#, fuzzy, c-format
+#, c-format
 msgid "The biblionumber %s does not exist in the database."
-msgstr "Görüntü içe aktarılamıyor çünkü bu kullanıcı veri tabanında mevcut değil.  %s"
+msgstr "Bibliyo numarası %s veritabanında mevcut değil."
 
 #. %1$s:  m.biblionumber | html 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/batch_biblio_record_deletion.inc:34
@@ -3004,14 +3004,14 @@ msgstr "Bibliyografik kayıtlardan en az bir tanesi ödünç alınmış %s."
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/batch_biblio_record_deletion.inc:36
 #, c-format
 msgid "Bibliographic record %s was not deleted. A hold could not be canceled (reserve_id %s)."
-msgstr "Bibliyografik kayıt %s silinmedi. Bir ayırtma işlemi iptal edilemedi (reserve_id %s)."
+msgstr "Bibliyografik kayıt %s silinemedi. Ayırtma talebi iptal edilemedi (reserve_id %s)."
 
 #. %1$s:  m.biblionumber | html 
 #. %2$s:  m.itemnumber | html 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/batch_biblio_record_deletion.inc:38
 #, c-format
 msgid "The bibliographic record %s was not deleted. An error was encountered when deleting an item (itemnumber %s)."
-msgstr ""
+msgstr "Bibliyografik kayıt %s silinemedi. Bir materyal (materyal numarası %s) silinirken bir hata oluştu."
 
 #. %1$s:  m.biblionumber | html 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/batch_biblio_record_deletion.inc:40
@@ -3067,9 +3067,9 @@ msgid "%s / %s holds have successfully been modified. Some errors occurred."
 msgstr "%s / %s ayırtma işlemleri başarıyla değiştirildi. Bazı hatalar oluştu."
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/batch_hold_cancel.inc:32
-#, fuzzy, c-format
+#, c-format
 msgid "Hold on "
-msgstr "Ayırtma bulundu:"
+msgstr "Ayırtma "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/batch_hold_cancel.inc:32
 #: koha-tmpl/intranet-tmpl/prog/en/modules/course_reserves/add_items-step2.tt:24
@@ -3079,9 +3079,9 @@ msgid "for "
 msgstr "için "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/batch_hold_cancel.inc:32
-#, fuzzy, c-format
+#, c-format
 msgid "has not been cancelled."
-msgstr "Ayırtma iptal edildi"
+msgstr "iptal edilmedi."
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/batch_hold_cancel.inc:34
 #, c-format
@@ -3107,7 +3107,7 @@ msgstr "Bilinmeyen hata '%s'."
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/batch_hold_cancel.inc:43
 #, c-format
 msgid "Hold on %s for %s has successfully been cancelled."
-msgstr "%s kullanıcısı için %s üzerindeki ayırtma işlemi başarıyla iptal edildi."
+msgstr "%s üzerindeki ayırtma %s için başarıyla iptal edildi."
 
 #. %1$s:  report.deleted_itemnumbers.size | html 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/batch_item_record_deletion.inc:7
@@ -3133,7 +3133,7 @@ msgstr "Hiçbir materyal silinmedi."
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/batch_item_record_deletion.inc:17
 #, c-format
 msgid "%s item(s) could not be deleted: %s%s %s "
-msgstr "%s materyal(ler) silinemedi: %s%s %s"
+msgstr "%s materyal(ler) silinemedi: %s%s%s "
 
 #. A
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/batch_item_record_deletion.inc:25
@@ -3186,7 +3186,7 @@ msgstr "Bilinmeyen neden '%s'"
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/batch_item_record_modification.inc:30
 #, c-format
 msgid "Unknown message '%s'"
-msgstr "Bilinmeyen ileti '%s'"
+msgstr "Bilinmeyen mesaj '%s'"
 
 #. %1$s:  report.modified_itemnumbers.size | html 
 #. %2$s:  report.modified_fields | html 
@@ -52194,12 +52194,12 @@ msgstr "QR kodu:"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/two_factor_auth.tt:70
 #, c-format
 msgid "PIN code: "
-msgstr "PIN kodu:"
+msgstr "PIN kodu: "
 
 #. INPUT type=submit
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/two_factor_auth.tt:76
 msgid "Register with two-factor app"
-msgstr "İki faktörlü uygulamaya kaydolun"
+msgstr "İki faktörlü kimlik doğrulama uygulaması ile kaydolun"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/two_factor_auth.tt:82
 #, c-format
