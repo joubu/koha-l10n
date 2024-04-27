@@ -1,9 +1,9 @@
 # Compendium of kn.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 23.12.00.026\n"
+"Project-Id-Version: Koha 23.12.00.032\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-04-23 03:02+0000\n"
+"POT-Creation-Date: 2024-04-27 03:02+0000\n"
 "PO-Revision-Date: 2023-03-25 14:51+0000\n"
 "Last-Translator: R S Wodeyar <raviwodeyar@gmail.com>\n"
 "Language-Team: Koha Translation Team\n"
@@ -114,6 +114,8 @@ msgid "Some required item subfields are not set"
 msgstr "ಕೆಲವು ಅಗತ್ಯ ಐಟಂ ಉಪಕ್ಷೇತ್ರಗಳನ್ನು ಹೊಂದಿಸಲಾಗಿಲ್ಲ"
 
 #: koha-tmpl/intranet-tmpl/prog/js/addorderiso2709.js:97
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Admin/RecordSources/FormAdd.vue:2
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Admin/RecordSources/List.vue:2
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/AgreementsFormAdd.vue:2
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/AgreementsList.vue:2
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/AgreementsShow.vue:2
@@ -788,6 +790,7 @@ msgstr "ಅಪ್ಡೇಟ್"
 
 #: koha-tmpl/intranet-tmpl/prog/js/checkouts.js:1211
 #: koha-tmpl/intranet-tmpl/prog/js/holds.js:415
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Admin/RecordSources/FormAdd.vue:44
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/AgreementsFormAdd.vue:162
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalPackagesFormAdd.vue:75
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesFormAdd.vue:376
@@ -982,7 +985,7 @@ msgstr "%s ಶೋಧ"
 msgid "This field is mandatory and must have at least one mapping"
 msgstr "ಈ ಕ್ಷೇತ್ರವು ಕಡ್ಡಾಯವಾಗಿದೆ ಮತ್ತು ಕನಿಷ್ಠ ಒಂದು ಮ್ಯಾಪಿಂಗ್ ಅನ್ನು ಹೊಂದಿರಬೇಕು"
 
-#: koha-tmpl/intranet-tmpl/prog/js/elasticsearch-mappings.js:132
+#: koha-tmpl/intranet-tmpl/prog/js/elasticsearch-mappings.js:141
 #, fuzzy, javascript-format
 msgid "SearchField '%s' already exist"
 msgstr "ಫೈಲ್ ಈಗಾಗಲೇ ಇದೆ"
@@ -996,6 +999,7 @@ msgid " (current) "
 msgstr " (ಪ್ರಸ್ತುತ) "
 
 #: koha-tmpl/intranet-tmpl/prog/js/holds.js:245
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Admin/RecordSources/List.vue:56
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/AgreementsFormAdd.vue:101
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/AgreementsList.vue:129
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/AgreementsList.vue:321
@@ -1004,6 +1008,7 @@ msgid "No"
 msgstr "ಇಲ್ಲ"
 
 #: koha-tmpl/intranet-tmpl/prog/js/holds.js:246
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Admin/RecordSources/List.vue:56
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/AgreementsFormAdd.vue:91
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/AgreementsList.vue:130
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/AgreementsList.vue:321
@@ -1114,16 +1119,20 @@ msgstr "'%s' ಕೋಡ್ ಹೊಂದಿರುವ ಅಕ್ಷರವು ಈಗ�
 msgid "A letter with the code '%s' already exists for '%s'. Overwrite this letter?"
 msgstr "'%s' ಕೋಡ್‌ನೊಂದಿಗೆ ಅಕ್ಷರವು ಈಗಾಗಲೇ '%s' ಗಾಗಿ ಅಸ್ತಿತ್ವದಲ್ಲಿದೆ. ಈ ಪತ್ರವನ್ನು ತಿದ್ದಿ ಬರೆಯುವುದೇ?"
 
-#: koha-tmpl/intranet-tmpl/prog/js/letter.js:104
+#: koha-tmpl/intranet-tmpl/prog/js/letter.js:52
+msgid "Existing format settings for all notices of the same language will be overwritten by these format settings."
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/js/letter.js:120
 #, javascript-format
 msgid "Please specify title and content for %s"
 msgstr "ದಯವಿಟ್ಟು %s ಗಾಗಿ ಶೀರ್ಷಿಕೆ ಮತ್ತು ವಿಷಯವನ್ನು ನಿರ್ದಿಷ್ಟಪಡಿಸಿ"
 
-#: koha-tmpl/intranet-tmpl/prog/js/letter.js:113
+#: koha-tmpl/intranet-tmpl/prog/js/letter.js:129
 msgid "Please fill at least one template."
 msgstr "ದಯವಿಟ್ಟು ಕನಿಷ್ಠ ಒಂದು ಟೆಂಪ್ಲೇಟ್ ಅನ್ನು ಭರ್ತಿ ಮಾಡಿ."
 
-#: koha-tmpl/intranet-tmpl/prog/js/letter.js:150
+#: koha-tmpl/intranet-tmpl/prog/js/letter.js:166
 msgid " characters"
 msgstr "ಅಕ್ಷರಗಳು"
 
@@ -1361,6 +1370,8 @@ msgid "The following values are not formatted correctly:"
 msgstr "ಕೆಳಗಿನ ಮೌಲ್ಯಗಳನ್ನು ಸರಿಯಾಗಿ ಫಾರ್ಮ್ಯಾಟ್ ಮಾಡಿಲ್ಲ:"
 
 #: koha-tmpl/intranet-tmpl/prog/js/pages/preferences.js:386
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Admin/RecordSources/FormAdd.vue:17
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Admin/RecordSources/List.vue:45
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/AgreementsList.vue:254
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/AgreementsShow.vue:124
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/AgreementsShow.vue:152
@@ -1386,6 +1397,7 @@ msgstr "ಹೆಸರು "
 #: koha-tmpl/intranet-tmpl/prog/js/pages/preferences.js:403
 #: koha-tmpl/intranet-tmpl/prog/js/pages/preferences.js:407
 #: koha-tmpl/intranet-tmpl/prog/js/pages/preferences.js:411
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Admin/RecordSources/FormAdd.vue:24
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/AgreementLicenses.vue:31
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/AgreementLicenses.vue:53
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/AgreementPeriods.vue:29
@@ -1998,6 +2010,96 @@ msgstr "ನೀವು ಗರಿಷ್ಠ ಎರಡು ಚೆಕ್‌ಬಾಕ್
 msgid "You must select two entries to compare"
 msgstr "ಹೋಲಿಸಲು ನೀವು ಎರಡು ನಮೂದುಗಳನ್ನು ಆಯ್ಕೆ ಮಾಡಬೇಕು"
 
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Admin/RecordSources/FormAdd.vue:6
+#, fuzzy, javascript-format
+msgid "Edit record source #%s"
+msgstr "ಸಂಪನ್ಮೂಲ #%s"
+
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Admin/RecordSources/FormAdd.vue:11
+#: koha-tmpl/intranet-tmpl/prog/js/vue/routes/admin/record_sources.js:27
+#, fuzzy
+msgid "Add record source"
+msgstr "ಹೊಸ ಅವಧಿಯನ್ನು ಸೇರಿಸಿ"
+
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Admin/RecordSources/FormAdd.vue:28
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Admin/RecordSources/List.vue:50
+msgid "Can be edited"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Admin/RecordSources/FormAdd.vue:106
+#, fuzzy
+msgid "Record source updated!"
+msgstr "ಪರವಾನಗಿ ನವೀಕರಿಸಲಾಗಿದೆ"
+
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Admin/RecordSources/FormAdd.vue:116
+#, fuzzy
+msgid "Record source created!"
+msgstr "ಪರವಾನಗಿ ರಚಿಸಲಾಗಿದೆ"
+
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Admin/RecordSources/List.vue:21
+#, fuzzy
+msgid "There are no record sources defined"
+msgstr "ಯಾವುದೇ ಪರವಾನಗಿಗಳನ್ನು ವಿವರಿಸಲಾಗಿಲ್ಲ"
+
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Admin/RecordSources/List.vue:36
+#: koha-tmpl/intranet-tmpl/prog/js/vue/routes/admin/record_sources.js:14
+#, fuzzy
+msgid "Record sources"
+msgstr "ಸಂಪನ್ಮೂಲ #%s"
+
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Admin/RecordSources/List.vue:40
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsShow.vue:359
+msgid "ID"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Admin/RecordSources/List.vue:108
+#, fuzzy
+msgid "Are you sure you want to delete this record source?"
+msgstr "ನೀವು ಈ ದಾಖಲೆಯನ್ನು ಅಳಿಸಲು ಖಚಿತವಾಗಿ ಬಯಸುವಿರಾ?"
+
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Admin/RecordSources/List.vue:111
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/AgreementsList.vue:197
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/AgreementsShow.vue:402
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalPackagesList.vue:145
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalPackagesShow.vue:178
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesList.vue:142
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesShow.vue:339
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/LicensesList.vue:122
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/LicensesShow.vue:209
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersCounterLogs.vue:96
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:137
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:202
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessings.vue:80
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessingsShow.vue:144
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsList.vue:159
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsShow.vue:405
+msgid "Yes, delete"
+msgstr "ಹೌದು, ಅಳಿಸು"
+
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Admin/RecordSources/List.vue:112
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/AgreementsList.vue:198
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/AgreementsShow.vue:403
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalPackagesList.vue:146
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalPackagesShow.vue:179
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesList.vue:143
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesShow.vue:340
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/LicensesList.vue:123
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/LicensesShow.vue:210
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersCounterLogs.vue:97
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:138
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:203
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessings.vue:81
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessingsShow.vue:145
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsList.vue:160
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsShow.vue:406
+msgid "No, do not delete"
+msgstr "ಇಲ್ಲ, ಅಳಿಸಬೇಡಿ"
+
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Admin/RecordSources/List.vue:122
+#, fuzzy, javascript-format
+msgid "Record source '%s' deleted"
+msgstr "ಪರವಾನಗಿ %s ಅಳಿಸಲಾಗಿದೆ"
+
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ButtonSubmit.vue:11
 msgid "Submit"
 msgstr "ಸಲ್ಲಿಸು"
@@ -2269,42 +2371,6 @@ msgstr "ಆಯ್ಕೆಮಾಡಿ"
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/AgreementsShow.vue:399
 msgid "Are you sure you want to remove this agreement?"
 msgstr "ಈ ಒಪ್ಪಂದವನ್ನು ತೆಗೆದುಹಾಕಲು ನೀವು ಖಚಿತವಾಗಿ ಬಯಸುವಿರಾ?"
-
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/AgreementsList.vue:197
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/AgreementsShow.vue:402
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalPackagesList.vue:145
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalPackagesShow.vue:178
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesList.vue:142
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesShow.vue:339
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/LicensesList.vue:122
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/LicensesShow.vue:209
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersCounterLogs.vue:96
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:137
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:202
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessings.vue:80
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessingsShow.vue:144
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsList.vue:159
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsShow.vue:405
-msgid "Yes, delete"
-msgstr "ಹೌದು, ಅಳಿಸು"
-
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/AgreementsList.vue:198
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/AgreementsShow.vue:403
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalPackagesList.vue:146
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalPackagesShow.vue:179
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesList.vue:143
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesShow.vue:340
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/LicensesList.vue:123
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/LicensesShow.vue:210
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersCounterLogs.vue:97
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:138
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:203
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessings.vue:81
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessingsShow.vue:145
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsList.vue:160
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsShow.vue:406
-msgid "No, do not delete"
-msgstr "ಇಲ್ಲ, ಅಳಿಸಬೇಡಿ"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/AgreementsList.vue:205
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/AgreementsShow.vue:410
@@ -3761,12 +3827,12 @@ msgstr "ಸೆಪ್ಟೆಂಬರ್"
 msgid "Cannot be edited now, the value will be retrieved from %s"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsFormAddItems.vue:264
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsFormAddItems.vue:262
 #, fuzzy, javascript-format
 msgid "%s items have been added to train %s."
 msgstr "ಐಟಂ ಅನ್ನು ನಿಮ್ಮ ಕಾರ್ಟ್‌ಗೆ ಸೇರಿಸಲಾಗಿದೆ"
 
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsFormAddItems.vue:273
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsFormAddItems.vue:271
 #, fuzzy
 msgid "No items have been added to the train."
 msgstr "ಐಟಂ ಅನ್ನು ನಿಮ್ಮ ಕಾರ್ಟ್‌ಗೆ ಸೇರಿಸಲಾಗಿದೆ"
@@ -3875,10 +3941,6 @@ msgstr "ಮುದ್ರಣ"
 msgid "Cannot print slip, this item does not have a processing with a letter template defined."
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsShow.vue:359
-msgid "ID"
-msgstr ""
-
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsShow.vue:471
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/WaitingList.vue:269
 #, fuzzy
@@ -3972,6 +4034,14 @@ msgstr "ಆಥಾರಿಟಿ:"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/WaitingList.vue:307
 msgid "Call number"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/js/vue/routes/admin/record_sources.js:7
+msgid "Administration"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/js/vue/routes/admin/record_sources.js:33
+msgid "Edit record source"
 msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/routes/erm.js:37

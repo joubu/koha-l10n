@@ -1,9 +1,9 @@
 # Compendium of ja.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 23.12.00.026\n"
+"Project-Id-Version: Koha 23.12.00.032\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-04-20 03:03+0000\n"
+"POT-Creation-Date: 2024-04-27 03:02+0000\n"
 "PO-Revision-Date: 2022-05-01 10:25-0300\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Koha Translation Team\n"
@@ -486,13 +486,13 @@ msgid "No title"
 msgstr "10 タイトル"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/calendar.inc:51
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/calendar.inc:63
 #, fuzzy
 msgid "Clear date"
 msgstr "全てを明らかに示す"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/calendar.inc:51
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/calendar.inc:63
 #, fuzzy
 msgid "Please enter a valid date (should match %s)."
 msgstr "あなたの図書貸し出し証の番号"
@@ -1638,7 +1638,6 @@ msgid "More information"
 msgstr "%s の購読の資料"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:482
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-patron-consent.tt:83
 #, c-format
 msgid "Cookies policy"
 msgstr ""
@@ -1785,7 +1784,7 @@ msgstr ""
 msgid "Spanish"
 msgstr "罰金"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-bottom.inc:33
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-bottom.inc:37
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reportproblem.tt:28
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reportproblem.tt:45
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reportproblem.tt:67
@@ -1795,27 +1794,32 @@ msgstr "罰金"
 msgid "Report a problem"
 msgstr ""
 
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-bottom.inc:42
+#, fuzzy, c-format
+msgid "Cookies"
+msgstr "図書目録の記録"
+
 #. %1$s:  IF template.name.match('opac-main.tt') 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-bottom.inc:40
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-bottom.inc:51
 #, fuzzy, c-format
 msgid "Powered by %s "
 msgstr "出版者によって：%s "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-bottom.inc:42
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-bottom.inc:44
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-bottom.inc:53
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-bottom.inc:55
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-idref.tt:32
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-idref.tt:40
 #, c-format
 msgid "Koha"
 msgstr "Koha"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-bottom.inc:64
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-bottom.inc:75
 #, fuzzy, c-format
 msgid "Languages:"
 msgstr "言語を選ぶ"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-bottom.inc:150
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-bottom.inc:161
 #, fuzzy
 msgid "Are you sure you want to delete your search history?"
 msgstr "このリストを本当に削除しますか?"
@@ -2583,6 +2587,7 @@ msgstr "複本がない。"
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/shelfbrowser.inc:68
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:122
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:126
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:198
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-readingrecord.tt:166
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:391
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:402
@@ -2597,6 +2602,7 @@ msgstr ""
 #. IMG
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/shelfbrowser.inc:77
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1173
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:205
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:413
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:415
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:493
@@ -8745,25 +8751,31 @@ msgstr "/cgi-bin/koha/opac-search.pl?q="
 msgid "%s/cgi-bin/koha/opac-main.pl#newsitem%s"
 msgstr "%s/cgi-bin/koha/opac-detail.pl?biblionumber=%s"
 
-#. %1$s:  IF ( LibraryNameTitle ) 
-#. %2$s:  LibraryNameTitle | html 
-#. %3$s:  ELSE 
-#. %4$s:  END 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:7
-#, fuzzy, c-format
-msgid "%s%s%sLibrary catalog%s"
-msgstr "%1$s -- 館所蔵のディレクトリ"
-
-#. %1$s:  IF ( LibraryNameTitle ) 
-#. %2$s:  LibraryNameTitle | html 
-#. %3$s:  ELSE 
-#. %4$s:  END 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:8
-#, fuzzy, c-format
-msgid "Search the %s%s%sKoha library%s catalog"
-msgstr "%s %s%s%sKoha オンライン%s カタログ %s "
+#. %1$s: - FILTER collapse -
+#. %2$s: - USE raw -
+#. %3$s: - USE Koha -
+#. %4$s: - PROCESS 'html_helpers.inc' -
+#. %5$s:  IF ( opensearchdescription ) 
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:1
+#, c-format
+msgid "%s %s %s %s <?xml version=\"1.0\" encoding=\"utf-8\" ?> %s "
+msgstr ""
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:9
+#, fuzzy, c-format
+msgid "Catalog search "
+msgstr "%s から %s までの %s の結果"
+
+#. %1$s:  IF ( LibraryNameTitle ) 
+#. %2$s:  LibraryNameTitle | html 
+#. %3$s:  ELSE 
+#. %4$s:  END 
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:12
+#, fuzzy, c-format
+msgid "%s Search the %s catalog %s Search the Koha library catalog %s "
+msgstr "%s %s%s%sKoha オンライン%s カタログ %s "
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:19
 #, c-format
 msgid "UTF-8"
 msgstr ""
@@ -8775,7 +8787,7 @@ msgstr ""
 #. %5$s:  interface | url 
 #. %6$s:  theme | url 
 #. %7$s:  END 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:10
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:20
 #, c-format
 msgid "%s %s %s %s%s/%s/images/favicon.ico %s "
 msgstr ""
@@ -8783,16 +8795,17 @@ msgstr ""
 # %1$s: OPACBaseURL
 # %2$s: query_cgi |html
 # %3$s: limit_cgi |html
-#. %1$s:  OPACBaseURL | html 
-#. %2$s:  query_cgi | html 
-#. %3$s:  limit_cgi | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:29
+#. %1$s:  OPACBaseURL | url 
+#. %2$s:  query_cgi | replace('&', '&#38;') | $raw 
+#. %3$s:  limit_cgi | $raw 
+#. %4$s:  sort_by | uri 
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:41
 #, fuzzy, c-format
-msgid "%s/cgi-bin/koha/opac-search.pl?%s%s&amp;format=rss"
+msgid "%s/cgi-bin/koha/opac-search.pl?%s%s&#38;sort_by=%s&#38;format=rss "
 msgstr "%s/cgi-bin/koha/opac-search.pl?%s%s&amp;format=atom"
 
 #. %1$s:  SEARCH_RESULT.isbn | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:44
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:60
 #, fuzzy, c-format
 msgid "ISBN:%s"
 msgstr "国際標准の書籍コード（ISBN）："
@@ -8801,10 +8814,10 @@ msgstr "国際標准の書籍コード（ISBN）："
 # %1$s: OPACBaseURL
 # %2$s: SEARCH_RESULT.biblionumber
 #. For the first occurrence,
-#. %1$s:  OPACBaseURL | html 
-#. %2$s:  SEARCH_RESULT.biblionumber | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:76
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:116
+#. %1$s:  OPACBaseURL | url 
+#. %2$s:  SEARCH_RESULT.biblionumber | uri 
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:140
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:243
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves-rss.tt:18
 #, c-format
 msgid "%s/cgi-bin/koha/opac-detail.pl?biblionumber=%s"
@@ -8816,9 +8829,9 @@ msgstr "%s/cgi-bin/koha/opac-detail.pl?biblionumber=%s"
 #. %1$s:  OPACBaseURL | url 
 #. %2$s:  query_cgi | html 
 #. %3$s:  limit_cgi | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:86
-#, c-format
-msgid "%s/cgi-bin/koha/opac-search.pl?%s%s&amp;format=atom"
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:150
+#, fuzzy, c-format
+msgid "%s/cgi-bin/koha/opac-search.pl?%s%s&#38;format=atom"
 msgstr "%s/cgi-bin/koha/opac-search.pl?%s%s&amp;format=atom"
 
 #. %1$s:  LibraryName | html 
@@ -8828,10 +8841,25 @@ msgstr "%s/cgi-bin/koha/opac-search.pl?%s%s&amp;format=atom"
 #. %5$s:  IF ( limit_desc ) 
 #. %6$s:  limit_desc | html 
 #. %7$s:  END 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:87
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:151
 #, fuzzy, c-format
 msgid "%s Search %sfor '%s'%s%s&nbsp;with limit(s):&nbsp;'%s'%s"
 msgstr "%s 検索 %s検索語: '%s'%s%s&nbsp;件数制限:&nbsp;'%s'%s"
+
+#. %1$s:  END 
+#. %2$s:  END 
+#. %3$s:  IF ( SEARCH_RESULT.author ) 
+#. %4$s:  SEARCH_RESULT.author | html 
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:205
+#, fuzzy, c-format
+msgid "%s %s %s By %s."
+msgstr "%s %s %s Koha オンライン %s"
+
+#. %1$s:  SEARCH_RESULT.title | html 
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:239
+#, fuzzy, c-format
+msgid "Place hold on %s"
+msgstr "予約する"
 
 #. %1$s:  q | html 
 #. %2$s:  IF ( LibraryNameTitle ) 
@@ -9285,11 +9313,6 @@ msgstr ""
 #, c-format
 msgid "We registered that you did not consent on %s."
 msgstr ""
-
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-patron-consent.tt:84
-#, fuzzy, c-format
-msgid "View your cookie consents"
-msgstr "図書目録の記録"
 
 #. %1$s:  IF ( LibraryNameTitle ) 
 #. %2$s:  LibraryNameTitle | html 
@@ -14855,6 +14878,10 @@ msgstr "000 "
 #~ msgid "%s%s%sKoha online%s catalog &rsaquo; Your search history"
 #~ msgstr "%s %s%s%sKoha オンライン%s カタログ &rsaquo; あなたのカート %s "
 
+#, fuzzy, c-format
+#~ msgid "%s%s%sLibrary catalog%s"
+#~ msgstr "%1$s -- 館所蔵のディレクトリ"
+
 # %1$s: IF ( bibitemloo.author )
 # %2$s: bibitemloo.author
 # %3$s: END
@@ -15023,10 +15050,6 @@ msgstr "000 "
 #, fuzzy
 #~ msgid "Collection: %s "
 #~ msgstr "すべてのコレクション"
-
-#, fuzzy, c-format
-#~ msgid "Cookie consent"
-#~ msgstr "図書目録の記録"
 
 #, fuzzy, c-format
 #~ msgid "Cookie consents"
@@ -15379,6 +15402,10 @@ msgstr "000 "
 #, fuzzy, c-format
 #~ msgid "Updates to your record"
 #~ msgstr "パスワードを改正する"
+
+#, fuzzy, c-format
+#~ msgid "View your cookie consents"
+#~ msgstr "図書目録の記録"
 
 #, fuzzy
 #~ msgid "Void payment"

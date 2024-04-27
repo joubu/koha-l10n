@@ -1,9 +1,9 @@
 # Compendium of sv.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 23.12.00.026\n"
+"Project-Id-Version: Koha 23.12.00.032\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-04-23 03:02+0000\n"
+"POT-Creation-Date: 2024-04-27 03:02+0000\n"
 "PO-Revision-Date: 2024-04-25 03:00+0000\n"
 "Last-Translator: \"jessica.andersson\" <jessica.andersson@alingsas.se>\n"
 "Language-Team: Koha Translation Team\n"
@@ -3866,6 +3866,7 @@ msgstr "Rapporter"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/overdrive.tt:11
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/patron-attr-types.tt:23
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/preferences.tt:12
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/record_sources.tt:13
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/restrictions.tt:20
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/search_filters.tt:10
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:9
@@ -4489,6 +4490,7 @@ msgstr "Verktyg"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/overdrive.tt:10
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/patron-attr-types.tt:22
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/preferences.tt:11
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/record_sources.tt:12
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/restrictions.tt:19
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/search_filters.tt:9
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:8
@@ -5802,6 +5804,11 @@ msgstr "Bekräfta borttagning av attributtyp för låntagare '{code}' ({descript
 msgid "System preferences"
 msgstr "Systeminställningar"
 
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/record_sources.tt:11
+#, fuzzy
+msgid "Record sources"
+msgstr "Antal poster"
+
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/restrictions.tt:10
 msgid "Modify restriction type"
 msgstr "Modifiera begränsningstyp"
@@ -5826,53 +5833,53 @@ msgstr "Sökfilter"
 msgid "Search engine configuration (Elasticsearch)"
 msgstr "Sökmotorinställningar (Elasticsearch)"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:45
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:46
 #, perl-brace-format
 msgid "An error occurred when updating mappings: {message}."
 msgstr "Ett fel inträffade när mappningar uppdaterades: {message}."
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:47
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:48
 msgid "An error occurred when deleting the existing mappings. Nothing has been changed!"
 msgstr "Ett fel uppstod när befintliga mappningar skulle tas bort. Ingenting har ändrats!"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:48
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:49
 #, perl-brace-format
 msgid "(search field {field_name} with mapping {marc_field}.)"
 msgstr "(sök fältet {field_name} med mappningen {marc_field}.)"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:50
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:51
 #, perl-brace-format
 msgid "Invalid field weight '{weight}', must be a positive decimal number."
 msgstr "Felaktig fält vikt '{weight}', måste vara ett positivt decimaltal."
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:52
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:53
 msgid "You attempted to delete all mappings for a required index, you must leave at least one mapping"
 msgstr "Du försökte ta bort samtliga mappningar från ett nödvändigt index. Minst en mappning måste lämnas kvar"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:54
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:55
 #, perl-brace-format
 msgid "An error occurred when updating Elasticsearch index mappings: {message}."
 msgstr "Ett fel inträffade vid uppdatering av Elasticsearch-indexmappningar: {message}."
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:56
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:57
 #, perl-brace-format
 msgid "Index '{index}' needs to be reindexed."
 msgstr "Index '{index}' behöver omindexeras."
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:58
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:59
 #, perl-brace-format
 msgid "Index '{index}' needs to be recreated."
 msgstr "Index '{index}' behöver återskapas."
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:60
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:61
 msgid "Mappings updated successfully."
 msgstr "Mappningarna har uppdaterats."
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:62
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:63
 msgid "Mappings have been reset successfully."
 msgstr "Mappningarna har återställts."
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:64
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:65
 msgid "Elasticsearch is currently disabled."
 msgstr "Elasticsearch är inaktiverat."
 
@@ -6135,7 +6142,7 @@ msgstr "Avancerad sökning"
 msgid "Details for {title}"
 msgstr "Detaljer för {title}"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/detail.tt:568
+#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/detail.tt:580
 #, perl-brace-format
 msgctxt "pluralization"
 msgid "There is one archived suggestion."
@@ -8135,14 +8142,14 @@ msgstr "Bekräfta borttagning"
 msgid "Notices and slips"
 msgstr "Meddelanden och kvitton"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/tools/letter.tt:580
+#: koha-tmpl/intranet-tmpl/prog/en/modules/tools/letter.tt:586
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/overduerules.tt:100
 msgctxt "Message transport type"
 msgid "Print"
 msgstr "Utskrift"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/tools/letter.tt:626
-#: koha-tmpl/intranet-tmpl/prog/en/modules/tools/letter.tt:628
+#: koha-tmpl/intranet-tmpl/prog/en/modules/tools/letter.tt:632
+#: koha-tmpl/intranet-tmpl/prog/en/modules/tools/letter.tt:634
 #, perl-brace-format
 msgid "{content_length} / 160 characters"
 msgstr "{content_length} / 160 tecken"

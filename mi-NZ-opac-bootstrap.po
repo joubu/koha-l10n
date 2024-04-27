@@ -1,9 +1,9 @@
 # Compendium of mi.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 23.12.00.026\n"
+"Project-Id-Version: Koha 23.12.00.032\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-04-20 03:03+0000\n"
+"POT-Creation-Date: 2024-04-27 03:02+0000\n"
 "PO-Revision-Date: 2023-09-12 01:09+0000\n"
 "Last-Translator: aleisha <aleisha@catalyst.net.nz>\n"
 "Language-Team: Koha Translation Team\n"
@@ -488,12 +488,12 @@ msgid "No title"
 msgstr "10 taitara"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/calendar.inc:51
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/calendar.inc:63
 msgid "Clear date"
 msgstr "Ūkui rā"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/calendar.inc:51
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/calendar.inc:63
 #, fuzzy
 msgid "Please enter a valid date (should match %s)."
 msgstr "Ngana anō ā muri ake."
@@ -1630,7 +1630,6 @@ msgid "More information"
 msgstr "Ngā mōhiohio rangatū:"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:482
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-patron-consent.tt:83
 #, c-format
 msgid "Cookies policy"
 msgstr ""
@@ -1777,7 +1776,7 @@ msgstr ""
 msgid "Spanish"
 msgstr "Whakamutu"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-bottom.inc:33
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-bottom.inc:37
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reportproblem.tt:28
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reportproblem.tt:45
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reportproblem.tt:67
@@ -1787,27 +1786,32 @@ msgstr "Whakamutu"
 msgid "Report a problem"
 msgstr ""
 
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-bottom.inc:42
+#, fuzzy, c-format
+msgid "Cookies"
+msgstr "Tō tākupu"
+
 #. %1$s:  IF template.name.match('opac-main.tt') 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-bottom.inc:40
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-bottom.inc:51
 #, c-format
 msgid "Powered by %s "
 msgstr "Whakahikotia ana e %s "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-bottom.inc:42
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-bottom.inc:44
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-bottom.inc:53
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-bottom.inc:55
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-idref.tt:32
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-idref.tt:40
 #, c-format
 msgid "Koha"
 msgstr "Koha"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-bottom.inc:64
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-bottom.inc:75
 #, fuzzy, c-format
 msgid "Languages:"
 msgstr "Ngā reo"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-bottom.inc:150
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-bottom.inc:161
 msgid "Are you sure you want to delete your search history?"
 msgstr "Me muku i tō hītori rapu?"
 
@@ -2567,6 +2571,7 @@ msgstr "Kāore he atahanga uhi e wātea ana"
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/shelfbrowser.inc:68
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:122
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:126
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:198
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-readingrecord.tt:166
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:391
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:402
@@ -2581,6 +2586,7 @@ msgstr "Tirohoa Baker rāua ko Taylor"
 #. IMG
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/shelfbrowser.inc:77
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1173
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:205
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:413
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:415
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:493
@@ -8659,25 +8665,31 @@ msgstr "%s/cgi-bin/koha/opac-main.pl"
 msgid "%s/cgi-bin/koha/opac-main.pl#newsitem%s"
 msgstr "%s/cgi-bin/koha/opac-main.pl#newsitem%s"
 
-#. %1$s:  IF ( LibraryNameTitle ) 
-#. %2$s:  LibraryNameTitle | html 
-#. %3$s:  ELSE 
-#. %4$s:  END 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:7
-#, c-format
-msgid "%s%s%sLibrary catalog%s"
-msgstr "%s%s%sPutumōhio whare pukapuka%s"
-
-#. %1$s:  IF ( LibraryNameTitle ) 
-#. %2$s:  LibraryNameTitle | html 
-#. %3$s:  ELSE 
-#. %4$s:  END 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:8
+#. %1$s: - FILTER collapse -
+#. %2$s: - USE raw -
+#. %3$s: - USE Koha -
+#. %4$s: - PROCESS 'html_helpers.inc' -
+#. %5$s:  IF ( opensearchdescription ) 
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:1
 #, fuzzy, c-format
-msgid "Search the %s%s%sKoha library%s catalog"
-msgstr "%s%s%sPutumōhio tuihono Koha%s"
+msgid "%s %s %s %s <?xml version=\"1.0\" encoding=\"utf-8\" ?> %s "
+msgstr "%s <?xml version=\"1.0\"?> "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:9
+#, fuzzy, c-format
+msgid "Catalog search "
+msgstr "Rapu OverDrive mō '%s'"
+
+#. %1$s:  IF ( LibraryNameTitle ) 
+#. %2$s:  LibraryNameTitle | html 
+#. %3$s:  ELSE 
+#. %4$s:  END 
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:12
+#, fuzzy, c-format
+msgid "%s Search the %s catalog %s Search the Koha library catalog %s "
+msgstr "%s%s%sPutumōhio tuihono Koha%s"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:19
 #, c-format
 msgid "UTF-8"
 msgstr ""
@@ -8689,30 +8701,31 @@ msgstr ""
 #. %5$s:  interface | url 
 #. %6$s:  theme | url 
 #. %7$s:  END 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:10
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:20
 #, c-format
 msgid "%s %s %s %s%s/%s/images/favicon.ico %s "
 msgstr "%s %s %s %s%s/%s/images/favicon.ico %s "
 
-#. %1$s:  OPACBaseURL | html 
-#. %2$s:  query_cgi | html 
-#. %3$s:  limit_cgi | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:29
+#. %1$s:  OPACBaseURL | url 
+#. %2$s:  query_cgi | replace('&', '&#38;') | $raw 
+#. %3$s:  limit_cgi | $raw 
+#. %4$s:  sort_by | uri 
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:41
 #, fuzzy, c-format
-msgid "%s/cgi-bin/koha/opac-search.pl?%s%s&amp;format=rss"
+msgid "%s/cgi-bin/koha/opac-search.pl?%s%s&#38;sort_by=%s&#38;format=rss "
 msgstr "%s/cgi-bin/koha/opac-search.pl?%s%s&amp;format=atom"
 
 #. %1$s:  SEARCH_RESULT.isbn | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:44
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:60
 #, fuzzy, c-format
 msgid "ISBN:%s"
 msgstr "ISBN: %s "
 
 #. For the first occurrence,
-#. %1$s:  OPACBaseURL | html 
-#. %2$s:  SEARCH_RESULT.biblionumber | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:76
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:116
+#. %1$s:  OPACBaseURL | url 
+#. %2$s:  SEARCH_RESULT.biblionumber | uri 
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:140
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:243
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves-rss.tt:18
 #, c-format
 msgid "%s/cgi-bin/koha/opac-detail.pl?biblionumber=%s"
@@ -8721,9 +8734,9 @@ msgstr "%s/cgi-bin/koha/opac-detail.pl?biblionumber=%s"
 #. %1$s:  OPACBaseURL | url 
 #. %2$s:  query_cgi | html 
 #. %3$s:  limit_cgi | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:86
-#, c-format
-msgid "%s/cgi-bin/koha/opac-search.pl?%s%s&amp;format=atom"
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:150
+#, fuzzy, c-format
+msgid "%s/cgi-bin/koha/opac-search.pl?%s%s&#38;format=atom"
 msgstr "%s/cgi-bin/koha/opac-search.pl?%s%s&amp;format=atom"
 
 #. %1$s:  LibraryName | html 
@@ -8733,10 +8746,25 @@ msgstr "%s/cgi-bin/koha/opac-search.pl?%s%s&amp;format=atom"
 #. %5$s:  IF ( limit_desc ) 
 #. %6$s:  limit_desc | html 
 #. %7$s:  END 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:87
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:151
 #, c-format
 msgid "%s Search %sfor '%s'%s%s&nbsp;with limit(s):&nbsp;'%s'%s"
 msgstr "%s Rapua %smō '%s'%s%s&nbsp;me ngā tepe:&nbsp;'%s'%s"
+
+#. %1$s:  END 
+#. %2$s:  END 
+#. %3$s:  IF ( SEARCH_RESULT.author ) 
+#. %4$s:  SEARCH_RESULT.author | html 
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:205
+#, fuzzy, c-format
+msgid "%s %s %s By %s."
+msgstr "%s %s %s, nā %s%s "
+
+#. %1$s:  SEARCH_RESULT.title | html 
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:239
+#, fuzzy, c-format
+msgid "Place hold on %s"
+msgstr "Whakaritea he puringa mō "
 
 #. %1$s:  q | html 
 #. %2$s:  IF ( LibraryNameTitle ) 
@@ -9184,11 +9212,6 @@ msgstr ""
 #, c-format
 msgid "We registered that you did not consent on %s."
 msgstr ""
-
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-patron-consent.tt:84
-#, fuzzy, c-format
-msgid "View your cookie consents"
-msgstr "Tō tākupu"
 
 #. %1$s:  IF ( LibraryNameTitle ) 
 #. %2$s:  LibraryNameTitle | html 
@@ -14230,6 +14253,10 @@ msgstr "000 "
 #~ msgid "%s%s %sitem%sitems%s%sEmpty%s"
 #~ msgstr "%s%s %stuemi%stuemi%s%sHema%s"
 
+#, c-format
+#~ msgid "%s%s%sLibrary catalog%s"
+#~ msgstr "%s%s%sPutumōhio whare pukapuka%s"
+
 #~ msgid "%s, by %s%s "
 #~ msgstr "%s, nā %s%s "
 
@@ -14291,10 +14318,6 @@ msgstr "000 "
 
 #~ msgid "Collection: %s "
 #~ msgstr "Kohinga: %s "
-
-#, fuzzy, c-format
-#~ msgid "Cookie consent"
-#~ msgstr "Tō tākupu"
 
 #, fuzzy, c-format
 #~ msgid "Cookie consents"
@@ -14545,6 +14568,10 @@ msgstr "000 "
 #, c-format
 #~ msgid "Updates to your record"
 #~ msgstr "Ngā whakahou ki tō pūkete"
+
+#, fuzzy, c-format
+#~ msgid "View your cookie consents"
+#~ msgstr "Tō tākupu"
 
 #~ msgid "Warning: Cannot be undone. Please confirm once again"
 #~ msgstr "Whakatūpato: Te taea tēnei te wete. Me whakaū anō"

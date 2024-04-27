@@ -1,9 +1,9 @@
 # Compendium of zh_TW.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 23.12.00.026\n"
+"Project-Id-Version: Koha 23.12.00.032\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-04-23 03:02+0000\n"
+"POT-Creation-Date: 2024-04-27 03:02+0000\n"
 "PO-Revision-Date: 2024-04-26 03:01+0000\n"
 "Last-Translator: Frank Chou <frank@sris.com.tw>\n"
 "Language-Team: Koha Translation Team\n"
@@ -3896,6 +3896,7 @@ msgstr ""
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/overdrive.tt:11
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/patron-attr-types.tt:23
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/preferences.tt:12
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/record_sources.tt:13
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/restrictions.tt:20
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/search_filters.tt:10
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:9
@@ -4558,6 +4559,7 @@ msgstr "工具"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/overdrive.tt:10
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/patron-attr-types.tt:22
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/preferences.tt:11
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/record_sources.tt:12
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/restrictions.tt:19
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/search_filters.tt:9
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:8
@@ -5925,6 +5927,11 @@ msgstr "確認刪除的城市 '{城市}'"
 msgid "System preferences"
 msgstr "系統權限"
 
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/record_sources.tt:11
+#, fuzzy
+msgid "Record sources"
+msgstr "記錄計數"
+
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/restrictions.tt:10
 #, fuzzy
 msgid "Modify restriction type"
@@ -5954,53 +5961,53 @@ msgstr "長頸魯特琴"
 msgid "Search engine configuration (Elasticsearch)"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:45
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:46
 #, perl-brace-format
 msgid "An error occurred when updating mappings: {message}."
 msgstr "更新對映時發生錯誤：{message}。"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:47
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:48
 msgid "An error occurred when deleting the existing mappings. Nothing has been changed!"
 msgstr "刪除現有對映時發生錯誤。什麼都沒有改變！"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:48
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:49
 #, perl-brace-format
 msgid "(search field {field_name} with mapping {marc_field}.)"
 msgstr "(搜尋欄位 {field_name} 用的是對映 {marc_field}。)"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:50
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:51
 #, perl-brace-format
 msgid "Invalid field weight '{weight}', must be a positive decimal number."
 msgstr "無效的欄位權值 '{weight}'，必須是正的小數。"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:52
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:53
 msgid "You attempted to delete all mappings for a required index, you must leave at least one mapping"
 msgstr "您嘗試刪除所有有對應的必要索引，您必須要下至少一組對應"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:54
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:55
 #, perl-brace-format
 msgid "An error occurred when updating Elasticsearch index mappings: {message}."
 msgstr "更新 Elasticsearch 索引對映時發生錯誤：{message}."
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:56
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:57
 #, perl-brace-format
 msgid "Index '{index}' needs to be reindexed."
 msgstr "需要更新 '{index}' 索引。"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:58
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:59
 #, perl-brace-format
 msgid "Index '{index}' needs to be recreated."
 msgstr "需要重建 '{index}' 索引。"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:60
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:61
 msgid "Mappings updated successfully."
 msgstr "更新對映成功。"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:62
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:63
 msgid "Mappings have been reset successfully."
 msgstr "已經成功地重建對映。"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:64
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:65
 msgid "Elasticsearch is currently disabled."
 msgstr "分支式搜尋引擎目前已停用。"
 
@@ -6266,7 +6273,7 @@ msgstr "伴舞樂隊"
 msgid "Details for {title}"
 msgstr "劃一題名"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/detail.tt:568
+#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/detail.tt:580
 #, perl-brace-format
 msgctxt "pluralization"
 msgid "There is one archived suggestion."
@@ -8341,14 +8348,14 @@ msgstr "刪除日期"
 msgid "Notices and slips"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/tools/letter.tt:580
+#: koha-tmpl/intranet-tmpl/prog/en/modules/tools/letter.tt:586
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/overduerules.tt:100
 msgctxt "Message transport type"
 msgid "Print"
 msgstr "列印"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/tools/letter.tt:626
-#: koha-tmpl/intranet-tmpl/prog/en/modules/tools/letter.tt:628
+#: koha-tmpl/intranet-tmpl/prog/en/modules/tools/letter.tt:632
+#: koha-tmpl/intranet-tmpl/prog/en/modules/tools/letter.tt:634
 #, perl-brace-format
 msgid "{content_length} / 160 characters"
 msgstr ""

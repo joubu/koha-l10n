@@ -1,9 +1,9 @@
 # Compendium of fr_CA.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 23.12.00.026\n"
+"Project-Id-Version: Koha 23.12.00.032\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-04-20 03:03+0000\n"
+"POT-Creation-Date: 2024-04-27 03:02+0000\n"
 "PO-Revision-Date: 2024-01-30 03:00+0000\n"
 "Last-Translator: Caroline Cyr-La-Rose <caroline.cyr-la-rose@inlibro.com>\n"
 "Language-Team: Koha Translation Team\n"
@@ -488,12 +488,12 @@ msgid "No title"
 msgstr "Sans titre"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/calendar.inc:51
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/calendar.inc:63
 msgid "Clear date"
 msgstr "Effacer la date"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/calendar.inc:51
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/calendar.inc:63
 msgid "Please enter a valid date (should match %s)."
 msgstr "Veuillez entrer une date valide (devrait correspondre à %s)."
 
@@ -1628,7 +1628,6 @@ msgid "More information"
 msgstr "Plus d'information"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:482
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-patron-consent.tt:83
 #, c-format
 msgid "Cookies policy"
 msgstr ""
@@ -1779,7 +1778,7 @@ msgstr "Allemand"
 msgid "Spanish"
 msgstr "Espagnol"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-bottom.inc:33
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-bottom.inc:37
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reportproblem.tt:28
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reportproblem.tt:45
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reportproblem.tt:67
@@ -1789,27 +1788,32 @@ msgstr "Espagnol"
 msgid "Report a problem"
 msgstr "Signaler un problème"
 
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-bottom.inc:42
+#, fuzzy, c-format
+msgid "Cookies"
+msgstr "Autorisation des témoins"
+
 #. %1$s:  IF template.name.match('opac-main.tt') 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-bottom.inc:40
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-bottom.inc:51
 #, c-format
 msgid "Powered by %s "
 msgstr "Propulsé par %s "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-bottom.inc:42
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-bottom.inc:44
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-bottom.inc:53
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-bottom.inc:55
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-idref.tt:32
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-idref.tt:40
 #, c-format
 msgid "Koha"
 msgstr "Koha"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-bottom.inc:64
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-bottom.inc:75
 #, c-format
 msgid "Languages:"
 msgstr "Langues :"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-bottom.inc:150
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-bottom.inc:161
 msgid "Are you sure you want to delete your search history?"
 msgstr "Voulez-vous vraiment supprimer votre historique de recherche?"
 
@@ -2562,6 +2566,7 @@ msgstr "Aucune image de couverture"
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/shelfbrowser.inc:68
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:122
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:126
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:198
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-readingrecord.tt:166
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:391
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:402
@@ -2576,6 +2581,7 @@ msgstr "Voir Baker & Taylor"
 #. IMG
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/shelfbrowser.inc:77
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1173
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:205
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:413
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:415
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:493
@@ -8623,25 +8629,31 @@ msgstr "%s/cgi-bin/koha/opac-main.pl"
 msgid "%s/cgi-bin/koha/opac-main.pl#newsitem%s"
 msgstr "%s/cgi-bin/koha/opac-main.pl#newsitem%s"
 
-#. %1$s:  IF ( LibraryNameTitle ) 
-#. %2$s:  LibraryNameTitle | html 
-#. %3$s:  ELSE 
-#. %4$s:  END 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:7
-#, c-format
-msgid "%s%s%sLibrary catalog%s"
-msgstr "%s%s%sCatalogue%s"
-
-#. %1$s:  IF ( LibraryNameTitle ) 
-#. %2$s:  LibraryNameTitle | html 
-#. %3$s:  ELSE 
-#. %4$s:  END 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:8
-#, c-format
-msgid "Search the %s%s%sKoha library%s catalog"
-msgstr "Recherche dans le catalogue en ligne %s%s%sKoha%s"
+#. %1$s: - FILTER collapse -
+#. %2$s: - USE raw -
+#. %3$s: - USE Koha -
+#. %4$s: - PROCESS 'html_helpers.inc' -
+#. %5$s:  IF ( opensearchdescription ) 
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:1
+#, fuzzy, c-format
+msgid "%s %s %s %s <?xml version=\"1.0\" encoding=\"utf-8\" ?> %s "
+msgstr "%s%s<?xml version=\"1.0\" encoding=\"utf-8\"?> "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:9
+#, fuzzy, c-format
+msgid "Catalog search "
+msgstr "Résultats de recherche pour '%s'"
+
+#. %1$s:  IF ( LibraryNameTitle ) 
+#. %2$s:  LibraryNameTitle | html 
+#. %3$s:  ELSE 
+#. %4$s:  END 
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:12
+#, fuzzy, c-format
+msgid "%s Search the %s catalog %s Search the Koha library catalog %s "
+msgstr "Recherche dans le catalogue en ligne %s%s%sKoha%s"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:19
 #, c-format
 msgid "UTF-8"
 msgstr "UTF-8"
@@ -8653,30 +8665,31 @@ msgstr "UTF-8"
 #. %5$s:  interface | url 
 #. %6$s:  theme | url 
 #. %7$s:  END 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:10
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:20
 #, c-format
 msgid "%s %s %s %s%s/%s/images/favicon.ico %s "
 msgstr "%s %s %s %s%s/%s/images/favicon.ico %s "
 
-#. %1$s:  OPACBaseURL | html 
-#. %2$s:  query_cgi | html 
-#. %3$s:  limit_cgi | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:29
-#, c-format
-msgid "%s/cgi-bin/koha/opac-search.pl?%s%s&amp;format=rss"
+#. %1$s:  OPACBaseURL | url 
+#. %2$s:  query_cgi | replace('&', '&#38;') | $raw 
+#. %3$s:  limit_cgi | $raw 
+#. %4$s:  sort_by | uri 
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:41
+#, fuzzy, c-format
+msgid "%s/cgi-bin/koha/opac-search.pl?%s%s&#38;sort_by=%s&#38;format=rss "
 msgstr "%s/cgi-bin/koha/opac-search.pl?%s%s&amp;format=rss"
 
 #. %1$s:  SEARCH_RESULT.isbn | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:44
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:60
 #, c-format
 msgid "ISBN:%s"
 msgstr "ISBN : %s"
 
 #. For the first occurrence,
-#. %1$s:  OPACBaseURL | html 
-#. %2$s:  SEARCH_RESULT.biblionumber | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:76
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:116
+#. %1$s:  OPACBaseURL | url 
+#. %2$s:  SEARCH_RESULT.biblionumber | uri 
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:140
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:243
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves-rss.tt:18
 #, c-format
 msgid "%s/cgi-bin/koha/opac-detail.pl?biblionumber=%s"
@@ -8685,9 +8698,9 @@ msgstr "%s/cgi-bin/koha/opac-detail.pl?biblionumber=%s"
 #. %1$s:  OPACBaseURL | url 
 #. %2$s:  query_cgi | html 
 #. %3$s:  limit_cgi | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:86
-#, c-format
-msgid "%s/cgi-bin/koha/opac-search.pl?%s%s&amp;format=atom"
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:150
+#, fuzzy, c-format
+msgid "%s/cgi-bin/koha/opac-search.pl?%s%s&#38;format=atom"
 msgstr "%s/cgi-bin/koha/opac-search.pl?%s%s&amp;format=atom"
 
 #. %1$s:  LibraryName | html 
@@ -8697,10 +8710,25 @@ msgstr "%s/cgi-bin/koha/opac-search.pl?%s%s&amp;format=atom"
 #. %5$s:  IF ( limit_desc ) 
 #. %6$s:  limit_desc | html 
 #. %7$s:  END 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:87
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:151
 #, c-format
 msgid "%s Search %sfor '%s'%s%s&nbsp;with limit(s):&nbsp;'%s'%s"
 msgstr "%s Recherche %sde '%s'%s%s&nbsp;avec les limites :&nbsp;'%s'%s"
+
+#. %1$s:  END 
+#. %2$s:  END 
+#. %3$s:  IF ( SEARCH_RESULT.author ) 
+#. %4$s:  SEARCH_RESULT.author | html 
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:205
+#, fuzzy, c-format
+msgid "%s %s %s By %s."
+msgstr "%s %s %s, par %s%s "
+
+#. %1$s:  SEARCH_RESULT.title | html 
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:239
+#, fuzzy, c-format
+msgid "Place hold on %s"
+msgstr "Réserver %s"
 
 #. %1$s:  q | html 
 #. %2$s:  IF ( LibraryNameTitle ) 
@@ -9144,12 +9172,6 @@ msgstr "Votre consentement a été enregistré le %s."
 #, c-format
 msgid "We registered that you did not consent on %s."
 msgstr "Votre refus a été enregistré le %s."
-
-# Dans le menu du dossier d'utilisateur à l'OPAC
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-patron-consent.tt:84
-#, c-format
-msgid "View your cookie consents"
-msgstr "Voir vos consentements aux témoins"
 
 #. %1$s:  IF ( LibraryNameTitle ) 
 #. %2$s:  LibraryNameTitle | html 
@@ -14150,6 +14172,10 @@ msgstr "000 "
 #~ msgid "%s%s %sitem%sitems%s%sEmpty%s"
 #~ msgstr "%s%s %sexemplaire%sexemplaires%s%sVide%s"
 
+#, c-format
+#~ msgid "%s%s%sLibrary catalog%s"
+#~ msgstr "%s%s%sCatalogue%s"
+
 #~ msgid "%s, by %s%s "
 #~ msgstr "%s, par %s%s "
 
@@ -14210,10 +14236,6 @@ msgstr "000 "
 
 #~ msgid "Collection: %s "
 #~ msgstr "Collection : %s "
-
-#, c-format
-#~ msgid "Cookie consent"
-#~ msgstr "Autorisation des témoins"
 
 #, c-format
 #~ msgid "Cookie consents"
@@ -14487,6 +14509,11 @@ msgstr "000 "
 #, c-format
 #~ msgid "Updates to your record"
 #~ msgstr "Mises à jour de votre dossier "
+
+# Dans le menu du dossier d'utilisateur à l'OPAC
+#, c-format
+#~ msgid "View your cookie consents"
+#~ msgstr "Voir vos consentements aux témoins"
 
 #~ msgid "Warning: Cannot be undone. Please confirm once again"
 #~ msgstr "Attention : Cette action est irréversible. Veuillez confirmer de nouveau"
