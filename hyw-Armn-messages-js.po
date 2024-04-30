@@ -1,9 +1,9 @@
 # Compendium of hyw.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 23.12.00.032\n"
+"Project-Id-Version: Koha 23.12.00.035\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-04-27 03:02+0000\n"
+"POT-Creation-Date: 2024-04-30 03:03+0000\n"
 "PO-Revision-Date: 2022-05-01 10:04-0300\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Koha Translation Team\n"
@@ -20,19 +20,19 @@ msgstr ""
 msgid "ERROR: Price is not a valid number, please check the price and try again!"
 msgstr "ՍԽԱԼ գինը ճիշտ չէ, գնա հետ և նորից փորձիր"
 
-#: koha-tmpl/intranet-tmpl/prog/js/acq.js:310
+#: koha-tmpl/intranet-tmpl/prog/js/acq.js:314
 msgid "Fund amount exceeds parent allocation"
 msgstr "Ենթաբյուջեն գերազանցում է մայր գումարին"
 
-#: koha-tmpl/intranet-tmpl/prog/js/acq.js:312
+#: koha-tmpl/intranet-tmpl/prog/js/acq.js:316
 msgid "Fund amount exceeds period allocation"
 msgstr "Ենթաբյուջեն գերազանցում է հատկացման ժամկետին"
 
-#: koha-tmpl/intranet-tmpl/prog/js/acq.js:344
+#: koha-tmpl/intranet-tmpl/prog/js/acq.js:348
 msgid "New budget-parent is beneath budget"
 msgstr "Նոր բյուջե - ծնողը բյուջի ներքևում է"
 
-#: koha-tmpl/intranet-tmpl/prog/js/acq.js:389
+#: koha-tmpl/intranet-tmpl/prog/js/acq.js:393
 #, fuzzy
 msgid "Are you sure you want to delete this vendor?"
 msgstr "Վստա՞հ ես որ ուզում ես ջնջել այս գրառումը։"
@@ -483,7 +483,7 @@ msgid "September"
 msgstr "Սեպտեմբեր"
 
 #: koha-tmpl/intranet-tmpl/prog/js/cancel_booking_modal.js:31
-#: koha-tmpl/intranet-tmpl/prog/js/place_booking_modal.js:548
+#: koha-tmpl/intranet-tmpl/prog/js/modals/place_booking.js:685
 #, fuzzy
 msgid "Failure"
 msgstr "Ձախողվեց"
@@ -1208,27 +1208,27 @@ msgstr "Թարմացրու գործողությունը"
 msgid "Are you sure you want to delete this message? This cannot be undone."
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/js/members-menu.js:107
+#: koha-tmpl/intranet-tmpl/prog/js/members-menu.js:140
 msgid "Dates of birth should be entered in the format 'MM/DD/YYYY'"
 msgstr "Ծննդյան ամսաթվերը հարկ է մուտք անել այս ձևաչափով 'ԱԱ/ՕՕ/ՏՏՏՏ'"
 
-#: koha-tmpl/intranet-tmpl/prog/js/members-menu.js:109
+#: koha-tmpl/intranet-tmpl/prog/js/members-menu.js:142
 msgid "Dates of birth should be entered in the format 'YYYY-MM-DD'"
 msgstr "Ծննդյան ամսաթվերը հարկ է մուտք անել այս ձևաչափով 'ՏՏՏՏ-ԱԱ-ՕՕ'"
 
-#: koha-tmpl/intranet-tmpl/prog/js/members-menu.js:111
+#: koha-tmpl/intranet-tmpl/prog/js/members-menu.js:144
 msgid "Dates of birth should be entered in the format 'DD/MM/YYYY'"
 msgstr "Ծննդյան ամսաթվերը հարկ է մուտք անել այս ձևաչափով 'ՕՕ/ԱԱ/ՏՏՏՏ'"
 
-#: koha-tmpl/intranet-tmpl/prog/js/members-menu.js:113
+#: koha-tmpl/intranet-tmpl/prog/js/members-menu.js:146
 msgid "Dates of birth should be entered in the format 'DD.MM.YYYY'"
 msgstr "Ծննդյան ամսաթվերը հարկ է մուտք անել այս ձևաչափով 'ՕՕ.ԱԱ.ՏՏՏՏ'"
 
-#: koha-tmpl/intranet-tmpl/prog/js/members-menu.js:122
+#: koha-tmpl/intranet-tmpl/prog/js/members-menu.js:155
 msgid "Are you sure you want to update this child to an Adult category? This cannot be undone."
 msgstr "Դու վստա՞հ ես որ ցանկանում ես այս երեխային թարմացնելու Մեծահասակի դասի։ Սա հնարավոր չէ հետ վերականգնել։"
 
-#: koha-tmpl/intranet-tmpl/prog/js/members-menu.js:137
+#: koha-tmpl/intranet-tmpl/prog/js/members-menu.js:170
 msgid "Are you sure you want to renew this patron's registration?"
 msgstr "Վստա՞հ ես որ ուզում ես թարմացնել այս ընթերցողի գրանցումը։"
 
@@ -1286,39 +1286,63 @@ msgstr "Դաշտը կրկնվող չէ և արդեն գոյություն ուն
 msgid "Change messaging preferences to default for this category?"
 msgstr "Փոխե՞լ հաղորդագրությունների առաքման նախապատվությունները լռակյացի այս դասի համար։"
 
-#: koha-tmpl/intranet-tmpl/prog/js/modals/add_catalog_concern.js:39
+#: koha-tmpl/intranet-tmpl/prog/js/modals/add_catalog_concern.js:41
 #: koha-tmpl/opac-tmpl/bootstrap/js/modals/catalog_concern.js:56
 msgid "Your concern was successfully submitted."
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/js/modals/add_catalog_concern.js:47
+#: koha-tmpl/intranet-tmpl/prog/js/modals/add_catalog_concern.js:54
 #: koha-tmpl/opac-tmpl/bootstrap/js/modals/catalog_concern.js:61
 msgid "There was an error when submitting your concern, please contact a librarian."
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/js/modals/display_ticket.js:23
+#: koha-tmpl/intranet-tmpl/prog/js/modals/display_ticket.js:24
 msgid "Loading updates . . ."
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/js/modals/display_ticket.js:43
+#: koha-tmpl/intranet-tmpl/prog/js/modals/display_ticket.js:48
 msgid "Public"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/js/modals/display_ticket.js:47
+#: koha-tmpl/intranet-tmpl/prog/js/modals/display_ticket.js:55
 msgid "Private"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/js/modals/display_ticket.js:86
-#: koha-tmpl/intranet-tmpl/prog/js/modals/display_ticket.js:114
+#: koha-tmpl/intranet-tmpl/prog/js/modals/display_ticket.js:105
+#: koha-tmpl/intranet-tmpl/prog/js/modals/display_ticket.js:149
 #, javascript-format
 msgid "Concern #%s updated successfully."
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/js/modals/display_ticket.js:89
-#: koha-tmpl/intranet-tmpl/prog/js/modals/display_ticket.js:117
+#: koha-tmpl/intranet-tmpl/prog/js/modals/display_ticket.js:116
+#: koha-tmpl/intranet-tmpl/prog/js/modals/display_ticket.js:160
 #, javascript-format
 msgid "Error resolving concern #%s. Check the logs for details."
 msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/js/modals/place_booking.js:24
+#, fuzzy
+msgid "Edit booking"
+msgstr "Խմբագրել ուղեկցողին %s"
+
+#: koha-tmpl/intranet-tmpl/prog/js/modals/place_booking.js:27
+#, fuzzy
+msgid "Place booking"
+msgstr "Դնել պահում"
+
+#: koha-tmpl/intranet-tmpl/prog/js/modals/place_booking.js:91
+#: koha-tmpl/intranet-tmpl/prog/js/staff-global.js:621
+msgid "years"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/js/modals/place_booking.js:110
+msgid "Search for a patron"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/js/modals/place_booking.js:173
+#, fuzzy
+msgid "Select item"
+msgstr "Ընտրել բոլորը"
 
 #: koha-tmpl/intranet-tmpl/prog/js/pages/circulation.js:72
 #, fuzzy
@@ -1644,30 +1668,6 @@ msgstr ""
 msgid "An unknown error occurred: "
 msgstr "Չճանաչված սխալ է հանդիպել;"
 
-#: koha-tmpl/intranet-tmpl/prog/js/place_booking_modal.js:19
-#, fuzzy
-msgid "Edit booking"
-msgstr "Խմբագրել ուղեկցողին %s"
-
-#: koha-tmpl/intranet-tmpl/prog/js/place_booking_modal.js:22
-#, fuzzy
-msgid "Place booking"
-msgstr "Դնել պահում"
-
-#: koha-tmpl/intranet-tmpl/prog/js/place_booking_modal.js:85
-#: koha-tmpl/intranet-tmpl/prog/js/staff-global.js:620
-msgid "years"
-msgstr ""
-
-#: koha-tmpl/intranet-tmpl/prog/js/place_booking_modal.js:106
-msgid "Search for a patron"
-msgstr ""
-
-#: koha-tmpl/intranet-tmpl/prog/js/place_booking_modal.js:167
-#, fuzzy
-msgid "Select item"
-msgstr "Ընտրել բոլորը"
-
 #: koha-tmpl/intranet-tmpl/prog/js/recalls.js:6
 #, fuzzy
 msgid "Are you sure you want to remove this recall?"
@@ -1838,7 +1838,7 @@ msgstr "Վստա՞հ ես որ ուզում ես ջնջել %s"
 msgid "Back to top"
 msgstr "Հետ դեպի գործիքներ"
 
-#: koha-tmpl/intranet-tmpl/prog/js/staff-global.js:554
+#: koha-tmpl/intranet-tmpl/prog/js/staff-global.js:555
 #, fuzzy
 msgid "An error occurred. Check the logs for details."
 msgstr "Առաջացել է սխալ երբ փորձ է արվել թարմացնել այս ցեւցակը։"
