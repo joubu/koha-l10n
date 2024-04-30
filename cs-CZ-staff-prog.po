@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Koha 22.11.16.000\n"
 "POT-Creation-Date: 2024-03-02 05:23+0000\n"
-"PO-Revision-Date: 2024-04-24 03:11+0000\n"
+"PO-Revision-Date: 2024-05-01 04:29+0000\n"
 "Last-Translator: DagmarS <dagmar.sikova@seznam.cz>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: cs-CZ\n"
@@ -59106,9 +59106,9 @@ msgstr "Nelze rezervovat:"
 
 #. %1$s:  ELSE 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:146
-#, fuzzy, c-format
+#, c-format
 msgid "one or more records don't exist. %s "
-msgstr "připojen jeden nebo více záznamů bez jednotek. %s "
+msgstr "jeden nebo více záznamů neexistuje. %s "
 
 #. %1$s:  END 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:148
@@ -59625,9 +59625,9 @@ msgid "Only pickup locations within the same hold group are allowed"
 msgstr "Povolena jsou pouze místa vyzvednutí v rámci stejné skupiny rezervací"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:770
-#, fuzzy, c-format
+#, c-format
 msgid "No holds are allowed on this item"
-msgstr "Rezervace nejsou povoleny"
+msgstr "Tuto jednotku nelze rezervovat"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:772
 #, c-format
@@ -59649,9 +59649,9 @@ msgstr "Půjčeno do %s"
 #. %2$s:  Branches.GetName( itemloo.transfertto ) | html 
 #. %3$s:  itemloo.transfertwhen | $KohaDates 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:840
-#, fuzzy, c-format
+#, c-format
 msgid "In transit from %s, to %s, since %s"
-msgstr "Na cestě z %s do %s od %s"
+msgstr "Na cestě z %s ,do %s ,od %s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:847
 #, c-format
@@ -59664,14 +59664,14 @@ msgstr "Nelze zrušit, když je položka v přesunu"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:851
 #, c-format
 msgid "Waiting for %s at %s since %s"
-msgstr "Čeká na %s v %s od %s"
+msgstr "Čeká pro %s v %s od %s"
 
 #. %1$s:  INCLUDE 'patron-title.inc' patron=itemloo.ReservedFor 
 #. %2$s:  Branches.GetName( itemloo.ExpectedAtLibrary ) | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:858
 #, c-format
 msgid "On hold for %s expected at %s since"
-msgstr "Rezervace pro čtenáře %s očekávána v %s od"
+msgstr "Rezervace pro %s očekávána v %s od"
 
 #. For the first occurrence,
 #. %1$s:  Branches.GetName( itemloo.ExpectedAtLibrary ) | html 
@@ -59686,7 +59686,7 @@ msgstr "Rezervace je očekávána v %s"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:863
 #, c-format
 msgid "On hold expected at %s since %s"
-msgstr "Rezervace očekávána v %s od %s"
+msgstr "Rezervace je očekávána v %s od %s"
 
 #. %1$s:  END # /IF itemloo.nocancel 
 #. %2$s:  ELSE 
@@ -59717,9 +59717,9 @@ msgid "Not for loan (%s)"
 msgstr "Nelze vypůjčit (%s)"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:895
-#, fuzzy, c-format
+#, c-format
 msgid "Not for loan (Itemtype not for loan)"
-msgstr "Jednotka tohoto typu není určena k půjčování."
+msgstr "Nelze vypůjčit (Jednotka tohoto typu není určena k půjčování)"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:1038
 #, c-format
@@ -59730,7 +59730,7 @@ msgstr "Vždy zobrazovat rezervace"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:1042
 #, c-format
 msgid "Show holds (%s)"
-msgstr "Zobrazit výpůjčky (%s)"
+msgstr "Zobrazit rezervace (%s)"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:1064
 #, c-format
@@ -59746,9 +59746,9 @@ msgstr "Aktualizace rezervace/rezervací"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:1137
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:1170
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:1221
-#, fuzzy, c-format
+#, c-format
 msgid "There are no holds on this title. "
-msgstr "Zatím nikdo nekomentoval."
+msgstr "Tento titul není rezervován. "
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:1295
@@ -59897,7 +59897,7 @@ msgstr "Nepodařilo se přidat jednotku s čárovým kódem "
 #: koha-tmpl/intranet-tmpl/prog/en/modules/rotating_collections/addItems.tt:73
 #, c-format
 msgid "No item with matching barcode found"
-msgstr "Žádná jednotka s odpovídajícím čárovém kódem nebyla nalazena"
+msgstr "Nebyla nalezena žádná jednotka se shodným čárovým kódem"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/rotating_collections/addItems.tt:54
 #, c-format
