@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 23.12.00.046\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:32-0300\n"
-"PO-Revision-Date: 2024-05-07 07:22+0000\n"
+"PO-Revision-Date: 2024-05-07 11:45+0000\n"
 "Last-Translator: plumflower <jeff_lindqvist@hotmail.com>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: sv-SE\n"
@@ -12,7 +12,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4-dev\n"
+"X-Generator: Weblate 5.5.4-dev\n"
 "X-Pootle-Revision: 1\n"
 "X-Pootle-Path: /sv/22.11/sv-SE-pref.po\n"
 "X-POOTLE-MTIME: 1696315079.348994\n"
@@ -11044,9 +11044,8 @@ msgstr "Kräv"
 
 # Patrons > General > PatronsPerPage
 # Patrons > General
-#, fuzzy
 msgid "patrons.pref#CookieConsent# cookie consent to be displayed in the OPAC and staff interface."
-msgstr "resultat per sida i personalklienten."
+msgstr "samtycke för kakor att visas i OPAC och i personalklienten."
 
 # Patrons > Privacy > CookieConsentedJS
 msgid "patrons.pref#CookieConsentedJS# <br><strong>NOTE:</strong> The cookie consent modal can be customised using the <a href=\"/cgi-bin/koha/tools/additional-contents.pl?category=html_customizations\" target=\"_blank\">CookieConsentPopup</a> html customisation."
@@ -11103,9 +11102,8 @@ msgstr "<br><strong>OBS:</strong> Om inställningen är \"första giltiga\", kon
 
 # Patrons > Notices and notifications > EnhancedMessagingPreferences
 # Patrons > Notices and notifications > EnhancedMessagingPreferencesOPAC
-#, fuzzy
 msgid "patrons.pref#EmailFieldPrimary# <br><strong>NOTE:</strong> If set to \"selected addresses\", the selection refers to the email address fields set in <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=EmailFieldSelection\">EmailFieldSelection</a>."
-msgstr "<br><strong>OBS:</strong> Om inställningen är \"första giltiga\", kontrolleras e-postadresser enligt ordningen som anges under <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=EmailFieldPrecedence\">EmailFieldPrecedence</a>."
+msgstr "<br><strong>OBS:</strong> Om inställningen är \"valda adresser\", syftar inställningen på adressfälten som anges under <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=EmailFieldSelection\">EmailFieldSelection</a>."
 
 # Patrons > Notices and notifications > EmailFieldPrimary
 msgid "patrons.pref#EmailFieldPrimary# Use the patron's"
@@ -11136,27 +11134,22 @@ msgid "patrons.pref#EmailFieldPrimary# secondary email"
 msgstr "sekundära e-postadress"
 
 # Patrons > Notices and notifications > EmailFieldPrimary
-#, fuzzy
 msgid "patrons.pref#EmailFieldPrimary# selected addresses"
-msgstr "Använd låntagarens"
+msgstr "valda adresser"
 
 # Acquisitions > Policy > EmailPurchaseSuggestions
-#, fuzzy
 msgid "patrons.pref#EmailFieldSelection# When <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=EmailFieldPrimary'>EmailFieldPrimary</a> is set to '<strong>selected addresses</strong>', send email to all valid email addresses in the selected fields:"
-msgstr "När <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=EmailFieldPrimary'>EmailFieldPrimary</a> är inställt på '<strong>första giltiga</strong>', kontrollera e-postadressens fält i följande ordning och välj den första giltiga e-postadressen:"
+msgstr "När <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=EmailFieldPrimary'>EmailFieldPrimary</a> är inställt på '<strong>valda adresser</strong>', skicka e-post till alla giltiga adresser i de valda fälten:"
 
 # Patrons > Notices and notifications > EmailFieldPrimary
-#, fuzzy
 msgid "patrons.pref#EmailFieldSelection# alternate email"
 msgstr "alternativa e-postadress"
 
 # Patrons > Notices and notifications > EmailFieldPrimary
-#, fuzzy
 msgid "patrons.pref#EmailFieldSelection# primary email"
 msgstr "primära e-postadress"
 
 # Patrons > Notices and notifications > EmailFieldPrimary
-#, fuzzy
 msgid "patrons.pref#EmailFieldSelection# secondary email"
 msgstr "sekundära e-postadress"
 
@@ -11630,7 +11623,6 @@ msgid "patrons.pref#PrefillGuaranteeField# Surname"
 msgstr "Efternamn"
 
 # Patrons > Patron relationships > PrefillGuaranteeField
-#, fuzzy
 msgid "patrons.pref#PrefillGuaranteeField# When adding a guarantee to a guarantor, whether it's from the guarantor's form or the guarantee's form, fill the following fields in the guarantee's member entry form from the guarantors record:"
 msgstr "När vårdnadstagare läggs till ett konto för vårdnadshavare, komplettera följande fält i vårdnadstagares formulär baserat på vårdnadshavarens konto:"
 
@@ -11897,7 +11889,7 @@ msgstr "Ange användarnamn/inloggning"
 
 # Patrons > Notices and notifications > SMSSendUsername
 msgid "patrons.pref#SMSSendUsername# If the SMS::Send driver requires more options that just username/login and password, entire them here as YAML key/value pairs:"
-msgstr ""
+msgstr "Om SMS::Send kräver fler alternativ än endast användarnamn/login, ange dem här som YAML-värdepar:"
 
 # Patrons > Notices and notifications > SMSSendUsername
 # Patrons > Notices and notifications
@@ -12030,9 +12022,8 @@ msgstr "som standard kortnummerfältet till nästa tillgängliga kortnummer på 
 
 # Patrons > Patron relationships > borrowerRelationship
 # Patrons > Patron relationships
-#, fuzzy
 msgid "patrons.pref#borrowerRelationship# (input multiple choices separated by |)."
-msgstr "(mata in flera värden separerade med |). Lämna tomt för att avaktivera."
+msgstr "(mata in flera värden separerade med |)."
 
 # Patrons > Patron relationships > borrowerRelationship
 # Patrons > Patron relationships
@@ -12129,7 +12120,6 @@ msgstr "Aktivera"
 
 # Circulation > Housebound module > HouseboundModule
 # Circulation > Housebound module
-#, fuzzy
 msgid "preservation.pref#PreservationModule# the preservation module"
 msgstr "boken kommer-modulen."
 
@@ -13046,9 +13036,8 @@ msgid "serials.pref Features"
 msgstr "Funktioner"
 
 # Interlibrary loans
-#, fuzzy
 msgid "serials.pref Notifications"
-msgstr "Notifieringar"
+msgstr "Aviseringar"
 
 # Serials > Features > OPACSerialIssueDisplayCount
 # Serials
@@ -13126,35 +13115,29 @@ msgid "serials.pref#RoutingSerials# the routing list feature in the serials modu
 msgstr "funktionen för mottagarlista i periodikamodulen."
 
 # Administration > Interface options > AddressForFailedOverdueNotices
-#, fuzzy
 msgid "serials.pref#SerialsDefaultEmailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
-msgstr "Om det här lämnas tomt så kommer meddelandet gå till den första e-postadressen i följande lista: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a> och <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
+msgstr "Om det här lämnas tomt så kommer meddelandet gå till den första e-postadressen i följande lista: bibliotekets e-post och <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
 
 # Administration > Interface options > ReplytoDefault
 # Administration > Interface options
-#, fuzzy
 msgid "serials.pref#SerialsDefaultEmailAddress# Use the from email address"
-msgstr "Använd svarsadressen"
+msgstr "Använd avsändaradressen"
 
 # Acquisitions > Policy > ClaimsBccCopy
 # Acquisitions > Policy
-#, fuzzy
 msgid "serials.pref#SerialsDefaultEmailAddress# when sending serial claim notices."
 msgstr "när reklamationsmeddelanden för prenumerationer skickas."
 
 # Administration > Interface options > AddressForFailedOverdueNotices
-#, fuzzy
 msgid "serials.pref#SerialsDefaultReplyTo# <br>If left empty, it will fall back to the first defined address in the following list: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
-msgstr "<br>Om det här lämnas tomt så kommer meddelandet gå till den första e-postadressen i följande lista: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a> och <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
+msgstr "<br>Om det här lämnas tomt så kommer meddelandet gå till den första e-postadressen i följande lista: bibliotekets svara till-adress, bibliotekets e-post, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
 
 # Acquisitions > Policy > SerialsDefaultReplyTo
-#, fuzzy
 msgid "serials.pref#SerialsDefaultReplyTo# Use the reply-to email address"
 msgstr "Använd svarsadressen"
 
 # Acquisitions > Policy > ClaimsBccCopy
 # Acquisitions > Policy
-#, fuzzy
 msgid "serials.pref#SerialsDefaultReplyTo# when sending serial claim notices."
 msgstr "när reklamationsmeddelanden för prenumerationer skickas."
 
@@ -14114,7 +14097,6 @@ msgstr "biblioteket exemplaret lånades ut från"
 
 # OPAC > Policy > OpacRenewalBranch
 # OPAC > Policy
-#, fuzzy
 msgid "web_services.pref#RESTAPIRenewalBranch# the patron's home library"
 msgstr "låntagarens hembibliotek"
 
