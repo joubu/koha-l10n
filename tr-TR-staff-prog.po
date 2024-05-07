@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Koha 22.05.20.000\n"
 "POT-Creation-Date: 2023-11-23 04:45+0000\n"
-"PO-Revision-Date: 2024-04-30 04:35+0000\n"
+"PO-Revision-Date: 2024-05-08 05:06+0000\n"
 "Last-Translator: Onur Erdem <onurerdem@sdu.edu.tr>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: tr-TR\n"
@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4-dev\n"
+"X-Generator: Weblate 5.5.4-dev\n"
 "X-Pootle-Path: /tr/22.05/tr-TR-staff-prog.po\n"
 "X-Pootle-Revision: 1\n"
 "X-POOTLE-MTIME: 1699431467.230655\n"
@@ -3581,7 +3581,7 @@ msgstr "İlişik kesme"
 #: koha-tmpl/intranet-tmpl/prog/en/includes/borrower_debarments.inc:35
 #, c-format
 msgid "Restriction added by overdues process %s"
-msgstr "Kısıtlama gecikenler işlemi tarafından eklendi %s"
+msgstr "Gecikmelerden kaynaklanan kısıtlama %s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/borrower_debarments.inc:40
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:1398
@@ -10468,7 +10468,7 @@ msgstr "Arama sonuçlarında personelden sadecece kütüphane yetkilisi ya da sa
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patron-search.inc:103
 #, c-format
 msgid "Only staff with superlibrarian or acquisitions permissions (or budget_modify permission if granular permissions are enabled) are returned in the search results"
-msgstr "Arama sonuçlarında yalnızca superlibrarian veya satın alma izinlerine (veya ayrıntılı izinler etkinleştirildiyse budget_modify iznine) sahip personele sonuçlar döndürülür."
+msgstr "Sadece superlibrarian veya satın alma izinlerine (veya granüler izinler etkinleştirildiyse bütçe_değiştirme iznine) sahip personel, arama sonuçlarında geri döndürülür"
 
 #. %1$s:  SET alphabet = Koha.Preference('alphabet').split(' ') 
 #. %2$s:  UNLESS alphabet.size 
@@ -10590,7 +10590,7 @@ msgstr "%s yıl"
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patron-search.inc:233
 msgid "An error occurred. Check the logs"
-msgstr "Bir hata oluştu. Sistem günlüklerini kontrol edin"
+msgstr "Bir hata oluştu. Kayıtları kontrol edin"
 
 #. For the first occurrence,
 #. SCRIPT
@@ -10746,12 +10746,12 @@ msgstr "Beklemekte olan değişiklikler:"
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patron_messages.inc:12
 #, c-format
 msgid "Review pending modifications"
-msgstr "Bekleyen değişiklikleri inceleyin"
+msgstr "Bekleyen değişiklikleri incele"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patron_messages.inc:14
 #, c-format
 msgid "Patron has pending modifications"
-msgstr "Kullanıcının beklemekte olan değişiklikleri var."
+msgstr "Kullanıcının bekleyen değişiklikleri var"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patron_messages.inc:22
 #, c-format
@@ -10796,13 +10796,13 @@ msgstr "Bitiş Tarihinden Önce İade sistem seçeneğini devreye soktunuz. Bu, 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patron_messages.inc:37
 #, c-format
 msgid "Patron's card has expired."
-msgstr "Kullanıcı kartının süresi dolmuş. "
+msgstr "Kullanıcının kart süresi dolmuştur."
 
 #. %1$s:  expiry | $KohaDates 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patron_messages.inc:39
 #, c-format
 msgid "Patron's card expired on %s"
-msgstr "Kullanıcı kartının süresi %s tarihinde dolmuştur"
+msgstr "Kullanıcının kart süresi %s tarihinde dolmuştur"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patron_messages.inc:47
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/modborrowers.tt:318
@@ -10813,13 +10813,12 @@ msgstr "Adres:"
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patron_messages.inc:47
 #, c-format
 msgid "Patron's address flagged as in doubt"
-msgstr "Kullanıcının adresi belirsiz olarak işaretlendi"
+msgstr "Kullanıcının adresi şüpheli olarak işaretlendi"
 
 #. SPAN
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patron_messages.inc:47
-#, fuzzy
 msgid "gonenoaddress flag is set in patron record"
-msgstr "Bu kullanıcı için teslim edilmemiş postaların iade edileceği adres ayarlanmamış"
+msgstr "Kullanıcının kaydında adres yok bayrağı işaretlenmiş"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patron_messages.inc:53
 #, c-format
@@ -10834,7 +10833,7 @@ msgstr "Kullanıcının kartı kayıp olarak işaretlendi"
 #. SPAN
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patron_messages.inc:53
 msgid "lost flag is set in patron record"
-msgstr "kayıp bayrağı kullanıcı kaydına yerleştirildi"
+msgstr "Kullanıcının kaydında kayıp bayrağı işaretlenmiş"
 
 #. %1$s:  IF ( userdebarreddate ) 
 #. %2$s:  userdebarreddate | $KohaDates 
@@ -42590,9 +42589,9 @@ msgstr "Talepler ("
 #. %1$s:  debarments.size || 0 | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:869
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/moremember.tt:706
-#, fuzzy, c-format
+#, c-format
 msgid "Restrictions (%s)"
-msgstr "Açıklamalar (%s) "
+msgstr "Kısıtlamalar (%s)"
 
 #. For the first occurrence,
 #. %1$s:  enrollments.count | html 
