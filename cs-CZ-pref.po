@@ -1,7 +1,7 @@
 # Compendium of cs.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 23.12.00.046\n"
+"Project-Id-Version: Koha 23.12.00.049\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:07-0300\n"
 "PO-Revision-Date: 2024-04-17 12:30+0000\n"
@@ -4331,6 +4331,58 @@ msgstr "dní."
 # Circulation > Checkout policy
 msgid "circulation.pref#DefaultLongOverdueLostValue# when the item has been overdue for more than"
 msgstr "pokud není jednotka vrácena za více než"
+
+# Circulation > Checkout policy > DefaultLongOverdueSkipLostStatuses
+# Circulation > Checkout policy
+#, fuzzy
+msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>"
+msgstr "dní."
+
+# Circulation > Checkout policy > DefaultLongOverdueChargeValue
+# Circulation > Checkout policy
+#, fuzzy
+msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>(Used when the longoverdue.pl script is called without the --category parameter)"
+msgstr "<br>(Používá se, pokud je skript longoverdue.pl spouštěn bez parametru --charge)"
+
+# Circulation > Checkout policy > DefaultLongOverdueChargeValue
+# Circulation > Checkout policy
+#, fuzzy
+msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>(Used when the longoverdue.pl script is called without the --skip-category parameter)"
+msgstr "<br>(Používá se, pokud je skript longoverdue.pl spouštěn bez parametru --charge)"
+
+# Circulation > Checkout policy > DefaultLongOverdueChargeValue
+# Acquisitions > Policy
+#, fuzzy
+msgid "circulation.pref#DefaultLongOverduePatronCategories# <br><strong>NOTE:</strong> This system preference requires the <code>misc/cronjobs/longoverdue.pl</code> cronjob. Ask your system administrator to schedule it."
+msgstr "<br><strong>Poznámka:</strong> Toto nastavení vyžaduje mít naplánovanou úlohu <code>misc/cronjobs/purge_suggestions.pl</code>. Požádejte správce systému o její nastavení."
+
+# Circulation > Checkout policy > DefaultLongOverdueChargeValue
+# Circulation > Checkout Policy
+#, fuzzy
+msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>Leave this field empty if you want to process overdues for all patron categories."
+msgstr " <br>Nechte pole prázdné pokud nechcete vybírat náhradu za ztrátu dokumentů."
+
+# Circulation > Checkout policy > DefaultLongOverduePatronCategories
+msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>WARNING - This preference overrides the DefaultLongOverduePatronCategories preference, so the DefaultLongOverduePatronCategories filter will not take effect."
+msgstr ""
+
+# Circulation > Checkout policy > DefaultLongOverdueLostValue
+# Circulation > Checkout policy
+#, fuzzy
+msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>WARNING — This preference will be active only if DefaultLongOverdueSkipPatronCategories is empty."
+msgstr "<br>Varování — Tato nastavení aktivují automatické zpracování ztracených jednotek. Nechte tato pole prázdná, pokud nechcete tuto funkci používat."
+
+# Circulation > Checkout policy > DefaultLongOverdueLostValue
+# Circulation > Checkout policy
+#, fuzzy
+msgid "circulation.pref#DefaultLongOverduePatronCategories# Set the default patron categories to <i>not</i> receive overdues to"
+msgstr "Nastavit LOST status jednotky na"
+
+# Circulation > Checkout policy > DefaultLongOverdueLostValue
+# Circulation > Checkout policy
+#, fuzzy
+msgid "circulation.pref#DefaultLongOverduePatronCategories# Set the default patron categories to receive overdues to"
+msgstr "Nastavit LOST status jednotky na"
 
 # Circulation > Checkout policy > DefaultLongOverdueSkipLostStatuses
 # Circulation > Checkout policy
@@ -16391,11 +16443,6 @@ msgstr "řádků z výstupů vyžádaných pomocí webové služby SVC."
 # Circulation > Checkout policy
 #~ msgid "circulation.pref#AutoRemoveOverduesRestrictions# allow OVERDUES restrictions triggered by sent notices to be cleared automatically when all overdue items are returned by a patron."
 #~ msgstr "automatické rušení omezení služeb knihovny, pokud čtenář vrátí všechny upomínané jednotky."
-
-# Circulation > Checkout policy > DefaultLongOverdueLostValue
-# Circulation > Checkout policy
-#~ msgid "circulation.pref#DefaultLongOverdueLostValue# By default, set the LOST value of an item to"
-#~ msgstr "Nastavit LOST status jednotky na"
 
 # Circulation > Holds policy > EnableItemGroupHolds
 # Circulation > Holds policy

@@ -1,7 +1,7 @@
 # Compendium of bg.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 23.12.00.046\n"
+"Project-Id-Version: Koha 23.12.00.049\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:06-0300\n"
 "PO-Revision-Date: 2024-04-30 03:00+0000\n"
@@ -4024,6 +4024,58 @@ msgstr "дни."
 # Circulation > Checkout policy
 msgid "circulation.pref#DefaultLongOverdueLostValue# when the item has been overdue for more than"
 msgstr "когато библиотечният документ е просрочен за повече от"
+
+# Circulation > Checkout policy > DefaultLongOverdueSkipLostStatuses
+# Circulation > Checkout policy
+#, fuzzy
+msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>"
+msgstr "."
+
+# Circulation > Checkout policy > DefaultLongOverdueChargeValue
+# Circulation > Checkout policy
+#, fuzzy
+msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>(Used when the longoverdue.pl script is called without the --category parameter)"
+msgstr "<br>(Използва се при извикване на скрипта longoverdue.pl без параметъра --charge (такса))"
+
+# Circulation > Checkout policy > DefaultLongOverdueChargeValue
+# Circulation > Checkout policy
+#, fuzzy
+msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>(Used when the longoverdue.pl script is called without the --skip-category parameter)"
+msgstr "<br>(Използва се при извикване на скрипта longoverdue.pl без параметъра --charge (такса))"
+
+# Circulation > Checkout policy > DefaultLongOverdueChargeValue
+# Circulation > Checkout policy
+#, fuzzy
+msgid "circulation.pref#DefaultLongOverduePatronCategories# <br><strong>NOTE:</strong> This system preference requires the <code>misc/cronjobs/longoverdue.pl</code> cronjob. Ask your system administrator to schedule it."
+msgstr "<br><strong>ЗАБЕЛЕЖКА:</strong> Тази системна настройка изисква <code>misc/cronjobs/longoverdue.pl</code> cronjob. Помолете системния си администратор да го планира."
+
+# Circulation > Checkout policy > DefaultLongOverdueChargeValue
+# Circulation > Checkout policy
+#, fuzzy
+msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>Leave this field empty if you want to process overdues for all patron categories."
+msgstr "<br>Оставете това поле празно, ако не искате да таксувате читателя за загубени библиотечни документи."
+
+# Circulation > Checkout policy > DefaultLongOverduePatronCategories
+msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>WARNING - This preference overrides the DefaultLongOverduePatronCategories preference, so the DefaultLongOverduePatronCategories filter will not take effect."
+msgstr ""
+
+# Circulation > Checkout policy > DefaultLongOverdueLostValue
+# Circulation > Checkout policy
+#, fuzzy
+msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>WARNING — This preference will be active only if DefaultLongOverdueSkipPatronCategories is empty."
+msgstr "<br>ВНИМАНИЕ — Тази настройка ще активират процеса на автоматична загуба на библиотечни документи. Оставете тези полета празни, ако не искате да активирате тази функция."
+
+# Circulation > Checkout policy > DefaultLongOverdueLostValue
+# Circulation > Checkout policy
+#, fuzzy
+msgid "circulation.pref#DefaultLongOverduePatronCategories# Set the default patron categories to <i>not</i> receive overdues to"
+msgstr "По подразбиране задайте стойността LOST (ИЗГУБЕН) на библиотечен документ"
+
+# Circulation > Checkout policy > DefaultLongOverdueLostValue
+# Circulation > Checkout policy
+#, fuzzy
+msgid "circulation.pref#DefaultLongOverduePatronCategories# Set the default patron categories to receive overdues to"
+msgstr "По подразбиране задайте стойността LOST (ИЗГУБЕН) на библиотечен документ"
 
 # Circulation > Checkout policy > DefaultLongOverdueSkipLostStatuses
 # Circulation > Checkout policy
@@ -15238,11 +15290,6 @@ msgstr "реда от доклад, поискан чрез уеб услуга�
 # Circulation > Checkout policy
 #~ msgid "circulation.pref#AutoRemoveOverduesRestrictions# allow OVERDUES restrictions triggered by sent notices to be cleared automatically when all overdue items are returned by a patron."
 #~ msgstr "се позволява на ПРОСРОЧЕНИ ограничения, задействани от изпратените известия, да бъдат изтривани автоматично, когато всички просрочени библиотечни документи се върнат от читателя."
-
-# Circulation > Checkout policy > DefaultLongOverdueLostValue
-# Circulation > Checkout policy
-#~ msgid "circulation.pref#DefaultLongOverdueLostValue# By default, set the LOST value of an item to"
-#~ msgstr "По подразбиране задайте стойността LOST (ИЗГУБЕН) на библиотечен документ"
 
 # Circulation > Holds policy > EnableItemGroupHolds
 # Circulation > Holds policy

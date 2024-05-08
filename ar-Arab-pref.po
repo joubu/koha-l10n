@@ -1,7 +1,7 @@
 # Compendium of ar.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 23.12.00.046\n"
+"Project-Id-Version: Koha 23.12.00.049\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:04-0300\n"
 "PO-Revision-Date: 2024-04-22 03:00+0000\n"
@@ -4059,6 +4059,58 @@ msgstr "يوماً."
 # Circulation > Checkout policy
 msgid "circulation.pref#DefaultLongOverdueLostValue# when the item has been overdue for more than"
 msgstr "عندما تكون المادة متأخرة لأكثر من"
+
+# Circulation > Checkout policy > DefaultLongOverdueSkipLostStatuses
+# Circulation > Checkout policy
+#, fuzzy
+msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>"
+msgstr "."
+
+# Circulation > Checkout policy > DefaultLongOverdueChargeValue
+# Circulation > Checkout policy
+#, fuzzy
+msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>(Used when the longoverdue.pl script is called without the --category parameter)"
+msgstr "<br>(يستخدم عندما يتم استدعاء نص longoverdue.pl بدون --معامل التكلفة)"
+
+# Circulation > Checkout policy > DefaultLongOverdueChargeValue
+# Circulation > Checkout policy
+#, fuzzy
+msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>(Used when the longoverdue.pl script is called without the --skip-category parameter)"
+msgstr "<br>(يستخدم عندما يتم استدعاء نص longoverdue.pl بدون --معامل التكلفة)"
+
+# Circulation > Checkout policy > DefaultLongOverdueChargeValue
+# Circulation > Checkout policy
+#, fuzzy
+msgid "circulation.pref#DefaultLongOverduePatronCategories# <br><strong>NOTE:</strong> This system preference requires the <code>misc/cronjobs/longoverdue.pl</code> cronjob. Ask your system administrator to schedule it."
+msgstr "<br><strong>ملاحظة:</strong> يتطلب هذا التفضيل الكرون <code>misc/cronjobs/longoverdue.pl</code>. اطلب من مدير نظامك جدولته."
+
+# Circulation > Checkout policy > DefaultLongOverdueChargeValue
+# Circulation > Checkout policy
+#, fuzzy
+msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>Leave this field empty if you want to process overdues for all patron categories."
+msgstr "<br>اترك هذ الحقل فارغاً إذا لم تكن ترغب في تغريم المستفيد عن المواد الضائعة."
+
+# Circulation > Checkout policy > DefaultLongOverduePatronCategories
+msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>WARNING - This preference overrides the DefaultLongOverduePatronCategories preference, so the DefaultLongOverduePatronCategories filter will not take effect."
+msgstr ""
+
+# Circulation > Checkout policy > DefaultLongOverdueLostValue
+# Circulation > Checkout policy
+#, fuzzy
+msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>WARNING — This preference will be active only if DefaultLongOverdueSkipPatronCategories is empty."
+msgstr "<br>تحذير— ستقوم هذه التفضيلات بتنشيط معالجة فقدان المادة تلقائيا. اترك هذه الحقول خالية إذا لم تكن ترغب في تنشيط هذه الخاصية."
+
+# Circulation > Checkout policy > DefaultLongOverdueLostValue
+# Circulation > Checkout policy
+#, fuzzy
+msgid "circulation.pref#DefaultLongOverduePatronCategories# Set the default patron categories to <i>not</i> receive overdues to"
+msgstr "افتراضيا، قم بضبط قيمة LOST للمادة إلى"
+
+# Circulation > Checkout policy > DefaultLongOverdueLostValue
+# Circulation > Checkout policy
+#, fuzzy
+msgid "circulation.pref#DefaultLongOverduePatronCategories# Set the default patron categories to receive overdues to"
+msgstr "افتراضيا، قم بضبط قيمة LOST للمادة إلى"
 
 # Circulation > Checkout policy > DefaultLongOverdueSkipLostStatuses
 # Circulation > Checkout policy
@@ -15414,11 +15466,6 @@ msgstr "صفوف التقارير قد طلبت عبر خدمة تقارير و�
 # Circulation > Checkout policy
 #~ msgid "circulation.pref#AutoRemoveOverduesRestrictions# allow OVERDUES restrictions triggered by sent notices to be cleared automatically when all overdue items are returned by a patron."
 #~ msgstr "السماح بمسح القيود المتأخرات المحفزة بواسطة الإخطارات المرسلة تلقائيا عند إعادة المواد المتأخرة بواسطة المستفيد"
-
-# Circulation > Checkout policy > DefaultLongOverdueLostValue
-# Circulation > Checkout policy
-#~ msgid "circulation.pref#DefaultLongOverdueLostValue# By default, set the LOST value of an item to"
-#~ msgstr "افتراضيا، قم بضبط قيمة LOST للمادة إلى"
 
 # Circulation > Holds policy > EnableItemGroupHolds
 # Circulation > Holds policy

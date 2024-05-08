@@ -1,7 +1,7 @@
 # Compendium of es.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 23.12.00.046\n"
+"Project-Id-Version: Koha 23.12.00.049\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:11-0300\n"
 "PO-Revision-Date: 2024-04-11 03:00+0000\n"
@@ -4047,6 +4047,58 @@ msgstr "días."
 # Circulation > Checkout Policy
 msgid "circulation.pref#DefaultLongOverdueLostValue# when the item has been overdue for more than"
 msgstr "cuando el ítem ha estado retrasado por más de"
+
+# Circulation > Checkout policy > DefaultLongOverdueSkipLostStatuses
+# Circulation > Checkout policy
+#, fuzzy
+msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>"
+msgstr "."
+
+# Circulation > Checkout policy > DefaultLongOverdueChargeValue
+# Circulation > Checkout Policy
+#, fuzzy
+msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>(Used when the longoverdue.pl script is called without the --category parameter)"
+msgstr "<br>(Se utiliza cuando el script longoverdue.pl se llama sin el parámetro --charge)"
+
+# Circulation > Checkout policy > DefaultLongOverdueChargeValue
+# Circulation > Checkout Policy
+#, fuzzy
+msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>(Used when the longoverdue.pl script is called without the --skip-category parameter)"
+msgstr "<br>(Se utiliza cuando el script longoverdue.pl se llama sin el parámetro --charge)"
+
+# Circulation > Checkout policy > DefaultLongOverdueChargeValue
+# Circulation > Checkout Policy
+#, fuzzy
+msgid "circulation.pref#DefaultLongOverduePatronCategories# <br><strong>NOTE:</strong> This system preference requires the <code>misc/cronjobs/longoverdue.pl</code> cronjob. Ask your system administrator to schedule it."
+msgstr "<br><strong>NOTA:</strong> Esta preferencia de sistema requiere la tarea programada o cronjob <code>misc/cronjobs/longoverdue.pl</code>. Pídale al administrador del sistema que la programe."
+
+# Circulation > Checkout policy > DefaultLongOverdueChargeValue
+# Circulation > Checkout policy
+#, fuzzy
+msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>Leave this field empty if you want to process overdues for all patron categories."
+msgstr "<br>Deje este campo vacío si no quiere cobrar al usuario por ítems perdidos."
+
+# Circulation > Checkout policy > DefaultLongOverduePatronCategories
+msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>WARNING - This preference overrides the DefaultLongOverduePatronCategories preference, so the DefaultLongOverduePatronCategories filter will not take effect."
+msgstr ""
+
+# Circulation > Checkout policy > DefaultLongOverdueLostValue
+# Circulation > Checkout Policy
+#, fuzzy
+msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>WARNING — This preference will be active only if DefaultLongOverdueSkipPatronCategories is empty."
+msgstr "<br>ADVERTENCIA &mdash; Estas preferencias activarán el proceso automático de pérdida del ítem. Deje estos campos en blanco si no desea activar esta función."
+
+# Circulation > Checkout policy > DefaultLongOverdueLostValue
+# Circulation > Checkout Policy
+#, fuzzy
+msgid "circulation.pref#DefaultLongOverduePatronCategories# Set the default patron categories to <i>not</i> receive overdues to"
+msgstr "Por defecto, establezca el valor PERDIDO de un ítem a"
+
+# Circulation > Checkout policy > DefaultLongOverdueLostValue
+# Circulation > Checkout Policy
+#, fuzzy
+msgid "circulation.pref#DefaultLongOverduePatronCategories# Set the default patron categories to receive overdues to"
+msgstr "Por defecto, establezca el valor PERDIDO de un ítem a"
 
 # Circulation > Checkout policy > DefaultLongOverdueSkipLostStatuses
 # Circulation > Checkout policy
@@ -15334,11 +15386,6 @@ msgstr "filas del reporte solicitado a través del web service de reportes."
 # Circulation > Checkout Policy
 #~ msgid "circulation.pref#AutoRemoveOverduesRestrictions# allow OVERDUES restrictions triggered by sent notices to be cleared automatically when all overdue items are returned by a patron."
 #~ msgstr "permite que las restricciones de retrasos (OVERDUES) activadas por avisos enviados se borren automáticamente cuando un usuario devuelve todos los ítems atrasados."
-
-# Circulation > Checkout policy > DefaultLongOverdueLostValue
-# Circulation > Checkout Policy
-#~ msgid "circulation.pref#DefaultLongOverdueLostValue# By default, set the LOST value of an item to"
-#~ msgstr "Por defecto, establezca el valor PERDIDO de un ítem a"
 
 # Circulation > Holds policy > EnableItemGroupHolds
 # Circulation > Holds Policy
