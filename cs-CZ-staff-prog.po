@@ -4,15 +4,15 @@ msgstr ""
 "Project-Id-Version: Koha 23.12.00.054\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-05-09 03:02+0000\n"
-"PO-Revision-Date: 2024-05-05 03:00+0000\n"
-"Last-Translator: m23 <black23@gmail.com>\n"
+"PO-Revision-Date: 2024-05-10 03:00+0000\n"
+"Last-Translator: DagmarS <dagmar.sikova@seznam.cz>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: cs-CZ\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8-bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Weblate 5.4-dev\n"
+"X-Generator: Weblate 5.5.4-dev\n"
 "X-Pootle-Revision: 1\n"
 "X-Pootle-Path: /cs/22.11/cs-CZ-staff-prog.po\n"
 "X-POOTLE-MTIME: 1695120680.490377\n"
@@ -2006,9 +2006,9 @@ msgstr "Pravidla shody záznamů"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/admin-menu.inc:108
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/admin-home.tt:202
-#, fuzzy, c-format
+#, c-format
 msgid "Record sources"
-msgstr "Záznam uložen "
+msgstr "Zdroje záznamů"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/admin-menu.inc:111
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/admin-home.tt:206
@@ -3738,21 +3738,21 @@ msgid "Too many items (%s): You have edited more than %s items in a batch, items
 msgstr "Příliš mnoho jednotek (%s): Dávkově není možné najednou upravit více než %s jednotek. Jednotky se nezobrazí."
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/create_eholdings_from_biblios.inc:5
-#, fuzzy, c-format
+#, c-format
 msgid "All eHolding titles have been created successfully! "
-msgstr "Soubor byl odstraněn"
+msgstr "Všechny tituly e-zdrojů byly úspěšně vytvořeny! "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/create_eholdings_from_biblios.inc:9
-#, fuzzy, c-format
+#, c-format
 msgid "No eHolding titles have been created. An error occurred. "
-msgstr "%s / %s záznamů bylo úspěšně upraveno. Vyskytlo se několik chyb. "
+msgstr "Nebyly vytvořeny žádné tituly e-zdrojů. Došlo k chybě. "
 
 #. %1$s:  report.total_success | html 
 #. %2$s:  report.total_records | html 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/create_eholdings_from_biblios.inc:13
-#, fuzzy, c-format
+#, c-format
 msgid "%s / %s eHolding titles have been created successfully but some errors occurred. "
-msgstr "%s / %s záznamů bylo úspěšně upraveno. Vyskytlo se několik chyb. "
+msgstr "%s / %s tituly e-zdrojů byly úspěšně vytvořeny, ale vyskytlo se několik chyb. "
 
 #. %1$s:  m.package_id | html 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/create_eholdings_from_biblios.inc:32
@@ -5027,7 +5027,7 @@ msgid "Edit items"
 msgstr "Upravit jednotky"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/cat-toolbar.inc:74
-#, fuzzy, c-format
+#, c-format
 msgid "Edit items in a batch"
 msgstr "Dávkově upravit jednotky"
 
@@ -5344,9 +5344,9 @@ msgstr "Hledat v indexu"
 #. %50$s:  item.checkout.date_due | $KohaDates | $raw 
 #. %51$s:  END 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/catalogue/itemsearch_item.csv.inc:1
-#, fuzzy, c-format
+#, c-format
 msgid "%s %s %s %s %s %s %s %s %s \"%s %sby %s%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s%s%s\" "
-msgstr "%s %s %s %s %s %s %s %s %s \"%s %sby %s%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s%s%s\" "
+msgstr "%s %s %s %s %s %s %s %s %s \"%s %sod %s%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s%s%s\" "
 
 #. %1$s:  IF ( Koha.Preference( 'marcflavour' ) == 'UNIMARC' && biblio.author ) 
 #. %2$s:  END 
@@ -6642,9 +6642,8 @@ msgstr "Čtenář nemá žádné výpůjčky."
 
 #. I
 #: koha-tmpl/intranet-tmpl/prog/en/includes/circ-menu.inc:21
-#, fuzzy
 msgid "Staff patron"
-msgstr "Přidat zaměstnance"
+msgstr "Účet zaměstnance"
 
 #. I
 #: koha-tmpl/intranet-tmpl/prog/en/includes/circ-menu.inc:24
@@ -7115,9 +7114,9 @@ msgid "Cannot take patron photo."
 msgstr "Nelze pořídit fotografii čtenáře."
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/circ-menu.inc:290
-#, fuzzy, c-format
+#, c-format
 msgid "The patron must have a card number before a patron photo can be uploaded."
-msgstr "Před nahráním fotografie čtenáře musí mít přidělené číslo karty."
+msgstr "Před nahráním fotografie musí mít čtenář přidělené číslo karty."
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/circ-nav.inc:5
 #: koha-tmpl/intranet-tmpl/prog/en/includes/header.inc:20
@@ -8123,9 +8122,9 @@ msgid "Showing only records with available items"
 msgstr "Zobrazeny pouze záznamy s dostupnou jednotkou"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/facets.inc:37
-#, fuzzy, c-format
+#, c-format
 msgid "Show all records"
-msgstr "Zobrazit všechny objednávky"
+msgstr "Zobrazit všechny záznamy"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/facets.inc:39
 #, c-format
@@ -8781,9 +8780,9 @@ msgid "Desk: "
 msgstr "Výpůjční pult: "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/header.inc:160
-#, fuzzy, c-format
+#, c-format
 msgid "Register: "
-msgstr "Název pokladny"
+msgstr "Pokladna: "
 
 #. I
 #: koha-tmpl/intranet-tmpl/prog/en/includes/header.inc:194
