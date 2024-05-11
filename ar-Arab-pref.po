@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 23.12.00.055\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:04-0300\n"
-"PO-Revision-Date: 2024-04-22 03:00+0000\n"
+"PO-Revision-Date: 2024-05-12 03:00+0000\n"
 "Last-Translator: \"KnowledgeWare Technologies Est.\" <massoudalshareef@kwareict.com>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: ar-Arab\n"
@@ -12,7 +12,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
-"X-Generator: Weblate 5.4-dev\n"
+"X-Generator: Weblate 5.5.4-dev\n"
 "X-Pootle-Revision: 1\n"
 "X-Pootle-Path: /ar/22.11/ar-Arab-pref.po\n"
 
@@ -162,7 +162,7 @@ msgstr "السجلات النقدية مع نظام المحاسبة لتتبع 
 
 # Accounting > Features > UseCashRegisters
 msgid "accounting.pref#UseCashRegisters# <p class='text-danger'><strong>Warning:</strong> Enabling this setting will make the register a required field for all CASH type transactions; This includes SIP00 transactions, so please ensure your SIP configurations are updated to map a register to your SIP device.</p>"
-msgstr ""
+msgstr "<p class='text-danger'><strong>تحذير:</strong> سيؤدي تفعيل هذا الإعداد إلى جعل التسجيل حقلاً مطلوبًا لجميع المعاملات من نوع CASH؛ يتضمن هذا معاملات SIP00، لذا يرجى التأكد من تحديث تهيئات SIP الخاصة بك لتعيين سجل لجهاز SIP الخاص بك.</p>"
 
 # Accounting > Features > UseCashRegisters
 # Accounting > Features
@@ -476,15 +476,13 @@ msgstr "لا شيء"
 
 # Acquisitions > Policy > MarcFieldsToOrder
 # Acquisitions > Policy
-#, fuzzy
 msgid "acquisitions.pref#MarcFieldsToOrder# <p>For example:<br/>price: 947$a|947$c<br/>quantity: 969$h<br/>budget_code: 922$a</p>"
-msgstr "<br/>على سبيل المثال:<br/>السعر: 947$a|947$c<br/>الكمية: 969$h<br/>budget_code: 922$a"
+msgstr "<p>على سبيل المثال:<br/>السعر: 947$a|947$c<br/>الكمية: 969$h<br/>رمز الميزانية: 922$a</p>"
 
 # Acquisitions > Policy > MarcFieldsToOrder
 # Acquisitions > Policy
-#, fuzzy
 msgid "acquisitions.pref#MarcFieldsToOrder# <p>You can use the following fields: price, replacementprice, quantity, budget_code, discount, sort1, sort2</p>"
-msgstr "يمكنك استخدام الحقول التالية: السعر، الكمية، رمز_الميزانية، الخصم، فرز1، فرز 2"
+msgstr "<p>يمكنك استخدام الحقول التالية: السعر، سعر الاستبدال، الكمية، رمز_الميزانية، الخصم، الفرز1، الفرز2</p>"
 
 # Acquisitions > Policy > MarcFieldsToOrder
 # Acquisitions > Policy
@@ -499,7 +497,7 @@ msgstr "<br/> على سبيل المثال: <br/> الفرع المقتني: 975
 
 # Acquisitions > Policy > MarcItemFieldsToOrder
 msgid "acquisitions.pref#MarcItemFieldsToOrder# <p>If a field is missing or not mapped, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=MarcFieldsToOrder\">MarcFieldsToOrder</a> will be checked and used for that field (except quantity).</p>"
-msgstr ""
+msgstr "<p>إذا كان هناك حقل مفقود أو لم يتم تعيينه، فسيتم فحص <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=MarcFieldsToOrder\">MarcFieldsToOrder</a> واستخدامه لهذا الحقل (باستثناء الكمية).</p>"
 
 # Acquisitions > Policy > MarcItemFieldsToOrder
 # Acquisitions > Policy
@@ -4232,7 +4230,7 @@ msgstr "عند حساب الحد الأقصى لمدة تأخر التقاط ا�
 
 # Circulation > Holds policy > ExpireReservesMaxPickUpDelay
 msgid "circulation.pref#ExpireReservesMaxPickUpDelay# . If no address is defined here, the email will be sent to the library's reply-to address."
-msgstr ""
+msgstr ". إذا لم يتم تحديد عنوان هنا، فسيتم إرسال البريد الإلكتروني إلى عنوان الرد الخاص بالمكتبة."
 
 # Circulation > Holds policy > ExpireReservesMaxPickUpDelay
 # Circulation > Holds policy
@@ -4612,7 +4610,7 @@ msgstr "المستفيدين من استعارة مادة قد تتجاوز رس
 
 # Circulation > Checkout policy > ItemsDeniedRenewal
 msgid "circulation.pref#ItemsDeniedRenewal# <br /><strong>Configuration:</strong> <a href='/cgi-bin/koha/admin/authorised_values.pl?searchfield=CCODE'>Collections (CCODE)</a> | <a href='/cgi-bin/koha/admin/itemtypes.pl'>Item types</a>"
-msgstr ""
+msgstr "<br /><strong>التهيئة:</strong> <a href='/cgi-bin/koha/admin/authorised_values.pl?searchfield=CCODE'>المجموعات (CCODE)</a> | <a href='/cgi-bin/koha/admin/itemtypes.pl'>أنواع المواد</a>"
 
 # Circulation > Checkout policy > ItemsDeniedRenewal
 # Circulation > Checkout policy
@@ -5405,21 +5403,18 @@ msgstr "إدارج الجافاسكريبت التالي في كل الصفحا�
 
 # Circulation > Interface > AllowAllMessageDeletion
 # Circulation > Interface
-#, fuzzy
 msgid "circulation.pref#SIP2AddOpacMessagesToScreenMessage# Don't send"
-msgstr "عدم السماح"
+msgstr "عدم إرسال"
 
 # Circulation > Interface > AllowAllMessageDeletion
 # Circulation > Interface
-#, fuzzy
 msgid "circulation.pref#SIP2AddOpacMessagesToScreenMessage# OPAC patron messages in the SIP2 screen message field."
-msgstr "عدم السماح"
+msgstr "برسائل مستفيد الأوباك في حقل رسالة شاشة SIP2."
 
 # Circulation > Course reserves > UseCourseReserves
 # Circulation > Course reserves
-#, fuzzy
 msgid "circulation.pref#SIP2AddOpacMessagesToScreenMessage# Send"
-msgstr "استخدام"
+msgstr "إرسال"
 
 # Circulation > SIP2 > SIP2SortBinMapping
 msgid "circulation.pref#SIP2SortBinMapping# - 'branchcode' is the location where the checkin is being performed (i.e. branch assigned to SIP user)<br/>"
@@ -5443,11 +5438,11 @@ msgstr "'فرز سلة الفرز' هو قيمة الإعادة المتوقعة
 
 # Circulation > SIP2 > SIP2SortBinMapping
 msgid "circulation.pref#SIP2SortBinMapping# CPL:homebranch:ne:\\$holdingbranch:X - Will return sort bin 'X' for an item returned to CPL where the holdingbranch is not equal to the homebranch (i.e. any item belonging to a different branch than CPL).<br/>"
-msgstr ""
+msgstr "CPL:homebranch:ne:\\$holdingbranch:X - سيتم إرجاع سلة الفرز 'X' للمادة الذي تم إرجاعه إلى CPL حيث لا يساوي الفرع المقتني الفرع الرئيسي (أي أي مادة تنتمي إلى فرع مختلف عن CPL).<br/ >"
 
 # Circulation > SIP2 > SIP2SortBinMapping
 msgid "circulation.pref#SIP2SortBinMapping# CPL:itemcallnumber:<:339.6:3 - Will return sort bin 3 for an item with a callnumber less than 339.6 returned to CPL.<br/>"
-msgstr ""
+msgstr "CPL:itemcallnumber:<:339.6:3 - سيتم إرجاع سلة الفرز 3 لمادة برقم استدعاء أقل من 339.6 تم إرجاعه إلى CPL.<br/>"
 
 # Circulation > SIP2 > SIP2SortBinMapping
 msgid "circulation.pref#SIP2SortBinMapping# CPL:itype:eq:BOOK:1 - Will return sort bin 1 for an item of itemtype 'BOOK' returned to CPL.<br/>"
@@ -5455,7 +5450,7 @@ msgstr "‫ CPL:itype:eq:BOOK:1 - سيقوم بإعادة سلة الفرز 1 ل
 
 # Circulation > SIP2 > SIP2SortBinMapping
 msgid "circulation.pref#SIP2SortBinMapping# CPL:itype:eq:BOOK:ccode:eq:TEEN:5 - Will return sort bin 5 for an item of itemtype 'BOOK' and a ccode 'TEEN' returned to CPL.<br/><br/>"
-msgstr ""
+msgstr "CPL:itype:eq:BOOK:ccode:eq:TEEN:5 - سيتم إرجاع حاوية الفرز 5 لمادة من نوع المادة 'BOOK' وccode  'TEEN' الذي يتم إرجاعه إلى CPL."
 
 # Circulation > SIP2 > SIP2SortBinMapping
 # Circulation > Checkin policy
@@ -5887,13 +5882,11 @@ msgstr "ملاحظة: PROC و CART هما قيمتان خاصتان، لهذين
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateItemLocationOnCheckin# PROC: FIC - causes an item in the Processing center location to be updated into the Fiction location on check in.<br/>"
 msgstr "PROC: FIC - يسبب تحديث أي مادة في موقع مركز المعالجة إلى موقع الأدب عند الرد.<br/>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateItemLocationOnCheckin# PROC: _PERM_ - causes an item that is in the Processing center to be updated to it's permanent location.<br/><br/>"
 msgstr "PROC: _PERM_ -يسبب تحديث المادة الموجودة في مركز المعالجة إلى موقعها الدائم.<br/><br/>"
 
@@ -5914,9 +5907,8 @@ msgstr "هذه قائمة بأزواج القيم. القيمة الأولى م�
 
 # Circulation > Item bundles > BundleLostValue
 # Circulation > Return claims
-#, fuzzy
 msgid "circulation.pref#UpdateItemLocationOnCheckin# Valid values are <a href='/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOC'>LOC</a> authorised values, _BLANK_, _PERM_, and _ALL_.<br><br>"
-msgstr "استخدام قيمة استناد LOST"
+msgstr "القيم الصالحة هي <a href='/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOC'>LOC</a> قيم الاستناد، _BLANK_، و_PERM_، و_ALL_.<br><br>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
@@ -5935,13 +5927,11 @@ msgstr "أمثلة:<br/>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateItemLocationOnCheckout# FIC: GEN - causes an item in the Fiction location to be updated into the General stacks location on check out.<br/>"
 msgstr "FIC: GEN - يسبب تحديث أي مادة في موقع الأدب إلى موقع الأرفف العامة عند الرد.<br/>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateItemLocationOnCheckout# FIC: _BLANK_ - causes an item in location FIC to be updated to a blank location on check out.<br/>"
 msgstr "FIC: _BLANK_ -يسبب تحديث أي مادة في موقع FIC إلى موقع خالي عند الرد.<br/>"
 
@@ -5957,13 +5947,11 @@ msgstr "ملاحظة: PROC و CART هما قيمتان خاصتان، لهذين
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateItemLocationOnCheckout# PROC: FIC - causes an item in the Processing Center location to be updated into the Fiction location on check out.<br/>"
 msgstr "PROC: FIC - يسبب تحديث أي مادة في موقع مركز المعالجة إلى موقع الأدب عند الرد.<br/>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateItemLocationOnCheckout# PROC: _PERM_ - causes an item that is in the Processing Center to be updated to it's permanent location.<br/><br/>"
 msgstr "PROC: _PERM_ -يسبب تحديث المادة الموجودة في مركز المعالجة إلى موقعها الدائم.<br/><br/>"
 
@@ -6024,71 +6012,61 @@ msgstr "مثال: \"itemlost: 1\" لتعيين items.itemlost إلى 1 حين ت
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateNotForLoanStatusOnCheckin# &nbsp-1: 0<br/><br/>"
-msgstr "أمثلة:<br/>"
+msgstr "&nbsp-1: 0<br/><br/>"
 
 # Circulation > Checkin policy > UpdateNotForLoanStatusOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateNotForLoanStatusOnCheckin# &nbsp-1: ONLYMESSAGE<br/><br/>"
-msgstr "يجب أن يكون كل زوج من القيم على سطر منفصل."
+msgstr "&nbsp-1: ONLYMESSAGE<br/><br/>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateNotForLoanStatusOnCheckin# &nbsp1: 0<br/><br/>"
-msgstr "أمثلة:<br/>"
+msgstr "&nbsp1: 0<br/><br/>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateNotForLoanStatusOnCheckin# <strong>Examples:</strong><br/>"
-msgstr "أمثلة:<br/>"
+msgstr "<strong>أمثلة:</strong><br/>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateNotForLoanStatusOnCheckin# BK:<br/>"
-msgstr "أمثلة:<br/>"
+msgstr "BK:<br/>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateNotForLoanStatusOnCheckin# CR:<br/>"
-msgstr "أمثلة:<br/>"
+msgstr "CR:<br/>"
 
 # Circulation > Checkin policy > UpdateNotForLoanStatusOnCheckin
 msgid "circulation.pref#UpdateNotForLoanStatusOnCheckin# Each item type needs to be defined on a separate line on the left side of the colon (:).<br/>Each pair of not for loan values, for that item type, should be listed on separate lines below the item type, each indented by a leading space<br/><br/>"
-msgstr ""
+msgstr "يجب تحديد كل نوع مادة في سطر منفصل على الجانب الأيسر من النقطتين (:).<br/>يجب إدراج كل زوج من القيم غير المخصصة للإعارة، لنوع المادة هذا، في أسطر منفصلة أسفل نوع المادة، يتم وضع مسافة بادئة لكل منها بمسافة بادئة<br/><br/>"
 
 # Circulation > Checkin policy > UpdateNotForLoanStatusOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateNotForLoanStatusOnCheckin# ONLYMESSAGE can be used for showing only the not for loan description. E.g. '-1: ONLYMESSAGE'<br/><br/>"
-msgstr "يجب أن يكون كل زوج من القيم على سطر منفصل."
+msgstr "يمكن استخدام ONLYMESSAGE لإظهار وصف ليس الإعارة فقط. على سبيل المثال '-1: ONLYMESSAGE'<br/><br/>/>"
 
 # Circulation > Checkin policy > UpdateNotForLoanStatusOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateNotForLoanStatusOnCheckin# This is a list of item types and value pairs.<br/><br/>"
-msgstr "يجب أن يكون كل زوج من القيم على سطر منفصل."
+msgstr "هذه قائمة بأنواع المواد وأزواج القيم.<br/><br/>"
 
 # Circulation > Item bundles > BundleNotLoanValue
 # Circulation > Return claims
-#, fuzzy
 msgid "circulation.pref#UpdateNotForLoanStatusOnCheckin# Valid values are <a href='/cgi-bin/koha/admin/authorised_values.pl?searchfield=NOT_LOAN'>NOT_LOAN</a> authorized values and ONLYMESSAGE.<br/><br/>"
-msgstr "استخدام قيمة استناد LOST"
+msgstr "القيم الصالحة هي <a href='/cgi-bin/koha/admin/authorised_values.pl?searchfield=NOT_LOAN'>NOT_LOAN</a> قيم استناد وONLYMESSAGE.<br/><br/>"
 
 # Circulation > Checkin policy > UpdateNotForLoanStatusOnCheckin
 msgid "circulation.pref#UpdateNotForLoanStatusOnCheckin# When an item is checked in, if it's item type matches CR then when the value on the left (1) matches the items' not for loan value it will be updated to the value on the right.<br/><br/>The special term _ALL_ is used on the left side of the colon (:) to affect all item types, <strong>this does not override all other rules</strong><br/><br/>"
-msgstr ""
+msgstr "عند رد مادة، إذا كان نوع المادة يطابق CR، عندما تتطابق القيمة الموجودة على اليسار (1) مع قيمة المادة غير المخصصة للإعارة، سيتم تحديثها إلى القيمة الموجودة على اليمين.<br/><br/> يتم استخدام المصطلح الخاص _ALL_ على الجانب الأيسر من النقطتين (:) للتأثير على جميع أنواع المواد، <strong>لا يتخطى هذا جميع القواعد الأخرى</strong><br/><br/>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateNotForLoanStatusOnCheckin# _ALL_:<br/>"
-msgstr "أمثلة:<br/>"
+msgstr "UpdateNotForLoanStatusOnCheckin# _ALL_:<br/>"
 
 # Circulation > Checkout policy > UpdateNotForLoanStatusOnCheckout
 # Circulation > Checkin policy
@@ -6397,15 +6375,13 @@ msgstr "تفعيل"
 
 # Administration > Interface options > AddressForFailedOverdueNotices
 # Administration > Interface options
-#, fuzzy
 msgid "circulation.pref#emailLibrarianWhenHoldIsPlaced# The first email address set from this list will be used: library reply-to, library email, <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault'>ReplytoDefault</a>, <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress'>KohaAdminEmailAddress</a>."
-msgstr "إذا تم تركه فارغاً فسيرجع إلى أول عنوان معرّف في القائمة التالية: Library ReplyTo, Library Email, ReplytoDefault and KohaAdminEmailAddress"
+msgstr "سيتم استخدام عنوان البريد الإلكتروني الأول من هذه القائمة: الرد على المكتبة، البريد الإلكتروني للمكتبة، <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault'>ReplytoDefault</a> , <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress'>KohaAdminEmailAddress</a>."
 
 # Circulation > Holds policy > emailLibrarianWhenHoldIsPlaced
 # Circulation > Holds policy
-#, fuzzy
 msgid "circulation.pref#emailLibrarianWhenHoldIsPlaced# sending an email to the patron's library whenever a hold request is placed."
-msgstr "إرسال بريد الكتروني إلى عنوان البريد الالكتروني لإدارة كوها حين وضع طلب حجز."
+msgstr "إرسال بريد إلكتروني إلى مكتبة المستفيد كلما تم وضع طلب الحجز."
 
 # Circulation > Fines Policy > finesCalendar
 # Circulation > Fines Policy
@@ -6503,7 +6479,7 @@ msgstr "حذف الرقم الأول من نمط T-prefix"
 
 # Circulation > Interface > itemBarcodeInputFilter
 msgid "circulation.pref#itemBarcodeInputFilter# scanned item barcodes. Mind that any leading or trailing whitespace in a barcode gets removed before this filter."
-msgstr ""
+msgstr "اأرقام الباركود للمواد الممسوحة ضوئيًا. ضع في اعتبارك أنه تتم إزالة أي مسافة بيضاء بادئة أو لاحقة في الباركود قبل هذا المنقح."
 
 # Circulation > Checkout policy > maxoutstanding
 # Circulation > Checkout policy
@@ -7425,7 +7401,6 @@ msgstr "مطلوب"
 
 # Enhanced content > OverDrive > OverDriveCirculation
 # Enhanced content > OverDrive
-#, fuzzy
 msgid "enhanced_content.pref#OverDriveCirculation# card number"
 msgstr "رقم البطاقة"
 
@@ -8027,7 +8002,6 @@ msgstr "سير العمل"
 
 # Interlibrary loans > Features > CirculateILL
 # Circulation > Interlibrary loans
-#, fuzzy
 msgid "interlibrary_loans.pref#CirculateILL# Disable"
 msgstr "تعطيل"
 
@@ -8038,39 +8012,33 @@ msgstr "تفعيل"
 
 # Interlibrary loans > Features > CirculateILL
 # Circulation > Interlibrary loans
-#, fuzzy
 msgid "interlibrary_loans.pref#CirculateILL# the circulation of ILL requested items."
 msgstr "إعارة مواد الإعارة البينية المطلوبة."
 
 # Interlibrary loans > Features > ILLCheckAvailability
 # Circulation > Interlibrary loans
-#, fuzzy
 msgid "interlibrary_loans.pref#ILLCheckAvailability# Check"
 msgstr "تحديد"
 
 # Interlibrary loans > Features > ILLCheckAvailability
 # Circulation > Interlibrary loans
-#, fuzzy
 msgid "interlibrary_loans.pref#ILLCheckAvailability# Don't check"
 msgstr "عدم تحديد"
 
 # Interlibrary loans > Features > ILLCheckAvailability
 # Circulation > Interlibrary loans
-#, fuzzy
 msgid "interlibrary_loans.pref#ILLCheckAvailability# external sources for availability during the request process."
-msgstr "مصادر خارجية للإتاحة أثناء عملية الطلب"
+msgstr "مصادر خارجية للإتاحة أثناء عملية الطلب."
 
 # Interlibrary loans > Notifications > ILLDefaultStaffEmail
 # Circulation > Interlibrary loans > ILLDefaultStaffEmail
-#, fuzzy
 msgid "interlibrary_loans.pref#ILLDefaultStaffEmail# Fallback email address for staff ILL notices to be sent to in the absence of a library address:"
 msgstr "عنوان البريد الإلكتروني الاحتياطي لإخطارات موظفي الإعارة البينية ليتم إرسالها في حالة عدم وجود عنوان مكتبة:"
 
 # Interlibrary loans > Features > ILLHiddenRequestStatuses
 # Circulation > Interlibrary loans
-#, fuzzy
 msgid "interlibrary_loans.pref#ILLHiddenRequestStatuses# (separated with |). If left empty, all ILL requests will be displayed. The request codes are defined in the backends and additional aliases can be configured via the <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=ILL_STATUS_ALIAS\">ILL_STATUS_ALIAS</a> authorized value category."
-msgstr "(مفصول بعلامة |). إذا تم تركه فارغاً، سيتم عرض كل طلبات الإعارة البينية."
+msgstr "(مفصول بعلامة |). إذا تم تركه فارغاً، سيتم عرض كل طلبات الإعارة البينية. يتم تعريف رموز الطلب في الواجهات الخلفية ويمكن تهيئة أسماء بديلة إضافية عبر فئة قيم الاستناد <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=ILL_STATUS_ALIAS\">ILL_STATUS_ALIAS</a>"
 
 # Interlibrary loans > Features > ILLHiddenRequestStatuses
 # Circulation > Interlibrary loans
@@ -8631,9 +8599,8 @@ msgstr "متصفح الرف"
 
 # OPAC
 # OPAC > Privacy
-#, fuzzy
 msgid "opac.pref Suggestions"
-msgstr "السماح"
+msgstr "مقترحات"
 
 # OPAC > Privacy > AllowPatronToSetCheckoutsVisibilityForGuarantor
 # OPAC > Privacy
@@ -8796,9 +8763,8 @@ msgstr "اختر عنوان البريد الإلكتروني الذي سيتم 
 
 # OPAC > Self registration and modification > EmailPatronRegistrations
 # Acquisitions > Policy
-#, fuzzy
 msgid "opac.pref#EmailPatronRegistrations# EmailAddressForPatronRegistrations"
-msgstr "EmailAddressForSuggestions"
+msgstr "EmailAddressForPatronRegistrations"
 
 # OPAC > Self registration and modification > EmailPatronRegistrations
 # Acquisitions > Policy
@@ -9467,9 +9433,8 @@ msgstr "فتح الموقع الالكتروني في نافذة جديدة."
 
 # Administration > Login options > AutoLocation
 # Administration > Login options
-#, fuzzy
 msgid "opac.pref#OPACUserCSS# <br><strong>NOTE:</strong> Library specific CSS can be defined in <a href='/cgi-bin/koha/admin/branches.pl'>library administration</a>."
-msgstr "<a href=\"/cgi-bin/koha/admin/branches.pl\">رابط لادارة المكتبة</a>"
+msgstr "<br><strong>ملاحظة:</strong> يمكن تعريف CSS خاص بالمكتبة في <a href='/cgi-bin/koha/admin/branches.pl'>إدارة المكتبة</a>."
 
 # OPAC > Appearance > OPACUserCSS
 # OPAC > Appearance
@@ -9478,9 +9443,8 @@ msgstr "ضمن كود CSS التالي في كل صفحات واجهة المس�
 
 # Administration > Login options > AutoLocation
 # Administration > Login options
-#, fuzzy
 msgid "opac.pref#OPACUserJS# <br><strong>NOTE:</strong> Library specific JS can be defined in <a href='/cgi-bin/koha/admin/branches.pl'>library administration</a>."
-msgstr "<a href=\"/cgi-bin/koha/admin/branches.pl\">رابط لادارة المكتبة</a>"
+msgstr "<br><strong>ملاحظة:</strong> يمكن تعريف JS الخاص بالمكتبة في <a href='/cgi-bin/koha/admin/branches.pl'>إدارة المكتبة</a>."
 
 # OPAC > Appearance > OPACUserJS
 # OPAC > Appearance
@@ -10530,45 +10494,44 @@ msgstr "أن يقوم المستفيد ذاتي التسجيل بتأكيد نف
 
 # OPAC > Policy > PurgeListShareInvitesOlderThan
 msgid "opac.pref#PurgeListShareInvitesOlderThan# </ul>"
-msgstr ""
+msgstr "PurgeListShareInvitesOlderThan# </ul>"
 
 # OPAC > Policy > PurgeListShareInvitesOlderThan
 msgid "opac.pref#PurgeListShareInvitesOlderThan# <li>First priority: Use the --list-invites parameter when the cleanup_database.pl cronjob is run with a --list-invites parameter defining a number of days.</li>"
-msgstr ""
+msgstr "<li>الأولوية الأولى: استخدم المعلمة --list-invites عند تشغيل مهمة الكرون cleanup_database.pl باستخدام المعلمة --list-invites التي تحدد عدد الأيام.</li>"
 
 # OPAC > Policy > PurgeListShareInvitesOlderThan
 msgid "opac.pref#PurgeListShareInvitesOlderThan# <li>Second priority: Use the PurgeListShareInvitesOlderThan system preference when it contains a value.</li>"
-msgstr ""
+msgstr "<li>الأولوية الثانية: استخدم تفضيل النظام PurgeListShareInvitesOlderThan عندما يحتوي على قيمة.</li>"
 
 # OPAC > Policy > PurgeListShareInvitesOlderThan
 msgid "opac.pref#PurgeListShareInvitesOlderThan# <li>Third priority: Use a default of 14 days when the cleanup_database.pl cronjob is run with a --list-invites parameter, but no value AND the PurgeListShareInvitesOlderThan system preference is empty.</li>"
-msgstr ""
+msgstr "<li>الأولوية الثالثة: استخدم الإعداد الافتراضي وهو 14 يومًا عند تشغيل مهمة الكرون cleanup_database.pl باستخدام معلمة --list-invites، ولكن بدون قيمة ويكون تفضيل النظام PurgeListShareInvitesOlderThan فارغًا.</li>"
 
 # OPAC > Policy > PurgeListShareInvitesOlderThan
 msgid "opac.pref#PurgeListShareInvitesOlderThan# <p><strong>WARNING</strong>: Unaccepted private list shares are deleted using these priorities:"
-msgstr ""
+msgstr "<p><strong>تحذير</strong>: يتم حذف مشاركات القائمة الخاصة غير المقبولة باستخدام هذه الأولويات:"
 
 # OPAC > Policy > PurgeListShareInvitesOlderThan
 msgid "opac.pref#PurgeListShareInvitesOlderThan# <p>Example: [14] Deletes unaccepted private list share invites older than 14 days.</p>"
-msgstr ""
+msgstr "<p>مثال: [14] حذف دعوات مشاركة القائمة الخاصة غير المقبولة التي مر عليها أكثر من 14 يومًا.</p>"
 
 # OPAC > Self registration and modification > PatronSelfRegistrationVerifyByEmail
 # OPAC > Self registration and modification
-#, fuzzy
 msgid "opac.pref#PurgeListShareInvitesOlderThan# <strong>NOTE:</strong> This system preference requires the <code>misc/cronjobs/cleanup_database.pl</code> cronjob. Ask your system administrator to schedule it."
 msgstr "<br><strong>ملاحظة:</strong>يتطلب هذا التفضيل الكرون <code>misc/cronjobs/cleanup_database.pl</code> اطلب من مدير نظامك جدولته."
 
 # OPAC > Policy > PurgeListShareInvitesOlderThan
 msgid "opac.pref#PurgeListShareInvitesOlderThan# <ul>"
-msgstr ""
+msgstr "<ul>"
 
 # OPAC > Policy > PurgeListShareInvitesOlderThan
 msgid "opac.pref#PurgeListShareInvitesOlderThan# The cleanup_database.pl cronjob automatically deletes unaccepted private list share invites after"
-msgstr ""
+msgstr "يقوم الكرون Cleanup_database.pl تلقائيًا بحذف دعوات مشاركة القائمة الخاصة غير المقبولة بعد ذلك"
 
 # OPAC > Policy > PurgeListShareInvitesOlderThan
 msgid "opac.pref#PurgeListShareInvitesOlderThan# days."
-msgstr ""
+msgstr "يوماً."
 
 # OPAC > Features > QuoteOfTheDay
 # OPAC > Features
@@ -11198,9 +11161,8 @@ msgstr "العنوان الرئيسي"
 
 # Patrons > Patron forms > CollapseFieldsPatronAddForm
 # Patrons > Patron forms
-#, fuzzy
 msgid "patrons.pref#CollapseFieldsPatronAddForm# Non-patron guarantor"
-msgstr "هوية المستفيد"
+msgstr "كفيل غير مستفيد"
 
 # Patrons > Patron forms > CollapseFieldsPatronAddForm
 # Patrons > Patron forms
@@ -11214,9 +11176,8 @@ msgstr "إشارات حساب المستفيد (المستفيدين (المست
 
 # Patrons > Patron forms > CollapseFieldsPatronAddForm
 # Patrons > Patron forms
-#, fuzzy
 msgid "patrons.pref#CollapseFieldsPatronAddForm# Patron guarantor"
-msgstr "هوية المستفيد"
+msgstr "كفيل مستفيد"
 
 # Patrons > Patron forms > CollapseFieldsPatronAddForm
 # Patrons > Patron forms
@@ -11282,7 +11243,7 @@ msgstr "يحتوي على"
 
 # Patrons > General > DefaultPatronSearchMethod
 msgid "patrons.pref#DefaultPatronSearchMethod# Enable this search method to determine whether to use 'starts with' or 'contains' for all patron searches, including auto-complete."
-msgstr ""
+msgstr "تفعيل طريقة البحث هذه لتحديد ما إذا كان سيتم استخدام \"يبدأ بـ\" أو \"يحتوي على\" لجميع عمليات بحث المستفيد، بما في ذلك الإكمال التلقائي."
 
 # Patrons > General > DefaultPatronSearchMethod
 msgid "patrons.pref#DefaultPatronSearchMethod# Starts with"
@@ -11326,9 +11287,8 @@ msgid "patrons.pref#EmailFieldPrimary# alternate email"
 msgstr "البريد الإلكتروني البديل"
 
 # Patrons > Notices and notifications
-#, fuzzy
 msgid "patrons.pref#EmailFieldPrimary# card number"
-msgstr "رقم البطاقة كـ"
+msgstr "رقم البطاقة"
 
 # Patrons > Notices and notifications > EmailFieldPrimary
 msgid "patrons.pref#EmailFieldPrimary# first valid email address"
@@ -12192,9 +12152,8 @@ msgstr "تجديد مادة"
 
 # Patrons > General > TrackLastPatronActivity
 # Patrons > General
-#, fuzzy
 msgid "patrons.pref#TrackLastPatronActivityTriggers# Select which patron activities should be tracked to signify patron activity. Each time that one of these activities occurs, borrowers.lastseen will update with the current date and time."
-msgstr "في كل مرة سيقوم بها المستفيد بالاتصال، سيتم تحديث borrowers.lastseen بالوقت الحالي."
+msgstr "حدد أنشطة المستفيد التي يجب تتبعها للدلالة على نشاط المستفيد. في كل مرة يتم فيها حدوث أحد هذه الأنشطة، سيتم تحديثborders.lastseen بالتاريخ والوقت الحاليين."
 
 # Patrons > Privacy > UnsubscribeReflectionDelay
 # Patrons > Privacy
@@ -12363,7 +12322,7 @@ msgstr "استخدم قيمة الاستناد <a href=\"/cgi-bin/koha/admin/aut
 
 # Preservation > Interface > PreservationNotForLoanDefaultTrainIn
 msgid "preservation.pref#PreservationNotForLoanDefaultTrainIn# to apply to items added to a train."
-msgstr ""
+msgstr "للتطبيق على المواد المضافة إلى القطار."
 
 # Circulation > Item bundles > BundleNotLoanValue
 # Circulation > Return claims
@@ -12372,7 +12331,7 @@ msgstr "استخدم قيمة استناد <a href=\"/cgi-bin/koha/admin/authori
 
 # Preservation > Interface > PreservationNotForLoanWaitingListIn
 msgid "preservation.pref#PreservationNotForLoanWaitingListIn# to apply to items added to the waiting list."
-msgstr ""
+msgstr "للتطبيق على المواد المضافة إلى قائمة الانتظار."
 
 # Searching
 msgid "searching.pref"
