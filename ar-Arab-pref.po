@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 22.11.16.000\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2013-05-10 19:14+0200\n"
-"PO-Revision-Date: 2024-04-22 03:15+0000\n"
+"PO-Revision-Date: 2024-05-12 03:13+0000\n"
 "Last-Translator: \"KnowledgeWare Technologies Est.\" <massoudalshareef@kwareict.com>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: ar-Arab\n"
@@ -12,7 +12,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
-"X-Generator: Weblate 5.4-dev\n"
+"X-Generator: Weblate 5.5.4-dev\n"
 "X-Pootle-Path: /ar/22.11/ar-Arab-pref.po\n"
 "X-Pootle-Revision: 1\n"
 
@@ -176,7 +176,7 @@ msgid ""
 "all CASH type transactions; This includes SIP00 transactions, so please "
 "ensure your SIP configurations are updated to map a register to your SIP "
 "device.</p>"
-msgstr ""
+msgstr "<p class='text-danger'><strong>تحذير:</strong> سيؤدي تفعيل هذا الإعداد إلى جعل التسجيل حقلاً مطلوبًا لجميع المعاملات من نوع CASH؛ يتضمن هذا معاملات SIP00، لذا يرجى التأكد من تحديث تهيئات SIP الخاصة بك لتعيين سجل لجهاز SIP الخاص بك.</p>"
 
 # Accounting > Features
 msgid "accounting.pref#UseCashRegisters# Don't use"
@@ -4843,7 +4843,7 @@ msgstr "عند حساب الحد الأقصى لمدة تأخر التقاط ا�
 msgid ""
 "circulation.pref#ExpireReservesMaxPickUpDelay# . If no address is defined "
 "here, the email will be sent to the library's reply-to address."
-msgstr ""
+msgstr ". إذا لم يتم تحديد عنوان هنا، فسيتم إرسال البريد الإلكتروني إلى عنوان الرد الخاص بالمكتبة."
 
 # Circulation > Holds policy
 msgid ""
@@ -6998,7 +6998,7 @@ msgid ""
 "circulation.pref#itemBarcodeInputFilter# scanned item barcodes. Mind that "
 "any leading or trailing whitespace in a barcode gets removed before this "
 "filter."
-msgstr ""
+msgstr "اأرقام الباركود للمواد الممسوحة ضوئيًا. ضع في اعتبارك أنه تتم إزالة أي مسافة بيضاء بادئة أو لاحقة في الباركود قبل هذا المنقح."
 
 # Circulation > Checkout policy
 msgid ""
@@ -8476,7 +8476,6 @@ msgid "interlibrary_loans.pref OPAC"
 msgstr "الأوباك"
 
 # Circulation > Interlibrary loans
-#, fuzzy
 msgid "interlibrary_loans.pref#CirculateILL# Disable"
 msgstr "تعطيل"
 
@@ -8485,47 +8484,38 @@ msgid "interlibrary_loans.pref#CirculateILL# Enable"
 msgstr "تفعيل"
 
 # Circulation > Interlibrary loans
-#, fuzzy
 msgid ""
 "interlibrary_loans.pref#CirculateILL# the circulation of ILL requested items."
 msgstr "إعارة مواد الإعارة البينية المطلوبة."
 
 # Circulation > Interlibrary loans
-#, fuzzy
 msgid "interlibrary_loans.pref#ILLCheckAvailability# Check"
 msgstr "تحديد"
 
 # Circulation > Interlibrary loans
-#, fuzzy
 msgid "interlibrary_loans.pref#ILLCheckAvailability# Don't check"
 msgstr "عدم تحديد"
 
 # Circulation > Interlibrary loans
-#, fuzzy
 msgid ""
 "interlibrary_loans.pref#ILLCheckAvailability# external sources for "
 "availability during the request process."
-msgstr "مصادر خارجية للإتاحة أثناء عملية الطلب"
+msgstr "مصادر خارجية للإتاحة أثناء عملية الطلب."
 
 # Circulation > Interlibrary loans > ILLDefaultStaffEmail
-#, fuzzy
 msgid ""
 "interlibrary_loans.pref#ILLDefaultStaffEmail# Fallback email address for "
 "staff ILL notices to be sent to in the absence of a library address:"
-msgstr ""
-"عنوان البريد الإلكتروني الاحتياطي لإخطارات موظفي الإعارة البينية ليتم "
-"إرسالها في حالة عدم وجود عنوان مكتبة:"
+msgstr "عنوان البريد الإلكتروني الاحتياطي لإخطارات موظفي الإعارة البينية ليتم إرسالها في حالة عدم وجود عنوان مكتبة:"
 
 # Circulation > Interlibrary loans
-#, fuzzy
 msgid ""
 "interlibrary_loans.pref#ILLHiddenRequestStatuses# (separated with |). If "
 "left empty, all ILL requests will be displayed. The request codes are "
 "defined in the backends and additional aliases can be configured via the <a "
 "href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=ILL_STATUS_ALIAS"
 "\">ILL_STATUS_ALIAS</a> authorized value category."
-msgstr ""
-"(مفصول بعلامة |). إذا تم تركه فارغاً، سيتم عرض كل طلبات الإعارة البينية."
+msgstr "(مفصول بعلامة |). إذا تم تركه فارغاً، سيتم عرض كل طلبات الإعارة البينية. يتم تعريف رموز الطلب في الواجهات الخلفية ويمكن تهيئة أسماء بديلة إضافية عبر فئة قيم الاستناد <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=ILL_STATUS_ALIAS\">ILL_STATUS_ALIAS</a>"
 
 # Circulation > Interlibrary loans
 msgid ""
@@ -8944,9 +8934,8 @@ msgid "opac.pref Shelf browser"
 msgstr "متصفح الرف"
 
 # OPAC > Privacy
-#, fuzzy
 msgid "opac.pref Suggestions"
-msgstr "السماح"
+msgstr "مقترحات"
 
 # OPAC > Privacy
 msgid "opac.pref#AllowPatronToSetCheckoutsVisibilityForGuarantor# Allow"
@@ -9139,9 +9128,8 @@ msgid ""
 msgstr "اختر عنوان البريد الإلكتروني الذي سيتم إرسال التسجيلات الذاتية للمستفيد الجديد إليه: "
 
 # Acquisitions > Policy
-#, fuzzy
 msgid "opac.pref#EmailPatronRegistrations# EmailAddressForPatronRegistrations"
-msgstr "EmailAddressForSuggestions"
+msgstr "EmailAddressForPatronRegistrations"
 
 # Acquisitions > Policy
 msgid "opac.pref#EmailPatronRegistrations# KohaAdminEmailAddress"
