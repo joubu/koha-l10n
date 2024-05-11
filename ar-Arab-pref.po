@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 23.05.10.000\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:04-0300\n"
-"PO-Revision-Date: 2024-04-22 03:11+0000\n"
+"PO-Revision-Date: 2024-05-12 03:09+0000\n"
 "Last-Translator: \"KnowledgeWare Technologies Est.\" <massoudalshareef@kwareict.com>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: ar-Arab\n"
@@ -12,7 +12,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
-"X-Generator: Weblate 5.4-dev\n"
+"X-Generator: Weblate 5.5.4-dev\n"
 "X-Pootle-Revision: 1\n"
 "X-Pootle-Path: /ar/22.11/ar-Arab-pref.po\n"
 
@@ -162,7 +162,7 @@ msgstr "السجلات النقدية مع نظام المحاسبة لتتبع 
 
 # Accounting > Features > UseCashRegisters
 msgid "accounting.pref#UseCashRegisters# <p class='text-danger'><strong>Warning:</strong> Enabling this setting will make the register a required field for all CASH type transactions; This includes SIP00 transactions, so please ensure your SIP configurations are updated to map a register to your SIP device.</p>"
-msgstr ""
+msgstr "<p class='text-danger'><strong>تحذير:</strong> سيؤدي تفعيل هذا الإعداد إلى جعل التسجيل حقلاً مطلوبًا لجميع المعاملات من نوع CASH؛ يتضمن هذا معاملات SIP00، لذا يرجى التأكد من تحديث تهيئات SIP الخاصة بك لتعيين سجل لجهاز SIP الخاص بك.</p>"
 
 # Accounting > Features > UseCashRegisters
 # Accounting > Features
@@ -408,15 +408,13 @@ msgstr "لا شيء"
 
 # Acquisitions > Policy > MarcFieldsToOrder
 # Acquisitions > Policy
-#, fuzzy
 msgid "acquisitions.pref#MarcFieldsToOrder# <p>For example:<br/>price: 947$a|947$c<br/>quantity: 969$h<br/>budget_code: 922$a</p>"
-msgstr "<br/>على سبيل المثال:<br/>السعر: 947$a|947$c<br/>الكمية: 969$h<br/>budget_code: 922$a"
+msgstr "<p>على سبيل المثال:<br/>السعر: 947$a|947$c<br/>الكمية: 969$h<br/>رمز الميزانية: 922$a</p>"
 
 # Acquisitions > Policy > MarcFieldsToOrder
 # Acquisitions > Policy
-#, fuzzy
 msgid "acquisitions.pref#MarcFieldsToOrder# <p>You can use the following fields: price, replacementprice, quantity, budget_code, discount, sort1, sort2</p>"
-msgstr "يمكنك استخدام الحقول التالية: السعر، الكمية، رمز_الميزانية، الخصم، فرز1، فرز 2"
+msgstr "<p>يمكنك استخدام الحقول التالية: السعر، سعر الاستبدال، الكمية، رمز_الميزانية، الخصم، الفرز1، الفرز2</p>"
 
 # Acquisitions > Policy > MarcFieldsToOrder
 # Acquisitions > Policy
@@ -425,19 +423,17 @@ msgstr "قم بضبط قيم التخطيط لسطر الطلبية الجديد
 
 # Acquisitions > Policy > MarcItemFieldsToOrder
 # Acquisitions > Policy
-#, fuzzy
 msgid "acquisitions.pref#MarcItemFieldsToOrder# <p>For example:<br/>holdingbranch: 975$b<br/>itype: 975$9|975$z</p>"
-msgstr "<br/> على سبيل المثال: <br/> الفرع المقتني: 975$b <br/> النوع: 975$9|975$z"
+msgstr "<p>على سبيل المثال:<br/>الفرع المقتني: 975$b<br/>نوع المادة: 975$9|975$z</p>"
 
 # Acquisitions > Policy > MarcItemFieldsToOrder
 msgid "acquisitions.pref#MarcItemFieldsToOrder# <p>If a field is missing or not mapped, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=MarcFieldsToOrder\">MarcFieldsToOrder</a> will be checked and used for that field (except quantity).</p>"
-msgstr ""
+msgstr "<p>إذا كان هناك حقل مفقود أو لم يتم تعيينه، فسيتم فحص <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=MarcFieldsToOrder\">MarcFieldsToOrder</a> واستخدامه لهذا الحقل (باستثناء الكمية).</p>"
 
 # Acquisitions > Policy > MarcItemFieldsToOrder
 # Acquisitions > Policy
-#, fuzzy
 msgid "acquisitions.pref#MarcItemFieldsToOrder# <p>You can use the following fields: homebranch, holdingbranch, itype, nonpublic_note, public_note, loc, ccode, notforloan, uri, copyno, price, replacementprice and itemcallnumber. Special fields: quantity and budget_code</p>"
-msgstr "يمكنك استخدام الحقول التالية: homebranch, holdingbranch, itype, nonpublic_note, public_note, loc, ccode, notforloan, uri, copyno, price, replacementprice and itemcallnumber. الحقول الخاصة: quantity and budget_code"
+msgstr "<p>يمكنك استخدام الحقول التالية: homebranch، وholdbranch، وitype، وnonpublic_note، وpublic_note، وloc، وccode، وnotforloan، وuri، وcopyno، price، وReplacementprice، وitemcallnumber. الحقول الخاصة: الكمية ورمز الميزانية</p>"
 
 # Acquisitions > Policy > MarcItemFieldsToOrder
 # Acquisitions > Policy
@@ -4884,7 +4880,7 @@ msgstr "عند حساب الحد الأقصى لمدة تأخر التقاط ا�
 
 # Circulation > Holds policy > ExpireReservesMaxPickUpDelay
 msgid "circulation.pref#ExpireReservesMaxPickUpDelay# . If no address is defined here, the email will be sent to the library's reply-to address."
-msgstr ""
+msgstr ". إذا لم يتم تحديد عنوان هنا، فسيتم إرسال البريد الإلكتروني إلى عنوان الرد الخاص بالمكتبة."
 
 # Circulation > Holds policy > ExpireReservesMaxPickUpDelay
 # Circulation > Holds policy
@@ -6849,15 +6845,13 @@ msgstr "تفعيل"
 
 # Administration > Interface options > AddressForFailedOverdueNotices
 # Administration > Interface options
-#, fuzzy
 msgid "circulation.pref#emailLibrarianWhenHoldIsPlaced# The first email address set from this list will be used: library reply-to, library email, <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault'>ReplytoDefault</a>, <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress'>KohaAdminEmailAddress</a>."
-msgstr "إذا تم تركه فارغاً فسيرجع إلى أول عنوان معرّف في القائمة التالية: Library ReplyTo, Library Email, ReplytoDefault and KohaAdminEmailAddress"
+msgstr "سيتم استخدام عنوان البريد الإلكتروني الأول من هذه القائمة: الرد على المكتبة، البريد الإلكتروني للمكتبة، <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault'>ReplytoDefault</a> , <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress'>KohaAdminEmailAddress</a>."
 
 # Circulation > Holds policy > emailLibrarianWhenHoldIsPlaced
 # Circulation > Holds policy
-#, fuzzy
 msgid "circulation.pref#emailLibrarianWhenHoldIsPlaced# sending an email to the patron's library whenever a hold request is placed."
-msgstr "إرسال بريد الكتروني إلى عنوان البريد الالكتروني لإدارة كوها حين وضع طلب حجز."
+msgstr "إرسال بريد إلكتروني إلى مكتبة المستفيد كلما تم وضع طلب الحجز."
 
 # Circulation > Fines Policy > finesCalendar
 # Circulation > Fines Policy
@@ -6955,7 +6949,7 @@ msgstr "حذف الرقم الأول من نمط T-prefix"
 
 # Circulation > Interface > itemBarcodeInputFilter
 msgid "circulation.pref#itemBarcodeInputFilter# scanned item barcodes. Mind that any leading or trailing whitespace in a barcode gets removed before this filter."
-msgstr ""
+msgstr "اأرقام الباركود للمواد الممسوحة ضوئيًا. ضع في اعتبارك أنه تتم إزالة أي مسافة بيضاء بادئة أو لاحقة في الباركود قبل هذا المنقح."
 
 # Circulation > Checkout policy > maxoutstanding
 # Circulation > Checkout policy
@@ -8473,7 +8467,6 @@ msgstr "الأوباك"
 
 # Interlibrary loans > Features > CirculateILL
 # Circulation > Interlibrary loans
-#, fuzzy
 msgid "interlibrary_loans.pref#CirculateILL# Disable"
 msgstr "تعطيل"
 
@@ -8484,39 +8477,33 @@ msgstr "تفعيل"
 
 # Interlibrary loans > Features > CirculateILL
 # Circulation > Interlibrary loans
-#, fuzzy
 msgid "interlibrary_loans.pref#CirculateILL# the circulation of ILL requested items."
 msgstr "إعارة مواد الإعارة البينية المطلوبة."
 
 # Interlibrary loans > Features > ILLCheckAvailability
 # Circulation > Interlibrary loans
-#, fuzzy
 msgid "interlibrary_loans.pref#ILLCheckAvailability# Check"
 msgstr "تحديد"
 
 # Interlibrary loans > Features > ILLCheckAvailability
 # Circulation > Interlibrary loans
-#, fuzzy
 msgid "interlibrary_loans.pref#ILLCheckAvailability# Don't check"
 msgstr "عدم تحديد"
 
 # Interlibrary loans > Features > ILLCheckAvailability
 # Circulation > Interlibrary loans
-#, fuzzy
 msgid "interlibrary_loans.pref#ILLCheckAvailability# external sources for availability during the request process."
-msgstr "مصادر خارجية للإتاحة أثناء عملية الطلب"
+msgstr "مصادر خارجية للإتاحة أثناء عملية الطلب."
 
 # Interlibrary loans > Notifications > ILLDefaultStaffEmail
 # Circulation > Interlibrary loans > ILLDefaultStaffEmail
-#, fuzzy
 msgid "interlibrary_loans.pref#ILLDefaultStaffEmail# Fallback email address for staff ILL notices to be sent to in the absence of a library address:"
 msgstr "عنوان البريد الإلكتروني الاحتياطي لإخطارات موظفي الإعارة البينية ليتم إرسالها في حالة عدم وجود عنوان مكتبة:"
 
 # Interlibrary loans > Features > ILLHiddenRequestStatuses
 # Circulation > Interlibrary loans
-#, fuzzy
 msgid "interlibrary_loans.pref#ILLHiddenRequestStatuses# (separated with |). If left empty, all ILL requests will be displayed. The request codes are defined in the backends and additional aliases can be configured via the <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=ILL_STATUS_ALIAS\">ILL_STATUS_ALIAS</a> authorized value category."
-msgstr "(مفصول بعلامة |). إذا تم تركه فارغاً، سيتم عرض كل طلبات الإعارة البينية."
+msgstr "(مفصول بعلامة |). إذا تم تركه فارغاً، سيتم عرض كل طلبات الإعارة البينية. يتم تعريف رموز الطلب في الواجهات الخلفية ويمكن تهيئة أسماء بديلة إضافية عبر فئة قيم الاستناد <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=ILL_STATUS_ALIAS\">ILL_STATUS_ALIAS</a>"
 
 # Interlibrary loans > Features > ILLHiddenRequestStatuses
 # Circulation > Interlibrary loans
@@ -9001,9 +8988,8 @@ msgstr "متصفح الرف"
 
 # OPAC
 # OPAC > Privacy
-#, fuzzy
 msgid "opac.pref Suggestions"
-msgstr "السماح"
+msgstr "مقترحات"
 
 # OPAC > Privacy > AllowPatronToSetCheckoutsVisibilityForGuarantor
 # OPAC > Privacy
@@ -9166,9 +9152,8 @@ msgstr "اختر عنوان البريد الإلكتروني الذي سيتم 
 
 # OPAC > Self registration and modification > EmailPatronRegistrations
 # Acquisitions > Policy
-#, fuzzy
 msgid "opac.pref#EmailPatronRegistrations# EmailAddressForPatronRegistrations"
-msgstr "EmailAddressForSuggestions"
+msgstr "EmailAddressForPatronRegistrations"
 
 # OPAC > Self registration and modification > EmailPatronRegistrations
 # Acquisitions > Policy
@@ -11496,9 +11481,8 @@ msgstr "العنوان الرئيسي"
 
 # Patrons > Patron forms > CollapseFieldsPatronAddForm
 # Patrons > Patron forms
-#, fuzzy
 msgid "patrons.pref#CollapseFieldsPatronAddForm# Non-patron guarantor"
-msgstr "هوية المستفيد"
+msgstr "كفيل غير مستفيد"
 
 # Patrons > Patron forms > CollapseFieldsPatronAddForm
 # Patrons > Patron forms
@@ -11512,9 +11496,8 @@ msgstr "إشارات حساب المستفيد (المستفيدين (المست
 
 # Patrons > Patron forms > CollapseFieldsPatronAddForm
 # Patrons > Patron forms
-#, fuzzy
 msgid "patrons.pref#CollapseFieldsPatronAddForm# Patron guarantor"
-msgstr "هوية المستفيد"
+msgstr "كفيل مستفيد"
 
 # Patrons > Patron forms > CollapseFieldsPatronAddForm
 # Patrons > Patron forms
