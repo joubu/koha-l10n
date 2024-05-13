@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 23.12.00.055\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-05-11 03:02+0000\n"
-"PO-Revision-Date: 2024-01-30 03:00+0000\n"
+"PO-Revision-Date: 2024-05-14 03:00+0000\n"
 "Last-Translator: Caroline Cyr-La-Rose <caroline.cyr-la-rose@inlibro.com>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: fr-CA\n"
@@ -12,7 +12,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.4-dev\n"
+"X-Generator: Weblate 5.5.4-dev\n"
 "X-Pootle-Revision: 1\n"
 "X-Pootle-Path: /fr_CA/22.11/fr-CA-opac-bootstrap.po\n"
 "X-POOTLE-MTIME: 1698063326.862366\n"
@@ -1613,9 +1613,9 @@ msgstr "Accepter tous les témoins"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:475
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:509
-#, fuzzy, c-format
+#, c-format
 msgid "Accept essential cookies"
-msgstr "Accepter seulement les témoins essentiels"
+msgstr "Accepter les témoins essentiels"
 
 #. BUTTON
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:476
@@ -1630,7 +1630,7 @@ msgstr "Plus d'information"
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:484
 #, c-format
 msgid "Cookies policy"
-msgstr ""
+msgstr "Politique de témoins"
 
 #. INPUT type=checkbox name=consentCheckbox
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:497
@@ -1789,9 +1789,9 @@ msgid "Report a problem"
 msgstr "Signaler un problème"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-bottom.inc:42
-#, fuzzy, c-format
+#, c-format
 msgid "Cookies"
-msgstr "Autorisation des témoins"
+msgstr "Témoins"
 
 #. %1$s:  IF template.name.match('opac-main.tt') 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-bottom.inc:51
@@ -3030,12 +3030,12 @@ msgstr "Le lien n'est pas valide."
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/errors/errorpage.tt:52
 #, c-format
 msgid "The form submission failed (Wrong CSRF token). Try to come back, refresh the page, then try again."
-msgstr ""
+msgstr "La soumission du formulaire a échoué (jeton CSRF incorrect). Tentez de retourner à la page précédente, de rafraîchir la page puis réessayez."
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/errors/errorpage.tt:55
-#, fuzzy, c-format
+#, c-format
 msgid "An unexpected error occurred while processing your request."
-msgstr "Une erreur est survenue pendant l'exécution de votre requête."
+msgstr "Une erreur inattendue est survenue pendant l'exécution de votre requête."
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/errors/errorpage.tt:58
 #, c-format
@@ -3363,9 +3363,9 @@ msgid "language (Optional)"
 msgstr "langue (Optionnel)"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/ilsdi.tt:176
-#, fuzzy, c-format
+#, c-format
 msgid "requests a particular language for the output, default is the OPAC cookie language if set, the first language in OPAC language list or English"
-msgstr "demande une langue particulière pour la sortie, la langue par défaut est la langue du cookie opac si elle est définie, soit la première langue de la liste des langues opac soit l'anglais"
+msgstr "nécessite une langue spécifique pour la sortie, la langue par défaut est la langue du témoin de l'OPAC, si elle est définie, sinon la première langue de la liste des langues de l'OPAC sera utilisée, ou l'anglais en dernier recours"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/ilsdi.tt:179
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/ilsdi.tt:471
@@ -5308,7 +5308,7 @@ msgstr "Recherche d'autorités &rsaquo; Catalogue en ligne %s%s%sKoha%s"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-browse.tt:9
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:28
 msgid "noindex"
-msgstr ""
+msgstr "noindex"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-authorities-home.tt:43
 #, c-format
@@ -8502,19 +8502,16 @@ msgstr "Inconnu"
 
 #. SELECT name=[% messaging_preference.message_attribute_id | html %]-DAYS
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:81
-#, fuzzy
 msgid "Choose how many days in advance you wish to receive the message"
 msgstr "Choisir le nombre de jours d'avance auquel recevoir l'avis"
 
 #. INPUT type=checkbox name=[% messaging_preference.message_attribute_id | html %]
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:97
-#, fuzzy
 msgid "Unselect SMS messaging"
 msgstr "Désélectionner l'avis par SMS"
 
 #. INPUT type=checkbox name=[% messaging_preference.message_attribute_id | html %]
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:99
-#, fuzzy
 msgid "Select SMS messaging"
 msgstr "Sélectionner l'avis par SMS"
 
@@ -8535,9 +8532,8 @@ msgstr "Désélectionner l'avis par itiva"
 
 #. INPUT type=checkbox name=[% messaging_preference.message_attribute_id | html %]
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:140
-#, fuzzy
 msgid "Select itiva messaging"
-msgstr "Désélectionner l'avis par itiva"
+msgstr "Sélectionner l'avis par itiva"
 
 #. INPUT type=checkbox name=[% messaging_preference.message_attribute_id | html %]
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:156
@@ -8641,9 +8637,9 @@ msgstr "%s/cgi-bin/koha/opac-main.pl#newsitem%s"
 #. %4$s: - PROCESS 'html_helpers.inc' -
 #. %5$s:  IF ( opensearchdescription ) 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:1
-#, fuzzy, c-format
+#, c-format
 msgid "%s %s %s %s <?xml version=\"1.0\" encoding=\"utf-8\" ?> %s "
-msgstr "%s%s<?xml version=\"1.0\" encoding=\"utf-8\"?> "
+msgstr "%s %s %s %s <?xml version=\"1.0\" encoding=\"utf-8\" ?> %s "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:9
 #, fuzzy, c-format
