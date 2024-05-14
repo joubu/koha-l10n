@@ -1,9 +1,9 @@
 # Compendium of sv.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 23.12.00.055\n"
+"Project-Id-Version: Koha 23.12.00.057\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-05-11 03:02+0000\n"
+"POT-Creation-Date: 2024-05-14 03:02+0000\n"
 "PO-Revision-Date: 2024-05-12 03:00+0000\n"
 "Last-Translator: plumflower <jeff_lindqvist@hotmail.com>\n"
 "Language-Team: Koha Translation Team\n"
@@ -376,7 +376,7 @@ msgstr "(Intilliggande överliggande fält)"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:70
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-reserves.tt:42
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-curbside-pickups.tt:174
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1206
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1209
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-full-serial-issues.tt:130
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:401
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:941
@@ -407,11 +407,11 @@ msgstr "×"
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/modals/checkout.inc:38
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/overdrive-checkout.inc:6
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/overdrive-login.inc:6
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:997
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1060
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1125
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1148
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1157
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1000
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1063
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1128
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1151
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1160
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:589
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:1058
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sci/sci-main.tt:183
@@ -420,30 +420,131 @@ msgstr "×"
 msgid "Close"
 msgstr "Stäng"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-identifiers.inc:4
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:7
 #, c-format
 msgid "ORCID: "
 msgstr "ORCID: "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-identifiers.inc:9
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:10
 #, c-format
 msgid "ScopusID: "
 msgstr "ScopusID: "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-identifiers.inc:14
-#, c-format
-msgid "loop: "
-msgstr "slinga: "
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:13
+#, fuzzy, c-format
+msgid "Loop ID: "
+msgstr "ScopusID: "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-identifiers.inc:19
-#, c-format
-msgid "Publons: "
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:16
+#, fuzzy, c-format
+msgid "Publons ID: "
 msgstr "Publons: "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-identifiers.inc:24
-#, c-format
-msgid "VIAF: "
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:19
+#, fuzzy, c-format
+msgid "VIAF ID: "
 msgstr "VIAF: "
+
+#. %1$s:  info.field_of_activity | html 
+#. %2$s:  IF info.start_period || info.end_period 
+#. %3$s: ~ IF info.start_period 
+#. %4$s:  info.start_period | html 
+#. %5$s:  END 
+#. %6$s:  IF info.end_period 
+#. %7$s:  info.end_period | html 
+#. %8$s:  END ~
+#. %9$s:  END 
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:26
+#, fuzzy, c-format
+msgid "Field of activity: %s %s ( %sfrom: %s%s %suntil: %s%s ) %s "
+msgstr "Förlag: %s %s in %s %s %s , %s %s %s , %s %s "
+
+#. %1$s:  info.address | html 
+#. %2$s:  info.postal_code | html 
+#. %3$s:  info.city | html 
+#. %4$s:  info.country | html 
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:40
+#, fuzzy, c-format
+msgid "Address: %s %s %s %s"
+msgstr "%s %s av %s %s %s %s "
+
+#. %1$s:  info.associated_group | html 
+#. %2$s:  IF info.start_period || info.end_period 
+#. %3$s: ~ IF info.start_period 
+#. %4$s:  info.start_period | html 
+#. %5$s:  END 
+#. %6$s:  IF info.end_period 
+#. %7$s:  info.end_period | html 
+#. %8$s:  END ~
+#. %9$s:  END 
+#. %10$s:  IF info.uri 
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:46
+#, fuzzy, c-format
+msgid "Associated group: %s %s ( %sfrom: %s%s %suntil: %s%s ) %s %s"
+msgstr "Förlag: %s %s in %s %s %s , %s %s %s , %s %s "
+
+#. For the first occurrence,
+#. %1$s:  info.uri | html 
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:54
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:79
+#, fuzzy, c-format
+msgid "URI: %s"
+msgstr "Webbadress: %s "
+
+#. For the first occurrence,
+#. %1$s:  info.source_of_information | html 
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:55
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:80
+#, fuzzy, c-format
+msgid "Source of information: %s"
+msgstr "Mer information"
+
+#. For the first occurrence,
+#. %1$s:  info.authority_record_number | html 
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:56
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:81
+#, c-format
+msgid "Authority record control number or standard number: %s"
+msgstr ""
+
+#. %1$s:  info.email_address | html 
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:63
+#, fuzzy, c-format
+msgid "Email address: %s "
+msgstr "E-postadress:"
+
+#. %1$s:  info.occupation | html 
+#. %2$s:  IF info.start_period || info.end_period 
+#. %3$s: ~ IF info.start_period 
+#. %4$s:  info.start_period | html 
+#. %5$s:  END 
+#. %6$s:  IF info.end_period 
+#. %7$s:  info.end_period | html 
+#. %8$s:  END ~
+#. %9$s:  END 
+#. %10$s:  IF info.uri 
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:71
+#, fuzzy, c-format
+msgid "Occupation: %s %s ( %sfrom: %s%s %suntil: %s%s ) %s %s"
+msgstr "Förlag: %s %s in %s %s %s , %s %s %s , %s %s "
+
+#. %1$s:  info.place_of_birth | html 
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:88
+#, fuzzy, c-format
+msgid "Place of birth: %s "
+msgstr "Födelsedatum:"
+
+#. %1$s:  info.place_of_death | html 
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:96
+#, fuzzy, c-format
+msgid "Place of death: %s "
+msgstr "Reservera %s"
+
+#. %1$s:  info.uri | $raw | html 
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:104
+#, fuzzy, c-format
+msgid "URI: %s "
+msgstr "Webbadress: %s "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/av-build-dropbox.inc:19
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-authorities-home.tt:79
@@ -660,8 +761,8 @@ msgstr "Köplats"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:27
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:68
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:756
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1204
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:758
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1207
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-full-serial-issues.tt:133
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:111
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:148
@@ -746,7 +847,7 @@ msgstr "Spara"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-addbybiblionumber.tt:70
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-addbybiblionumber.tt:99
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-basket.tt:78
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1135
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1138
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-downloadcart.tt:27
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-downloadshelf.tt:79
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:253
@@ -1270,7 +1371,7 @@ msgstr "Logga ut"
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:120
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:386
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth.tt:51
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:867
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:869
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reset-password.tt:49
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:462
 #, c-format
@@ -1352,7 +1453,7 @@ msgstr "Serie"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-advsearch.tt:74
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-alert-subscriptions.tt:50
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:66
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1191
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1194
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-readingrecord.tt:122
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:102
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:190
@@ -1399,7 +1500,7 @@ msgstr "Grupper"
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:300
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-advsearch.tt:438
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-browse.tt:81
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1134
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1137
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:183
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-readingrecord.tt:230
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-search-history.tt:96
@@ -1425,7 +1526,7 @@ msgstr "Avancerad sökning"
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:321
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:24
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-reserves.tt:22
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1216
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1219
 #, c-format
 msgid "Course reserves"
 msgstr "Kurslistor"
@@ -1490,7 +1591,7 @@ msgstr "Inköpsförslag"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:369
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-alert-subscriptions.tt:48
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:512
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:514
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-full-serial-issues.tt:128
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:103
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:227
@@ -1670,7 +1771,7 @@ msgstr "Ange streckkod för exemplar: "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/modals/checkout.inc:21
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-advsearch.tt:106
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1209
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1212
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:102
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:96
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:188
@@ -2250,8 +2351,8 @@ msgstr "Gå till föregående sida"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/page-numbers.inc:13
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/shelfbrowser.inc:18
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1003
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1005
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1006
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1008
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-overdrive-search.tt:77
 #, c-format
 msgid "Previous"
@@ -2278,7 +2379,7 @@ msgstr "Gå till nästa sida"
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/page-numbers.inc:29
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/shelfbrowser.inc:89
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-authoritiessearchresultlist.tt:32
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1014
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1017
 #, c-format
 msgid "Next "
 msgstr "Nästa "
@@ -2524,7 +2625,7 @@ msgstr "Stäng hyllsökare "
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/shelfbrowser.inc:49
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/shelfbrowser.inc:58
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/shelfbrowser.inc:70
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:889
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:891
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-readingrecord.tt:148
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-readingrecord.tt:156
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-readingrecord.tt:168
@@ -2572,7 +2673,7 @@ msgstr "Se Baker & Taylor"
 
 #. IMG
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/shelfbrowser.inc:77
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1174
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1177
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:205
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:414
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:416
@@ -4094,7 +4195,7 @@ msgstr "MARC-detaljer"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-MARCdetail.tt:140
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:384
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1169
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1172
 #, c-format
 msgid "Holdings"
 msgstr "Bestånd"
@@ -4498,7 +4599,7 @@ msgstr "Se från (hänvisningsform) är inkluderad i sökningen "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-advsearch.tt:164
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:63
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1177
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1180
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-readingrecord.tt:121
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:95
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:187
@@ -4514,7 +4615,7 @@ msgstr "Exemplartyp"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-advsearch.tt:165
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-basket.tt:146
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:65
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1186
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1189
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:101
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:395
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-topissues.tt:88
@@ -4524,7 +4625,7 @@ msgid "Collection"
 msgstr "Avdelning"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-advsearch.tt:166
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1189
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1192
 #, c-format
 msgid "Shelving location"
 msgstr "Placering"
@@ -5073,9 +5174,10 @@ msgid "Online resources:"
 msgstr "Online-resurser:"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth-detail.tt:186
-#, c-format
-msgid "Identifiers"
-msgstr "Identifierare"
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:500
+#, fuzzy, c-format
+msgid "Author information"
+msgstr "Mer information"
 
 #. %1$s:  IF Koha.Preference( 'opacuserlogin' ) == 1 
 #. %2$s:  ELSE 
@@ -5483,7 +5585,7 @@ msgid "Brief display"
 msgstr "Kort visning"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-basket.tt:27
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:779
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:781
 #, c-format
 msgid "More details"
 msgstr "Mer detaljer"
@@ -5552,7 +5654,7 @@ msgid "Hide window"
 msgstr "Dölj fönster"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-basket.tt:55
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1128
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1131
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:206
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-search-history.tt:280
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:352
@@ -5719,7 +5821,7 @@ msgstr "Inget exemplar valdes"
 #. For the first occurrence,
 #. SCRIPT
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-basket.tt:369
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1461
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1464
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:583
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:839
 msgid "No tag was specified."
@@ -5898,7 +6000,7 @@ msgid "Courses"
 msgstr "Kurser"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:67
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1202
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1205
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:103
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:385
 #, c-format
@@ -5906,7 +6008,7 @@ msgid "Copy number"
 msgstr "Ex.nummer"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:69
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1208
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1211
 #, c-format
 msgid "Date due"
 msgstr "Förfallodatum"
@@ -6209,11 +6311,11 @@ msgstr "Detaljer för: "
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:65
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:66
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:68
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:938
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:939
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1231
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1232
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1461
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:940
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:941
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1234
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1235
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1464
 #, c-format
 msgid "Local cover image"
 msgstr "Lokal omslagsbild"
@@ -6238,7 +6340,7 @@ msgstr "Syndetics omslagsbild"
 #. For the first occurrence,
 #. SCRIPT
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:89
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1461
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1464
 #, c-format
 msgid "Image from Syndetics"
 msgstr "Bild från Syndetics"
@@ -6261,7 +6363,7 @@ msgid "Image from OpenLibrary"
 msgstr "Bild från OpenLibrary"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:130
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1461
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1464
 #, c-format
 msgid "Image from Baker &amp; Taylor"
 msgstr "Bild från Baker &amp; Taylor"
@@ -6270,7 +6372,7 @@ msgstr "Bild från Baker &amp; Taylor"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:138
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:139
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:141
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1461
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1464
 #, c-format
 msgid "Custom cover image"
 msgstr "Egen omslagsbild"
@@ -6368,7 +6470,7 @@ msgid "Content Cafe"
 msgstr "Content Café"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:357
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:962
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:965
 #, c-format
 msgid "Novelist Select: "
 msgstr "Novelist Select: "
@@ -6414,13 +6516,13 @@ msgid "Excerpt"
 msgstr "Utdrag"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:433
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1103
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1106
 #, c-format
 msgid "This page contains enriched content visible when JavaScript is enabled or by clicking "
 msgstr "Den här sidan innehåller mer innehåll som visas om JavaScript aktiveras eller om du klickar "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:433
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1104
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1107
 #, c-format
 msgid "here"
 msgstr "här"
@@ -6453,7 +6555,7 @@ msgid "Comments%s"
 msgstr "Kommentarer%s"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:468
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1069
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1072
 #, c-format
 msgid "Novelist Select"
 msgstr "Välj romanförfattare"
@@ -6464,7 +6566,7 @@ msgid "Editions"
 msgstr "Upplagor"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:481
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:513
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:515
 #, c-format
 msgid "Serial collection"
 msgstr "Periodikasamling"
@@ -6480,144 +6582,139 @@ msgstr "Bilder"
 msgid "Play media"
 msgstr "Spela media"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:499
-#, c-format
-msgid "Author identifiers"
-msgstr "Författaridentifierare"
-
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:509
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:511
 #, c-format
 msgid "Serial collections"
 msgstr "Periodikasamlingar"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:514
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:516
 #, c-format
 msgid "Item call number"
 msgstr "Hyllsignatur för exemplar"
 
 #. %1$s:  items_count | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:532
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:534
 #, c-format
 msgid "This record has many physical items (%s). "
 msgstr "Den här posten har många fysiska artiklar (%s). "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:532
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:534
 #, c-format
 msgid "View all the physical items."
 msgstr "Se alla fysiska exemplar."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:536
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:538
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:88
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-readingrecord.tt:73
 #, c-format
 msgid "Show all items"
 msgstr "Visa alla exemplar"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:540
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:569
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:542
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:571
 #, c-format
 msgid "1 item is on order."
 msgstr "1 exemplar är beställt."
 
 #. For the first occurrence,
 #. %1$s:  acquisition_details.total_quantity | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:542
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:571
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:544
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:573
 #, c-format
 msgid "%s items are on order."
 msgstr "%s exemplar är beställda."
 
 #. %1$s:  holds_count | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:548
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:550
 #, c-format
 msgid "Total holds: %s"
 msgstr "Antal reservationer: %s"
 
 #. For the first occurrence,
 #. %1$s:  ITEM_RESULT.priority | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:552
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1392
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:554
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1395
 #, c-format
 msgid "(priority %s)"
 msgstr "(köplats %s)"
 
 #. %1$s:  priority | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:554
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:556
 #, c-format
 msgid "Overall queue priority: %s"
 msgstr "Köplats för exemplarreservation: %s"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:564
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:566
 #, c-format
 msgid "Holdings:"
 msgstr "Bestånd:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:574
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:576
 #, c-format
 msgid "No physical items for this record"
 msgstr "Inga fysiska exemplar för denna post"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:587
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:589
 #, c-format
 msgid "No other items."
 msgstr "Det finns inga andra exemplar."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:598
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:600
 #, c-format
 msgid "Enhanced descriptions from Syndetics:"
 msgstr "Förbättrade beskrivningar från Syndetics:"
 
 #. %1$s:  ComponentParts.size | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:633
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:635
 #, c-format
 msgid "Only %s results are shown: "
 msgstr "Bara %s resultat visas: "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:633
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:635
 #, c-format
 msgid "show all component parts"
 msgstr "visa alla ingående delar"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:643
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:645
 #, c-format
 msgid "Table of contents provided by Syndetics"
 msgstr "Innehållsförteckning levererad av Syndetics"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:656
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:658
 #, c-format
 msgid "Excerpt provided by Syndetics"
 msgstr "Utdrag levererade av Syndetics"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:665
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:667
 #, c-format
 msgid "Reviews provided by Syndetics"
 msgstr "Recensioner levererade av Syndetics"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:685
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:687
 #, c-format
 msgid "Author notes provided by Syndetics"
 msgstr "Författaranmärkningar levererade av Syndetics"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:704
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:706
 #, c-format
 msgid "This is a serial"
 msgstr "Det här är en seriell publikation"
 
 #. %1$s:  subscriptionsnumber | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:705
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:707
 #, c-format
 msgid "There are %s subscription(s) associated with this title."
 msgstr "Det finns %s prenumerationer för den här titeln."
 
 #. For the first occurrence,
 #. %1$s:  Branches.GetName( subscription.branchcode ) | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:709
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:712
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:711
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:714
 #, c-format
 msgid "At library: %s"
 msgstr "På bibliotek: %s"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:716
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:718
 #, c-format
 msgid "This subscription is closed."
 msgstr "Denna prenumeration är avslutad."
@@ -6625,13 +6722,13 @@ msgstr "Denna prenumeration är avslutad."
 #. %1$s:  AuthorisedValues.GetByCode( 'LOC', subscription.location, 1 ) | html 
 #. %2$s:  END 
 #. %3$s:  IF ( subscription.callnumber ) 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:719
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:721
 #, c-format
 msgid "Location: %s %s %s "
 msgstr "Placering: %s %s %s "
 
 #. %1$s:  subscription.callnumber | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:722
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:724
 #, c-format
 msgid "Call number: %s"
 msgstr "Hyllsignatur: %s"
@@ -6641,84 +6738,84 @@ msgstr "Hyllsignatur: %s"
 #. %3$s:  subscription.histenddate | $KohaDates 
 #. %4$s:  ELSE 
 #. %5$s:  END 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:727
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:729
 #, c-format
 msgid "Subscription from: %s to:%s %s %s now (current)%s"
 msgstr "Prenumeration från %s till%s %s %s nu (aktuell)%s"
 
 #. A
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:732
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:734
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-serial-issues.tt:163
 #, c-format
 msgid "Cancel email notification"
 msgstr "Avbryt avisering via e-post"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:732
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:734
 #, c-format
 msgid "You have subscribed to email notification on new issues. "
 msgstr "Du prenumererar på e-postmeddelande om nya nummer/häften. "
 
 #. A
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:734
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:736
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-serial-issues.tt:172
 #, c-format
 msgid "Subscribe to email notification on new issues"
 msgstr "Prenumerera på e-postmeddelande om nya nummer/häften"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:737
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:739
 #, c-format
 msgid "You must log in if you want to subscribe to email notification on new issues"
 msgstr "Du måste logga in om du vill prenumerera på e-postnotiser om nya nummer"
 
 #. %1$s:  subscription.missinglist | html | html_line_break 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:742
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:744
 #, c-format
 msgid "Missing issues: %s "
 msgstr "Saknar nummer: %s "
 
 #. %1$s:  subscription.opacdisplaycount | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:748
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:750
 #, c-format
 msgid "The %s latest issues for this subscription:"
 msgstr "De %s senaste utgåvorna för den här prenumerationen:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:750
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:752
 #, c-format
 msgid "Latest serials"
 msgstr "Senaste periodika"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:753
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:755
 #, c-format
 msgid "Issue #"
 msgstr "Nummer #"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:754
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:756
 #, c-format
 msgid "Publication date"
 msgstr "Utgivningsdatum"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:755
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:757
 #, c-format
 msgid "Received date"
 msgstr "Mottagen den"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:757
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:759
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:412
 #, c-format
 msgid "Note"
 msgstr "Kommentar"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:809
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:811
 #, c-format
 msgid "Your comment"
 msgstr "Din kommentar"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:811
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:813
 #, c-format
 msgid "Your comment (preview, pending approval)"
 msgstr "Din kommentar (förhandsgranskning - inväntar godkännande)"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:818
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:820
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:772
 #, c-format
 msgid "Edit"
@@ -6727,59 +6824,59 @@ msgstr "Redigera"
 #. %1$s:  review.patron.title | html 
 #. %2$s:  review.patron.firstname | html 
 #. %3$s:  review.patron.surname | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:830
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:832
 #, c-format
 msgid "Comment by %s %s %s"
 msgstr "Kommentar av %s %s %s"
 
 #. For the first occurrence,
 #. %1$s:  review.patron.firstname | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:832
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:834
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:838
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:836
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:840
 #, c-format
 msgid "Comment by %s"
 msgstr "Kommentar av %s"
 
 #. %1$s:  review.patron.firstname | html 
 #. %2$s:  review.patron.surname|truncate(2,'.') | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:836
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:838
 #, c-format
 msgid "Comment by %s %s"
 msgstr "Kommentar av %s %s"
 
 #. %1$s:  review.datereviewed | $KohaDates 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:843
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:845
 #, c-format
 msgid "Patron comment on %s"
 msgstr "Låntagarkommentar om %s"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:854
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:856
 #, c-format
 msgid "There are no comments on this title."
 msgstr "Det finns inga kommentarer om exemplaret."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:860
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:862
 #, c-format
 msgid "Post your comments on this title. "
 msgstr "Skicka i dina kommentarer om det här exemplaret. "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:867
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:869
 #, c-format
 msgid "to post a comment. "
 msgstr "för att skicka en kommentar. "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:875
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:877
 #, c-format
 msgid "Other editions of this work"
 msgstr "Andra utgåvor av detta verk"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:877
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:879
 #, c-format
 msgid "Other editions"
 msgstr "Andra utgåvor"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:899
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:901
 #, c-format
 msgid "by "
 msgstr "av "
@@ -6790,49 +6887,49 @@ msgstr "av "
 #. %4$s:  HTML5MediaSet.child | html 
 #. %5$s:  HTML5MediaSet.srcblock | url 
 #. %6$s:  HTML5MediaSet.typeblock | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:921
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:923
 #, c-format
 msgid "%s %s <%s > <%s src=\"%s\" %s /> "
 msgstr "%s %s <%s > <%s src=\"%s\" %s /> "
 
 #. %1$s:  HTML5MediaParent | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:926
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:928
 #, c-format
 msgid "[%s tag not supported by your browser.]"
 msgstr "[%s tagg stöds inte av webbläsaren.]"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:936
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:938
 #, c-format
 msgid "Click on an image to view it in the image viewer"
 msgstr "Klicka på en bild för att se den i bildvisaren"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:993
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:995
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:996
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:998
 #, c-format
 msgid "Browse results"
 msgstr "Bläddra igenom resultat"
 
 #. A
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1003
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1006
 msgid "See: %s%s%sprevious biblio%s"
 msgstr "Se: %s%s%sföregående biblio%s"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1010
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1013
 #, c-format
 msgid "Back to results"
 msgstr "Tillbaka till resultat"
 
 #. A
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1010
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1013
 msgid "Back to the results search list"
 msgstr "Tillbaka till resultatsöklistan"
 
 #. A
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1014
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1017
 msgid "See: %s%s%snext biblio%s"
 msgstr "Se: %s%s%snästa biblio%s"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1016
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1019
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:109
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-overdrive-search.tt:77
 #, c-format
@@ -6840,66 +6937,66 @@ msgid "Next"
 msgstr "Nästa"
 
 #. A
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1032
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1034
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1035
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1037
 msgid "View record \"%s %s %s\""
 msgstr "Visa posten \"%s %s %s\""
 
 #. LI
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1044
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1049
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1047
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1052
 msgid "Go to detail"
 msgstr "Gå till detaljvy"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1046
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1051
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1049
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1054
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-overdrive-search.tt:77
 #, c-format
 msgid "by"
 msgstr "av"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1083
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1086
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:779
 #, c-format
 msgid "Share"
 msgstr "Dela"
 
 #. A
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1088
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1091
 msgid "Share on Facebook"
 msgstr "Dela på Facebook"
 
 #. A
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1090
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1093
 msgid "Share on LinkedIn"
 msgstr "Dela på LinkedIn"
 
 #. A
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1092
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1095
 msgid "Share by email"
 msgstr "Dela med e-post"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1124
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1127
 #, c-format
 msgid "Select the item(s) to search"
 msgstr "Välj exemplar(en) att söka"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1129
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1132
 #, c-format
 msgid "Select none"
 msgstr "Välj ingen"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1156
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1159
 #, c-format
 msgid "Visit web site"
 msgstr "Besök webbsida"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1180
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1183
 #, c-format
 msgid "Current library"
 msgstr "Aktuellt bibliotek"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1183
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1186
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:98
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:189
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:391
@@ -6907,12 +7004,12 @@ msgstr "Aktuellt bibliotek"
 msgid "Home library"
 msgstr "Hembibliotek"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1193
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1196
 #, c-format
 msgid "Materials specified"
 msgstr "Del av materialet som avses"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1196
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1199
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-readingrecord.tt:123
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:104
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:399
@@ -6920,29 +7017,29 @@ msgstr "Del av materialet som avses"
 msgid "Vol info"
 msgstr "Volyminfo"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1199
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1202
 #, c-format
 msgid "URL"
 msgstr "URL"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1211
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1214
 #, c-format
 msgid "Item holds"
 msgstr "Exemplarreservationer"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1213
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1216
 #, c-format
 msgid "Item hold queue priority"
 msgstr "Köplats för exemplarreservation"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1318
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1320
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1321
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1323
 #, c-format
 msgid "(Opens below)"
 msgstr "(Öppnas nedan)"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1318
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1320
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1321
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1323
 #, c-format
 msgid "Browse shelf"
 msgstr "Liknande titlar"
@@ -6952,43 +7049,43 @@ msgstr "Liknande titlar"
 #. %3$s:  Koha.Preference('URLLinkText') | html 
 #. %4$s:  ELSE 
 #. %5$s:  END 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1369
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1372
 #, c-format
 msgid "%s %s%s%sLink to resource%s "
 msgstr "%s %s%s%sLänk till resurs%s "
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1461
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1464
 msgid "Amazon cover image (<a href='%s'>see the original image</a>)"
 msgstr "Omslagsbild från Amazon (<a href='%s'>se originalbilden</a>)"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1461
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1464
 msgid "Coce image from Amazon.com"
 msgstr "Bild från Amazon.com"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1461
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1464
 msgid "Coce image from Google Books"
 msgstr "Coce-bild från Google Books"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1461
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1464
 msgid "Coce image from Open Library"
 msgstr "Coce-bild från open Library"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1461
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1464
 msgid "Cover image source unknown"
 msgstr "Källa för omslagsbild okänd"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1461
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1464
 msgid "Image from Google Books (<a href='%s'>see the original image</a>)"
 msgstr "Bild från Google Books (<a href='%s'>se originalbild</a>)"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1461
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1464
 msgid "Image from OpenLibrary (<a href='%s'>see the original image</a>)"
 msgstr "Bild från OpenLibrary (<a href='%s'>se originalbild</a>)"
 
@@ -14266,6 +14363,10 @@ msgstr "000 "
 #~ msgstr "Är du säker på att du vill lämna tillbaka detta exemplar? "
 
 #, c-format
+#~ msgid "Author identifiers"
+#~ msgstr "Författaridentifierare"
+
+#, c-format
 #~ msgid "Automatic renewal"
 #~ msgstr "Automatiskt omlån"
 
@@ -14364,6 +14465,10 @@ msgstr "000 "
 
 #~ msgid "ISBN: %s %s %s; %s %s "
 #~ msgstr "ISBN: %s %s %s; %s %s "
+
+#, c-format
+#~ msgid "Identifiers"
+#~ msgstr "Identifierare"
 
 #~ msgid "In online catalog: %s/cgi-bin/koha/opac-detail.pl?biblionumber=%s "
 #~ msgstr "I online-katalogen %s/cgi-bin/koha/opac-detail.pl?biblionumber=%s "
@@ -14465,9 +14570,6 @@ msgstr "000 "
 #~ msgid "Published by: %s %s in %s %s"
 #~ msgstr "Utgiven av: %s%s i %s%s"
 
-#~ msgid "Published by: %s %s in %s %s %s , %s %s %s , %s %s "
-#~ msgstr "Förlag: %s %s in %s %s %s , %s %s %s , %s %s "
-
 #~ msgid "RecordedBooks account"
 #~ msgstr "RecordedBookskonto"
 
@@ -14538,9 +14640,6 @@ msgstr "000 "
 
 #~ msgid "This item is on hold for another borrower."
 #~ msgstr "Exemplaret är reserverat av annan låntagare. "
-
-#~ msgid "URL: %s "
-#~ msgstr "Webbadress: %s "
 
 #~ msgid "Unable to add one or more tags."
 #~ msgstr "Det går inte att lägga till en eller flera taggar. "
@@ -14613,6 +14712,10 @@ msgstr "000 "
 #, fuzzy
 #~ msgid "for patron"
 #~ msgstr "LookupPatron"
+
+#, c-format
+#~ msgid "loop: "
+#~ msgstr "slinga: "
 
 #, fuzzy
 #~ msgid "months"

@@ -1,9 +1,9 @@
 # Compendium of zh_TW.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 23.12.00.055\n"
+"Project-Id-Version: Koha 23.12.00.057\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-05-11 03:02+0000\n"
+"POT-Creation-Date: 2024-05-14 03:02+0000\n"
 "PO-Revision-Date: 2024-04-26 03:01+0000\n"
 "Last-Translator: Frank Chou <frank@sris.com.tw>\n"
 "Language-Team: Koha Translation Team\n"
@@ -375,7 +375,7 @@ msgstr "(立即的上層內容)"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:70
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-reserves.tt:42
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-curbside-pickups.tt:174
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1206
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1209
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-full-serial-issues.tt:130
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:401
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:941
@@ -406,11 +406,11 @@ msgstr "×"
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/modals/checkout.inc:38
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/overdrive-checkout.inc:6
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/overdrive-login.inc:6
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:997
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1060
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1125
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1148
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1157
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1000
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1063
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1128
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1151
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1160
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:589
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:1058
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sci/sci-main.tt:183
@@ -419,30 +419,131 @@ msgstr "×"
 msgid "Close"
 msgstr "關閉"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-identifiers.inc:4
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:7
 #, c-format
 msgid "ORCID: "
 msgstr "ORCID: "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-identifiers.inc:9
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:10
 #, c-format
 msgid "ScopusID: "
 msgstr "ScopusID: "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-identifiers.inc:14
-#, c-format
-msgid "loop: "
-msgstr "迴路: "
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:13
+#, fuzzy, c-format
+msgid "Loop ID: "
+msgstr "ScopusID: "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-identifiers.inc:19
-#, c-format
-msgid "Publons: "
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:16
+#, fuzzy, c-format
+msgid "Publons ID: "
 msgstr "代名詞: "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-identifiers.inc:24
-#, c-format
-msgid "VIAF: "
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:19
+#, fuzzy, c-format
+msgid "VIAF ID: "
 msgstr "VIAF: "
+
+#. %1$s:  info.field_of_activity | html 
+#. %2$s:  IF info.start_period || info.end_period 
+#. %3$s: ~ IF info.start_period 
+#. %4$s:  info.start_period | html 
+#. %5$s:  END 
+#. %6$s:  IF info.end_period 
+#. %7$s:  info.end_period | html 
+#. %8$s:  END ~
+#. %9$s:  END 
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:26
+#, fuzzy, c-format
+msgid "Field of activity: %s %s ( %sfrom: %s%s %suntil: %s%s ) %s "
+msgstr "出版者：%s %s 在 %s %s %s , %s %s %s , %s %s "
+
+#. %1$s:  info.address | html 
+#. %2$s:  info.postal_code | html 
+#. %3$s:  info.city | html 
+#. %4$s:  info.country | html 
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:40
+#, fuzzy, c-format
+msgid "Address: %s %s %s %s"
+msgstr "%s %s 由 %s %s %s %s "
+
+#. %1$s:  info.associated_group | html 
+#. %2$s:  IF info.start_period || info.end_period 
+#. %3$s: ~ IF info.start_period 
+#. %4$s:  info.start_period | html 
+#. %5$s:  END 
+#. %6$s:  IF info.end_period 
+#. %7$s:  info.end_period | html 
+#. %8$s:  END ~
+#. %9$s:  END 
+#. %10$s:  IF info.uri 
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:46
+#, fuzzy, c-format
+msgid "Associated group: %s %s ( %sfrom: %s%s %suntil: %s%s ) %s %s"
+msgstr "出版者：%s %s 在 %s %s %s , %s %s %s , %s %s "
+
+#. For the first occurrence,
+#. %1$s:  info.uri | html 
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:54
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:79
+#, fuzzy, c-format
+msgid "URI: %s"
+msgstr "網址：%s "
+
+#. For the first occurrence,
+#. %1$s:  info.source_of_information | html 
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:55
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:80
+#, fuzzy, c-format
+msgid "Source of information: %s"
+msgstr "集叢資訊："
+
+#. For the first occurrence,
+#. %1$s:  info.authority_record_number | html 
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:56
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:81
+#, c-format
+msgid "Authority record control number or standard number: %s"
+msgstr ""
+
+#. %1$s:  info.email_address | html 
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:63
+#, fuzzy, c-format
+msgid "Email address: %s "
+msgstr "電子郵件地址："
+
+#. %1$s:  info.occupation | html 
+#. %2$s:  IF info.start_period || info.end_period 
+#. %3$s: ~ IF info.start_period 
+#. %4$s:  info.start_period | html 
+#. %5$s:  END 
+#. %6$s:  IF info.end_period 
+#. %7$s:  info.end_period | html 
+#. %8$s:  END ~
+#. %9$s:  END 
+#. %10$s:  IF info.uri 
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:71
+#, fuzzy, c-format
+msgid "Occupation: %s %s ( %sfrom: %s%s %suntil: %s%s ) %s %s"
+msgstr "出版者：%s %s 在 %s %s %s , %s %s %s , %s %s "
+
+#. %1$s:  info.place_of_birth | html 
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:88
+#, fuzzy, c-format
+msgid "Place of birth: %s "
+msgstr "生日："
+
+#. %1$s:  info.place_of_death | html 
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:96
+#, fuzzy, c-format
+msgid "Place of death: %s "
+msgstr "預約 "
+
+#. %1$s:  info.uri | $raw | html 
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:104
+#, fuzzy, c-format
+msgid "URI: %s "
+msgstr "網址：%s "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/av-build-dropbox.inc:19
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-authorities-home.tt:79
@@ -659,8 +760,8 @@ msgstr "優先"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:27
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:68
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:756
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1204
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:758
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1207
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-full-serial-issues.tt:133
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:111
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:148
@@ -745,7 +846,7 @@ msgstr "儲存"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-addbybiblionumber.tt:70
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-addbybiblionumber.tt:99
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-basket.tt:78
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1135
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1138
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-downloadcart.tt:27
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-downloadshelf.tt:79
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:253
@@ -1270,7 +1371,7 @@ msgstr "登出"
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:120
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:386
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth.tt:51
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:867
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:869
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reset-password.tt:49
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:462
 #, c-format
@@ -1352,7 +1453,7 @@ msgstr "集叢"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-advsearch.tt:74
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-alert-subscriptions.tt:50
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:66
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1191
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1194
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-readingrecord.tt:122
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:102
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:190
@@ -1399,7 +1500,7 @@ msgstr "群組"
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:300
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-advsearch.tt:438
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-browse.tt:81
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1134
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1137
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:183
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-readingrecord.tt:230
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-search-history.tt:96
@@ -1425,7 +1526,7 @@ msgstr "進階搜尋"
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:321
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:24
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-reserves.tt:22
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1216
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1219
 #, c-format
 msgid "Course reserves"
 msgstr "課程指定用書"
@@ -1490,7 +1591,7 @@ msgstr "新書推薦"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:369
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-alert-subscriptions.tt:48
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:512
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:514
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-full-serial-issues.tt:128
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:103
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:227
@@ -1670,7 +1771,7 @@ msgstr "掃瞄館藏或輸入其條碼："
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/modals/checkout.inc:21
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-advsearch.tt:106
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1209
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1212
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:102
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:96
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:188
@@ -2250,8 +2351,8 @@ msgstr "回到前一頁"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/page-numbers.inc:13
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/shelfbrowser.inc:18
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1003
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1005
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1006
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1008
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-overdrive-search.tt:77
 #, c-format
 msgid "Previous"
@@ -2278,7 +2379,7 @@ msgstr "前往下一頁"
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/page-numbers.inc:29
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/shelfbrowser.inc:89
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-authoritiessearchresultlist.tt:32
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1014
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1017
 #, c-format
 msgid "Next "
 msgstr "下一頁 "
@@ -2524,7 +2625,7 @@ msgstr "關閉書架瀏覽器"
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/shelfbrowser.inc:49
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/shelfbrowser.inc:58
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/shelfbrowser.inc:70
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:889
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:891
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-readingrecord.tt:148
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-readingrecord.tt:156
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-readingrecord.tt:168
@@ -2572,7 +2673,7 @@ msgstr "見 Baker & Taylor"
 
 #. IMG
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/shelfbrowser.inc:77
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1174
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1177
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:205
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:414
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:416
@@ -4084,7 +4185,7 @@ msgstr "MARC資料"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-MARCdetail.tt:140
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:384
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1169
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1172
 #, c-format
 msgid "Holdings"
 msgstr "館藏"
@@ -4488,7 +4589,7 @@ msgstr "包含來自參見（非-偏好形式）的標題 "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-advsearch.tt:164
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:63
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1177
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1180
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-readingrecord.tt:121
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:95
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:187
@@ -4504,7 +4605,7 @@ msgstr "館藏類型"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-advsearch.tt:165
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-basket.tt:146
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:65
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1186
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1189
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:101
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:395
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-topissues.tt:88
@@ -4514,7 +4615,7 @@ msgid "Collection"
 msgstr "合集"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-advsearch.tt:166
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1189
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1192
 #, c-format
 msgid "Shelving location"
 msgstr "排架位置"
@@ -5063,9 +5164,10 @@ msgid "Online resources:"
 msgstr "線上資源"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth-detail.tt:186
-#, c-format
-msgid "Identifiers"
-msgstr "識別符"
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:500
+#, fuzzy, c-format
+msgid "Author information"
+msgstr "集叢資訊："
 
 #. %1$s:  IF Koha.Preference( 'opacuserlogin' ) == 1 
 #. %2$s:  ELSE 
@@ -5473,7 +5575,7 @@ msgid "Brief display"
 msgstr "簡短顯示"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-basket.tt:27
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:779
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:781
 #, c-format
 msgid "More details"
 msgstr "更多詳情"
@@ -5542,7 +5644,7 @@ msgid "Hide window"
 msgstr "隱藏視窗"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-basket.tt:55
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1128
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1131
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:206
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-search-history.tt:280
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:352
@@ -5709,7 +5811,7 @@ msgstr "未選定館藏"
 #. For the first occurrence,
 #. SCRIPT
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-basket.tt:369
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1461
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1464
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:583
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:839
 msgid "No tag was specified."
@@ -5888,7 +5990,7 @@ msgid "Courses"
 msgstr "課程"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:67
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1202
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1205
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:103
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:385
 #, c-format
@@ -5896,7 +5998,7 @@ msgid "Copy number"
 msgstr "複本號"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:69
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1208
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1211
 #, c-format
 msgid "Date due"
 msgstr "到期日"
@@ -6199,11 +6301,11 @@ msgstr "詳情："
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:65
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:66
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:68
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:938
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:939
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1231
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1232
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1461
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:940
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:941
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1234
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1235
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1464
 #, c-format
 msgid "Local cover image"
 msgstr "在地封面照片"
@@ -6228,7 +6330,7 @@ msgstr "Syndetics 封面圖像"
 #. For the first occurrence,
 #. SCRIPT
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:89
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1461
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1464
 #, c-format
 msgid "Image from Syndetics"
 msgstr "來自Syndetics的圖片"
@@ -6251,7 +6353,7 @@ msgid "Image from OpenLibrary"
 msgstr "來自開放圖書館的圖片"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:130
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1461
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1464
 #, c-format
 msgid "Image from Baker &amp; Taylor"
 msgstr "來自Baker & Taylor的圖片"
@@ -6260,7 +6362,7 @@ msgstr "來自Baker & Taylor的圖片"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:138
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:139
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:141
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1461
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1464
 #, c-format
 msgid "Custom cover image"
 msgstr "客製書封圖片"
@@ -6358,7 +6460,7 @@ msgid "Content Cafe"
 msgstr "Content Cafe"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:357
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:962
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:965
 #, c-format
 msgid "Novelist Select: "
 msgstr "Novelist Select："
@@ -6404,13 +6506,13 @@ msgid "Excerpt"
 msgstr "摘要"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:433
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1103
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1106
 #, c-format
 msgid "This page contains enriched content visible when JavaScript is enabled or by clicking "
 msgstr "此頁面含有強化內容，當啟用 JavaScript 或點選 "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:433
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1104
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1107
 #, c-format
 msgid "here"
 msgstr "這裡"
@@ -6443,7 +6545,7 @@ msgid "Comments%s"
 msgstr "評論%s"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:468
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1069
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1072
 #, c-format
 msgid "Novelist Select"
 msgstr "Novelist Select"
@@ -6454,7 +6556,7 @@ msgid "Editions"
 msgstr "版本"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:481
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:513
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:515
 #, c-format
 msgid "Serial collection"
 msgstr "期刊合集"
@@ -6470,144 +6572,139 @@ msgstr "圖片"
 msgid "Play media"
 msgstr "播放媒體"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:499
-#, c-format
-msgid "Author identifiers"
-msgstr "作者辨識碼"
-
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:509
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:511
 #, c-format
 msgid "Serial collections"
 msgstr "期刊合集"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:514
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:516
 #, c-format
 msgid "Item call number"
 msgstr "館藏索書號"
 
 #. %1$s:  items_count | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:532
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:534
 #, c-format
 msgid "This record has many physical items (%s). "
 msgstr "此書目記錄有多個實體館藏(%s)。"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:532
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:534
 #, c-format
 msgid "View all the physical items."
 msgstr "瀏覽所有實體館藏。"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:536
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:538
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:88
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-readingrecord.tt:73
 #, c-format
 msgid "Show all items"
 msgstr "顯示所有館藏"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:540
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:569
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:542
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:571
 #, c-format
 msgid "1 item is on order."
 msgstr "1 個館藏已訂購。"
 
 #. For the first occurrence,
 #. %1$s:  acquisition_details.total_quantity | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:542
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:571
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:544
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:573
 #, c-format
 msgid "%s items are on order."
 msgstr "%s 館藏已訂購。"
 
 #. %1$s:  holds_count | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:548
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:550
 #, c-format
 msgid "Total holds: %s"
 msgstr "所有預約: %s"
 
 #. For the first occurrence,
 #. %1$s:  ITEM_RESULT.priority | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:552
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1392
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:554
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1395
 #, c-format
 msgid "(priority %s)"
 msgstr "(優先 %s)"
 
 #. %1$s:  priority | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:554
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:556
 #, c-format
 msgid "Overall queue priority: %s"
 msgstr "優先順序：%s"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:564
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:566
 #, c-format
 msgid "Holdings:"
 msgstr "預約："
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:574
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:576
 #, c-format
 msgid "No physical items for this record"
 msgstr "此紀錄無實體館藏"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:587
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:589
 #, c-format
 msgid "No other items."
 msgstr "無其他館藏。"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:598
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:600
 #, c-format
 msgid "Enhanced descriptions from Syndetics:"
 msgstr "來自 Syndetics 的強化描述："
 
 #. %1$s:  ComponentParts.size | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:633
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:635
 #, c-format
 msgid "Only %s results are shown: "
 msgstr "僅找到 %s 筆結果 "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:633
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:635
 #, c-format
 msgid "show all component parts"
 msgstr "顯示所有部件"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:643
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:645
 #, c-format
 msgid "Table of contents provided by Syndetics"
 msgstr "Syndetics提供的目次"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:656
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:658
 #, c-format
 msgid "Excerpt provided by Syndetics"
 msgstr "Syndetics 提供的摘要"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:665
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:667
 #, c-format
 msgid "Reviews provided by Syndetics"
 msgstr "Syndetics 提供的評論"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:685
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:687
 #, c-format
 msgid "Author notes provided by Syndetics"
 msgstr "Syndetics 提供的著者說明"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:704
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:706
 #, c-format
 msgid "This is a serial"
 msgstr "這是期刊"
 
 #. %1$s:  subscriptionsnumber | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:705
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:707
 #, c-format
 msgid "There are %s subscription(s) associated with this title."
 msgstr "此題名有 %s 個相關的訂閱。"
 
 #. For the first occurrence,
 #. %1$s:  Branches.GetName( subscription.branchcode ) | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:709
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:712
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:711
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:714
 #, c-format
 msgid "At library: %s"
 msgstr "在圖書館：%s"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:716
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:718
 #, c-format
 msgid "This subscription is closed."
 msgstr "此訂閱已關閉。"
@@ -6615,13 +6712,13 @@ msgstr "此訂閱已關閉。"
 #. %1$s:  AuthorisedValues.GetByCode( 'LOC', subscription.location, 1 ) | html 
 #. %2$s:  END 
 #. %3$s:  IF ( subscription.callnumber ) 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:719
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:721
 #, c-format
 msgid "Location: %s %s %s "
 msgstr "館藏位置： %s %s %s"
 
 #. %1$s:  subscription.callnumber | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:722
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:724
 #, c-format
 msgid "Call number: %s"
 msgstr "索書號：%s"
@@ -6631,84 +6728,84 @@ msgstr "索書號：%s"
 #. %3$s:  subscription.histenddate | $KohaDates 
 #. %4$s:  ELSE 
 #. %5$s:  END 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:727
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:729
 #, c-format
 msgid "Subscription from: %s to:%s %s %s now (current)%s"
 msgstr "取得訂閱資訊：%s 至：%s %s %s 現在 (現刊)%s"
 
 #. A
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:732
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:734
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-serial-issues.tt:163
 #, c-format
 msgid "Cancel email notification"
 msgstr "取消電子郵件通知"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:732
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:734
 #, c-format
 msgid "You have subscribed to email notification on new issues. "
 msgstr "您要求此期刊到館後以 E-Mail 通報。"
 
 #. A
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:734
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:736
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-serial-issues.tt:172
 #, c-format
 msgid "Subscribe to email notification on new issues"
 msgstr "期刊到館後以 E-Mail 通報"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:737
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:739
 #, c-format
 msgid "You must log in if you want to subscribe to email notification on new issues"
 msgstr "必須登入才能訂閱電子郵件通知的新刊到館服務"
 
 #. %1$s:  subscription.missinglist | html | html_line_break 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:742
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:744
 #, c-format
 msgid "Missing issues: %s "
 msgstr "遺失期數：%s "
 
 #. %1$s:  subscription.opacdisplaycount | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:748
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:750
 #, c-format
 msgid "The %s latest issues for this subscription:"
 msgstr "此訂閱 %s 的最新一期："
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:750
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:752
 #, c-format
 msgid "Latest serials"
 msgstr "最新的期刊"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:753
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:755
 #, c-format
 msgid "Issue #"
 msgstr "期 #"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:754
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:756
 #, c-format
 msgid "Publication date"
 msgstr "出版日期"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:755
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:757
 #, c-format
 msgid "Received date"
 msgstr "簽收日期"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:757
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:759
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:412
 #, c-format
 msgid "Note"
 msgstr "說明"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:809
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:811
 #, c-format
 msgid "Your comment"
 msgstr "您的評論"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:811
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:813
 #, c-format
 msgid "Your comment (preview, pending approval)"
 msgstr "您的評論(待審核)"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:818
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:820
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:772
 #, c-format
 msgid "Edit"
@@ -6717,59 +6814,59 @@ msgstr "編輯"
 #. %1$s:  review.patron.title | html 
 #. %2$s:  review.patron.firstname | html 
 #. %3$s:  review.patron.surname | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:830
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:832
 #, c-format
 msgid "Comment by %s %s %s"
 msgstr "來自 %s %s %s 的評論"
 
 #. For the first occurrence,
 #. %1$s:  review.patron.firstname | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:832
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:834
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:838
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:836
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:840
 #, c-format
 msgid "Comment by %s"
 msgstr "來自 %s 的評論"
 
 #. %1$s:  review.patron.firstname | html 
 #. %2$s:  review.patron.surname|truncate(2,'.') | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:836
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:838
 #, c-format
 msgid "Comment by %s %s"
 msgstr "來自 %s %s 的評論"
 
 #. %1$s:  review.datereviewed | $KohaDates 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:843
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:845
 #, c-format
 msgid "Patron comment on %s"
 msgstr "讀者對 %s 的評論"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:854
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:856
 #, c-format
 msgid "There are no comments on this title."
 msgstr "此館藏沒有評論。"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:860
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:862
 #, c-format
 msgid "Post your comments on this title. "
 msgstr "張貼對這個館藏的評論。"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:867
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:869
 #, c-format
 msgid "to post a comment. "
 msgstr "張貼評論。"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:875
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:877
 #, c-format
 msgid "Other editions of this work"
 msgstr "此作品的其他版本"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:877
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:879
 #, c-format
 msgid "Other editions"
 msgstr "其他版本"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:899
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:901
 #, c-format
 msgid "by "
 msgstr "著者 "
@@ -6780,49 +6877,49 @@ msgstr "著者 "
 #. %4$s:  HTML5MediaSet.child | html 
 #. %5$s:  HTML5MediaSet.srcblock | url 
 #. %6$s:  HTML5MediaSet.typeblock | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:921
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:923
 #, c-format
 msgid "%s %s <%s > <%s src=\"%s\" %s /> "
 msgstr "%s %s <%s > <%s src=\"%s\" %s /> "
 
 #. %1$s:  HTML5MediaParent | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:926
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:928
 #, c-format
 msgid "[%s tag not supported by your browser.]"
 msgstr "[%s 標籤不支援您的瀏覽器。]"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:936
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:938
 #, c-format
 msgid "Click on an image to view it in the image viewer"
 msgstr "勾選圖片，在圖片檢視視器裡檢視圖片"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:993
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:995
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:996
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:998
 #, c-format
 msgid "Browse results"
 msgstr "瀏覽結果"
 
 #. A
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1003
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1006
 msgid "See: %s%s%sprevious biblio%s"
 msgstr "見：%s%s%sprevious biblio%s"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1010
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1013
 #, c-format
 msgid "Back to results"
 msgstr "返回結果"
 
 #. A
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1010
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1013
 msgid "Back to the results search list"
 msgstr "返回搜尋結果清單"
 
 #. A
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1014
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1017
 msgid "See: %s%s%snext biblio%s"
 msgstr "見：%s%s%snext biblio%s"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1016
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1019
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:109
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-overdrive-search.tt:77
 #, c-format
@@ -6830,66 +6927,66 @@ msgid "Next"
 msgstr "下一頁"
 
 #. A
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1032
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1034
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1035
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1037
 msgid "View record \"%s %s %s\""
 msgstr "檢視記錄 \"%s %s %s\""
 
 #. LI
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1044
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1049
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1047
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1052
 msgid "Go to detail"
 msgstr "聯絡詳情"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1046
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1051
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1049
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1054
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-overdrive-search.tt:77
 #, c-format
 msgid "by"
 msgstr "著者"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1083
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1086
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:779
 #, c-format
 msgid "Share"
 msgstr "共享"
 
 #. A
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1088
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1091
 msgid "Share on Facebook"
 msgstr "經由臉書分享"
 
 #. A
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1090
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1093
 msgid "Share on LinkedIn"
 msgstr "經由 LinkedIn 分享"
 
 #. A
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1092
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1095
 msgid "Share by email"
 msgstr "經由電子郵件分享"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1124
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1127
 #, c-format
 msgid "Select the item(s) to search"
 msgstr "選擇搜尋的館藏"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1129
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1132
 #, c-format
 msgid "Select none"
 msgstr "未選擇"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1156
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1159
 #, c-format
 msgid "Visit web site"
 msgstr "瀏覽網站"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1180
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1183
 #, c-format
 msgid "Current library"
 msgstr "現行圖書館"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1183
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1186
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:98
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:189
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:391
@@ -6897,12 +6994,12 @@ msgstr "現行圖書館"
 msgid "Home library"
 msgstr "所屬圖書館"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1193
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1196
 #, c-format
 msgid "Materials specified"
 msgstr "指定的資料"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1196
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1199
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-readingrecord.tt:123
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:104
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:399
@@ -6910,29 +7007,29 @@ msgstr "指定的資料"
 msgid "Vol info"
 msgstr "卷期資訊"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1199
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1202
 #, c-format
 msgid "URL"
 msgstr "網址"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1211
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1214
 #, c-format
 msgid "Item holds"
 msgstr "館藏預約"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1213
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1216
 #, c-format
 msgid "Item hold queue priority"
 msgstr "館藏預約優先順序"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1318
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1320
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1321
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1323
 #, c-format
 msgid "(Opens below)"
 msgstr "(在下開啟)"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1318
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1320
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1321
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1323
 #, c-format
 msgid "Browse shelf"
 msgstr "瀏覽書架"
@@ -6942,43 +7039,43 @@ msgstr "瀏覽書架"
 #. %3$s:  Koha.Preference('URLLinkText') | html 
 #. %4$s:  ELSE 
 #. %5$s:  END 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1369
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1372
 #, c-format
 msgid "%s %s%s%sLink to resource%s "
 msgstr "%s %s%s%s連結資源%s "
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1461
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1464
 msgid "Amazon cover image (<a href='%s'>see the original image</a>)"
 msgstr "亞馬遜網站封面(<a href='%s'>參見原始圖像</a>)"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1461
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1464
 msgid "Coce image from Amazon.com"
 msgstr "來自Amazon.com的Coce圖片"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1461
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1464
 msgid "Coce image from Google Books"
 msgstr "來自谷歌Books的Coce圖片"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1461
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1464
 msgid "Coce image from Open Library"
 msgstr "來自開放圖書館的Coce圖片"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1461
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1464
 msgid "Cover image source unknown"
 msgstr "類型代碼不詳。"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1461
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1464
 msgid "Image from Google Books (<a href='%s'>see the original image</a>)"
 msgstr "來自Google Books (<a href='%s'>參見原始圖片</a>)的圖片"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1461
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1464
 msgid "Image from OpenLibrary (<a href='%s'>see the original image</a>)"
 msgstr "來自開放圖書館 (<a href='%s'>參見原始圖片</a>)的圖片"
 
@@ -14250,6 +14347,10 @@ msgstr "000 "
 #~ msgstr "確定還入此館藏嗎？"
 
 #, c-format
+#~ msgid "Author identifiers"
+#~ msgstr "作者辨識碼"
+
+#, c-format
 #~ msgid "Automatic renewal"
 #~ msgstr "自動續借"
 
@@ -14344,6 +14445,10 @@ msgstr "000 "
 
 #~ msgid "ISBN: %s %s %s; %s %s "
 #~ msgstr "ISBN: %s %s %s; %s %s "
+
+#, c-format
+#~ msgid "Identifiers"
+#~ msgstr "識別符"
 
 #~ msgid "In online catalog: %s/cgi-bin/koha/opac-detail.pl?biblionumber=%s "
 #~ msgstr "在線上目錄：%s/cgi-bin/koha/opac-detail.pl?biblionumber=%s "
@@ -14446,9 +14551,6 @@ msgstr "000 "
 #~ msgid "Published by: %s %s in %s %s"
 #~ msgstr "由 %s %s 在 %s %s 出版"
 
-#~ msgid "Published by: %s %s in %s %s %s , %s %s %s , %s %s "
-#~ msgstr "出版者：%s %s 在 %s %s %s , %s %s %s , %s %s "
-
 #~ msgid "RecordedBooks account"
 #~ msgstr "RecordedBooks 帳號"
 
@@ -14519,9 +14621,6 @@ msgstr "000 "
 #~ msgid "This item is on hold for another borrower."
 #~ msgstr "此館藏已被另個讀者預約."
 
-#~ msgid "URL: %s "
-#~ msgstr "網址：%s "
-
 #~ msgid "Unable to add one or more tags."
 #~ msgstr "不能新增標籤。"
 
@@ -14589,6 +14688,10 @@ msgstr "000 "
 
 #~ msgid "for patron"
 #~ msgstr "針對讀者"
+
+#, c-format
+#~ msgid "loop: "
+#~ msgstr "迴路: "
 
 #~ msgid "months"
 #~ msgstr "月"

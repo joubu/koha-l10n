@@ -1,9 +1,9 @@
 # Compendium of ru.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 23.12.00.055\n"
+"Project-Id-Version: Koha 23.12.00.057\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-05-11 03:02+0000\n"
+"POT-Creation-Date: 2024-05-14 03:02+0000\n"
 "PO-Revision-Date: 2024-05-14 03:00+0000\n"
 "Last-Translator: \"Igor A. Sychev\" <Igor.A.Sychev@mail.ru>\n"
 "Language-Team: Koha Translation Team\n"
@@ -377,7 +377,7 @@ msgstr "(Непосредственный вышестоящий субъект)
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:70
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-reserves.tt:42
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-curbside-pickups.tt:174
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1206
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1209
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-full-serial-issues.tt:130
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:401
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:941
@@ -408,11 +408,11 @@ msgstr "×"
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/modals/checkout.inc:38
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/overdrive-checkout.inc:6
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/overdrive-login.inc:6
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:997
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1060
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1125
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1148
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1157
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1000
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1063
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1128
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1151
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1160
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:589
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:1058
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sci/sci-main.tt:183
@@ -421,30 +421,131 @@ msgstr "×"
 msgid "Close"
 msgstr "Закрыть"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-identifiers.inc:4
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:7
 #, c-format
 msgid "ORCID: "
 msgstr "ORCID: "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-identifiers.inc:9
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:10
 #, c-format
 msgid "ScopusID: "
 msgstr "ScopusID: "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-identifiers.inc:14
-#, c-format
-msgid "loop: "
-msgstr "loop: "
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:13
+#, fuzzy, c-format
+msgid "Loop ID: "
+msgstr "ScopusID: "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-identifiers.inc:19
-#, c-format
-msgid "Publons: "
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:16
+#, fuzzy, c-format
+msgid "Publons ID: "
 msgstr "Publons: "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-identifiers.inc:24
-#, c-format
-msgid "VIAF: "
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:19
+#, fuzzy, c-format
+msgid "VIAF ID: "
 msgstr "VIAF: "
+
+#. %1$s:  info.field_of_activity | html 
+#. %2$s:  IF info.start_period || info.end_period 
+#. %3$s: ~ IF info.start_period 
+#. %4$s:  info.start_period | html 
+#. %5$s:  END 
+#. %6$s:  IF info.end_period 
+#. %7$s:  info.end_period | html 
+#. %8$s:  END ~
+#. %9$s:  END 
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:26
+#, fuzzy, c-format
+msgid "Field of activity: %s %s ( %sfrom: %s%s %suntil: %s%s ) %s "
+msgstr "Издано: %s %s в %s %s %s, %s %s %s, %s %s "
+
+#. %1$s:  info.address | html 
+#. %2$s:  info.postal_code | html 
+#. %3$s:  info.city | html 
+#. %4$s:  info.country | html 
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:40
+#, fuzzy, c-format
+msgid "Address: %s %s %s %s"
+msgstr "%s %s / %s %s %s %s "
+
+#. %1$s:  info.associated_group | html 
+#. %2$s:  IF info.start_period || info.end_period 
+#. %3$s: ~ IF info.start_period 
+#. %4$s:  info.start_period | html 
+#. %5$s:  END 
+#. %6$s:  IF info.end_period 
+#. %7$s:  info.end_period | html 
+#. %8$s:  END ~
+#. %9$s:  END 
+#. %10$s:  IF info.uri 
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:46
+#, fuzzy, c-format
+msgid "Associated group: %s %s ( %sfrom: %s%s %suntil: %s%s ) %s %s"
+msgstr "Издано: %s %s в %s %s %s, %s %s %s, %s %s "
+
+#. For the first occurrence,
+#. %1$s:  info.uri | html 
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:54
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:79
+#, fuzzy, c-format
+msgid "URI: %s"
+msgstr "Веб-адресс: %s "
+
+#. For the first occurrence,
+#. %1$s:  info.source_of_information | html 
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:55
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:80
+#, fuzzy, c-format
+msgid "Source of information: %s"
+msgstr "Дополнительная информация"
+
+#. For the first occurrence,
+#. %1$s:  info.authority_record_number | html 
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:56
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:81
+#, c-format
+msgid "Authority record control number or standard number: %s"
+msgstr ""
+
+#. %1$s:  info.email_address | html 
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:63
+#, fuzzy, c-format
+msgid "Email address: %s "
+msgstr "Адрес e-mail:"
+
+#. %1$s:  info.occupation | html 
+#. %2$s:  IF info.start_period || info.end_period 
+#. %3$s: ~ IF info.start_period 
+#. %4$s:  info.start_period | html 
+#. %5$s:  END 
+#. %6$s:  IF info.end_period 
+#. %7$s:  info.end_period | html 
+#. %8$s:  END ~
+#. %9$s:  END 
+#. %10$s:  IF info.uri 
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:71
+#, fuzzy, c-format
+msgid "Occupation: %s %s ( %sfrom: %s%s %suntil: %s%s ) %s %s"
+msgstr "Издано: %s %s в %s %s %s, %s %s %s, %s %s "
+
+#. %1$s:  info.place_of_birth | html 
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:88
+#, fuzzy, c-format
+msgid "Place of birth: %s "
+msgstr "Дата рождения:"
+
+#. %1$s:  info.place_of_death | html 
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:96
+#, fuzzy, c-format
+msgid "Place of death: %s "
+msgstr "Зарезервировать "
+
+#. %1$s:  info.uri | $raw | html 
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:104
+#, fuzzy, c-format
+msgid "URI: %s "
+msgstr "Веб-адресс: %s "
 
 # Ничего (?)
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/av-build-dropbox.inc:19
@@ -664,8 +765,8 @@ msgstr "Приоритет"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:27
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:68
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:756
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1204
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:758
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1207
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-full-serial-issues.tt:133
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:111
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:148
@@ -750,7 +851,7 @@ msgstr "Сохранить"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-addbybiblionumber.tt:70
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-addbybiblionumber.tt:99
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-basket.tt:78
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1135
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1138
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-downloadcart.tt:27
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-downloadshelf.tt:79
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:253
@@ -1276,7 +1377,7 @@ msgstr "Выход"
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:120
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:386
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth.tt:51
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:867
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:869
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reset-password.tt:49
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:462
 #, c-format
@@ -1359,7 +1460,7 @@ msgstr "Серия"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-advsearch.tt:74
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-alert-subscriptions.tt:50
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:66
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1191
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1194
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-readingrecord.tt:122
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:102
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:190
@@ -1406,7 +1507,7 @@ msgstr "Группы"
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:300
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-advsearch.tt:438
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-browse.tt:81
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1134
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1137
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:183
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-readingrecord.tt:230
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-search-history.tt:96
@@ -1432,7 +1533,7 @@ msgstr "Расширенный поиск"
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:321
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:24
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-reserves.tt:22
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1216
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1219
 #, c-format
 msgid "Course reserves"
 msgstr "Резервирование курсов"
@@ -1500,7 +1601,7 @@ msgstr "Предложения о приобретении"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:369
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-alert-subscriptions.tt:48
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:512
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:514
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-full-serial-issues.tt:128
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:103
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:227
@@ -1680,7 +1781,7 @@ msgstr "Введите штрих-код экземпляра: "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/modals/checkout.inc:21
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-advsearch.tt:106
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1209
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1212
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:102
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:96
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:188
@@ -2263,8 +2364,8 @@ msgstr "Перейти на предыдущую страницу"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/page-numbers.inc:13
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/shelfbrowser.inc:18
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1003
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1005
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1006
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1008
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-overdrive-search.tt:77
 #, c-format
 msgid "Previous"
@@ -2291,7 +2392,7 @@ msgstr "Перейти на следующую страницу"
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/page-numbers.inc:29
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/shelfbrowser.inc:89
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-authoritiessearchresultlist.tt:32
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1014
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1017
 #, c-format
 msgid "Next "
 msgstr "Следующая "
@@ -2537,7 +2638,7 @@ msgstr "Закрыть просмотр полки "
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/shelfbrowser.inc:49
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/shelfbrowser.inc:58
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/shelfbrowser.inc:70
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:889
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:891
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-readingrecord.tt:148
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-readingrecord.tt:156
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-readingrecord.tt:168
@@ -2585,7 +2686,7 @@ msgstr "Посмотреть в книжном магазине «Baker &amp; Ta
 
 #. IMG
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/shelfbrowser.inc:77
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1174
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1177
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:205
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:414
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:416
@@ -4145,7 +4246,7 @@ msgstr "Подробности MARC"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-MARCdetail.tt:140
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:384
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1169
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1172
 #, c-format
 msgid "Holdings"
 msgstr "Фонды"
@@ -4549,7 +4650,7 @@ msgstr "Включены заголовки «См. из» (непредпочт
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-advsearch.tt:164
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:63
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1177
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1180
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-readingrecord.tt:121
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:95
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:187
@@ -4565,7 +4666,7 @@ msgstr "Тип материала"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-advsearch.tt:165
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-basket.tt:146
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:65
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1186
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1189
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:101
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:395
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-topissues.tt:88
@@ -4575,7 +4676,7 @@ msgid "Collection"
 msgstr "Собрание"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-advsearch.tt:166
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1189
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1192
 #, c-format
 msgid "Shelving location"
 msgstr "Местохранения"
@@ -5137,9 +5238,10 @@ msgid "Online resources:"
 msgstr "Ресурсы он-лайн:"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth-detail.tt:186
-#, c-format
-msgid "Identifiers"
-msgstr "Идентификаторы"
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:500
+#, fuzzy, c-format
+msgid "Author information"
+msgstr "Дополнительная информация"
 
 #. %1$s:  IF Koha.Preference( 'opacuserlogin' ) == 1 
 #. %2$s:  ELSE 
@@ -5547,7 +5649,7 @@ msgid "Brief display"
 msgstr "Кратко"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-basket.tt:27
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:779
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:781
 #, c-format
 msgid "More details"
 msgstr "Подробности"
@@ -5616,7 +5718,7 @@ msgid "Hide window"
 msgstr "Спрятать окно"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-basket.tt:55
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1128
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1131
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:206
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-search-history.tt:280
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:352
@@ -5783,7 +5885,7 @@ msgstr "Экземпляр не выбран"
 #. For the first occurrence,
 #. SCRIPT
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-basket.tt:369
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1461
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1464
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:583
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:839
 msgid "No tag was specified."
@@ -5966,7 +6068,7 @@ msgid "Courses"
 msgstr "Курсы"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:67
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1202
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1205
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:103
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:385
 #, c-format
@@ -5975,7 +6077,7 @@ msgstr "Номер копии"
 
 # --Дата возвращения (конфликт с Return date)
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:69
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1208
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1211
 #, c-format
 msgid "Date due"
 msgstr "Ожидается на дату"
@@ -6283,11 +6385,11 @@ msgstr "Подробности о: "
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:65
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:66
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:68
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:938
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:939
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1231
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1232
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1461
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:940
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:941
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1234
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1235
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1464
 #, c-format
 msgid "Local cover image"
 msgstr "Локальное изображение обложки"
@@ -6312,7 +6414,7 @@ msgstr "Обложка Syndetics"
 #. For the first occurrence,
 #. SCRIPT
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:89
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1461
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1464
 #, c-format
 msgid "Image from Syndetics"
 msgstr "Изображение из Syndetics"
@@ -6335,7 +6437,7 @@ msgid "Image from OpenLibrary"
 msgstr "Изображение из Open Library"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:130
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1461
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1464
 #, c-format
 msgid "Image from Baker &amp; Taylor"
 msgstr "Изображение из Baker &amp; Taylor"
@@ -6344,7 +6446,7 @@ msgstr "Изображение из Baker &amp; Taylor"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:138
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:139
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:141
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1461
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1464
 #, c-format
 msgid "Custom cover image"
 msgstr "Пользовательское изображение обложки"
@@ -6442,7 +6544,7 @@ msgid "Content Cafe"
 msgstr "Кофейня содержимого"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:357
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:962
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:965
 #, c-format
 msgid "Novelist Select: "
 msgstr "NoveList Select, EBSCO: "
@@ -6488,13 +6590,13 @@ msgid "Excerpt"
 msgstr "Отрывок"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:433
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1103
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1106
 #, c-format
 msgid "This page contains enriched content visible when JavaScript is enabled or by clicking "
 msgstr "Эта страница содержит расширенное содержание, видимое при включенном JavaScript или при нажатии "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:433
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1104
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1107
 #, c-format
 msgid "here"
 msgstr "сдесь"
@@ -6527,7 +6629,7 @@ msgid "Comments%s"
 msgstr "Комментарии%s"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:468
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1069
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1072
 #, c-format
 msgid "Novelist Select"
 msgstr "NoveList Select, EBSCO"
@@ -6538,7 +6640,7 @@ msgid "Editions"
 msgstr "Издания"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:481
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:513
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:515
 #, c-format
 msgid "Serial collection"
 msgstr "Собрание сериального издания"
@@ -6554,144 +6656,139 @@ msgstr "Изображения"
 msgid "Play media"
 msgstr "Воспроизвести мультимедиа"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:499
-#, c-format
-msgid "Author identifiers"
-msgstr "Идентификаторы автора"
-
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:509
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:511
 #, c-format
 msgid "Serial collections"
 msgstr "Коллекция продолжающихся изданий"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:514
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:516
 #, c-format
 msgid "Item call number"
 msgstr "Шифр хранения экземпляра"
 
 #. %1$s:  items_count | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:532
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:534
 #, c-format
 msgid "This record has many physical items (%s). "
 msgstr "Эта запись имеет много физических экземпляров (%s). "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:532
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:534
 #, c-format
 msgid "View all the physical items."
 msgstr "Просмотр всех физических экземпляров."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:536
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:538
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:88
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-readingrecord.tt:73
 #, c-format
 msgid "Show all items"
 msgstr "Показать все экземпляры"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:540
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:569
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:542
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:571
 #, c-format
 msgid "1 item is on order."
 msgstr "1 экземпляр заказан."
 
 #. For the first occurrence,
 #. %1$s:  acquisition_details.total_quantity | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:542
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:571
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:544
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:573
 #, c-format
 msgid "%s items are on order."
 msgstr "%s экземпляры заказываются."
 
 #. %1$s:  holds_count | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:548
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:550
 #, c-format
 msgid "Total holds: %s"
 msgstr "Всего резервирований: %s"
 
 #. For the first occurrence,
 #. %1$s:  ITEM_RESULT.priority | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:552
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1392
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:554
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1395
 #, c-format
 msgid "(priority %s)"
 msgstr "(приоритет %s)"
 
 #. %1$s:  priority | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:554
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:556
 #, c-format
 msgid "Overall queue priority: %s"
 msgstr "Приоритет в очереди резервирований на экземпляр: %s"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:564
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:566
 #, c-format
 msgid "Holdings:"
 msgstr "Имеющиеся экземпляры:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:574
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:576
 #, c-format
 msgid "No physical items for this record"
 msgstr "Нет реальных экземпляров для этой записи"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:587
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:589
 #, c-format
 msgid "No other items."
 msgstr "Нет других экземпляров."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:598
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:600
 #, c-format
 msgid "Enhanced descriptions from Syndetics:"
 msgstr "Расширенные описания из Syndetics:"
 
 #. %1$s:  ComponentParts.size | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:633
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:635
 #, c-format
 msgid "Only %s results are shown: "
 msgstr "Показаны только %s результаты: "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:633
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:635
 #, c-format
 msgid "show all component parts"
 msgstr "показать все составные части"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:643
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:645
 #, c-format
 msgid "Table of contents provided by Syndetics"
 msgstr "Содержание, предоставленное Syndetics"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:656
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:658
 #, c-format
 msgid "Excerpt provided by Syndetics"
 msgstr "Отрывок, предоставленный Syndetics"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:665
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:667
 #, c-format
 msgid "Reviews provided by Syndetics"
 msgstr "Обзоры, предоставленные Syndetics"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:685
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:687
 #, c-format
 msgid "Author notes provided by Syndetics"
 msgstr "Заметки об авторе, предоставленные Syndetics"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:704
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:706
 #, c-format
 msgid "This is a serial"
 msgstr "Это сериальное издание"
 
 #. %1$s:  subscriptionsnumber | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:705
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:707
 #, c-format
 msgid "There are %s subscription(s) associated with this title."
 msgstr "С этим заглавием связано подписок: %s."
 
 #. For the first occurrence,
 #. %1$s:  Branches.GetName( subscription.branchcode ) | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:709
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:712
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:711
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:714
 #, c-format
 msgid "At library: %s"
 msgstr "В библиотеке: «%s»"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:716
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:718
 #, c-format
 msgid "This subscription is closed."
 msgstr "Эту подписку закрыто."
@@ -6699,13 +6796,13 @@ msgstr "Эту подписку закрыто."
 #. %1$s:  AuthorisedValues.GetByCode( 'LOC', subscription.location, 1 ) | html 
 #. %2$s:  END 
 #. %3$s:  IF ( subscription.callnumber ) 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:719
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:721
 #, c-format
 msgid "Location: %s %s %s "
 msgstr "Расположение: %s %s %s "
 
 #. %1$s:  subscription.callnumber | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:722
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:724
 #, c-format
 msgid "Call number: %s"
 msgstr "Расстановочный шифр: %s"
@@ -6715,84 +6812,84 @@ msgstr "Расстановочный шифр: %s"
 #. %3$s:  subscription.histenddate | $KohaDates 
 #. %4$s:  ELSE 
 #. %5$s:  END 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:727
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:729
 #, c-format
 msgid "Subscription from: %s to:%s %s %s now (current)%s"
 msgstr "Подписка с: %s к:%s %s %s теперь (сейчас)%s"
 
 #. A
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:732
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:734
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-serial-issues.tt:163
 #, c-format
 msgid "Cancel email notification"
 msgstr "Отменить сообщения по электронной почте"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:732
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:734
 #, c-format
 msgid "You have subscribed to email notification on new issues. "
 msgstr "Вы подписались на уведомления по электронной почте о новых выпусках "
 
 #. A
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:734
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:736
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-serial-issues.tt:172
 #, c-format
 msgid "Subscribe to email notification on new issues"
 msgstr "Подписка на уведомления по электронной почте о новых выпусках"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:737
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:739
 #, c-format
 msgid "You must log in if you want to subscribe to email notification on new issues"
 msgstr "Вы должны войти в систему, чтобы подписаться на уведомления по электронной почте"
 
 #. %1$s:  subscription.missinglist | html | html_line_break 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:742
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:744
 #, c-format
 msgid "Missing issues: %s "
 msgstr "Отсутствующие выпуски: %s "
 
 #. %1$s:  subscription.opacdisplaycount | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:748
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:750
 #, c-format
 msgid "The %s latest issues for this subscription:"
 msgstr "Последние %s выпуски для этой подписки:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:750
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:752
 #, c-format
 msgid "Latest serials"
 msgstr "Последние продолжающиеся издания"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:753
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:755
 #, c-format
 msgid "Issue #"
 msgstr "Выпуск №"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:754
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:756
 #, c-format
 msgid "Publication date"
 msgstr "Дата публикации"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:755
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:757
 #, c-format
 msgid "Received date"
 msgstr "Дата получения"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:757
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:759
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:412
 #, c-format
 msgid "Note"
 msgstr "Заметка"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:809
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:811
 #, c-format
 msgid "Your comment"
 msgstr "Ваш комментарий"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:811
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:813
 #, c-format
 msgid "Your comment (preview, pending approval)"
 msgstr "Ваш комментарий (предпросмотр, ожидает одобрения)"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:818
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:820
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:772
 #, c-format
 msgid "Edit"
@@ -6801,60 +6898,60 @@ msgstr "Редактировать"
 #. %1$s:  review.patron.title | html 
 #. %2$s:  review.patron.firstname | html 
 #. %3$s:  review.patron.surname | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:830
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:832
 #, c-format
 msgid "Comment by %s %s %s"
 msgstr "Комментарий на «%s» от посетителя: %s %s"
 
 #. For the first occurrence,
 #. %1$s:  review.patron.firstname | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:832
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:834
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:838
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:836
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:840
 #, c-format
 msgid "Comment by %s"
 msgstr "Комментарий от посетителя: %s"
 
 #. %1$s:  review.patron.firstname | html 
 #. %2$s:  review.patron.surname|truncate(2,'.') | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:836
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:838
 #, c-format
 msgid "Comment by %s %s"
 msgstr "Комментарий от посетителя: %s %s"
 
 #. %1$s:  review.datereviewed | $KohaDates 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:843
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:845
 #, c-format
 msgid "Patron comment on %s"
 msgstr "Комментарий посетителя от %s"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:854
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:856
 #, c-format
 msgid "There are no comments on this title."
 msgstr "Для данного заглавия нет комментариев."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:860
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:862
 #, c-format
 msgid "Post your comments on this title. "
 msgstr "Оставьте свои комментарии к этому заглавию. "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:867
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:869
 #, c-format
 msgid "to post a comment. "
 msgstr "оставить комментарий. "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:875
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:877
 #, c-format
 msgid "Other editions of this work"
 msgstr "Другие издания этой работы"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:877
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:879
 #, c-format
 msgid "Other editions"
 msgstr "Другие издания"
 
 # parcel?
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:899
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:901
 #, c-format
 msgid "by "
 msgstr "по "
@@ -6865,49 +6962,49 @@ msgstr "по "
 #. %4$s:  HTML5MediaSet.child | html 
 #. %5$s:  HTML5MediaSet.srcblock | url 
 #. %6$s:  HTML5MediaSet.typeblock | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:921
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:923
 #, c-format
 msgid "%s %s <%s > <%s src=\"%s\" %s /> "
 msgstr "%s %s <%s > <%s src=\"%s\" %s /> "
 
 #. %1$s:  HTML5MediaParent | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:926
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:928
 #, c-format
 msgid "[%s tag not supported by your browser.]"
 msgstr "[тег %s не поддерживается вашим браузером.]"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:936
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:938
 #, c-format
 msgid "Click on an image to view it in the image viewer"
 msgstr "Нажмите на изображение, чтобы просмотреть его в программе просмотра изображений"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:993
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:995
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:996
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:998
 #, c-format
 msgid "Browse results"
 msgstr "Обзор результатов"
 
 #. A
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1003
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1006
 msgid "See: %s%s%sprevious biblio%s"
 msgstr "См.: %s%s%sпредыдущая библиографическая запись%s"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1010
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1013
 #, c-format
 msgid "Back to results"
 msgstr "До результатов"
 
 #. A
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1010
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1013
 msgid "Back to the results search list"
 msgstr "Вернуться к списку результатов поиска"
 
 #. A
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1014
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1017
 msgid "See: %s%s%snext biblio%s"
 msgstr "См.: %s%s%sследующая библиографическая запись%s"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1016
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1019
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:109
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-overdrive-search.tt:77
 #, c-format
@@ -6915,66 +7012,66 @@ msgid "Next"
 msgstr "След."
 
 #. A
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1032
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1034
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1035
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1037
 msgid "View record \"%s %s %s\""
 msgstr "Просмотреть запись \"%s %s %s\""
 
 #. LI
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1044
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1049
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1047
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1052
 msgid "Go to detail"
 msgstr "Перейти к деталям"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1046
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1051
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1049
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1054
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-overdrive-search.tt:77
 #, c-format
 msgid "by"
 msgstr "/"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1083
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1086
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:779
 #, c-format
 msgid "Share"
 msgstr "Поделиться"
 
 #. A
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1088
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1091
 msgid "Share on Facebook"
 msgstr "Поделиться на Facebook"
 
 #. A
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1090
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1093
 msgid "Share on LinkedIn"
 msgstr "Поделиться на LinkedIn"
 
 #. A
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1092
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1095
 msgid "Share by email"
 msgstr "Поделиться, отправив по электронной почте"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1124
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1127
 #, c-format
 msgid "Select the item(s) to search"
 msgstr "Выбрать экземпляры для поиска"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1129
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1132
 #, c-format
 msgid "Select none"
 msgstr "Ничего не выбрано"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1156
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1159
 #, c-format
 msgid "Visit web site"
 msgstr "Посетить сайт"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1180
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1183
 #, c-format
 msgid "Current library"
 msgstr "Текущая библиотека"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1183
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1186
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:98
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:189
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:391
@@ -6982,12 +7079,12 @@ msgstr "Текущая библиотека"
 msgid "Home library"
 msgstr "Домашняя библиотека"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1193
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1196
 #, c-format
 msgid "Materials specified"
 msgstr "Указание материалов"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1196
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1199
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-readingrecord.tt:123
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:104
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:399
@@ -6995,29 +7092,29 @@ msgstr "Указание материалов"
 msgid "Vol info"
 msgstr "Данные о томе"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1199
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1202
 #, c-format
 msgid "URL"
 msgstr "URL"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1211
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1214
 #, c-format
 msgid "Item holds"
 msgstr "Резервирование экземпляров"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1213
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1216
 #, c-format
 msgid "Item hold queue priority"
 msgstr "Приоритет в очереди резервирований на экземпляр"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1318
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1320
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1321
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1323
 #, c-format
 msgid "(Opens below)"
 msgstr "(Открывается ниже)"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1318
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1320
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1321
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1323
 #, c-format
 msgid "Browse shelf"
 msgstr "Просмотр полки"
@@ -7027,43 +7124,43 @@ msgstr "Просмотр полки"
 #. %3$s:  Koha.Preference('URLLinkText') | html 
 #. %4$s:  ELSE 
 #. %5$s:  END 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1369
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1372
 #, c-format
 msgid "%s %s%s%sLink to resource%s "
 msgstr "%s %s%s%sСсылка на ресурс%s "
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1461
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1464
 msgid "Amazon cover image (<a href='%s'>see the original image</a>)"
 msgstr "Обложка с сайта Amazon (<a href='%s'>посмотреть исходное изображение</a>)"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1461
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1464
 msgid "Coce image from Amazon.com"
 msgstr "Изображение Coce из Amazon.com"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1461
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1464
 msgid "Coce image from Google Books"
 msgstr "Изображение Coce из Google Книги"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1461
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1464
 msgid "Coce image from Open Library"
 msgstr "Изображение Coce из Open Library"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1461
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1464
 msgid "Cover image source unknown"
 msgstr "Источник обложки неизвестен"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1461
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1464
 msgid "Image from Google Books (<a href='%s'>see the original image</a>)"
 msgstr "Изображение с сайта Google Books (<a href='%s'>посмотреть исходное изображение</a>)"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1461
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1464
 msgid "Image from OpenLibrary (<a href='%s'>see the original image</a>)"
 msgstr "Изображение с сайта OpenLibrary (<a href='%s'>посмотреть исходное изображение</a>)"
 
@@ -14351,6 +14448,10 @@ msgstr "000 "
 #~ msgstr "Вы действительно хотите вернуть этот экземпляр?"
 
 #, c-format
+#~ msgid "Author identifiers"
+#~ msgstr "Идентификаторы автора"
+
+#, c-format
 #~ msgid "Automatic renewal"
 #~ msgstr "Автоматическое продление"
 
@@ -14445,6 +14546,10 @@ msgstr "000 "
 
 #~ msgid "ISBN: %s %s %s; %s %s "
 #~ msgstr "ISBN: %s %s %s; %s %s "
+
+#, c-format
+#~ msgid "Identifiers"
+#~ msgstr "Идентификаторы"
 
 #~ msgid "In online catalog: %s/cgi-bin/koha/opac-detail.pl?biblionumber=%s "
 #~ msgstr "В электронном каталоге: %s/cgi-bin/koha/opac-detail.pl?biblionumber=%s "
@@ -14547,9 +14652,6 @@ msgstr "000 "
 #~ msgid "Published by: %s %s in %s %s"
 #~ msgstr "Опубликовано: %s %s в %s %s"
 
-#~ msgid "Published by: %s %s in %s %s %s , %s %s %s , %s %s "
-#~ msgstr "Издано: %s %s в %s %s %s, %s %s %s, %s %s "
-
 #~ msgid "RecordedBooks account"
 #~ msgstr "Учетная запись RecordedBooks"
 
@@ -14619,9 +14721,6 @@ msgstr "000 "
 
 #~ msgid "This item is on hold for another borrower."
 #~ msgstr "Этот экземпляр зарезервирован другим читателем."
-
-#~ msgid "URL: %s "
-#~ msgstr "Веб-адресс: %s "
 
 #~ msgid "Unable to add one or more tags."
 #~ msgstr "Не удаётся добавить одну или несколько меток."
@@ -14695,6 +14794,10 @@ msgstr "000 "
 #, fuzzy
 #~ msgid "for patron"
 #~ msgstr "LookupPatron"
+
+#, c-format
+#~ msgid "loop: "
+#~ msgstr "loop: "
 
 #, fuzzy
 #~ msgid "months"
