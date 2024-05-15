@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 23.11.05.000\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-04-18 03:06+0000\n"
-"PO-Revision-Date: 2024-05-08 14:27+0000\n"
+"PO-Revision-Date: 2024-05-16 03:09+0000\n"
 "Last-Translator: \"marie.hedbom\" <marie.hedbom@musikochteaterbiblioteket.se>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: sv-SE\n"
@@ -2002,9 +2002,9 @@ msgid "Licenses"
 msgstr "Licenser"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/AgreementLicenses.vue:11
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Agreement license %s"
-msgstr "Ta bort denna licens"
+msgstr "Avtalslicens %s"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/AgreementLicenses.vue:14
 msgid "Remove this license"
@@ -3434,14 +3434,12 @@ msgid "Remove"
 msgstr "Ta bort"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/Main.vue:87
-#, fuzzy
 msgid "The preservation module is disabled, turn on <a href=\"/cgi-bin/koha/admin/preferences.pl?tab=&op=search&searchfield=PreservationModule\">PreservationModule</a> to use it"
-msgstr "Modulen för e-resurshantering är avslagen, slå på <a href=\"/cgi-bin/koha/admin/preferences.pl?tab=&op=search&searchfield=ERMModule\">ERMModule</a> för att använda den"
+msgstr "Modulen för bokvård är avslagen, slå på <a href=\"/cgi-bin/koha/admin/preferences.pl?tab=&op=search&searchfield=PreservationModule\">PreservationModule</a> för att använda den"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/Settings.vue:5
-#, fuzzy
 msgid "Edit preservation settings"
-msgstr "Redigera åtgärd %s"
+msgstr "Redigera bokvårdsinställningar"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/Settings.vue:13
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/Settings.vue:79
@@ -3468,50 +3466,45 @@ msgid "Processings"
 msgstr "Bearbetar..."
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessings.vue:23
-#, fuzzy
 msgid "Remove this processing"
-msgstr "Ta bort detta dokument"
+msgstr "Ta bort den här processen"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessings.vue:32
 msgid "Edit this processing"
-msgstr ""
+msgstr "Redigera den här processen"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessings.vue:42
-#, fuzzy
 msgid "Add new processing"
-msgstr "Lägg till nytt dokument"
+msgstr "Lägg till ny process"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessings.vue:77
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessingsShow.vue:141
-#, fuzzy
 msgid "Are you sure you want to remove this processing?"
-msgstr "Är du säker på att du vill ta bort det här paketet?"
+msgstr "Är du säker på att du vill ta bort den här processen?"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessings.vue:88
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessingsShow.vue:154
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Processing %s deleted"
-msgstr "Licens %s borttagen"
+msgstr "Process %s borttagen"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessings.vue:105
 msgid "This processing cannot be deleted, it is already in used."
-msgstr ""
+msgstr "Den här processen kan inte tas bort, den används redan."
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessingsFormAdd.vue:5
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Edit processing #%s"
-msgstr "Redigera leverantör %s"
+msgstr "Redigera process #%s"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessingsFormAdd.vue:7
-#, fuzzy
 msgid "New processing"
-msgstr "Bearbetar..."
+msgstr "Ny process"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessingsFormAdd.vue:14
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessingsShow.vue:22
-#, fuzzy
 msgid "Processing name"
-msgstr "Bearbetar..."
+msgstr "Namn på process"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessingsFormAdd.vue:27
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessingsShow.vue:30
@@ -3525,7 +3518,7 @@ msgstr "Attribut"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessingsFormAdd.vue:49
 msgid "Be careful when removing attributes from this processing: the items using it will be impacted as well!"
-msgstr ""
+msgstr "Var försiktig när du tar bort attribut från den här processen: exemplar som använder dem kan påverkas!"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessingsFormAdd.vue:60
 #, javascript-format
@@ -3588,9 +3581,8 @@ msgid "Unknown"
 msgstr "Okänt"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessingsShow.vue:69
-#, fuzzy
 msgid "There are no attributes defined for this processing."
-msgstr "Inga titlar är definierade"
+msgstr "Det finns inga attribut definierade för den här processen."
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsFormAdd.vue:5
 #, fuzzy, javascript-format
@@ -3692,11 +3684,11 @@ msgstr "Stängda"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsList.vue:30
 msgid "Sent"
-msgstr ""
+msgstr "Skickat"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsList.vue:36
 msgid "Received"
-msgstr ""
+msgstr "Mottagen"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsList.vue:56
 #, fuzzy
@@ -3726,19 +3718,18 @@ msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsList.vue:247
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsShow.vue:119
-#, fuzzy
 msgid "Closed on"
-msgstr "Stäng"
+msgstr "Stängd den"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsList.vue:256
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsShow.vue:125
 msgid "Sent on"
-msgstr ""
+msgstr "Skickad den"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsList.vue:265
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsShow.vue:131
 msgid "Received on"
-msgstr ""
+msgstr "Mottagen den"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsShow.vue:4
 msgid "Copy item to the following train"
@@ -3948,31 +3939,27 @@ msgstr "EBSCO"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/routes/erm.js:282
 msgid "eUsage"
-msgstr ""
+msgstr "eUsage"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/routes/erm.js:288
-#, fuzzy
 msgid "Data providers"
-msgstr "Redigera leverantör %s"
+msgstr "Dataleverantörer"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/routes/erm.js:305
-#, fuzzy
 msgid "Show provider"
-msgstr "Redigera leverantör %s"
+msgstr "Visa leverantör"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/routes/erm.js:313
-#, fuzzy
 msgid "Add data provider"
-msgstr "Lägg till en SMS-leverantör"
+msgstr "Lägg till en dataleverantör"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/routes/erm.js:321
-#, fuzzy
 msgid "Edit data provider"
-msgstr "Redigera leverantör %s"
+msgstr "Redigera dataleverantör"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/routes/erm.js:350
 msgid "View report"
-msgstr ""
+msgstr "Visa rapport"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/routes/preservation.js:28
 msgid "Preservation"
@@ -3980,7 +3967,7 @@ msgstr "p- Arkivkvalitet för långtidslagring"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/routes/preservation.js:34
 msgid "Home"
-msgstr ""
+msgstr "Hem"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/routes/preservation.js:39
 msgid "Trains"
