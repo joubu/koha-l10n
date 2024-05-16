@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 23.12.00.057\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:06-0300\n"
-"PO-Revision-Date: 2024-04-30 03:00+0000\n"
+"PO-Revision-Date: 2024-05-17 03:00+0000\n"
 "Last-Translator: Илиян Дамянов <aioiliyan@gmail.com>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: bg-Cyrl\n"
@@ -12,7 +12,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8-bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4-dev\n"
+"X-Generator: Weblate 5.5.4-dev\n"
 "X-Pootle-Revision: 1\n"
 "X-Pootle-Path: /bg/22.11/bg-Cyrl-pref.po\n"
 "X-POOTLE-MTIME: 1699281636.090656\n"
@@ -3367,26 +3367,22 @@ msgstr "Поддържат се следните формати на заявк�
 
 # Circulation > Return claims > ClaimReturnedLostValue
 # Circulation > Return claims
-#, fuzzy
 msgid "circulation.pref#AutoClaimReturnStatusOnCheckin# Automatically resolve the claim and change the resolution to the <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=RETURN_CLAIM_RESOLUTION\">RETURN_CLAIM_RESOLUTION</a> authorized value"
-msgstr "Използвайте константна стойност <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOST\">LOST</a>"
+msgstr "Автоматично разрешаване на иска и промяна на разрешението до<a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=RETURN_CLAIM_RESOLUTION\">RETURN_CLAIM_RESOLUTION</a> константна стойност"
 
 # Circulation > Return claims > ClaimReturnedChargeFee
 # Circulation > Return claims
-#, fuzzy
 msgid "circulation.pref#AutoClaimReturnStatusOnCheckin# upon check in."
-msgstr "."
+msgstr "при регистрация."
 
 # Circulation > Return claims > ClaimReturnedLostValue
 # Circulation > Return claims
-#, fuzzy
 msgid "circulation.pref#AutoClaimReturnStatusOnCheckout# Automatically resolve the claim and change the resolution to the <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=RETURN_CLAIM_RESOLUTION\">RETURN_CLAIM_RESOLUTION</a> authorized value"
-msgstr "Използвайте константна стойност <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOST\">LOST</a>"
+msgstr "Автоматично разрешаване на иска и промяна на разрешаването на <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=RETURN_CLAIM_RESOLUTION\">RETURN_CLAIM_RESOLUTION</a> константна стойност"
 
 # Circulation > Checkout policy > RecordStaffUserOnCheckout
-#, fuzzy
 msgid "circulation.pref#AutoClaimReturnStatusOnCheckout# upon check out."
-msgstr "на записвайте"
+msgstr "при регистрация."
 
 # Circulation > Patron restrictions > AutoRemoveOverduesRestrictions
 # Circulation > Checkout policy
@@ -3690,9 +3686,8 @@ msgstr "изчистете екрана"
 
 # Circulation > Interface > CircAutoPrintQuickSlip
 # Circulation > Interface
-#, fuzzy
 msgid "circulation.pref#CircAutoPrintQuickSlip# do nothing"
-msgstr "."
+msgstr "не прави нищо"
 
 # Circulation > Interface > CircAutoPrintQuickSlip
 # Circulation > Interface
@@ -4033,55 +4028,47 @@ msgstr "когато библиотечният документ е просро
 
 # Circulation > Checkout policy > DefaultLongOverdueSkipLostStatuses
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>"
-msgstr "."
+msgstr "<br>"
 
 # Circulation > Checkout policy > DefaultLongOverdueChargeValue
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>(Used when the longoverdue.pl script is called without the --category parameter)"
 msgstr "<br>(Използва се при извикване на скрипта longoverdue.pl без параметъра --charge (такса))"
 
 # Circulation > Checkout policy > DefaultLongOverdueChargeValue
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>(Used when the longoverdue.pl script is called without the --skip-category parameter)"
-msgstr "<br>(Използва се при извикване на скрипта longoverdue.pl без параметъра --charge (такса))"
+msgstr "<br >(Използва се, когато скриптът longoverdue.pl е без параметъра -- skip-категория)"
 
 # Circulation > Checkout policy > DefaultLongOverdueChargeValue
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverduePatronCategories# <br><strong>NOTE:</strong> This system preference requires the <code>misc/cronjobs/longoverdue.pl</code> cronjob. Ask your system administrator to schedule it."
-msgstr "<br><strong>ЗАБЕЛЕЖКА:</strong> Тази системна настройка изисква <code>misc/cronjobs/longoverdue.pl</code> cronjob. Помолете системния си администратор да го планира."
+msgstr "<br><strong>ЗАБЕЛЕЖКА:</strong> Изисква <code>misc/cronjobs/longoverdue.pl</code> cronjob. Помолете вашия системен администратор да го насрочи."
 
 # Circulation > Checkout policy > DefaultLongOverdueChargeValue
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>Leave this field empty if you want to process overdues for all patron categories."
-msgstr "<br>Оставете това поле празно, ако не искате да таксувате читателя за загубени библиотечни документи."
+msgstr "<br>Оставете това поле празно, ако искате да обработите просрочените задължения за всички категории читатели."
 
 # Circulation > Checkout policy > DefaultLongOverduePatronCategories
 msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>WARNING - This preference overrides the DefaultLongOverduePatronCategories preference, so the DefaultLongOverduePatronCategories filter will not take effect."
-msgstr ""
+msgstr "<br>ПРЕДУПРЕЖДЕНИЕ – Тази системна настройка отменя DefaultLongOverduePatronCategories, така че филтърът DefaultLongOverduePatronCategories няма да влезе в сила."
 
 # Circulation > Checkout policy > DefaultLongOverdueLostValue
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>WARNING — This preference will be active only if DefaultLongOverdueSkipPatronCategories is empty."
-msgstr "<br>ВНИМАНИЕ — Тази настройка ще активират процеса на автоматична загуба на библиотечни документи. Оставете тези полета празни, ако не искате да активирате тази функция."
+msgstr "<br>ВНИМАНИЕ — Тази настройка ще бъде активна само ако DefaultLongOverdueSkipPatronCategories е празно."
 
 # Circulation > Checkout policy > DefaultLongOverdueLostValue
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverduePatronCategories# Set the default patron categories to <i>not</i> receive overdues to"
-msgstr "По подразбиране задайте стойността LOST (ИЗГУБЕН) на библиотечен документ"
+msgstr "Задаване на категории по подразбиране на <i>без</i> получаване на просрочени задължения."
 
 # Circulation > Checkout policy > DefaultLongOverdueLostValue
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverduePatronCategories# Set the default patron categories to receive overdues to"
-msgstr "По подразбиране задайте стойността LOST (ИЗГУБЕН) на библиотечен документ"
+msgstr "Задайте категориите поддръжници по подразбиране, към които да получавате просрочени задължения"
 
 # Circulation > Checkout policy > DefaultLongOverdueSkipLostStatuses
 # Circulation > Checkout policy
@@ -4125,21 +4112,18 @@ msgstr "за да изчистите текущия читател от екра
 
 # Circulation > Holds policy > DisplayMultiPlaceHold
 # Circulation > Holds policy
-#, fuzzy
 msgid "circulation.pref#DisplayMultiItemHolds# Don't enable"
 msgstr "Не включвайте"
 
 # Circulation > Holds policy > DisplayMultiPlaceHold
 # Circulation > Holds policy
-#, fuzzy
 msgid "circulation.pref#DisplayMultiItemHolds# Enable"
 msgstr "Включете"
 
 # Circulation > Holds policy > DisplayMultiPlaceHold
 # Circulation > Holds policy
-#, fuzzy
 msgid "circulation.pref#DisplayMultiItemHolds# the ability to place holds on different items at the same time in staff interface and OPAC."
-msgstr "възможност за поставяне на резервации върху множество библиографски записи от резултати от търсене"
+msgstr "способността да се поставят резервации върху различни екземпляри едновременно в служебният интерфейс и OPAC."
 
 # Circulation > Holds policy > DisplayMultiPlaceHold
 # Circulation > Holds policy
@@ -5327,9 +5311,8 @@ msgstr "на читатели да връщат библиотечни доку�
 
 # Circulation > Batch checkout > BatchCheckoutsValidCategories
 # Circulation > Batch checkout
-#, fuzzy
 msgid "circulation.pref#SCOBatchCheckoutsValidCategories# Patron categories allowed to check out in a batch while logged into the self checkout system:"
-msgstr "Категории на читатели, разрешени за заемане на група:"
+msgstr "Категории читатели, на които е позволено групово връщане, докато са влезли в системата за самостоятелно връщане:"
 
 # Circulation > Interface > ShowAllCheckins
 # Circulation > Interface
@@ -5930,23 +5913,21 @@ msgstr "_BLANK_: FIC - кара елемент, който няма местоп
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateItemLostStatusWhenPaid# Update item status to"
-msgstr "Примери:<br/>"
+msgstr "Обновяване на статуса на екземпляр"
 
 # Circulation > Checkout policy > MarkLostItemsAsReturned
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#UpdateItemLostStatusWhenPaid# when the outstanding balance is paid."
-msgstr "при катализиране на екземпляра"
+msgstr "когато оставащият баланс се изплаща."
 
 # Circulation > Checkout policy > UpdateItemLostStatusWhenWriteoff
 msgid "circulation.pref#UpdateItemLostStatusWhenWriteoff# Update item status to"
-msgstr ""
+msgstr "Обновяване на статуса на екземпляр"
 
 # Circulation > Checkout policy > UpdateItemLostStatusWhenWriteoff
 msgid "circulation.pref#UpdateItemLostStatusWhenWriteoff# when the outstanding balance is written off."
-msgstr ""
+msgstr "когато неплатеното салдо бъде отписано."
 
 # Circulation > Holds policy > UpdateItemWhenLostFromHoldList
 # Circulation > Holds policy
@@ -8224,9 +8205,8 @@ msgstr "Регистрирайте"
 
 # Logging > Logging > BorrowersLog
 # Logging > Logging
-#, fuzzy
 msgid "logs.pref#BorrowersLog# changes to patron records and patron restrictions."
-msgstr "промени в читатели записи."
+msgstr "промени в архивите и ограниченията на читателя."
 
 # Logging > Logging > CataloguingLog
 # Logging > Logging
@@ -8785,13 +8765,12 @@ msgstr "данните за придобиване на страниците с 
 
 # OPAC > Features > OPACAuthorIdentifiersAndInformation
 msgid "opac.pref#OPACAuthorIdentifiersAndInformation# <strong>NOTE:</strong> Identifiers for authors and contributors - valid codes to use in the source subfield (024$2) are currently: orcid (ORCID), scopus (ScopusID), loop (Loop ID), rid (Publons ID), and viaf (VIAF ID)."
-msgstr ""
+msgstr "opac.pref#OPACAuthorIdentifiersAndInformation# <strong>ЗАБЕЛЕЖКА:</strong> Идентификатори за автори и сътрудници - валидните кодове за използване в подполето източник (024$2) в момента са: orcid (ORCID), scopus (ScopusID), loop (Loop ID), rid (Publons ID), and viaf (VIAF ID)."
 
 # OPAC > Features > OPACAuthorIdentifiers
 # OPAC > Appearance
-#, fuzzy
 msgid "opac.pref#OPACAuthorIdentifiersAndInformation# Display this information about authors and contributors on OPAC detail pages:"
-msgstr "идентификатори за автори и сътрудници на страниците с подробности в OPAC."
+msgstr "Показване на тази информация за авторите и сътрудниците на страниците с детайли в ОПАК:"
 
 # OPAC > Appearance > OPACBaseURL
 # OPAC > Appearance
@@ -11171,9 +11150,8 @@ msgid "patrons.pref#EmailFieldPrimary# <br><strong>NOTE:</strong> If set to \"fi
 msgstr "<br><strong>ЗАБЕЛЕЖКА:</strong> Ако е зададено на \"първият валиден имейл', редът, в който се проверяват имейл адресите, е зададен в <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=EmailFieldPrecedence\">EmailFieldPrecedence</a>."
 
 # Patrons > Notices and notifications > EnhancedMessagingPreferences
-#, fuzzy
 msgid "patrons.pref#EmailFieldPrimary# <br><strong>NOTE:</strong> If set to \"selected addresses\", the selection refers to the email address fields set in <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=EmailFieldSelection\">EmailFieldSelection</a>."
-msgstr "<br><strong>ЗАБЕЛЕЖКА:</strong> Ако е зададено на \"първият валиден имейл', редът, в който се проверяват имейл адресите, е зададен в <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=EmailFieldPrecedence\">EmailFieldPrecedence</a>."
+msgstr "<br><strong>ЗАБЕЛЕЖКА:</strong> Ако е зададено на „избрани адреси“, изборът се отнася до полетата за имейл адрес, зададени в <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=EmailFieldSelection\">EmailFieldSelection</a>."
 
 # Patrons > Notices and notifications > EmailFieldPrimary
 msgid "patrons.pref#EmailFieldPrimary# Use the patron's"
@@ -11204,9 +11182,8 @@ msgid "patrons.pref#EmailFieldPrimary# secondary email"
 msgstr "допълнителен имейл"
 
 # Patrons > Notices and notifications > EmailFieldPrimary
-#, fuzzy
 msgid "patrons.pref#EmailFieldPrimary# selected addresses"
-msgstr "Използвайте за читателите"
+msgstr "избрани адреси"
 
 # Acquisitions > Policy > EmailPurchaseSuggestions
 # Acquisitions > Policy
