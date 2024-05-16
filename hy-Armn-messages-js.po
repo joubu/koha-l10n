@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 23.12.00.057\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-05-14 03:02+0000\n"
-"PO-Revision-Date: 2024-05-03 03:00+0000\n"
+"PO-Revision-Date: 2024-05-17 03:00+0000\n"
 "Last-Translator: tigran <tigran@flib.sci.am>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: hy-Armn\n"
@@ -12,7 +12,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.4-dev\n"
+"X-Generator: Weblate 5.5.4-dev\n"
 "X-Pootle-Revision: 1\n"
 "X-Pootle-Path: /hy/22.11/hy-Armn-messages-js.po\n"
 "X-POOTLE-MTIME: 1697606502.343140\n"
@@ -505,9 +505,9 @@ msgid "%s item(s) are attached to this record. You must delete all items before 
 msgstr "%s նյութ(եր)ը կցված են այս գրառմանը։ Այս գրառումը ջնջելուց առաջ պետք է ջնջես բոլոր նյութերը։"
 
 #: koha-tmpl/intranet-tmpl/prog/js/catalog.js:36
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Warning: This record is used in %s order(s). These orders will be cancelled. Are you sure you want to delete this record?"
-msgstr "Զգուշացում։ Այս գրառումը օգտագործվում է %s պատվեր(ներ)ում։ Դրա ջնջումը համալրման մոդուլում կհանգեցնի լուրջ խնդիրների։ Վստա՞հ ես որ ցանկանում ես ջնջել այս գրառումը։"
+msgstr "Զգուշացում։ Այս գրառումը օգտագործվում է %s պատվեր(ներ)ում։ Այս պատվերները կչեղարկվեն։ Վստա՞հ ես որ ցանկանում ես ջնջել այս գրառումը։"
 
 #: koha-tmpl/intranet-tmpl/prog/js/catalog.js:38
 #, javascript-format
@@ -982,14 +982,14 @@ msgid "This field is mandatory and must have at least one mapping"
 msgstr "Այս դաշտը պարտադիր է և պետք է ունենա առնվազն մեկ քարտեզագրություն"
 
 #: koha-tmpl/intranet-tmpl/prog/js/elasticsearch-mappings.js:152
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Search field '%s' already exists"
-msgstr "'%s' փնտրման դաշտն արդեն առկա է"
+msgstr "Փնտրման '%s' դաշտն արդեն առկա է"
 
 #: koha-tmpl/intranet-tmpl/prog/js/elasticsearch-mappings.js:174
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Facet '%s' already exists"
-msgstr "'%s' փնտրման դաշտն արդեն առկա է"
+msgstr "'%s' ֆասետը արդեն առկա է"
 
 #: koha-tmpl/intranet-tmpl/prog/js/holds.js:6
 msgid "This pickup location is not allowed according to circulation rules"
@@ -1120,7 +1120,7 @@ msgstr "Տառը '%s' կոդով արդեն գոյություն ունի սրա
 
 #: koha-tmpl/intranet-tmpl/prog/js/letter.js:52
 msgid "Existing format settings for all notices of the same language will be overwritten by these format settings."
-msgstr ""
+msgstr "Նույն լեզվով բոլոր ծանուցումների առկա ձևաչափի կարգավորումները կվերագրվեն այս ձևաչափի կարգավորումներով:"
 
 #: koha-tmpl/intranet-tmpl/prog/js/letter.js:120
 #, javascript-format
@@ -1288,7 +1288,7 @@ msgstr "Ձեր մտահոգությունը ներկայացնելիս սխալ 
 
 #: koha-tmpl/intranet-tmpl/prog/js/modals/display_ticket.js:33
 msgid "Assignee"
-msgstr ""
+msgstr "Հանձնարարող"
 
 #: koha-tmpl/intranet-tmpl/prog/js/modals/display_ticket.js:41
 msgid "Loading updates . . ."
@@ -1334,18 +1334,16 @@ msgid "Place booking"
 msgstr "Դնել ամրագրում"
 
 #: koha-tmpl/intranet-tmpl/prog/js/modals/place_booking.js:139
-#, fuzzy
 msgid "Pickup location"
-msgstr "Գտնվելու ֆիզիկական վայրը"
+msgstr "Վերցնելու վայրը"
 
 #: koha-tmpl/intranet-tmpl/prog/js/modals/place_booking.js:850
 msgid "Booking successfully placed"
-msgstr ""
+msgstr "Ամրագրումը հաջողությամբ կատարվեց"
 
 #: koha-tmpl/intranet-tmpl/prog/js/modals/place_booking.js:918
-#, fuzzy
 msgid "Booking successfully updated"
-msgstr "Ձեր մտահոգությունը հաջողությամբ ներկայացվեց:"
+msgstr "Ամրագրումը հաջողությամբ թարմացվեց"
 
 #: koha-tmpl/intranet-tmpl/prog/js/pages/circulation.js:72
 msgid "Remove restriction?"
@@ -2016,41 +2014,36 @@ msgid "You must select two entries to compare"
 msgstr "Համեմատելու համար պետք է ընտրեք երկու մուտք"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Admin/RecordSources/FormAdd.vue:6
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Edit record source #%s"
-msgstr "Պաշար #%s"
+msgstr "Խմբագրել գրառման աղբյուրը #%s"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Admin/RecordSources/FormAdd.vue:11
 #: koha-tmpl/intranet-tmpl/prog/js/vue/routes/admin/record_sources.js:27
-#, fuzzy
 msgid "Add record source"
-msgstr "Ավելացնել նոր կոդ"
+msgstr "Ավելացնել գրառման աղբյուրը"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Admin/RecordSources/FormAdd.vue:28
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Admin/RecordSources/List.vue:50
 msgid "Can be edited"
-msgstr ""
+msgstr "Կարելի է խմբագրել"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Admin/RecordSources/FormAdd.vue:106
-#, fuzzy
 msgid "Record source updated!"
-msgstr "Մշակումը թարմացվեց"
+msgstr "Գրառման աղբյուրը թարմացվեց!"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Admin/RecordSources/FormAdd.vue:116
-#, fuzzy
 msgid "Record source created!"
-msgstr "Մշակումը ստեղծվեց"
+msgstr "Գրառման աղբյուրը ստեղծվեց!"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Admin/RecordSources/List.vue:21
-#, fuzzy
 msgid "There are no record sources defined"
-msgstr "Արտոնագրեր սահմանված չեն"
+msgstr "Չկան սահմանված գրառման աղբյուրներ"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Admin/RecordSources/List.vue:36
 #: koha-tmpl/intranet-tmpl/prog/js/vue/routes/admin/record_sources.js:14
-#, fuzzy
 msgid "Record sources"
-msgstr "Պաշար"
+msgstr "Գրառումների պաշարներ"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Admin/RecordSources/List.vue:40
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsShow.vue:359
@@ -2058,9 +2051,8 @@ msgid "ID"
 msgstr "ID"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Admin/RecordSources/List.vue:108
-#, fuzzy
 msgid "Are you sure you want to delete this record source?"
-msgstr "Վստա՞հ ես որ ուզում ես ջնջել այս գրառումը։"
+msgstr "Վստա՞հ ես որ ուզում ես ջնջել այս գրառման աղբյուրը։"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Admin/RecordSources/List.vue:111
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/AgreementsList.vue:197
@@ -2101,9 +2093,9 @@ msgid "No, do not delete"
 msgstr "Ոչ, մի ջնջիր"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Admin/RecordSources/List.vue:122
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Record source '%s' deleted"
-msgstr "%s մշակումը ջնջվեց"
+msgstr "'%s' գրառման աղբյուրը ջնջվեց"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ButtonSubmit.vue:11
 msgid "Submit"
@@ -2915,14 +2907,14 @@ msgid "New title"
 msgstr "Նոր վերնագիր"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesFormAdd.vue:377
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%s linked biblio record"
-msgstr "Տեղային մատենագիտական գրառում"
+msgstr "%s կապված մատենագիտական գրառում"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesFormAdd.vue:384
 #, javascript-format
 msgid "%s record"
-msgstr ""
+msgstr "%s գրառում"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesFormAdd.vue:493
 msgid "A package is used several times"
@@ -2986,42 +2978,36 @@ msgstr "Ներմուծիր"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesKBARTImport.vue:2
 #: koha-tmpl/intranet-tmpl/prog/js/vue/routes/erm.js:210
-#, fuzzy
 msgid "Import from a KBART file"
-msgstr "Ներմուծիր ցուցակից"
+msgstr "Ներմուծիր KBART նիշքից"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesKBARTImport.vue:5
-#, fuzzy
 msgid "Requirements:"
-msgstr "Պահանջվող"
+msgstr "Պահանջներ:"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesKBARTImport.vue:7
 msgid "The file must be in TSV or CSV format"
-msgstr ""
+msgstr "Նիշքը պետք է լինի TSV կամ CSV ձևաչափով"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesKBARTImport.vue:11
 msgid "The file should not contain any additional information / header rows, e.g. a file with a single title would be structured as follows:"
-msgstr ""
+msgstr "Նիշքը չպետք է պարունակի որևէ լրացուցիչ տեղեկատվության / վերնախորագրի տողեր, օրինակ. մեկ վերնագրով նիշքը կկառուցվի հետևյալ կերպ:"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesKBARTImport.vue:15
-#, fuzzy
 msgid "Column headings row"
-msgstr "Սյունակի կարգաբերումներ"
+msgstr "Սյունակի վերնախորագրերի տող"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesKBARTImport.vue:16
-#, fuzzy
 msgid "Title data row"
-msgstr "Վերնագիրը թարմացվել է"
+msgstr "Վերնագրի տվյալների տող"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesKBARTImport.vue:21
-#, fuzzy
 msgid "Select file for upload"
-msgstr "Ընտրել նիշքը"
+msgstr "Ընտրել նիշքը վերբեռնման համար"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesKBARTImport.vue:61
-#, fuzzy
 msgid "Create linked bibliographic record"
-msgstr "Տեղային մատենագիտական գրառում"
+msgstr "Ստեղծել կապված մատենագիտական գրառում"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesKBARTImport.vue:75
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersFileImport.vue:30
@@ -3032,34 +3018,32 @@ msgstr "Մաքրել ձևը"
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesKBARTImport.vue:145
 #, javascript-format
 msgid "Your file was too large to process in one job, the file has been split into %s jobs to meet the maximum size limits."
-msgstr ""
+msgstr "Ձեր նիշքը չափազանց մեծ էր մեկ աշխատանքում մշակելու համար, նիշքը բաժանվել է %s աշխատանքների՝ առավելագույն չափի սահմանափակումներին բավարարելու համար:"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesKBARTImport.vue:150
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Job %s for uploaded file has been queued"
-msgstr "Վերբեռնված նիշքի աշխատանքը հերթագրված է"
+msgstr "Վերբեռնված նիշքի %s աշխատանքը հերթագրված է"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesKBARTImport.vue:155
-#, fuzzy
 msgid "see progress"
-msgstr "Ստուգեք աշխատանքի առաջընթացը"
+msgstr "տես առաջընթացը"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesKBARTImport.vue:162
-#, fuzzy
 msgid "Information:"
-msgstr "Էմբարգոյի մասին տեղեկատվություն"
+msgstr "Տեղեկատվություն:"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesKBARTImport.vue:165
 msgid "Additional columns were detected in your report, please see the list below:"
-msgstr ""
+msgstr "Ձեր զեկույցում հայտնաբերվել են լրացուցիչ սյունակներ, խնդրում ենք դիտել ստորև ներկայացված ցանկը:"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesKBARTImport.vue:171
 msgid "The data in these columns will not be imported."
-msgstr ""
+msgstr "Այս սյունակների տվյալները չեն ներմուծվի:"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesKBARTImport.vue:177
 msgid "The file must be in .tsv or .csv format, please convert your file and try again."
-msgstr ""
+msgstr "Նիշքը պետք է լինի .tsv կամ .csv ձևաչափով, խնդրում ենք փոխարկել ձեր նիշքը և նորից փորձել:"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesList.vue:36
 msgid "There are no titles defined"
@@ -3234,7 +3218,7 @@ msgstr "Ներմուծված է՝"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersCounterLogs.vue:142
 msgid "Cronjob"
-msgstr ""
+msgstr "Կրոն աշխատանք"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersFileImport.vue:4
 msgid "Manual upload:"
@@ -4031,11 +4015,11 @@ msgstr "Դարակային համար"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/routes/admin/record_sources.js:7
 msgid "Administration"
-msgstr ""
+msgstr "Վարչակազմ"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/routes/admin/record_sources.js:33
 msgid "Edit record source"
-msgstr ""
+msgstr "Խմբագրել գրառումների աղբյուրը"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/routes/erm.js:38
 msgid "E-resource management"
