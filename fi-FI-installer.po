@@ -4,8 +4,8 @@ msgstr ""
 "Project-Id-Version: Koha 23.12.00.058\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:12-0300\n"
-"PO-Revision-Date: 2024-05-17 03:00+0000\n"
-"Last-Translator: Anneli Österman <anneli.osterman@ouka.fi>\n"
+"PO-Revision-Date: 2024-05-21 03:00+0000\n"
+"Last-Translator: Lari Taskula <lari.taskula@hypernova.fi>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: fi-FI\n"
 "MIME-Version: 1.0\n"
@@ -479,11 +479,11 @@ msgstr "Raportit"
 
 #: installer/data/mysql/en/mandatory/auth_values.yml:authorised_values:2:row:103
 msgid "Maintenance"
-msgstr ""
+msgstr "Huoltotoimenpide"
 
 #: installer/data/mysql/en/mandatory/auth_values.yml:authorised_values:2:row:104
 msgid "Outage"
-msgstr ""
+msgstr "Katkos"
 
 #: installer/data/mysql/en/mandatory/auth_values.yml:authorised_values:3:row:1
 msgid "Andorra"
@@ -4449,9 +4449,8 @@ msgid "Hold(s) available for pickup"
 msgstr "Varaus noudettavissa"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:69
-#, fuzzy
 msgid "Hold available for pickup at [% branch.branchname %]"
-msgstr "Varaus noudettavissa kirjastosta <<branches.branchname>>"
+msgstr "Varaus noudettavissa kirjastosta [% branch.branchname %]"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:70
 msgid "Hold available for pickup (print notice)"
@@ -4615,9 +4614,8 @@ msgstr "Korisi"
 
 # Siirrot? Kuljetukset? Kuljetukset ja siirrot?
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96
-#, fuzzy
 msgid "Train item slip"
-msgstr "Kuljetuskuitti"
+msgstr "Käsittelyeräkuitti"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:97
 msgid "Hold is confirmed"
@@ -5116,14 +5114,12 @@ msgid "Thank you for joining %s%s%sthe library%s%s"
 msgstr "Tervetuloa asiakkaaksi %s%skirjasto%s%s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:59:mul:6
-#, fuzzy
 msgid "You can search for all our materials in our %scatalog%s.%s"
-msgstr "Voit etsiä kaikkia aineistojamme %skirjaston haulla%s."
+msgstr "Voit etsiä kaikkia aineistojamme %skirjaston haulla%s.%s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:59:mul:8
-#, fuzzy
 msgid "Your library card number is %s%s"
-msgstr "Kirjastokorttisi numero on %s"
+msgstr "Kirjastokorttisi numero on %s%s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:59:mul:10
 msgid "If you have any problems or questions regarding your account, please contact the library."
@@ -5262,18 +5258,16 @@ msgid "You have a hold available for pickup as of %s:"
 msgstr "Sinulla on varaus noudettavissa %s:"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:67:mul:1
-#, fuzzy
 msgid "You have one or more holds available for pickup:"
-msgstr "Sinulla on varaus noudettavissa %s:"
+msgstr "Sinulla on varaus noudettavissa:"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:67:mul:6
 msgid "Waiting since: %s"
 msgstr "Odottaa alkaen: %s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:67:mul:7
-#, fuzzy
 msgid "Waiting at: %s"
-msgstr "Odottaa alkaen: %s"
+msgstr "Odottaa kirjastossa: %s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:69:mul:3
 msgid "Your hold for %s is available for pickup."
@@ -5566,13 +5560,12 @@ msgid "The following item, %s, has correctly been renewed and is now due on %s"
 msgstr "Seuraava nide, %s, on uusittu oikein ja erääntyy nyt %s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:84:mul:4
-#, fuzzy
 msgid "This item has reached the maximum number of automatic renewals and will no longer be renewed."
-msgstr "Lainan uusimiskerrat ovat tulleet täyteen."
+msgstr "Lainan uusimiskerrat ovat tulleet täyteen eikä uusinta ole enää mahdollista."
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:84:mul:7
 msgid "This item has reached the maximum number of unseen renewals and will need to be renewed at the library."
-msgstr ""
+msgstr "Lainan verkkokirjastouusimiskerrat ovat tulleet täyteen ja laina on uusittava kirjastossa."
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:84:mul:9
 msgid "The following item, %s, has not been renewed because:"
@@ -5815,34 +5808,28 @@ msgid "%sView in online catalog%s"
 msgstr "%sKatso verkkokirjastossa%s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:4
-#, fuzzy
 msgid "Train name: %s"
-msgstr "Käyttäjätunnus: %s"
+msgstr "Käsittelyerän nimi: %s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:5
-#, fuzzy
 msgid "Sent on: %s"
-msgstr "Lainassa?: %s"
+msgstr "Lähetetty: %s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:9
-#, fuzzy
 msgid "Item number #%s"
-msgstr "Luokka: %s"
+msgstr "Niteen numero käsittelyerässä #%s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:97:mul:1
-#, fuzzy
 msgid "Hello %s %s (%s),"
-msgstr "Hei %s %s %s."
+msgstr "Hei %s %s (%s),"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:97:mul:2
-#, fuzzy
 msgid "Your hold on %s (%s) has been confirmed."
-msgstr " Tilaus %s (%s) on vastaanotettu."
+msgstr "Varauksesi %s (%s) on vahvistettu."
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:97:mul:3
-#, fuzzy
 msgid "You will be notified by the library when your item is available for pickup."
-msgstr "Saat sähköpostin, kun aineisto on saatavana."
+msgstr "Saat ilmoituksen kun nide on noudettavissa."
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:9:mul:2
 msgid "An account writeoff of %s has been applied to your account."
@@ -6642,16 +6629,15 @@ msgstr "Yksityiskohdat täältä: https://www.niso.org/publications/standards."
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:1
 msgid "Abridger"
-msgstr ""
+msgstr "Lyhentäjä"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:2
 msgid "Art copyist"
 msgstr "Taidekopioija"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:4
-#, fuzzy
 msgid "Art director"
-msgstr "Taiteellinen johtaja"
+msgstr "Lavastaja"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:6
 msgid "Author of afterword, colophon, etc."
@@ -6659,21 +6645,19 @@ msgstr "Jälkisanojen, kolofonin yms. tekijä"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:7
 msgid "Announcer"
-msgstr ""
+msgstr "Kuuluttaja"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:8
 msgid "Analyst"
 msgstr "Analyytikko"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:12
-#, fuzzy
 msgid "Appellee"
-msgstr "kpelle"
+msgstr "Muutoksenhakijan vastapuoli"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:13
-#, fuzzy
 msgid "Appellant"
-msgstr "Kunnianloukkaustuomiosta valittaja"
+msgstr "Muutoksenhakija"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:14
 msgid "Applicant"
@@ -6692,9 +6676,8 @@ msgid "Artistic director"
 msgstr "Taiteellinen johtaja"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:22
-#, fuzzy
 msgid "Autographer"
-msgstr "Kartoittaja"
+msgstr "Nimikirjoituksen kirjoittaja"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:23
 msgid "Attributed name"
@@ -6705,23 +6688,20 @@ msgid "Author of dialog"
 msgstr "Dialogin tekijä"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:26
-#, fuzzy
 msgid "Audio engineer"
-msgstr "Äänittäjä"
+msgstr "Ääniteknikko"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:28
-#, fuzzy
 msgid "Audio producer"
-msgstr "Kirjan tuottaja"
+msgstr "Äänituottaja"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:29
 msgid "Screenwriter"
-msgstr ""
+msgstr "Käsikirjoittaja"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:33
-#, fuzzy
 msgid "Book artist"
-msgstr "Tänään palautetut"
+msgstr "Kirjataitelija"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:35
 msgid "Book producer"
@@ -6737,20 +6717,19 @@ msgstr "Sitoja"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:39
 msgid "Broadcaster"
-msgstr ""
+msgstr "Lähetyksestä vastaava"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:40
 msgid "Braille embosser"
-msgstr ""
+msgstr "Pistekirjoituksen valmistaja"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:42
-#, fuzzy
 msgid "Casting director"
-msgstr "Päätoimittaja"
+msgstr "Roolittaja"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:43
 msgid "Caster"
-msgstr ""
+msgstr "Valaja"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:46
 msgid "Client"
@@ -6782,14 +6761,12 @@ msgid "Conservator"
 msgstr "Konservaattori"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:60
-#, fuzzy
 msgid "Camera operator"
-msgstr "Tekijä"
+msgstr "Kameraoperaattori"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:61
-#, fuzzy
 msgid "Collection registrar"
-msgstr "Keräilijä"
+msgstr "Kokoelman luetteloija"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:62
 msgid "Contestant"
@@ -6802,7 +6779,7 @@ msgstr "Kilpailija valittajana"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:64
 msgid "Court governed"
-msgstr ""
+msgstr "Voimassaoleva tuomioistuin"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:65
 msgid "Cover designer"
@@ -6833,9 +6810,8 @@ msgid "Correspondent"
 msgstr "Kirjeenvaihtaja"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:74
-#, fuzzy
 msgid "Court reporter"
-msgstr "Ilmoitit: %s"
+msgstr "Tuomioistuimen kirjuri"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:75
 msgid "Consultant"
@@ -6870,9 +6846,8 @@ msgid "Curator"
 msgstr "Kuraattori"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:86
-#, fuzzy
 msgid "Dubbing director"
-msgstr "Päätoimittaja"
+msgstr "Dubbausohjaaja"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:87
 msgid "Distribution place"
@@ -6892,21 +6867,19 @@ msgstr "Vastaaja valittajana"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:91
 msgid "Degree committee member"
-msgstr ""
+msgstr "Opinnäytteen tarkastaja"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:92
-#, fuzzy
 msgid "Degree granting institution"
-msgstr "Arvosanan antaja"
+msgstr "Oppiarvon myöntävä yhteisö"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:93
-#, fuzzy
 msgid "Degree supervisor"
-msgstr "Arvosanan antaja"
+msgstr "Opinnäytteen ohjaaja"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:95
 msgid "DJ"
-msgstr ""
+msgstr "DJ"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:96
 msgid "Delineator"
@@ -6941,14 +6914,12 @@ msgid "Editor of compilation"
 msgstr ""
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:111
-#, fuzzy
 msgid "Editorial director"
-msgstr "Kuoronjohtaja"
+msgstr "Toimituspäällikkö"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:112
-#, fuzzy
 msgid "Editor of moving image work"
-msgstr "Pääteoksen säveltäjä"
+msgstr "Leikkaaja"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:115
 msgid "Electrician"
@@ -6964,7 +6935,7 @@ msgstr "Insinööri"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:118
 msgid "Enacting jurisdiction"
-msgstr ""
+msgstr "Säätävä lainkäyttöalue"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:120
 msgid "Event place"
@@ -6975,37 +6946,32 @@ msgid "Facsimilist"
 msgstr "Jäljenteen toteuttaja"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:123
-#, fuzzy
 msgid "Film distributor"
-msgstr "Jakaja"
+msgstr "Elokuvan jakelija"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:124
 msgid "Field director"
 msgstr "Kenttäjohtaja"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:126
-#, fuzzy
 msgid "Film director"
-msgstr "Kenttäjohtaja"
+msgstr "Elokuvaohjaaja"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:127
-#, fuzzy
 msgid "Filmmaker"
-msgstr "Painolaatan valmistaja"
+msgstr "Elokuvantekijä"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:129
-#, fuzzy
 msgid "Film producer"
-msgstr "Kirjan tuottaja"
+msgstr "Elokuvantuottaja"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:131
 msgid "First party"
 msgstr "Ensimmäinen osapuoli"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:134
-#, fuzzy
 msgid "Game developer"
-msgstr "Pelisuunnittelija"
+msgstr "Pelikehittäjä"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:135
 msgid "Geographic information specialist"
@@ -7013,7 +6979,7 @@ msgstr "Paikkatietoasiantuntija"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:136
 msgid "Host institution"
-msgstr ""
+msgstr "Isäntäorganisaatio"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:138
 msgid "Host"
@@ -7029,12 +6995,11 @@ msgstr "Soittaja"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:147
 msgid "Judge"
-msgstr ""
+msgstr "Tuomari"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:148
-#, fuzzy
 msgid "Jurisdiction governed"
-msgstr "Hankintatilaus"
+msgstr "Soveltava lainkäyttöalue"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:149
 msgid "Laboratory"
@@ -7090,7 +7055,7 @@ msgstr "Musiikin kopioija"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:167
 msgid "Medium"
-msgstr ""
+msgstr "Meedio"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:168
 msgid "Manufacture place"
@@ -7105,9 +7070,8 @@ msgid "Metadata contact"
 msgstr "Metadatakontakti"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:171
-#, fuzzy
 msgid "Makeup artist"
-msgstr "Miimikko"
+msgstr "Meikkitaiteilija"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:172
 msgid "Moderator"
@@ -7126,37 +7090,32 @@ msgid "Musical director"
 msgstr "Musiikkijohtaja"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:178
-#, fuzzy
 msgid "Minute taker"
-msgstr "Kuvalaatan valmistaja"
+msgstr "Pöytäkirjan laatija"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:179
-#, fuzzy
 msgid "Music programmer"
-msgstr "Ohjelmoija"
+msgstr "Musiikkiohjelmoija"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:181
-#, fuzzy
 msgid "Mixing engineer"
-msgstr "Äänittäjä"
+msgstr "Miksaaja"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:182
-#, fuzzy
 msgid "News anchor"
-msgstr "Sanomalehti"
+msgstr "Uutisankkuri"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:184
 msgid "Onscreen participant"
-msgstr ""
+msgstr "Osallistuja"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:187
-#, fuzzy
 msgid "Organizer"
 msgstr "Järjestäjä"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:188
 msgid "Onscreen presenter"
-msgstr ""
+msgstr "Esittelijä"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:190
 msgid "Owner"
@@ -7167,9 +7126,8 @@ msgid "Place of address"
 msgstr ""
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:192
-#, fuzzy
 msgid "Panelist"
-msgstr "Laulusolisti"
+msgstr "Panelisti"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:193
 msgid "Patron"
@@ -7197,7 +7155,7 @@ msgstr "Tuotantopäällikkö"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:205
 msgid "Praeses"
-msgstr ""
+msgstr "Preeses"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:206
 msgid "Process contact"
@@ -7216,18 +7174,16 @@ msgid "Printmaker"
 msgstr "Kuvalaatan valmistaja"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:212
-#, fuzzy
 msgid "Production company"
-msgstr "Tuotantopäällikkö"
+msgstr "Tuotantoyhtiö"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:214
 msgid "Production place"
 msgstr "Tuotantopaikka"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:215
-#, fuzzy
 msgid "Production designer"
-msgstr "Tuotantohenkilökunta"
+msgstr "Tuotantosuunnittelija"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:217
 msgid "Provider"
@@ -7255,23 +7211,20 @@ msgid "Publication place"
 msgstr "Julkaisu-/kustannuspaikka"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:224
-#, fuzzy
 msgid "Rapporteur"
-msgstr "Toimittaja"
+msgstr "Kokouksen raportoija"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:226
 msgid "Recordist"
-msgstr ""
+msgstr "Taltioija"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:228
-#, fuzzy
 msgid "Addressee"
-msgstr "Osoitteen huomautukset"
+msgstr "Vastaanottaja"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:229
-#, fuzzy
 msgid "Radio director"
-msgstr "Kenttäjohtaja"
+msgstr "Radio-ohjelman ohjaaja"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:230
 #, fuzzy
@@ -7287,9 +7240,8 @@ msgid "Researcher"
 msgstr "Tutkija"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:234
-#, fuzzy
 msgid "Radio producer"
-msgstr "Äänitetuottaja"
+msgstr "Radiotuottaja"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:235
 msgid "Repository"
@@ -7325,14 +7277,12 @@ msgid "Remix artist"
 msgstr "Miimikko"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:250
-#, fuzzy
 msgid "Sound engineer"
-msgstr "Äänisuunnittelija"
+msgstr "Ääniteknikko"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:251
-#, fuzzy
 msgid "Stage director"
-msgstr "Kenttäjohtaja"
+msgstr "Näyttämöohjaaja"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:252
 msgid "Sound designer"
@@ -7340,16 +7290,15 @@ msgstr "Äänisuunnittelija"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:254
 msgid "Special effects provider"
-msgstr ""
+msgstr "Erikoistehosteiden tekijä"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:256
 msgid "Supporting host"
 msgstr "Tukija"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:257
-#, fuzzy
 msgid "Seller"
-msgstr "Tarinankertoja"
+msgstr "Myyjä"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:259
 msgid "Speaker"
@@ -7385,7 +7334,7 @@ msgstr "Laakapainaja"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:269
 msgid "Software developer"
-msgstr ""
+msgstr "Ohjelmistokehittäjä"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:270
 msgid "Television writer"
@@ -7400,9 +7349,8 @@ msgid "Teacher"
 msgstr "Opettaja"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:274
-#, fuzzy
 msgid "Television director"
-msgstr "Päätoimittaja"
+msgstr "Televisio-ohjaaja"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:275
 msgid "Television guest"
@@ -7413,9 +7361,8 @@ msgid "Television host"
 msgstr ""
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:277
-#, fuzzy
 msgid "Television producer"
-msgstr "Äänitetuottaja"
+msgstr "Televisiotuottaja"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:278
 msgid "Transcriber"
@@ -7426,9 +7373,8 @@ msgid "University place"
 msgstr "Yliopiston kotipaikka"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:283
-#, fuzzy
 msgid "Voice actor"
-msgstr "Toimittaja"
+msgstr "Ääninäyttelijä"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:284
 msgid "Videographer"
@@ -7436,21 +7382,19 @@ msgstr "Kuvaaja"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:285
 msgid "Visual effects provider"
-msgstr ""
+msgstr "Visuaalisten tehosteiden tekijä"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:286
 msgid "Writer of added commentary"
-msgstr ""
+msgstr "Kommentaarin kirjoittaja"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:287
-#, fuzzy
 msgid "Writer of added lyrics"
-msgstr "Laattojen painaja"
+msgstr "Lisätyn sanoituksen kirjoittaja"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:289
-#, fuzzy
 msgid "Writer of added text"
-msgstr "Laattojen painaja"
+msgstr "Lisätyn tekstin kirjoittaja"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:290
 msgid "Woodcutter"
@@ -7462,9 +7406,8 @@ msgid "Wood engraver"
 msgstr "Puupiirtäjä (ksylografia)"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:292
-#, fuzzy
 msgid "Writer of introduction"
-msgstr "Esipuheen tekijä"
+msgstr "Johdannon kirjoittaja"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:293
 msgid "Witness"
@@ -7477,7 +7420,7 @@ msgstr "Laattojen painaja"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:295
 msgid "Writer of supplementary textual content"
-msgstr ""
+msgstr "Ohiestekstin kirjoittaja"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:description:1
 msgid "MARC code list for relators, as of http://www.loc.gov/marc/relators/relaterm.html"
@@ -7733,12 +7676,11 @@ msgstr "Kuvailutietojen virheiden tekstipohja"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:5
 msgid "Cookie policy bar"
-msgstr ""
+msgstr "Evästepalkki"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6
-#, fuzzy
 msgid "Cookie information"
-msgstr "Velattomuusilmoituksen vahvistus"
+msgstr "Evästetiedot"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:1:mul:1
 msgid "Welcome to Koha. Koha is a full-featured open-source ILS. Developed initially in New Zealand by Katipo Communications Ltd and first deployed in January of 2000 for Horowhenua Library Trust, Koha is currently maintained by a team of software providers and library technology staff from around the globe."
@@ -7818,178 +7760,159 @@ msgstr "Selkeä ja kompakti kuvaus, mitä pitäisi tapahtua."
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:5:mul:1
 msgid "%sThe online catalog uses functional cookies: these are essential to make the site work.%s"
-msgstr ""
+msgstr "%sVerkkokirjasto käyttää toiminnallisia evästeitä: Nämä ovat välttämättömiä sivuston toiminnallisuuden kannalta.%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:1
 msgid "%sWhat are cookies?%s"
-msgstr ""
+msgstr "%sMitä evästeet ovat?%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:2
 msgid "%sCookies are small text files placed on your browser by websites. They help make websites work, or work more efficiently. They also \"remember\" some of your preferences, so you don't have to set a preference again every time you switch to a different page on the same website.%s"
-msgstr ""
+msgstr "%sEvästeet ovat pieniä tekstitiedostoja, joita verkkosivut tallentavat verkkoselaimeesi. Evästeet auttavat verkkosivuja toimimaan ja tehostamaan toimivuutta. Ne myös \"muistava\" joitakin asetuksiasi, jotta sinun ei tarvitse asettaa asetuksia joka kerta uudelleen kun siirryt eri näkymään samalla verkkosivulla.%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:3
 msgid "%sIf cookies are a concern for you, you may like to regularly clear your cookies on your browser or use a private browser mode. Check your browser settings for these options.%s"
-msgstr ""
+msgstr "%sJos evästeet aiheuttavat huolta, suosittelemme tyhjentämään evästeet säännöllisesti verkkoselaimestasi, tai käyttämään yksityistä selaustilaa. Mikäli haluat vaikuttaa evästeisiin, tarkista selaimesi asetukset.%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:4
 msgid "%sEssential cookies%s"
-msgstr ""
+msgstr "%sVälttämättömät evästeet%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:5
 msgid "%sHere is the list of essential cookies used on the Koha online catalog.%s"
-msgstr ""
+msgstr "%sTässä on lista välttämättömistä evästeistä, joita verkkokirjasto käyttää.%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:6
 msgid "%sSome of these depend on settings chosen by the library team; therefore all the cookies listed may not apply to this site.%s"
-msgstr ""
+msgstr "%sJotkut evästeistä riippuvat kirjaston henkilökunnan määrittelemistä asetuksista. Tällöin kaikki listatut evästeet eivät ehkä ole käytössä tällä sivustolla.%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:10
-#, fuzzy
 msgid "      %sStorage%s"
-msgstr "      %sPvm%s"
+msgstr "      %sTallennuspaikka%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:11
-#, fuzzy
 msgid "      %sName%s"
-msgstr "      %sPvm%s"
+msgstr "      %sNimi%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:12
-#, fuzzy
 msgid "      %sValue%s"
-msgstr "      %sPvm%s"
+msgstr "      %sArvo%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:13
-#, fuzzy
 msgid "      %sExpiration%s"
-msgstr "      %sPvm%s"
+msgstr "      %sVanhentuminen%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:14
-#, fuzzy
 msgid "      %sDescription%s"
-msgstr "      %sHyvityksen kuvaus%s"
+msgstr "      %sKuvaus%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:19
-#, fuzzy
 msgid "      %sCookie%s"
-msgstr "      %sPvm%s"
+msgstr "      %sEväste%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:20
-#, fuzzy
 msgid "      %sCGISESSID%s"
-msgstr "      %sPvm%s"
+msgstr "      %sCGISESSID%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:21
-#, fuzzy
 msgid "      %sSession ID%s"
-msgstr "      %sTapahtuman ID: %s"
+msgstr "      %sIstunnon tunniste%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:22
 msgid "      %sUntil logout or end of session%s"
-msgstr ""
+msgstr "      %sUloskirjautumisen tai istunnon päättymisen yhteydessä%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:23
-#, fuzzy
 msgid "      %sSession cookie%s"
-msgstr "      %sHyvityksen kuvaus%s"
+msgstr "      %sIstuntoeväste%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:27
-#, fuzzy
 msgid "      %sKohaOpacLanguage%s"
-msgstr "      %sVaihtorahaa annettu:%s"
+msgstr "      %sKohaOpacLanguage%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:28
-#, fuzzy
 msgid "      %sLanguage code%s"
-msgstr "      %sVaihtorahaa annettu:%s"
+msgstr "      %sKielikoodi%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:29
-#, fuzzy
 msgid "      %s3 years%s"
-msgstr "      %sVelat%s"
+msgstr "      %s3 vuotta%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:30
 msgid "      %sStores the language the user selected, so the online catalog will appear in that same language the next time it is visited.%s"
-msgstr ""
+msgstr "      %sTallentaa valitun kieliasetuksen, jotta verkkokirjasto näkyy valitulla kielellä joka kerta kun käyttäjä vierailee verkkokirjastossa.%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:35
-#, fuzzy
 msgid "        %sform_serialized%s"
-msgstr "      %sVelat yhteensä:%s"
+msgstr "        %sform_serialized%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:36
-#, fuzzy
 msgid "        %sform_serialized_limits%s"
-msgstr "      %sHyvitykset%s"
+msgstr "        %sform_serialized_limits%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:38
-#, fuzzy
 msgid "      %sSearch terms and limits%s"
-msgstr "      %sHyvitykset%s"
+msgstr "      %sHakutermit ja rajoitukset%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:39
 msgid "      %sEnd of session or when the advanced search page is accessed again.%s"
-msgstr ""
+msgstr "      %sIstunnon päättyessä tai kun käyttäjä vierailee tarkennettu haku -sivulla.%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:40
 msgid "      %sjQuery cookie. Stores search terms and limits of the last advanced search. Set when an advanced search is submitted.%s"
-msgstr ""
+msgstr "      %sjQuery eväste. Tallentaa tarkennetun haun hakutermit ja rajoitukset. Asetetaan kun tarkennettu haku tehdään.%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:44
-#, fuzzy
 msgid "      %ssearch_path_code%s"
-msgstr "      %sPvm%s"
+msgstr "      %ssearch_path_code%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:45
 msgid "      %sads (fewer) or exs (more)%s"
-msgstr ""
+msgstr "      %sads (vähemmän) tai exs (enemmän)%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:47
 msgid "      %sjQuery cookie. Related to serialized_form* cookies. Stores if the advanced search form was used with 'More options' or 'Fewer options'.%s"
-msgstr ""
+msgstr "      %sjQuery eväste. Liittyy serialized_form* evästeeseen. Tallentaa tiedon siitä, käytettiinkö tarkennettua hakua vaihtoehdoilla \"enemmän\"- vai \"vähemmän\" valintoja.%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:51
-#, fuzzy
 msgid "      %snum_paragraph%s"
-msgstr "      %sOperaattorin ID: %s"
+msgstr "      %snum_paragraph%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:52
-#, fuzzy
 msgid "      %sCount of search options added%s"
-msgstr "      %sTilin saldo tällä hetkellä:%s"
+msgstr "      %sValittujen hakuvalintojen lukumäärä%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:54
 msgid "      %sjQuery cookie. Used to store the number of created options when user selects 'More options' in advanced search to increase search boxes.%s"
-msgstr ""
+msgstr "      %sjQuery eväste. Käytetään tallentamaan tieto luotujen valintojen lukumäärästä, kun käyttäjä valitsee enemmän hakuehtoja tarkennettu haku -näkymässä.%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:58
-#, fuzzy
 msgid "      %sbib_list%s"
-msgstr "      %sVelat%s"
+msgstr "      %sbib_list%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:59
 msgid "      %sList of record IDs (biblionumbers) separated by /%s"
-msgstr ""
+msgstr "      %sLista tietueiden tunnisteista (biblionumeroista) erottelumerkillä /%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:60
 msgid "      %sEnd of session or until the cart is emptied.%s"
-msgstr ""
+msgstr "      %sIstunnon päättyessä tai kun kori tyhjennetään.%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:61
 msgid "      %sStores cart contents in the online catalog. Set when records are added to the cart for the first time.%s"
-msgstr ""
+msgstr "      %sTallentaa korin sisällön verkkokirjastossa. Asetetaan kun teoksia lisätään koriin ensimmäistä kertaa.%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:65
 msgid "%sNon-essential cookies%s"
-msgstr ""
+msgstr "%sValinnaiset evästeet%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:66
 msgid "%sThe library team may create additional cookies. These are optional and will require your agreement before they are used.%s"
-msgstr ""
+msgstr "%sKirjaston henkilökunta saattaa luoda ylimääräisiä evästeitä. Nämä evästeet ovat valinnaisia ja vaatii sinun hyväksynnän ennen kuin niitä käytetään.%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:67
 msgid "%sIf any non-essential cookies are created, they will appear below.%s"
-msgstr ""
+msgstr "%sJos valinnaisia evästeitä on luotu, näkyvät ne alla.%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:description:1
 msgid "Sample news items"
