@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 23.12.00.058\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:08-0300\n"
-"PO-Revision-Date: 2023-12-01 03:01+0000\n"
+"PO-Revision-Date: 2024-05-21 03:00+0000\n"
 "Last-Translator: Katrin Fischer <katrin.fischer@bsz-bw.de>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: de-DE\n"
@@ -12,7 +12,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.3-dev\n"
+"X-Generator: Weblate 5.5.4-dev\n"
 "X-Pootle-Revision: 1\n"
 "X-Pootle-Path: /de/22.11/de-DE-installer.po\n"
 "X-POOTLE-MTIME: 1693905226.914981\n"
@@ -3447,7 +3447,7 @@ msgstr "KünstlerIn"
 
 #: installer/data/mysql/en/mandatory/auth_values.yml:authorised_values:5:row:9
 msgid "Assignee"
-msgstr "BevollmächtigteR"
+msgstr "Zugewiesen an"
 
 #: installer/data/mysql/en/mandatory/auth_values.yml:authorised_values:5:row:10
 msgid "Associated name"
@@ -4442,9 +4442,8 @@ msgid "Hold(s) available for pickup"
 msgstr "Abholbereite Vormerkungen"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:69
-#, fuzzy
 msgid "Hold available for pickup at [% branch.branchname %]"
-msgstr "Vormerkung ist abholbereit in <<branches.branchname>>"
+msgstr "Vormerkung ist abholbereit in [% branch.branchname %]"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:70
 msgid "Hold available for pickup (print notice)"
@@ -6959,9 +6958,8 @@ msgid "First party"
 msgstr "Erste Partei"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:134
-#, fuzzy
 msgid "Game developer"
-msgstr "Softwareentwickler"
+msgstr "SpieleentwicklerIn"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:135
 msgid "Geographic information specialist"
@@ -7661,12 +7659,11 @@ msgstr "Template für Katalogprobleme"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:5
 msgid "Cookie policy bar"
-msgstr ""
+msgstr "Leiste für Cookie-Richtlinien"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6
-#, fuzzy
 msgid "Cookie information"
-msgstr "Entlastungsbestätigung"
+msgstr "Informationen zu Cookies"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:1:mul:1
 msgid "Welcome to Koha. Koha is a full-featured open-source ILS. Developed initially in New Zealand by Katipo Communications Ltd and first deployed in January of 2000 for Horowhenua Library Trust, Koha is currently maintained by a team of software providers and library technology staff from around the globe."
@@ -7746,178 +7743,159 @@ msgstr "Eine kurze und präzise Beschreibung, welches Verhalten erwartet wurde."
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:5:mul:1
 msgid "%sThe online catalog uses functional cookies: these are essential to make the site work.%s"
-msgstr ""
+msgstr "%sDer Katalog verwendet funktionale Cookies: diese sind für die korrekte Funktionsweise der Seite erforderlich.%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:1
 msgid "%sWhat are cookies?%s"
-msgstr ""
+msgstr "%sWas sind cookies?%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:2
 msgid "%sCookies are small text files placed on your browser by websites. They help make websites work, or work more efficiently. They also \"remember\" some of your preferences, so you don't have to set a preference again every time you switch to a different page on the same website.%s"
-msgstr ""
+msgstr "%sCookies sind kleine Textdateien, die von Webseiten in Ihrem Browser hinterlegt werden. Sie helfen dabei, dass Webseiten korrekt oder efifzienter funktionieren. Sie \"erinnern\" einige der von Ihnen getroffenen Einstellungen, so dass diese nicht jedes Mal neu vorgenommen werden müssen, wenn Sie sich auf den Seiten einer Webseite bewegen.%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:3
 msgid "%sIf cookies are a concern for you, you may like to regularly clear your cookies on your browser or use a private browser mode. Check your browser settings for these options.%s"
-msgstr ""
+msgstr "%sWenn Cookies ein Problem für Sie darstellen, sollten Sie regelmäßig die Cookies in Ihrem Browser löschen oder einen privaten Browsermodus verwenden. Überprüfen Sie die Konfigurationsmöglichkeiten in Ihrem Browser.%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:4
 msgid "%sEssential cookies%s"
-msgstr ""
+msgstr "%sNotwendige Cookies%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:5
 msgid "%sHere is the list of essential cookies used on the Koha online catalog.%s"
-msgstr ""
+msgstr "%sDies ist die Liste der notwendigen Cookies, die im Katalog verwendet werden.%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:6
 msgid "%sSome of these depend on settings chosen by the library team; therefore all the cookies listed may not apply to this site.%s"
-msgstr ""
+msgstr "%sEinige dieser Cookies sind davon abhängig, welche Konfiguration die Bibliothek festgelegt hat. Daher treffen ggf. nicht alle aufgelisteten Cookies auf diese Webseite zu.%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:10
-#, fuzzy
 msgid "      %sStorage%s"
-msgstr "      %sDatum%s"
+msgstr "      %sSpeicherung%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:11
-#, fuzzy
 msgid "      %sName%s"
-msgstr "      %sDatum%s"
+msgstr "      %sName%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:12
-#, fuzzy
 msgid "      %sValue%s"
-msgstr "      %sDatum%s"
+msgstr "      %sWert%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:13
-#, fuzzy
 msgid "      %sExpiration%s"
-msgstr "      %sDatum%s"
+msgstr "      %sGültigkeit%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:14
-#, fuzzy
 msgid "      %sDescription%s"
 msgstr "      %sBeschreibung%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:19
-#, fuzzy
 msgid "      %sCookie%s"
-msgstr "      %sDatum%s"
+msgstr "      %sCookie%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:20
-#, fuzzy
 msgid "      %sCGISESSID%s"
-msgstr "      %sDatum%s"
+msgstr "      %sCGISESSID%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:21
-#, fuzzy
 msgid "      %sSession ID%s"
-msgstr "      %sTransaktions-ID: %s"
+msgstr "      %sSession-ID%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:22
 msgid "      %sUntil logout or end of session%s"
-msgstr ""
+msgstr "      %sBis zur Abmeldung oder dem Ende der Session%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:23
-#, fuzzy
 msgid "      %sSession cookie%s"
-msgstr "      %sBeschreibung%s"
+msgstr "      %sSession-Cookie%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:27
-#, fuzzy
 msgid "      %sKohaOpacLanguage%s"
-msgstr "      %sHerausgegebenes Wechselgeld:%s"
+msgstr "      %sKohaOpacLanguage%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:28
-#, fuzzy
 msgid "      %sLanguage code%s"
-msgstr "      %sHerausgegebenes Wechselgeld:%s"
+msgstr "      %sSprachcode%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:29
-#, fuzzy
 msgid "      %s3 years%s"
-msgstr "      %sGebühren%s"
+msgstr "      %s3 Jahre%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:30
 msgid "      %sStores the language the user selected, so the online catalog will appear in that same language the next time it is visited.%s"
-msgstr ""
+msgstr "      %sSpeichert die ausgewählte Sprache, so dass der Katalog beim nächsten Besuch direkt in dieser Sprache aufgerufen wird.%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:35
-#, fuzzy
 msgid "        %sform_serialized%s"
-msgstr "      %sOffener Betrag:%s"
+msgstr "        %sform_serialized%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:36
-#, fuzzy
 msgid "        %sform_serialized_limits%s"
-msgstr "      %sGuthaben%s"
+msgstr "        %sform_serialized_limits%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:38
-#, fuzzy
 msgid "      %sSearch terms and limits%s"
-msgstr "      %sGuthaben%s"
+msgstr "      %sSuchbegriffe und ausgewählte Suchoptionen%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:39
 msgid "      %sEnd of session or when the advanced search page is accessed again.%s"
-msgstr ""
+msgstr "      %sAm Ende der Sitzung oder wenn die Erweiterte Suche neu aufgerufen wird.%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:40
 msgid "      %sjQuery cookie. Stores search terms and limits of the last advanced search. Set when an advanced search is submitted.%s"
-msgstr ""
+msgstr "      %sSpeichert die Suchbegriffe und ausgewählten Suchoptionen der letzten durchgeführten erweiterten Suche. Wird mit dem Abschicken der Suche angelegt.%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:44
-#, fuzzy
 msgid "      %ssearch_path_code%s"
-msgstr "      %sDatum%s"
+msgstr "      %ssearch_path_code%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:45
 msgid "      %sads (fewer) or exs (more)%s"
-msgstr ""
+msgstr "      %sads (weniger) oder exs (weitere)%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:47
 msgid "      %sjQuery cookie. Related to serialized_form* cookies. Stores if the advanced search form was used with 'More options' or 'Fewer options'.%s"
-msgstr ""
+msgstr "      %sÄhnlich zu den serialized_form*-Cookies: es wird gespeichert, ob die erweiterte Suche mit 'Weiteren Optionen' oder 'Weniger Optionen' aufgerufen wurde.%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:51
-#, fuzzy
 msgid "      %snum_paragraph%s"
-msgstr "      %sManager-ID: %s"
+msgstr "      %snum_paragraph%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:52
-#, fuzzy
 msgid "      %sCount of search options added%s"
-msgstr "      %sKontostand zum Datum:%s"
+msgstr "      %sAnzahl der hinzugefügten Suchfelder%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:54
 msgid "      %sjQuery cookie. Used to store the number of created options when user selects 'More options' in advanced search to increase search boxes.%s"
-msgstr ""
+msgstr "      %sWird verwendet, um die Anzahl der durch den Nutzer hinzugefügten Suchfelder bei  Verwendung von 'Weitere Optionen' zu speichern.%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:58
-#, fuzzy
 msgid "      %sbib_list%s"
-msgstr "      %sGebühren%s"
+msgstr "      %sbib_list%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:59
 msgid "      %sList of record IDs (biblionumbers) separated by /%s"
-msgstr ""
+msgstr "      %sListe von Titelsatznummern (biblionumbers), getrennt durch %%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:60
 msgid "      %sEnd of session or until the cart is emptied.%s"
-msgstr ""
+msgstr "      %sAm Ende der Sitzung oder wenn der Korb geleert wird.%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:61
 msgid "      %sStores cart contents in the online catalog. Set when records are added to the cart for the first time.%s"
-msgstr ""
+msgstr "      %sSpeichert den Inhalt des Korbs im Katalog. Es wird angelegt, wenn zum ersten Mal Titel dem Korb hinzugefügt werden.%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:65
 msgid "%sNon-essential cookies%s"
-msgstr ""
+msgstr "%sNicht erforderliche Cookies%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:66
 msgid "%sThe library team may create additional cookies. These are optional and will require your agreement before they are used.%s"
-msgstr ""
+msgstr "%sDie Bibliothek kann weitere Cookies definieren. Diese sind optional und es ist Ihre Zustimmung vor deren Verwendung erforderlich.%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:additional_contents_localizations:2:row:6:mul:67
 msgid "%sIf any non-essential cookies are created, they will appear below.%s"
-msgstr ""
+msgstr "%sWenn nicht erforderliche Cookies definiert wurden, werden diese unterhalb angezeigt.%s"
 
 #: installer/data/mysql/en/optional/sample_news.yml:description:1
 msgid "Sample news items"
