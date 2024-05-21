@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 23.12.00.058\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-05-18 03:03+0000\n"
-"PO-Revision-Date: 2024-05-14 03:01+0000\n"
+"PO-Revision-Date: 2024-05-22 03:01+0000\n"
 "Last-Translator: vfernandes <vfernandes@keep.pt>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: pt-PT\n"
@@ -2970,7 +2970,7 @@ msgstr "Notas"
 #: koha-tmpl/intranet-tmpl/prog/en/includes/authorities-search-results.inc:123
 #, c-format
 msgid "used for/see from:"
-msgstr "usado por/ver:"
+msgstr "usado por/ver também:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/authorities-search-results.inc:134
 #, c-format
@@ -3900,58 +3900,58 @@ msgid "Filename"
 msgstr "Nome do ficheiro"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/import_from_kbart_file.inc:15
-#, fuzzy, c-format
+#, c-format
 msgid "Total lines processed"
-msgstr "Linhas do relatório processadas"
+msgstr "Total de linhas processadas"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/import_from_kbart_file.inc:19
-#, fuzzy, c-format
+#, c-format
 msgid "Titles imported"
-msgstr "Títulos adicionados"
+msgstr "Títulos importados"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/import_from_kbart_file.inc:23
-#, fuzzy, c-format
+#, c-format
 msgid "Duplicates found"
-msgstr "Duplicar "
+msgstr "Duplicados encontrados"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/import_from_kbart_file.inc:27
-#, fuzzy, c-format
+#, c-format
 msgid "Failed imports"
-msgstr "Cancelar importação"
+msgstr "Importações falhadas"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/import_from_kbart_file.inc:31
-#, fuzzy, c-format
+#, c-format
 msgid "Package"
-msgstr "Pesquisa de pacote"
+msgstr "Pacote"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/import_from_kbart_file.inc:59
-#, fuzzy, c-format
+#, c-format
 msgid "already exists and was not created."
-msgstr "A biblioteca já existe e não pode ser modificada!"
+msgstr "já existe e não foi criado."
 
 #. For the first occurrence,
 #. %1$s:  m.title_id | html 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/import_from_kbart_file.inc:61
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/import_from_kbart_file.inc:63
-#, fuzzy, c-format
+#, c-format
 msgid "Title %s"
-msgstr "Título: %s"
+msgstr "Título %s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/import_from_kbart_file.inc:61
 #, c-format
 msgid "did not have a publication title and was not imported."
-msgstr ""
+msgstr "não tem um título de publicação e não foi importado."
 
 #. %1$s:  m.error_message | html 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/import_from_kbart_file.inc:63
-#, fuzzy, c-format
+#, c-format
 msgid "failed to import with the following error: %s"
-msgstr "O envio da mensagem falhou com o seguinte erro: %s"
+msgstr "falhou a importação com o seguinte erro: %s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/import_from_kbart_file.inc:65
 #, c-format
 msgid "No valid rows were found in this file. Please check the file formatting."
-msgstr ""
+msgstr "Não foram encontradas linhas válidas no ficheiro. Verifique a formatação do mesmo."
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/marc_import_commit_batch.inc:7
 #, c-format
@@ -5419,9 +5419,9 @@ msgstr "Índice de pesquisa"
 #. %52$s:  item.checkout.date_due | $KohaDates | $raw 
 #. %53$s:  END 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/catalogue/itemsearch_item.csv.inc:1
-#, fuzzy, c-format
+#, c-format
 msgid "%s %s %s %s %s %s %s %s %s \"%s %sby %s%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s%s%s\" "
-msgstr "%s %s %s %s %s %s %s %s %s \"%s %sby %s%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s%s%s\" "
+msgstr "%s %s %s %s %s %s %s %s %s \"%s %spor %s%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s%s%s\" "
 
 #. %1$s:  IF ( Koha.Preference( 'marcflavour' ) == 'UNIMARC' && biblio.author ) 
 #. %2$s:  END 
@@ -8871,7 +8871,7 @@ msgstr "Caixa: "
 #. I
 #: koha-tmpl/intranet-tmpl/prog/en/includes/header.inc:194
 msgid "Toggle panel for login settings"
-msgstr ""
+msgstr "Painel para configurações de autenticação"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/header.inc:205
 #, c-format
@@ -12548,9 +12548,9 @@ msgstr "Multas dos assegurados (%s)"
 
 #. %1$s:  bookings_count || 0 | html 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patron-detail-tabs.inc:34
-#, fuzzy, c-format
+#, c-format
 msgid "Bookings (%s)"
-msgstr "Exemplares ("
+msgstr "Marcações (%s)"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patron-detail-tabs.inc:53
 #: koha-tmpl/intranet-tmpl/prog/en/includes/serials-menu.inc:19
@@ -12714,9 +12714,9 @@ msgid "Patron has nothing on hold."
 msgstr "Leitor não tem qualquer reserva."
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patron-detail-tabs.inc:233
-#, fuzzy, c-format
+#, c-format
 msgid "Patron has nothing booked."
-msgstr "Leitor não tem qualquer reserva."
+msgstr "Leitor não tem marcações."
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patron-restrictions-tab.inc:6
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:1533
@@ -13277,9 +13277,9 @@ msgstr "Restrito desde %s:"
 #. %3$s:  ELSE 
 #. %4$s:  FOREACH restriction IN patron.restrictions 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patron_messages.inc:69
-#, fuzzy, c-format
+#, c-format
 msgid "%s Restriction added by overdues process %s %s %s "
-msgstr "%s Restrição adicionada pelo processo de atrasos %s %s %s %s "
+msgstr "%s Restrição adicionada pelo processo de atrasos %s %s %s "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patron_messages.inc:90
 #, c-format
@@ -14055,9 +14055,9 @@ msgid "Manage audio alerts "
 msgstr "Gerir os alertas de áudio "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/permissions.inc:271
-#, fuzzy, c-format
+#, c-format
 msgid "Manage additional fields (requires the corresponding permission, one of edit_subscription, order_manage, edit_invoices, or remaining_permissions under updatecharges) "
-msgstr "Gerir os campos adicionais para os cestos ou para as assinaturas (necessita das permissões edit_subscription ou order_manage) "
+msgstr "Gerir os campos adicionais (necessita das permissões order_manage, edit_invoices ou remaining_permissions debaixo da permissão updatecharges) "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/permissions.inc:276
 #, c-format
@@ -15926,9 +15926,9 @@ msgid "Expires before:"
 msgstr "Expira antes de:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/serials-advsearch.inc:56
-#, fuzzy, c-format
+#, c-format
 msgid "Has routing list:"
-msgstr "Nova lista de circulação"
+msgstr "Tem lista de circulação:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/serials-menu.inc:6
 #, c-format
@@ -16149,15 +16149,13 @@ msgstr "Solicitando serviço SUSHI"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/includes/str/import_from_kbart_file.inc:2
-#, fuzzy
 msgid "Processing file and importing titles"
-msgstr "A processar os múltiplos items"
+msgstr "Processando o ficheiro e importando os títulos"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/includes/str/import_from_kbart_file.inc:2
-#, fuzzy
 msgid "Reading file"
-msgstr "Uso do cabeçalho"
+msgstr "A ler o ficheiro"
 
 #. For the first occurrence,
 #. SCRIPT
@@ -25503,9 +25501,9 @@ msgstr "A preferência de sistema autoBarcode está definida para %s e os exempl
 #. %5$s:  ELSE 
 #. %6$s:  IF basket.is_standing 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/neworderempty.tt:564
-#, fuzzy, c-format
+#, c-format
 msgid "%s (suggested: %s) %s %s %s %s "
-msgstr "%s Cesto %s %s %s %s %s "
+msgstr "%s (sugerido: %s) %s %s %s %s "
 
 #. %1$s:  IF quantitysugg 
 #. %2$s:  quantitysugg | html 
@@ -25513,9 +25511,9 @@ msgstr "%s Cesto %s %s %s %s %s "
 #. %4$s:  END 
 #. %5$s:  END 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/neworderempty.tt:573
-#, fuzzy, c-format
+#, c-format
 msgid "%s (suggested: %s) %s %s %s "
-msgstr "Sugerido por: %s%s, %s %s ("
+msgstr "%s (sugerido: %s) %s %s %s "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/neworderempty.tt:586
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/housebound.tt:40
@@ -29625,9 +29623,9 @@ msgstr "Nova categoria"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authorised_values.tt:121
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authorised_values.tt:220
-#, fuzzy, c-format
+#, c-format
 msgid "Edit category"
-msgstr "com a categoria "
+msgstr "Editar categoria"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authorised_values.tt:126
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authorised_values.tt:234
@@ -29646,14 +29644,14 @@ msgstr "NOTA:"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authorised_values.tt:142
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authorised_values.tt:153
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authorised_values.tt:155
-#, fuzzy, c-format
+#, c-format
 msgid "Restrict value to numbers only"
-msgstr "Acesso restrito a: "
+msgstr "Restringir valor apenas a números"
 
 #. INPUT type=text name=authorised_value
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authorised_values.tt:175
 msgid "Should be numeric (-128..127)"
-msgstr ""
+msgstr "Deve ser númerico (-128..127)"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authorised_values.tt:185
 #, c-format
@@ -29688,9 +29686,9 @@ msgid "An error occurred when inserting this authorized value. Perhaps the value
 msgstr "Ocorreu um erro ao inserir este valor autorizado. O valor ou a categoria podem já existir no sistema."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authorised_values.tt:246
-#, fuzzy, c-format
+#, c-format
 msgid "An error occurred when updating this authorized value category."
-msgstr "Ocorreu um erro ao atualizar a tradução."
+msgstr "Ocorreu um erro ao atualizar a categoria de valor autorizado."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authorised_values.tt:248
 #, c-format
@@ -29831,9 +29829,8 @@ msgstr "Tem a certeza que pretende eliminar este valor autorizado?"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authorised_values.tt:406
-#, fuzzy
 msgid "Authorised value should be numeric."
-msgstr "Categoria de valor autorizado"
+msgstr "O valor autorizado deve ser um número."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authorised_values.tt:451
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authorised_values.tt:453
@@ -30416,9 +30413,8 @@ msgstr "Importar registos MARC"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/background_jobs.tt:163
-#, fuzzy
 msgid "Import titles from a KBART file"
-msgstr "Adicionar encomendas de um ficheiro MARC"
+msgstr "Importar títulos de um ficheiro KBART"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/background_jobs.tt:163
@@ -40147,17 +40143,17 @@ msgstr "A ordenar"
 #. SPAN
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/detail.tt:42
 msgid "The status 'Unlinked' means: no linked orders. Cancelled means that all orders are cancelled. Processing implies any active or new order lines. Status 'acquired' implies any completely received lines (with remaining lines cancelled)."
-msgstr ""
+msgstr "O estado 'Não ligado' significa: não existem encomendas ligadas. Cancelado significa que todos as encomendas foram canceladas. Em processamento implica que há novas encomendas ou encomendas ativas. O status 'adquirido' implica que existem encomendas totalmente recebidas (com as restantes encomendas canceladas)."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/detail.tt:44
-#, fuzzy, c-format
+#, c-format
 msgid "Unlinked"
-msgstr "Embutida"
+msgstr "Não ligado"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/detail.tt:45
-#, fuzzy, c-format
+#, c-format
 msgid "Acquired"
-msgstr "Obrigatório"
+msgstr "Adquirido"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/detail.tt:108
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/addbiblio.tt:852
@@ -40504,9 +40500,9 @@ msgstr "Data de publicação (texto)"
 
 #. %1$s:  PROCESS acq_status myvar=acq_status 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/detail.tt:496
-#, fuzzy, c-format
+#, c-format
 msgid "This bibliographic record has acquisition status: %s "
-msgstr "Ignorar registos bibliográficos com pedidos de aquisição abertos"
+msgstr "Este registo bibliográfico tem o estado de aquisição: %s "
 
 #. TH
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/detail.tt:511
@@ -41347,9 +41343,8 @@ msgstr "Exportar resultados selecionados (%s) para"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/itemsearch.tt:292
-#, fuzzy
 msgid "Item number"
-msgstr "itemnumber"
+msgstr "Número de exemplar"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/itemsearch.tt:292
@@ -53098,15 +53093,15 @@ msgstr "Herdado"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/moremember.tt:545
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/moremember.tt:548
-#, fuzzy, c-format
+#, c-format
 msgid "Address in doubt:"
-msgstr "Morada - linha 1:"
+msgstr "Endereço em dúvida:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/moremember.tt:555
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/moremember.tt:558
-#, fuzzy, c-format
+#, c-format
 msgid "Card lost:"
-msgstr "Largura cartão:"
+msgstr "Cartão perdido:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/moremember.tt:597
 #, c-format
@@ -58985,15 +58980,13 @@ msgstr "Reservar?"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:1495
-#, fuzzy
 msgid "Please make sure all selected titles have a pickup location set"
-msgstr "Por favor, selecione a data e hora do levantamento"
+msgstr "Por favor tenha a certeza que todos os títulos selecionados têm uma biblioteca de levantamento definida"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:1495
-#, fuzzy
 msgid "Please select at least one title"
-msgstr "Por favor, seleccione pelo menos um item."
+msgstr "Por favor, seleccione pelo menos um título"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:1495
