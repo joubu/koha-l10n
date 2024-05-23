@@ -1,7 +1,7 @@
 # Compendium of zh_CN.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 23.12.00.058\n"
+"Project-Id-Version: Koha 23.12.00.060\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:37-0300\n"
 "PO-Revision-Date: 2022-05-01 12:52-0300\n"
@@ -744,6 +744,12 @@ msgstr "admin.pref#UsageStats# 否"
 msgid "admin.pref#AutoLocation# Require staff to log in from a computer in the IP address range specified by their library (if any): "
 msgstr ""
 
+# Circulation > Checkout policy > HoldsInNoissuesCharge
+# Circulation > Checkout Policy
+#, fuzzy
+msgid "admin.pref#AutoLocation# This setting will override the <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=StaffLoginBranchBasedOnIP\">StaffLoginBranchBasedOnIP</a> system preference."
+msgstr "加总noissuescharge 之后收取预约费用。"
+
 # Administration > Login options > AutoLocation
 # Administration > Share anonymous usage statistics
 #, fuzzy
@@ -1129,6 +1135,32 @@ msgstr "admin.pref#SessionStorage# 登录会话信息存储登录: "
 # Administration > Login options
 msgid "admin.pref#SessionStorage# Temporary files"
 msgstr "admin.pref#SessionStorage# 暂存档"
+
+# Administration > Login options > AutoLocation
+# Administration > Share anonymous usage statistics
+#, fuzzy
+msgid "admin.pref#StaffLoginBranchBasedOnIP# No"
+msgstr "admin.pref#UsageStats# 否"
+
+# Administration > Login options > StaffLoginBranchBasedOnIP
+msgid "admin.pref#StaffLoginBranchBasedOnIP# Note: If IPs overlap, the first found match will be used."
+msgstr ""
+
+# Administration > Login options > StaffLoginBranchBasedOnIP
+msgid "admin.pref#StaffLoginBranchBasedOnIP# Set logged in library for staff by matching their current IP to the library configuration: "
+msgstr ""
+
+# OPAC > Suggestions > AnonSuggestions
+# OPAC > Privacy
+#, fuzzy
+msgid "admin.pref#StaffLoginBranchBasedOnIP# This setting will be overridden by <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=AutoLocation\">AutoLocation</a> system preference."
+msgstr "读者在没有登入的情况下提出采购建议。该建议与AnonymousPatron 系统偏好连结"
+
+# Administration > Login options > AutoLocation
+# Administration > Share anonymous usage statistics
+#, fuzzy
+msgid "admin.pref#StaffLoginBranchBasedOnIP# Yes"
+msgstr "admin.pref#UsageStats# 是"
 
 # Administration > Share anonymous usage statistics > UsageStats
 # Administration > Share anonymous usage statistics
@@ -16484,12 +16516,6 @@ msgstr "经由报表页面服务指定报表的列数。"
 # Circulation > Checkout policy
 #~ msgid "circulation.pref#HoldsInNoissuesCharge# Include"
 #~ msgstr "包括"
-
-# Circulation > Checkout policy > HoldsInNoissuesCharge
-# Circulation > Checkout Policy
-#, fuzzy
-#~ msgid "circulation.pref#HoldsInNoissuesCharge# hold charges when summing up charges for limit set in the <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=noissuescharge\">noissuescharge</a> system preference."
-#~ msgstr "加总noissuescharge 之后收取预约费用。"
 
 # Circulation > Checkout policy > ManInvInNoissuesCharge
 # Circulation > Checkout policy
