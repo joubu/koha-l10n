@@ -1,7 +1,7 @@
 # Compendium of oc.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 23.11.05.001\n"
+"Project-Id-Version: Koha 23.11.05.005\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:27-0300\n"
 "PO-Revision-Date: 2022-05-01 11:13-0300\n"
@@ -289,18 +289,22 @@ msgstr "Afichar un avertiment"
 msgid "acquisitions.pref#AcqWarnOnDuplicateInvoice# when the librarian tries to create an invoice with a duplicate number."
 msgstr "quand lo bibliotecari tente de donner a una factura un numèro ja atribuit."
 
-# Acquisitions > Policy > AcquisitionsDefaultEMailAddress
-msgid "acquisitions.pref#AcquisitionsDefaultEMailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
-msgstr ""
-
-# Acquisitions > Policy > AcquisitionsDefaultEMailAddress
-msgid "acquisitions.pref#AcquisitionsDefaultEMailAddress# Use the from email address"
-msgstr ""
+# Authorities > Linker > AutoLinkBiblios
+# Authorities > General
+#, fuzzy
+msgid "acquisitions.pref#AcquisitionsDefaultEmailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
+msgstr "las notícias d'autoritat mancantas (BiblioAddsAuthorities deu èsser posicionat sus \"crear\" per prendre en compte aquesta preferéncia)."
 
 # OPAC > Features > OPACAcquisitionDetails
 # OPAC > Features
 #, fuzzy
-msgid "acquisitions.pref#AcquisitionsDefaultEMailAddress# when sending acquisitions order and claim notices."
+msgid "acquisitions.pref#AcquisitionsDefaultEmailAddress# Use the from email address"
+msgstr "les informations relatives a l'aquisicion des exemplars sus la pagina de detalh de l'OPAC."
+
+# OPAC > Features > OPACAcquisitionDetails
+# OPAC > Features
+#, fuzzy
+msgid "acquisitions.pref#AcquisitionsDefaultEmailAddress# when sending acquisitions order and claim notices."
 msgstr "les informations relatives a l'aquisicion des exemplars sus la pagina de detalh de l'OPAC."
 
 # Authorities > Linker > AutoLinkBiblios
@@ -600,32 +604,6 @@ msgstr ""
 
 # Acquisitions > Policy > PurgeSuggestionsOlderThan
 msgid "acquisitions.pref#PurgeSuggestionsOlderThan# days. Example: [30] Sets purgation of suggestions for those older than 30 days."
-msgstr ""
-
-# Acquisitions > Policy > SerialsDefaultEMailAddress
-msgid "acquisitions.pref#SerialsDefaultEMailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
-msgstr ""
-
-# Acquisitions > Policy > SerialsDefaultEMailAddress
-msgid "acquisitions.pref#SerialsDefaultEMailAddress# Use the from email address"
-msgstr ""
-
-# Acquisitions > Policy > SerialsDefaultEMailAddress
-msgid "acquisitions.pref#SerialsDefaultEMailAddress# when sending serial claim notices."
-msgstr ""
-
-# Authorities > Linker > AutoLinkBiblios
-# Authorities > General
-#, fuzzy
-msgid "acquisitions.pref#SerialsDefaultReplyTo# <br>If left empty, it will fall back to the first defined address in the following list: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
-msgstr "las notícias d'autoritat mancantas (BiblioAddsAuthorities deu èsser posicionat sus \"crear\" per prendre en compte aquesta preferéncia)."
-
-# Acquisitions > Policy > SerialsDefaultReplyTo
-msgid "acquisitions.pref#SerialsDefaultReplyTo# Use the reply-to email address"
-msgstr ""
-
-# Acquisitions > Policy > SerialsDefaultReplyTo
-msgid "acquisitions.pref#SerialsDefaultReplyTo# when sending serial claim notices."
 msgstr ""
 
 # Acquisitions > Policy > TaxRates
@@ -13939,7 +13917,7 @@ msgstr "automaticament al camp numèro de carta lo prochain plus grand numèro d
 # Patrons > Patron relationships > borrowerRelationship
 # Patrons > General
 #, fuzzy
-msgid "patrons.pref#borrowerRelationship# (input multiple choices separated by |). Leave empty to deactivate."
+msgid "patrons.pref#borrowerRelationship# (input multiple choices separated by |)."
 msgstr "(saisr plusieurs valors separates per |). Laisser vide per desactivar"
 
 # Patrons > Patron relationships > borrowerRelationship
@@ -14246,6 +14224,10 @@ msgstr "de la bibliotèca detentritz"
 # Searching > Results display
 msgid "searching.pref#DisplayLibraryFacets# home library"
 msgstr "de la bibliotèca proprietari"
+
+# Searching > Features > ESPreventAutoTruncate
+msgid "searching.pref#ESPreventAutoTruncate# List of search fields (separated by | or ,) that should not be autotruncated by Elasticsearch even if <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=QueryAutoTruncate'>QueryAutoTruncate</a> is set to 'Yes':"
+msgstr ""
 
 # Searching > Features > ElasticsearchCrossFields
 # Searching > Features
@@ -14559,6 +14541,10 @@ msgstr ""
 # Searching > Features
 msgid "searching.pref#QueryAutoTruncate# <br />(The * character would be used like so: <cite>Har*</cite> or <cite>*logging</cite>.)"
 msgstr "<br />(Lo caractèr * seriá utilizat coma ceci : <cite>Har*</cite> or <cite>*logging</cite>.)"
+
+# Searching > Features > QueryAutoTruncate
+msgid "searching.pref#QueryAutoTruncate# <strong>NOTE:</strong> Record identifiers (biblionumber, authid) will never be autotruncated."
+msgstr ""
 
 # Searching > Features > QueryAutoTruncate
 # Searching > Features
@@ -14989,6 +14975,11 @@ msgstr "Periodics"
 msgid "serials.pref Features"
 msgstr "Foncionalitats"
 
+# Interlibrary loans
+#, fuzzy
+msgid "serials.pref Notifications"
+msgstr "Aderents en espèra de modificacions"
+
 # Serials > Features > OPACSerialIssueDisplayCount
 # Serials
 msgid "serials.pref#OPACSerialIssueDisplayCount# Show the"
@@ -15064,6 +15055,42 @@ msgstr "serials.pref#RoutingSerials# Utilizar"
 # Serials
 msgid "serials.pref#RoutingSerials# the routing list feature in the serials module."
 msgstr "la lista de circulacion dins lo modul periodics."
+
+# Authorities > Linker > AutoLinkBiblios
+# Authorities > General
+#, fuzzy
+msgid "serials.pref#SerialsDefaultEmailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
+msgstr "las notícias d'autoritat mancantas (BiblioAddsAuthorities deu èsser posicionat sus \"crear\" per prendre en compte aquesta preferéncia)."
+
+# Serials > Features > opacSerialDefaultTab
+# Serials
+#, fuzzy
+msgid "serials.pref#SerialsDefaultEmailAddress# Use the from email address"
+msgstr "Etat de colleccion"
+
+# OPAC > Features > OPACAcquisitionDetails
+# OPAC > Features
+#, fuzzy
+msgid "serials.pref#SerialsDefaultEmailAddress# when sending serial claim notices."
+msgstr "les informations relatives a l'aquisicion des exemplars sus la pagina de detalh de l'OPAC."
+
+# Authorities > Linker > AutoLinkBiblios
+# Authorities > General
+#, fuzzy
+msgid "serials.pref#SerialsDefaultReplyTo# <br>If left empty, it will fall back to the first defined address in the following list: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
+msgstr "las notícias d'autoritat mancantas (BiblioAddsAuthorities deu èsser posicionat sus \"crear\" per prendre en compte aquesta preferéncia)."
+
+# Serials > Features > opacSerialDefaultTab
+# Serials
+#, fuzzy
+msgid "serials.pref#SerialsDefaultReplyTo# Use the reply-to email address"
+msgstr "Etat de colleccion"
+
+# Logging > Logging > AcquisitionLog
+# OPAC > Features
+#, fuzzy
+msgid "serials.pref#SerialsDefaultReplyTo# when sending serial claim notices."
+msgstr "les informations relatives a l'aquisicion des exemplars sus la pagina de detalh de l'OPAC."
 
 # Serials > Features > OPACSerialIssueDisplayCount
 # Serials

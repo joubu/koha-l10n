@@ -1,7 +1,7 @@
 # Compendium of sv.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 23.11.05.001\n"
+"Project-Id-Version: Koha 23.11.05.005\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:32-0300\n"
 "PO-Revision-Date: 2024-05-21 14:43+0000\n"
@@ -279,16 +279,19 @@ msgid "acquisitions.pref#AcqWarnOnDuplicateInvoice# when the librarian tries to 
 msgstr "när bibliotekarien försöker skapa en faktura med ett duplicerat nummer."
 
 # Administration > Interface options > AddressForFailedOverdueNotices
-msgid "acquisitions.pref#AcquisitionsDefaultEMailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
+#, fuzzy
+msgid "acquisitions.pref#AcquisitionsDefaultEmailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
 msgstr "Om det här lämnas tomt så kommer meddelandet gå till den första e-postadressen i följande lista: bibliotekets e-post, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a> och <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>"
 
 # Acquisitions > Policy > AcquisitionsDefaultEMailAddress
-msgid "acquisitions.pref#AcquisitionsDefaultEMailAddress# Use the from email address"
+#, fuzzy
+msgid "acquisitions.pref#AcquisitionsDefaultEmailAddress# Use the from email address"
 msgstr "Använd från-adressen"
 
 # Acquisitions > Policy > ClaimsBccCopy
 # Acquisitions > Policy
-msgid "acquisitions.pref#AcquisitionsDefaultEMailAddress# when sending acquisitions order and claim notices."
+#, fuzzy
+msgid "acquisitions.pref#AcquisitionsDefaultEmailAddress# when sending acquisitions order and claim notices."
 msgstr "när meddelanden om beställningar och reklamationer skickas."
 
 # Administration > Interface options > AddressForFailedOverdueNotices
@@ -571,33 +574,6 @@ msgstr "Spara accepterade eller avvisade inköpsförslag under en period av"
 # Acquisitions > Policy
 msgid "acquisitions.pref#PurgeSuggestionsOlderThan# days. Example: [30] Sets purgation of suggestions for those older than 30 days."
 msgstr "dagar. Exempel: [30] Rensar förslag som är äldre än 30 dagar."
-
-# Administration > Interface options > AddressForFailedOverdueNotices
-msgid "acquisitions.pref#SerialsDefaultEMailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
-msgstr "Om det här lämnas tomt så kommer meddelandet gå till den första e-postadressen i följande lista: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a> och <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
-
-# Administration > Interface options > ReplytoDefault
-# Administration > Interface options
-msgid "acquisitions.pref#SerialsDefaultEMailAddress# Use the from email address"
-msgstr "Använd svarsadressen"
-
-# Acquisitions > Policy > ClaimsBccCopy
-# Acquisitions > Policy
-msgid "acquisitions.pref#SerialsDefaultEMailAddress# when sending serial claim notices."
-msgstr "när reklamationsmeddelanden för prenumerationer skickas."
-
-# Administration > Interface options > AddressForFailedOverdueNotices
-msgid "acquisitions.pref#SerialsDefaultReplyTo# <br>If left empty, it will fall back to the first defined address in the following list: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
-msgstr "<br>Om det här lämnas tomt så kommer meddelandet gå till den första e-postadressen i följande lista: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a> och <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
-
-# Acquisitions > Policy > SerialsDefaultReplyTo
-msgid "acquisitions.pref#SerialsDefaultReplyTo# Use the reply-to email address"
-msgstr "Använd svarsadressen"
-
-# Acquisitions > Policy > ClaimsBccCopy
-# Acquisitions > Policy
-msgid "acquisitions.pref#SerialsDefaultReplyTo# when sending serial claim notices."
-msgstr "när reklamationsmeddelanden för prenumerationer skickas."
 
 # Acquisitions > Policy > TaxRates
 # Acquisitions > Policy
@@ -12893,7 +12869,8 @@ msgstr "som standard kortnummerfältet till nästa tillgängliga kortnummer på 
 
 # Patrons > Patron relationships > borrowerRelationship
 # Patrons > Patron relationships
-msgid "patrons.pref#borrowerRelationship# (input multiple choices separated by |). Leave empty to deactivate."
+#, fuzzy
+msgid "patrons.pref#borrowerRelationship# (input multiple choices separated by |)."
 msgstr "(mata in flera värden separerade med |). Lämna tomt för att avaktivera."
 
 # Patrons > Patron relationships > borrowerRelationship
@@ -13174,6 +13151,10 @@ msgstr "nuvarande plats"
 # Searching > Results display
 msgid "searching.pref#DisplayLibraryFacets# home library"
 msgstr "hembibliotek"
+
+# Searching > Features > ESPreventAutoTruncate
+msgid "searching.pref#ESPreventAutoTruncate# List of search fields (separated by | or ,) that should not be autotruncated by Elasticsearch even if <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=QueryAutoTruncate'>QueryAutoTruncate</a> is set to 'Yes':"
+msgstr ""
 
 # Searching > Features > ElasticsearchCrossFields
 # Searching > Features
@@ -13475,6 +13456,10 @@ msgstr "MARC-fälten (MARC21 952, UNIMARC 995) tillgängliga i XSLT-mallarna fö
 # Searching > Features
 msgid "searching.pref#QueryAutoTruncate# <br />(The * character would be used like so: <cite>Har*</cite> or <cite>*logging</cite>.)"
 msgstr "<br />(Tecknet * kan användas på följande sätt: <cite>Har*</cite> eller <cite>*logging</cite>.)"
+
+# Searching > Features > QueryAutoTruncate
+msgid "searching.pref#QueryAutoTruncate# <strong>NOTE:</strong> Record identifiers (biblionumber, authid) will never be autotruncated."
+msgstr ""
 
 # Searching > Features > QueryAutoTruncate
 # Searching > Features
@@ -13873,6 +13858,11 @@ msgstr "serials.pref"
 msgid "serials.pref Features"
 msgstr "Funktioner"
 
+# Interlibrary loans
+#, fuzzy
+msgid "serials.pref Notifications"
+msgstr "Notifieringar"
+
 # Serials > Features > OPACSerialIssueDisplayCount
 # Serials
 msgid "serials.pref#OPACSerialIssueDisplayCount# Show the"
@@ -13947,6 +13937,39 @@ msgstr "Använd"
 # Serials
 msgid "serials.pref#RoutingSerials# the routing list feature in the serials module."
 msgstr "funktionen för mottagarlista i periodikamodulen."
+
+# Administration > Interface options > AddressForFailedOverdueNotices
+#, fuzzy
+msgid "serials.pref#SerialsDefaultEmailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
+msgstr "Om det här lämnas tomt så kommer meddelandet gå till den första e-postadressen i följande lista: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a> och <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
+
+# Administration > Interface options > ReplytoDefault
+# Administration > Interface options
+#, fuzzy
+msgid "serials.pref#SerialsDefaultEmailAddress# Use the from email address"
+msgstr "Använd svarsadressen"
+
+# Acquisitions > Policy > ClaimsBccCopy
+# Acquisitions > Policy
+#, fuzzy
+msgid "serials.pref#SerialsDefaultEmailAddress# when sending serial claim notices."
+msgstr "när reklamationsmeddelanden för prenumerationer skickas."
+
+# Administration > Interface options > AddressForFailedOverdueNotices
+#, fuzzy
+msgid "serials.pref#SerialsDefaultReplyTo# <br>If left empty, it will fall back to the first defined address in the following list: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
+msgstr "<br>Om det här lämnas tomt så kommer meddelandet gå till den första e-postadressen i följande lista: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a> och <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
+
+# Acquisitions > Policy > SerialsDefaultReplyTo
+#, fuzzy
+msgid "serials.pref#SerialsDefaultReplyTo# Use the reply-to email address"
+msgstr "Använd svarsadressen"
+
+# Acquisitions > Policy > ClaimsBccCopy
+# Acquisitions > Policy
+#, fuzzy
+msgid "serials.pref#SerialsDefaultReplyTo# when sending serial claim notices."
+msgstr "när reklamationsmeddelanden för prenumerationer skickas."
 
 # Serials > Features > OPACSerialIssueDisplayCount
 # Serials

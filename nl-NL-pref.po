@@ -1,7 +1,7 @@
 # Compendium of nl_NL.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 23.11.05.001\n"
+"Project-Id-Version: Koha 23.11.05.005\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:26-0300\n"
 "PO-Revision-Date: 2024-03-20 08:49+0000\n"
@@ -278,17 +278,19 @@ msgstr "wanneer de bibliothecaris een factuur wil maken met een duplicaatnummer.
 
 # Administration > Interface options > AddressForFailedOverdueNotices
 #, fuzzy
-msgid "acquisitions.pref#AcquisitionsDefaultEMailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
+msgid "acquisitions.pref#AcquisitionsDefaultEmailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
 msgstr "Indien leegt valt de waarde terug naar het eerst gedefinieerde adres uit deze lijst: Bibliotheek ReplyTo, Bibliotheek E-mail, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a> en <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>"
 
-# Acquisitions > Policy > AcquisitionsDefaultEMailAddress
-msgid "acquisitions.pref#AcquisitionsDefaultEMailAddress# Use the from email address"
-msgstr ""
+# Administration > Interface options > ReplytoDefault
+# Administration > Interface options
+#, fuzzy
+msgid "acquisitions.pref#AcquisitionsDefaultEmailAddress# Use the from email address"
+msgstr "Standaard e-mailadres voor reply-to in e-mails: "
 
 # Acquisitions > Policy > ClaimsBccCopy
 # Acquisitions > Policy
 #, fuzzy
-msgid "acquisitions.pref#AcquisitionsDefaultEMailAddress# when sending acquisitions order and claim notices."
+msgid "acquisitions.pref#AcquisitionsDefaultEmailAddress# when sending acquisitions order and claim notices."
 msgstr "bcc naar ingelogde gebruiker bij het versturen van tijdschrift- of acquisitieclaims."
 
 # Administration > Interface options > AddressForFailedOverdueNotices
@@ -578,38 +580,6 @@ msgstr "Bewaar geaccepteerde of afgewezen aanschafsuggesties voor een periode va
 # Acquisitions > Policy
 msgid "acquisitions.pref#PurgeSuggestionsOlderThan# days. Example: [30] Sets purgation of suggestions for those older than 30 days."
 msgstr "dagen. Voorbeeld: [30] verwijdert suggesties ouder dan 30 dagen."
-
-# Administration > Interface options > AddressForFailedOverdueNotices
-#, fuzzy
-msgid "acquisitions.pref#SerialsDefaultEMailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
-msgstr "Indien leegt valt de waarde terug naar het eerst gedefinieerde adres uit deze lijst: Bibliotheek ReplyTo, Bibliotheek E-mail, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a> en <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>"
-
-# Administration > Interface options > ReplytoDefault
-# Administration > Interface options
-#, fuzzy
-msgid "acquisitions.pref#SerialsDefaultEMailAddress# Use the from email address"
-msgstr "Standaard e-mailadres voor reply-to in e-mails: "
-
-# Acquisitions > Policy > ClaimsBccCopy
-# Acquisitions > Policy
-#, fuzzy
-msgid "acquisitions.pref#SerialsDefaultEMailAddress# when sending serial claim notices."
-msgstr "bcc naar ingelogde gebruiker bij het versturen van tijdschrift- of acquisitieclaims."
-
-# Administration > Interface options > AddressForFailedOverdueNotices
-#, fuzzy
-msgid "acquisitions.pref#SerialsDefaultReplyTo# <br>If left empty, it will fall back to the first defined address in the following list: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
-msgstr "Indien leegt valt de waarde terug naar het eerst gedefinieerde adres uit deze lijst: Bibliotheek ReplyTo, Bibliotheek E-mail, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a> en <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>"
-
-# Acquisitions > Policy > SerialsDefaultReplyTo
-msgid "acquisitions.pref#SerialsDefaultReplyTo# Use the reply-to email address"
-msgstr ""
-
-# Acquisitions > Policy > ClaimsBccCopy
-# Acquisitions > Policy
-#, fuzzy
-msgid "acquisitions.pref#SerialsDefaultReplyTo# when sending serial claim notices."
-msgstr "bcc naar ingelogde gebruiker bij het versturen van tijdschrift- of acquisitieclaims."
 
 # Acquisitions > Policy > TaxRates
 # Acquisitions > Policy
@@ -13066,7 +13036,8 @@ msgstr "standaard het kaartnummerveld op het lenerinvoerscherm automatisch op he
 
 # Patrons > Patron relationships > borrowerRelationship
 # Patrons > General
-msgid "patrons.pref#borrowerRelationship# (input multiple choices separated by |). Leave empty to deactivate."
+#, fuzzy
+msgid "patrons.pref#borrowerRelationship# (input multiple choices separated by |)."
 msgstr "(voer keuzewaarden in gescheiden door |). Laat leeg om te deactiveren."
 
 # Patrons > Patron relationships > borrowerRelationship
@@ -13361,6 +13332,10 @@ msgstr "huidige bibliotheek"
 # OPAC > Appearance
 msgid "searching.pref#DisplayLibraryFacets# home library"
 msgstr "thuisbibliotheek"
+
+# Searching > Features > ESPreventAutoTruncate
+msgid "searching.pref#ESPreventAutoTruncate# List of search fields (separated by | or ,) that should not be autotruncated by Elasticsearch even if <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=QueryAutoTruncate'>QueryAutoTruncate</a> is set to 'Yes':"
+msgstr ""
 
 # Searching > Features > ElasticsearchCrossFields
 # Administration > Search Engine
@@ -13661,6 +13636,10 @@ msgstr "exemplaar MARC-velden (MARC21 952, UNIMARC 995) beschikbaar maken voor X
 # Searching > Features
 msgid "searching.pref#QueryAutoTruncate# <br />(The * character would be used like so: <cite>Har*</cite> or <cite>*logging</cite>.)"
 msgstr "<br />(Het * teken wordt zo gebruikt: <cite>Har*</cite> of <cite>*logging</cite>.)"
+
+# Searching > Features > QueryAutoTruncate
+msgid "searching.pref#QueryAutoTruncate# <strong>NOTE:</strong> Record identifiers (biblionumber, authid) will never be autotruncated."
+msgstr ""
 
 # Searching > Features > QueryAutoTruncate
 # Searching > Features
@@ -14058,6 +14037,11 @@ msgstr "serials.pref"
 msgid "serials.pref Features"
 msgstr "Opties"
 
+# Interlibrary loans
+#, fuzzy
+msgid "serials.pref Notifications"
+msgstr "Notificaties"
+
 # Serials > Features > OPACSerialIssueDisplayCount
 # Serials
 msgid "serials.pref#OPACSerialIssueDisplayCount# Show the"
@@ -14132,6 +14116,40 @@ msgstr "Gebruik"
 # Serials
 msgid "serials.pref#RoutingSerials# the routing list feature in the serials module."
 msgstr "de circulatielijst optie in de tijdschriftenmodule."
+
+# Administration > Interface options > AddressForFailedOverdueNotices
+#, fuzzy
+msgid "serials.pref#SerialsDefaultEmailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
+msgstr "Indien leegt valt de waarde terug naar het eerst gedefinieerde adres uit deze lijst: Bibliotheek ReplyTo, Bibliotheek E-mail, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a> en <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>"
+
+# Administration > Interface options > ReplytoDefault
+# Administration > Interface options
+#, fuzzy
+msgid "serials.pref#SerialsDefaultEmailAddress# Use the from email address"
+msgstr "Standaard e-mailadres voor reply-to in e-mails: "
+
+# Acquisitions > Policy > ClaimsBccCopy
+# Acquisitions > Policy
+#, fuzzy
+msgid "serials.pref#SerialsDefaultEmailAddress# when sending serial claim notices."
+msgstr "bcc naar ingelogde gebruiker bij het versturen van tijdschrift- of acquisitieclaims."
+
+# Administration > Interface options > AddressForFailedOverdueNotices
+#, fuzzy
+msgid "serials.pref#SerialsDefaultReplyTo# <br>If left empty, it will fall back to the first defined address in the following list: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
+msgstr "Indien leegt valt de waarde terug naar het eerst gedefinieerde adres uit deze lijst: Bibliotheek ReplyTo, Bibliotheek E-mail, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a> en <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>"
+
+# Administration > Interface options > ReplytoDefault
+# Administration > Interface options
+#, fuzzy
+msgid "serials.pref#SerialsDefaultReplyTo# Use the reply-to email address"
+msgstr "Standaard e-mailadres voor reply-to in e-mails: "
+
+# Acquisitions > Policy > ClaimsBccCopy
+# Acquisitions > Policy
+#, fuzzy
+msgid "serials.pref#SerialsDefaultReplyTo# when sending serial claim notices."
+msgstr "bcc naar ingelogde gebruiker bij het versturen van tijdschrift- of acquisitieclaims."
 
 # Serials > Features > OPACSerialIssueDisplayCount
 # Serials

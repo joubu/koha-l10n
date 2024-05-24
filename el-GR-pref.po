@@ -1,7 +1,7 @@
 # Compendium of el.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 23.11.05.001\n"
+"Project-Id-Version: Koha 23.11.05.005\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:09-0300\n"
 "PO-Revision-Date: 2024-04-19 03:59+0000\n"
@@ -288,17 +288,19 @@ msgstr "όταν ο βιβλιοθηκονόμος προσπαθεί να δη�
 # OPAC > Features > OPACReportProblem
 # Patrons > General > AutoApprovePatronProfileSettings
 #, fuzzy
-msgid "acquisitions.pref#AcquisitionsDefaultEMailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
+msgid "acquisitions.pref#AcquisitionsDefaultEmailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
 msgstr "απαιτείτε το <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACPatronDetails\">OPACPatronDetails</a> να είναι ενεργοποιημένο."
 
-# Acquisitions > Policy > AcquisitionsDefaultEMailAddress
-msgid "acquisitions.pref#AcquisitionsDefaultEMailAddress# Use the from email address"
-msgstr ""
+# Administration > Interface options > ReplytoDefault
+# Administration > Interface options
+#, fuzzy
+msgid "acquisitions.pref#AcquisitionsDefaultEmailAddress# Use the from email address"
+msgstr "Ορισμός διεύθυνσης email ως απάντηση των emails: "
 
 # Acquisitions > Policy > ClaimsBccCopy
 # Acquisitions > Policy
 #, fuzzy
-msgid "acquisitions.pref#AcquisitionsDefaultEMailAddress# when sending acquisitions order and claim notices."
+msgid "acquisitions.pref#AcquisitionsDefaultEmailAddress# when sending acquisitions order and claim notices."
 msgstr "κρυφή κοινοποίηση (BCC) προς τον συνδεδεμένο χρήστη κατά την αποστολή αξιώσεων ειδοποιήσεων περιοδικών ή προσκτήσεων."
 
 # Authorities > Linker > AutoLinkBiblios
@@ -598,40 +600,6 @@ msgstr "διατηρήστε τις αποδεκτές ή απορριφθείσ
 # Acquisitions > Policy
 msgid "acquisitions.pref#PurgeSuggestionsOlderThan# days. Example: [30] Sets purgation of suggestions for those older than 30 days."
 msgstr "ημερών. Παράδειγμα: [30] ορίζει διαγραφή των προτάσεων για όσες είναι παλαιότερες των 30 ημερών."
-
-# OPAC > Features > OPACReportProblem
-# Patrons > General > AutoApprovePatronProfileSettings
-#, fuzzy
-msgid "acquisitions.pref#SerialsDefaultEMailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
-msgstr "απαιτείτε το <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACPatronDetails\">OPACPatronDetails</a> να είναι ενεργοποιημένο."
-
-# Administration > Interface options > ReplytoDefault
-# Administration > Interface options
-#, fuzzy
-msgid "acquisitions.pref#SerialsDefaultEMailAddress# Use the from email address"
-msgstr "Ορισμός διεύθυνσης email ως απάντηση των emails: "
-
-# Acquisitions > Policy > ClaimsBccCopy
-# Acquisitions > Policy
-#, fuzzy
-msgid "acquisitions.pref#SerialsDefaultEMailAddress# when sending serial claim notices."
-msgstr "κρυφή κοινοποίηση (BCC) προς τον συνδεδεμένο χρήστη κατά την αποστολή αξιώσεων ειδοποιήσεων περιοδικών ή προσκτήσεων."
-
-# Authorities > Linker > AutoLinkBiblios
-# Enhanced content > Library Thing
-#, fuzzy
-msgid "acquisitions.pref#SerialsDefaultReplyTo# <br>If left empty, it will fall back to the first defined address in the following list: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
-msgstr "το τελευταίο μέλος που επέστρεψε το αντίτυπο. Η ρύθμιση αυτή είναι ανεξάρτητη από τις προτιμήσεις <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=opacreadinghistory\">opacreadinghistory</a> και <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=AnonymousPatron\">AnonymousPatron</a>."
-
-# Acquisitions > Policy > SerialsDefaultReplyTo
-msgid "acquisitions.pref#SerialsDefaultReplyTo# Use the reply-to email address"
-msgstr ""
-
-# Acquisitions > Policy > ClaimsBccCopy
-# Acquisitions > Policy
-#, fuzzy
-msgid "acquisitions.pref#SerialsDefaultReplyTo# when sending serial claim notices."
-msgstr "κρυφή κοινοποίηση (BCC) προς τον συνδεδεμένο χρήστη κατά την αποστολή αξιώσεων ειδοποιήσεων περιοδικών ή προσκτήσεων."
 
 # Acquisitions > Policy > TaxRates
 # Acquisitions > Policy
@@ -13764,7 +13732,7 @@ msgstr "εξ ορισμού το πεδίο αριθμού κάρτας στην
 # Patrons > Patron relationships > borrowerRelationship
 # Patrons > General
 #, fuzzy
-msgid "patrons.pref#borrowerRelationship# (input multiple choices separated by |). Leave empty to deactivate."
+msgid "patrons.pref#borrowerRelationship# (input multiple choices separated by |)."
 msgstr "(εισάγετε πολλαπλές επιλογές διαχωριζόμενες με |). Αφήστε το κένο για να απενεργοποιηθεί"
 
 # Patrons > Patron relationships > borrowerRelationship
@@ -14076,6 +14044,10 @@ msgstr "Να εμφανίζονται"
 #, fuzzy
 msgid "searching.pref#DisplayLibraryFacets# home library"
 msgstr "Να εμφανίζονται"
+
+# Searching > Features > ESPreventAutoTruncate
+msgid "searching.pref#ESPreventAutoTruncate# List of search fields (separated by | or ,) that should not be autotruncated by Elasticsearch even if <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=QueryAutoTruncate'>QueryAutoTruncate</a> is set to 'Yes':"
+msgstr ""
 
 # Searching > Features > ElasticsearchCrossFields
 # Searching > Features
@@ -14391,6 +14363,10 @@ msgstr ""
 # Searching > Features
 msgid "searching.pref#QueryAutoTruncate# <br />(The * character would be used like so: <cite>Har*</cite> or <cite>*logging</cite>.)"
 msgstr "<br />(Ο χαρακτήρας * θα χρησιμοποιούνταν όπως: <cite>Βιβλιο*</cite> ή <cite>*θήκη</cite>.)"
+
+# Searching > Features > QueryAutoTruncate
+msgid "searching.pref#QueryAutoTruncate# <strong>NOTE:</strong> Record identifiers (biblionumber, authid) will never be autotruncated."
+msgstr ""
 
 # Searching > Features > QueryAutoTruncate
 # Searching > Features
@@ -14817,6 +14793,11 @@ msgstr "serials.pref"
 msgid "serials.pref Features"
 msgstr "Χαρακτηριστικά"
 
+# Interlibrary loans
+#, fuzzy
+msgid "serials.pref Notifications"
+msgstr "Μέλη που αιτούνται τροποποιήσεις"
+
 # Serials > Features > OPACSerialIssueDisplayCount
 # Serials
 msgid "serials.pref#OPACSerialIssueDisplayCount# Show the"
@@ -14893,6 +14874,42 @@ msgstr "Να τοποθετούνται"
 # Serials > Features > RoutingSerials
 msgid "serials.pref#RoutingSerials# the routing list feature in the serials module."
 msgstr ""
+
+# OPAC > Features > OPACReportProblem
+# Patrons > General > AutoApprovePatronProfileSettings
+#, fuzzy
+msgid "serials.pref#SerialsDefaultEmailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
+msgstr "απαιτείτε το <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACPatronDetails\">OPACPatronDetails</a> να είναι ενεργοποιημένο."
+
+# Administration > Interface options > ReplytoDefault
+# Administration > Interface options
+#, fuzzy
+msgid "serials.pref#SerialsDefaultEmailAddress# Use the from email address"
+msgstr "Ορισμός διεύθυνσης email ως απάντηση των emails: "
+
+# Acquisitions > Policy > ClaimsBccCopy
+# Acquisitions > Policy
+#, fuzzy
+msgid "serials.pref#SerialsDefaultEmailAddress# when sending serial claim notices."
+msgstr "κρυφή κοινοποίηση (BCC) προς τον συνδεδεμένο χρήστη κατά την αποστολή αξιώσεων ειδοποιήσεων περιοδικών ή προσκτήσεων."
+
+# Authorities > Linker > AutoLinkBiblios
+# Enhanced content > Library Thing
+#, fuzzy
+msgid "serials.pref#SerialsDefaultReplyTo# <br>If left empty, it will fall back to the first defined address in the following list: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
+msgstr "το τελευταίο μέλος που επέστρεψε το αντίτυπο. Η ρύθμιση αυτή είναι ανεξάρτητη από τις προτιμήσεις <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=opacreadinghistory\">opacreadinghistory</a> και <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=AnonymousPatron\">AnonymousPatron</a>."
+
+# Administration > Interface options > ReplytoDefault
+# Administration > Interface options
+#, fuzzy
+msgid "serials.pref#SerialsDefaultReplyTo# Use the reply-to email address"
+msgstr "Ορισμός διεύθυνσης email ως απάντηση των emails: "
+
+# Acquisitions > Policy > ClaimsBccCopy
+# Acquisitions > Policy
+#, fuzzy
+msgid "serials.pref#SerialsDefaultReplyTo# when sending serial claim notices."
+msgstr "κρυφή κοινοποίηση (BCC) προς τον συνδεδεμένο χρήστη κατά την αποστολή αξιώσεων ειδοποιήσεων περιοδικών ή προσκτήσεων."
 
 # Serials > Features > OPACSerialIssueDisplayCount
 # Serials

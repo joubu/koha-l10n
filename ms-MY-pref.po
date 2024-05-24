@@ -1,7 +1,7 @@
 # Compendium of ms.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 23.11.05.001\n"
+"Project-Id-Version: Koha 23.11.05.005\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:24-0300\n"
 "PO-Revision-Date: 2022-05-01 10:50-0300\n"
@@ -285,17 +285,19 @@ msgstr "acquisitions.pref#AcqWarnOnDuplicateInvoice# ketika pustakawan cuba memb
 # OPAC > Features > OPACReportProblem
 # Acquisitions > Policy > EmailPurchaseSuggestions
 #, fuzzy
-msgid "acquisitions.pref#AcquisitionsDefaultEMailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
+msgid "acquisitions.pref#AcquisitionsDefaultEmailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
 msgstr "acquisitions.pref#EmailPurchaseSuggestions# Jika anda piolih <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=EmailAddressForSuggestions\">EmailAddressForSuggestions</a> anda perlu memasukkan alamat email yang sah: "
-
-# Acquisitions > Policy > AcquisitionsDefaultEMailAddress
-msgid "acquisitions.pref#AcquisitionsDefaultEMailAddress# Use the from email address"
-msgstr ""
 
 # Acquisitions > Policy > ClaimsBccCopy
 # Acquisitions > Policy
 #, fuzzy
-msgid "acquisitions.pref#AcquisitionsDefaultEMailAddress# when sending acquisitions order and claim notices."
+msgid "acquisitions.pref#AcquisitionsDefaultEmailAddress# Use the from email address"
+msgstr "acquisitions.pref#ClaimsBccCopy# salinan buta (BCC) untuk log masuk pengguna apabila menghantar notis tuntutan untuk bahan bersiri atau perolehan"
+
+# Acquisitions > Policy > ClaimsBccCopy
+# Acquisitions > Policy
+#, fuzzy
+msgid "acquisitions.pref#AcquisitionsDefaultEmailAddress# when sending acquisitions order and claim notices."
 msgstr "acquisitions.pref#ClaimsBccCopy# salinan buta (BCC) untuk log masuk pengguna apabila menghantar notis tuntutan untuk bahan bersiri atau perolehan"
 
 # Authorities > Linker > AutoLinkBiblios
@@ -594,38 +596,6 @@ msgstr "acquisitions.pref#PurgeSuggestionsOlderThan# Menyimpan saranan pesanan y
 #, fuzzy
 msgid "acquisitions.pref#PurgeSuggestionsOlderThan# days. Example: [30] Sets purgation of suggestions for those older than 30 days."
 msgstr "acquisitions.pref#PurgeSuggestionsOlderThan# Menyimpan saranan pesanan yang diterima atau ditolak dalam tempoh"
-
-# OPAC > Features > OPACReportProblem
-# Acquisitions > Policy > EmailPurchaseSuggestions
-#, fuzzy
-msgid "acquisitions.pref#SerialsDefaultEMailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
-msgstr "acquisitions.pref#EmailPurchaseSuggestions# Jika anda piolih <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=EmailAddressForSuggestions\">EmailAddressForSuggestions</a> anda perlu memasukkan alamat email yang sah: "
-
-# Acquisitions > Policy > SerialsDefaultEMailAddress
-msgid "acquisitions.pref#SerialsDefaultEMailAddress# Use the from email address"
-msgstr ""
-
-# Acquisitions > Policy > ClaimsBccCopy
-# Acquisitions > Policy
-#, fuzzy
-msgid "acquisitions.pref#SerialsDefaultEMailAddress# when sending serial claim notices."
-msgstr "acquisitions.pref#ClaimsBccCopy# salinan buta (BCC) untuk log masuk pengguna apabila menghantar notis tuntutan untuk bahan bersiri atau perolehan"
-
-# Authorities > Linker > AutoLinkBiblios
-# Enhanced content > Library Thing
-#, fuzzy
-msgid "acquisitions.pref#SerialsDefaultReplyTo# <br>If left empty, it will fall back to the first defined address in the following list: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
-msgstr "enhanced_content.pref#ThingISBN# perkhidmatan ThingISBN perkhidmatan untuk menunjukkan edisi tajuk yang lain (when either <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=FRBRizeEditions\">FRBRizeEditions</a> atau <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACFRBRizeEditions\">OPACFRBRizeEditions</a> dihidupkan). Ini terpisah dari Library Thing untuk Perpustakaan."
-
-# Acquisitions > Policy > SerialsDefaultReplyTo
-msgid "acquisitions.pref#SerialsDefaultReplyTo# Use the reply-to email address"
-msgstr ""
-
-# Acquisitions > Policy > ClaimsBccCopy
-# Acquisitions > Policy
-#, fuzzy
-msgid "acquisitions.pref#SerialsDefaultReplyTo# when sending serial claim notices."
-msgstr "acquisitions.pref#ClaimsBccCopy# salinan buta (BCC) untuk log masuk pengguna apabila menghantar notis tuntutan untuk bahan bersiri atau perolehan"
 
 # Acquisitions > Policy > TaxRates
 msgid "acquisitions.pref#TaxRates# . Enter in numeric form, 0.12 for 12%. The first item in the list will be selected by default. For more than one value, separate with | (pipe)."
@@ -13550,7 +13520,7 @@ msgstr ""
 # Patrons > Patron relationships > borrowerRelationship
 # Patrons > General
 #, fuzzy
-msgid "patrons.pref#borrowerRelationship# (input multiple choices separated by |). Leave empty to deactivate."
+msgid "patrons.pref#borrowerRelationship# (input multiple choices separated by |)."
 msgstr "patrons.pref#borrowerRelationship# (entrer des chois multiples séparés par |). Laisser vide pour désactiver"
 
 # Patrons > Patron relationships > borrowerRelationship
@@ -13851,6 +13821,10 @@ msgstr "Zeige"
 #, fuzzy
 msgid "searching.pref#DisplayLibraryFacets# home library"
 msgstr "Zeige"
+
+# Searching > Features > ESPreventAutoTruncate
+msgid "searching.pref#ESPreventAutoTruncate# List of search fields (separated by | or ,) that should not be autotruncated by Elasticsearch even if <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=QueryAutoTruncate'>QueryAutoTruncate</a> is set to 'Yes':"
+msgstr ""
 
 # Searching > Features > ElasticsearchCrossFields
 # Searching > Features
@@ -14174,6 +14148,10 @@ msgstr ""
 
 # Searching > Features > QueryAutoTruncate
 msgid "searching.pref#QueryAutoTruncate# <br />(The * character would be used like so: <cite>Har*</cite> or <cite>*logging</cite>.)"
+msgstr ""
+
+# Searching > Features > QueryAutoTruncate
+msgid "searching.pref#QueryAutoTruncate# <strong>NOTE:</strong> Record identifiers (biblionumber, authid) will never be autotruncated."
 msgstr ""
 
 # Searching > Features > QueryAutoTruncate
@@ -14615,6 +14593,12 @@ msgstr "Zeitschriften"
 msgid "serials.pref Features"
 msgstr "Featur accounting.pref"
 
+# Interlibrary loans
+# 4uLvkR  <a href="http://iqpougfdvvxg.com/">iqpougfdvvxg</a>, [url=http://onsbhphvwwnz.com/]onsbhphvwwnz[/url], [link=http://qbfbdplhpajn.com/]qbfbdplhpajn[/link], http://gqthaibyqrnv.com/
+#, fuzzy
+msgid "serials.pref Notifications"
+msgstr "Pengguna memohon pengubahsuaian "
+
 # Serials > Features > OPACSerialIssueDisplayCount
 # Serials
 msgid "serials.pref#OPACSerialIssueDisplayCount# Show the"
@@ -14692,6 +14676,42 @@ msgstr "Zeige den"
 # Serials > Features > RoutingSerials
 msgid "serials.pref#RoutingSerials# the routing list feature in the serials module."
 msgstr ""
+
+# OPAC > Features > OPACReportProblem
+# Acquisitions > Policy > EmailPurchaseSuggestions
+#, fuzzy
+msgid "serials.pref#SerialsDefaultEmailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
+msgstr "acquisitions.pref#EmailPurchaseSuggestions# Jika anda piolih <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=EmailAddressForSuggestions\">EmailAddressForSuggestions</a> anda perlu memasukkan alamat email yang sah: "
+
+# Acquisitions > Policy > ClaimsBccCopy
+# Acquisitions > Policy
+#, fuzzy
+msgid "serials.pref#SerialsDefaultEmailAddress# Use the from email address"
+msgstr "acquisitions.pref#ClaimsBccCopy# salinan buta (BCC) untuk log masuk pengguna apabila menghantar notis tuntutan untuk bahan bersiri atau perolehan"
+
+# Acquisitions > Policy > ClaimsBccCopy
+# Acquisitions > Policy
+#, fuzzy
+msgid "serials.pref#SerialsDefaultEmailAddress# when sending serial claim notices."
+msgstr "acquisitions.pref#ClaimsBccCopy# salinan buta (BCC) untuk log masuk pengguna apabila menghantar notis tuntutan untuk bahan bersiri atau perolehan"
+
+# Authorities > Linker > AutoLinkBiblios
+# Enhanced content > Library Thing
+#, fuzzy
+msgid "serials.pref#SerialsDefaultReplyTo# <br>If left empty, it will fall back to the first defined address in the following list: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
+msgstr "enhanced_content.pref#ThingISBN# perkhidmatan ThingISBN perkhidmatan untuk menunjukkan edisi tajuk yang lain (when either <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=FRBRizeEditions\">FRBRizeEditions</a> atau <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACFRBRizeEditions\">OPACFRBRizeEditions</a> dihidupkan). Ini terpisah dari Library Thing untuk Perpustakaan."
+
+# Acquisitions > Policy > ClaimsBccCopy
+# Acquisitions > Policy
+#, fuzzy
+msgid "serials.pref#SerialsDefaultReplyTo# Use the reply-to email address"
+msgstr "acquisitions.pref#ClaimsBccCopy# salinan buta (BCC) untuk log masuk pengguna apabila menghantar notis tuntutan untuk bahan bersiri atau perolehan"
+
+# Acquisitions > Policy > ClaimsBccCopy
+# Acquisitions > Policy
+#, fuzzy
+msgid "serials.pref#SerialsDefaultReplyTo# when sending serial claim notices."
+msgstr "acquisitions.pref#ClaimsBccCopy# salinan buta (BCC) untuk log masuk pengguna apabila menghantar notis tuntutan untuk bahan bersiri atau perolehan"
 
 # Serials > Features > OPACSerialIssueDisplayCount
 # Serials
