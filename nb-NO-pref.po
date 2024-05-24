@@ -1,7 +1,7 @@
 # Compendium of nb.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 23.12.00.060\n"
+"Project-Id-Version: Koha 23.12.00.061\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:25-0300\n"
 "PO-Revision-Date: 2023-11-01 07:42+0000\n"
@@ -712,32 +712,6 @@ msgstr "Ingen"
 msgid "admin.pref#AllowPKIAuth# emailAddress"
 msgstr "emailAddress"
 
-# Administration > Login options > AutoLocation
-# Administration > Login options
-msgid "admin.pref#AutoLocation# <a href=\"/cgi-bin/koha/admin/branches.pl\">Link to library administration</a>"
-msgstr "<a href=\"/cgi-bin/koha/admin/branches.pl\">Kobling til administrasjon av bibliotek</a>"
-
-# Administration > Login options > AutoLocation
-# Administration > Login options
-msgid "admin.pref#AutoLocation# No"
-msgstr "Nei"
-
-# Administration > Login options > AutoLocation
-# Administration > Login options
-msgid "admin.pref#AutoLocation# Require staff to log in from a computer in the IP address range specified by their library (if any): "
-msgstr "Krev at ansatte logger seg på fra en maskin med den eller de IP-adressene som er oppgitt for biblioteket (dersom det er oppgitt noen slike adresser): "
-
-# Circulation > Checkout policy > HoldsInNoissuesCharge
-# Circulation > Checkout Policy
-#, fuzzy
-msgid "admin.pref#AutoLocation# This setting will override the <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=StaffLoginBranchBasedOnIP\">StaffLoginBranchBasedOnIP</a> system preference."
-msgstr "reservasjonsgebyrer når gebyrer skal oppsummeres med tanke på innstillingen <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=noissuescharge\">noissuescharge</a>."
-
-# Administration > Login options > AutoLocation
-# Administration > Login options
-msgid "admin.pref#AutoLocation# Yes"
-msgstr "Ja"
-
 # Administration > Interface options > CSVDelimiter
 # Administration > Interface options
 msgid "admin.pref#CSVDelimiter# #'s"
@@ -1121,27 +1095,55 @@ msgstr "Midlertidige filer"
 # Administration > Login options > AutoLocation
 # Administration > Login options
 #, fuzzy
-msgid "admin.pref#StaffLoginBranchBasedOnIP# No"
+msgid "admin.pref#StaffLoginLibraryBasedOnIP# No"
 msgstr "Nei"
 
-# Administration > Login options > StaffLoginBranchBasedOnIP
-msgid "admin.pref#StaffLoginBranchBasedOnIP# Note: If IPs overlap, the first found match will be used."
+# Administration > Login options > StaffLoginLibraryBasedOnIP
+msgid "admin.pref#StaffLoginLibraryBasedOnIP# Note: If IPs overlap, the first found match will be used."
 msgstr ""
 
-# Administration > Login options > StaffLoginBranchBasedOnIP
-msgid "admin.pref#StaffLoginBranchBasedOnIP# Set logged in library for staff by matching their current IP to the library configuration: "
+# Administration > Login options > StaffLoginLibraryBasedOnIP
+msgid "admin.pref#StaffLoginLibraryBasedOnIP# Set logged in library for staff by matching their current IP to the library configuration: "
 msgstr ""
 
 # OPAC > Suggestions > AnonSuggestions
 # OPAC > Privacy
 #, fuzzy
-msgid "admin.pref#StaffLoginBranchBasedOnIP# This setting will be overridden by <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=AutoLocation\">AutoLocation</a> system preference."
+msgid "admin.pref#StaffLoginLibraryBasedOnIP# This setting will be overridden by <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=StaffLoginRestrictLibraryByIP\">StaffLoginRestrictLibraryByIP</a> system preference. In the event of multiple branches with matching IPs, branchcode (alphabetically) will be the tie breaker."
 msgstr "lånere som ikke er innlogget å legge inn innkjøpsforslag. Forslagene blir knyttet til innstillingen <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=AnonymousPatron\">AnonymousPatron</a>."
 
 # Administration > Login options > AutoLocation
 # Administration > Login options
 #, fuzzy
-msgid "admin.pref#StaffLoginBranchBasedOnIP# Yes"
+msgid "admin.pref#StaffLoginLibraryBasedOnIP# Yes"
+msgstr "Ja"
+
+# Administration > Login options > AutoLocation
+# Administration > Login options
+#, fuzzy
+msgid "admin.pref#StaffLoginRestrictLibraryByIP# <a href=\"/cgi-bin/koha/admin/branches.pl\">Link to library administration</a>"
+msgstr "<a href=\"/cgi-bin/koha/admin/branches.pl\">Kobling til administrasjon av bibliotek</a>"
+
+# Administration > Login options > StaffLoginRestrictLibraryByIP
+msgid "admin.pref#StaffLoginRestrictLibraryByIP# Limit the libraries staff can select at login to those where their computer's IP address is within the library's specified range or to libraries without an IP restriction: "
+msgstr ""
+
+# Administration > Login options > SessionRestrictionByIP
+# Administration > Login options
+#, fuzzy
+msgid "admin.pref#StaffLoginRestrictLibraryByIP# No"
+msgstr "Nei"
+
+# Circulation > Checkout policy > HoldsInNoissuesCharge
+# Circulation > Checkout Policy
+#, fuzzy
+msgid "admin.pref#StaffLoginRestrictLibraryByIP# Staff can only choose their library at login if they have the \"loggedinlibrary\" permission. This setting will override the <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=StaffLoginLibraryBasedOnIP\">StaffLoginLibraryBasedOnIP</a> system preference. In the event of multiple libraries with matching IPs, branchcode (alphabetically) will be the tie breaker."
+msgstr "reservasjonsgebyrer når gebyrer skal oppsummeres med tanke på innstillingen <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=noissuescharge\">noissuescharge</a>."
+
+# Administration > Login options > SessionRestrictionByIP
+# Administration > Login options
+#, fuzzy
+msgid "admin.pref#StaffLoginRestrictLibraryByIP# Yes"
 msgstr "Ja"
 
 # Administration > Share anonymous usage statistics > UsageStats
@@ -15329,6 +15331,21 @@ msgstr "Vis kun"
 # Web services > Reporting
 msgid "web_services.pref#SvcMaxReportRows# rows of a report requested via the reports web service."
 msgstr "rader med data for en rapport som det er bedt om via nettjenesten for rapporter."
+
+# Administration > Login options > AutoLocation
+# Administration > Login options
+#~ msgid "admin.pref#AutoLocation# No"
+#~ msgstr "Nei"
+
+# Administration > Login options > AutoLocation
+# Administration > Login options
+#~ msgid "admin.pref#AutoLocation# Require staff to log in from a computer in the IP address range specified by their library (if any): "
+#~ msgstr "Krev at ansatte logger seg på fra en maskin med den eller de IP-adressene som er oppgitt for biblioteket (dersom det er oppgitt noen slike adresser): "
+
+# Administration > Login options > AutoLocation
+# Administration > Login options
+#~ msgid "admin.pref#AutoLocation# Yes"
+#~ msgstr "Ja"
 
 # Administration > Share anonymous usage statistics > UsageStatsCountry
 # Administration > Share anonymous usage statistics

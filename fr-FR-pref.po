@@ -1,7 +1,7 @@
 # Compendium of fr.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 23.12.00.060\n"
+"Project-Id-Version: Koha 23.12.00.061\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:13-0300\n"
 "PO-Revision-Date: 2024-05-17 03:01+0000\n"
@@ -710,32 +710,6 @@ msgstr "Aucun"
 msgid "admin.pref#AllowPKIAuth# emailAddress"
 msgstr "Adresse courriel"
 
-# Administration > Login options > AutoLocation
-# Administration > Login options
-msgid "admin.pref#AutoLocation# <a href=\"/cgi-bin/koha/admin/branches.pl\">Link to library administration</a>"
-msgstr "<a href=\"/cgi-bin/koha/admin/branches.pl\">Aller à la page d'administration des sites</a>"
-
-# Administration > Login options > AutoLocation
-# Administration > Login options
-msgid "admin.pref#AutoLocation# No"
-msgstr "Non"
-
-# Administration > Login options > AutoLocation
-# Administration > Login options
-msgid "admin.pref#AutoLocation# Require staff to log in from a computer in the IP address range specified by their library (if any): "
-msgstr "Nécessite que le personnel se connecte à partir d'un ordinateur dans la plage d'adresses IP indiquée par leur bibliothèque (s'il y en a)&nbsp;: "
-
-# Circulation > Checkout policy > HoldsInNoissuesCharge
-# Circulation > Checkout policy
-#, fuzzy
-msgid "admin.pref#AutoLocation# This setting will override the <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=StaffLoginBranchBasedOnIP\">StaffLoginBranchBasedOnIP</a> system preference."
-msgstr "les frais de réservation au calcul des montants dûs utilisés par la préférence système <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=noissuescharge\">noissuescharge</a>."
-
-# Administration > Login options > AutoLocation
-# Administration > Login options
-msgid "admin.pref#AutoLocation# Yes"
-msgstr "Oui"
-
 # Administration > Interface options > CSVDelimiter
 # Administration > Interface options
 msgid "admin.pref#CSVDelimiter# #'s"
@@ -1120,27 +1094,55 @@ msgstr "Fichiers temporaires"
 # Administration > Login options > AutoLocation
 # Administration > Login options
 #, fuzzy
-msgid "admin.pref#StaffLoginBranchBasedOnIP# No"
+msgid "admin.pref#StaffLoginLibraryBasedOnIP# No"
 msgstr "Non"
 
-# Administration > Login options > StaffLoginBranchBasedOnIP
-msgid "admin.pref#StaffLoginBranchBasedOnIP# Note: If IPs overlap, the first found match will be used."
+# Administration > Login options > StaffLoginLibraryBasedOnIP
+msgid "admin.pref#StaffLoginLibraryBasedOnIP# Note: If IPs overlap, the first found match will be used."
 msgstr ""
 
-# Administration > Login options > StaffLoginBranchBasedOnIP
-msgid "admin.pref#StaffLoginBranchBasedOnIP# Set logged in library for staff by matching their current IP to the library configuration: "
+# Administration > Login options > StaffLoginLibraryBasedOnIP
+msgid "admin.pref#StaffLoginLibraryBasedOnIP# Set logged in library for staff by matching their current IP to the library configuration: "
 msgstr ""
 
 # OPAC > Suggestions > AnonSuggestions
 # OPAC > Privacy
 #, fuzzy
-msgid "admin.pref#StaffLoginBranchBasedOnIP# This setting will be overridden by <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=AutoLocation\">AutoLocation</a> system preference."
+msgid "admin.pref#StaffLoginLibraryBasedOnIP# This setting will be overridden by <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=StaffLoginRestrictLibraryByIP\">StaffLoginRestrictLibraryByIP</a> system preference. In the event of multiple branches with matching IPs, branchcode (alphabetically) will be the tie breaker."
 msgstr "les adhérents qui ne sont pas connectés à faire des suggestions d'achat. Les suggestions sont liées à la préférence système <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=AnonymousPatron\">AnonymousPatron</a>."
 
 # Administration > Login options > AutoLocation
 # Administration > Login options
 #, fuzzy
-msgid "admin.pref#StaffLoginBranchBasedOnIP# Yes"
+msgid "admin.pref#StaffLoginLibraryBasedOnIP# Yes"
+msgstr "Oui"
+
+# Administration > Login options > AutoLocation
+# Administration > Login options
+#, fuzzy
+msgid "admin.pref#StaffLoginRestrictLibraryByIP# <a href=\"/cgi-bin/koha/admin/branches.pl\">Link to library administration</a>"
+msgstr "<a href=\"/cgi-bin/koha/admin/branches.pl\">Aller à la page d'administration des sites</a>"
+
+# Administration > Login options > StaffLoginRestrictLibraryByIP
+msgid "admin.pref#StaffLoginRestrictLibraryByIP# Limit the libraries staff can select at login to those where their computer's IP address is within the library's specified range or to libraries without an IP restriction: "
+msgstr ""
+
+# Administration > Login options > SessionRestrictionByIP
+# Administration > Login options
+#, fuzzy
+msgid "admin.pref#StaffLoginRestrictLibraryByIP# No"
+msgstr "Non"
+
+# Circulation > Checkout policy > HoldsInNoissuesCharge
+# Circulation > Checkout policy
+#, fuzzy
+msgid "admin.pref#StaffLoginRestrictLibraryByIP# Staff can only choose their library at login if they have the \"loggedinlibrary\" permission. This setting will override the <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=StaffLoginLibraryBasedOnIP\">StaffLoginLibraryBasedOnIP</a> system preference. In the event of multiple libraries with matching IPs, branchcode (alphabetically) will be the tie breaker."
+msgstr "les frais de réservation au calcul des montants dûs utilisés par la préférence système <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=noissuescharge\">noissuescharge</a>."
+
+# Administration > Login options > SessionRestrictionByIP
+# Administration > Login options
+#, fuzzy
+msgid "admin.pref#StaffLoginRestrictLibraryByIP# Yes"
 msgstr "Oui"
 
 # Administration > Share anonymous usage statistics > UsageStats
@@ -14387,6 +14389,21 @@ msgstr "Renvoyer uniquement"
 # Web services > Reporting
 msgid "web_services.pref#SvcMaxReportRows# rows of a report requested via the reports web service."
 msgstr "colonnes d'un rapport demandé par l'intermédiaire du Web service des rapports."
+
+# Administration > Login options > AutoLocation
+# Administration > Login options
+#~ msgid "admin.pref#AutoLocation# No"
+#~ msgstr "Non"
+
+# Administration > Login options > AutoLocation
+# Administration > Login options
+#~ msgid "admin.pref#AutoLocation# Require staff to log in from a computer in the IP address range specified by their library (if any): "
+#~ msgstr "Nécessite que le personnel se connecte à partir d'un ordinateur dans la plage d'adresses IP indiquée par leur bibliothèque (s'il y en a)&nbsp;: "
+
+# Administration > Login options > AutoLocation
+# Administration > Login options
+#~ msgid "admin.pref#AutoLocation# Yes"
+#~ msgstr "Oui"
 
 # Administration > Share anonymous usage statistics > UsageStatsCountry
 # Administration > Share anonymous usage statistics

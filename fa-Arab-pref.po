@@ -1,7 +1,7 @@
 # Compendium of fa.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 23.12.00.060\n"
+"Project-Id-Version: Koha 23.12.00.061\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:12-0300\n"
 "PO-Revision-Date: 2023-10-29 10:30+0000\n"
@@ -713,31 +713,6 @@ msgstr "مدیر.AllowPKIAuth#pref# هیچ"
 msgid "admin.pref#AllowPKIAuth# emailAddress"
 msgstr "مدیر.pref#AllowPKIAuth# آدرس ایمیل"
 
-# Administration > Login options > AutoLocation
-# Administration > Login options
-msgid "admin.pref#AutoLocation# <a href=\"/cgi-bin/koha/admin/branches.pl\">Link to library administration</a>"
-msgstr "مدیر.pref#موقعیت مکانی خودکار# <a href=\"/cgi-bin/koha/admin/branches.pl\">پیوند به مدیریت کتابخانه</a>"
-
-# Administration > Login options > AutoLocation
-# Administration > Login options
-msgid "admin.pref#AutoLocation# No"
-msgstr "مدیر.pref#موقعیت مکانی خودکار# نه"
-
-# Administration > Login options > AutoLocation
-# Administration > Login options
-msgid "admin.pref#AutoLocation# Require staff to log in from a computer in the IP address range specified by their library (if any): "
-msgstr "مدیر.pref#موقعیت مکانی خودکار# از کارکنان بخواهید که از رایانه ای در محدوده آدرس IP مشخص شده توسط کتابخانه آنها وارد شوند (در صورت وجود): "
-
-# Circulation > Checkout policy > HoldsInNoissuesCharge
-#, fuzzy
-msgid "admin.pref#AutoLocation# This setting will override the <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=StaffLoginBranchBasedOnIP\">StaffLoginBranchBasedOnIP</a> system preference."
-msgstr "circulation.pref#نگهداری بدون هیچ گونه هزینه ای# هنگام جمع بندی هزینه ها برای محدودیت تعیین شده <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=noissuescharge\">بدون هزینه</a> اولویت سیستم."
-
-# Administration > Login options > AutoLocation
-# Administration > Login options
-msgid "admin.pref#AutoLocation# Yes"
-msgstr "مدیر.pref#مکان یابی خودکار# بله"
-
 # Administration > Interface options > CSVDelimiter
 # Administration > Interface options
 msgid "admin.pref#CSVDelimiter# #'s"
@@ -1123,28 +1098,55 @@ msgstr "مدیر.pref#ذخیره سازی جلسه# فایل های موقت"
 # Administration > Login options > AutoLocation
 # Administration > Login options
 #, fuzzy
-msgid "admin.pref#StaffLoginBranchBasedOnIP# No"
+msgid "admin.pref#StaffLoginLibraryBasedOnIP# No"
 msgstr "مدیر.pref#موقعیت مکانی خودکار# نه"
 
-# Administration > Login options > StaffLoginBranchBasedOnIP
-msgid "admin.pref#StaffLoginBranchBasedOnIP# Note: If IPs overlap, the first found match will be used."
+# Administration > Login options > StaffLoginLibraryBasedOnIP
+msgid "admin.pref#StaffLoginLibraryBasedOnIP# Note: If IPs overlap, the first found match will be used."
 msgstr ""
 
-# Administration > Login options > StaffLoginBranchBasedOnIP
-msgid "admin.pref#StaffLoginBranchBasedOnIP# Set logged in library for staff by matching their current IP to the library configuration: "
+# Administration > Login options > StaffLoginLibraryBasedOnIP
+msgid "admin.pref#StaffLoginLibraryBasedOnIP# Set logged in library for staff by matching their current IP to the library configuration: "
 msgstr ""
 
 # OPAC > Suggestions > AnonSuggestions
 # OPAC > Privacy
 #, fuzzy
-msgid "admin.pref#StaffLoginBranchBasedOnIP# This setting will be overridden by <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=AutoLocation\">AutoLocation</a> system preference."
+msgid "admin.pref#StaffLoginLibraryBasedOnIP# This setting will be overridden by <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=StaffLoginRestrictLibraryByIP\">StaffLoginRestrictLibraryByIP</a> system preference. In the event of multiple branches with matching IPs, branchcode (alphabetically) will be the tie breaker."
 msgstr "opac.pref#پیشنهادات فوری# کاربرانی که برای ارائه پیشنهاد خرید وارد نشده اند. پیشنهادات متصل می شوند به <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=AnonymousPatron\">پیشنهادات فوری</a> اولویت سیستم."
 
 # Administration > Login options > AutoLocation
 # Administration > Login options
 #, fuzzy
-msgid "admin.pref#StaffLoginBranchBasedOnIP# Yes"
+msgid "admin.pref#StaffLoginLibraryBasedOnIP# Yes"
 msgstr "مدیر.pref#مکان یابی خودکار# بله"
+
+# Administration > Login options > AutoLocation
+# Administration > Login options
+#, fuzzy
+msgid "admin.pref#StaffLoginRestrictLibraryByIP# <a href=\"/cgi-bin/koha/admin/branches.pl\">Link to library administration</a>"
+msgstr "مدیر.pref#موقعیت مکانی خودکار# <a href=\"/cgi-bin/koha/admin/branches.pl\">پیوند به مدیریت کتابخانه</a>"
+
+# Administration > Login options > StaffLoginRestrictLibraryByIP
+msgid "admin.pref#StaffLoginRestrictLibraryByIP# Limit the libraries staff can select at login to those where their computer's IP address is within the library's specified range or to libraries without an IP restriction: "
+msgstr ""
+
+# Administration > Login options > SessionRestrictionByIP
+# Administration > Login options
+#, fuzzy
+msgid "admin.pref#StaffLoginRestrictLibraryByIP# No"
+msgstr "مدیر.pref#محدودیت جلسه توسط IP# خیر"
+
+# Circulation > Checkout policy > HoldsInNoissuesCharge
+#, fuzzy
+msgid "admin.pref#StaffLoginRestrictLibraryByIP# Staff can only choose their library at login if they have the \"loggedinlibrary\" permission. This setting will override the <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=StaffLoginLibraryBasedOnIP\">StaffLoginLibraryBasedOnIP</a> system preference. In the event of multiple libraries with matching IPs, branchcode (alphabetically) will be the tie breaker."
+msgstr "circulation.pref#نگهداری بدون هیچ گونه هزینه ای# هنگام جمع بندی هزینه ها برای محدودیت تعیین شده <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=noissuescharge\">بدون هزینه</a> اولویت سیستم."
+
+# Administration > Login options > SessionRestrictionByIP
+# Administration > Login options
+#, fuzzy
+msgid "admin.pref#StaffLoginRestrictLibraryByIP# Yes"
+msgstr "مدیر.pref#محدودیت جلسه توسط IP# بله"
 
 # Administration > Share anonymous usage statistics > UsageStats
 # Administration > Share anonymous usage statistics
@@ -14513,6 +14515,21 @@ msgstr "فقط بازگرداندن"
 # Web services > Reporting
 msgid "web_services.pref#SvcMaxReportRows# rows of a report requested via the reports web service."
 msgstr "ردیف های یک گزارش درخواستی از طریق گزارش های خدمات وب."
+
+# Administration > Login options > AutoLocation
+# Administration > Login options
+#~ msgid "admin.pref#AutoLocation# No"
+#~ msgstr "مدیر.pref#موقعیت مکانی خودکار# نه"
+
+# Administration > Login options > AutoLocation
+# Administration > Login options
+#~ msgid "admin.pref#AutoLocation# Require staff to log in from a computer in the IP address range specified by their library (if any): "
+#~ msgstr "مدیر.pref#موقعیت مکانی خودکار# از کارکنان بخواهید که از رایانه ای در محدوده آدرس IP مشخص شده توسط کتابخانه آنها وارد شوند (در صورت وجود): "
+
+# Administration > Login options > AutoLocation
+# Administration > Login options
+#~ msgid "admin.pref#AutoLocation# Yes"
+#~ msgstr "مدیر.pref#مکان یابی خودکار# بله"
 
 # Administration > Share anonymous usage statistics > UsageStatsCountry
 # Administration > Share anonymous usage statistics
