@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 23.12.00.061\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:08-0300\n"
-"PO-Revision-Date: 2024-05-23 03:00+0000\n"
+"PO-Revision-Date: 2024-05-27 03:00+0000\n"
 "Last-Translator: Katrin Fischer <katrin.fischer@bsz-bw.de>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: de-DE\n"
@@ -1087,55 +1087,48 @@ msgstr "Temporäre Dateien"
 
 # Administration > Login options > AutoLocation
 # Administration > Login options
-#, fuzzy
 msgid "admin.pref#StaffLoginLibraryBasedOnIP# No"
 msgstr "Nein"
 
 # Administration > Login options > StaffLoginLibraryBasedOnIP
 msgid "admin.pref#StaffLoginLibraryBasedOnIP# Note: If IPs overlap, the first found match will be used."
-msgstr ""
+msgstr "Hinweis: Wenn sich die IP-Adressen überschneiden, wird der erste gefundene Treffer verwendet."
 
 # Administration > Login options > StaffLoginLibraryBasedOnIP
 msgid "admin.pref#StaffLoginLibraryBasedOnIP# Set logged in library for staff by matching their current IP to the library configuration: "
-msgstr ""
+msgstr "Die angemeldete Bibliothek durch Vergleich der IP-Adresse mit der Bibliothekskonfiguration auswählen: "
 
 # OPAC > Suggestions > AnonSuggestions
 # OPAC > Privacy
-#, fuzzy
 msgid "admin.pref#StaffLoginLibraryBasedOnIP# This setting will be overridden by <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=StaffLoginRestrictLibraryByIP\">StaffLoginRestrictLibraryByIP</a> system preference. In the event of multiple libraries with matching IPs, branchcode (alphabetically) will be the tie breaker."
-msgstr "dass nicht angemeldete Benutzer Anschaffungsvorschläge machen. Anonyme Anschaffungsvorschläge erfordern, dass der Systemparameter <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=AnonymousPatron\">AnonymousPatron</a> konfiguriert ist."
+msgstr "Dieser Systemparameter wird durch  <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=StaffLoginRestrictLibraryByIP\">StaffLoginRestrictLibraryByIP</a> überschrieben. Falls es mehrere Bibliotheken mit der gleichen IP-Adresse gibt, wird die Bibliothek mit dem alphabetisch ersten Bibliothekscode verwendet."
 
 # Administration > Login options > AutoLocation
 # Administration > Login options
-#, fuzzy
 msgid "admin.pref#StaffLoginLibraryBasedOnIP# Yes"
 msgstr "Ja"
 
 # Administration > Login options > AutoLocation
 # Administration > Login options
-#, fuzzy
 msgid "admin.pref#StaffLoginRestrictLibraryByIP# <a href=\"/cgi-bin/koha/admin/branches.pl\">Link to library administration</a>"
-msgstr "<a href=\"/cgi-bin/koha/admin/branches.pl\">Link zur Verwaltung der Bibliotheken</a>"
+msgstr "<a href=\"/cgi-bin/koha/admin/branches.pl\">Bibliothekskonfiguration</a>"
 
 # Administration > Login options > StaffLoginRestrictLibraryByIP
 msgid "admin.pref#StaffLoginRestrictLibraryByIP# Limit the libraries staff can select at login to those where their computer's IP address is within the library's specified range or to libraries without an IP restriction: "
-msgstr ""
+msgstr "Beschränke die Auswahlliste der Bibliotheken auf die Bibliotheken, die zur IP-Adresse des Mitarbeitenden passen, oder für die keine IP-Adressen hinterlegt wurden: "
 
 # Administration > Login options > SessionRestrictionByIP
 # Administration > Login options
-#, fuzzy
 msgid "admin.pref#StaffLoginRestrictLibraryByIP# No"
 msgstr "Nein"
 
 # Circulation > Checkout policy > HoldsInNoissuesCharge
 # Circulation > Checkout policy
-#, fuzzy
 msgid "admin.pref#StaffLoginRestrictLibraryByIP# Staff can only choose their library at login if they have the \"loggedinlibrary\" permission. This setting will override the <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=StaffLoginLibraryBasedOnIP\">StaffLoginLibraryBasedOnIP</a> system preference. In the event of multiple libraries with matching IPs, branchcode (alphabetically) will be the tie breaker."
-msgstr "Vormerkgebühren bei der Berechnung der Gebührensumme für den Systemparameter <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=noissuescharge\">noissuescharge</a>."
+msgstr "Die Bibliothek kann bei der Anmeldung in der Dienstoberfläche nur ausgewählt werden, wenn die Berechtigung \"loggedinlibrary\" vergeben wurde. Dieser Systemparameter wird von the <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=StaffLoginLibraryBasedOnIP\">StaffLoginLibraryBasedOnIP</a> überschrieben. Falls für mehrere Bibliotheken die gleiche IP-Adresse konfiguriert wurde, wird die Bibliothek mit dem alphabetisch ersten Bibliothekscode verwendet."
 
 # Administration > Login options > SessionRestrictionByIP
 # Administration > Login options
-#, fuzzy
 msgid "admin.pref#StaffLoginRestrictLibraryByIP# Yes"
 msgstr "Ja"
 
@@ -3532,15 +3525,13 @@ msgstr "Aktiviere"
 
 # Circulation > Interface > AutoSwitchPatron
 # Circulation > Interface
-#, fuzzy
 msgid "circulation.pref#AutoSwitchPatron# This should not be enabled if you have overlapping patron cardnumbers and item barcodes."
-msgstr "Diese Einstellung sollte deaktiviert sein falls sich Ausweisnummern und Exemplar-Barcodes überlappen."
+msgstr "Diese Einstellung sollte nicht aktiviert werden, wenn sich die Ausweisnummern und Mediennummern überschneiden."
 
 # Circulation > Interface > AutoSwitchPatron
 # Circulation > Interface
-#, fuzzy
 msgid "circulation.pref#AutoSwitchPatron# the automatic redirection to another patron when a patron cardnumber is scanned instead of an item barcode."
-msgstr "den automatischen Wechsel zu einem anderen Benutzer wenn eine Ausweisnummer anstelle eines Exemplar-Barcodes eingescannt wird."
+msgstr "den automatischen Wechsel zu einem anderen Bibliothekskonto, wenn eine Ausweisnummer anstelle einer Mediennummer eingegeben wird."
 
 # Circulation > Holds policy > AutoResumeSuspendedHolds
 # Circulation > Holds policy
@@ -3737,9 +3728,8 @@ msgstr "das Benutzerkonto geschlossen"
 
 # Circulation > Interface > CircAutoPrintQuickSlip
 # Circulation > Interface
-#, fuzzy
 msgid "circulation.pref#CircAutoPrintQuickSlip# do nothing"
-msgstr "."
+msgstr "nichts getan"
 
 # Circulation > Interface > CircAutoPrintQuickSlip
 # Circulation > Interface
@@ -3891,21 +3881,20 @@ msgstr "Tage von heute) bei der Rückgabe. Bitte beachten Sie, dass diese Angabe
 
 # Circulation > Checkout policy > RentalFeesCheckoutConfirmation
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#ConsiderLibraryHoursInCirculation# When checking out an hourly loan that will be due after the library closes,"
-msgstr "Die Ausleihe von Medien mit Leihgebühr "
+msgstr "Wenn eine stundenweise Ausleihe gemacht wird, die nach Ende der Öffnungszeiten fällig würde,"
 
 # Circulation > Checkout policy > ConsiderLibraryHoursInCirculation
 msgid "circulation.pref#ConsiderLibraryHoursInCirculation# do not consider the library's opening hours."
-msgstr ""
+msgstr "werden die Öffnungszeiten der Bibliothek ignoriert."
 
 # Circulation > Checkout policy > ConsiderLibraryHoursInCirculation
 msgid "circulation.pref#ConsiderLibraryHoursInCirculation# extend the loan period and set the checkout to be due at the library's open time."
-msgstr ""
+msgstr "wird die Leihfrist auf Beginn der Öffnungszeiten verlängert."
 
 # Circulation > Checkout policy > ConsiderLibraryHoursInCirculation
 msgid "circulation.pref#ConsiderLibraryHoursInCirculation# shorten the loan period and set the checkout to be due at the library's close time."
-msgstr ""
+msgstr "wird die Leihfrist auf die Schließzeit verkürzt."
 
 # Circulation > Checkout policy > ConsiderOnSiteCheckoutsAsNormalCheckouts
 # Circulation > Checkout policy
@@ -4082,55 +4071,47 @@ msgstr "wenn das Exemplar seit mehr als"
 
 # Circulation > Checkout policy > DefaultLongOverdueSkipLostStatuses
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>"
-msgstr "."
+msgstr "<br>"
 
 # Circulation > Checkout policy > DefaultLongOverdueChargeValue
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>(Used when the longoverdue.pl script is called without the --category parameter)"
-msgstr "<br>(Wird verwendet, wenn das Skript longoverdue.pl ohne den --charge Parameter aufgerufen wird)"
+msgstr "<br>(Wird verwendet, wenn das Skript longoverdue.pl ohne den --category Parameter aufgerufen wird)"
 
 # Circulation > Checkout policy > DefaultLongOverdueChargeValue
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>(Used when the longoverdue.pl script is called without the --skip-category parameter)"
-msgstr "<br>(Wird verwendet, wenn das Skript longoverdue.pl ohne den --charge Parameter aufgerufen wird)"
+msgstr "<br>(Wird verwendet, wenn das Skript longoverdue.pl ohne den --skip-category Parameter aufgerufen wird)"
 
 # Circulation > Checkout policy > DefaultLongOverdueChargeValue
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverduePatronCategories# <br><strong>NOTE:</strong> This system preference requires the <code>misc/cronjobs/longoverdue.pl</code> cronjob. Ask your system administrator to schedule it."
 msgstr "<br><strong>HINWEIS:</strong> Dieser Systemparameter erfordert den Cronjob <code>misc/cronjobs/longoverdue.pl</code>. Bitten Sie Ihren Systemadministrator darum diesen einzurichten."
 
 # Circulation > Checkout policy > DefaultLongOverdueChargeValue
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>Leave this field empty if you want to process overdues for all patron categories."
-msgstr "<br>Lassen Sie dieses Feld frei, wenn Sie keine Buchersatzgebühren von Benutzern erheben möchten."
+msgstr "<br>Lassen Sie dieses Feld frei, wenn Sie die Überfälligkeiten aller Benutzertypen berücksichtigen möchten."
 
 # Circulation > Checkout policy > DefaultLongOverduePatronCategories
 msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>WARNING - This preference overrides the DefaultLongOverduePatronCategories preference, so the DefaultLongOverduePatronCategories filter will not take effect."
-msgstr ""
+msgstr "<br>WARNUNG - Dieser Systemparameter überschreibt den Systemparameter DefaultLongOverduePatronCategories, so dass diese keinen Effekt hat."
 
 # Circulation > Checkout policy > DefaultLongOverdueLostValue
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>WARNING — This preference will be active only if DefaultLongOverdueSkipPatronCategories is empty."
-msgstr " <br>Achtung: Dieser Systemparameter aktiviert den automatischen Buchersatzworkflow. Lassen Sie das Feld frei, wenn das Feature nicht aktiviert werden soll."
+msgstr "<br>WARNUNG - Dieser Systemparameter ist nur dann aktiv, wenn DefaultLongOverdueSkipPatronCategories leer ist."
 
 # Circulation > Checkout policy > DefaultLongOverdueLostValue
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverduePatronCategories# Set the default patron categories to <i>not</i> receive overdues to"
-msgstr "Setze den Verloren-Status eines Exemplars auf den Code"
+msgstr "Setze die Benutzertypen, deren Überfälligkeiten <i>nicht</i> betrachtet werden sollen auf"
 
 # Circulation > Checkout policy > DefaultLongOverdueLostValue
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverduePatronCategories# Set the default patron categories to receive overdues to"
-msgstr "Setze den Verloren-Status eines Exemplars auf den Code"
+msgstr "Setze die Benutzertypen, deren Überfälligkeiten betrachtet werden sollen auf"
 
 # Circulation > Checkout policy > DefaultLongOverdueSkipLostStatuses
 # Circulation > Checkout policy
@@ -4174,21 +4155,18 @@ msgstr "um die Daten des aktuellen Benutzers vom Ausleihbildschirm zu löschen."
 
 # Circulation > Holds policy > DisplayMultiPlaceHold
 # Circulation > Holds policy
-#, fuzzy
 msgid "circulation.pref#DisplayMultiItemHolds# Don't enable"
 msgstr "Deaktiviere"
 
 # Circulation > Holds policy > DisplayMultiPlaceHold
 # Circulation > Holds policy
-#, fuzzy
 msgid "circulation.pref#DisplayMultiItemHolds# Enable"
 msgstr "Aktiviere"
 
 # Circulation > Holds policy > DisplayMultiPlaceHold
 # Circulation > Holds policy
-#, fuzzy
 msgid "circulation.pref#DisplayMultiItemHolds# the ability to place holds on different items at the same time in staff interface and OPAC."
-msgstr "die Möglichkeit Vormerkungen auf mehrere Titel auf einmal aus der Trefferliste heraus zu setzen."
+msgstr "die Möglichkeit, verschiedene Exemplare gleichzeitig in der Dienstoberfläche und im OPAC vorzumerken."
 
 # Circulation > Holds policy > DisplayMultiPlaceHold
 # Circulation > Holds policy
@@ -4431,15 +4409,13 @@ msgstr "nur wenn alle Exemplare ausgeliehen sind und es für diesen Datensatz be
 
 # Circulation > Holds policy > HoldsSplitQueue
 # Circulation > Holds policy
-#, fuzzy
 msgid "circulation.pref#HoldRatioDefault# ."
-msgstr "auf."
+msgstr "."
 
 # Circulation > Interface > HoldsToPullStartDate
 # Circulation > Interface
-#, fuzzy
 msgid "circulation.pref#HoldRatioDefault# Default the holds ratio report to"
-msgstr "Setze das voreingestellte Startdatum für die Liste der Vormerkungen auf"
+msgstr "Setze den voreingestellten Wert für die Vormerkratio auf"
 
 # Circulation > Checkin policy > HoldsAutoFill
 # Circulation > Checkin policy
@@ -5394,9 +5370,8 @@ msgstr "die Rückgabefunktion für Benutzer in der webbasierten Selbstausleihe."
 
 # Circulation > Batch checkout > BatchCheckoutsValidCategories
 # Circulation > Batch checkout
-#, fuzzy
 msgid "circulation.pref#SCOBatchCheckoutsValidCategories# Patron categories allowed to check out in a batch while logged into the self checkout system:"
-msgstr "Benutzertypen, für welche die Stapelverbuchung in der Ausleihe erlaubt ist:"
+msgstr "Benutzertypen, welche die stapelweise Ausleihe in der webbasierten Selbstverbuchung nutzen können:"
 
 # Circulation > Interface > ShowAllCheckins
 # Circulation > Interface
@@ -6000,23 +5975,21 @@ msgstr "_BLANK_: FIC - sorgt dafür, dass ein Exemplar, dass bisher keinen Stand
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateItemLostStatusWhenPaid# Update item status to"
-msgstr "Beispiele:<br/>"
+msgstr "Aktualisiere den Exemplarstatus auf"
 
 # Circulation > Checkout policy > MarkLostItemsAsReturned
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#UpdateItemLostStatusWhenPaid# when the outstanding balance is paid."
-msgstr "bei Katalogisierung eines Exemplars"
+msgstr ", wenn die offenen Gebühren bezahlt werden."
 
 # Circulation > Checkout policy > UpdateItemLostStatusWhenWriteoff
 msgid "circulation.pref#UpdateItemLostStatusWhenWriteoff# Update item status to"
-msgstr ""
+msgstr "Akutalisiere den Exemplarstatus auf"
 
 # Circulation > Checkout policy > UpdateItemLostStatusWhenWriteoff
 msgid "circulation.pref#UpdateItemLostStatusWhenWriteoff# when the outstanding balance is written off."
-msgstr ""
+msgstr ", wenn die offenen Gebühren erlassen werden."
 
 # Circulation > Holds policy > UpdateItemWhenLostFromHoldList
 # Circulation > Holds policy
@@ -6240,21 +6213,18 @@ msgstr "Hinweis in der Rückgabe, wenn für den zurückgebenden Benutzer Vormerk
 
 # Circulation > Interface > WaitingNotifyAtCheckin
 # Circulation > Interface
-#, fuzzy
 msgid "circulation.pref#WaitingNotifyAtCheckout# Don't notify"
-msgstr "Zeige keinen"
+msgstr "Kein Hinweis"
 
 # Circulation > Interface > WaitingNotifyAtCheckin
 # Circulation > Interface
-#, fuzzy
 msgid "circulation.pref#WaitingNotifyAtCheckout# Notify"
-msgstr "Zeige einen"
+msgstr "Hinweis"
 
 # Circulation > Interface > WaitingNotifyAtCheckin
 # Circulation > Interface
-#, fuzzy
 msgid "circulation.pref#WaitingNotifyAtCheckout# librarians of waiting holds for the patron whose items they are checking out."
-msgstr "Hinweis in der Rückgabe, wenn für den zurückgebenden Benutzer Vormerkungen zur Abholung bereit liegen."
+msgstr "an das Bibliothekspersonal, wenn es bereitgestellte Vormerkungen für die Benutzer/innen gibt, an die gerade ausgeliehen wird."
 
 # Circulation > Self check-out module > WebBasedSelfCheck
 # Circulation > Self check-out module
@@ -7613,9 +7583,8 @@ msgstr "Zeige"
 
 # Enhanced content > Syndetics > SyndeticsSeries
 # Enhanced content > Syndetics
-#, fuzzy
 msgid "enhanced_content.pref#SyndeticsSeries# information on other titles in a series from Syndetics on the record detail pages on the OPAC."
-msgstr "Informationen über andere Bücher einer Reihe von Syndetics auf den Detailansichten im OPAC."
+msgstr "Informationen über andere Titel einer Reihe von Syndetics auf den Detailansichten im OPAC."
 
 # Enhanced content > Syndetics > SyndeticsSummary
 # Enhanced content > Syndetics
@@ -8305,9 +8274,8 @@ msgstr "Aufzeichnung"
 
 # Logging > Logging > BorrowersLog
 # Logging > Logging
-#, fuzzy
 msgid "logs.pref#BorrowersLog# changes to patron records and patron restrictions."
-msgstr "von Änderungen an Benutzerdatensätzen."
+msgstr "Änderungen an Benutzerdatensätzen und Sperren."
 
 # Logging > Logging > CataloguingLog
 # Logging > Logging
@@ -8869,13 +8837,12 @@ msgstr "Erwerbungsinformationen in der Detailansicht im OPAC."
 
 # OPAC > Features > OPACAuthorIdentifiersAndInformation
 msgid "opac.pref#OPACAuthorIdentifiersAndInformation# <strong>NOTE:</strong> Identifiers for authors and contributors - valid codes to use in the source subfield (024$2) are currently: orcid (ORCID), scopus (ScopusID), loop (Loop ID), rid (Publons ID), and viaf (VIAF ID)."
-msgstr ""
+msgstr "<strong>HINWEIS:</strong> Identifikatoren für Verfasser und Beitragende - gültige Codes für die Quelle (024$2) sind aktuell: orcid (ORCID), scopus (ScopusID), loop (Loop ID), rid (Publons ID), and viaf (VIAF ID)."
 
 # OPAC > Features > OPACAuthorIdentifiers
 # OPAC > Appearance
-#, fuzzy
 msgid "opac.pref#OPACAuthorIdentifiersAndInformation# Display this information about authors and contributors on OPAC detail pages:"
-msgstr "Links für die Verfasser*innen und Beitragenden auf der Detailansicht des OPACs."
+msgstr "Zeige die folgenden Informationen über die Verfasser und weiteren beteiligten Personen auf den Detailansichten im OPAC:"
 
 # OPAC > Appearance > OPACBaseURL
 # OPAC > Appearance
@@ -8969,9 +8936,8 @@ msgstr "Theme als Fallback für das Theme im OPAC."
 
 # OPAC > Policy > OPACFineNoRenewals
 # OPAC > Policy
-#, fuzzy
 msgid "opac.pref#OPACFineNoRenewals# Only allow patrons to renew their own checkouts on the OPAC if they have less than"
-msgstr "Erlaube Verlängerungen im OPAC nur, wenn Benutzer weniger als"
+msgstr "Erlaube es den Benutzer/innen die eigenen Ausleihen nur dann zu verlängern, wenn sie weniger als"
 
 # OPAC > Policy > OPACFineNoRenewals
 # OPAC > Policy
@@ -10130,7 +10096,6 @@ msgstr "Erlaube nicht,"
 
 # OPAC > Policy > OpacRenewalAllowed
 # OPAC > Policy
-#, fuzzy
 msgid "opac.pref#OpacRenewalAllowed# patrons to renew their own checkouts on the OPAC."
 msgstr "dass Benutzer ihre Medien im OPAC selbst verlängern."
 
@@ -10814,7 +10779,6 @@ msgstr "Erlaube nicht,"
 
 # OPAC > Privacy > opacreadinghistory
 # OPAC > Privacy
-#, fuzzy
 msgid "opac.pref#opacreadinghistory# patrons to see what itms they have checked out in the past."
 msgstr "dass Benutzer sehen, welche Medien Sie in der Vergangenheit entliehen hatten."
 
@@ -11278,9 +11242,8 @@ msgstr " <br><strong>HINWEIS:</strong> Wenn \"erste gültige\" ausgewählt wurde
 
 # Patrons > Notices and notifications > EnhancedMessagingPreferences
 # Patrons > Notices and notifications
-#, fuzzy
 msgid "patrons.pref#EmailFieldPrimary# <br><strong>NOTE:</strong> If set to \"selected addresses\", the selection refers to the email address fields set in <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=EmailFieldSelection\">EmailFieldSelection</a>."
-msgstr " <br><strong>HINWEIS:</strong> Wenn \"erste gültige\" ausgewählt wurde, kann die Reihenfolge in der die E-Mail-Adressen geprüft werden, über <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=EmailFieldPrecedence\">EmailFieldPrecedence</a> festgelegt werden."
+msgstr "<br><strong>HINWEIS:</strong> Wenn \"ausgewählte Adressen\" gewählt wurde, bezieht sich dies auf die getroffene Auswahl in <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=EmailFieldSelection\">EmailFieldSelection</a>."
 
 # Patrons > Notices and notifications > EmailFieldPrimary
 msgid "patrons.pref#EmailFieldPrimary# Use the patron's"
@@ -11311,28 +11274,23 @@ msgid "patrons.pref#EmailFieldPrimary# secondary email"
 msgstr "2. E-Mail-Adresse"
 
 # Patrons > Notices and notifications > EmailFieldPrimary
-#, fuzzy
 msgid "patrons.pref#EmailFieldPrimary# selected addresses"
-msgstr "Verwende die"
+msgstr "ausgewählte Adressen"
 
 # Acquisitions > Policy > EmailPurchaseSuggestions
 # Acquisitions > Policy
-#, fuzzy
 msgid "patrons.pref#EmailFieldSelection# When <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=EmailFieldPrimary'>EmailFieldPrimary</a> is set to '<strong>selected addresses</strong>', send email to all valid email addresses in the selected fields:"
-msgstr "Wenn <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=EmailFieldPrimary'>EmailFieldPrimary</a> auf '<strong>erste gültige</strong>' gesetzt ist, prüfe die E-Mail-Adressen im Benutzersatz in der nachfolgenden Reihenfolge und verwende die erste gefundene gültige E-Mail-Adresse:"
+msgstr "Wenn <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=EmailFieldPrimary'>EmailFieldPrimary</a> auf '<strong>ausgewählte Adressen</strong>' gesetzt wurde, werden E-Mail-Benachrichtigungen an alle gültigen Adressen in den nachfolgend ausgewählten Feldern gesendet:"
 
 # Patrons > Notices and notifications > EmailFieldPrimary
-#, fuzzy
 msgid "patrons.pref#EmailFieldSelection# alternate email"
 msgstr "alternative E-Mail-Adresse"
 
 # Patrons > Notices and notifications > EmailFieldPrimary
-#, fuzzy
 msgid "patrons.pref#EmailFieldSelection# primary email"
 msgstr "1. E-Mail-Adresse"
 
 # Patrons > Notices and notifications > EmailFieldPrimary
-#, fuzzy
 msgid "patrons.pref#EmailFieldSelection# secondary email"
 msgstr "2. E-Mail-Adresse"
 
@@ -11808,9 +11766,8 @@ msgstr "Vorname"
 
 # Patrons > Patron relationships > PrefillGuaranteeField
 # Patrons > Patron relationships
-#, fuzzy
 msgid "patrons.pref#PrefillGuaranteeField# When adding a guarantee to a guarantor, whether it's from the guarantor's form or the guarantee's form, fill the following fields in the guarantee's member entry form from the guarantors record:"
-msgstr "Wenn einem Benutzer ein Bürge zugeordnet wird, fülle die folgenden Felder im Benutzerdatensatz mit den Daten des Bürgen:"
+msgstr "Wenn einem Konto Bürge zugeordnet wird, fülle die folgenden Felder mit den Daten des Bürgen:"
 
 # Patrons > Privacy > GDPR_Policy
 # Patrons > Privacy
@@ -12077,7 +12034,7 @@ msgstr "Definieren Sie einen Benutzernamen/Login"
 
 # Patrons > Notices and notifications > SMSSendUsername
 msgid "patrons.pref#SMSSendUsername# If the SMS::Send driver requires more options that just username/login and password, entire them here as YAML key/value pairs:"
-msgstr ""
+msgstr "Wenn der SMS:Send-Treiber mehr Optionen als Benutzername und Passwort erfordert, können diese hier als YAML-Schlüssel-Wert-Paare angegeben werden:"
 
 # Patrons > Notices and notifications > SMSSendUsername
 # Patrons > Notices and notifications
@@ -12215,9 +12172,8 @@ msgstr "der nächsten verfügbaren Ausweisnummer in der Anmeldemaske für neue B
 
 # Patrons > Patron relationships > borrowerRelationship
 # Patrons > Patron relationships
-#, fuzzy
 msgid "patrons.pref#borrowerRelationship# (input multiple choices separated by |)."
-msgstr "(mehrere Felder mit | trennen). Frei lassen, wenn nicht verwendet."
+msgstr "(mehrere Felder mit | trennen)."
 
 # Patrons > Patron relationships > borrowerRelationship
 # Patrons > Patron relationships
@@ -12479,9 +12435,8 @@ msgstr "Suchergebnisse von der Detailansicht in der Dienstoberfläche aus zu dur
 
 # Searching > Results display > DisplayLibraryFacets
 # Searching > Results display
-#, fuzzy
 msgid "searching.pref#DisplayLibraryFacets# (Zebra only)."
-msgstr "Heimatbibliothek"
+msgstr "(Nur für Zebra)."
 
 # Searching > Results display > DisplayLibraryFacets
 # Searching > Results display
@@ -12505,7 +12460,7 @@ msgstr "Heimatbibliothek"
 
 # Searching > Features > ESPreventAutoTruncate
 msgid "searching.pref#ESPreventAutoTruncate# List of search fields (separated by | or ,) that should not be autotruncated by Elasticsearch even if <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=QueryAutoTruncate'>QueryAutoTruncate</a> is set to 'Yes':"
-msgstr ""
+msgstr "Liste von Suchfeldern (getrennt mit | oder ,), die bei einer Suche mit Elasticsearch nicht automatisch trunkiert werden sollen, auch wenn <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=QueryAutoTruncate'>QueryAutoTruncate</a> auf 'Ja' eingestellt ist:"
 
 # Searching > Features > ElasticsearchCrossFields
 # Searching > Features
@@ -12810,7 +12765,7 @@ msgstr "<br />(Das * wird so verwendet: <cite>Har*</cite> oder <cite>*logging</c
 
 # Searching > Features > QueryAutoTruncate
 msgid "searching.pref#QueryAutoTruncate# <strong>NOTE:</strong> Record identifiers (biblionumber, authid) will never be autotruncated."
-msgstr ""
+msgstr "<strong>HINWEIS:</strong> Datensatznumern (bilbionumber, authid) werden niemals automatisch trunkiert."
 
 # Searching > Features > QueryAutoTruncate
 # Searching > Features
@@ -12894,21 +12849,18 @@ msgstr "Sortierung der Trefferliste nach Relevanz (ERFORDERT ZEBRA)."
 
 # Searching > Results display > RetainCatalogSearchTerms
 # Searching > Features
-#, fuzzy
 msgid "searching.pref#RedirectToSoleResult# Don't redirect"
-msgstr "Behalte keine"
+msgstr "Keine Weiterleitung"
 
 # Searching > Results display > RetainCatalogSearchTerms
 # Searching > Features
-#, fuzzy
 msgid "searching.pref#RedirectToSoleResult# Redirect"
-msgstr "Behalte"
+msgstr "Weiterleitung"
 
 # Searching > Results display > numSearchResults
 # Searching > Results display
-#, fuzzy
 msgid "searching.pref#RedirectToSoleResult# to the result if a catalog search via the OPAC or staff interface returns only one record."
-msgstr "Treffer pro Seite in der Dienstoberfläche."
+msgstr "auf das Ergebnis einer Katalogsuche im OPAC oder in der Dienstoberfläche, wenn die Suche nur einen Treffer ergibt."
 
 # Searching > Results display > RetainCatalogSearchTerms
 # Searching > Features
@@ -13230,7 +13182,6 @@ msgstr "Funktionen"
 
 # Interlibrary loans
 # Patrons > Notices and notifications
-#, fuzzy
 msgid "serials.pref Notifications"
 msgstr "Benachrichtigungen"
 
@@ -13311,36 +13262,30 @@ msgstr "die Funktionen für die Verwaltung von Umlauflisten im Zeitschriftenmodu
 
 # Administration > Interface options > AddressForFailedOverdueNotices
 # Administration > Interface options
-#, fuzzy
 msgid "serials.pref#SerialsDefaultEmailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
-msgstr "<br>Wenn das Feld freigelassen wird, wird die erste belegte Adresse aus der folgenden Liste verwendet: E-Mail-Adresse der Bibliothek, Systemparameter <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
+msgstr "<br>Wenn das Feld freigelassen wird, wird die erste gefundene Adresse aus der folgenden Liste verwendet: E-Mail-Adresse der Bibliothek, Systemparameter <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
 
 # Administration > Interface options > ReplytoDefault
 # Administration > Interface options
-#, fuzzy
 msgid "serials.pref#SerialsDefaultEmailAddress# Use the from email address"
 msgstr "Verwende als Absender die E-Mail-Adresse"
 
 # Acquisitions > Policy > ClaimsBccCopy
 # Acquisitions > Policy
-#, fuzzy
 msgid "serials.pref#SerialsDefaultEmailAddress# when sending serial claim notices."
 msgstr "für den Versand von Reklamationen im Zeitschriftenmodul."
 
 # Administration > Interface options > AddressForFailedOverdueNotices
 # Administration > Interface options
-#, fuzzy
 msgid "serials.pref#SerialsDefaultReplyTo# <br>If left empty, it will fall back to the first defined address in the following list: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
-msgstr "<br>Wenn das Feld freigelassen wird, wird die erste belegte Adresse aus der folgenden Liste verwendet: ReplyTo-Adresse der Bibliothek, E-Mail-Adresse der Bibliothek, Systemparameter <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a> und <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
+msgstr "<br>Wenn das Feld freigelassen wird, wird die erste gefundene Adresse aus der folgenden Liste verwendet: ReplyTo-Adresse der Bibliothek, E-Mail-Adresse der Bibliothek, Systemparameter <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a> und <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
 
 # Acquisitions > Policy > SerialsDefaultReplyTo
-#, fuzzy
 msgid "serials.pref#SerialsDefaultReplyTo# Use the reply-to email address"
 msgstr "Verwende als Reply-To die E-Mail-Adresse"
 
 # Acquisitions > Policy > ClaimsBccCopy
 # Acquisitions > Policy
-#, fuzzy
 msgid "serials.pref#SerialsDefaultReplyTo# when sending serial claim notices."
 msgstr "für den Versand von Reklamationen im Zeitschriftenmodul."
 
@@ -13430,9 +13375,8 @@ msgstr "Reiter Abonnements"
 
 # Serials > Features > opacSerialDefaultTab
 # Serials
-#, fuzzy
 msgid "serials.pref#opacSerialDefaultTab# title notes tab"
-msgstr "Reiter Exemplare"
+msgstr "Reiter Titelinformationen"
 
 # Staff interface
 msgid "staff_interface.pref"
@@ -14283,49 +14227,41 @@ msgstr "Identifiziere Datensätze dieser Datenbank mit dem Präfix"
 
 # Web services > REST API > RESTBasicAuth
 # Web services > REST API
-#, fuzzy
 msgid "web_services.pref#RESTAPIRenewalBranch# 'APIRenew'"
-msgstr "Aktiviere"
+msgstr "'APIRenew'"
 
 # Web services
 # Web services > REST API
-#, fuzzy
 msgid "web_services.pref#RESTAPIRenewalBranch# NULL"
-msgstr "REST API"
+msgstr "NULL"
 
 # Web services > REST API > RESTBasicAuth
 # Web services > REST API
-#, fuzzy
 msgid "web_services.pref#RESTAPIRenewalBranch# Use"
-msgstr "Deaktiviere"
+msgstr "Verwende"
 
 # OPAC > Policy > OpacRenewalBranch
 # OPAC > Policy
-#, fuzzy
 msgid "web_services.pref#RESTAPIRenewalBranch# as branchcode to store in the statistics table."
 msgstr "als Bibliothekscode in der Stastistiktabelle."
 
 # OPAC > Policy > OpacRenewalBranch
 # OPAC > Policy
-#, fuzzy
 msgid "web_services.pref#RESTAPIRenewalBranch# the item's home library"
 msgstr "die Heimatbibliothek des Exemplars"
 
 # Web services > REST API > RESTPublicAPI
 # Web services > REST API
-#, fuzzy
 msgid "web_services.pref#RESTAPIRenewalBranch# the library of the API user"
-msgstr "den /public Namespace der API."
+msgstr "die Bibliothek des API-Users"
 
 # OPAC > Policy > OpacRenewalBranch
 # OPAC > Policy
-#, fuzzy
 msgid "web_services.pref#RESTAPIRenewalBranch# the library the item was checked out from"
 msgstr "die Ausleihbibliothek des Exemplars"
 
 # OPAC > Policy > OpacRenewalBranch
 # OPAC > Policy
-#, fuzzy
 msgid "web_services.pref#RESTAPIRenewalBranch# the patron's home library"
 msgstr "die Heimatbibliothek des Benutzers"
 
