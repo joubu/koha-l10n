@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 23.12.00.061\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:12-0300\n"
-"PO-Revision-Date: 2024-05-25 03:00+0000\n"
+"PO-Revision-Date: 2024-05-28 03:01+0000\n"
 "Last-Translator: Anneli Österman <anneli.osterman@ouka.fi>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: fi-FI\n"
@@ -1098,7 +1098,6 @@ msgstr "Aseta henkilökunnan kirjautumiskirjasto automaattisesti, jos heidän ny
 
 # OPAC > Suggestions > AnonSuggestions
 # OPAC > Privacy
-#, fuzzy
 msgid "admin.pref#StaffLoginLibraryBasedOnIP# This setting will be overridden by <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=StaffLoginRestrictLibraryByIP\">StaffLoginRestrictLibraryByIP</a> system preference. In the event of multiple libraries with matching IPs, branchcode (alphabetically) will be the tie breaker."
 msgstr "Tämä asetus ohitetaan <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=StaffLoginRestrictLibraryByIP\">StaffLoginRestrictLibraryByIP</a> -järjestelmäasetuksella. Jos useammalla kirjastoyksiköllä on sama IP-osoite, käytetään aakkosissa ensimmäistä kirjastoyksikköä."
 
@@ -3522,7 +3521,6 @@ msgstr "Tätä ei pitäisi sallia, jos järjestelmässäsi on samoja viivakoodej
 
 # Circulation > Interface > AutoSwitchPatron
 # Circulation > Interface
-#, fuzzy
 msgid "circulation.pref#AutoSwitchPatron# the automatic redirection to another patron when a patron cardnumber is scanned instead of an item barcode."
 msgstr "automaattinen vaihto toiseen asiakkaaseen, kun asiakkaan viivakoodi luetaan niteen viivakoodin sijaan."
 
@@ -3719,9 +3717,8 @@ msgstr "tyhjennä näyttö"
 
 # Circulation > Interface > CircAutoPrintQuickSlip
 # Circulation > Interface
-#, fuzzy
 msgid "circulation.pref#CircAutoPrintQuickSlip# do nothing"
-msgstr "."
+msgstr "älä tee mitään"
 
 # Circulation > Interface > CircAutoPrintQuickSlip
 # Circulation > Interface
@@ -3873,21 +3870,20 @@ msgstr "päivää tästä päivästä) palautushetkellä. Huomaa, että tätä p
 
 # Circulation > Checkout policy > RentalFeesCheckoutConfirmation
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#ConsiderLibraryHoursInCirculation# When checking out an hourly loan that will be due after the library closes,"
-msgstr "Kun lainataan nide, josta menee lainausmaksu, "
+msgstr "Kun lainataan tuntilainaperustainen nide, joka erääntyy kirjaston aukioloaikojen ulkopuolella,"
 
 # Circulation > Checkout policy > ConsiderLibraryHoursInCirculation
 msgid "circulation.pref#ConsiderLibraryHoursInCirculation# do not consider the library's opening hours."
-msgstr ""
+msgstr "älä huomioi kirjaston aukioloaikoja."
 
 # Circulation > Checkout policy > ConsiderLibraryHoursInCirculation
 msgid "circulation.pref#ConsiderLibraryHoursInCirculation# extend the loan period and set the checkout to be due at the library's open time."
-msgstr ""
+msgstr "pidennä laina-aikaa ja aseta eräpäiväksi kirjaston avautumisaika."
 
 # Circulation > Checkout policy > ConsiderLibraryHoursInCirculation
 msgid "circulation.pref#ConsiderLibraryHoursInCirculation# shorten the loan period and set the checkout to be due at the library's close time."
-msgstr ""
+msgstr "lyhennä laina-aikaa ja aseta eräpäiväksi kirjaston sulkemisaika."
 
 # Circulation > Checkout policy > ConsiderOnSiteCheckoutsAsNormalCheckouts
 # Circulation > Checkout policy
@@ -4064,55 +4060,47 @@ msgstr "kun nide on myöhässä enemmän kuin"
 
 # Circulation > Checkout policy > DefaultLongOverdueSkipLostStatuses
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>"
-msgstr "."
+msgstr "<br>"
 
 # Circulation > Checkout policy > DefaultLongOverdueChargeValue
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>(Used when the longoverdue.pl script is called without the --category parameter)"
-msgstr "<br>(Käytetään kun longoverdue.pl-skriptiä kutsutaan ilman --charge-parametria)"
+msgstr "<br>(Käytetään kun longoverdue.pl-skriptiä kutsutaan ilman --category-parametria)"
 
 # Circulation > Checkout policy > DefaultLongOverdueChargeValue
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>(Used when the longoverdue.pl script is called without the --skip-category parameter)"
-msgstr "<br>(Käytetään kun longoverdue.pl-skriptiä kutsutaan ilman --charge-parametria)"
+msgstr "<br>(Käytetään kun longoverdue.pl-skriptiä kutsutaan ilman --skip-category-parametria)"
 
 # Circulation > Checkout policy > DefaultLongOverdueChargeValue
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverduePatronCategories# <br><strong>NOTE:</strong> This system preference requires the <code>misc/cronjobs/longoverdue.pl</code> cronjob. Ask your system administrator to schedule it."
-msgstr "<br><strong>HUOM:</strong> Tämä järjestelmäasetus vaatii <code>misc/cronjobs/longoverdue.pl</code> cronjobin. Pyydä kehittäjiä ajastamaan se."
+msgstr "<br><strong>HUOM:</strong> Tämä järjestelmäasetus vaatii <code>misc/cronjobs/longoverdue.pl</code> ajastetun ajon. Pyydä kehittäjiä ajastamaan se."
 
 # Circulation > Checkout policy > DefaultLongOverdueChargeValue
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>Leave this field empty if you want to process overdues for all patron categories."
-msgstr "<br>Jätä tämä tyhjäksi, jos et halua veloittaa asiakkaalta kadonneita niteitä."
+msgstr "<br>Jätä tämä tyhjäksi, jos haluat käsitellä kaikkien asiakastyyppien myöhässä olevat niteet."
 
 # Circulation > Checkout policy > DefaultLongOverduePatronCategories
 msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>WARNING - This preference overrides the DefaultLongOverduePatronCategories preference, so the DefaultLongOverduePatronCategories filter will not take effect."
-msgstr ""
+msgstr "<br> Varoitus - Tämä järjestelmäsetus ohittaa DefaultLongOverduePatronCategories -järjestelmäasetuksen, eikä sitä oteta huomioon."
 
 # Circulation > Checkout policy > DefaultLongOverdueLostValue
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>WARNING — This preference will be active only if DefaultLongOverdueSkipPatronCategories is empty."
-msgstr "<br>VAROITUS - Nämä asetukset aktivoivat automaattisen aineiston kadonneeksi merkitsemisen. Jätä nämä kentät tyhjäksi, jos et halua aktivoida tätä ominaisuutta."
+msgstr "<br>Varoitus - Tämä asetusta käytetään vain, jos DefaultLongOverdueSkipPatronCategories-järjestelmäasetus on tyhjä."
 
 # Circulation > Checkout policy > DefaultLongOverdueLostValue
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverduePatronCategories# Set the default patron categories to <i>not</i> receive overdues to"
-msgstr "Oletuksena, aseta KADONNUT-tila niteelle"
+msgstr "Valitse asiakastyypit, joille <i>ei</i> lähetetä myöhästymisilmoituksia"
 
 # Circulation > Checkout policy > DefaultLongOverdueLostValue
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverduePatronCategories# Set the default patron categories to receive overdues to"
-msgstr "Oletuksena, aseta KADONNUT-tila niteelle"
+msgstr "Valitse asiakastyypit, joille lähetetään myöhästymisilmoitukset"
 
 # Circulation > Checkout policy > DefaultLongOverdueSkipLostStatuses
 # Circulation > Checkout policy
@@ -4156,21 +4144,18 @@ msgstr "tyhjentääksesi asiakastietonäytön lainauksessa."
 
 # Circulation > Holds policy > DisplayMultiPlaceHold
 # Circulation > Holds policy
-#, fuzzy
 msgid "circulation.pref#DisplayMultiItemHolds# Don't enable"
-msgstr "Älä mahdollista"
+msgstr "Älä salli"
 
 # Circulation > Holds policy > DisplayMultiPlaceHold
 # Circulation > Holds policy
-#, fuzzy
 msgid "circulation.pref#DisplayMultiItemHolds# Enable"
-msgstr "Mahdollista"
+msgstr "Salli"
 
 # Circulation > Holds policy > DisplayMultiPlaceHold
 # Circulation > Holds policy
-#, fuzzy
 msgid "circulation.pref#DisplayMultiItemHolds# the ability to place holds on different items at the same time in staff interface and OPAC."
-msgstr "varauksen tekeminen useampaan nimekkeeseen kerrallaan hakutuloslistasta"
+msgstr "nidevarauksen tekeminen useampaan eri niteeseen kerrallaan virkailijaliittymässä ja verkkokirjastossa."
 
 # Circulation > Holds policy > DisplayMultiPlaceHold
 # Circulation > Holds policy
