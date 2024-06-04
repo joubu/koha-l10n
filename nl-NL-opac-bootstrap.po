@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 23.11.05.006\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-05-25 03:27+0000\n"
-"PO-Revision-Date: 2024-03-20 08:49+0000\n"
+"PO-Revision-Date: 2024-06-06 21:51+0000\n"
 "Last-Translator: Ronald Wijlens <r.j.wijlens@saxion.nl>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: nl-NL\n"
@@ -12,7 +12,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4-dev\n"
+"X-Generator: Weblate 5.5.5\n"
 "X-Pootle-Revision: 1\n"
 "X-Pootle-Path: /nl_NL/22.11/nl-NL-opac-bootstrap.po\n"
 "X-POOTLE-MTIME: 1697613359.697398\n"
@@ -8600,23 +8600,23 @@ msgstr "%s/cgi-bin/koha/opac-main.pl#newsitem%s"
 #. %4$s: - PROCESS 'html_helpers.inc' -
 #. %5$s:  IF ( opensearchdescription ) 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:1
-#, fuzzy, c-format
+#, c-format
 msgid "%s %s %s %s <?xml version=\"1.0\" encoding=\"utf-8\" ?> %s "
-msgstr "%s%s<?xml version=\"1.0\" encoding=\"utf-8\"?> "
+msgstr "%s %s %s %s <?xml version=\"1.0\" encoding=\"utf-8\" ?> %s "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:9
-#, fuzzy, c-format
+#, c-format
 msgid "Catalog search "
-msgstr "Cataloguszoekactie op '%s'"
+msgstr "Cataloguszoekactie "
 
 #. %1$s:  IF ( LibraryNameTitle ) 
 #. %2$s:  LibraryNameTitle | html 
 #. %3$s:  ELSE 
 #. %4$s:  END 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:12
-#, fuzzy, c-format
+#, c-format
 msgid "%s Search the %s catalog %s Search the Koha library catalog %s "
-msgstr "Doorzoek de %s%s%sKoha bibliotheek%s catalogus"
+msgstr "%sDoorzoek de %scatalogus%sDoorzoek de Koha bibliotheekcatalogus%s "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:19
 #, c-format
@@ -8640,9 +8640,9 @@ msgstr "%s %s %s %s%s/%s/images/favicon.ico %s "
 #. %3$s:  limit_cgi | $raw 
 #. %4$s:  sort_by | uri 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:41
-#, fuzzy, c-format
+#, c-format
 msgid "%s/cgi-bin/koha/opac-search.pl?%s%s&#38;sort_by=%s&#38;format=rss "
-msgstr "%s/cgi-bin/koha/opac-search.pl?%s%s&amp;format=rss"
+msgstr "%s/cgi-bin/koha/opac-search.pl?%s%s&#38;sort_by=%s&#38;format=rss "
 
 #. %1$s:  SEARCH_RESULT.isbn | html 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:60
@@ -8664,9 +8664,9 @@ msgstr "%s/cgi-bin/koha/opac-detail.pl?biblionumber=%s"
 #. %2$s:  query_cgi | html 
 #. %3$s:  limit_cgi | html 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:150
-#, fuzzy, c-format
+#, c-format
 msgid "%s/cgi-bin/koha/opac-search.pl?%s%s&#38;format=atom"
-msgstr "%s/cgi-bin/koha/opac-search.pl?%s%s&amp;format=atom"
+msgstr "%s/cgi-bin/koha/opac-search.pl?%s%s&#38;format=atom"
 
 #. %1$s:  LibraryName | html 
 #. %2$s:  IF ( query_desc ) 
@@ -8685,15 +8685,15 @@ msgstr "%s Zoeken %snaar '%s'%s%s&nbsp;met filter(s):&nbsp;'%s'%s"
 #. %3$s:  IF ( SEARCH_RESULT.author ) 
 #. %4$s:  SEARCH_RESULT.author | html 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:205
-#, fuzzy, c-format
+#, c-format
 msgid "%s %s %s By %s."
-msgstr "%s %s %s, door %s%s "
+msgstr "%s %s %s Op %s."
 
 #. %1$s:  SEARCH_RESULT.title | html 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:239
-#, fuzzy, c-format
+#, c-format
 msgid "Place hold on %s"
-msgstr "Plaats reservering op %s"
+msgstr "Plaats aanvraag op %s"
 
 #. %1$s:  q | html 
 #. %2$s:  IF ( LibraryNameTitle ) 
@@ -11013,14 +11013,14 @@ msgid "Close window"
 msgstr "Sluit venster"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-sendbasketform.tt:26
-#, fuzzy, c-format
+#, c-format
 msgid "There was an error sending the cart: No valid records were found."
-msgstr "Er was een probleem met het versturen van de mand."
+msgstr "Probleem met versturen van mand: geen geldige records gevonden."
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-sendbasketform.tt:28
 #, c-format
 msgid "There was an error sending the cart: We cannot send an email as there is no email address recorded for your account (your email address is used for the reply to address)."
-msgstr ""
+msgstr "Probleem met versturen van mand: er kan geen e-mail verzonden worden omdat er geen e-mailadres geregistreerd staat bij deze account (het e-mailadres wordt gebruikt als antwoordadres)."
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-sendbasketform.tt:30
 #, c-format
