@@ -1,7 +1,7 @@
 # Compendium of zh_TW.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.05.00.000\n"
+"Project-Id-Version: Koha 24.06.00.007\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:37-0300\n"
 "PO-Revision-Date: 2023-12-12 03:02+0000\n"
@@ -573,22 +573,6 @@ msgstr "進位"
 # Acquisitions > Policy
 msgid "acquisitions.pref#OrderPriceRounding# to nearest cent.<br>"
 msgstr "至最接近的分。<br>"
-
-# Acquisitions > Policy > EmailPurchaseSuggestions
-# Acquisitions > Policy
-#, fuzzy
-msgid "acquisitions.pref#PlaceHoldsOnOrdersFromSuggestions# Do"
-msgstr "acquisitions.pref#EmailPurchaseSuggestions# 無"
-
-# Acquisitions > Policy > EmailPurchaseSuggestions
-# Acquisitions > Policy
-#, fuzzy
-msgid "acquisitions.pref#PlaceHoldsOnOrdersFromSuggestions# Don't"
-msgstr "acquisitions.pref#EmailPurchaseSuggestions# 無"
-
-# Acquisitions > Printing > PlaceHoldsOnOrdersFromSuggestions
-msgid "acquisitions.pref#PlaceHoldsOnOrdersFromSuggestions# place a hold when ordering from a suggestion."
-msgstr ""
 
 # Acquisitions > Policy > PurgeSuggestionsOlderThan
 # Acquisitions > Policy
@@ -5175,6 +5159,24 @@ msgstr "不允許"
 msgid "circulation.pref#PatronRestrictionTypes# the type of patron restriction to be specified when applying manually."
 msgstr "手動應用時指定的讀者限制類型。"
 
+# Acquisitions > Policy > EmailPurchaseSuggestions
+# Acquisitions > Policy
+#, fuzzy
+msgid "circulation.pref#PlaceHoldsOnOrdersFromSuggestions# Do"
+msgstr "acquisitions.pref#EmailPurchaseSuggestions# 無"
+
+# Acquisitions > Policy > EmailPurchaseSuggestions
+# Acquisitions > Policy
+#, fuzzy
+msgid "circulation.pref#PlaceHoldsOnOrdersFromSuggestions# Don't"
+msgstr "acquisitions.pref#EmailPurchaseSuggestions# 無"
+
+# Acquisitions > Policy > EmailPurchaseSuggestions
+# Acquisitions > Policy
+#, fuzzy
+msgid "circulation.pref#PlaceHoldsOnOrdersFromSuggestions# place a hold when ordering from a suggestion."
+msgstr "acquisitions.pref#EmailPurchaseSuggestions# 無"
+
 # Circulation > Checkout policy > PrintNoticesMaxLines
 # Circulation > Checkout policy
 msgid "circulation.pref#PrintNoticesMaxLines# Include up to"
@@ -8681,6 +8683,24 @@ msgstr "記錄"
 msgid "logs.pref#SubscriptionLog# when serials are added, deleted or changed."
 msgstr "當新增、刪除或修改期刊。"
 
+# Logging > Logging > SubscriptionLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#SuggestionsLog# Don't log"
+msgstr "不記錄"
+
+# Logging > Logging > SubscriptionLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#SuggestionsLog# Log"
+msgstr "記錄"
+
+# OPAC > Suggestions > suggestion
+# OPAC > Features
+#, fuzzy
+msgid "logs.pref#SuggestionsLog# any changes to purchase suggestions (create, modify, delete )."
+msgstr "OPAC 中的採購建議.<br>"
+
 # OPAC
 msgid "opac.pref"
 msgstr "OPAC"
@@ -8837,18 +8857,31 @@ msgstr "於他們的 MARC 表單。"
 
 # OPAC > Policy > BlockExpiredPatronOpacActions
 # OPAC > Policy
-msgid "opac.pref#BlockExpiredPatronOpacActions# Block"
+#, fuzzy
+msgid "opac.pref#BlockExpiredPatronOpacActions# <p><strong>NOTE:</strong> OPAC actions blocked using the patron category setting take priority over this system preference.</p>"
+msgstr "到期讀者在 OPAC 辦理預約或續借作業。注意，讀者類型設定的權限優於此系統偏好。"
+
+# OPAC > Policy > BlockExpiredPatronOpacActions
+msgid "opac.pref#BlockExpiredPatronOpacActions# Expired patrons are blocked from performing the following actions in the OPAC:"
+msgstr ""
+
+# OPAC > Policy > BlockExpiredPatronOpacActions
+# OPAC > Policy
+#, fuzzy
+msgid "opac.pref#BlockExpiredPatronOpacActions# Placing a hold on an item"
 msgstr "封鎖"
 
 # OPAC > Policy > BlockExpiredPatronOpacActions
 # OPAC > Policy
-msgid "opac.pref#BlockExpiredPatronOpacActions# Don't block"
-msgstr "不封鎖"
+#, fuzzy
+msgid "opac.pref#BlockExpiredPatronOpacActions# Placing an ILL request"
+msgstr "封鎖"
 
 # OPAC > Policy > BlockExpiredPatronOpacActions
 # OPAC > Policy
-msgid "opac.pref#BlockExpiredPatronOpacActions# expired patrons from OPAC actions such as placing a hold or renewing. Note that the setting for a patron category takes priority over this system preference."
-msgstr "到期讀者在 OPAC 辦理預約或續借作業。注意，讀者類型設定的權限優於此系統偏好。"
+#, fuzzy
+msgid "opac.pref#BlockExpiredPatronOpacActions# Renewing an item"
+msgstr "封鎖"
 
 # OPAC > Appearance > COinSinOPACResults
 msgid "opac.pref#COinSinOPACResults# <br/><a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLResolverURL\">OpenURLResolverURL</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACShowOpenURL\">OPACShowOpenURL</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACOpenURLItemTypes\">OPACOpenURLItemTypes</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLText\">OpenURLText</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLImageLocation\">OpenURLImageLocation</a>"
@@ -10943,7 +10976,7 @@ msgstr "不允許"
 # OPAC > Privacy > opacreadinghistory
 # OPAC > Privacy
 #, fuzzy
-msgid "opac.pref#opacreadinghistory# patrons to see what itms they have checked out in the past."
+msgid "opac.pref#opacreadinghistory# patrons to see what items they have checked out in the past."
 msgstr "讀者檢視自己的借出記錄。"
 
 # OPAC > Appearance > opacthemes
@@ -12204,8 +12237,20 @@ msgstr "<br>設定 SMSSendDriver 為：Email，就能以電子郵件發送 SMS"
 
 # Patrons > Notices and notifications > SMSSendDriver
 # Patrons > Notices and notifications
+#, fuzzy
+msgid "patrons.pref#SMSSendDriver# <br>Limit messages to"
+msgstr "發送簡訊的驅動程式。"
+
+# Patrons > Notices and notifications > SMSSendDriver
+# Patrons > Notices and notifications
 msgid "patrons.pref#SMSSendDriver# Use the SMS::Send::"
 msgstr "使用 SMS::Send::"
+
+# Patrons > Notices and notifications > SMSSendDriver
+# Patrons > Notices and notifications
+#, fuzzy
+msgid "patrons.pref#SMSSendDriver# characters (no limitation if empty)."
+msgstr "發送簡訊的驅動程式。"
 
 # Patrons > Notices and notifications > SMSSendDriver
 # Patrons > Notices and notifications
@@ -15779,6 +15824,11 @@ msgstr "經由報表頁面服務指定報表的列數。"
 # Logging > Debugging
 #~ msgid "logs.pref#DumpSearchQueryTemplate# dump search query as a template parameter, requires <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=DumpTemplateVars\">DumpTemplateVars</a>[interface] to be visible."
 #~ msgstr "logs.pref#DumpSearchQueryTemplate# 拋棄 搜尋 詢問 當作一個模版參數, 需要 <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=DumpTemplateVars\">DumpTemplateVars</a>[interface] 是可被看見的."
+
+# OPAC > Policy > BlockExpiredPatronOpacActions
+# OPAC > Policy
+#~ msgid "opac.pref#BlockExpiredPatronOpacActions# Don't block"
+#~ msgstr "不封鎖"
 
 # OPAC > Features > OPACAuthorIdentifiers
 # OPAC > Features

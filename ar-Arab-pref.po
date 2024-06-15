@@ -1,7 +1,7 @@
 # Compendium of ar.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.05.00.000\n"
+"Project-Id-Version: Koha 24.06.00.007\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:04-0300\n"
 "PO-Revision-Date: 2024-05-12 03:00+0000\n"
@@ -564,22 +564,6 @@ msgstr "تقريب"
 # Acquisitions > Policy
 msgid "acquisitions.pref#OrderPriceRounding# to nearest cent.<br>"
 msgstr "إلى أقرب سنت<br>"
-
-# Acquisitions > Policy > EmailPurchaseSuggestions
-# Acquisitions > Policy
-#, fuzzy
-msgid "acquisitions.pref#PlaceHoldsOnOrdersFromSuggestions# Do"
-msgstr "لا شيء"
-
-# Acquisitions > Policy > EmailPurchaseSuggestions
-# Acquisitions > Policy
-#, fuzzy
-msgid "acquisitions.pref#PlaceHoldsOnOrdersFromSuggestions# Don't"
-msgstr "لا شيء"
-
-# Acquisitions > Printing > PlaceHoldsOnOrdersFromSuggestions
-msgid "acquisitions.pref#PlaceHoldsOnOrdersFromSuggestions# place a hold when ordering from a suggestion."
-msgstr ""
 
 # Acquisitions > Policy > PurgeSuggestionsOlderThan
 # Acquisitions > Policy
@@ -5130,6 +5114,24 @@ msgstr "عدم السماح"
 msgid "circulation.pref#PatronRestrictionTypes# the type of patron restriction to be specified when applying manually."
 msgstr "بتحديد نوع قيد المستفيد عند التطبيق يدوياً."
 
+# Acquisitions > Policy > EmailPurchaseSuggestions
+# Acquisitions > Policy
+#, fuzzy
+msgid "circulation.pref#PlaceHoldsOnOrdersFromSuggestions# Do"
+msgstr "لا شيء"
+
+# Acquisitions > Policy > EmailPurchaseSuggestions
+# Acquisitions > Policy
+#, fuzzy
+msgid "circulation.pref#PlaceHoldsOnOrdersFromSuggestions# Don't"
+msgstr "لا شيء"
+
+# Acquisitions > Policy > EmailPurchaseSuggestions
+# Acquisitions > Policy
+#, fuzzy
+msgid "circulation.pref#PlaceHoldsOnOrdersFromSuggestions# place a hold when ordering from a suggestion."
+msgstr "لا شيء"
+
 # Circulation > Checkout policy > PrintNoticesMaxLines
 # Circulation > Checkout policy
 msgid "circulation.pref#PrintNoticesMaxLines# Include up to"
@@ -8583,6 +8585,24 @@ msgstr "تسجيل"
 msgid "logs.pref#SubscriptionLog# when serials are added, deleted or changed."
 msgstr "عندما تكون السلاسل  مضافة ومحذوفة أو تم تغيرها."
 
+# Logging > Logging > SubscriptionLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#SuggestionsLog# Don't log"
+msgstr "عدم تسجيل"
+
+# Logging > Logging > SubscriptionLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#SuggestionsLog# Log"
+msgstr "تسجيل"
+
+# OPAC > Suggestions > suggestion
+# OPAC > Features
+#, fuzzy
+msgid "logs.pref#SuggestionsLog# any changes to purchase suggestions (create, modify, delete )."
+msgstr "مقترحات شراء في الأوباك.<br>"
+
 # OPAC
 msgid "opac.pref"
 msgstr "opac.pref"
@@ -8739,18 +8759,31 @@ msgstr "بصيغة مارك الخاصة بهم."
 
 # OPAC > Policy > BlockExpiredPatronOpacActions
 # OPAC > Policy
-msgid "opac.pref#BlockExpiredPatronOpacActions# Block"
+#, fuzzy
+msgid "opac.pref#BlockExpiredPatronOpacActions# <p><strong>NOTE:</strong> OPAC actions blocked using the patron category setting take priority over this system preference.</p>"
+msgstr "المستفيدين المنتهيين من إجراءات الأوباك كوضع حجز أو التجديد. لاحظ أن إعداد فئة المستفيد له الأولوية فوق هذا التفضيل."
+
+# OPAC > Policy > BlockExpiredPatronOpacActions
+msgid "opac.pref#BlockExpiredPatronOpacActions# Expired patrons are blocked from performing the following actions in the OPAC:"
+msgstr ""
+
+# OPAC > Policy > BlockExpiredPatronOpacActions
+# OPAC > Policy
+#, fuzzy
+msgid "opac.pref#BlockExpiredPatronOpacActions# Placing a hold on an item"
 msgstr "حظر"
 
 # OPAC > Policy > BlockExpiredPatronOpacActions
 # OPAC > Policy
-msgid "opac.pref#BlockExpiredPatronOpacActions# Don't block"
-msgstr "عدم حظر"
+#, fuzzy
+msgid "opac.pref#BlockExpiredPatronOpacActions# Placing an ILL request"
+msgstr "حظر"
 
 # OPAC > Policy > BlockExpiredPatronOpacActions
 # OPAC > Policy
-msgid "opac.pref#BlockExpiredPatronOpacActions# expired patrons from OPAC actions such as placing a hold or renewing. Note that the setting for a patron category takes priority over this system preference."
-msgstr "المستفيدين المنتهيين من إجراءات الأوباك كوضع حجز أو التجديد. لاحظ أن إعداد فئة المستفيد له الأولوية فوق هذا التفضيل."
+#, fuzzy
+msgid "opac.pref#BlockExpiredPatronOpacActions# Renewing an item"
+msgstr "حظر"
 
 # OPAC > Appearance > COinSinOPACResults
 msgid "opac.pref#COinSinOPACResults# <br/><a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLResolverURL\">OpenURLResolverURL</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACShowOpenURL\">OPACShowOpenURL</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACOpenURLItemTypes\">OPACOpenURLItemTypes</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLText\">OpenURLText</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLImageLocation\">OpenURLImageLocation</a>"
@@ -10837,7 +10870,7 @@ msgstr "عدم السماح"
 # OPAC > Privacy > opacreadinghistory
 # OPAC > Privacy
 #, fuzzy
-msgid "opac.pref#opacreadinghistory# patrons to see what itms they have checked out in the past."
+msgid "opac.pref#opacreadinghistory# patrons to see what items they have checked out in the past."
 msgstr "للمستفيدين برؤية الكتب التي قاموا باستعارتها سابقا."
 
 # OPAC > Appearance > opacthemes
@@ -12081,8 +12114,20 @@ msgstr "<br>إذا كنت تفضل إرسال الرسائل النصية الق
 
 # Patrons > Notices and notifications > SMSSendDriver
 # Patrons > Notices and notifications
+#, fuzzy
+msgid "patrons.pref#SMSSendDriver# <br>Limit messages to"
+msgstr "برنامج لإرسال الرسائل النصية القصيرة."
+
+# Patrons > Notices and notifications > SMSSendDriver
+# Patrons > Notices and notifications
 msgid "patrons.pref#SMSSendDriver# Use the SMS::Send::"
 msgstr "قم باستخدام SMS::Send::"
+
+# Patrons > Notices and notifications > SMSSendDriver
+# Patrons > Notices and notifications
+#, fuzzy
+msgid "patrons.pref#SMSSendDriver# characters (no limitation if empty)."
+msgstr "برنامج لإرسال الرسائل النصية القصيرة."
 
 # Patrons > Notices and notifications > SMSSendDriver
 # Patrons > Notices and notifications
@@ -15627,6 +15672,11 @@ msgstr "صفوف التقارير قد طلبت عبر خدمة تقارير و�
 #, fuzzy
 #~ msgid "logs.pref#DumpSearchQueryTemplate# dump search query as a template parameter, requires <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=DumpTemplateVars\">DumpTemplateVars</a>[interface] to be visible."
 #~ msgstr "تفريغ استعلام البحث كمعامل للقالب، يتطلب أن يكون DumpTemplateVars[الواجهة] مرئياً."
+
+# OPAC > Policy > BlockExpiredPatronOpacActions
+# OPAC > Policy
+#~ msgid "opac.pref#BlockExpiredPatronOpacActions# Don't block"
+#~ msgstr "عدم حظر"
 
 # OPAC > Features > OPACAuthorIdentifiers
 # OPAC > Features

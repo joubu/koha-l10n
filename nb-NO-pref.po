@@ -1,7 +1,7 @@
 # Compendium of nb.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.05.00.000\n"
+"Project-Id-Version: Koha 24.06.00.007\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:25-0300\n"
 "PO-Revision-Date: 2023-11-01 07:42+0000\n"
@@ -569,22 +569,6 @@ msgstr "Rund av"
 # Acquisitions > Policy
 msgid "acquisitions.pref#OrderPriceRounding# to nearest cent.<br>"
 msgstr "til nærmeste øre.<br>"
-
-# Acquisitions > Policy > EmailPurchaseSuggestions
-# Acquisitions > Policy
-#, fuzzy
-msgid "acquisitions.pref#PlaceHoldsOnOrdersFromSuggestions# Do"
-msgstr "ingen"
-
-# Acquisitions > Policy > EmailPurchaseSuggestions
-# Acquisitions > Policy
-#, fuzzy
-msgid "acquisitions.pref#PlaceHoldsOnOrdersFromSuggestions# Don't"
-msgstr "ingen"
-
-# Acquisitions > Printing > PlaceHoldsOnOrdersFromSuggestions
-msgid "acquisitions.pref#PlaceHoldsOnOrdersFromSuggestions# place a hold when ordering from a suggestion."
-msgstr ""
 
 # Acquisitions > Policy > PurgeSuggestionsOlderThan
 # Acquisitions > Policy
@@ -5433,6 +5417,24 @@ msgstr "Ikke tillat"
 msgid "circulation.pref#PatronRestrictionTypes# the type of patron restriction to be specified when applying manually."
 msgstr "restriksjonsperiodene."
 
+# Acquisitions > Policy > EmailPurchaseSuggestions
+# Acquisitions > Policy
+#, fuzzy
+msgid "circulation.pref#PlaceHoldsOnOrdersFromSuggestions# Do"
+msgstr "ingen"
+
+# Acquisitions > Policy > EmailPurchaseSuggestions
+# Acquisitions > Policy
+#, fuzzy
+msgid "circulation.pref#PlaceHoldsOnOrdersFromSuggestions# Don't"
+msgstr "ingen"
+
+# Acquisitions > Policy > EmailPurchaseSuggestions
+# Acquisitions > Policy
+#, fuzzy
+msgid "circulation.pref#PlaceHoldsOnOrdersFromSuggestions# place a hold when ordering from a suggestion."
+msgstr "ingen"
+
 # Circulation > Checkout policy > PrintNoticesMaxLines
 # Circulation > Checkout policy
 msgid "circulation.pref#PrintNoticesMaxLines# Include up to"
@@ -9096,6 +9098,24 @@ msgstr "Loggfør"
 msgid "logs.pref#SubscriptionLog# when serials are added, deleted or changed."
 msgstr "når periodika legges til, slettes eller endres."
 
+# Logging > Logging > SubscriptionLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#SuggestionsLog# Don't log"
+msgstr "Ikke loggfør"
+
+# Logging > Logging > SubscriptionLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#SuggestionsLog# Log"
+msgstr "Loggfør"
+
+# OPAC > Suggestions > suggestion
+# OPAC > Features
+#, fuzzy
+msgid "logs.pref#SuggestionsLog# any changes to purchase suggestions (create, modify, delete )."
+msgstr "innkjøpsforslag i publikumskatalogen.<br>"
+
 # OPAC
 msgid "opac.pref"
 msgstr "Publikumskatalog"
@@ -9267,19 +9287,31 @@ msgstr "i MARC-formen."
 
 # OPAC > Policy > BlockExpiredPatronOpacActions
 # OPAC > Policy
-msgid "opac.pref#BlockExpiredPatronOpacActions# Block"
-msgstr "Blokkér"
+#, fuzzy
+msgid "opac.pref#BlockExpiredPatronOpacActions# <p><strong>NOTE:</strong> OPAC actions blocked using the patron category setting take priority over this system preference.</p>"
+msgstr "utløpte lånere fra handlinger i publikumskatalogen, som å legge inn reservasjoner eller å fornye. Vær oppmerksom på at innstillingen for en lånerkategori har presedens over denne systeminnstillingen."
 
 # OPAC > Policy > BlockExpiredPatronOpacActions
-# OPAC > Policy
-msgid "opac.pref#BlockExpiredPatronOpacActions# Don't block"
-msgstr "Ikke blokkér"
+msgid "opac.pref#BlockExpiredPatronOpacActions# Expired patrons are blocked from performing the following actions in the OPAC:"
+msgstr ""
 
 # OPAC > Policy > BlockExpiredPatronOpacActions
 # OPAC > Policy
 #, fuzzy
-msgid "opac.pref#BlockExpiredPatronOpacActions# expired patrons from OPAC actions such as placing a hold or renewing. Note that the setting for a patron category takes priority over this system preference."
-msgstr "utløpte lånere fra handlinger i publikumskatalogen, som å legge inn reservasjoner eller å fornye. Vær oppmerksom på at innstillingen for en lånerkategori har presedens over denne systeminnstillingen."
+msgid "opac.pref#BlockExpiredPatronOpacActions# Placing a hold on an item"
+msgstr "Blokkér"
+
+# OPAC > Policy > BlockExpiredPatronOpacActions
+# OPAC > Policy
+#, fuzzy
+msgid "opac.pref#BlockExpiredPatronOpacActions# Placing an ILL request"
+msgstr "Blokkér"
+
+# OPAC > Policy > BlockExpiredPatronOpacActions
+# OPAC > Policy
+#, fuzzy
+msgid "opac.pref#BlockExpiredPatronOpacActions# Renewing an item"
+msgstr "Blokkér"
 
 # OPAC > Appearance > COinSinOPACResults
 msgid "opac.pref#COinSinOPACResults# <br/><a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLResolverURL\">OpenURLResolverURL</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACShowOpenURL\">OPACShowOpenURL</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACOpenURLItemTypes\">OPACOpenURLItemTypes</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLText\">OpenURLText</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLImageLocation\">OpenURLImageLocation</a>"
@@ -11501,7 +11533,7 @@ msgstr "Ikke tillat"
 # OPAC > Privacy > opacreadinghistory
 # OPAC > Privacy
 #, fuzzy
-msgid "opac.pref#opacreadinghistory# patrons to see what itms they have checked out in the past."
+msgid "opac.pref#opacreadinghistory# patrons to see what items they have checked out in the past."
 msgstr "lånere å se hvilke bøker de har lånt tidligere."
 
 # OPAC > Appearance > opacthemes
@@ -12813,8 +12845,20 @@ msgstr "<br>Om du foretrekker å sende SMS via epost, sett SMSSendDriver til \"E
 
 # Patrons > Notices and notifications > SMSSendDriver
 # Patrons > Notices and notifications
+#, fuzzy
+msgid "patrons.pref#SMSSendDriver# <br>Limit messages to"
+msgstr "for å sende tekstmeldinger."
+
+# Patrons > Notices and notifications > SMSSendDriver
+# Patrons > Notices and notifications
 msgid "patrons.pref#SMSSendDriver# Use the SMS::Send::"
 msgstr "Bruk SMS::Send::"
+
+# Patrons > Notices and notifications > SMSSendDriver
+# Patrons > Notices and notifications
+#, fuzzy
+msgid "patrons.pref#SMSSendDriver# characters (no limitation if empty)."
+msgstr "for å sende tekstmeldinger."
 
 # Patrons > Notices and notifications > SMSSendDriver
 # Patrons > Notices and notifications
@@ -16524,6 +16568,11 @@ msgstr "rader med data for en rapport som det er bedt om via nettjenesten for ra
 #, fuzzy
 #~ msgid "interlibrary_loans.pref#ILLModuleCopyrightClearance# Adding text will enable the copyright clearance stage in request creation. The text you enter will be the text displayed. OPAC only."
 #~ msgstr "Ved å legge til tekst aktiveres trinnet for opphavsrettsklarering i opprettelse av forespørsel. Teksten du angir er teksten som vises."
+
+# OPAC > Policy > BlockExpiredPatronOpacActions
+# OPAC > Policy
+#~ msgid "opac.pref#BlockExpiredPatronOpacActions# Don't block"
+#~ msgstr "Ikke blokkér"
 
 # OPAC > Features > OPACAuthorIdentifiers
 # OPAC > Features

@@ -1,7 +1,7 @@
 # Compendium of pt_BR.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.05.00.000\n"
+"Project-Id-Version: Koha 24.06.00.007\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:29-0300\n"
 "PO-Revision-Date: 2023-12-07 03:02+0000\n"
@@ -572,23 +572,6 @@ msgstr "Arredondar"
 # Acquisitions > Policy
 msgid "acquisitions.pref#OrderPriceRounding# to nearest cent.<br>"
 msgstr "ao centavo mais próximo. <br>"
-
-# Acquisitions > Policy > EmailPurchaseSuggestions
-# Acquisitions > Policy
-#, fuzzy
-msgid "acquisitions.pref#PlaceHoldsOnOrdersFromSuggestions# Do"
-msgstr "nenhum"
-
-# Acquisitions > Policy > EmailPurchaseSuggestions
-# Acquisitions > Policy
-#, fuzzy
-msgid "acquisitions.pref#PlaceHoldsOnOrdersFromSuggestions# Don't"
-msgstr "nenhum"
-
-# Acquisitions > Policy > CancelOrdersInClosedBaskets
-#, fuzzy
-msgid "acquisitions.pref#PlaceHoldsOnOrdersFromSuggestions# place a hold when ordering from a suggestion."
-msgstr "cancelando linhas de pedido em cestas fechadas."
 
 # Acquisitions > Policy > PurgeSuggestionsOlderThan
 # Acquisitions > Policy
@@ -5176,6 +5159,23 @@ msgstr "Não permitir"
 msgid "circulation.pref#PatronRestrictionTypes# the type of patron restriction to be specified when applying manually."
 msgstr "o tipo de restrição de usuário a ser especificado ao aplicar manualmente."
 
+# Acquisitions > Policy > EmailPurchaseSuggestions
+# Acquisitions > Policy
+#, fuzzy
+msgid "circulation.pref#PlaceHoldsOnOrdersFromSuggestions# Do"
+msgstr "nenhum"
+
+# Acquisitions > Policy > EmailPurchaseSuggestions
+# Acquisitions > Policy
+#, fuzzy
+msgid "circulation.pref#PlaceHoldsOnOrdersFromSuggestions# Don't"
+msgstr "nenhum"
+
+# Acquisitions > Policy > CancelOrdersInClosedBaskets
+#, fuzzy
+msgid "circulation.pref#PlaceHoldsOnOrdersFromSuggestions# place a hold when ordering from a suggestion."
+msgstr "cancelando linhas de pedido em cestas fechadas."
+
 # Circulation > Checkout policy > PrintNoticesMaxLines
 # Circulation > Checkout policy
 msgid "circulation.pref#PrintNoticesMaxLines# Include up to"
@@ -8680,6 +8680,24 @@ msgstr "Acrescente"
 msgid "logs.pref#SubscriptionLog# when serials are added, deleted or changed."
 msgstr "ao log informações sobre a entrada, exclusão ou alteração de periódicos."
 
+# Logging > Logging > SubscriptionLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#SuggestionsLog# Don't log"
+msgstr "Não acrescente"
+
+# Logging > Logging > SubscriptionLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#SuggestionsLog# Log"
+msgstr "Acrescente"
+
+# OPAC > Suggestions > suggestion
+# OPAC > Features
+#, fuzzy
+msgid "logs.pref#SuggestionsLog# any changes to purchase suggestions (create, modify, delete )."
+msgstr "sugestões de compra no OPAC.<br>"
+
 # OPAC
 msgid "opac.pref"
 msgstr "opac.pref"
@@ -8836,18 +8854,31 @@ msgstr "no formato MARC."
 
 # OPAC > Policy > BlockExpiredPatronOpacActions
 # OPAC > Policy
-msgid "opac.pref#BlockExpiredPatronOpacActions# Block"
+#, fuzzy
+msgid "opac.pref#BlockExpiredPatronOpacActions# <p><strong>NOTE:</strong> OPAC actions blocked using the patron category setting take priority over this system preference.</p>"
+msgstr "usuários expirados de ações OPAC, como colocar uma suspensão ou renovação. Observe que a configuração de uma categoria de usuário tem prioridade sobre esta preferência do sistema."
+
+# OPAC > Policy > BlockExpiredPatronOpacActions
+msgid "opac.pref#BlockExpiredPatronOpacActions# Expired patrons are blocked from performing the following actions in the OPAC:"
+msgstr ""
+
+# OPAC > Policy > BlockExpiredPatronOpacActions
+# OPAC > Policy
+#, fuzzy
+msgid "opac.pref#BlockExpiredPatronOpacActions# Placing a hold on an item"
 msgstr "Bloquear"
 
 # OPAC > Policy > BlockExpiredPatronOpacActions
 # OPAC > Policy
-msgid "opac.pref#BlockExpiredPatronOpacActions# Don't block"
-msgstr "Não bloquear"
+#, fuzzy
+msgid "opac.pref#BlockExpiredPatronOpacActions# Placing an ILL request"
+msgstr "Bloquear"
 
 # OPAC > Policy > BlockExpiredPatronOpacActions
 # OPAC > Policy
-msgid "opac.pref#BlockExpiredPatronOpacActions# expired patrons from OPAC actions such as placing a hold or renewing. Note that the setting for a patron category takes priority over this system preference."
-msgstr "usuários expirados de ações OPAC, como colocar uma suspensão ou renovação. Observe que a configuração de uma categoria de usuário tem prioridade sobre esta preferência do sistema."
+#, fuzzy
+msgid "opac.pref#BlockExpiredPatronOpacActions# Renewing an item"
+msgstr "Bloquear"
 
 # OPAC > Appearance > COinSinOPACResults
 msgid "opac.pref#COinSinOPACResults# <br/><a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLResolverURL\">OpenURLResolverURL</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACShowOpenURL\">OPACShowOpenURL</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACOpenURLItemTypes\">OPACOpenURLItemTypes</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLText\">OpenURLText</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLImageLocation\">OpenURLImageLocation</a>"
@@ -10944,7 +10975,7 @@ msgstr "Não permitir"
 # OPAC > Privacy > opacreadinghistory
 # OPAC > Privacy
 #, fuzzy
-msgid "opac.pref#opacreadinghistory# patrons to see what itms they have checked out in the past."
+msgid "opac.pref#opacreadinghistory# patrons to see what items they have checked out in the past."
 msgstr "que usuários vejam quais materiais eles emprestaram no passado."
 
 # OPAC > Appearance > opacthemes
@@ -12205,8 +12236,20 @@ msgstr "<br> Se preferir enviar SMS via E-mail, defina SMSSendDriver para: E-mai
 
 # Patrons > Notices and notifications > SMSSendDriver
 # Patrons > Notices and notifications
+#, fuzzy
+msgid "patrons.pref#SMSSendDriver# <br>Limit messages to"
+msgstr "para enviar mensagens via SMS."
+
+# Patrons > Notices and notifications > SMSSendDriver
+# Patrons > Notices and notifications
 msgid "patrons.pref#SMSSendDriver# Use the SMS::Send::"
 msgstr "Use o SMS::Send::"
+
+# Patrons > Notices and notifications > SMSSendDriver
+# Patrons > Notices and notifications
+#, fuzzy
+msgid "patrons.pref#SMSSendDriver# characters (no limitation if empty)."
+msgstr "para enviar mensagens via SMS."
 
 # Patrons > Notices and notifications > SMSSendDriver
 # Patrons > Notices and notifications
@@ -15770,6 +15813,11 @@ msgstr "linhas de um relatório solicitado através dos relatórios do serviço 
 #, fuzzy
 #~ msgid "logs.pref#DumpSearchQueryTemplate# dump search query as a template parameter, requires <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=DumpTemplateVars\">DumpTemplateVars</a>[interface] to be visible."
 #~ msgstr "consulta de pesquisa de despejo como um parâmetro de modelo, exige que DumpTemplateVars [interface] esteja visível."
+
+# OPAC > Policy > BlockExpiredPatronOpacActions
+# OPAC > Policy
+#~ msgid "opac.pref#BlockExpiredPatronOpacActions# Don't block"
+#~ msgstr "Não bloquear"
 
 # OPAC > Features > OPACAuthorIdentifiers
 # OPAC > Features

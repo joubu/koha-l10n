@@ -1,7 +1,7 @@
 # Compendium of zh_CN.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.05.00.000\n"
+"Project-Id-Version: Koha 24.06.00.007\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:37-0300\n"
 "PO-Revision-Date: 2022-05-01 12:52-0300\n"
@@ -588,22 +588,6 @@ msgstr "acquisitions.pref 列印"
 #, fuzzy
 msgid "acquisitions.pref#OrderPriceRounding# to nearest cent.<br>"
 msgstr "使用"
-
-# Acquisitions > Policy > EmailPurchaseSuggestions
-# Acquisitions > Policy
-#, fuzzy
-msgid "acquisitions.pref#PlaceHoldsOnOrdersFromSuggestions# Do"
-msgstr "不做"
-
-# Acquisitions > Policy > EmailPurchaseSuggestions
-# Acquisitions > Policy
-#, fuzzy
-msgid "acquisitions.pref#PlaceHoldsOnOrdersFromSuggestions# Don't"
-msgstr "不做"
-
-# Acquisitions > Printing > PlaceHoldsOnOrdersFromSuggestions
-msgid "acquisitions.pref#PlaceHoldsOnOrdersFromSuggestions# place a hold when ordering from a suggestion."
-msgstr ""
 
 # Acquisitions > Policy > PurgeSuggestionsOlderThan
 msgid "acquisitions.pref#PurgeSuggestionsOlderThan# <br><strong>NOTE:</strong> This system preference requires the <code>misc/cronjobs/purge_suggestions.pl</code> cronjob. Ask your system administrator to schedule it."
@@ -5449,6 +5433,24 @@ msgstr "不允许"
 msgid "circulation.pref#PatronRestrictionTypes# the type of patron restriction to be specified when applying manually."
 msgstr "缩减借出的期限至"
 
+# Acquisitions > Policy > EmailPurchaseSuggestions
+# Acquisitions > Policy
+#, fuzzy
+msgid "circulation.pref#PlaceHoldsOnOrdersFromSuggestions# Do"
+msgstr "不做"
+
+# Acquisitions > Policy > EmailPurchaseSuggestions
+# Acquisitions > Policy
+#, fuzzy
+msgid "circulation.pref#PlaceHoldsOnOrdersFromSuggestions# Don't"
+msgstr "不做"
+
+# Acquisitions > Policy > EmailPurchaseSuggestions
+# Acquisitions > Policy
+#, fuzzy
+msgid "circulation.pref#PlaceHoldsOnOrdersFromSuggestions# place a hold when ordering from a suggestion."
+msgstr "不做"
+
 # Circulation > Checkout policy > PrintNoticesMaxLines
 # Circulation > Checkout policy
 msgid "circulation.pref#PrintNoticesMaxLines# Include up to"
@@ -9133,6 +9135,24 @@ msgstr "记录"
 msgid "logs.pref#SubscriptionLog# when serials are added, deleted or changed."
 msgstr "当新增、删除或修改期刊。"
 
+# Logging > Logging > SubscriptionLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#SuggestionsLog# Don't log"
+msgstr "不记录"
+
+# Logging > Logging > SubscriptionLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#SuggestionsLog# Log"
+msgstr "记录"
+
+# OPAC > Suggestions > suggestion
+# OPAC > Features
+#, fuzzy
+msgid "logs.pref#SuggestionsLog# any changes to purchase suggestions (create, modify, delete )."
+msgstr "读者从 OPAC 推荐购买。"
+
 # OPAC
 msgid "opac.pref"
 msgstr "opac.pref"
@@ -9299,18 +9319,30 @@ msgid "opac.pref#BiblioDefaultView# in their MARC form."
 msgstr "于他们的 MARC 表单。"
 
 # OPAC > Policy > BlockExpiredPatronOpacActions
+msgid "opac.pref#BlockExpiredPatronOpacActions# <p><strong>NOTE:</strong> OPAC actions blocked using the patron category setting take priority over this system preference.</p>"
+msgstr ""
+
+# OPAC > Policy > BlockExpiredPatronOpacActions
+msgid "opac.pref#BlockExpiredPatronOpacActions# Expired patrons are blocked from performing the following actions in the OPAC:"
+msgstr ""
+
+# OPAC > Policy > BlockExpiredPatronOpacActions
 # OPAC > Policy
-msgid "opac.pref#BlockExpiredPatronOpacActions# Block"
+#, fuzzy
+msgid "opac.pref#BlockExpiredPatronOpacActions# Placing a hold on an item"
 msgstr "封锁"
 
 # OPAC > Policy > BlockExpiredPatronOpacActions
 # OPAC > Policy
-msgid "opac.pref#BlockExpiredPatronOpacActions# Don't block"
-msgstr "不封锁"
+#, fuzzy
+msgid "opac.pref#BlockExpiredPatronOpacActions# Placing an ILL request"
+msgstr "封锁"
 
 # OPAC > Policy > BlockExpiredPatronOpacActions
-msgid "opac.pref#BlockExpiredPatronOpacActions# expired patrons from OPAC actions such as placing a hold or renewing. Note that the setting for a patron category takes priority over this system preference."
-msgstr ""
+# OPAC > Policy
+#, fuzzy
+msgid "opac.pref#BlockExpiredPatronOpacActions# Renewing an item"
+msgstr "封锁"
 
 # OPAC > Appearance > COinSinOPACResults
 msgid "opac.pref#COinSinOPACResults# <br/><a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLResolverURL\">OpenURLResolverURL</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACShowOpenURL\">OPACShowOpenURL</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACOpenURLItemTypes\">OPACOpenURLItemTypes</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLText\">OpenURLText</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLImageLocation\">OpenURLImageLocation</a>"
@@ -11505,7 +11537,7 @@ msgstr "不允许"
 # OPAC > Privacy > opacreadinghistory
 # OPAC > Privacy
 #, fuzzy
-msgid "opac.pref#opacreadinghistory# patrons to see what itms they have checked out in the past."
+msgid "opac.pref#opacreadinghistory# patrons to see what items they have checked out in the past."
 msgstr "读者检视自己的借出记录。"
 
 # OPAC > Appearance > opacthemes
@@ -12791,8 +12823,20 @@ msgstr "发送简讯的驱动程式。"
 
 # Patrons > Notices and notifications > SMSSendDriver
 # Patrons > Notices and notifications
+#, fuzzy
+msgid "patrons.pref#SMSSendDriver# <br>Limit messages to"
+msgstr "发送简讯的驱动程式。"
+
+# Patrons > Notices and notifications > SMSSendDriver
+# Patrons > Notices and notifications
 msgid "patrons.pref#SMSSendDriver# Use the SMS::Send::"
 msgstr "使用 SMS::Send::"
+
+# Patrons > Notices and notifications > SMSSendDriver
+# Patrons > Notices and notifications
+#, fuzzy
+msgid "patrons.pref#SMSSendDriver# characters (no limitation if empty)."
+msgstr "发送简讯的驱动程式。"
 
 # Patrons > Notices and notifications > SMSSendDriver
 # Patrons > Notices and notifications
@@ -16648,6 +16692,11 @@ msgstr "经由报表页面服务指定报表的列数。"
 #, fuzzy
 #~ msgid "enhanced_content.pref#RecordedBooksLibraryID# Show items from the RecordedBooks catalog of library ID"
 #~ msgstr "从图书馆# OverDrive 目录显示馆藏"
+
+# OPAC > Policy > BlockExpiredPatronOpacActions
+# OPAC > Policy
+#~ msgid "opac.pref#BlockExpiredPatronOpacActions# Don't block"
+#~ msgstr "不封锁"
 
 # OPAC > Features > OPACAuthorIdentifiers
 # OPAC > Features

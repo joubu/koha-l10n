@@ -1,9 +1,9 @@
 # Compendium of it.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.05.00.000\n"
+"Project-Id-Version: Koha 24.06.00.007\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-05-23 03:02+0000\n"
+"POT-Creation-Date: 2024-06-15 03:15+0000\n"
 "PO-Revision-Date: 2024-05-19 03:00+0000\n"
 "Last-Translator: Zeno Tajoli <ztajoli@gmail.com>\n"
 "Language-Team: Koha Translation Team\n"
@@ -17,49 +17,49 @@ msgstr ""
 "X-Pootle-Path: /it/22.11/it-IT-messages.po\n"
 "X-POOTLE-MTIME: 1680067738.934736\n"
 
-#: C4/ILSDI/Services.pm:963
+#: C4/ILSDI/Services.pm:965
 msgid "Error: could not retrieve availability for this ID"
 msgstr "Errore: non trovo la disponibilità per questo ID"
 
-#: C4/ILSDI/Services.pm:963
+#: C4/ILSDI/Services.pm:965
 msgid "unknown"
 msgstr "sconosciuto"
 
-#: C4/ILSDI/Services.pm:972 Koha/Database/Columns.pm:211
+#: C4/ILSDI/Services.pm:974 Koha/Database/Columns.pm:211
 msgid "Not for loan"
 msgstr "Escluso dal prestito"
 
-#: C4/ILSDI/Services.pm:972 C4/ILSDI/Services.pm:974 C4/ILSDI/Services.pm:976
-#: C4/ILSDI/Services.pm:978 C4/ILSDI/Services.pm:980 C4/ILSDI/Services.pm:982
-#: C4/ILSDI/Services.pm:984
+#: C4/ILSDI/Services.pm:974 C4/ILSDI/Services.pm:976 C4/ILSDI/Services.pm:978
+#: C4/ILSDI/Services.pm:980 C4/ILSDI/Services.pm:982 C4/ILSDI/Services.pm:984
+#: C4/ILSDI/Services.pm:986
 msgid "not available"
 msgstr "non disponibile"
 
-#: C4/ILSDI/Services.pm:974
+#: C4/ILSDI/Services.pm:976
 msgid "Checked out"
 msgstr "Prestato"
 
-#: C4/ILSDI/Services.pm:976
+#: C4/ILSDI/Services.pm:978
 msgid "Item lost"
 msgstr "Copia persa"
 
-#: C4/ILSDI/Services.pm:978
+#: C4/ILSDI/Services.pm:980
 msgid "Item withdrawn"
 msgstr "Copia ritirata"
 
-#: C4/ILSDI/Services.pm:980
+#: C4/ILSDI/Services.pm:982
 msgid "Item damaged"
 msgstr "Copia danneggiata"
 
-#: C4/ILSDI/Services.pm:982
+#: C4/ILSDI/Services.pm:984
 msgid "In transit"
 msgstr ""
 
-#: C4/ILSDI/Services.pm:984
+#: C4/ILSDI/Services.pm:986
 msgid "On hold"
 msgstr ""
 
-#: C4/ILSDI/Services.pm:986
+#: C4/ILSDI/Services.pm:988
 msgid "available"
 msgstr "disponibile"
 
@@ -3944,7 +3944,7 @@ msgstr "Reports"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/parcels.tt:11
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/showorder.tt:7
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/spent.tt:12
-#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:150
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:159
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/transferorder.tt:8
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/uncertainprice.tt:15
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/vendor_issues.tt:23
@@ -4709,6 +4709,7 @@ msgstr ""
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/parcels.tt:10
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/showorder.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/spent.tt:11
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:158
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/transferorder.tt:7
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/uncertainprice.tt:14
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/z3950_search.tt:12
@@ -4976,10 +4977,21 @@ msgstr "Nuovo status"
 msgid "Spent"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:149
-#, perl-brace-format
-msgid "Vendor {vendor}"
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:151
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:180
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:203
+#, fuzzy, perl-brace-format
+msgid "Modify vendor '{vendor}'"
+msgstr "Regolarità"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:153
+msgid "Add vendor"
 msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:156
+#, fuzzy, perl-brace-format
+msgid "Vendor '{vendor}'"
+msgstr "Escluso dal prestito"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/transferorder.tt:6
 #, fuzzy
@@ -5490,22 +5502,22 @@ msgid "Cash registers"
 msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:14
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:58
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:122
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:59
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:123
 #, fuzzy, perl-brace-format
 msgid "Modify category '{categorycode}'"
 msgstr "Regolarità"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:21
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:70
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:460
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:71
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:467
 #, perl-brace-format
 msgid "Cannot delete category '{categorycode}'"
 msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:23
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:74
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:462
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:75
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:469
 #, perl-brace-format
 msgid "Confirm deletion of category '{categorycode}'"
 msgstr ""

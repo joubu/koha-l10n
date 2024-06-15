@@ -1,7 +1,7 @@
 # Compendium of hy.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.05.00.000\n"
+"Project-Id-Version: Koha 24.06.00.007\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:16-0300\n"
 "PO-Revision-Date: 2024-05-26 03:00+0000\n"
@@ -559,20 +559,6 @@ msgstr "acquisitions.pref#OrderPriceRounding# Կլորացրու"
 # Acquisitions > Policy
 msgid "acquisitions.pref#OrderPriceRounding# to nearest cent.<br>"
 msgstr "acquisitions.pref#OrderPriceRounding# դեպի մոտակա ցենտը։<br>"
-
-# Acquisitions > Policy > EmailPurchaseSuggestions
-# Acquisitions > Policy
-msgid "acquisitions.pref#PlaceHoldsOnOrdersFromSuggestions# Do"
-msgstr "acquisitions.pref#PlaceHoldsOnOrdersFromSuggestions# Կատարեք"
-
-# Acquisitions > Policy > EmailPurchaseSuggestions
-# Acquisitions > Policy
-msgid "acquisitions.pref#PlaceHoldsOnOrdersFromSuggestions# Don't"
-msgstr "acquisitions.pref#PlaceHoldsOnOrdersFromSuggestions# Մի կատարեք"
-
-# Acquisitions > Policy > CancelOrdersInClosedBaskets
-msgid "acquisitions.pref#PlaceHoldsOnOrdersFromSuggestions# place a hold when ordering from a suggestion."
-msgstr "acquisitions.pref#PlaceHoldsOnOrdersFromSuggestions# դրեք պահում, երբ պատվիրում եք առաջարկից:"
 
 # Acquisitions > Policy > PurgeSuggestionsOlderThan
 # Acquisitions > Policy
@@ -5088,6 +5074,23 @@ msgstr "circulation.pref#PatronRestrictionTypes# Չթույլատրել"
 msgid "circulation.pref#PatronRestrictionTypes# the type of patron restriction to be specified when applying manually."
 msgstr "circulation.pref#PatronRestrictionTypes# ընթերցողի սահմանափակման տեսակը, որը պետք է նշվի ձեռքով կիրառելիս:"
 
+# Acquisitions > Policy > EmailPurchaseSuggestions
+# Acquisitions > Policy
+#, fuzzy
+msgid "circulation.pref#PlaceHoldsOnOrdersFromSuggestions# Do"
+msgstr "acquisitions.pref#PlaceHoldsOnOrdersFromSuggestions# Կատարեք"
+
+# Acquisitions > Policy > EmailPurchaseSuggestions
+# Acquisitions > Policy
+#, fuzzy
+msgid "circulation.pref#PlaceHoldsOnOrdersFromSuggestions# Don't"
+msgstr "acquisitions.pref#PlaceHoldsOnOrdersFromSuggestions# Մի կատարեք"
+
+# Acquisitions > Policy > CancelOrdersInClosedBaskets
+#, fuzzy
+msgid "circulation.pref#PlaceHoldsOnOrdersFromSuggestions# place a hold when ordering from a suggestion."
+msgstr "acquisitions.pref#PlaceHoldsOnOrdersFromSuggestions# դրեք պահում, երբ պատվիրում եք առաջարկից:"
+
 # Circulation > Checkout policy > PrintNoticesMaxLines
 # Circulation > Checkout policy
 msgid "circulation.pref#PrintNoticesMaxLines# Include up to"
@@ -8530,6 +8533,24 @@ msgstr "logs.pref#SubscriptionLog# Գրանցվի"
 msgid "logs.pref#SubscriptionLog# when serials are added, deleted or changed."
 msgstr "logs.pref#SubscriptionLog# երբ պարբերականները ավելացված, ջնջված կամ փոփոխված են։"
 
+# Logging > Logging > SubscriptionLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#SuggestionsLog# Don't log"
+msgstr "logs.pref#SubscriptionLog# Մի գրանցվի"
+
+# Logging > Logging > SubscriptionLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#SuggestionsLog# Log"
+msgstr "logs.pref#SubscriptionLog# Գրանցվի"
+
+# OPAC > Suggestions > suggestion
+# OPAC > Features
+#, fuzzy
+msgid "logs.pref#SuggestionsLog# any changes to purchase suggestions (create, modify, delete )."
+msgstr "opac.pref#suggestion#գնման առաջարկներ ՀՕԱՔ-ում:<br>"
+
 # OPAC
 msgid "opac.pref"
 msgstr "opac.pref"
@@ -8686,18 +8707,31 @@ msgstr "opac.pref#BiblioDefaultView# ՄԵԸՔ ձևով։"
 
 # OPAC > Policy > BlockExpiredPatronOpacActions
 # OPAC > Policy
-msgid "opac.pref#BlockExpiredPatronOpacActions# Block"
+#, fuzzy
+msgid "opac.pref#BlockExpiredPatronOpacActions# <p><strong>NOTE:</strong> OPAC actions blocked using the patron category setting take priority over this system preference.</p>"
+msgstr "opac.pref#BlockExpiredPatronOpacActions# ժամկետանց օգտատերեր ՀՕԱՔից, ինչպիսիք են պահման տեղադրում կամ թարմացում։ Նկատի առ որ օգտատերի դասի տեղադրումը ունի գերակայություն համակարգային նախապատվությունների նկատմամբ։"
+
+# OPAC > Policy > BlockExpiredPatronOpacActions
+msgid "opac.pref#BlockExpiredPatronOpacActions# Expired patrons are blocked from performing the following actions in the OPAC:"
+msgstr ""
+
+# OPAC > Policy > BlockExpiredPatronOpacActions
+# OPAC > Policy
+#, fuzzy
+msgid "opac.pref#BlockExpiredPatronOpacActions# Placing a hold on an item"
 msgstr "opac.pref#BlockExpiredPatronOpacActions# Արգելափակել"
 
 # OPAC > Policy > BlockExpiredPatronOpacActions
 # OPAC > Policy
-msgid "opac.pref#BlockExpiredPatronOpacActions# Don't block"
-msgstr "opac.pref#BlockExpiredPatronOpacActions# Մի արգելափակի"
+#, fuzzy
+msgid "opac.pref#BlockExpiredPatronOpacActions# Placing an ILL request"
+msgstr "opac.pref#BlockExpiredPatronOpacActions# Արգելափակել"
 
 # OPAC > Policy > BlockExpiredPatronOpacActions
 # OPAC > Policy
-msgid "opac.pref#BlockExpiredPatronOpacActions# expired patrons from OPAC actions such as placing a hold or renewing. Note that the setting for a patron category takes priority over this system preference."
-msgstr "opac.pref#BlockExpiredPatronOpacActions# ժամկետանց օգտատերեր ՀՕԱՔից, ինչպիսիք են պահման տեղադրում կամ թարմացում։ Նկատի առ որ օգտատերի դասի տեղադրումը ունի գերակայություն համակարգային նախապատվությունների նկատմամբ։"
+#, fuzzy
+msgid "opac.pref#BlockExpiredPatronOpacActions# Renewing an item"
+msgstr "opac.pref#BlockExpiredPatronOpacActions# Արգելափակել"
 
 # OPAC > Appearance > COinSinOPACResults
 msgid "opac.pref#COinSinOPACResults# <br/><a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLResolverURL\">OpenURLResolverURL</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACShowOpenURL\">OPACShowOpenURL</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACOpenURLItemTypes\">OPACOpenURLItemTypes</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLText\">OpenURLText</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLImageLocation\">OpenURLImageLocation</a>"
@@ -10777,7 +10811,8 @@ msgstr "opac.pref#opacreadinghistory# Մի թույլատրի"
 
 # OPAC > Privacy > opacreadinghistory
 # OPAC > Privacy
-msgid "opac.pref#opacreadinghistory# patrons to see what itms they have checked out in the past."
+#, fuzzy
+msgid "opac.pref#opacreadinghistory# patrons to see what items they have checked out in the past."
 msgstr "opac.pref#opacreadinghistory# ընթերցողները կարողանան տեսնել թե անցյալում ինչ նյութեր են վերցրել։"
 
 # OPAC > Appearance > opacthemes
@@ -12012,8 +12047,20 @@ msgstr "patrons.pref#SMSSendDriver# <br>Եթե կնախընտրես էլ. փոս
 
 # Patrons > Notices and notifications > SMSSendDriver
 # Patrons > Notices and notifications
+#, fuzzy
+msgid "patrons.pref#SMSSendDriver# <br>Limit messages to"
+msgstr "patrons.pref#SMSSendDriver# վարորդ որ ուղարկի SMS հաղորդագրություն։"
+
+# Patrons > Notices and notifications > SMSSendDriver
+# Patrons > Notices and notifications
 msgid "patrons.pref#SMSSendDriver# Use the SMS::Send::"
 msgstr "patrons.pref#SMSSendDriver# Օգտագործիր SMS::Send::"
+
+# Patrons > Notices and notifications > SMSSendDriver
+# Patrons > Notices and notifications
+#, fuzzy
+msgid "patrons.pref#SMSSendDriver# characters (no limitation if empty)."
+msgstr "patrons.pref#SMSSendDriver# վարորդ որ ուղարկի SMS հաղորդագրություն։"
 
 # Patrons > Notices and notifications > SMSSendDriver
 # Patrons > Notices and notifications
@@ -15531,6 +15578,11 @@ msgstr "web_services.pref#SvcMaxReportRows# հաշվետվության տողե�
 # Logging > Debugging
 #~ msgid "logs.pref#DumpSearchQueryTemplate# dump search query as a template parameter, requires <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=DumpTemplateVars\">DumpTemplateVars</a>[interface] to be visible."
 #~ msgstr "logs.pref#DumpSearchQueryTemplate# որոնման հարցումը որպես ձևանմուշի պարամետր դատարկելու համար, պահանջվում է <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=DumpTemplateVars\">DumpTemplateVars</a>[interface] -ը լինի տեսանելի։"
+
+# OPAC > Policy > BlockExpiredPatronOpacActions
+# OPAC > Policy
+#~ msgid "opac.pref#BlockExpiredPatronOpacActions# Don't block"
+#~ msgstr "opac.pref#BlockExpiredPatronOpacActions# Մի արգելափակի"
 
 # OPAC > Features > OPACAuthorIdentifiers
 # OPAC > Features

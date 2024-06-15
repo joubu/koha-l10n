@@ -1,7 +1,7 @@
 # Compendium of hi.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.05.00.000\n"
+"Project-Id-Version: Koha 24.06.00.007\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:15-0300\n"
 "PO-Revision-Date: 2024-06-06 21:51+0000\n"
@@ -559,20 +559,6 @@ msgstr "acquisitions.pref#OrderPriceRounding# पूर्ण करें"
 # Acquisitions > Policy
 msgid "acquisitions.pref#OrderPriceRounding# to nearest cent.<br>"
 msgstr "acquisitions.pref#OrderPriceRounding# निकटतम प्रतिशत के लिए<br>"
-
-# Acquisitions > Policy > EmailPurchaseSuggestions
-# Acquisitions > Policy
-msgid "acquisitions.pref#PlaceHoldsOnOrdersFromSuggestions# Do"
-msgstr "करना"
-
-# Acquisitions > Policy > EmailPurchaseSuggestions
-# Acquisitions > Policy
-msgid "acquisitions.pref#PlaceHoldsOnOrdersFromSuggestions# Don't"
-msgstr "नहीं करना"
-
-# Acquisitions > Policy > CancelOrdersInClosedBaskets
-msgid "acquisitions.pref#PlaceHoldsOnOrdersFromSuggestions# place a hold when ordering from a suggestion."
-msgstr "एक सुझाव से ऑर्डर करते समय एक होल्ड रखें।"
 
 # Acquisitions > Policy > PurgeSuggestionsOlderThan
 # Acquisitions > Policy
@@ -5107,6 +5093,23 @@ msgstr "अनुमति न दें"
 msgid "circulation.pref#PatronRestrictionTypes# the type of patron restriction to be specified when applying manually."
 msgstr "मैन्युअल रूप से आवेदन करते समय निर्दिष्ट किए जाने वाले संरक्षक प्रतिबंध का प्रकार।"
 
+# Acquisitions > Policy > EmailPurchaseSuggestions
+# Acquisitions > Policy
+#, fuzzy
+msgid "circulation.pref#PlaceHoldsOnOrdersFromSuggestions# Do"
+msgstr "करना"
+
+# Acquisitions > Policy > EmailPurchaseSuggestions
+# Acquisitions > Policy
+#, fuzzy
+msgid "circulation.pref#PlaceHoldsOnOrdersFromSuggestions# Don't"
+msgstr "नहीं करना"
+
+# Acquisitions > Policy > CancelOrdersInClosedBaskets
+#, fuzzy
+msgid "circulation.pref#PlaceHoldsOnOrdersFromSuggestions# place a hold when ordering from a suggestion."
+msgstr "एक सुझाव से ऑर्डर करते समय एक होल्ड रखें।"
+
 # Circulation > Checkout policy > PrintNoticesMaxLines
 # Circulation > Checkout policy
 msgid "circulation.pref#PrintNoticesMaxLines# Include up to"
@@ -8554,6 +8557,24 @@ msgstr "logs.pref # SubscriptionLog # लॉग"
 msgid "logs.pref#SubscriptionLog# when serials are added, deleted or changed."
 msgstr "जब सीरियल जोड़ रहे हैं, नष्ट कर दिया या बदल दिया है।"
 
+# Logging > Logging > SubscriptionLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#SuggestionsLog# Don't log"
+msgstr "logs.pref # SubscriptionLog # लॉग न करें"
+
+# Logging > Logging > SubscriptionLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#SuggestionsLog# Log"
+msgstr "logs.pref # SubscriptionLog # लॉग"
+
+# OPAC > Suggestions > suggestion
+# OPAC > Features
+#, fuzzy
+msgid "logs.pref#SuggestionsLog# any changes to purchase suggestions (create, modify, delete )."
+msgstr "ओपेक में खरीद सुझाव।<br>"
+
 # OPAC
 msgid "opac.pref"
 msgstr "opac.pref"
@@ -8710,18 +8731,31 @@ msgstr "उनकी मार्क के रूप में opac.pref # Bibl
 
 # OPAC > Policy > BlockExpiredPatronOpacActions
 # OPAC > Policy
-msgid "opac.pref#BlockExpiredPatronOpacActions# Block"
+#, fuzzy
+msgid "opac.pref#BlockExpiredPatronOpacActions# <p><strong>NOTE:</strong> OPAC actions blocked using the patron category setting take priority over this system preference.</p>"
+msgstr "opac.pref # BlockExpiredPatronOpacActions # इस तरह के एक पकड़ रखने या के नवीकरण के रूप में ओपेक कार्यों से संरक्षक समाप्त हो गई है। ध्यान दें कि एक संरक्षक वर्ग के लिए सेटिंग इस प्रणाली वरीयता पर प्राथमिकता लेता है।"
+
+# OPAC > Policy > BlockExpiredPatronOpacActions
+msgid "opac.pref#BlockExpiredPatronOpacActions# Expired patrons are blocked from performing the following actions in the OPAC:"
+msgstr ""
+
+# OPAC > Policy > BlockExpiredPatronOpacActions
+# OPAC > Policy
+#, fuzzy
+msgid "opac.pref#BlockExpiredPatronOpacActions# Placing a hold on an item"
 msgstr "opac.pref # BlockExpiredPatronOpacActions # ब्लॉक"
 
 # OPAC > Policy > BlockExpiredPatronOpacActions
 # OPAC > Policy
-msgid "opac.pref#BlockExpiredPatronOpacActions# Don't block"
-msgstr "opac.pref # BlockExpiredPatronOpacActions # ब्लॉक नहीं"
+#, fuzzy
+msgid "opac.pref#BlockExpiredPatronOpacActions# Placing an ILL request"
+msgstr "opac.pref # BlockExpiredPatronOpacActions # ब्लॉक"
 
 # OPAC > Policy > BlockExpiredPatronOpacActions
 # OPAC > Policy
-msgid "opac.pref#BlockExpiredPatronOpacActions# expired patrons from OPAC actions such as placing a hold or renewing. Note that the setting for a patron category takes priority over this system preference."
-msgstr "opac.pref # BlockExpiredPatronOpacActions # इस तरह के एक पकड़ रखने या के नवीकरण के रूप में ओपेक कार्यों से संरक्षक समाप्त हो गई है। ध्यान दें कि एक संरक्षक वर्ग के लिए सेटिंग इस प्रणाली वरीयता पर प्राथमिकता लेता है।"
+#, fuzzy
+msgid "opac.pref#BlockExpiredPatronOpacActions# Renewing an item"
+msgstr "opac.pref # BlockExpiredPatronOpacActions # ब्लॉक"
 
 # OPAC > Appearance > COinSinOPACResults
 msgid "opac.pref#COinSinOPACResults# <br/><a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLResolverURL\">OpenURLResolverURL</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACShowOpenURL\">OPACShowOpenURL</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACOpenURLItemTypes\">OPACOpenURLItemTypes</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLText\">OpenURLText</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLImageLocation\">OpenURLImageLocation</a>"
@@ -10804,7 +10838,8 @@ msgstr "opac.pref # opacreadinghistory # अनुमति न दें"
 
 # OPAC > Privacy > opacreadinghistory
 # OPAC > Privacy
-msgid "opac.pref#opacreadinghistory# patrons to see what itms they have checked out in the past."
+#, fuzzy
+msgid "opac.pref#opacreadinghistory# patrons to see what items they have checked out in the past."
 msgstr "संरक्षक यह देखने के लिए कि उन्होंने अतीत में किन आइटमों की चैक आउट की है।"
 
 # OPAC > Appearance > opacthemes
@@ -12039,8 +12074,20 @@ msgstr "patrons.pref#SMSSendDriver# <br>आप ईमेल के माध्�
 
 # Patrons > Notices and notifications > SMSSendDriver
 # Patrons > Notices and notifications
+#, fuzzy
+msgid "patrons.pref#SMSSendDriver# <br>Limit messages to"
+msgstr "patrons.pref # SMSSendDriver # चालक एसएमएस संदेश भेजने के लिए।"
+
+# Patrons > Notices and notifications > SMSSendDriver
+# Patrons > Notices and notifications
 msgid "patrons.pref#SMSSendDriver# Use the SMS::Send::"
 msgstr "patrons.pref # SMSSendDriver # एसएमएस का उपयोग :: :: भेजें"
+
+# Patrons > Notices and notifications > SMSSendDriver
+# Patrons > Notices and notifications
+#, fuzzy
+msgid "patrons.pref#SMSSendDriver# characters (no limitation if empty)."
+msgstr "patrons.pref # SMSSendDriver # चालक एसएमएस संदेश भेजने के लिए।"
 
 # Patrons > Notices and notifications > SMSSendDriver
 # Patrons > Notices and notifications
@@ -15559,6 +15606,11 @@ msgstr "web_services.pref # SvcMaxReportRows # एक रिपोर्ट र�
 # Logging > Debugging
 #~ msgid "logs.pref#DumpSearchQueryTemplate# dump search query as a template parameter, requires <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=DumpTemplateVars\">DumpTemplateVars</a>[interface] to be visible."
 #~ msgstr "logs.pref#DumpSearchQueryTemplate# एक टेम्पलेट पैरामीटर के रूप में खोज क्वेरी को डंप करें, की आवश्यकता है <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=DumpTemplateVars\">DumpTemplateVars</a>[इंटरफ़ेस] दिखाई देने के लिए."
+
+# OPAC > Policy > BlockExpiredPatronOpacActions
+# OPAC > Policy
+#~ msgid "opac.pref#BlockExpiredPatronOpacActions# Don't block"
+#~ msgstr "opac.pref # BlockExpiredPatronOpacActions # ब्लॉक नहीं"
 
 # OPAC > Features > OPACAuthorIdentifiers
 # OPAC > Features

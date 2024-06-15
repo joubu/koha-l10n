@@ -1,7 +1,7 @@
 # Compendium of fa.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.05.00.000\n"
+"Project-Id-Version: Koha 24.06.00.007\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:12-0300\n"
 "PO-Revision-Date: 2023-10-29 10:30+0000\n"
@@ -569,22 +569,6 @@ msgstr "فراهم آوری.pref#گرد کردن قیمت سفارش# گرد ک�
 # Acquisitions > Policy
 msgid "acquisitions.pref#OrderPriceRounding# to nearest cent.<br>"
 msgstr "فراهم آوری.pref#گرد کردن هزینه سفارش# به نزدیکترین سِنت.<br>"
-
-# Acquisitions > Policy > EmailPurchaseSuggestions
-# Acquisitions > Policy
-#, fuzzy
-msgid "acquisitions.pref#PlaceHoldsOnOrdersFromSuggestions# Do"
-msgstr "acquisitions.pref#پیشنهادات خرید از طریق پست الکترونیکی# هیچ یک"
-
-# Acquisitions > Policy > EmailPurchaseSuggestions
-# Acquisitions > Policy
-#, fuzzy
-msgid "acquisitions.pref#PlaceHoldsOnOrdersFromSuggestions# Don't"
-msgstr "acquisitions.pref#پیشنهادات خرید از طریق پست الکترونیکی# هیچ یک"
-
-# Acquisitions > Printing > PlaceHoldsOnOrdersFromSuggestions
-msgid "acquisitions.pref#PlaceHoldsOnOrdersFromSuggestions# place a hold when ordering from a suggestion."
-msgstr ""
 
 # Acquisitions > Policy > PurgeSuggestionsOlderThan
 # Acquisitions > Policy
@@ -5160,6 +5144,24 @@ msgstr "circulation.pref#انواع محدودیت کاربر# مجاز نیست
 msgid "circulation.pref#PatronRestrictionTypes# the type of patron restriction to be specified when applying manually."
 msgstr "circulation.pref#انواع محدودیت کاربر# نوع محدودیت کاربر که باید هنگام اعمال دستی مشخص شود."
 
+# Acquisitions > Policy > EmailPurchaseSuggestions
+# Acquisitions > Policy
+#, fuzzy
+msgid "circulation.pref#PlaceHoldsOnOrdersFromSuggestions# Do"
+msgstr "acquisitions.pref#پیشنهادات خرید از طریق پست الکترونیکی# هیچ یک"
+
+# Acquisitions > Policy > EmailPurchaseSuggestions
+# Acquisitions > Policy
+#, fuzzy
+msgid "circulation.pref#PlaceHoldsOnOrdersFromSuggestions# Don't"
+msgstr "acquisitions.pref#پیشنهادات خرید از طریق پست الکترونیکی# هیچ یک"
+
+# Acquisitions > Policy > EmailPurchaseSuggestions
+# Acquisitions > Policy
+#, fuzzy
+msgid "circulation.pref#PlaceHoldsOnOrdersFromSuggestions# place a hold when ordering from a suggestion."
+msgstr "acquisitions.pref#پیشنهادات خرید از طریق پست الکترونیکی# هیچ یک"
+
 # Circulation > Checkout policy > PrintNoticesMaxLines
 # Circulation > Checkout policy
 msgid "circulation.pref#PrintNoticesMaxLines# Include up to"
@@ -8655,6 +8657,24 @@ msgstr "logs.pref#ثبت آبونمان# ثبت کردن"
 msgid "logs.pref#SubscriptionLog# when serials are added, deleted or changed."
 msgstr "logs.pref#ثبت آبونمان# هنگامی که پیایندها افزوده، حذف یا تغییر کرده اند."
 
+# Logging > Logging > SubscriptionLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#SuggestionsLog# Don't log"
+msgstr "logs.pref#ثبت آبونمان# ثبت نکردن"
+
+# Logging > Logging > SubscriptionLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#SuggestionsLog# Log"
+msgstr "logs.pref#ثبت آبونمان# ثبت کردن"
+
+# OPAC > Suggestions > suggestion
+# OPAC > Features
+#, fuzzy
+msgid "logs.pref#SuggestionsLog# any changes to purchase suggestions (create, modify, delete )."
+msgstr "opac.pref#پیشنهاد# پیشنهادات خرید در اپک..<br>"
+
 # OPAC
 msgid "opac.pref"
 msgstr "اپک"
@@ -8810,18 +8830,31 @@ msgid "opac.pref#BiblioDefaultView# in their MARC form."
 msgstr "در شکل مارک شان."
 
 # OPAC > Policy > BlockExpiredPatronOpacActions
+#, fuzzy
+msgid "opac.pref#BlockExpiredPatronOpacActions# <p><strong>NOTE:</strong> OPAC actions blocked using the patron category setting take priority over this system preference.</p>"
+msgstr "opac.pref#مسدود کردن فعالیت اعضاء خارج شده در اپک# کاربران منقضی شده از فعالیت های اپک مانند قراردادن یک امانت یا تمدید. توجه داشته باشید که تنظیمات برای گروه کاربران اولویت را بر اولویت سیستم قرارمی دهند."
+
+# OPAC > Policy > BlockExpiredPatronOpacActions
+msgid "opac.pref#BlockExpiredPatronOpacActions# Expired patrons are blocked from performing the following actions in the OPAC:"
+msgstr ""
+
+# OPAC > Policy > BlockExpiredPatronOpacActions
 # OPAC > Policy
-msgid "opac.pref#BlockExpiredPatronOpacActions# Block"
+#, fuzzy
+msgid "opac.pref#BlockExpiredPatronOpacActions# Placing a hold on an item"
 msgstr "opac.pref#مسدود کردن فعالیت اعضاء خارج شده در اپک# مسدود"
 
 # OPAC > Policy > BlockExpiredPatronOpacActions
 # OPAC > Policy
-msgid "opac.pref#BlockExpiredPatronOpacActions# Don't block"
-msgstr "اجازه ندادن"
+#, fuzzy
+msgid "opac.pref#BlockExpiredPatronOpacActions# Placing an ILL request"
+msgstr "opac.pref#مسدود کردن فعالیت اعضاء خارج شده در اپک# مسدود"
 
 # OPAC > Policy > BlockExpiredPatronOpacActions
-msgid "opac.pref#BlockExpiredPatronOpacActions# expired patrons from OPAC actions such as placing a hold or renewing. Note that the setting for a patron category takes priority over this system preference."
-msgstr "opac.pref#مسدود کردن فعالیت اعضاء خارج شده در اپک# کاربران منقضی شده از فعالیت های اپک مانند قراردادن یک امانت یا تمدید. توجه داشته باشید که تنظیمات برای گروه کاربران اولویت را بر اولویت سیستم قرارمی دهند."
+# OPAC > Policy
+#, fuzzy
+msgid "opac.pref#BlockExpiredPatronOpacActions# Renewing an item"
+msgstr "opac.pref#مسدود کردن فعالیت اعضاء خارج شده در اپک# مسدود"
 
 # OPAC > Appearance > COinSinOPACResults
 msgid "opac.pref#COinSinOPACResults# <br/><a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLResolverURL\">OpenURLResolverURL</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACShowOpenURL\">OPACShowOpenURL</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACOpenURLItemTypes\">OPACOpenURLItemTypes</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLText\">OpenURLText</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLImageLocation\">OpenURLImageLocation</a>"
@@ -10910,7 +10943,7 @@ msgstr "اجازه ندادن"
 # OPAC > Privacy > opacreadinghistory
 # OPAC > Privacy
 #, fuzzy
-msgid "opac.pref#opacreadinghistory# patrons to see what itms they have checked out in the past."
+msgid "opac.pref#opacreadinghistory# patrons to see what items they have checked out in the past."
 msgstr "کاربرای برای دیدن اینکه چه کتابهایی را قبلا امانت گرفته اند."
 
 # OPAC > Appearance > opacthemes
@@ -12151,8 +12184,20 @@ msgstr "patrons.pref#درایور ارسال پیامک# <br>اگر شما تر�
 
 # Patrons > Notices and notifications > SMSSendDriver
 # Patrons > Notices and notifications
+#, fuzzy
+msgid "patrons.pref#SMSSendDriver# <br>Limit messages to"
+msgstr "تحویل در ارسال پیام های کوتاه."
+
+# Patrons > Notices and notifications > SMSSendDriver
+# Patrons > Notices and notifications
 msgid "patrons.pref#SMSSendDriver# Use the SMS::Send::"
 msgstr "استفاده از پیام کوتاه::ارسال::"
+
+# Patrons > Notices and notifications > SMSSendDriver
+# Patrons > Notices and notifications
+#, fuzzy
+msgid "patrons.pref#SMSSendDriver# characters (no limitation if empty)."
+msgstr "تحویل در ارسال پیام های کوتاه."
 
 # Patrons > Notices and notifications > SMSSendDriver
 # Patrons > Notices and notifications
@@ -15706,6 +15751,11 @@ msgstr "ردیف های یک گزارش درخواستی از طریق گزار�
 #, fuzzy
 #~ msgid "logs.pref#DumpSearchQueryTemplate# dump search query as a template parameter, requires <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=DumpTemplateVars\">DumpTemplateVars</a>[interface] to be visible."
 #~ msgstr "logs.pref#تخلیه نمونه سوالات جستجو# تخلیه سوالات جستجو براساس نمونه های مشخص شده, نیاز به تخلیه زباله وارها[رابط] تا قابل مشاهده شود."
+
+# OPAC > Policy > BlockExpiredPatronOpacActions
+# OPAC > Policy
+#~ msgid "opac.pref#BlockExpiredPatronOpacActions# Don't block"
+#~ msgstr "اجازه ندادن"
 
 # OPAC > Features > OPACAuthorIdentifiers
 # OPAC > Features

@@ -1,7 +1,7 @@
 # Compendium of en_GB.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.05.00.000\n"
+"Project-Id-Version: Koha 24.06.00.007\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:09-0300\n"
 "PO-Revision-Date: 2023-12-04 14:45+0000\n"
@@ -515,22 +515,6 @@ msgstr ""
 
 # Acquisitions > Policy > OrderPriceRounding
 msgid "acquisitions.pref#OrderPriceRounding# to nearest cent.<br>"
-msgstr ""
-
-# Acquisitions > Policy > AcqViewBaskets
-# Acquisitions > Policy
-#, fuzzy
-msgid "acquisitions.pref#PlaceHoldsOnOrdersFromSuggestions# Do"
-msgstr " from staff members library."
-
-# Acquisitions > Policy > AcqEnableFiles
-# Acquisitions > Policy
-#, fuzzy
-msgid "acquisitions.pref#PlaceHoldsOnOrdersFromSuggestions# Don't"
-msgstr " cataloguing the record."
-
-# Acquisitions > Printing > PlaceHoldsOnOrdersFromSuggestions
-msgid "acquisitions.pref#PlaceHoldsOnOrdersFromSuggestions# place a hold when ordering from a suggestion."
 msgstr ""
 
 # Acquisitions > Policy > PurgeSuggestionsOlderThan
@@ -5159,6 +5143,24 @@ msgstr " staff to issue an item with age restriction."
 msgid "circulation.pref#PatronRestrictionTypes# the type of patron restriction to be specified when applying manually."
 msgstr " If user is restricted,"
 
+# Acquisitions > Policy > AcqViewBaskets
+# Acquisitions > Policy
+#, fuzzy
+msgid "circulation.pref#PlaceHoldsOnOrdersFromSuggestions# Do"
+msgstr " from staff members library."
+
+# Acquisitions > Policy > AcqEnableFiles
+# Acquisitions > Policy
+#, fuzzy
+msgid "circulation.pref#PlaceHoldsOnOrdersFromSuggestions# Don't"
+msgstr " cataloguing the record."
+
+# Acquisitions > Policy > AcqEnableFiles
+# Acquisitions > Policy
+#, fuzzy
+msgid "circulation.pref#PlaceHoldsOnOrdersFromSuggestions# place a hold when ordering from a suggestion."
+msgstr " cataloguing the record."
+
 # Circulation > Checkout policy > PrintNoticesMaxLines
 # Circulation > Holds policy
 #, fuzzy
@@ -8716,6 +8718,24 @@ msgstr ""
 msgid "logs.pref#SubscriptionLog# when serials are added, deleted or changed."
 msgstr " when items are returned."
 
+# Logging > Logging > FinesLog
+# OPAC > Appearance
+#, fuzzy
+msgid "logs.pref#SuggestionsLog# Don't log"
+msgstr " Don't show any reservation details"
+
+# Logging > Logging > FinesLog
+# OPAC > Appearance
+#, fuzzy
+msgid "logs.pref#SuggestionsLog# Log"
+msgstr " Don't show any reservation details"
+
+# OPAC > Suggestions > suggestion
+# OPAC > Features
+#, fuzzy
+msgid "logs.pref#SuggestionsLog# any changes to purchase suggestions (create, modify, delete )."
+msgstr " users to make purchase suggestions on the OPAC."
+
 msgid "opac.pref"
 msgstr ""
 
@@ -8857,17 +8877,32 @@ msgid "opac.pref#BiblioDefaultView# in their MARC form."
 msgstr ""
 
 # OPAC > Policy > BlockExpiredPatronOpacActions
-msgid "opac.pref#BlockExpiredPatronOpacActions# Block"
-msgstr ""
-
-# OPAC > Policy > BlockExpiredPatronOpacActions
-msgid "opac.pref#BlockExpiredPatronOpacActions# Don't block"
-msgstr ""
-
-# OPAC > Policy > BlockExpiredPatronOpacActions
 # OPAC > Policy
-msgid "opac.pref#BlockExpiredPatronOpacActions# expired patrons from OPAC actions such as placing a hold or renewing. Note that the setting for a patron category takes priority over this system preference."
+#, fuzzy
+msgid "opac.pref#BlockExpiredPatronOpacActions# <p><strong>NOTE:</strong> OPAC actions blocked using the patron category setting take priority over this system preference.</p>"
 msgstr " expired users from OPAC actions such as placing a reservation or renewing. Note that the setting for a user category takes priority over this system preference."
+
+# OPAC > Policy > BlockExpiredPatronOpacActions
+msgid "opac.pref#BlockExpiredPatronOpacActions# Expired patrons are blocked from performing the following actions in the OPAC:"
+msgstr ""
+
+# Patrons > General > TrackLastPatronActivity
+# Patrons > General
+#, fuzzy
+msgid "opac.pref#BlockExpiredPatronOpacActions# Placing a hold on an item"
+msgstr " track last user activity."
+
+# Patrons > General > TrackLastPatronActivity
+# Patrons > General
+#, fuzzy
+msgid "opac.pref#BlockExpiredPatronOpacActions# Placing an ILL request"
+msgstr " track last user activity."
+
+# Patrons > General > TrackLastPatronActivity
+# Patrons > General
+#, fuzzy
+msgid "opac.pref#BlockExpiredPatronOpacActions# Renewing an item"
+msgstr " track last user activity."
 
 # OPAC > Appearance > COinSinOPACResults
 msgid "opac.pref#COinSinOPACResults# <br/><a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLResolverURL\">OpenURLResolverURL</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACShowOpenURL\">OPACShowOpenURL</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACOpenURLItemTypes\">OPACOpenURLItemTypes</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLText\">OpenURLText</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLImageLocation\">OpenURLImageLocation</a>"
@@ -10978,7 +11013,7 @@ msgstr ""
 # OPAC > Privacy > opacreadinghistory
 # OPAC > Privacy
 #, fuzzy
-msgid "opac.pref#opacreadinghistory# patrons to see what itms they have checked out in the past."
+msgid "opac.pref#opacreadinghistory# patrons to see what items they have checked out in the past."
 msgstr " users to see what books they have issued in the past."
 
 # OPAC > Appearance > opacthemes
@@ -12347,7 +12382,15 @@ msgid "patrons.pref#SMSSendDriver# <br>If you would prefer to send SMS via E-mai
 msgstr ""
 
 # Patrons > Notices and notifications > SMSSendDriver
+msgid "patrons.pref#SMSSendDriver# <br>Limit messages to"
+msgstr ""
+
+# Patrons > Notices and notifications > SMSSendDriver
 msgid "patrons.pref#SMSSendDriver# Use the SMS::Send::"
+msgstr ""
+
+# Patrons > Notices and notifications > SMSSendDriver
+msgid "patrons.pref#SMSSendDriver# characters (no limitation if empty)."
 msgstr ""
 
 # Patrons > Notices and notifications > SMSSendDriver

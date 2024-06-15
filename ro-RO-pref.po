@@ -1,7 +1,7 @@
 # Compendium of ro.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.05.00.000\n"
+"Project-Id-Version: Koha 24.06.00.007\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:29-0300\n"
 "PO-Revision-Date: 2022-05-01 11:43-0300\n"
@@ -574,22 +574,6 @@ msgstr "achiziţii.pref Tipărire"
 
 # Acquisitions > Policy > OrderPriceRounding
 msgid "acquisitions.pref#OrderPriceRounding# to nearest cent.<br>"
-msgstr ""
-
-# Acquisitions > Policy > AcqViewBaskets
-# Acquisitions > Policy
-#, fuzzy
-msgid "acquisitions.pref#PlaceHoldsOnOrdersFromSuggestions# Do"
-msgstr "acquisitions.pref#AcqViewBaskets# Arată coşurile"
-
-# Acquisitions > Policy > AcqEnableFiles
-# Acquisitions > Policy
-#, fuzzy
-msgid "acquisitions.pref#PlaceHoldsOnOrdersFromSuggestions# Don't"
-msgstr "acquisitions.pref#AcqViewBaskets# Arată coşurile"
-
-# Acquisitions > Printing > PlaceHoldsOnOrdersFromSuggestions
-msgid "acquisitions.pref#PlaceHoldsOnOrdersFromSuggestions# place a hold when ordering from a suggestion."
 msgstr ""
 
 # Acquisitions > Policy > PurgeSuggestionsOlderThan
@@ -5182,6 +5166,24 @@ msgstr "circulation.pref#AllowFineOverride# Nu permite"
 msgid "circulation.pref#PatronRestrictionTypes# the type of patron restriction to be specified when applying manually."
 msgstr ""
 
+# Acquisitions > Policy > AcqViewBaskets
+# Acquisitions > Policy
+#, fuzzy
+msgid "circulation.pref#PlaceHoldsOnOrdersFromSuggestions# Do"
+msgstr "acquisitions.pref#AcqViewBaskets# Arată coşurile"
+
+# Acquisitions > Policy > AcqEnableFiles
+# Acquisitions > Policy
+#, fuzzy
+msgid "circulation.pref#PlaceHoldsOnOrdersFromSuggestions# Don't"
+msgstr "acquisitions.pref#AcqViewBaskets# Arată coşurile"
+
+# Acquisitions > Policy > AcqEnableFiles
+# Acquisitions > Policy
+#, fuzzy
+msgid "circulation.pref#PlaceHoldsOnOrdersFromSuggestions# place a hold when ordering from a suggestion."
+msgstr "acquisitions.pref#AcqViewBaskets# Arată coşurile"
+
 # Circulation > Checkout policy > PrintNoticesMaxLines
 msgid "circulation.pref#PrintNoticesMaxLines# Include up to"
 msgstr ""
@@ -8741,6 +8743,24 @@ msgstr "admin.pref#virtualshelves# Nu permite"
 msgid "logs.pref#SubscriptionLog# when serials are added, deleted or changed."
 msgstr ""
 
+# Logging > Logging > SubscriptionLog
+# Patrons > General
+#, fuzzy
+msgid "logs.pref#SuggestionsLog# Don't log"
+msgstr "admin.pref#virtualshelves# Nu permite"
+
+# Logging > Logging > SubscriptionLog
+# Patrons > General
+#, fuzzy
+msgid "logs.pref#SuggestionsLog# Log"
+msgstr "admin.pref#virtualshelves# Nu permite"
+
+# OPAC > Suggestions > suggestion
+# OPAC > Features
+#, fuzzy
+msgid "logs.pref#SuggestionsLog# any changes to purchase suggestions (create, modify, delete )."
+msgstr "opac.pref#OPACpatronimages# les photos des adhérents sur la page des informations personnelles à l'OPAC."
+
 # Administration
 #, fuzzy
 msgid "opac.pref"
@@ -8884,20 +8904,30 @@ msgid "opac.pref#BiblioDefaultView# in their MARC form."
 msgstr "cataloguing.pref#IntranetBiblioDefaultView# formular MARC."
 
 # OPAC > Policy > BlockExpiredPatronOpacActions
-# OPAC > Features
-#, fuzzy
-msgid "opac.pref#BlockExpiredPatronOpacActions# Block"
-msgstr "opac.pref#OPACpatronimages# Ne pas afficher"
-
-# OPAC > Policy > BlockExpiredPatronOpacActions
-# OPAC > Features
-#, fuzzy
-msgid "opac.pref#BlockExpiredPatronOpacActions# Don't block"
-msgstr "opac.pref#OPACpatronimages# Ne pas afficher"
-
-# OPAC > Policy > BlockExpiredPatronOpacActions
-msgid "opac.pref#BlockExpiredPatronOpacActions# expired patrons from OPAC actions such as placing a hold or renewing. Note that the setting for a patron category takes priority over this system preference."
+msgid "opac.pref#BlockExpiredPatronOpacActions# <p><strong>NOTE:</strong> OPAC actions blocked using the patron category setting take priority over this system preference.</p>"
 msgstr ""
+
+# OPAC > Policy > BlockExpiredPatronOpacActions
+msgid "opac.pref#BlockExpiredPatronOpacActions# Expired patrons are blocked from performing the following actions in the OPAC:"
+msgstr ""
+
+# OPAC > Policy > BlockExpiredPatronOpacActions
+# OPAC > Features
+#, fuzzy
+msgid "opac.pref#BlockExpiredPatronOpacActions# Placing a hold on an item"
+msgstr "opac.pref#OPACpatronimages# Ne pas afficher"
+
+# OPAC > Policy > BlockExpiredPatronOpacActions
+# OPAC > Features
+#, fuzzy
+msgid "opac.pref#BlockExpiredPatronOpacActions# Placing an ILL request"
+msgstr "opac.pref#OPACpatronimages# Ne pas afficher"
+
+# OPAC > Policy > BlockExpiredPatronOpacActions
+# OPAC > Features
+#, fuzzy
+msgid "opac.pref#BlockExpiredPatronOpacActions# Renewing an item"
+msgstr "opac.pref#OPACpatronimages# Ne pas afficher"
 
 # OPAC > Appearance > COinSinOPACResults
 msgid "opac.pref#COinSinOPACResults# <br/><a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLResolverURL\">OpenURLResolverURL</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACShowOpenURL\">OPACShowOpenURL</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACOpenURLItemTypes\">OPACOpenURLItemTypes</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLText\">OpenURLText</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLImageLocation\">OpenURLImageLocation</a>"
@@ -10910,7 +10940,7 @@ msgstr "opac.pref#OPACpatronimages# Ne pas afficher"
 # OPAC > Privacy > OPACHoldsHistory
 # OPAC > Features
 #, fuzzy
-msgid "opac.pref#opacreadinghistory# patrons to see what itms they have checked out in the past."
+msgid "opac.pref#opacreadinghistory# patrons to see what items they have checked out in the past."
 msgstr "opac.pref#OPACpatronimages# Ne pas afficher"
 
 # OPAC > Appearance > opacthemes
@@ -12088,7 +12118,15 @@ msgid "patrons.pref#SMSSendDriver# <br>If you would prefer to send SMS via E-mai
 msgstr ""
 
 # Patrons > Notices and notifications > SMSSendDriver
+msgid "patrons.pref#SMSSendDriver# <br>Limit messages to"
+msgstr ""
+
+# Patrons > Notices and notifications > SMSSendDriver
 msgid "patrons.pref#SMSSendDriver# Use the SMS::Send::"
+msgstr ""
+
+# Patrons > Notices and notifications > SMSSendDriver
+msgid "patrons.pref#SMSSendDriver# characters (no limitation if empty)."
 msgstr ""
 
 # Patrons > Notices and notifications > SMSSendDriver
@@ -15338,6 +15376,12 @@ msgstr ""
 #, fuzzy
 #~ msgid "enhanced_content.pref#RecordedBooksLibraryID# ."
 #~ msgstr "enhanced_content.pref#LocalCoverImages# Afficher"
+
+# OPAC > Policy > BlockExpiredPatronOpacActions
+# OPAC > Features
+#, fuzzy
+#~ msgid "opac.pref#BlockExpiredPatronOpacActions# Don't block"
+#~ msgstr "opac.pref#OPACpatronimages# Ne pas afficher"
 
 # OPAC > Features > OPACAuthorIdentifiers
 # OPAC > Features
