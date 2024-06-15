@@ -1,7 +1,7 @@
 # Compendium of zh_CN.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 23.11.05.006\n"
+"Project-Id-Version: Koha 23.11.05.010\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:37-0300\n"
 "PO-Revision-Date: 2022-05-01 12:52-0300\n"
@@ -706,26 +706,6 @@ msgstr ""
 msgid "admin.pref#AllowPKIAuth# emailAddress"
 msgstr ""
 
-# Administration > Login options > AutoLocation
-msgid "admin.pref#AutoLocation# <a href=\"/cgi-bin/koha/admin/branches.pl\">Link to library administration</a>"
-msgstr ""
-
-# Administration > Login options > AutoLocation
-# Administration > Share anonymous usage statistics
-#, fuzzy
-msgid "admin.pref#AutoLocation# No"
-msgstr "admin.pref#UsageStats# 否"
-
-# Administration > Login options > AutoLocation
-msgid "admin.pref#AutoLocation# Require staff to log in from a computer in the IP address range specified by their library (if any): "
-msgstr ""
-
-# Administration > Login options > AutoLocation
-# Administration > Share anonymous usage statistics
-#, fuzzy
-msgid "admin.pref#AutoLocation# Yes"
-msgstr "admin.pref#UsageStats# 是"
-
 # Administration > Interface options > CSVDelimiter
 # Administration > Interface options
 #, fuzzy
@@ -1105,6 +1085,54 @@ msgstr "admin.pref#SessionStorage# 登录会话信息存储登录: "
 # Administration > Login options
 msgid "admin.pref#SessionStorage# Temporary files"
 msgstr "admin.pref#SessionStorage# 暂存档"
+
+# Administration > Share anonymous usage statistics > UsageStatsLibraryType
+# Administration > Share anonymous usage statistics
+#, fuzzy
+msgid "admin.pref#StaffLoginLibraryBasedOnIP# No"
+msgstr "公共"
+
+# Administration > Login options > StaffLoginLibraryBasedOnIP
+msgid "admin.pref#StaffLoginLibraryBasedOnIP# Note: If IPs overlap, the first found match will be used."
+msgstr ""
+
+# Administration > Login options > StaffLoginLibraryBasedOnIP
+msgid "admin.pref#StaffLoginLibraryBasedOnIP# Set logged in library for staff by matching their current IP to the library configuration: "
+msgstr ""
+
+# Administration > Login options > StaffLoginLibraryBasedOnIP
+msgid "admin.pref#StaffLoginLibraryBasedOnIP# This setting will be overridden by <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=StaffLoginRestrictLibraryByIP\">StaffLoginRestrictLibraryByIP</a> system preference. In the event of multiple libraries with matching IPs, branchcode (alphabetically) will be the tie breaker."
+msgstr ""
+
+# Administration > Share anonymous usage statistics > UsageStatsLibraryType
+# Administration > Share anonymous usage statistics
+#, fuzzy
+msgid "admin.pref#StaffLoginLibraryBasedOnIP# Yes"
+msgstr "公共"
+
+# Administration > Login options > StaffLoginRestrictLibraryByIP
+msgid "admin.pref#StaffLoginRestrictLibraryByIP# <a href=\"/cgi-bin/koha/admin/branches.pl\">Link to library administration</a>"
+msgstr ""
+
+# Administration > Login options > StaffLoginRestrictLibraryByIP
+msgid "admin.pref#StaffLoginRestrictLibraryByIP# Limit the libraries staff can select at login to those where their computer's IP address is within the library's specified range or to libraries without an IP restriction: "
+msgstr ""
+
+# Administration > Login options > SessionRestrictionByIP
+# Administration > Login options
+#, fuzzy
+msgid "admin.pref#StaffLoginRestrictLibraryByIP# No"
+msgstr "admin.pref#SessionRestrictionByIP# 否"
+
+# Administration > Login options > StaffLoginRestrictLibraryByIP
+msgid "admin.pref#StaffLoginRestrictLibraryByIP# Staff can only choose their library at login if they have the \"loggedinlibrary\" permission. This setting will override the <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=StaffLoginLibraryBasedOnIP\">StaffLoginLibraryBasedOnIP</a> system preference. In the event of multiple libraries with matching IPs, branchcode (alphabetically) will be the tie breaker."
+msgstr ""
+
+# Administration > Login options > SessionRestrictionByIP
+# Administration > Login options
+#, fuzzy
+msgid "admin.pref#StaffLoginRestrictLibraryByIP# Yes"
+msgstr "admin.pref#SessionRestrictionByIP# 是"
 
 # Administration > Share anonymous usage statistics > UsageStats
 # Administration > Share anonymous usage statistics
@@ -5033,6 +5061,12 @@ msgstr "流通时，送出空白的条码栏位"
 # Circulation > Interface
 msgid "circulation.pref#CircAutoPrintQuickSlip# clear the screen"
 msgstr "清空萤幕"
+
+# Circulation > Interface > CircAutoPrintQuickSlip
+# Circulation > Interface
+#, fuzzy
+msgid "circulation.pref#CircAutoPrintQuickSlip# do nothing"
+msgstr "."
 
 # Circulation > Interface > CircAutoPrintQuickSlip
 # Circulation > Interface
@@ -16128,6 +16162,18 @@ msgstr "祗送回"
 # Web services > Reporting
 msgid "web_services.pref#SvcMaxReportRows# rows of a report requested via the reports web service."
 msgstr "经由报表页面服务指定报表的列数。"
+
+# Administration > Login options > AutoLocation
+# Administration > Share anonymous usage statistics
+#, fuzzy
+#~ msgid "admin.pref#AutoLocation# No"
+#~ msgstr "admin.pref#UsageStats# 否"
+
+# Administration > Login options > AutoLocation
+# Administration > Share anonymous usage statistics
+#, fuzzy
+#~ msgid "admin.pref#AutoLocation# Yes"
+#~ msgstr "admin.pref#UsageStats# 是"
 
 # Administration > Share anonymous usage statistics
 #, fuzzy
