@@ -1,7 +1,7 @@
 # Compendium of fr_CA.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 23.05.11.001\n"
+"Project-Id-Version: Koha 23.05.11.002\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:13-0300\n"
 "PO-Revision-Date: 2024-01-25 03:10+0000\n"
@@ -634,14 +634,17 @@ msgid "admin.pref#AutoLocation# <a href=\"/cgi-bin/koha/admin/branches.pl\">Link
 msgstr "<a href=\"/cgi-bin/koha/admin/branches.pl\">Lien vers l'administration des bibliothèques</a>"
 
 # Administration > Login options > AutoLocation
+msgid "admin.pref#AutoLocation# Limit the libraries staff can select at login to those where their computer's IP address is within the library's specified range or to libraries without an IP restriction: "
+msgstr ""
+
+# Administration > Login options > AutoLocation
 # Administration > Login options
 msgid "admin.pref#AutoLocation# No"
 msgstr "Non"
 
 # Administration > Login options > AutoLocation
-# Administration > Login options
-msgid "admin.pref#AutoLocation# Require staff to log in from a computer in the IP address range specified by their library (if any): "
-msgstr "Obliger le personnel à se connecter à partir d'un ordinateur dont l'adresse IP fait partie d'une plage déterminée par la bibliothèque : "
+msgid "admin.pref#AutoLocation# Staff can only choose their library at login if they have the \"loggedinlibrary\" permission. This setting will override the <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=StaffLoginBranchBasedOnIP\">StaffLoginBranchBasedOnIP</a> system preference. In the event of multiple libraries with matching IPs, branchcode (alphabetically) will be the tie breaker."
+msgstr ""
 
 # Administration > Login options > AutoLocation
 # Administration > Login options
@@ -1015,6 +1018,30 @@ msgstr "Enregistrer les sessions d'utilisation du logiciel dans: "
 # Administration > Login options
 msgid "admin.pref#SessionStorage# Temporary files"
 msgstr "des fichiers temporaires"
+
+# Administration > Login options > AutoLocation
+# Administration > Login options
+#, fuzzy
+msgid "admin.pref#StaffLoginBranchBasedOnIP# No"
+msgstr "Non"
+
+# Administration > Login options > StaffLoginBranchBasedOnIP
+msgid "admin.pref#StaffLoginBranchBasedOnIP# Note: If IPs overlap, the first found match will be used."
+msgstr ""
+
+# Administration > Login options > StaffLoginBranchBasedOnIP
+msgid "admin.pref#StaffLoginBranchBasedOnIP# Set logged in library for staff by matching their current IP to the library configuration: "
+msgstr ""
+
+# Administration > Login options > StaffLoginBranchBasedOnIP
+msgid "admin.pref#StaffLoginBranchBasedOnIP# This setting will be overridden by <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=AutoLocation\">AutoLocation</a> system preference. In the event of multiple branches with matching IPs, branchcode (alphabetically) will be the tie breaker."
+msgstr ""
+
+# Administration > Login options > AutoLocation
+# Administration > Login options
+#, fuzzy
+msgid "admin.pref#StaffLoginBranchBasedOnIP# Yes"
+msgstr "Oui"
 
 # Administration > Share anonymous usage statistics > UsageStats
 # Administration > Share anonymous usage statistics
@@ -12403,7 +12430,8 @@ msgstr "automatiquement au champ numéro de carte le prochain numéro disponible
 
 # Patrons > Patron relationships > borrowerRelationship
 # Patrons > Patron relationships
-msgid "patrons.pref#borrowerRelationship# (input multiple choices separated by |). Leave empty to deactivate."
+#, fuzzy
+msgid "patrons.pref#borrowerRelationship# (input multiple choices separated by |)."
 msgstr "(saisir les différents choix séparés par |). Laissez vide pour désactiver."
 
 # Patrons > Patron relationships > borrowerRelationship
@@ -14348,6 +14376,11 @@ msgstr "Retourner seulement"
 # Web services > Reporting
 msgid "web_services.pref#SvcMaxReportRows# rows of a report requested via the reports web service."
 msgstr " lignes d'un rapport demandé par le service Web de rapports."
+
+# Administration > Login options > AutoLocation
+# Administration > Login options
+#~ msgid "admin.pref#AutoLocation# Require staff to log in from a computer in the IP address range specified by their library (if any): "
+#~ msgstr "Obliger le personnel à se connecter à partir d'un ordinateur dont l'adresse IP fait partie d'une plage déterminée par la bibliothèque : "
 
 # Administration > Interface options
 #~ msgid "admin.pref#noItemTypeImages# Yes"

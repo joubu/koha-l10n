@@ -1,7 +1,7 @@
 # Compendium of rw.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 23.05.11.001\n"
+"Project-Id-Version: Koha 23.05.11.002\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:30-0300\n"
 "PO-Revision-Date: 2022-05-01 11:52-0300\n"
@@ -509,11 +509,15 @@ msgid "admin.pref#AutoLocation# <a href=\"/cgi-bin/koha/admin/branches.pl\">Link
 msgstr ""
 
 # Administration > Login options > AutoLocation
+msgid "admin.pref#AutoLocation# Limit the libraries staff can select at login to those where their computer's IP address is within the library's specified range or to libraries without an IP restriction: "
+msgstr ""
+
+# Administration > Login options > AutoLocation
 msgid "admin.pref#AutoLocation# No"
 msgstr ""
 
 # Administration > Login options > AutoLocation
-msgid "admin.pref#AutoLocation# Require staff to log in from a computer in the IP address range specified by their library (if any): "
+msgid "admin.pref#AutoLocation# Staff can only choose their library at login if they have the \"loggedinlibrary\" permission. This setting will override the <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=StaffLoginBranchBasedOnIP\">StaffLoginBranchBasedOnIP</a> system preference. In the event of multiple libraries with matching IPs, branchcode (alphabetically) will be the tie breaker."
 msgstr ""
 
 # Administration > Login options > AutoLocation
@@ -814,6 +818,26 @@ msgstr ""
 
 # Administration > Login options > SessionStorage
 msgid "admin.pref#SessionStorage# Temporary files"
+msgstr ""
+
+# Administration > Login options > StaffLoginBranchBasedOnIP
+msgid "admin.pref#StaffLoginBranchBasedOnIP# No"
+msgstr ""
+
+# Administration > Login options > StaffLoginBranchBasedOnIP
+msgid "admin.pref#StaffLoginBranchBasedOnIP# Note: If IPs overlap, the first found match will be used."
+msgstr ""
+
+# Administration > Login options > StaffLoginBranchBasedOnIP
+msgid "admin.pref#StaffLoginBranchBasedOnIP# Set logged in library for staff by matching their current IP to the library configuration: "
+msgstr ""
+
+# Administration > Login options > StaffLoginBranchBasedOnIP
+msgid "admin.pref#StaffLoginBranchBasedOnIP# This setting will be overridden by <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=AutoLocation\">AutoLocation</a> system preference. In the event of multiple branches with matching IPs, branchcode (alphabetically) will be the tie breaker."
+msgstr ""
+
+# Administration > Login options > StaffLoginBranchBasedOnIP
+msgid "admin.pref#StaffLoginBranchBasedOnIP# Yes"
 msgstr ""
 
 # Administration > Share anonymous usage statistics > UsageStats
@@ -10014,7 +10038,7 @@ msgid "patrons.pref#autoMemberNum# default the card number field on the patron a
 msgstr ""
 
 # Patrons > Patron relationships > borrowerRelationship
-msgid "patrons.pref#borrowerRelationship# (input multiple choices separated by |). Leave empty to deactivate."
+msgid "patrons.pref#borrowerRelationship# (input multiple choices separated by |)."
 msgstr ""
 
 # Patrons > Patron relationships > borrowerRelationship
