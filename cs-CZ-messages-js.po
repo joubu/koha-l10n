@@ -4,15 +4,15 @@ msgstr ""
 "Project-Id-Version: Koha 24.05.00.001\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-05-24 03:02+0000\n"
-"PO-Revision-Date: 2024-03-27 03:01+0000\n"
-"Last-Translator: m23 <black23@gmail.com>\n"
+"PO-Revision-Date: 2024-06-19 03:06+0000\n"
+"Last-Translator: Josef Moravec <josef.moravec@knihovna-uo.cz>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: cs-CZ\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8-bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Weblate 5.4-dev\n"
+"X-Generator: Weblate 5.5.5\n"
 "X-Pootle-Revision: 1\n"
 "X-Pootle-Path: /cs/22.11/cs-CZ-messages-js.po\n"
 "X-POOTLE-MTIME: 1689622223.158323\n"
@@ -204,7 +204,7 @@ msgstr "Vyberte soubor ve formátu CSV (.csv) či ODS (.ods)."
 
 #: koha-tmpl/intranet-tmpl/prog/js/authtype.js:59
 msgid "Do you really want to import the authority type fields and subfields? This will overwrite the current configuration. For safety reasons please use the export option to make a backup"
-msgstr "Opravdu chcete importovat pole a podpole autority? Tím přepíšete aktuální nastavení. Z bezpečnostních důvodů nejprve využijte možnost exportu a vytvořte zálohu."
+msgstr "Opravdu chcete importovat pole a podpole autority? Tím přepíšete aktuální nastavení. Z bezpečnostních důvodů nejprve využijte možnost exportu a vytvořte zálohu"
 
 #: koha-tmpl/intranet-tmpl/prog/js/authtype.js:61
 #, javascript-format
@@ -505,9 +505,9 @@ msgid "%s item(s) are attached to this record. You must delete all items before 
 msgstr "%s dokumenty jsou napojeny na tento záznam. Musíte odstranit všechny jednotky před odstraněním tohoto záznamu."
 
 #: koha-tmpl/intranet-tmpl/prog/js/catalog.js:36
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Warning: This record is used in %s order(s). These orders will be cancelled. Are you sure you want to delete this record?"
-msgstr "Varování: Tento záznam je použit v %s objednávkách. Smazání by mohlo způsobit vážné problémy na modul získávání. Opravdu chcete tento záznam smazat?"
+msgstr "Varování: Tento záznam je použit v %s objednávkách. Tyto objednávky budou zrušeny. Opravdu chcete tento záznam smazat?"
 
 #: koha-tmpl/intranet-tmpl/prog/js/catalog.js:38
 #, javascript-format
@@ -617,9 +617,8 @@ msgid "On-site checkout"
 msgstr "Prezenční výpůjčka"
 
 #: koha-tmpl/intranet-tmpl/prog/js/checkouts.js:133
-#, fuzzy
 msgid "This item has been recalled and the due date updated"
-msgstr "Jednotka byla vložena do košíku"
+msgstr "Na jednotku byla vytvořena přednostní rezervace a datum pro vrácení byl upraven"
 
 #: koha-tmpl/intranet-tmpl/prog/js/checkouts.js:236
 #: koha-tmpl/intranet-tmpl/prog/js/checkouts.js:367
@@ -987,14 +986,14 @@ msgid "This field is mandatory and must have at least one mapping"
 msgstr "Toto pole je povinné a musí obsahovat alespoň jedno mapování"
 
 #: koha-tmpl/intranet-tmpl/prog/js/elasticsearch-mappings.js:152
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Search field '%s' already exists"
-msgstr "Soubor již existuje"
+msgstr "Vyhledávací pole '%s' už existuje"
 
 #: koha-tmpl/intranet-tmpl/prog/js/elasticsearch-mappings.js:174
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Facet '%s' already exists"
-msgstr "Soubor již existuje"
+msgstr "Faceta '%s' již existuje"
 
 #: koha-tmpl/intranet-tmpl/prog/js/holds.js:6
 msgid "This pickup location is not allowed according to circulation rules"
@@ -1094,7 +1093,7 @@ msgstr "Odložit do:"
 
 #: koha-tmpl/intranet-tmpl/prog/js/holds.js:409
 msgid "Clear date to suspend indefinitely"
-msgstr "Smažte datum pro odložení na neurčito."
+msgstr "Smažte datum pro odložení na neurčito"
 
 #: koha-tmpl/intranet-tmpl/prog/js/holds.js:436
 msgid "Unable to suspend, hold not found."
@@ -1125,7 +1124,7 @@ msgstr "Oznámení s kódem '%s' se již využívá pro '%s'. Chcete oznámení 
 
 #: koha-tmpl/intranet-tmpl/prog/js/letter.js:52
 msgid "Existing format settings for all notices of the same language will be overwritten by these format settings."
-msgstr ""
+msgstr "Existující nastavení pro všechna oznámení ve stejném jazyce budou přepsána těmito nastaveními formátu."
 
 #: koha-tmpl/intranet-tmpl/prog/js/letter.js:120
 #, javascript-format
@@ -1293,7 +1292,7 @@ msgstr "Při odesílání vašeho hlášení o potížích došlo k chybě, obra
 
 #: koha-tmpl/intranet-tmpl/prog/js/modals/display_ticket.js:33
 msgid "Assignee"
-msgstr ""
+msgstr "Řešitel"
 
 #: koha-tmpl/intranet-tmpl/prog/js/modals/display_ticket.js:41
 msgid "Loading updates . . ."
@@ -1339,9 +1338,8 @@ msgid "Place booking"
 msgstr "Rezervace místa"
 
 #: koha-tmpl/intranet-tmpl/prog/js/modals/place_booking.js:139
-#, fuzzy
 msgid "Pickup location"
-msgstr "Fyzické umístění"
+msgstr "Vyzvednout v"
 
 #: koha-tmpl/intranet-tmpl/prog/js/modals/place_booking.js:850
 msgid "Booking successfully placed"
@@ -1386,9 +1384,8 @@ msgid "You have made changes to system preferences."
 msgstr "Provedli jste změny systémových nastaveních."
 
 #: koha-tmpl/intranet-tmpl/prog/js/pages/preferences.js:202
-#, fuzzy
 msgid "Are you sure you want to delete this consent item?"
-msgstr "Opravdu chcete odstranit tuto obálku?"
+msgstr "Opravdu chcete odstranit tuto položku souhlasu?"
 
 #: koha-tmpl/intranet-tmpl/prog/js/pages/preferences.js:267
 #: koha-tmpl/intranet-tmpl/prog/js/pages/preferences.js:283
@@ -1666,12 +1663,11 @@ msgstr "Tato funkce je k dispozici pouze v zabezpečeném kontextu (HTTPS)."
 
 #: koha-tmpl/intranet-tmpl/prog/js/patron-webcam.js:126
 msgid "An unknown error occurred: "
-msgstr "Vyskytla se neznámá chyba:"
+msgstr "Vyskytla se neznámá chyba: "
 
 #: koha-tmpl/intranet-tmpl/prog/js/recalls.js:6
-#, fuzzy
 msgid "Are you sure you want to remove this recall?"
-msgstr "Opravdu chcete zrušit toto sdílení?"
+msgstr "Opravdu chcete zrušit tuto přednostní rezervaci?"
 
 #: koha-tmpl/intranet-tmpl/prog/js/recalls.js:12
 msgid "The recall may have already been cancelled. Please refresh the page."
@@ -1695,9 +1691,8 @@ msgid "Expired"
 msgstr "Registrace vypršela"
 
 #: koha-tmpl/intranet-tmpl/prog/js/recalls.js:46
-#, fuzzy
 msgid "Are you sure you want to revert the waiting status of this recall?"
-msgstr "Opravdu chcete odebrat štítek od tohoto titulu?"
+msgstr "Opravdu chcete zrušit status \"čekající\" u této přednostní rezervace?"
 
 #: koha-tmpl/intranet-tmpl/prog/js/recalls.js:52
 #, fuzzy
@@ -1709,32 +1704,28 @@ msgid "Waiting status reverted"
 msgstr "Stav čekání byl vrácen"
 
 #: koha-tmpl/intranet-tmpl/prog/js/recalls.js:66
-#, fuzzy
 msgid "Are you sure you want to mark this recall as overdue?"
-msgstr "Opravdu chcete odstranit tento záznam?"
+msgstr "Opravdu chcete označit tuto přednostní rezervaci jako po termínu?"
 
 #: koha-tmpl/intranet-tmpl/prog/js/recalls.js:72
-#, fuzzy
 msgid "The recall may have already been marked as overdue. Please refresh the page."
-msgstr "Je možné, že přednostní rezervace již byla odstraněna. Obnovte prosím stránku."
+msgstr "Tato přednostní rezervace už pravděpodobně byla označena jako po termínu. Prosím, obnovte stránku."
 
 #: koha-tmpl/intranet-tmpl/prog/js/recalls.js:74
 msgid "Marked overdue"
 msgstr "Označeno jako po termínu vrácení"
 
 #: koha-tmpl/intranet-tmpl/prog/js/recalls.js:86
-#, fuzzy
 msgid "Are you sure you want to remove this recall and return the item to it's home library?"
-msgstr "Opravdu chcete odstranit tuto jednotku z putovního seznamu?"
+msgstr "Opravdu chcete odstranit tuto přednostní rezervaci a vrátit jednotku do domovské knihovny?"
 
 #: koha-tmpl/intranet-tmpl/prog/js/recalls.js:92
 msgid "The recall may have already been removed. Please refresh the page."
 msgstr "Je možné, že přednostní rezervace již byla odstraněna. Obnovte prosím stránku."
 
 #: koha-tmpl/intranet-tmpl/prog/js/recalls.js:116
-#, fuzzy
 msgid "Are you sure you want to remove the selected recall(s)?"
-msgstr "Opravdu chcete odstranit vybrané položky?"
+msgstr "Opravdu chcete odstranit vybrané přednostní rezervace?"
 
 #: koha-tmpl/intranet-tmpl/prog/js/recalls.js:118
 msgid "Please make a selection."
@@ -1868,7 +1859,7 @@ msgstr "Je nutné zadat datum vydání prvního čísla"
 
 #: koha-tmpl/intranet-tmpl/prog/js/subscription-add.js:96
 msgid "You must choose a subscription length or an end date."
-msgstr "Je nutné zadat délku předplatného, nebo konečné datum"
+msgstr "Je nutné zadat délku předplatného, nebo konečné datum."
 
 #: koha-tmpl/intranet-tmpl/prog/js/subscription-add.js:100
 msgid "You have modified the advanced prediction pattern. Please save your work or cancel modifications."
@@ -1880,7 +1871,7 @@ msgstr "Pozor! Vybraný vzorek obsahuje nepravidelnosti. Klikněte na 'Otestovat
 
 #: koha-tmpl/intranet-tmpl/prog/js/subscription-add.js:107
 msgid "Please click on 'Test prediction pattern' before saving subscription."
-msgstr "Použijte, prosím, před uložením možnost 'Otestovat schéma číslování'"
+msgstr "Použijte, prosím, před uložením možnost 'Otestovat schéma číslování'."
 
 #: koha-tmpl/intranet-tmpl/prog/js/subscription-add.js:288
 msgid "Frequency is not defined"
@@ -2355,7 +2346,7 @@ msgstr "Velikost souboru přesahuje maximální povolenou velikost: %s MB"
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/AgreementsFormAdd.vue:310
 #, javascript-format
 msgid "Agreement user %s is missing a user"
-msgstr ""
+msgstr "Uživatel smlouvy %s nemá přiděleno uživatelské konto"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/AgreementsFormAdd.vue:371
 msgid "Agreement updated"
@@ -2625,7 +2616,7 @@ msgstr "Přidání titulu do vlastnictví"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsEBSCOResourcesShow.vue:22
 msgid "Remove title from holdings"
-msgstr ""
+msgstr "Odstranit titul"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsEBSCOResourcesShow.vue:28
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalResourcesShow.vue:9
@@ -2688,9 +2679,8 @@ msgid "Coverage dates"
 msgstr "Data pokrytí"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsEBSCOTitlesList.vue:38
-#, fuzzy
 msgid "Please enter a search term"
-msgstr "Zadejte, prosím, název tohoto schématu"
+msgstr "Zadejte vyhledávací dotaz"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsEBSCOTitlesList.vue:55
 #, javascript-format
@@ -2716,9 +2706,9 @@ msgstr "ISBN (Online): %s"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsEBSCOTitlesShow.vue:5
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesShow.vue:5
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Title #%s"
-msgstr "Upravit akci %s"
+msgstr "Titul #%s"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsEBSCOTitlesShow.vue:11
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesFormAdd.vue:14
@@ -2728,9 +2718,8 @@ msgstr "Identifikátor titulu"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsEBSCOTitlesShow.vue:24
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesShow.vue:41
-#, fuzzy
 msgid "Local bibliographic record"
-msgstr "Musíte vybrat či vytvořit bibliografický záznam"
+msgstr "Místní bibliografický záznam"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsEBSCOTitlesShow.vue:44
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesFormAdd.vue:60
@@ -2743,41 +2732,36 @@ msgstr "Datum prvního vydání periodika dostupného online"
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesFormAdd.vue:79
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesFormAdd.vue:88
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesShow.vue:72
-#, fuzzy
 msgid "Number of first volume available online"
-msgstr "Tabulka neobsahuje žádné údaje"
+msgstr "Číslo prvního svazku dostupného online"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsEBSCOTitlesShow.vue:65
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesFormAdd.vue:98
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesFormAdd.vue:107
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesShow.vue:82
-#, fuzzy
 msgid "Number of first issue available online"
-msgstr "Tabulka neobsahuje žádné údaje"
+msgstr "Číslo prvního vydání dostupného online"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsEBSCOTitlesShow.vue:75
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesFormAdd.vue:116
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesFormAdd.vue:123
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesShow.vue:92
-#, fuzzy
 msgid "Date of last issue available online"
-msgstr "Tabulka neobsahuje žádné údaje"
+msgstr "Datum vydání posledního čísla dostupného online"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsEBSCOTitlesShow.vue:85
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesFormAdd.vue:132
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesFormAdd.vue:141
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesShow.vue:102
-#, fuzzy
 msgid "Number of last volume available online"
-msgstr "Tabulka neobsahuje žádné údaje"
+msgstr "Číslo posledního svazku dostupného online"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsEBSCOTitlesShow.vue:95
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesFormAdd.vue:151
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesFormAdd.vue:159
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesShow.vue:112
-#, fuzzy
 msgid "Number of last issue available online"
-msgstr "Tabulka neobsahuje žádné údaje"
+msgstr "Číslo posledního vydání dostupného online"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsEBSCOTitlesShow.vue:103
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesFormAdd.vue:166
@@ -2822,7 +2806,7 @@ msgstr "Datum prvního vydání monografie online"
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesFormAdd.vue:289
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesShow.vue:194
 msgid "Number of volume for monograph"
-msgstr ""
+msgstr "Číslo svazku monografie"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsEBSCOTitlesShow.vue:182
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesFormAdd.vue:296
@@ -2869,32 +2853,29 @@ msgid "Agreement %s"
 msgstr "Smlouva %s"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalPackageAgreements.vue:17
-#, fuzzy
 msgid "Remove this agreement"
-msgstr "Odstranit položku"
+msgstr "Odstranit tuto smlouvu"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalPackageAgreements.vue:23
-#, fuzzy
 msgid "Agreement"
-msgstr "Smlouva %s smazána"
+msgstr "Smlouva"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalPackageAgreements.vue:52
 msgid "There are no agreements created yet"
 msgstr "Zatím nebyly vytvořeny žádné smlouvy"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalPackagesFormAdd.vue:5
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Edit package #%s"
-msgstr "Upravit akci %s"
+msgstr "Upravit balíček #%s"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalPackagesFormAdd.vue:7
 msgid "New package"
 msgstr "Nový balíček"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalPackagesFormAdd.vue:45
-#, fuzzy
 msgid "Content type: "
-msgstr "Typ jednotky neuveden"
+msgstr "Typ obsahu: "
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalPackagesFormAdd.vue:148
 msgid "An agreement is used several times"
@@ -2914,9 +2895,8 @@ msgstr "Nejsou definovány žádné balíčky"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalPackagesList.vue:142
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalPackagesShow.vue:175
-#, fuzzy
 msgid "Are you sure you want to remove this package?"
-msgstr "Opravdu chcete zrušit toto sdílení?"
+msgstr "Opravdu chcete odstranit tento balíček?"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalPackagesList.vue:153
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalPackagesShow.vue:186
@@ -2930,9 +2910,9 @@ msgid "Titles (%s)"
 msgstr "Tituly (%s)"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesFormAdd.vue:5
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Edit title #%s"
-msgstr "Upravit akci %s"
+msgstr "Upravit titul #%s"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesFormAdd.vue:7
 msgid "New title"
@@ -2964,19 +2944,17 @@ msgid "A package is used several times"
 msgstr "Balíček je použit několikrát"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesFormAdd.vue:524
-#, fuzzy
 msgid "Title updated"
-msgstr "je duplicitní"
+msgstr "Titul byl aktualizován"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesFormAdd.vue:534
-#, fuzzy
 msgid "Title created"
-msgstr "je duplicitní"
+msgstr "Titul byl vytvořen"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesFormAddResources.vue:10
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Package %s"
-msgstr "Upravit akci %s"
+msgstr "Balíček %s"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesFormAddResources.vue:13
 msgid "Remove from this package"
@@ -3018,9 +2996,8 @@ msgid "Cannot import, no package selected"
 msgstr "Nelze importovat, není vybrán žádný balíček"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesFormImport.vue:138
-#, fuzzy
 msgid "Import"
-msgstr "Exportovat"
+msgstr "Importovat"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesKBARTImport.vue:2
 #: koha-tmpl/intranet-tmpl/prog/js/vue/routes/erm.js:210
@@ -3100,9 +3077,8 @@ msgstr "Nejsou definovány žádné tituly"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesList.vue:144
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesShow.vue:338
-#, fuzzy
 msgid "Are you sure you want to remove this title?"
-msgstr "Opravdu chcete zrušit toto sdílení?"
+msgstr "Opravdu chcete odstranit tento titul?"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesList.vue:155
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesShow.vue:349
@@ -3115,9 +3091,9 @@ msgid "Contributors"
 msgstr "Přispěvatelé"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/LicensesFormAdd.vue:5
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Edit license %s"
-msgstr "Upravit akci %s"
+msgstr "Upravit licenci %s"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/LicensesFormAdd.vue:7
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/LicensesList.vue:64
@@ -3126,24 +3102,21 @@ msgstr "Nová licence"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/LicensesFormAdd.vue:14
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/LicensesShow.vue:24
-#, fuzzy
 msgid "License name"
-msgstr "Název souboru:"
+msgstr "Název licence"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/LicensesFormAdd.vue:210
 #, javascript-format
 msgid "License user %s is missing a user"
-msgstr ""
+msgstr "Uživatel licence %s nemá přiděleno uživatelské konto"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/LicensesFormAdd.vue:248
-#, fuzzy
 msgid "License updated"
-msgstr "je duplicitní"
+msgstr "Licence byla upravena"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/LicensesFormAdd.vue:256
-#, fuzzy
 msgid "License created"
-msgstr "je duplicitní"
+msgstr "Licence byla vytvořena"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/LicensesList.vue:21
 msgid "There are no licenses defined"
@@ -3151,9 +3124,8 @@ msgstr "Nejsou definovány žádné licence"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/LicensesList.vue:119
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/LicensesShow.vue:206
-#, fuzzy
 msgid "Are you sure you want to remove this license?"
-msgstr "Opravdu chcete zrušit toto sdílení?"
+msgstr "Opravdu chcete odstranit tuto licenci?"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/LicensesList.vue:130
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/LicensesShow.vue:217
@@ -3184,21 +3156,18 @@ msgstr "Modul pro správu elektronických zdrojů je vypnutý, zapněte ho <a hr
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersFormAdd.vue:14
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsReportsViewer.vue:169
 #: koha-tmpl/intranet-tmpl/prog/js/vue/stores/usage-reports.js:27
-#, fuzzy
 msgid "Data provider"
-msgstr "Upravit poskytovatele %s"
+msgstr "Poskytovatel data"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProviderDetails.vue:6
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersFormAdd.vue:21
-#, fuzzy
 msgid "Data provider name"
-msgstr "Upravit poskytovatele %s"
+msgstr "Jméno poskytovatele dat"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProviderDetails.vue:24
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersFormAdd.vue:106
-#, fuzzy
 msgid "Service type"
-msgstr "Typ souboru:"
+msgstr "Typ služby"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProviderDetails.vue:30
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersFormAdd.vue:118
@@ -3253,29 +3222,25 @@ msgid "Download"
 msgstr "Stáhnout"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersCounterLogs.vue:93
-#, fuzzy
 msgid "Are you sure you want to remove this file?"
-msgstr "Opravdu chcete zrušit toto sdílení?"
+msgstr "Opravdu chcete odstranit tento soubor?"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersCounterLogs.vue:106
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "File %s deleted"
-msgstr "Licence %s odstraněna"
+msgstr "Soubor %s by odstraněn"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersCounterLogs.vue:121
-#, fuzzy
 msgid "Filename"
-msgstr "Název souboru:"
+msgstr "Název souboru"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersCounterLogs.vue:128
-#, fuzzy
 msgid "Import date"
-msgstr "Exportovat"
+msgstr "Datum importu"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersCounterLogs.vue:138
-#, fuzzy
 msgid "Imported by"
-msgstr "Exportovat"
+msgstr "Importoval"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersCounterLogs.vue:142
 msgid "Cronjob"
@@ -3295,9 +3260,9 @@ msgid "Check job progress"
 msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersFormAdd.vue:6
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Edit usage data provider #%s"
-msgstr "Upravit poskytovatele %s"
+msgstr "Upravit poskytovatele dat o využití #%s"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersFormAdd.vue:11
 msgid "New usage data provider"
@@ -3309,9 +3274,8 @@ msgid "Type at least two characters to search"
 msgstr "Zadejte alespoň dva znaky pro vyhledávání"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersFormAdd.vue:46
-#, fuzzy
 msgid "Searching..."
-msgstr "Ukládání..."
+msgstr "Vyhledávám..."
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersFormAdd.vue:67
 msgid "Create manually"
@@ -3706,15 +3670,14 @@ msgstr "Přidat nové zpracování"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessings.vue:77
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessingsShow.vue:141
-#, fuzzy
 msgid "Are you sure you want to remove this processing?"
-msgstr "Opravdu chcete zrušit toto sdílení?"
+msgstr "Opravdu chcete odstranit toto zpracování?"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessings.vue:88
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessingsShow.vue:154
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Processing %s deleted"
-msgstr "Licence %s odstraněna"
+msgstr "Zpracování %s bylo odstraněno"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessings.vue:105
 msgid "This processing cannot be deleted, it is already in used."
@@ -4271,7 +4234,7 @@ msgstr "má zpětný soubor v"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/stores/authorised-values.js:33
 msgid "has frontfile in"
-msgstr ""
+msgstr "obsahuje Frontfile"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/stores/authorised-values.js:34
 msgid "related to"
