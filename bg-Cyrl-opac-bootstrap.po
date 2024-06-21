@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 23.05.12.000\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-06-15 07:00+0000\n"
-"PO-Revision-Date: 2024-05-18 04:13+0000\n"
+"PO-Revision-Date: 2024-06-22 04:19+0000\n"
 "Last-Translator: Илиян Дамянов <aioiliyan@gmail.com>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: bg-Cyrl\n"
@@ -12,7 +12,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8-bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.5.4-dev\n"
+"X-Generator: Weblate 5.5.5\n"
 "X-Pootle-Revision: 1\n"
 "X-Pootle-Path: /bg/22.11/bg-Cyrl-opac-bootstrap.po\n"
 "X-POOTLE-MTIME: 1699349064.768099\n"
@@ -8730,23 +8730,23 @@ msgstr "%s/cgi-bin/koha/opac-main.pl#newsitem%s"
 #. %4$s: - PROCESS 'html_helpers.inc' -
 #. %5$s:  IF ( opensearchdescription ) 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:1
-#, fuzzy, c-format
+#, c-format
 msgid "%s %s %s %s <?xml version=\"1.0\" encoding=\"utf-8\" ?> %s "
-msgstr "%s%s<?xml version=\"1.0\" encoding=\"utf-8\"?> "
+msgstr "%s %s %s %s <?xml version=\"1.0\" encoding=\"utf-8\" ?> %s "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:9
-#, fuzzy, c-format
+#, c-format
 msgid "Catalog search "
-msgstr "Резултати от търсене за '%s'"
+msgstr "Търсене в каталога "
 
 #. %1$s:  IF ( LibraryNameTitle ) 
 #. %2$s:  LibraryNameTitle | html 
 #. %3$s:  ELSE 
 #. %4$s:  END 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:12
-#, fuzzy, c-format
+#, c-format
 msgid "%s Search the %s catalog %s Search the Koha library catalog %s "
-msgstr "Търсене в %s%s%sKoha библиотека%s каталог"
+msgstr "%s Търсене в %s каталога %s Търсене в каталога на %s "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:19
 #, c-format
@@ -8770,9 +8770,9 @@ msgstr "%s %s %s %s%s/%s/images/favicon.ico %s "
 #. %3$s:  limit_cgi | $raw 
 #. %4$s:  sort_by | uri 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:41
-#, fuzzy, c-format
+#, c-format
 msgid "%s/cgi-bin/koha/opac-search.pl?%s%s&#38;sort_by=%s&#38;format=rss "
-msgstr "%s/cgi-bin/koha/opac-search.pl?%s%s&amp;format=rss"
+msgstr "%s/cgi-bin/koha/opac-search.pl?%s%s&#38;sort_by=%s&#38;format=rss "
 
 #. %1$s:  SEARCH_RESULT.isbn | html 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:60
@@ -8794,9 +8794,9 @@ msgstr "%s/cgi-bin/koha/opac-detail.pl?biblionumber=%s"
 #. %2$s:  query_cgi | html 
 #. %3$s:  limit_cgi | html 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:150
-#, fuzzy, c-format
+#, c-format
 msgid "%s/cgi-bin/koha/opac-search.pl?%s%s&#38;format=atom"
-msgstr "%s/cgi-bin/koha/opac-search.pl?%s%s&amp;format=atom"
+msgstr "%s/cgi-bin/koha/opac-search.pl?%s%s&#38;format=atom"
 
 #. %1$s:  LibraryName | html 
 #. %2$s:  IF ( query_desc ) 
@@ -8815,15 +8815,15 @@ msgstr "%s Търсене %sза '%s'%s%s&nbsp;with лимит(и):&nbsp;'%s'%s"
 #. %3$s:  IF ( SEARCH_RESULT.author ) 
 #. %4$s:  SEARCH_RESULT.author | html 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:205
-#, fuzzy, c-format
+#, c-format
 msgid "%s %s %s By %s."
-msgstr "%s %s %s, от %s%s "
+msgstr "%s %s %s от %s."
 
 #. %1$s:  SEARCH_RESULT.title | html 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:239
-#, fuzzy, c-format
+#, c-format
 msgid "Place hold on %s"
-msgstr "Заявете резервация за "
+msgstr "Направете резервация за %s"
 
 #. %1$s:  q | html 
 #. %2$s:  IF ( LibraryNameTitle ) 
@@ -11025,14 +11025,14 @@ msgid "Close window"
 msgstr "Затваряне на прозореца"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-sendbasketform.tt:26
-#, fuzzy, c-format
+#, c-format
 msgid "There was an error sending the cart: No valid records were found."
-msgstr "При изпращането на количката за книги възникна грешка."
+msgstr "Възникна грешка при изпращане на количката: Не бяха намерени валидни записи."
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-sendbasketform.tt:28
 #, c-format
 msgid "There was an error sending the cart: We cannot send an email as there is no email address recorded for your account (your email address is used for the reply to address)."
-msgstr ""
+msgstr "Не можем да изпратим имейл, тъй като няма записан имейл адрес за вашия акаунт (вашият имейл адрес се използва за адрес за отговор)."
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-sendbasketform.tt:30
 #, c-format
