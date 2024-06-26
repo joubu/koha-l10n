@@ -1,9 +1,9 @@
 # Compendium of el.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.06.00.008\n"
+"Project-Id-Version: Koha 24.06.00.009\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-06-22 03:01+0000\n"
+"POT-Creation-Date: 2024-06-26 03:01+0000\n"
 "PO-Revision-Date: 2024-03-31 03:00+0000\n"
 "Last-Translator: Eugenios Papadopoulos <eugenios.papadopoulos@gmail.com>\n"
 "Language-Team: Koha Translation Team\n"
@@ -25,7 +25,7 @@ msgstr "Σφάλμα: Δεν έγινε ανάκτηση διαθεσιμότη�
 msgid "unknown"
 msgstr "άγνωστο"
 
-#: C4/ILSDI/Services.pm:974 Koha/Database/Columns.pm:211
+#: C4/ILSDI/Services.pm:974 Koha/Database/Columns.pm:233
 msgid "Not for loan"
 msgstr "Δε δανείζεται"
 
@@ -1577,9 +1577,9 @@ msgstr ""
 msgid "Basket ID (internal)"
 msgstr "Αριθμός τεκμηρίου (εσωτερικός)"
 
-#: Koha/Database/Columns.pm:65
-#, fuzzy
-msgid "Biblionumber (internal)"
+#: Koha/Database/Columns.pm:65 Koha/Database/Columns.pm:202
+#: Koha/Database/Columns.pm:252 Koha/Database/Columns.pm:270
+msgid "Biblio number (internal)"
 msgstr "Αριθμός biblio (εσωτερικός)"
 
 #: Koha/Database/Columns.pm:66
@@ -1636,7 +1636,7 @@ msgstr ""
 msgid "Budgeted cost"
 msgstr ""
 
-#: Koha/Database/Columns.pm:77 Koha/Database/Columns.pm:250
+#: Koha/Database/Columns.pm:77 Koha/Database/Columns.pm:254
 msgid "Creation date"
 msgstr "Χρονολογία δημιουργίας"
 
@@ -1685,7 +1685,7 @@ msgstr "Ρύθμιση κατάστασης"
 msgid "Parent order number (internal)"
 msgstr "Αριθμός τεκμηρίου (εσωτερικός)"
 
-#: Koha/Database/Columns.pm:88 Koha/Database/Columns.pm:322
+#: Koha/Database/Columns.pm:88 Koha/Database/Columns.pm:334
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
@@ -1697,7 +1697,7 @@ msgstr "Ποσότητα"
 msgid "Quantity received"
 msgstr ""
 
-#: Koha/Database/Columns.pm:90 Koha/Database/Columns.pm:206
+#: Koha/Database/Columns.pm:90 Koha/Database/Columns.pm:238
 msgid "Replacement price"
 msgstr "Τιμή αντικατάστασης"
 
@@ -1767,8 +1767,7 @@ msgstr ""
 msgid "Tax amount on receive"
 msgstr ""
 
-#: Koha/Database/Columns.pm:108 Koha/Database/Columns.pm:227
-#: Koha/Database/Columns.pm:282
+#: Koha/Database/Columns.pm:108
 msgid "Timestamp"
 msgstr "Χρονοσφραγίδα"
 
@@ -1891,7 +1890,7 @@ msgstr "Εναλλακτική διεύθυνση: Ταχυδρομικός κώ
 msgid "Circulation note"
 msgstr "Σημείωση κυκλοφορίας υλικού"
 
-#: Koha/Database/Columns.pm:140 Koha/Database/Columns.pm:298
+#: Koha/Database/Columns.pm:140 Koha/Database/Columns.pm:302
 msgid "Borrower number"
 msgstr "Αριθμός μέλους"
 
@@ -1905,7 +1904,7 @@ msgstr "Οικεία βιβλιοθήκη"
 msgid "Card number"
 msgstr "Αριθμός κάρτας"
 
-#: Koha/Database/Columns.pm:143 Koha/Database/Columns.pm:300
+#: Koha/Database/Columns.pm:143 Koha/Database/Columns.pm:304
 msgid "Patron category"
 msgstr "Κατηγορία μέλους"
 
@@ -2149,240 +2148,252 @@ msgid "ZIP/Postal code"
 msgstr "Ταχυδρομικός κώδικας"
 
 #: Koha/Database/Columns.pm:200
-msgid "Biblioitem number (internal)"
-msgstr "Αριθμός εγγραφής τεκμηρίου (εσωτερικός)"
-
-#: Koha/Database/Columns.pm:201
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
 msgid "Barcode"
 msgstr "Barcode"
 
-#: Koha/Database/Columns.pm:202
-msgid "Date acquired"
-msgstr "Χρονολογία απόκτησης"
+#: Koha/Database/Columns.pm:201 Koha/Database/Columns.pm:269
+#, fuzzy
+msgid "Biblio item number (internal)"
+msgstr "Αριθμός εγγραφής τεκμηρίου (εσωτερικός)"
 
 #: Koha/Database/Columns.pm:203
+msgid "Bookable"
+msgstr ""
+
+#: Koha/Database/Columns.pm:204
 msgid "Source of acquisition"
 msgstr "Πηγή πρόσκτησης"
 
-#: Koha/Database/Columns.pm:204
-msgid "Permanent library"
-msgstr "Μόνιμη Βιβλιοθήκη"
+#: Koha/Database/Columns.pm:205 Koha/Database/Columns.pm:305
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+msgid "Collection"
+msgstr "Συλλογή"
 
-#: Koha/Database/Columns.pm:205
-msgid "Price"
-msgstr "Τιμή"
+#: Koha/Database/Columns.pm:206 Koha/Database/Columns.pm:273
+msgid "Koha normalized classification for sorting"
+msgstr "Τροποποιημένη"
 
-#: Koha/Database/Columns.pm:207
-msgid "Price effective from"
-msgstr "Η τιμή ισχύει από"
+#: Koha/Database/Columns.pm:207 Koha/Database/Columns.pm:274
+#, fuzzy
+msgid "Source of classification or shelving scheme"
+msgstr "Πηγή ταξινόμησης / σχήμα ταξιθέτησης"
 
 #: Koha/Database/Columns.pm:208
-msgid "Date last checked out"
-msgstr "Χρονολογία τελευταίου δανεισμού"
+msgid "Coded location qualifier"
+msgstr ""
 
 #: Koha/Database/Columns.pm:209
-msgid "Date last seen"
-msgstr "Ημερομηνία τελευταίας εμφάνισης"
+msgid "Copy number"
+msgstr "Αριθμός αντιτύπου"
 
 #: Koha/Database/Columns.pm:210
-msgid "Shelving control number"
-msgstr "Αριθμός ελέγχου ραφιού"
-
-#: Koha/Database/Columns.pm:212
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Damaged status"
 msgstr "Κατάσταση φθαρμένου"
 
-#: Koha/Database/Columns.pm:213
+#: Koha/Database/Columns.pm:211
 msgid "Damaged on"
 msgstr "Φθαρμένο"
 
+#: Koha/Database/Columns.pm:212
+msgid "Date acquired"
+msgstr "Χρονολογία απόκτησης"
+
+#: Koha/Database/Columns.pm:213
+msgid "Date last checked out"
+msgstr "Χρονολογία τελευταίου δανεισμού"
+
 #: Koha/Database/Columns.pm:214
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-msgid "Lost status"
-msgstr "Κατάσταση χαμένου:"
+msgid "Date last seen"
+msgstr "Ημερομηνία τελευταίας εμφάνισης"
 
 #: Koha/Database/Columns.pm:215
-msgid "Lost on"
-msgstr "Χάθηκε στις"
+#, fuzzy
+msgid "Deleted on"
+msgstr "Φθαρμένο"
 
 #: Koha/Database/Columns.pm:216
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-msgid "Withdrawn status"
-msgstr "Κατάσταση αποσυρμένου"
+msgid "Serial enumeraton/chronology"
+msgstr "Αρίθμηση/χρονολόγηση περιοδικής έκδοσης"
 
 #: Koha/Database/Columns.pm:217
-#, fuzzy
-msgid "Withdrawn on"
-msgstr "Αποσυρμένο στις:"
+msgid "Exclude from local holds priority"
+msgstr ""
 
-#: Koha/Database/Columns.pm:218 Koha/Database/Columns.pm:305
+#: Koha/Database/Columns.pm:218
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-msgid "Call number"
-msgstr "Ταξιθετικός αριθμός"
+msgid "Current library"
+msgstr "Τρέχουσα βιβλιοθήκη"
 
 #: Koha/Database/Columns.pm:219
-msgid "Coded location qualifier"
-msgstr ""
+msgid "Permanent library"
+msgstr "Μόνιμη Βιβλιοθήκη"
 
 #: Koha/Database/Columns.pm:220
 msgid "Total checkouts"
 msgstr "Συνολικοί δανεισμοί"
 
-#: Koha/Database/Columns.pm:221
-msgid "Total renewals"
-msgstr "Συνολικές ανανεώσεις"
+#: Koha/Database/Columns.pm:221 Koha/Database/Columns.pm:317
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+msgid "Call number"
+msgstr "Ταξιθετικός αριθμός"
 
 #: Koha/Database/Columns.pm:222
-msgid "Total holds"
-msgstr "Συνολικές κρατήσεις"
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+msgid "Lost status"
+msgstr "Κατάσταση χαμένου:"
 
 #: Koha/Database/Columns.pm:223
-msgid "Use restrictions"
-msgstr "Χρήση περιορισμών"
+msgid "Lost on"
+msgstr "Χάθηκε στις"
 
 #: Koha/Database/Columns.pm:224
 msgid "Public note"
 msgstr "Δημόσια σημείωση"
 
 #: Koha/Database/Columns.pm:226
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-msgid "Current library"
-msgstr "Τρέχουσα βιβλιοθήκη"
+#, fuzzy
+msgid "Koha item number (autogenerated)"
+msgstr "Αριθμός εγγραφής τεκμηρίου (εσωτερικός)"
+
+#: Koha/Database/Columns.pm:227 Koha/Database/Columns.pm:309
+#: Koha/Database/Columns.pm:329
+#, fuzzy
+msgid "Koha item type"
+msgstr "Τύπος τεκμηρίου συστήματος"
 
 #: Koha/Database/Columns.pm:228
 #, fuzzy
-msgid "Deleted on"
-msgstr "Φθαρμένο"
+msgid "Total local uses"
+msgstr "Συνολικές κρατήσεις"
 
-#: Koha/Database/Columns.pm:229 Koha/Database/Columns.pm:297
+#: Koha/Database/Columns.pm:229 Koha/Database/Columns.pm:310
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Shelving location"
 msgstr "Τοποθεσία στο ράφι"
 
 #: Koha/Database/Columns.pm:230
-#, fuzzy
-msgid "Permanent shelving location"
-msgstr "Όλες οι τοποθεσίες ραφιών"
-
-#: Koha/Database/Columns.pm:231
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-msgid "Due date"
-msgstr "Ημερομηνία λήξης"
-
-#: Koha/Database/Columns.pm:232
-msgid "Source of classification / shelving scheme"
-msgstr "Πηγή ταξινόμησης / σχήμα ταξιθέτησης"
-
-#: Koha/Database/Columns.pm:233
-msgid "Koha normalized classification for sorting"
-msgstr "Τροποποιημένη"
-
-#: Koha/Database/Columns.pm:234 Koha/Database/Columns.pm:299
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-msgid "Collection"
-msgstr "Συλλογή"
-
-#: Koha/Database/Columns.pm:235
 msgid "Materials specified"
 msgstr "Προσδιοριμένα υλικά"
 
-#: Koha/Database/Columns.pm:236
-msgid "Uniform Resource Identifier"
-msgstr "Uniform Resource Identifier"
-
-#: Koha/Database/Columns.pm:237
-#, fuzzy
-msgid "Koha itemtype"
-msgstr "Τύπος τεκμηρίου συστήματος"
-
-#: Koha/Database/Columns.pm:238
+#: Koha/Database/Columns.pm:231
 msgid "Additional subfields (XML)"
 msgstr "Πρόσθετα υποπεδία (XML)"
 
-#: Koha/Database/Columns.pm:239
-msgid "Serial enumeraton/chronology"
-msgstr "Αρίθμηση/χρονολόγηση περιοδικής έκδοσης"
-
-#: Koha/Database/Columns.pm:240
-msgid "Copy number"
-msgstr "Αριθμός αντιτύπου"
-
-#: Koha/Database/Columns.pm:241
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-msgid "Inventory number"
-msgstr "Αριθμός απογραφής"
-
-#: Koha/Database/Columns.pm:242
+#: Koha/Database/Columns.pm:232
 #, fuzzy
 msgid "New status"
 msgstr "Ρύθμιση κατάστασης"
 
+#: Koha/Database/Columns.pm:234
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+msgid "Due date"
+msgstr "Ημερομηνία λήξης"
+
+#: Koha/Database/Columns.pm:235
+#, fuzzy
+msgid "Permanent shelving location"
+msgstr "Όλες οι τοποθεσίες ραφιών"
+
+#: Koha/Database/Columns.pm:236
+msgid "Price"
+msgstr "Τιμή"
+
+#: Koha/Database/Columns.pm:237
+msgid "Total renewals"
+msgstr "Συνολικές ανανεώσεις"
+
+#: Koha/Database/Columns.pm:239
+msgid "Price effective from"
+msgstr "Η τιμή ισχύει από"
+
+#: Koha/Database/Columns.pm:240
+msgid "Total holds"
+msgstr "Συνολικές κρατήσεις"
+
+#: Koha/Database/Columns.pm:241
+msgid "Use restrictions"
+msgstr "Χρήση περιορισμών"
+
+#: Koha/Database/Columns.pm:242
+msgid "Shelving control number"
+msgstr "Αριθμός ελέγχου ραφιού"
+
 #: Koha/Database/Columns.pm:243
-msgid "Exclude from local holds priority"
-msgstr ""
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+msgid "Inventory number"
+msgstr "Αριθμός απογραφής"
+
+#: Koha/Database/Columns.pm:244 Koha/Database/Columns.pm:263
+#: Koha/Database/Columns.pm:294
+msgid "Modification date"
+msgstr "Ημερομηνία τροποποίησης"
+
+#: Koha/Database/Columns.pm:245
+msgid "Uniform Resource Identifier"
+msgstr "Uniform Resource Identifier"
 
 #: Koha/Database/Columns.pm:246
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+msgid "Withdrawn status"
+msgstr "Κατάσταση αποσυρμένου"
+
+#: Koha/Database/Columns.pm:247
+#, fuzzy
+msgid "Withdrawn on"
+msgstr "Αποσυρμένο στις:"
+
+#: Koha/Database/Columns.pm:250
 msgid "Abstract"
 msgstr ""
 
-#: Koha/Database/Columns.pm:247 Koha/Database/Columns.pm:312
+#: Koha/Database/Columns.pm:251 Koha/Database/Columns.pm:324
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 msgid "Author"
 msgstr "Συγγραφέας"
 
-#: Koha/Database/Columns.pm:248 Koha/Database/Columns.pm:266
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
-msgid "Biblio number"
-msgstr "Αριθμός biblio:"
-
-#: Koha/Database/Columns.pm:249 Koha/Database/Columns.pm:315
+#: Koha/Database/Columns.pm:253 Koha/Database/Columns.pm:327
 #, fuzzy
 msgid "Copyright date"
 msgstr "Ημερομηνία κατοχύρωσης πνευματικής ιδιοκτησίας"
 
-#: Koha/Database/Columns.pm:251
+#: Koha/Database/Columns.pm:255
 msgid "Framework code"
 msgstr "Κωδικός Πλαισίου"
 
-#: Koha/Database/Columns.pm:252
+#: Koha/Database/Columns.pm:256
 msgid "Medium"
 msgstr ""
 
-#: Koha/Database/Columns.pm:253 Koha/Database/Columns.pm:274
+#: Koha/Database/Columns.pm:257 Koha/Database/Columns.pm:287
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
 msgid "Notes"
 msgstr "Σημειώσεις"
 
-#: Koha/Database/Columns.pm:254
+#: Koha/Database/Columns.pm:258
 msgid "Name of part/section of a work"
 msgstr ""
 
-#: Koha/Database/Columns.pm:255
+#: Koha/Database/Columns.pm:259
 msgid "Number of part/section of a work"
 msgstr ""
 
-#: Koha/Database/Columns.pm:256
+#: Koha/Database/Columns.pm:260
 msgid "Is a serial?"
 msgstr ""
 
-#: Koha/Database/Columns.pm:257
+#: Koha/Database/Columns.pm:261
 msgid "Series title"
 msgstr ""
 
-#: Koha/Database/Columns.pm:258
+#: Koha/Database/Columns.pm:262
 msgid "Remainder of title"
 msgstr ""
 
-#: Koha/Database/Columns.pm:259
-msgid "Modification date"
-msgstr "Ημερομηνία τροποποίησης"
-
-#: Koha/Database/Columns.pm:260 Koha/Database/Columns.pm:283
-#: Koha/Database/Columns.pm:323
+#: Koha/Database/Columns.pm:264 Koha/Database/Columns.pm:335
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
@@ -2391,171 +2402,188 @@ msgstr "Ημερομηνία τροποποίησης"
 msgid "Title"
 msgstr "Τίτλος"
 
-#: Koha/Database/Columns.pm:261
+#: Koha/Database/Columns.pm:265
 msgid "Uniform title"
 msgstr ""
 
-#: Koha/Database/Columns.pm:264
+#: Koha/Database/Columns.pm:268
 msgid "Age restriction"
 msgstr "Περιορισμός ηλικίας"
 
-#: Koha/Database/Columns.pm:265
-msgid "Biblioitem number"
-msgstr "Αριθμός εγγραφής τεκμηρίου"
-
-#: Koha/Database/Columns.pm:267
-msgid "Classification"
+#: Koha/Database/Columns.pm:271
+#, fuzzy
+msgid "Classification part"
 msgstr "Ταξινόμηση"
 
-#: Koha/Database/Columns.pm:268
-msgid "Dewey/classification"
-msgstr "Dewey/ταξινόμηση"
+#: Koha/Database/Columns.pm:272
+#, fuzzy
+msgid "Item part"
+msgstr "Αριθμός τεκμηρίου"
 
-#: Koha/Database/Columns.pm:269
-msgid "Illustrations"
-msgstr "Εικονογραφήσεις"
+#: Koha/Database/Columns.pm:275
+#, fuzzy
+msgid "Call number suffix"
+msgstr "Ταξιθετικός αριθμός"
 
-#: Koha/Database/Columns.pm:270 Koha/Database/Columns.pm:316
+#: Koha/Database/Columns.pm:276
+msgid "Series statement"
+msgstr ""
+
+#: Koha/Database/Columns.pm:277
+msgid "Series ISSN"
+msgstr ""
+
+#: Koha/Database/Columns.pm:278
+msgid "Series volume"
+msgstr ""
+
+#: Koha/Database/Columns.pm:279
+msgid "EAN"
+msgstr ""
+
+#: Koha/Database/Columns.pm:280
+msgid "Edition responsibility"
+msgstr ""
+
+#: Koha/Database/Columns.pm:281
+msgid "Edition statement"
+msgstr ""
+
+#: Koha/Database/Columns.pm:282
+#, fuzzy
+msgid "Other physical details"
+msgstr "Ρύθμιση κατάστασης"
+
+#: Koha/Database/Columns.pm:283 Koha/Database/Columns.pm:328
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/lateorders.tt:6
 msgid "ISBN"
 msgstr "ISBN"
 
-#: Koha/Database/Columns.pm:271
+#: Koha/Database/Columns.pm:284
 msgid "ISSN"
 msgstr "ISSN"
 
-#: Koha/Database/Columns.pm:272
+#: Koha/Database/Columns.pm:285
 msgid "Biblio-level item type"
 msgstr "Τύπος τεκμηρίου σε επίπεδο εγγραφής"
 
-#: Koha/Database/Columns.pm:273
+#: Koha/Database/Columns.pm:286
 msgid "LCCN"
 msgstr "LCCN"
 
-#: Koha/Database/Columns.pm:275
+#: Koha/Database/Columns.pm:288
 msgid "Number"
 msgstr "Αριθμός"
 
-#: Koha/Database/Columns.pm:276
+#: Koha/Database/Columns.pm:289
 msgid "Number of pages"
 msgstr "Αριθμός σελίδων"
 
-#: Koha/Database/Columns.pm:277 Koha/Database/Columns.pm:320
+#: Koha/Database/Columns.pm:290 Koha/Database/Columns.pm:332
 msgid "Place of publication"
 msgstr "Τόπος δημοσίευσης"
 
-#: Koha/Database/Columns.pm:278
+#: Koha/Database/Columns.pm:291
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Publication date"
 msgstr "Ημερομηνία δημοσίευσης"
 
-#: Koha/Database/Columns.pm:279 Koha/Database/Columns.pm:321
+#: Koha/Database/Columns.pm:292 Koha/Database/Columns.pm:333
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Publisher"
 msgstr "Εκδότης"
 
-#: Koha/Database/Columns.pm:280
+#: Koha/Database/Columns.pm:293
 msgid "Size"
 msgstr "Μέγεθος"
 
-#: Koha/Database/Columns.pm:281
-msgid "Sub classification"
-msgstr "Υποταξινόμηση"
+#: Koha/Database/Columns.pm:295
+#, fuzzy
+msgid "Total checkouts, all items"
+msgstr "Συνολικοί δανεισμοί"
 
-#: Koha/Database/Columns.pm:284
+#: Koha/Database/Columns.pm:296
 msgid "URL"
 msgstr "URL"
 
-#: Koha/Database/Columns.pm:285
+#: Koha/Database/Columns.pm:297
 msgid "Volume number"
 msgstr "Αριθμός τόμου"
 
-#: Koha/Database/Columns.pm:286
+#: Koha/Database/Columns.pm:298
 msgid "Volume date"
 msgstr "Χρονολογία τόμου"
 
-#: Koha/Database/Columns.pm:287
+#: Koha/Database/Columns.pm:299
 msgid "Volume information"
 msgstr "Πληροφορίες τόμου"
 
-#: Koha/Database/Columns.pm:290
-msgid "Statistics date and time"
-msgstr "Στατιστικά ημερομηνίας και ώρας"
-
-#: Koha/Database/Columns.pm:291 Koha/Database/Columns.pm:304
-#: Koha/Database/Columns.pm:313
+#: Koha/Database/Columns.pm:303 Koha/Database/Columns.pm:316
+#: Koha/Database/Columns.pm:325
 msgid "Library"
 msgstr "Βιβλιοθήκη"
 
-#: Koha/Database/Columns.pm:292
-msgid "Value"
-msgstr "Τιμή"
+#: Koha/Database/Columns.pm:306
+msgid "Statistics date and time"
+msgstr "Στατιστικά ημερομηνίας και ώρας"
 
-#: Koha/Database/Columns.pm:293
+#: Koha/Database/Columns.pm:307
+#, fuzzy
+msgid "Interface"
+msgstr "Εσωτερική σημείωση"
+
+#: Koha/Database/Columns.pm:308
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+msgid "Item number"
+msgstr "Αριθμός τεκμηρίου"
+
+#: Koha/Database/Columns.pm:311
+msgid "SIP mode"
+msgstr ""
+
+#: Koha/Database/Columns.pm:312
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
 #, fuzzy
 msgid "Transaction type"
 msgstr "Χρονολογία δημιουργίας"
 
-#: Koha/Database/Columns.pm:294
-msgid "SIP mode"
-msgstr ""
+#: Koha/Database/Columns.pm:313
+msgid "Value"
+msgstr "Τιμή"
 
-#: Koha/Database/Columns.pm:295
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-msgid "Item number"
-msgstr "Αριθμός τεκμηρίου"
-
-#: Koha/Database/Columns.pm:296
-#, fuzzy
-msgid "Koha item type"
-msgstr "Τύπος τεκμηρίου συστήματος"
-
-#: Koha/Database/Columns.pm:301
-#, fuzzy
-msgid "Interface"
-msgstr "Εσωτερική σημείωση"
-
-#: Koha/Database/Columns.pm:306
+#: Koha/Database/Columns.pm:318
 msgid "End date"
 msgstr "Ημερομηνία λήξης"
 
-#: Koha/Database/Columns.pm:307
+#: Koha/Database/Columns.pm:319
 msgid "Location"
 msgstr "Τοποθεσία"
 
-#: Koha/Database/Columns.pm:308
+#: Koha/Database/Columns.pm:320
 msgid "Periodicity"
 msgstr "Περιοδικότητα"
 
-#: Koha/Database/Columns.pm:309
+#: Koha/Database/Columns.pm:321
 msgid "Start date"
 msgstr "Ημερομηνία έναρξης"
 
-#: Koha/Database/Columns.pm:314
+#: Koha/Database/Columns.pm:326
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #, fuzzy
 msgid "Collection title"
 msgstr "Τίτλος συλλογής:"
 
-#: Koha/Database/Columns.pm:317
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
-#, fuzzy
-msgid "Item type"
-msgstr "Τύπος τεκμηρίου"
-
-#: Koha/Database/Columns.pm:318
+#: Koha/Database/Columns.pm:330
 #, fuzzy
 msgid "Note"
 msgstr "Σημειώσεις"
 
-#: Koha/Database/Columns.pm:319
+#: Koha/Database/Columns.pm:331
 #, fuzzy
 msgid "Patron reason"
 msgstr "μέλη σε "
@@ -3735,6 +3763,12 @@ msgid "Checkouts"
 msgstr "Δανεισμοί"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
+#, fuzzy
+msgid "Item type"
+msgstr "Τύπος τεκμηρίου"
+
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 #, fuzzy
 msgid "Last checkout date"
 msgstr "Ημερομηνία έναρξης"
@@ -3791,6 +3825,10 @@ msgstr "Συγγραφέας"
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
 msgid "Basket num"
 msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
+msgid "Biblio number"
+msgstr "Αριθμός biblio:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
 msgid "Fund"
@@ -8812,18 +8850,32 @@ msgctxt "gender"
 msgid "Other:"
 msgstr "Άλλο όνομα"
 
-#~ msgid "Biblio number (internal)"
+#~ msgid "Biblioitem number"
+#~ msgstr "Αριθμός εγγραφής τεκμηρίου"
+
+#, fuzzy
+#~ msgid "Biblionumber (internal)"
 #~ msgstr "Αριθμός biblio (εσωτερικός)"
 
 #, fuzzy
 #~ msgid "Bookseller name"
 #~ msgstr "Όνομα χρήστη"
 
+#~ msgid "Dewey/classification"
+#~ msgstr "Dewey/ταξινόμηση"
+
+#~ msgid "Illustrations"
+#~ msgstr "Εικονογραφήσεις"
+
 #~ msgid "Item number (internal)"
 #~ msgstr "Αριθμός τεκμηρίου (εσωτερικός)"
 
 #~ msgid "Itemtype"
 #~ msgstr "Τύπος τεκμηρίου"
+
+#, fuzzy
+#~ msgid "Koha itemtype"
+#~ msgstr "Τύπος τεκμηρίου συστήματος"
 
 #, fuzzy
 #~ msgid "Patron search"
@@ -8833,6 +8885,9 @@ msgstr "Άλλο όνομα"
 #~ msgctxt "citations"
 #~ msgid "Quotes"
 #~ msgstr "Σημειώσεις"
+
+#~ msgid "Sub classification"
+#~ msgstr "Υποταξινόμηση"
 
 #~ msgid "Type"
 #~ msgstr "Τύπος"

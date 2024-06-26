@@ -1,9 +1,9 @@
 # Compendium of nl.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.06.00.008\n"
+"Project-Id-Version: Koha 24.06.00.009\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-06-22 03:01+0000\n"
+"POT-Creation-Date: 2024-06-26 03:01+0000\n"
 "PO-Revision-Date: 2022-05-01 11:01-0300\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Koha Translation Team\n"
@@ -24,7 +24,7 @@ msgstr ""
 msgid "unknown"
 msgstr "onbekend"
 
-#: C4/ILSDI/Services.pm:974 Koha/Database/Columns.pm:211
+#: C4/ILSDI/Services.pm:974 Koha/Database/Columns.pm:233
 #, fuzzy
 msgid "Not for loan"
 msgstr "Niet te leen: "
@@ -1570,9 +1570,10 @@ msgstr ""
 msgid "Basket ID (internal)"
 msgstr "Itemnummer (intern)"
 
-#: Koha/Database/Columns.pm:65
+#: Koha/Database/Columns.pm:65 Koha/Database/Columns.pm:202
+#: Koha/Database/Columns.pm:252 Koha/Database/Columns.pm:270
 #, fuzzy
-msgid "Biblionumber (internal)"
+msgid "Biblio number (internal)"
 msgstr "Itemnummer (intern)"
 
 #: Koha/Database/Columns.pm:66
@@ -1629,7 +1630,7 @@ msgstr ""
 msgid "Budgeted cost"
 msgstr ""
 
-#: Koha/Database/Columns.pm:77 Koha/Database/Columns.pm:250
+#: Koha/Database/Columns.pm:77 Koha/Database/Columns.pm:254
 msgid "Creation date"
 msgstr "Aanmaakdatum"
 
@@ -1679,7 +1680,7 @@ msgstr "Record status"
 msgid "Parent order number (internal)"
 msgstr "Itemnummer (intern)"
 
-#: Koha/Database/Columns.pm:88 Koha/Database/Columns.pm:322
+#: Koha/Database/Columns.pm:88 Koha/Database/Columns.pm:334
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
@@ -1691,7 +1692,7 @@ msgstr "Hoeveelheid:"
 msgid "Quantity received"
 msgstr ""
 
-#: Koha/Database/Columns.pm:90 Koha/Database/Columns.pm:206
+#: Koha/Database/Columns.pm:90 Koha/Database/Columns.pm:238
 #, fuzzy
 msgid "Replacement price"
 msgstr "vervanging"
@@ -1762,8 +1763,7 @@ msgstr ""
 msgid "Tax amount on receive"
 msgstr ""
 
-#: Koha/Database/Columns.pm:108 Koha/Database/Columns.pm:227
-#: Koha/Database/Columns.pm:282
+#: Koha/Database/Columns.pm:108
 msgid "Timestamp"
 msgstr ""
 
@@ -1908,7 +1908,7 @@ msgstr "Afwisselend adres"
 msgid "Circulation note"
 msgstr "Circulatie nota: "
 
-#: Koha/Database/Columns.pm:140 Koha/Database/Columns.pm:298
+#: Koha/Database/Columns.pm:140 Koha/Database/Columns.pm:302
 msgid "Borrower number"
 msgstr "Ontlener nummer"
 
@@ -1922,7 +1922,7 @@ msgstr "Thuisbibliotheek"
 msgid "Card number"
 msgstr "Kaartnummer"
 
-#: Koha/Database/Columns.pm:143 Koha/Database/Columns.pm:300
+#: Koha/Database/Columns.pm:143 Koha/Database/Columns.pm:304
 #, fuzzy
 msgid "Patron category"
 msgstr "07 Platform gebruik categorie"
@@ -2178,108 +2178,113 @@ msgid "ZIP/Postal code"
 msgstr "Postnummer"
 
 #: Koha/Database/Columns.pm:200
-#, fuzzy
-msgid "Biblioitem number (internal)"
-msgstr "Itemnummer (intern)"
-
-#: Koha/Database/Columns.pm:201
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
 msgid "Barcode"
 msgstr "Barcode"
 
-#: Koha/Database/Columns.pm:202
-msgid "Date acquired"
-msgstr "Datum verworven"
+#: Koha/Database/Columns.pm:201 Koha/Database/Columns.pm:269
+#, fuzzy
+msgid "Biblio item number (internal)"
+msgstr "Itemnummer (intern)"
 
 #: Koha/Database/Columns.pm:203
+msgid "Bookable"
+msgstr ""
+
+#: Koha/Database/Columns.pm:204
 #, fuzzy
 msgid "Source of acquisition"
 msgstr "Compositievorm"
 
-#: Koha/Database/Columns.pm:204
-msgid "Permanent library"
-msgstr "Permanente bibliotheek"
+#: Koha/Database/Columns.pm:205 Koha/Database/Columns.pm:305
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+msgid "Collection"
+msgstr "Verzameling"
 
-#: Koha/Database/Columns.pm:205
-msgid "Price"
-msgstr ""
+#: Koha/Database/Columns.pm:206 Koha/Database/Columns.pm:273
+msgid "Koha normalized classification for sorting"
+msgstr "Koha genormaliseerde classificatie om te sorteren"
 
-#: Koha/Database/Columns.pm:207
-msgid "Price effective from"
-msgstr ""
+#: Koha/Database/Columns.pm:207 Koha/Database/Columns.pm:274
+#, fuzzy
+msgid "Source of classification or shelving scheme"
+msgstr "Classificatie"
 
 #: Koha/Database/Columns.pm:208
-msgid "Date last checked out"
-msgstr "Datum laatste ontlening"
+msgid "Coded location qualifier"
+msgstr ""
 
 #: Koha/Database/Columns.pm:209
-#, fuzzy
-msgid "Date last seen"
-msgstr "Datum laatste ontlening"
+msgid "Copy number"
+msgstr "Kopienummer"
 
 #: Koha/Database/Columns.pm:210
-#, fuzzy
-msgid "Shelving control number"
-msgstr "Standplaats"
-
-#: Koha/Database/Columns.pm:212
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 #, fuzzy
 msgid "Damaged status"
 msgstr "Beschadigd ("
 
-#: Koha/Database/Columns.pm:213
+#: Koha/Database/Columns.pm:211
 #, fuzzy
 msgid "Damaged on"
 msgstr "Beschadigd ("
 
+#: Koha/Database/Columns.pm:212
+msgid "Date acquired"
+msgstr "Datum verworven"
+
+#: Koha/Database/Columns.pm:213
+msgid "Date last checked out"
+msgstr "Datum laatste ontlening"
+
 #: Koha/Database/Columns.pm:214
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 #, fuzzy
-msgid "Lost status"
-msgstr "05 Post-status"
+msgid "Date last seen"
+msgstr "Datum laatste ontlening"
 
 #: Koha/Database/Columns.pm:215
 #, fuzzy
-msgid "Lost on"
-msgstr "Verloren ("
+msgid "Deleted on"
+msgstr "Beschadigd ("
 
 #: Koha/Database/Columns.pm:216
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-msgid "Withdrawn status"
-msgstr "Teruggenomen status"
+msgid "Serial enumeraton/chronology"
+msgstr ""
 
 #: Koha/Database/Columns.pm:217
-#, fuzzy
-msgid "Withdrawn on"
-msgstr "Teruggenomen ("
+msgid "Exclude from local holds priority"
+msgstr ""
 
-#: Koha/Database/Columns.pm:218 Koha/Database/Columns.pm:305
+#: Koha/Database/Columns.pm:218
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-msgid "Call number"
-msgstr "Boeknummer"
+#, fuzzy
+msgid "Current library"
+msgstr "Permanente bibliotheek"
 
 #: Koha/Database/Columns.pm:219
-msgid "Coded location qualifier"
-msgstr ""
+msgid "Permanent library"
+msgstr "Permanente bibliotheek"
 
 #: Koha/Database/Columns.pm:220
 msgid "Total checkouts"
 msgstr "Totaal ontleningen"
 
-#: Koha/Database/Columns.pm:221
-msgid "Total renewals"
-msgstr "Totaal verlengingen"
+#: Koha/Database/Columns.pm:221 Koha/Database/Columns.pm:317
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+msgid "Call number"
+msgstr "Boeknummer"
 
 #: Koha/Database/Columns.pm:222
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 #, fuzzy
-msgid "Total holds"
-msgstr "Totaal aantal reserveringen: %s"
+msgid "Lost status"
+msgstr "05 Post-status"
 
 #: Koha/Database/Columns.pm:223
-msgid "Use restrictions"
-msgstr "Gebruik beperkingen"
+#, fuzzy
+msgid "Lost on"
+msgstr "Verloren ("
 
 #: Koha/Database/Columns.pm:224
 #, fuzzy
@@ -2287,149 +2292,154 @@ msgid "Public note"
 msgstr "Opmerking versturen"
 
 #: Koha/Database/Columns.pm:226
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 #, fuzzy
-msgid "Current library"
-msgstr "Permanente bibliotheek"
+msgid "Koha item number (autogenerated)"
+msgstr "Itemnummer (intern)"
+
+#: Koha/Database/Columns.pm:227 Koha/Database/Columns.pm:309
+#: Koha/Database/Columns.pm:329
+#, fuzzy
+msgid "Koha item type"
+msgstr "Koha itemtype"
 
 #: Koha/Database/Columns.pm:228
 #, fuzzy
-msgid "Deleted on"
-msgstr "Beschadigd ("
+msgid "Total local uses"
+msgstr "Totaal aantal reserveringen: %s"
 
-#: Koha/Database/Columns.pm:229 Koha/Database/Columns.pm:297
+#: Koha/Database/Columns.pm:229 Koha/Database/Columns.pm:310
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Shelving location"
 msgstr "Standplaats"
 
 #: Koha/Database/Columns.pm:230
-#, fuzzy
-msgid "Permanent shelving location"
-msgstr "Alle boeknummers"
+msgid "Materials specified"
+msgstr "Opgegeven materialen"
 
 #: Koha/Database/Columns.pm:231
+#, fuzzy
+msgid "Additional subfields (XML)"
+msgstr "Bijkomende velden voor '%s'"
+
+#: Koha/Database/Columns.pm:232
+#, fuzzy
+msgid "New status"
+msgstr "Record status"
+
+#: Koha/Database/Columns.pm:234
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 #, fuzzy
 msgid "Due date"
 msgstr "Ruim datum op"
 
-#: Koha/Database/Columns.pm:232
-msgid "Source of classification / shelving scheme"
-msgstr ""
-
-#: Koha/Database/Columns.pm:233
-msgid "Koha normalized classification for sorting"
-msgstr "Koha genormaliseerde classificatie om te sorteren"
-
-#: Koha/Database/Columns.pm:234 Koha/Database/Columns.pm:299
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-msgid "Collection"
-msgstr "Verzameling"
-
 #: Koha/Database/Columns.pm:235
-msgid "Materials specified"
-msgstr "Opgegeven materialen"
+#, fuzzy
+msgid "Permanent shelving location"
+msgstr "Alle boeknummers"
 
 #: Koha/Database/Columns.pm:236
-#, fuzzy
-msgid "Uniform Resource Identifier"
-msgstr "video-opname bepaler"
+msgid "Price"
+msgstr ""
 
 #: Koha/Database/Columns.pm:237
-#, fuzzy
-msgid "Koha itemtype"
-msgstr "Koha itemtype"
-
-#: Koha/Database/Columns.pm:238
-#, fuzzy
-msgid "Additional subfields (XML)"
-msgstr "Bijkomende velden voor '%s'"
+msgid "Total renewals"
+msgstr "Totaal verlengingen"
 
 #: Koha/Database/Columns.pm:239
-msgid "Serial enumeraton/chronology"
+msgid "Price effective from"
 msgstr ""
 
 #: Koha/Database/Columns.pm:240
-msgid "Copy number"
-msgstr "Kopienummer"
+#, fuzzy
+msgid "Total holds"
+msgstr "Totaal aantal reserveringen: %s"
 
 #: Koha/Database/Columns.pm:241
+msgid "Use restrictions"
+msgstr "Gebruik beperkingen"
+
+#: Koha/Database/Columns.pm:242
+#, fuzzy
+msgid "Shelving control number"
+msgstr "Standplaats"
+
+#: Koha/Database/Columns.pm:243
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 #, fuzzy
 msgid "Inventory number"
 msgstr "Kopienummer"
 
-#: Koha/Database/Columns.pm:242
+#: Koha/Database/Columns.pm:244 Koha/Database/Columns.pm:263
+#: Koha/Database/Columns.pm:294
 #, fuzzy
-msgid "New status"
-msgstr "Record status"
+msgid "Modification date"
+msgstr "Uitgavedatum:"
 
-#: Koha/Database/Columns.pm:243
-msgid "Exclude from local holds priority"
-msgstr ""
+#: Koha/Database/Columns.pm:245
+#, fuzzy
+msgid "Uniform Resource Identifier"
+msgstr "video-opname bepaler"
 
 #: Koha/Database/Columns.pm:246
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+msgid "Withdrawn status"
+msgstr "Teruggenomen status"
+
+#: Koha/Database/Columns.pm:247
+#, fuzzy
+msgid "Withdrawn on"
+msgstr "Teruggenomen ("
+
+#: Koha/Database/Columns.pm:250
 msgid "Abstract"
 msgstr ""
 
-#: Koha/Database/Columns.pm:247 Koha/Database/Columns.pm:312
+#: Koha/Database/Columns.pm:251 Koha/Database/Columns.pm:324
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 msgid "Author"
 msgstr "Auteur"
 
-#: Koha/Database/Columns.pm:248 Koha/Database/Columns.pm:266
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
-#, fuzzy
-msgid "Biblio number"
-msgstr "Biblionummer:"
-
-#: Koha/Database/Columns.pm:249 Koha/Database/Columns.pm:315
+#: Koha/Database/Columns.pm:253 Koha/Database/Columns.pm:327
 #, fuzzy
 msgid "Copyright date"
 msgstr "Copyrightdatum"
 
-#: Koha/Database/Columns.pm:251
+#: Koha/Database/Columns.pm:255
 #, fuzzy
 msgid "Framework code"
 msgstr "%s Raamwerk"
 
-#: Koha/Database/Columns.pm:252
+#: Koha/Database/Columns.pm:256
 msgid "Medium"
 msgstr ""
 
-#: Koha/Database/Columns.pm:253 Koha/Database/Columns.pm:274
+#: Koha/Database/Columns.pm:257 Koha/Database/Columns.pm:287
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
 msgid "Notes"
 msgstr "Nota's"
 
-#: Koha/Database/Columns.pm:254
+#: Koha/Database/Columns.pm:258
 msgid "Name of part/section of a work"
 msgstr ""
 
-#: Koha/Database/Columns.pm:255
+#: Koha/Database/Columns.pm:259
 msgid "Number of part/section of a work"
 msgstr ""
 
-#: Koha/Database/Columns.pm:256
+#: Koha/Database/Columns.pm:260
 msgid "Is a serial?"
 msgstr ""
 
-#: Koha/Database/Columns.pm:257
+#: Koha/Database/Columns.pm:261
 msgid "Series title"
 msgstr ""
 
-#: Koha/Database/Columns.pm:258
+#: Koha/Database/Columns.pm:262
 msgid "Remainder of title"
 msgstr ""
 
-#: Koha/Database/Columns.pm:259
-#, fuzzy
-msgid "Modification date"
-msgstr "Uitgavedatum:"
-
-#: Koha/Database/Columns.pm:260 Koha/Database/Columns.pm:283
-#: Koha/Database/Columns.pm:323
+#: Koha/Database/Columns.pm:264 Koha/Database/Columns.pm:335
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
@@ -2438,182 +2448,196 @@ msgstr "Uitgavedatum:"
 msgid "Title"
 msgstr "Titel"
 
-#: Koha/Database/Columns.pm:261
+#: Koha/Database/Columns.pm:265
 msgid "Uniform title"
 msgstr ""
 
-#: Koha/Database/Columns.pm:264
+#: Koha/Database/Columns.pm:268
 msgid "Age restriction"
 msgstr "Leeftijd beperking"
 
-#: Koha/Database/Columns.pm:265
+#: Koha/Database/Columns.pm:271
 #, fuzzy
-msgid "Biblioitem number"
-msgstr "Biblionummer:"
-
-#: Koha/Database/Columns.pm:267
-msgid "Classification"
+msgid "Classification part"
 msgstr "Classificatie"
 
-#: Koha/Database/Columns.pm:268
+#: Koha/Database/Columns.pm:272
 #, fuzzy
-msgid "Dewey/classification"
-msgstr "Classificatie"
+msgid "Item part"
+msgstr "Item boeknummer"
 
-#: Koha/Database/Columns.pm:269
-msgid "Illustrations"
-msgstr "Illustraties"
+#: Koha/Database/Columns.pm:275
+#, fuzzy
+msgid "Call number suffix"
+msgstr "Boeknummer"
 
-#: Koha/Database/Columns.pm:270 Koha/Database/Columns.pm:316
+#: Koha/Database/Columns.pm:276
+msgid "Series statement"
+msgstr ""
+
+#: Koha/Database/Columns.pm:277
+msgid "Series ISSN"
+msgstr ""
+
+#: Koha/Database/Columns.pm:278
+msgid "Series volume"
+msgstr ""
+
+#: Koha/Database/Columns.pm:279
+msgid "EAN"
+msgstr ""
+
+#: Koha/Database/Columns.pm:280
+msgid "Edition responsibility"
+msgstr ""
+
+#: Koha/Database/Columns.pm:281
+msgid "Edition statement"
+msgstr ""
+
+#: Koha/Database/Columns.pm:282
+#, fuzzy
+msgid "Other physical details"
+msgstr "Record status"
+
+#: Koha/Database/Columns.pm:283 Koha/Database/Columns.pm:328
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/lateorders.tt:6
 msgid "ISBN"
 msgstr "ISBN"
 
-#: Koha/Database/Columns.pm:271
+#: Koha/Database/Columns.pm:284
 msgid "ISSN"
 msgstr "ISSN"
 
-#: Koha/Database/Columns.pm:272
+#: Koha/Database/Columns.pm:285
 #, fuzzy
 msgid "Biblio-level item type"
 msgstr "Alle item types"
 
-#: Koha/Database/Columns.pm:273
+#: Koha/Database/Columns.pm:286
 msgid "LCCN"
 msgstr "LCCN"
 
-#: Koha/Database/Columns.pm:275
+#: Koha/Database/Columns.pm:288
 msgid "Number"
 msgstr "Nummer"
 
-#: Koha/Database/Columns.pm:276
+#: Koha/Database/Columns.pm:289
 msgid "Number of pages"
 msgstr "Aantal pagina's"
 
-#: Koha/Database/Columns.pm:277 Koha/Database/Columns.pm:320
+#: Koha/Database/Columns.pm:290 Koha/Database/Columns.pm:332
 #, fuzzy
 msgid "Place of publication"
 msgstr "conferentie uitgave"
 
-#: Koha/Database/Columns.pm:278
+#: Koha/Database/Columns.pm:291
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Publication date"
 msgstr "Uitgavedatum:"
 
-#: Koha/Database/Columns.pm:279 Koha/Database/Columns.pm:321
+#: Koha/Database/Columns.pm:292 Koha/Database/Columns.pm:333
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Publisher"
 msgstr "Uitgever"
 
-#: Koha/Database/Columns.pm:280
+#: Koha/Database/Columns.pm:293
 msgid "Size"
 msgstr ""
 
-#: Koha/Database/Columns.pm:281
+#: Koha/Database/Columns.pm:295
 #, fuzzy
-msgid "Sub classification"
-msgstr "Classificatie"
+msgid "Total checkouts, all items"
+msgstr "Totaal ontleningen"
 
-#: Koha/Database/Columns.pm:284
+#: Koha/Database/Columns.pm:296
 msgid "URL"
 msgstr "URL"
 
-#: Koha/Database/Columns.pm:285
+#: Koha/Database/Columns.pm:297
 #, fuzzy
 msgid "Volume number"
 msgstr "Collectienummer:"
 
-#: Koha/Database/Columns.pm:286
+#: Koha/Database/Columns.pm:298
 #, fuzzy
 msgid "Volume date"
 msgstr "Deel"
 
-#: Koha/Database/Columns.pm:287
+#: Koha/Database/Columns.pm:299
 #, fuzzy
 msgid "Volume information"
 msgstr "Kalenderinformatie"
 
-#: Koha/Database/Columns.pm:290
-msgid "Statistics date and time"
-msgstr ""
-
-#: Koha/Database/Columns.pm:291 Koha/Database/Columns.pm:304
-#: Koha/Database/Columns.pm:313
+#: Koha/Database/Columns.pm:303 Koha/Database/Columns.pm:316
+#: Koha/Database/Columns.pm:325
 msgid "Library"
 msgstr "Bibliotheek"
 
-#: Koha/Database/Columns.pm:292
-msgid "Value"
+#: Koha/Database/Columns.pm:306
+msgid "Statistics date and time"
 msgstr ""
 
-#: Koha/Database/Columns.pm:293
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
+#: Koha/Database/Columns.pm:307
 #, fuzzy
-msgid "Transaction type"
-msgstr "Aanmaakdatum"
+msgid "Interface"
+msgstr "Inhoudsnota: "
 
-#: Koha/Database/Columns.pm:294
-msgid "SIP mode"
-msgstr ""
-
-#: Koha/Database/Columns.pm:295
+#: Koha/Database/Columns.pm:308
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 #, fuzzy
 msgid "Item number"
 msgstr "Item boeknummer"
 
-#: Koha/Database/Columns.pm:296
-#, fuzzy
-msgid "Koha item type"
-msgstr "Koha itemtype"
+#: Koha/Database/Columns.pm:311
+msgid "SIP mode"
+msgstr ""
 
-#: Koha/Database/Columns.pm:301
+#: Koha/Database/Columns.pm:312
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
 #, fuzzy
-msgid "Interface"
-msgstr "Inhoudsnota: "
+msgid "Transaction type"
+msgstr "Aanmaakdatum"
 
-#: Koha/Database/Columns.pm:306
+#: Koha/Database/Columns.pm:313
+msgid "Value"
+msgstr ""
+
+#: Koha/Database/Columns.pm:318
 #, fuzzy
 msgid "End date"
 msgstr "Einddatum:"
 
-#: Koha/Database/Columns.pm:307
+#: Koha/Database/Columns.pm:319
 msgid "Location"
 msgstr "Locatie"
 
-#: Koha/Database/Columns.pm:308
+#: Koha/Database/Columns.pm:320
 msgid "Periodicity"
 msgstr "Periodiciteit"
 
-#: Koha/Database/Columns.pm:309
+#: Koha/Database/Columns.pm:321
 #, fuzzy
 msgid "Start date"
 msgstr "start_date"
 
-#: Koha/Database/Columns.pm:314
+#: Koha/Database/Columns.pm:326
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #, fuzzy
 msgid "Collection title"
 msgstr "Verzameling titel:"
 
-#: Koha/Database/Columns.pm:317
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
-#, fuzzy
-msgid "Item type"
-msgstr "Item type"
-
-#: Koha/Database/Columns.pm:318
+#: Koha/Database/Columns.pm:330
 #, fuzzy
 msgid "Note"
 msgstr "Nota's"
 
-#: Koha/Database/Columns.pm:319
+#: Koha/Database/Columns.pm:331
 #, fuzzy
 msgid "Patron reason"
 msgstr "gebruikers naar "
@@ -3792,6 +3816,12 @@ msgid "Checkouts"
 msgstr "Leen uit"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
+#, fuzzy
+msgid "Item type"
+msgstr "Item type"
+
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 #, fuzzy
 msgid "Last checkout date"
 msgstr "start_date"
@@ -3848,6 +3878,11 @@ msgstr "Auteur"
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
 msgid "Basket num"
 msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
+#, fuzzy
+msgid "Biblio number"
+msgstr "Biblionummer:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
 msgid "Fund"
@@ -8875,12 +8910,23 @@ msgid "Other:"
 msgstr "Andere naam"
 
 #, fuzzy
-#~ msgid "Biblio number (internal)"
+#~ msgid "Biblioitem number"
+#~ msgstr "Biblionummer:"
+
+#, fuzzy
+#~ msgid "Biblionumber (internal)"
 #~ msgstr "Itemnummer (intern)"
 
 #, fuzzy
 #~ msgid "Bookseller name"
 #~ msgstr "Gebruikersnaam"
+
+#, fuzzy
+#~ msgid "Dewey/classification"
+#~ msgstr "Classificatie"
+
+#~ msgid "Illustrations"
+#~ msgstr "Illustraties"
 
 #~ msgid "Item number (internal)"
 #~ msgstr "Itemnummer (intern)"
@@ -8890,6 +8936,10 @@ msgstr "Andere naam"
 #~ msgstr "Item type"
 
 #, fuzzy
+#~ msgid "Koha itemtype"
+#~ msgstr "Koha itemtype"
+
+#, fuzzy
 #~ msgid "Patron search"
 #~ msgstr "gebruikers naar "
 
@@ -8897,6 +8947,10 @@ msgstr "Andere naam"
 #~ msgctxt "citations"
 #~ msgid "Quotes"
 #~ msgstr "Nota's"
+
+#, fuzzy
+#~ msgid "Sub classification"
+#~ msgstr "Classificatie"
 
 #~ msgid "Type"
 #~ msgstr "Type"

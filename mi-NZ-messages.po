@@ -1,9 +1,9 @@
 # Compendium of mi.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.06.00.008\n"
+"Project-Id-Version: Koha 24.06.00.009\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-06-22 03:01+0000\n"
+"POT-Creation-Date: 2024-06-26 03:01+0000\n"
 "PO-Revision-Date: 2023-09-11 22:32+0000\n"
 "Last-Translator: aleisha <aleisha@catalyst.net.nz>\n"
 "Language-Team: Koha Translation Team\n"
@@ -25,7 +25,7 @@ msgstr ""
 msgid "unknown"
 msgstr "kāore i te mōhiotia"
 
-#: C4/ILSDI/Services.pm:974 Koha/Database/Columns.pm:211
+#: C4/ILSDI/Services.pm:974 Koha/Database/Columns.pm:233
 msgid "Not for loan"
 msgstr "Kāore e hoatu taurewatia"
 
@@ -1567,9 +1567,10 @@ msgstr ""
 msgid "Basket ID (internal)"
 msgstr ""
 
-#: Koha/Database/Columns.pm:65
+#: Koha/Database/Columns.pm:65 Koha/Database/Columns.pm:202
+#: Koha/Database/Columns.pm:252 Koha/Database/Columns.pm:270
 #, fuzzy
-msgid "Biblionumber (internal)"
+msgid "Biblio number (internal)"
 msgstr "Ngā pūkete pukapuka"
 
 #: Koha/Database/Columns.pm:66
@@ -1625,7 +1626,7 @@ msgstr ""
 msgid "Budgeted cost"
 msgstr ""
 
-#: Koha/Database/Columns.pm:77 Koha/Database/Columns.pm:250
+#: Koha/Database/Columns.pm:77 Koha/Database/Columns.pm:254
 #, fuzzy
 msgid "Creation date"
 msgstr "Rā mōnehu:"
@@ -1674,7 +1675,7 @@ msgstr "Rārangi hou"
 msgid "Parent order number (internal)"
 msgstr ""
 
-#: Koha/Database/Columns.pm:88 Koha/Database/Columns.pm:322
+#: Koha/Database/Columns.pm:88 Koha/Database/Columns.pm:334
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
@@ -1686,7 +1687,7 @@ msgstr "Tautohu"
 msgid "Quantity received"
 msgstr ""
 
-#: Koha/Database/Columns.pm:90 Koha/Database/Columns.pm:206
+#: Koha/Database/Columns.pm:90 Koha/Database/Columns.pm:238
 msgid "Replacement price"
 msgstr ""
 
@@ -1754,8 +1755,7 @@ msgstr ""
 msgid "Tax amount on receive"
 msgstr ""
 
-#: Koha/Database/Columns.pm:108 Koha/Database/Columns.pm:227
-#: Koha/Database/Columns.pm:282
+#: Koha/Database/Columns.pm:108
 msgid "Timestamp"
 msgstr ""
 
@@ -1900,7 +1900,7 @@ msgstr "Wāhinoho kē"
 msgid "Circulation note"
 msgstr "Ngā tuhipoka kōrero paki:"
 
-#: Koha/Database/Columns.pm:140 Koha/Database/Columns.pm:298
+#: Koha/Database/Columns.pm:140 Koha/Database/Columns.pm:302
 #, fuzzy
 msgid "Borrower number"
 msgstr "taukaimimo"
@@ -1916,7 +1916,7 @@ msgstr "Whare pukapuka kāinga"
 msgid "Card number"
 msgstr "Tau kāri:"
 
-#: Koha/Database/Columns.pm:143 Koha/Database/Columns.pm:300
+#: Koha/Database/Columns.pm:143 Koha/Database/Columns.pm:304
 msgid "Patron category"
 msgstr ""
 
@@ -2188,109 +2188,113 @@ msgid "ZIP/Postal code"
 msgstr "ZIP/Waehere poutāpeta:"
 
 #: Koha/Database/Columns.pm:200
-#, fuzzy
-msgid "Biblioitem number (internal)"
-msgstr "Ngā pūkete pukapuka"
-
-#: Koha/Database/Columns.pm:201
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
 msgid "Barcode"
 msgstr "Waeherepae"
 
-#: Koha/Database/Columns.pm:202
+#: Koha/Database/Columns.pm:201 Koha/Database/Columns.pm:269
 #, fuzzy
-msgid "Date acquired"
-msgstr "Rā i tāpiritia"
+msgid "Biblio item number (internal)"
+msgstr "Ngā pūkete pukapuka"
 
 #: Koha/Database/Columns.pm:203
-msgid "Source of acquisition"
+msgid "Bookable"
 msgstr ""
 
 #: Koha/Database/Columns.pm:204
+msgid "Source of acquisition"
+msgstr ""
+
+#: Koha/Database/Columns.pm:205 Koha/Database/Columns.pm:305
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+msgid "Collection"
+msgstr "Kohinga"
+
+#: Koha/Database/Columns.pm:206 Koha/Database/Columns.pm:273
+msgid "Koha normalized classification for sorting"
+msgstr ""
+
+#: Koha/Database/Columns.pm:207 Koha/Database/Columns.pm:274
 #, fuzzy
-msgid "Permanent library"
-msgstr "Tauwāhi onāianei"
-
-#: Koha/Database/Columns.pm:205
-msgid "Price"
-msgstr ""
-
-#: Koha/Database/Columns.pm:207
-msgid "Price effective from"
-msgstr ""
+msgid "Source of classification or shelving scheme"
+msgstr "Whakarōpūtanga"
 
 #: Koha/Database/Columns.pm:208
-#, fuzzy
-msgid "Date last checked out"
-msgstr "Tē taea te tuemi te taki atu."
+msgid "Coded location qualifier"
+msgstr ""
 
 #: Koha/Database/Columns.pm:209
-msgid "Date last seen"
-msgstr ""
+msgid "Copy number"
+msgstr "Tau tārua"
 
 #: Koha/Database/Columns.pm:210
-msgid "Shelving control number"
-msgstr ""
-
-#: Koha/Database/Columns.pm:212
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 #, fuzzy
 msgid "Damaged status"
 msgstr "Pakaru ("
 
-#: Koha/Database/Columns.pm:213
+#: Koha/Database/Columns.pm:211
 #, fuzzy
 msgid "Damaged on"
 msgstr "Pakaru ("
 
-#: Koha/Database/Columns.pm:214
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+#: Koha/Database/Columns.pm:212
 #, fuzzy
-msgid "Lost status"
-msgstr "Tauwāhi (Tūnga)"
+msgid "Date acquired"
+msgstr "Rā i tāpiritia"
 
-#: Koha/Database/Columns.pm:215
-msgid "Lost on"
+#: Koha/Database/Columns.pm:213
+#, fuzzy
+msgid "Date last checked out"
+msgstr "Tē taea te tuemi te taki atu."
+
+#: Koha/Database/Columns.pm:214
+msgid "Date last seen"
 msgstr ""
 
+#: Koha/Database/Columns.pm:215
+#, fuzzy
+msgid "Deleted on"
+msgstr "Pakaru ("
+
 #: Koha/Database/Columns.pm:216
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-msgid "Withdrawn status"
+msgid "Serial enumeraton/chronology"
 msgstr ""
 
 #: Koha/Database/Columns.pm:217
-#, fuzzy
-msgid "Withdrawn on"
-msgstr "Kua kounu te tuemi"
+msgid "Exclude from local holds priority"
+msgstr ""
 
-#: Koha/Database/Columns.pm:218 Koha/Database/Columns.pm:305
+#: Koha/Database/Columns.pm:218
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-msgid "Call number"
-msgstr "Tau karanga"
+msgid "Current library"
+msgstr "Tauwāhi onāianei"
 
 #: Koha/Database/Columns.pm:219
-msgid "Coded location qualifier"
-msgstr ""
+#, fuzzy
+msgid "Permanent library"
+msgstr "Tauwāhi onāianei"
 
 #: Koha/Database/Columns.pm:220
 #, fuzzy
 msgid "Total checkouts"
 msgstr "Ngā taki atu ā-pae"
 
-#: Koha/Database/Columns.pm:221
-#, fuzzy
-msgid "Total renewals"
-msgstr "%s Kāore e taea te whakahou "
+#: Koha/Database/Columns.pm:221 Koha/Database/Columns.pm:317
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+msgid "Call number"
+msgstr "Tau karanga"
 
 #: Koha/Database/Columns.pm:222
-msgid "Total holds"
-msgstr "Ngā puringa katoa"
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+#, fuzzy
+msgid "Lost status"
+msgstr "Tauwāhi (Tūnga)"
 
 #: Koha/Database/Columns.pm:223
-#, fuzzy
-msgid "Use restrictions"
-msgstr "Whakaahuatanga kaupapa"
+msgid "Lost on"
+msgstr ""
 
 #: Koha/Database/Columns.pm:224
 #, fuzzy
@@ -2298,16 +2302,22 @@ msgid "Public note"
 msgstr "Tāpae tuhipoka"
 
 #: Koha/Database/Columns.pm:226
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-msgid "Current library"
-msgstr "Tauwāhi onāianei"
+#, fuzzy
+msgid "Koha item number (autogenerated)"
+msgstr "Ngā pūkete pukapuka"
+
+#: Koha/Database/Columns.pm:227 Koha/Database/Columns.pm:309
+#: Koha/Database/Columns.pm:329
+#, fuzzy
+msgid "Koha item type"
+msgstr "Tētahi momo tuemi"
 
 #: Koha/Database/Columns.pm:228
 #, fuzzy
-msgid "Deleted on"
-msgstr "Pakaru ("
+msgid "Total local uses"
+msgstr "Ngā puringa katoa"
 
-#: Koha/Database/Columns.pm:229 Koha/Database/Columns.pm:297
+#: Koha/Database/Columns.pm:229 Koha/Database/Columns.pm:310
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 #, fuzzy
 msgid "Shelving location"
@@ -2315,130 +2325,130 @@ msgstr "Tauwāhi onāianei"
 
 #: Koha/Database/Columns.pm:230
 #, fuzzy
-msgid "Permanent shelving location"
-msgstr "Tauwāhi onāianei"
+msgid "Materials specified"
+msgstr "Kāore tētahi tūtohu i tautuhia."
 
 #: Koha/Database/Columns.pm:231
+msgid "Additional subfields (XML)"
+msgstr ""
+
+#: Koha/Database/Columns.pm:232
+#, fuzzy
+msgid "New status"
+msgstr "Rārangi hou"
+
+#: Koha/Database/Columns.pm:234
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 #, fuzzy
 msgid "Due date"
 msgstr "Ūkui rā"
 
-#: Koha/Database/Columns.pm:232
-msgid "Source of classification / shelving scheme"
-msgstr ""
-
-#: Koha/Database/Columns.pm:233
-msgid "Koha normalized classification for sorting"
-msgstr ""
-
-#: Koha/Database/Columns.pm:234 Koha/Database/Columns.pm:299
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-msgid "Collection"
-msgstr "Kohinga"
-
 #: Koha/Database/Columns.pm:235
 #, fuzzy
-msgid "Materials specified"
-msgstr "Kāore tētahi tūtohu i tautuhia."
+msgid "Permanent shelving location"
+msgstr "Tauwāhi onāianei"
 
 #: Koha/Database/Columns.pm:236
-msgid "Uniform Resource Identifier"
+msgid "Price"
 msgstr ""
 
 #: Koha/Database/Columns.pm:237
 #, fuzzy
-msgid "Koha itemtype"
-msgstr "Tētahi momo tuemi"
-
-#: Koha/Database/Columns.pm:238
-msgid "Additional subfields (XML)"
-msgstr ""
+msgid "Total renewals"
+msgstr "%s Kāore e taea te whakahou "
 
 #: Koha/Database/Columns.pm:239
-msgid "Serial enumeraton/chronology"
+msgid "Price effective from"
 msgstr ""
 
 #: Koha/Database/Columns.pm:240
-msgid "Copy number"
-msgstr "Tau tārua"
+msgid "Total holds"
+msgstr "Ngā puringa katoa"
 
 #: Koha/Database/Columns.pm:241
+#, fuzzy
+msgid "Use restrictions"
+msgstr "Whakaahuatanga kaupapa"
+
+#: Koha/Database/Columns.pm:242
+msgid "Shelving control number"
+msgstr ""
+
+#: Koha/Database/Columns.pm:243
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 #, fuzzy
 msgid "Inventory number"
 msgstr "Tau tārua"
 
-#: Koha/Database/Columns.pm:242
+#: Koha/Database/Columns.pm:244 Koha/Database/Columns.pm:263
+#: Koha/Database/Columns.pm:294
 #, fuzzy
-msgid "New status"
-msgstr "Rārangi hou"
+msgid "Modification date"
+msgstr "Rā mōnehu:"
 
-#: Koha/Database/Columns.pm:243
-msgid "Exclude from local holds priority"
+#: Koha/Database/Columns.pm:245
+msgid "Uniform Resource Identifier"
 msgstr ""
 
 #: Koha/Database/Columns.pm:246
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+msgid "Withdrawn status"
+msgstr ""
+
+#: Koha/Database/Columns.pm:247
+#, fuzzy
+msgid "Withdrawn on"
+msgstr "Kua kounu te tuemi"
+
+#: Koha/Database/Columns.pm:250
 msgid "Abstract"
 msgstr ""
 
-#: Koha/Database/Columns.pm:247 Koha/Database/Columns.pm:312
+#: Koha/Database/Columns.pm:251 Koha/Database/Columns.pm:324
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 msgid "Author"
 msgstr "Kaituhi"
 
-#: Koha/Database/Columns.pm:248 Koha/Database/Columns.pm:266
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
-#, fuzzy
-msgid "Biblio number"
-msgstr "Ngā pūkete pukapuka"
-
-#: Koha/Database/Columns.pm:249 Koha/Database/Columns.pm:315
+#: Koha/Database/Columns.pm:253 Koha/Database/Columns.pm:327
 #, fuzzy
 msgid "Copyright date"
 msgstr "Rā manatārua"
 
-#: Koha/Database/Columns.pm:251
+#: Koha/Database/Columns.pm:255
 msgid "Framework code"
 msgstr ""
 
-#: Koha/Database/Columns.pm:252
+#: Koha/Database/Columns.pm:256
 msgid "Medium"
 msgstr ""
 
-#: Koha/Database/Columns.pm:253 Koha/Database/Columns.pm:274
+#: Koha/Database/Columns.pm:257 Koha/Database/Columns.pm:287
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
 msgid "Notes"
 msgstr "Ngā tuhipoka"
 
-#: Koha/Database/Columns.pm:254
+#: Koha/Database/Columns.pm:258
 msgid "Name of part/section of a work"
 msgstr ""
 
-#: Koha/Database/Columns.pm:255
+#: Koha/Database/Columns.pm:259
 msgid "Number of part/section of a work"
 msgstr ""
 
-#: Koha/Database/Columns.pm:256
+#: Koha/Database/Columns.pm:260
 msgid "Is a serial?"
 msgstr ""
 
-#: Koha/Database/Columns.pm:257
+#: Koha/Database/Columns.pm:261
 msgid "Series title"
 msgstr ""
 
-#: Koha/Database/Columns.pm:258
+#: Koha/Database/Columns.pm:262
 msgid "Remainder of title"
 msgstr ""
 
-#: Koha/Database/Columns.pm:259
-#, fuzzy
-msgid "Modification date"
-msgstr "Rā mōnehu:"
-
-#: Koha/Database/Columns.pm:260 Koha/Database/Columns.pm:283
-#: Koha/Database/Columns.pm:323
+#: Koha/Database/Columns.pm:264 Koha/Database/Columns.pm:335
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
@@ -2447,186 +2457,199 @@ msgstr "Rā mōnehu:"
 msgid "Title"
 msgstr "Taitara"
 
-#: Koha/Database/Columns.pm:261
+#: Koha/Database/Columns.pm:265
 msgid "Uniform title"
 msgstr ""
 
-#: Koha/Database/Columns.pm:264
+#: Koha/Database/Columns.pm:268
 #, fuzzy
 msgid "Age restriction"
 msgstr "Whakaahuatanga"
 
-#: Koha/Database/Columns.pm:265
+#: Koha/Database/Columns.pm:271
 #, fuzzy
-msgid "Biblioitem number"
+msgid "Classification part"
+msgstr "Whakarōpūtanga"
+
+#: Koha/Database/Columns.pm:272
+#, fuzzy
+msgid "Item part"
 msgstr "Tau karanga tuemi"
 
-#: Koha/Database/Columns.pm:267
-msgid "Classification"
-msgstr "Whakarōpūtanga"
-
-#: Koha/Database/Columns.pm:268
+#: Koha/Database/Columns.pm:275
 #, fuzzy
-msgid "Dewey/classification"
-msgstr "Whakarōpūtanga"
+msgid "Call number suffix"
+msgstr "Tau karanga"
 
-#: Koha/Database/Columns.pm:269
+#: Koha/Database/Columns.pm:276
+msgid "Series statement"
+msgstr ""
+
+#: Koha/Database/Columns.pm:277
+msgid "Series ISSN"
+msgstr ""
+
+#: Koha/Database/Columns.pm:278
+msgid "Series volume"
+msgstr ""
+
+#: Koha/Database/Columns.pm:279
+msgid "EAN"
+msgstr ""
+
+#: Koha/Database/Columns.pm:280
+msgid "Edition responsibility"
+msgstr ""
+
+#: Koha/Database/Columns.pm:281
+msgid "Edition statement"
+msgstr ""
+
+#: Koha/Database/Columns.pm:282
 #, fuzzy
-msgid "Illustrations"
-msgstr "whakaahua"
+msgid "Other physical details"
+msgstr "Rārangi hou"
 
-#: Koha/Database/Columns.pm:270 Koha/Database/Columns.pm:316
+#: Koha/Database/Columns.pm:283 Koha/Database/Columns.pm:328
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/lateorders.tt:6
 msgid "ISBN"
 msgstr "ISBN"
 
-#: Koha/Database/Columns.pm:271
+#: Koha/Database/Columns.pm:284
 msgid "ISSN"
 msgstr "ISSN"
 
-#: Koha/Database/Columns.pm:272
+#: Koha/Database/Columns.pm:285
 #, fuzzy
 msgid "Biblio-level item type"
 msgstr "Momo mea katoa"
 
-#: Koha/Database/Columns.pm:273
+#: Koha/Database/Columns.pm:286
 msgid "LCCN"
 msgstr "LCCN"
 
-#: Koha/Database/Columns.pm:275
+#: Koha/Database/Columns.pm:288
 msgid "Number"
 msgstr "Tau"
 
-#: Koha/Database/Columns.pm:276
+#: Koha/Database/Columns.pm:289
 #, fuzzy
 msgid "Number of pages"
 msgstr "Maha o ngā puringa: "
 
-#: Koha/Database/Columns.pm:277 Koha/Database/Columns.pm:320
+#: Koha/Database/Columns.pm:290 Koha/Database/Columns.pm:332
 #, fuzzy
 msgid "Place of publication"
 msgstr "Whakaputanga:"
 
-#: Koha/Database/Columns.pm:278
+#: Koha/Database/Columns.pm:291
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 #, fuzzy
 msgid "Publication date"
 msgstr "Awhe rā whakaputa"
 
-#: Koha/Database/Columns.pm:279 Koha/Database/Columns.pm:321
+#: Koha/Database/Columns.pm:292 Koha/Database/Columns.pm:333
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Publisher"
 msgstr "Kaiwhakaputa"
 
-#: Koha/Database/Columns.pm:280
+#: Koha/Database/Columns.pm:293
 msgid "Size"
 msgstr ""
 
-#: Koha/Database/Columns.pm:281
+#: Koha/Database/Columns.pm:295
 #, fuzzy
-msgid "Sub classification"
-msgstr "Whakarōpūtanga"
+msgid "Total checkouts, all items"
+msgstr "Ngā taki atu ā-pae"
 
-#: Koha/Database/Columns.pm:284
+#: Koha/Database/Columns.pm:296
 msgid "URL"
 msgstr "URL"
 
-#: Koha/Database/Columns.pm:285
+#: Koha/Database/Columns.pm:297
 #, fuzzy
 msgid "Volume number"
 msgstr "Tau akoranga:"
 
-#: Koha/Database/Columns.pm:286
+#: Koha/Database/Columns.pm:298
 #, fuzzy
 msgid "Volume date"
 msgstr "Pukapuka"
 
-#: Koha/Database/Columns.pm:287
+#: Koha/Database/Columns.pm:299
 #, fuzzy
 msgid "Volume information"
 msgstr "Mōhiohio whakapā"
 
-#: Koha/Database/Columns.pm:290
-msgid "Statistics date and time"
-msgstr ""
-
-#: Koha/Database/Columns.pm:291 Koha/Database/Columns.pm:304
-#: Koha/Database/Columns.pm:313
+#: Koha/Database/Columns.pm:303 Koha/Database/Columns.pm:316
+#: Koha/Database/Columns.pm:325
 msgid "Library"
 msgstr "Whare pukapuka"
 
-#: Koha/Database/Columns.pm:292
-msgid "Value"
+#: Koha/Database/Columns.pm:306
+msgid "Statistics date and time"
 msgstr ""
 
-#: Koha/Database/Columns.pm:293
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
+#: Koha/Database/Columns.pm:307
 #, fuzzy
-msgid "Transaction type"
-msgstr "Rā mōnehu:"
+msgid "Interface"
+msgstr "Tuhipoka whakapā:"
 
-#: Koha/Database/Columns.pm:294
-msgid "SIP mode"
-msgstr ""
-
-#: Koha/Database/Columns.pm:295
+#: Koha/Database/Columns.pm:308
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 #, fuzzy
 msgid "Item number"
 msgstr "Tau karanga tuemi"
 
-#: Koha/Database/Columns.pm:296
-#, fuzzy
-msgid "Koha item type"
-msgstr "Tētahi momo tuemi"
+#: Koha/Database/Columns.pm:311
+msgid "SIP mode"
+msgstr ""
 
-#: Koha/Database/Columns.pm:301
+#: Koha/Database/Columns.pm:312
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
 #, fuzzy
-msgid "Interface"
-msgstr "Tuhipoka whakapā:"
+msgid "Transaction type"
+msgstr "Rā mōnehu:"
 
-#: Koha/Database/Columns.pm:306
+#: Koha/Database/Columns.pm:313
+msgid "Value"
+msgstr ""
+
+#: Koha/Database/Columns.pm:318
 #, fuzzy
 msgid "End date"
 msgstr "Rā pupuri"
 
-#: Koha/Database/Columns.pm:307
+#: Koha/Database/Columns.pm:319
 msgid "Location"
 msgstr "Tauwāhi"
 
-#: Koha/Database/Columns.pm:308
+#: Koha/Database/Columns.pm:320
 msgid "Periodicity"
 msgstr "Riterite tonutanga"
 
-#: Koha/Database/Columns.pm:309
+#: Koha/Database/Columns.pm:321
 #, fuzzy
 msgid "Start date"
 msgstr "Ūkui rā"
 
-#: Koha/Database/Columns.pm:314
+#: Koha/Database/Columns.pm:326
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #, fuzzy
 msgid "Collection title"
 msgstr "Taitara kohinga:"
 
-#: Koha/Database/Columns.pm:317
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
-#, fuzzy
-msgid "Item type"
-msgstr "Momo tuemi"
-
-#: Koha/Database/Columns.pm:318
+#: Koha/Database/Columns.pm:330
 #, fuzzy
 msgid "Note"
 msgstr "Ngā tuhipoka"
 
-#: Koha/Database/Columns.pm:319
+#: Koha/Database/Columns.pm:331
 #, fuzzy
 msgid "Patron reason"
 msgstr "Kāore i te mōhiotia"
@@ -3805,6 +3828,12 @@ msgid "Checkouts"
 msgstr "Taki atu"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
+#, fuzzy
+msgid "Item type"
+msgstr "Momo tuemi"
+
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 #, fuzzy
 msgid "Last checkout date"
 msgstr "Ūkui rā"
@@ -3861,6 +3890,11 @@ msgstr "Kaituhi"
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
 msgid "Basket num"
 msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
+#, fuzzy
+msgid "Biblio number"
+msgstr "Ngā pūkete pukapuka"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
 msgid "Fund"
@@ -8883,7 +8917,11 @@ msgid "Other:"
 msgstr "Ētahi atu ingoa:"
 
 #, fuzzy
-#~ msgid "Biblio number (internal)"
+#~ msgid "Biblioitem number"
+#~ msgstr "Tau karanga tuemi"
+
+#, fuzzy
+#~ msgid "Biblionumber (internal)"
 #~ msgstr "Ngā pūkete pukapuka"
 
 #, fuzzy
@@ -8891,8 +8929,20 @@ msgstr "Ētahi atu ingoa:"
 #~ msgstr "Ingoakaiwhakamahi:"
 
 #, fuzzy
+#~ msgid "Dewey/classification"
+#~ msgstr "Whakarōpūtanga"
+
+#, fuzzy
+#~ msgid "Illustrations"
+#~ msgstr "whakaahua"
+
+#, fuzzy
 #~ msgid "Itemtype"
 #~ msgstr "Momo tuemi"
+
+#, fuzzy
+#~ msgid "Koha itemtype"
+#~ msgstr "Tētahi momo tuemi"
 
 #, fuzzy
 #~ msgid "Patron search"
@@ -8902,6 +8952,10 @@ msgstr "Ētahi atu ingoa:"
 #~ msgctxt "citations"
 #~ msgid "Quotes"
 #~ msgstr "Ngā tuhipoka"
+
+#, fuzzy
+#~ msgid "Sub classification"
+#~ msgstr "Whakarōpūtanga"
 
 #~ msgid "Type"
 #~ msgstr "Momo"

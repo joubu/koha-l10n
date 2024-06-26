@@ -1,9 +1,9 @@
 # Compendium of nb.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.06.00.008\n"
+"Project-Id-Version: Koha 24.06.00.009\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-06-22 03:01+0000\n"
+"POT-Creation-Date: 2024-06-26 03:01+0000\n"
 "PO-Revision-Date: 2024-06-25 03:00+0000\n"
 "Last-Translator: Magnus Enger <magnus@enger.priv.no>\n"
 "Language-Team: Koha Translation Team\n"
@@ -25,7 +25,7 @@ msgstr "Feil: Kunne ikke finne tilgjengelighet for denne IDen"
 msgid "unknown"
 msgstr "ukjent"
 
-#: C4/ILSDI/Services.pm:974 Koha/Database/Columns.pm:211
+#: C4/ILSDI/Services.pm:974 Koha/Database/Columns.pm:233
 msgid "Not for loan"
 msgstr "Ikke til utlån"
 
@@ -1551,8 +1551,9 @@ msgstr "brukt av samme utøver som foregående kode"
 msgid "Basket ID (internal)"
 msgstr "Kurv-ID (internt)"
 
-#: Koha/Database/Columns.pm:65
-msgid "Biblionumber (internal)"
+#: Koha/Database/Columns.pm:65 Koha/Database/Columns.pm:202
+#: Koha/Database/Columns.pm:252 Koha/Database/Columns.pm:270
+msgid "Biblio number (internal)"
 msgstr "Postnummer (internt)"
 
 #: Koha/Database/Columns.pm:66
@@ -1603,7 +1604,7 @@ msgstr "Budsjettert kostnad, med skatt."
 msgid "Budgeted cost"
 msgstr "Budsjettert kostnad"
 
-#: Koha/Database/Columns.pm:77 Koha/Database/Columns.pm:250
+#: Koha/Database/Columns.pm:77 Koha/Database/Columns.pm:254
 msgid "Creation date"
 msgstr "Opprettelsesdato"
 
@@ -1648,7 +1649,7 @@ msgstr "Status på bestilling"
 msgid "Parent order number (internal)"
 msgstr "Overordnet bestillingsnummer (internt)"
 
-#: Koha/Database/Columns.pm:88 Koha/Database/Columns.pm:322
+#: Koha/Database/Columns.pm:88 Koha/Database/Columns.pm:334
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
@@ -1659,7 +1660,7 @@ msgstr "Antall"
 msgid "Quantity received"
 msgstr "Antall mottatt"
 
-#: Koha/Database/Columns.pm:90 Koha/Database/Columns.pm:206
+#: Koha/Database/Columns.pm:90 Koha/Database/Columns.pm:238
 msgid "Replacement price"
 msgstr "Erstatningspris"
 
@@ -1727,8 +1728,7 @@ msgstr "Skatt på bestilling"
 msgid "Tax amount on receive"
 msgstr "Skatt ved mottak"
 
-#: Koha/Database/Columns.pm:108 Koha/Database/Columns.pm:227
-#: Koha/Database/Columns.pm:282
+#: Koha/Database/Columns.pm:108
 msgid "Timestamp"
 msgstr "Timestempel"
 
@@ -1851,7 +1851,7 @@ msgstr "Alternativ adresse: Postnummer"
 msgid "Circulation note"
 msgstr "Sirkulasjonsmerknad"
 
-#: Koha/Database/Columns.pm:140 Koha/Database/Columns.pm:298
+#: Koha/Database/Columns.pm:140 Koha/Database/Columns.pm:302
 msgid "Borrower number"
 msgstr "Lånernummer"
 
@@ -1865,7 +1865,7 @@ msgstr "Hjemmebibliotek"
 msgid "Card number"
 msgstr "Kortnummer"
 
-#: Koha/Database/Columns.pm:143 Koha/Database/Columns.pm:300
+#: Koha/Database/Columns.pm:143 Koha/Database/Columns.pm:304
 msgid "Patron category"
 msgstr "Lånerkategori"
 
@@ -2104,234 +2104,246 @@ msgid "ZIP/Postal code"
 msgstr "Postnummer"
 
 #: Koha/Database/Columns.pm:200
-msgid "Biblioitem number (internal)"
-msgstr "Biblioitem-nummer (internt)"
-
-#: Koha/Database/Columns.pm:201
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
 msgid "Barcode"
 msgstr "Strekkode"
 
-#: Koha/Database/Columns.pm:202
-msgid "Date acquired"
-msgstr "Innkjøpsdato"
+#: Koha/Database/Columns.pm:201 Koha/Database/Columns.pm:269
+#, fuzzy
+msgid "Biblio item number (internal)"
+msgstr "Biblioitem-nummer (internt)"
 
 #: Koha/Database/Columns.pm:203
+msgid "Bookable"
+msgstr ""
+
+#: Koha/Database/Columns.pm:204
 msgid "Source of acquisition"
 msgstr "Kilde for innkjøp"
 
-#: Koha/Database/Columns.pm:204
-msgid "Permanent library"
-msgstr "Permanent bibliotek"
+#: Koha/Database/Columns.pm:205 Koha/Database/Columns.pm:305
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+msgid "Collection"
+msgstr "Samling"
 
-#: Koha/Database/Columns.pm:205
-msgid "Price"
-msgstr "Pris"
+#: Koha/Database/Columns.pm:206 Koha/Database/Columns.pm:273
+msgid "Koha normalized classification for sorting"
+msgstr "Koha normalisert klassifikasjon for sortering"
 
-#: Koha/Database/Columns.pm:207
-msgid "Price effective from"
-msgstr "Prisen gjelder fra"
+#: Koha/Database/Columns.pm:207 Koha/Database/Columns.pm:274
+#, fuzzy
+msgid "Source of classification or shelving scheme"
+msgstr "Klassifikasjonskilde / hylleplan"
 
 #: Koha/Database/Columns.pm:208
-msgid "Date last checked out"
-msgstr "Dato for siste utlån"
+msgid "Coded location qualifier"
+msgstr "Kodet kvalifikator for plassering"
 
 #: Koha/Database/Columns.pm:209
-msgid "Date last seen"
-msgstr "Dato sist sett"
+msgid "Copy number"
+msgstr "Kopinummer"
 
 #: Koha/Database/Columns.pm:210
-msgid "Shelving control number"
-msgstr "Hyllenummer, inventarnummer"
-
-#: Koha/Database/Columns.pm:212
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Damaged status"
 msgstr "Skadestatus"
 
-#: Koha/Database/Columns.pm:213
+#: Koha/Database/Columns.pm:211
 msgid "Damaged on"
 msgstr "Skadet den"
 
+#: Koha/Database/Columns.pm:212
+msgid "Date acquired"
+msgstr "Innkjøpsdato"
+
+#: Koha/Database/Columns.pm:213
+msgid "Date last checked out"
+msgstr "Dato for siste utlån"
+
 #: Koha/Database/Columns.pm:214
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-msgid "Lost status"
-msgstr "Status for tapt"
+msgid "Date last seen"
+msgstr "Dato sist sett"
 
 #: Koha/Database/Columns.pm:215
-msgid "Lost on"
-msgstr "Tapt den"
+msgid "Deleted on"
+msgstr "Slettet den"
 
 #: Koha/Database/Columns.pm:216
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-msgid "Withdrawn status"
-msgstr "Tilbaketrekkingsstatus"
+msgid "Serial enumeraton/chronology"
+msgstr "Periodikanummerering/-kronologi"
 
 #: Koha/Database/Columns.pm:217
-msgid "Withdrawn on"
-msgstr "Trukket tilbake den"
+msgid "Exclude from local holds priority"
+msgstr "Utelat fra lokal reservasjonsprioritet"
 
-#: Koha/Database/Columns.pm:218 Koha/Database/Columns.pm:305
+#: Koha/Database/Columns.pm:218
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-msgid "Call number"
-msgstr "Hyllesignatur"
+msgid "Current library"
+msgstr "Nåværende bibliotek"
 
 #: Koha/Database/Columns.pm:219
-msgid "Coded location qualifier"
-msgstr "Kodet kvalifikator for plassering"
+msgid "Permanent library"
+msgstr "Permanent bibliotek"
 
 #: Koha/Database/Columns.pm:220
 msgid "Total checkouts"
 msgstr "Totalt antall utlån"
 
-#: Koha/Database/Columns.pm:221
-msgid "Total renewals"
-msgstr "Antall fornyinger"
+#: Koha/Database/Columns.pm:221 Koha/Database/Columns.pm:317
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+msgid "Call number"
+msgstr "Hyllesignatur"
 
 #: Koha/Database/Columns.pm:222
-msgid "Total holds"
-msgstr "Reservasjoner totalt"
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+msgid "Lost status"
+msgstr "Status for tapt"
 
 #: Koha/Database/Columns.pm:223
-msgid "Use restrictions"
-msgstr "Bruk begrensninger"
+msgid "Lost on"
+msgstr "Tapt den"
 
 #: Koha/Database/Columns.pm:224
 msgid "Public note"
 msgstr "Offentlig merknad"
 
 #: Koha/Database/Columns.pm:226
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-msgid "Current library"
-msgstr "Nåværende bibliotek"
+#, fuzzy
+msgid "Koha item number (autogenerated)"
+msgstr "Biblioitem-nummer (internt)"
+
+#: Koha/Database/Columns.pm:227 Koha/Database/Columns.pm:309
+#: Koha/Database/Columns.pm:329
+msgid "Koha item type"
+msgstr "Koha eksemplartype"
 
 #: Koha/Database/Columns.pm:228
-msgid "Deleted on"
-msgstr "Slettet den"
+#, fuzzy
+msgid "Total local uses"
+msgstr "Reservasjoner totalt"
 
-#: Koha/Database/Columns.pm:229 Koha/Database/Columns.pm:297
+#: Koha/Database/Columns.pm:229 Koha/Database/Columns.pm:310
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Shelving location"
 msgstr "Hylleplassering"
 
 #: Koha/Database/Columns.pm:230
-msgid "Permanent shelving location"
-msgstr "Permanent hylleplassering"
+msgid "Materials specified"
+msgstr "Spesifiserte materialer"
 
 #: Koha/Database/Columns.pm:231
+msgid "Additional subfields (XML)"
+msgstr "Ekstra delfelt (XML)"
+
+#: Koha/Database/Columns.pm:232
+msgid "New status"
+msgstr "Ny status"
+
+#: Koha/Database/Columns.pm:234
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Due date"
 msgstr "Forfallsdato"
 
-#: Koha/Database/Columns.pm:232
-msgid "Source of classification / shelving scheme"
-msgstr "Klassifikasjonskilde / hylleplan"
-
-#: Koha/Database/Columns.pm:233
-msgid "Koha normalized classification for sorting"
-msgstr "Koha normalisert klassifikasjon for sortering"
-
-#: Koha/Database/Columns.pm:234 Koha/Database/Columns.pm:299
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-msgid "Collection"
-msgstr "Samling"
-
 #: Koha/Database/Columns.pm:235
-msgid "Materials specified"
-msgstr "Spesifiserte materialer"
+msgid "Permanent shelving location"
+msgstr "Permanent hylleplassering"
 
 #: Koha/Database/Columns.pm:236
-msgid "Uniform Resource Identifier"
-msgstr "Uniform Resource Identifier"
+msgid "Price"
+msgstr "Pris"
 
 #: Koha/Database/Columns.pm:237
-msgid "Koha itemtype"
-msgstr "Koha eksemplartype"
-
-#: Koha/Database/Columns.pm:238
-msgid "Additional subfields (XML)"
-msgstr "Ekstra delfelt (XML)"
+msgid "Total renewals"
+msgstr "Antall fornyinger"
 
 #: Koha/Database/Columns.pm:239
-msgid "Serial enumeraton/chronology"
-msgstr "Periodikanummerering/-kronologi"
+msgid "Price effective from"
+msgstr "Prisen gjelder fra"
 
 #: Koha/Database/Columns.pm:240
-msgid "Copy number"
-msgstr "Kopinummer"
+msgid "Total holds"
+msgstr "Reservasjoner totalt"
 
 #: Koha/Database/Columns.pm:241
+msgid "Use restrictions"
+msgstr "Bruk begrensninger"
+
+#: Koha/Database/Columns.pm:242
+msgid "Shelving control number"
+msgstr "Hyllenummer, inventarnummer"
+
+#: Koha/Database/Columns.pm:243
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Inventory number"
 msgstr "Inventarnummer"
 
-#: Koha/Database/Columns.pm:242
-msgid "New status"
-msgstr "Ny status"
+#: Koha/Database/Columns.pm:244 Koha/Database/Columns.pm:263
+#: Koha/Database/Columns.pm:294
+msgid "Modification date"
+msgstr "Dato for endring"
 
-#: Koha/Database/Columns.pm:243
-msgid "Exclude from local holds priority"
-msgstr "Utelat fra lokal reservasjonsprioritet"
+#: Koha/Database/Columns.pm:245
+msgid "Uniform Resource Identifier"
+msgstr "Uniform Resource Identifier"
 
 #: Koha/Database/Columns.pm:246
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+msgid "Withdrawn status"
+msgstr "Tilbaketrekkingsstatus"
+
+#: Koha/Database/Columns.pm:247
+msgid "Withdrawn on"
+msgstr "Trukket tilbake den"
+
+#: Koha/Database/Columns.pm:250
 msgid "Abstract"
 msgstr "Sammendrag"
 
-#: Koha/Database/Columns.pm:247 Koha/Database/Columns.pm:312
+#: Koha/Database/Columns.pm:251 Koha/Database/Columns.pm:324
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 msgid "Author"
 msgstr "Forfatter"
 
-#: Koha/Database/Columns.pm:248 Koha/Database/Columns.pm:266
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
-msgid "Biblio number"
-msgstr "Postnummer"
-
-#: Koha/Database/Columns.pm:249 Koha/Database/Columns.pm:315
+#: Koha/Database/Columns.pm:253 Koha/Database/Columns.pm:327
 msgid "Copyright date"
 msgstr "Opphavsrettsår"
 
-#: Koha/Database/Columns.pm:251
+#: Koha/Database/Columns.pm:255
 msgid "Framework code"
 msgstr "Rammeverkskode"
 
-#: Koha/Database/Columns.pm:252
+#: Koha/Database/Columns.pm:256
 msgid "Medium"
 msgstr "Medium"
 
-#: Koha/Database/Columns.pm:253 Koha/Database/Columns.pm:274
+#: Koha/Database/Columns.pm:257 Koha/Database/Columns.pm:287
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
 msgid "Notes"
 msgstr "Merknader"
 
-#: Koha/Database/Columns.pm:254
+#: Koha/Database/Columns.pm:258
 msgid "Name of part/section of a work"
 msgstr "Navn på del av verk"
 
-#: Koha/Database/Columns.pm:255
+#: Koha/Database/Columns.pm:259
 msgid "Number of part/section of a work"
 msgstr "Nummer på del av verk"
 
-#: Koha/Database/Columns.pm:256
+#: Koha/Database/Columns.pm:260
 msgid "Is a serial?"
 msgstr "Er periodikum?"
 
-#: Koha/Database/Columns.pm:257
+#: Koha/Database/Columns.pm:261
 msgid "Series title"
 msgstr "Serietittel"
 
-#: Koha/Database/Columns.pm:258
+#: Koha/Database/Columns.pm:262
 msgid "Remainder of title"
 msgstr "Resten av tittelen"
 
-#: Koha/Database/Columns.pm:259
-msgid "Modification date"
-msgstr "Dato for endring"
-
-#: Koha/Database/Columns.pm:260 Koha/Database/Columns.pm:283
-#: Koha/Database/Columns.pm:323
+#: Koha/Database/Columns.pm:264 Koha/Database/Columns.pm:335
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
@@ -2340,166 +2352,189 @@ msgstr "Dato for endring"
 msgid "Title"
 msgstr "Tittel"
 
-#: Koha/Database/Columns.pm:261
+#: Koha/Database/Columns.pm:265
 msgid "Uniform title"
 msgstr "Standardtittel"
 
-#: Koha/Database/Columns.pm:264
+#: Koha/Database/Columns.pm:268
 msgid "Age restriction"
 msgstr "Aldersbegrensning"
 
-#: Koha/Database/Columns.pm:265
-msgid "Biblioitem number"
-msgstr "Biblioitem-nummer"
-
-#: Koha/Database/Columns.pm:267
-msgid "Classification"
+#: Koha/Database/Columns.pm:271
+#, fuzzy
+msgid "Classification part"
 msgstr "Klassifikasjon"
 
-#: Koha/Database/Columns.pm:268
-msgid "Dewey/classification"
-msgstr "Dewey/klassifikasjon"
+#: Koha/Database/Columns.pm:272
+#, fuzzy
+msgid "Item part"
+msgstr "Eksemplarnummer"
 
-#: Koha/Database/Columns.pm:269
-msgid "Illustrations"
-msgstr "Illustrasjoner"
+#: Koha/Database/Columns.pm:275
+#, fuzzy
+msgid "Call number suffix"
+msgstr "Hyllesignatur"
 
-#: Koha/Database/Columns.pm:270 Koha/Database/Columns.pm:316
+#: Koha/Database/Columns.pm:276
+#, fuzzy
+msgid "Series statement"
+msgstr "Serietittel"
+
+#: Koha/Database/Columns.pm:277
+#, fuzzy
+msgid "Series ISSN"
+msgstr "Serietittel"
+
+#: Koha/Database/Columns.pm:278
+#, fuzzy
+msgid "Series volume"
+msgstr "Serietittel"
+
+#: Koha/Database/Columns.pm:279
+msgid "EAN"
+msgstr ""
+
+#: Koha/Database/Columns.pm:280
+msgid "Edition responsibility"
+msgstr ""
+
+#: Koha/Database/Columns.pm:281
+#, fuzzy
+msgid "Edition statement"
+msgstr "Ekstra innhold"
+
+#: Koha/Database/Columns.pm:282
+#, fuzzy
+msgid "Other physical details"
+msgstr "Leverandørens fysiske adresse"
+
+#: Koha/Database/Columns.pm:283 Koha/Database/Columns.pm:328
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/lateorders.tt:6
 msgid "ISBN"
 msgstr "ISBN"
 
-#: Koha/Database/Columns.pm:271
+#: Koha/Database/Columns.pm:284
 msgid "ISSN"
 msgstr "ISSN"
 
-#: Koha/Database/Columns.pm:272
+#: Koha/Database/Columns.pm:285
 msgid "Biblio-level item type"
 msgstr "Eksemplartype på postnivå"
 
-#: Koha/Database/Columns.pm:273
+#: Koha/Database/Columns.pm:286
 msgid "LCCN"
 msgstr "LCCN (Library of Congress Control Number)"
 
-#: Koha/Database/Columns.pm:275
+#: Koha/Database/Columns.pm:288
 msgid "Number"
 msgstr "Nummer"
 
-#: Koha/Database/Columns.pm:276
+#: Koha/Database/Columns.pm:289
 msgid "Number of pages"
 msgstr "Antall sider"
 
-#: Koha/Database/Columns.pm:277 Koha/Database/Columns.pm:320
+#: Koha/Database/Columns.pm:290 Koha/Database/Columns.pm:332
 msgid "Place of publication"
 msgstr "Utgivelsessted"
 
-#: Koha/Database/Columns.pm:278
+#: Koha/Database/Columns.pm:291
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Publication date"
 msgstr "Utgivelsesdato"
 
-#: Koha/Database/Columns.pm:279 Koha/Database/Columns.pm:321
+#: Koha/Database/Columns.pm:292 Koha/Database/Columns.pm:333
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Publisher"
 msgstr "Utgiver"
 
-#: Koha/Database/Columns.pm:280
+#: Koha/Database/Columns.pm:293
 msgid "Size"
 msgstr "Størrelse"
 
-#: Koha/Database/Columns.pm:281
-msgid "Sub classification"
-msgstr "Underklassifikasjon"
+#: Koha/Database/Columns.pm:295
+#, fuzzy
+msgid "Total checkouts, all items"
+msgstr "Totalt antall utlån"
 
-#: Koha/Database/Columns.pm:284
+#: Koha/Database/Columns.pm:296
 msgid "URL"
 msgstr "URL-adresse"
 
-#: Koha/Database/Columns.pm:285
+#: Koha/Database/Columns.pm:297
 msgid "Volume number"
 msgstr "Bind nummer"
 
-#: Koha/Database/Columns.pm:286
+#: Koha/Database/Columns.pm:298
 msgid "Volume date"
 msgstr "Binddato"
 
-#: Koha/Database/Columns.pm:287
+#: Koha/Database/Columns.pm:299
 msgid "Volume information"
 msgstr "Bindinformasjon"
 
-#: Koha/Database/Columns.pm:290
-msgid "Statistics date and time"
-msgstr "Statistikk dato og tid"
-
-#: Koha/Database/Columns.pm:291 Koha/Database/Columns.pm:304
-#: Koha/Database/Columns.pm:313
+#: Koha/Database/Columns.pm:303 Koha/Database/Columns.pm:316
+#: Koha/Database/Columns.pm:325
 msgid "Library"
 msgstr "Bibliotek"
 
-#: Koha/Database/Columns.pm:292
-msgid "Value"
-msgstr "Verdi"
+#: Koha/Database/Columns.pm:306
+msgid "Statistics date and time"
+msgstr "Statistikk dato og tid"
 
-#: Koha/Database/Columns.pm:293
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
-msgid "Transaction type"
-msgstr "Transaksjonstype"
-
-#: Koha/Database/Columns.pm:294
-msgid "SIP mode"
-msgstr "SIP-modus"
-
-#: Koha/Database/Columns.pm:295
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-msgid "Item number"
-msgstr "Eksemplarnummer"
-
-#: Koha/Database/Columns.pm:296
-msgid "Koha item type"
-msgstr "Koha eksemplartype"
-
-#: Koha/Database/Columns.pm:301
+#: Koha/Database/Columns.pm:307
 #, fuzzy
 msgid "Interface"
 msgstr "Intern merknad"
 
-#: Koha/Database/Columns.pm:306
+#: Koha/Database/Columns.pm:308
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+msgid "Item number"
+msgstr "Eksemplarnummer"
+
+#: Koha/Database/Columns.pm:311
+msgid "SIP mode"
+msgstr "SIP-modus"
+
+#: Koha/Database/Columns.pm:312
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
+msgid "Transaction type"
+msgstr "Transaksjonstype"
+
+#: Koha/Database/Columns.pm:313
+msgid "Value"
+msgstr "Verdi"
+
+#: Koha/Database/Columns.pm:318
 msgid "End date"
 msgstr "Sluttdato"
 
-#: Koha/Database/Columns.pm:307
+#: Koha/Database/Columns.pm:319
 msgid "Location"
 msgstr "Plassering"
 
-#: Koha/Database/Columns.pm:308
+#: Koha/Database/Columns.pm:320
 msgid "Periodicity"
 msgstr "Periodisitet (oppgitt utgivelsesfrekvens)"
 
-#: Koha/Database/Columns.pm:309
+#: Koha/Database/Columns.pm:321
 msgid "Start date"
 msgstr "Startdato"
 
-#: Koha/Database/Columns.pm:314
+#: Koha/Database/Columns.pm:326
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 msgid "Collection title"
 msgstr "Samlingstittel"
 
-#: Koha/Database/Columns.pm:317
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
-msgid "Item type"
-msgstr "Eksemplartype"
-
-#: Koha/Database/Columns.pm:318
+#: Koha/Database/Columns.pm:330
 msgid "Note"
 msgstr "Merknad"
 
-#: Koha/Database/Columns.pm:319
+#: Koha/Database/Columns.pm:331
 msgid "Patron reason"
 msgstr "Grunn til låner"
 
@@ -3664,6 +3699,11 @@ msgid "Checkouts"
 msgstr "Utlån"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
+msgid "Item type"
+msgstr "Eksemplartype"
+
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 #, fuzzy
 msgid "Last checkout date"
 msgstr "Dato for siste oppdatering"
@@ -3711,6 +3751,10 @@ msgstr "Godkjent av"
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
 msgid "Basket num"
 msgstr "Kurvnummer"
+
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
+msgid "Biblio number"
+msgstr "Postnummer"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
 msgid "Fund"
@@ -8667,7 +8711,10 @@ msgctxt "gender"
 msgid "Other:"
 msgstr "annet"
 
-#~ msgid "Biblio number (internal)"
+#~ msgid "Biblioitem number"
+#~ msgstr "Biblioitem-nummer"
+
+#~ msgid "Biblionumber (internal)"
 #~ msgstr "Postnummer (internt)"
 
 #, fuzzy
@@ -8678,15 +8725,24 @@ msgstr "annet"
 #~ msgid "Confirm deletion of cash register ''{cash_register}''"
 #~ msgstr "Bekreft sletting av sted '{city}'"
 
+#~ msgid "Dewey/classification"
+#~ msgstr "Dewey/klassifikasjon"
+
 #, perl-brace-format
 #~ msgid "Holds waiting over {count} days:"
 #~ msgstr "Reservasjoner som har ventet mer enn {count} dager:"
+
+#~ msgid "Illustrations"
+#~ msgstr "Illustrasjoner"
 
 #~ msgid "Item number (internal)"
 #~ msgstr "Eksemplarnummer (internt)"
 
 #~ msgid "Itemtype"
 #~ msgstr "Eksemplartype"
+
+#~ msgid "Koha itemtype"
+#~ msgstr "Koha eksemplartype"
 
 #, fuzzy
 #~ msgid "Patron search"
@@ -8695,6 +8751,9 @@ msgstr "annet"
 #~ msgctxt "citations"
 #~ msgid "Quotes"
 #~ msgstr "Sitater"
+
+#~ msgid "Sub classification"
+#~ msgstr "Underklassifikasjon"
 
 #~ msgid "Type"
 #~ msgstr "Type"

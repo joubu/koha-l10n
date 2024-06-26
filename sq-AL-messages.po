@@ -1,9 +1,9 @@
 # Compendium of sq.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.06.00.008\n"
+"Project-Id-Version: Koha 24.06.00.009\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-06-22 03:01+0000\n"
+"POT-Creation-Date: 2024-06-26 03:01+0000\n"
 "PO-Revision-Date: 2022-05-01 12:03-0300\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Koha Translation Team\n"
@@ -25,7 +25,7 @@ msgstr ""
 msgid "unknown"
 msgstr "Panjohur"
 
-#: C4/ILSDI/Services.pm:974 Koha/Database/Columns.pm:211
+#: C4/ILSDI/Services.pm:974 Koha/Database/Columns.pm:233
 #, fuzzy
 msgid "Not for loan"
 msgstr "Nuk mund të huazohet %s"
@@ -1569,9 +1569,10 @@ msgstr ""
 msgid "Basket ID (internal)"
 msgstr ""
 
-#: Koha/Database/Columns.pm:65
+#: Koha/Database/Columns.pm:65 Koha/Database/Columns.pm:202
+#: Koha/Database/Columns.pm:252 Koha/Database/Columns.pm:270
 #, fuzzy
-msgid "Biblionumber (internal)"
+msgid "Biblio number (internal)"
 msgstr "Rekordet mbi titujt"
 
 #: Koha/Database/Columns.pm:66
@@ -1628,7 +1629,7 @@ msgstr ""
 msgid "Budgeted cost"
 msgstr ""
 
-#: Koha/Database/Columns.pm:77 Koha/Database/Columns.pm:250
+#: Koha/Database/Columns.pm:77 Koha/Database/Columns.pm:254
 #, fuzzy
 msgid "Creation date"
 msgstr "Data e skadencës:"
@@ -1677,7 +1678,7 @@ msgstr "Listë e re"
 msgid "Parent order number (internal)"
 msgstr ""
 
-#: Koha/Database/Columns.pm:88 Koha/Database/Columns.pm:322
+#: Koha/Database/Columns.pm:88 Koha/Database/Columns.pm:334
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
@@ -1689,7 +1690,7 @@ msgstr "Identiteti"
 msgid "Quantity received"
 msgstr ""
 
-#: Koha/Database/Columns.pm:90 Koha/Database/Columns.pm:206
+#: Koha/Database/Columns.pm:90 Koha/Database/Columns.pm:238
 msgid "Replacement price"
 msgstr ""
 
@@ -1757,8 +1758,7 @@ msgstr ""
 msgid "Tax amount on receive"
 msgstr ""
 
-#: Koha/Database/Columns.pm:108 Koha/Database/Columns.pm:227
-#: Koha/Database/Columns.pm:282
+#: Koha/Database/Columns.pm:108
 msgid "Timestamp"
 msgstr ""
 
@@ -1904,7 +1904,7 @@ msgstr "Adresë alternative"
 msgid "Circulation note"
 msgstr "%s Circulation note:"
 
-#: Koha/Database/Columns.pm:140 Koha/Database/Columns.pm:298
+#: Koha/Database/Columns.pm:140 Koha/Database/Columns.pm:302
 #, fuzzy
 msgid "Borrower number"
 msgstr "borrowernumber"
@@ -1920,7 +1920,7 @@ msgstr "Biblioteka kryesore"
 msgid "Card number"
 msgstr "Numri i kartës:"
 
-#: Koha/Database/Columns.pm:143 Koha/Database/Columns.pm:300
+#: Koha/Database/Columns.pm:143 Koha/Database/Columns.pm:304
 msgid "Patron category"
 msgstr ""
 
@@ -2194,110 +2194,114 @@ msgid "ZIP/Postal code"
 msgstr "ZIP/Kod postar:"
 
 #: Koha/Database/Columns.pm:200
-#, fuzzy
-msgid "Biblioitem number (internal)"
-msgstr "Rekordet mbi titujt"
-
-#: Koha/Database/Columns.pm:201
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
 msgid "Barcode"
 msgstr "Barkodi"
 
-#: Koha/Database/Columns.pm:202
+#: Koha/Database/Columns.pm:201 Koha/Database/Columns.pm:269
 #, fuzzy
-msgid "Date acquired"
-msgstr "Data e shtimit"
+msgid "Biblio item number (internal)"
+msgstr "Rekordet mbi titujt"
 
 #: Koha/Database/Columns.pm:203
-msgid "Source of acquisition"
+msgid "Bookable"
 msgstr ""
 
 #: Koha/Database/Columns.pm:204
+msgid "Source of acquisition"
+msgstr ""
+
+#: Koha/Database/Columns.pm:205 Koha/Database/Columns.pm:305
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+msgid "Collection"
+msgstr "Koleksioni"
+
+#: Koha/Database/Columns.pm:206 Koha/Database/Columns.pm:273
+msgid "Koha normalized classification for sorting"
+msgstr ""
+
+#: Koha/Database/Columns.pm:207 Koha/Database/Columns.pm:274
 #, fuzzy
-msgid "Permanent library"
-msgstr "Biblioteka kryesore"
-
-#: Koha/Database/Columns.pm:205
-msgid "Price"
-msgstr ""
-
-#: Koha/Database/Columns.pm:207
-msgid "Price effective from"
-msgstr ""
+msgid "Source of classification or shelving scheme"
+msgstr "Klasifikimi"
 
 #: Koha/Database/Columns.pm:208
-#, fuzzy
-msgid "Date last checked out"
-msgstr "Titulli dhënë në dorëzim"
+msgid "Coded location qualifier"
+msgstr ""
 
 #: Koha/Database/Columns.pm:209
-msgid "Date last seen"
-msgstr ""
+msgid "Copy number"
+msgstr "Numri i kopjes"
 
 #: Koha/Database/Columns.pm:210
-msgid "Shelving control number"
-msgstr ""
-
-#: Koha/Database/Columns.pm:212
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 #, fuzzy
 msgid "Damaged status"
 msgstr "Tag statusin këtu."
 
-#: Koha/Database/Columns.pm:213
+#: Koha/Database/Columns.pm:211
 #, fuzzy
 msgid "Damaged on"
 msgstr "Vendosur në"
 
-#: Koha/Database/Columns.pm:214
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+#: Koha/Database/Columns.pm:212
 #, fuzzy
-msgid "Lost status"
-msgstr "Vendndodhja (Status)"
+msgid "Date acquired"
+msgstr "Data e shtimit"
 
-#: Koha/Database/Columns.pm:215
-msgid "Lost on"
+#: Koha/Database/Columns.pm:213
+#, fuzzy
+msgid "Date last checked out"
+msgstr "Titulli dhënë në dorëzim"
+
+#: Koha/Database/Columns.pm:214
+msgid "Date last seen"
 msgstr ""
 
+#: Koha/Database/Columns.pm:215
+#, fuzzy
+msgid "Deleted on"
+msgstr "Vendosur në"
+
 #: Koha/Database/Columns.pm:216
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-msgid "Withdrawn status"
+msgid "Serial enumeraton/chronology"
 msgstr ""
 
 #: Koha/Database/Columns.pm:217
-#, fuzzy
-msgid "Withdrawn on"
-msgstr "Titulli i tërhequr"
+msgid "Exclude from local holds priority"
+msgstr ""
 
-#: Koha/Database/Columns.pm:218 Koha/Database/Columns.pm:305
+#: Koha/Database/Columns.pm:218
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-msgid "Call number"
-msgstr "Numri i regjistrit"
+#, fuzzy
+msgid "Current library"
+msgstr "Biblioteka kryesore"
 
 #: Koha/Database/Columns.pm:219
-msgid "Coded location qualifier"
-msgstr ""
+#, fuzzy
+msgid "Permanent library"
+msgstr "Biblioteka kryesore"
 
 #: Koha/Database/Columns.pm:220
 #, fuzzy
 msgid "Total checkouts"
 msgstr "Dhënie në dorëzim pranë bibliotekës"
 
-#: Koha/Database/Columns.pm:221
-#, fuzzy
-msgid "Total renewals"
-msgstr "%s Jo i rifreskueshem"
+#: Koha/Database/Columns.pm:221 Koha/Database/Columns.pm:317
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+msgid "Call number"
+msgstr "Numri i regjistrit"
 
 #: Koha/Database/Columns.pm:222
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 #, fuzzy
-msgid "Total holds"
-msgstr "Vlera totale"
+msgid "Lost status"
+msgstr "Vendndodhja (Status)"
 
 #: Koha/Database/Columns.pm:223
-#, fuzzy
-msgid "Use restrictions"
-msgstr "Përshkrimi"
+msgid "Lost on"
+msgstr ""
 
 #: Koha/Database/Columns.pm:224
 #, fuzzy
@@ -2305,17 +2309,22 @@ msgid "Public note"
 msgstr "Publike"
 
 #: Koha/Database/Columns.pm:226
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 #, fuzzy
-msgid "Current library"
-msgstr "Biblioteka kryesore"
+msgid "Koha item number (autogenerated)"
+msgstr "Rekordet mbi titujt"
+
+#: Koha/Database/Columns.pm:227 Koha/Database/Columns.pm:309
+#: Koha/Database/Columns.pm:329
+#, fuzzy
+msgid "Koha item type"
+msgstr "Çdo tip"
 
 #: Koha/Database/Columns.pm:228
 #, fuzzy
-msgid "Deleted on"
-msgstr "Vendosur në"
+msgid "Total local uses"
+msgstr "Vlera totale"
 
-#: Koha/Database/Columns.pm:229 Koha/Database/Columns.pm:297
+#: Koha/Database/Columns.pm:229 Koha/Database/Columns.pm:310
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 #, fuzzy
 msgid "Shelving location"
@@ -2323,131 +2332,132 @@ msgstr "Vendndodhja aktuale"
 
 #: Koha/Database/Columns.pm:230
 #, fuzzy
-msgid "Permanent shelving location"
-msgstr "Vendndodhja aktuale"
+msgid "Materials specified"
+msgstr "Nuk u specifikua asnjë tag."
 
 #: Koha/Database/Columns.pm:231
+msgid "Additional subfields (XML)"
+msgstr ""
+
+#: Koha/Database/Columns.pm:232
+#, fuzzy
+msgid "New status"
+msgstr "Listë e re"
+
+#: Koha/Database/Columns.pm:234
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 #, fuzzy
 msgid "Due date"
 msgstr "Pastro datën"
 
-#: Koha/Database/Columns.pm:232
-msgid "Source of classification / shelving scheme"
-msgstr ""
-
-#: Koha/Database/Columns.pm:233
-msgid "Koha normalized classification for sorting"
-msgstr ""
-
-#: Koha/Database/Columns.pm:234 Koha/Database/Columns.pm:299
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-msgid "Collection"
-msgstr "Koleksioni"
-
 #: Koha/Database/Columns.pm:235
 #, fuzzy
-msgid "Materials specified"
-msgstr "Nuk u specifikua asnjë tag."
+msgid "Permanent shelving location"
+msgstr "Vendndodhja aktuale"
 
 #: Koha/Database/Columns.pm:236
-msgid "Uniform Resource Identifier"
+msgid "Price"
 msgstr ""
 
 #: Koha/Database/Columns.pm:237
 #, fuzzy
-msgid "Koha itemtype"
-msgstr "Çdo tip"
-
-#: Koha/Database/Columns.pm:238
-msgid "Additional subfields (XML)"
-msgstr ""
+msgid "Total renewals"
+msgstr "%s Jo i rifreskueshem"
 
 #: Koha/Database/Columns.pm:239
-msgid "Serial enumeraton/chronology"
+msgid "Price effective from"
 msgstr ""
 
 #: Koha/Database/Columns.pm:240
-msgid "Copy number"
-msgstr "Numri i kopjes"
+#, fuzzy
+msgid "Total holds"
+msgstr "Vlera totale"
 
 #: Koha/Database/Columns.pm:241
+#, fuzzy
+msgid "Use restrictions"
+msgstr "Përshkrimi"
+
+#: Koha/Database/Columns.pm:242
+msgid "Shelving control number"
+msgstr ""
+
+#: Koha/Database/Columns.pm:243
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 #, fuzzy
 msgid "Inventory number"
 msgstr "Numri i kopjes"
 
-#: Koha/Database/Columns.pm:242
+#: Koha/Database/Columns.pm:244 Koha/Database/Columns.pm:263
+#: Koha/Database/Columns.pm:294
 #, fuzzy
-msgid "New status"
-msgstr "Listë e re"
+msgid "Modification date"
+msgstr "Data e skadencës:"
 
-#: Koha/Database/Columns.pm:243
-msgid "Exclude from local holds priority"
+#: Koha/Database/Columns.pm:245
+msgid "Uniform Resource Identifier"
 msgstr ""
 
 #: Koha/Database/Columns.pm:246
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+msgid "Withdrawn status"
+msgstr ""
+
+#: Koha/Database/Columns.pm:247
+#, fuzzy
+msgid "Withdrawn on"
+msgstr "Titulli i tërhequr"
+
+#: Koha/Database/Columns.pm:250
 msgid "Abstract"
 msgstr ""
 
-#: Koha/Database/Columns.pm:247 Koha/Database/Columns.pm:312
+#: Koha/Database/Columns.pm:251 Koha/Database/Columns.pm:324
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 msgid "Author"
 msgstr "Autori"
 
-#: Koha/Database/Columns.pm:248 Koha/Database/Columns.pm:266
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
-#, fuzzy
-msgid "Biblio number"
-msgstr "Rekordet mbi titujt"
-
-#: Koha/Database/Columns.pm:249 Koha/Database/Columns.pm:315
+#: Koha/Database/Columns.pm:253 Koha/Database/Columns.pm:327
 #, fuzzy
 msgid "Copyright date"
 msgstr "Data e të drejtës së autorësisë"
 
-#: Koha/Database/Columns.pm:251
+#: Koha/Database/Columns.pm:255
 #, fuzzy
 msgid "Framework code"
 msgstr "%s korniza"
 
-#: Koha/Database/Columns.pm:252
+#: Koha/Database/Columns.pm:256
 msgid "Medium"
 msgstr ""
 
-#: Koha/Database/Columns.pm:253 Koha/Database/Columns.pm:274
+#: Koha/Database/Columns.pm:257 Koha/Database/Columns.pm:287
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
 msgid "Notes"
 msgstr "Shënime"
 
-#: Koha/Database/Columns.pm:254
+#: Koha/Database/Columns.pm:258
 msgid "Name of part/section of a work"
 msgstr ""
 
-#: Koha/Database/Columns.pm:255
+#: Koha/Database/Columns.pm:259
 msgid "Number of part/section of a work"
 msgstr ""
 
-#: Koha/Database/Columns.pm:256
+#: Koha/Database/Columns.pm:260
 msgid "Is a serial?"
 msgstr ""
 
-#: Koha/Database/Columns.pm:257
+#: Koha/Database/Columns.pm:261
 msgid "Series title"
 msgstr ""
 
-#: Koha/Database/Columns.pm:258
+#: Koha/Database/Columns.pm:262
 msgid "Remainder of title"
 msgstr ""
 
-#: Koha/Database/Columns.pm:259
-#, fuzzy
-msgid "Modification date"
-msgstr "Data e skadencës:"
-
-#: Koha/Database/Columns.pm:260 Koha/Database/Columns.pm:283
-#: Koha/Database/Columns.pm:323
+#: Koha/Database/Columns.pm:264 Koha/Database/Columns.pm:335
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
@@ -2456,188 +2466,201 @@ msgstr "Data e skadencës:"
 msgid "Title"
 msgstr "Titulli"
 
-#: Koha/Database/Columns.pm:261
+#: Koha/Database/Columns.pm:265
 msgid "Uniform title"
 msgstr ""
 
-#: Koha/Database/Columns.pm:264
+#: Koha/Database/Columns.pm:268
 #, fuzzy
 msgid "Age restriction"
 msgstr "Përshkrimi"
 
-#: Koha/Database/Columns.pm:265
+#: Koha/Database/Columns.pm:271
 #, fuzzy
-msgid "Biblioitem number"
+msgid "Classification part"
+msgstr "Klasifikimi"
+
+#: Koha/Database/Columns.pm:272
+#, fuzzy
+msgid "Item part"
 msgstr "Numri i regjistrit i titullit"
 
-#: Koha/Database/Columns.pm:267
-msgid "Classification"
-msgstr "Klasifikimi"
-
-#: Koha/Database/Columns.pm:268
+#: Koha/Database/Columns.pm:275
 #, fuzzy
-msgid "Dewey/classification"
-msgstr "Klasifikimi"
+msgid "Call number suffix"
+msgstr "Numri i regjistrit"
 
-#: Koha/Database/Columns.pm:269
+#: Koha/Database/Columns.pm:276
+msgid "Series statement"
+msgstr ""
+
+#: Koha/Database/Columns.pm:277
+msgid "Series ISSN"
+msgstr ""
+
+#: Koha/Database/Columns.pm:278
+msgid "Series volume"
+msgstr ""
+
+#: Koha/Database/Columns.pm:279
+msgid "EAN"
+msgstr ""
+
+#: Koha/Database/Columns.pm:280
+msgid "Edition responsibility"
+msgstr ""
+
+#: Koha/Database/Columns.pm:281
+msgid "Edition statement"
+msgstr ""
+
+#: Koha/Database/Columns.pm:282
 #, fuzzy
-msgid "Illustrations"
-msgstr "Përshëndetja:"
+msgid "Other physical details"
+msgstr "Listë e re"
 
-#: Koha/Database/Columns.pm:270 Koha/Database/Columns.pm:316
+#: Koha/Database/Columns.pm:283 Koha/Database/Columns.pm:328
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/lateorders.tt:6
 msgid "ISBN"
 msgstr "ISBN"
 
-#: Koha/Database/Columns.pm:271
+#: Koha/Database/Columns.pm:284
 msgid "ISSN"
 msgstr "ISSN"
 
-#: Koha/Database/Columns.pm:272
+#: Koha/Database/Columns.pm:285
 #, fuzzy
 msgid "Biblio-level item type"
 msgstr "Të gjithë tipet"
 
-#: Koha/Database/Columns.pm:273
+#: Koha/Database/Columns.pm:286
 msgid "LCCN"
 msgstr "LCCN"
 
-#: Koha/Database/Columns.pm:275
+#: Koha/Database/Columns.pm:288
 msgid "Number"
 msgstr "Numri"
 
-#: Koha/Database/Columns.pm:276
+#: Koha/Database/Columns.pm:289
 #, fuzzy
 msgid "Number of pages"
 msgstr "Numri i kopjeve: "
 
-#: Koha/Database/Columns.pm:277 Koha/Database/Columns.pm:320
+#: Koha/Database/Columns.pm:290 Koha/Database/Columns.pm:332
 #, fuzzy
 msgid "Place of publication"
 msgstr "Publikimi:"
 
-#: Koha/Database/Columns.pm:278
+#: Koha/Database/Columns.pm:291
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 #, fuzzy
 msgid "Publication date"
 msgstr "Periudha kohore e publikimit"
 
-#: Koha/Database/Columns.pm:279 Koha/Database/Columns.pm:321
+#: Koha/Database/Columns.pm:292 Koha/Database/Columns.pm:333
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Publisher"
 msgstr "Botuesi"
 
-#: Koha/Database/Columns.pm:280
+#: Koha/Database/Columns.pm:293
 msgid "Size"
 msgstr ""
 
-#: Koha/Database/Columns.pm:281
+#: Koha/Database/Columns.pm:295
 #, fuzzy
-msgid "Sub classification"
-msgstr "Klasifikimi"
+msgid "Total checkouts, all items"
+msgstr "Dhënie në dorëzim pranë bibliotekës"
 
-#: Koha/Database/Columns.pm:284
+#: Koha/Database/Columns.pm:296
 #, fuzzy
 msgid "URL"
 msgstr "URL(s)"
 
-#: Koha/Database/Columns.pm:285
+#: Koha/Database/Columns.pm:297
 #, fuzzy
 msgid "Volume number"
 msgstr "Numri i kursit:"
 
-#: Koha/Database/Columns.pm:286
+#: Koha/Database/Columns.pm:298
 #, fuzzy
 msgid "Volume date"
 msgstr "Pastro datën"
 
-#: Koha/Database/Columns.pm:287
+#: Koha/Database/Columns.pm:299
 #, fuzzy
 msgid "Volume information"
 msgstr "Informacione mbi kontaktin"
 
-#: Koha/Database/Columns.pm:290
-msgid "Statistics date and time"
-msgstr ""
-
-#: Koha/Database/Columns.pm:291 Koha/Database/Columns.pm:304
-#: Koha/Database/Columns.pm:313
+#: Koha/Database/Columns.pm:303 Koha/Database/Columns.pm:316
+#: Koha/Database/Columns.pm:325
 msgid "Library"
 msgstr "Biblioteka"
 
-#: Koha/Database/Columns.pm:292
-msgid "Value"
+#: Koha/Database/Columns.pm:306
+msgid "Statistics date and time"
 msgstr ""
 
-#: Koha/Database/Columns.pm:293
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
+#: Koha/Database/Columns.pm:307
 #, fuzzy
-msgid "Transaction type"
-msgstr "Data e skadencës:"
+msgid "Interface"
+msgstr "Shënim kontakti:"
 
-#: Koha/Database/Columns.pm:294
-msgid "SIP mode"
-msgstr ""
-
-#: Koha/Database/Columns.pm:295
+#: Koha/Database/Columns.pm:308
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 #, fuzzy
 msgid "Item number"
 msgstr "Numri i regjistrit i titullit"
 
-#: Koha/Database/Columns.pm:296
-#, fuzzy
-msgid "Koha item type"
-msgstr "Çdo tip"
+#: Koha/Database/Columns.pm:311
+msgid "SIP mode"
+msgstr ""
 
-#: Koha/Database/Columns.pm:301
+#: Koha/Database/Columns.pm:312
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
 #, fuzzy
-msgid "Interface"
-msgstr "Shënim kontakti:"
+msgid "Transaction type"
+msgstr "Data e skadencës:"
 
-#: Koha/Database/Columns.pm:306
+#: Koha/Database/Columns.pm:313
+msgid "Value"
+msgstr ""
+
+#: Koha/Database/Columns.pm:318
 #, fuzzy
 msgid "End date"
 msgstr "%s %s Data e mbarimit: "
 
-#: Koha/Database/Columns.pm:307
+#: Koha/Database/Columns.pm:319
 msgid "Location"
 msgstr "Vendndodhja"
 
-#: Koha/Database/Columns.pm:308
+#: Koha/Database/Columns.pm:320
 msgid "Periodicity"
 msgstr ""
 
-#: Koha/Database/Columns.pm:309
+#: Koha/Database/Columns.pm:321
 #, fuzzy
 msgid "Start date"
 msgstr "Pastro datën"
 
-#: Koha/Database/Columns.pm:314
+#: Koha/Database/Columns.pm:326
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #, fuzzy
 msgid "Collection title"
 msgstr "Titulli i koleksionit:"
 
-#: Koha/Database/Columns.pm:317
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
-#, fuzzy
-msgid "Item type"
-msgstr "Lloji i materialit"
-
-#: Koha/Database/Columns.pm:318
+#: Koha/Database/Columns.pm:330
 #, fuzzy
 msgid "Note"
 msgstr "Shënime"
 
 # Patrons
-#: Koha/Database/Columns.pm:319
+#: Koha/Database/Columns.pm:331
 #, fuzzy
 msgid "Patron reason"
 msgstr "Adhérents"
@@ -3816,6 +3839,12 @@ msgid "Checkouts"
 msgstr "Dhënë në dorëzim"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
+#, fuzzy
+msgid "Item type"
+msgstr "Lloji i materialit"
+
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 #, fuzzy
 msgid "Last checkout date"
 msgstr "Pastro datën"
@@ -3873,6 +3902,11 @@ msgstr "Autori"
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
 msgid "Basket num"
 msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
+#, fuzzy
+msgid "Biblio number"
+msgstr "Rekordet mbi titujt"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
 msgid "Fund"
@@ -8909,7 +8943,11 @@ msgid "Other:"
 msgstr "Emra të tjerë:"
 
 #, fuzzy
-#~ msgid "Biblio number (internal)"
+#~ msgid "Biblioitem number"
+#~ msgstr "Numri i regjistrit i titullit"
+
+#, fuzzy
+#~ msgid "Biblionumber (internal)"
 #~ msgstr "Rekordet mbi titujt"
 
 #, fuzzy
@@ -8917,8 +8955,20 @@ msgstr "Emra të tjerë:"
 #~ msgstr "Përdoruesi:"
 
 #, fuzzy
+#~ msgid "Dewey/classification"
+#~ msgstr "Klasifikimi"
+
+#, fuzzy
+#~ msgid "Illustrations"
+#~ msgstr "Përshëndetja:"
+
+#, fuzzy
 #~ msgid "Itemtype"
 #~ msgstr "Lloji i materialit"
+
+#, fuzzy
+#~ msgid "Koha itemtype"
+#~ msgstr "Çdo tip"
 
 # Patrons
 #, fuzzy
@@ -8929,6 +8979,10 @@ msgstr "Emra të tjerë:"
 #~ msgctxt "citations"
 #~ msgid "Quotes"
 #~ msgstr "Shënime"
+
+#, fuzzy
+#~ msgid "Sub classification"
+#~ msgstr "Klasifikimi"
 
 #~ msgid "Type"
 #~ msgstr "Shtyp"

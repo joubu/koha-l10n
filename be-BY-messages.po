@@ -1,9 +1,9 @@
 # Compendium of be.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.06.00.008\n"
+"Project-Id-Version: Koha 24.06.00.009\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-06-22 03:01+0000\n"
+"POT-Creation-Date: 2024-06-26 03:01+0000\n"
 "PO-Revision-Date: 2022-05-01 08:19-0300\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Koha Translation Team\n"
@@ -28,7 +28,7 @@ msgstr ""
 msgid "unknown"
 msgstr "неизвестно"
 
-#: C4/ILSDI/Services.pm:974 Koha/Database/Columns.pm:211
+#: C4/ILSDI/Services.pm:974 Koha/Database/Columns.pm:233
 msgid "Not for loan"
 msgstr "Не для ссуды"
 
@@ -1575,9 +1575,10 @@ msgstr ""
 msgid "Basket ID (internal)"
 msgstr ""
 
-#: Koha/Database/Columns.pm:65
+#: Koha/Database/Columns.pm:65 Koha/Database/Columns.pm:202
+#: Koha/Database/Columns.pm:252 Koha/Database/Columns.pm:270
 #, fuzzy
-msgid "Biblionumber (internal)"
+msgid "Biblio number (internal)"
 msgstr "№ библиогр. записи: "
 
 #: Koha/Database/Columns.pm:66
@@ -1634,7 +1635,7 @@ msgstr ""
 msgid "Budgeted cost"
 msgstr ""
 
-#: Koha/Database/Columns.pm:77 Koha/Database/Columns.pm:250
+#: Koha/Database/Columns.pm:77 Koha/Database/Columns.pm:254
 msgid "Creation date"
 msgstr "Дата создания"
 
@@ -1684,7 +1685,7 @@ msgstr "Без состояния"
 msgid "Parent order number (internal)"
 msgstr "№ библиогр. записи: "
 
-#: Koha/Database/Columns.pm:88 Koha/Database/Columns.pm:322
+#: Koha/Database/Columns.pm:88 Koha/Database/Columns.pm:334
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
@@ -1696,7 +1697,7 @@ msgstr "Количество: "
 msgid "Quantity received"
 msgstr ""
 
-#: Koha/Database/Columns.pm:90 Koha/Database/Columns.pm:206
+#: Koha/Database/Columns.pm:90 Koha/Database/Columns.pm:238
 msgid "Replacement price"
 msgstr "Цена для замены"
 
@@ -1766,8 +1767,7 @@ msgstr ""
 msgid "Tax amount on receive"
 msgstr ""
 
-#: Koha/Database/Columns.pm:108 Koha/Database/Columns.pm:227
-#: Koha/Database/Columns.pm:282
+#: Koha/Database/Columns.pm:108
 #, fuzzy
 msgid "Timestamp"
 msgstr "Максимальное время ожидания"
@@ -1912,7 +1912,7 @@ msgstr "Запасной адрес"
 msgid "Circulation note"
 msgstr "Примечание для оборота: "
 
-#: Koha/Database/Columns.pm:140 Koha/Database/Columns.pm:298
+#: Koha/Database/Columns.pm:140 Koha/Database/Columns.pm:302
 msgid "Borrower number"
 msgstr "Номер абонента библиотеки"
 
@@ -1926,7 +1926,7 @@ msgstr "Исходная библиотека"
 msgid "Card number"
 msgstr "Номер читательского билета"
 
-#: Koha/Database/Columns.pm:143 Koha/Database/Columns.pm:300
+#: Koha/Database/Columns.pm:143 Koha/Database/Columns.pm:304
 msgid "Patron category"
 msgstr "Категория посетителя"
 
@@ -2198,113 +2198,117 @@ msgid "ZIP/Postal code"
 msgstr ""
 
 #: Koha/Database/Columns.pm:200
-#, fuzzy
-msgid "Biblioitem number (internal)"
-msgstr "Ранг/НомераБиблЕд"
-
-#: Koha/Database/Columns.pm:201
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
 msgid "Barcode"
 msgstr "Штрих-код"
 
-#: Koha/Database/Columns.pm:202
+#: Koha/Database/Columns.pm:201 Koha/Database/Columns.pm:269
 #, fuzzy
-msgid "Date acquired"
-msgstr "Дата прибытия "
+msgid "Biblio item number (internal)"
+msgstr "Ранг/НомераБиблЕд"
 
 #: Koha/Database/Columns.pm:203
+msgid "Bookable"
+msgstr ""
+
+#: Koha/Database/Columns.pm:204
 #, fuzzy
 msgid "Source of acquisition"
 msgstr "Претензия о поступлении"
 
-#: Koha/Database/Columns.pm:204
+#: Koha/Database/Columns.pm:205 Koha/Database/Columns.pm:305
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+msgid "Collection"
+msgstr "Собрание"
+
+#: Koha/Database/Columns.pm:206 Koha/Database/Columns.pm:273
 #, fuzzy
-msgid "Permanent library"
-msgstr "с любой библиотеки"
+msgid "Koha normalized classification for sorting"
+msgstr "Изменение источника классификации"
 
-#: Koha/Database/Columns.pm:205
-msgid "Price"
-msgstr "Цена"
-
-#: Koha/Database/Columns.pm:207
-msgid "Price effective from"
-msgstr ""
+#: Koha/Database/Columns.pm:207 Koha/Database/Columns.pm:274
+#, fuzzy
+msgid "Source of classification or shelving scheme"
+msgstr "Изменение источника классификации"
 
 #: Koha/Database/Columns.pm:208
-#, fuzzy
-msgid "Date last checked out"
-msgstr "Выданные экземпляры"
+msgid "Coded location qualifier"
+msgstr ""
 
 #: Koha/Database/Columns.pm:209
-msgid "Date last seen"
-msgstr "Дата когда последний раз просмотренно"
+msgid "Copy number"
+msgstr "Порядковий номер комплекту/примірника"
 
 #: Koha/Database/Columns.pm:210
-#, fuzzy
-msgid "Shelving control number"
-msgstr "Общее расположение полки"
-
-#: Koha/Database/Columns.pm:212
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 #, fuzzy
 msgid "Damaged status"
 msgstr "Статус повреждения:  "
 
-#: Koha/Database/Columns.pm:213
+#: Koha/Database/Columns.pm:211
 #, fuzzy
 msgid "Damaged on"
 msgstr "Повреждено ("
 
-#: Koha/Database/Columns.pm:214
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+#: Koha/Database/Columns.pm:212
 #, fuzzy
-msgid "Lost status"
-msgstr "Состояние потери: "
+msgid "Date acquired"
+msgstr "Дата прибытия "
+
+#: Koha/Database/Columns.pm:213
+#, fuzzy
+msgid "Date last checked out"
+msgstr "Выданные экземпляры"
+
+#: Koha/Database/Columns.pm:214
+msgid "Date last seen"
+msgstr "Дата когда последний раз просмотренно"
 
 #: Koha/Database/Columns.pm:215
 #, fuzzy
-msgid "Lost on"
-msgstr "Потеряно ("
+msgid "Deleted on"
+msgstr "Повреждено ("
 
 #: Koha/Database/Columns.pm:216
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 #, fuzzy
-msgid "Withdrawn status"
-msgstr "Изъято ("
+msgid "Serial enumeraton/chronology"
+msgstr "Нумерация сериаль.изд.: "
 
 #: Koha/Database/Columns.pm:217
-#, fuzzy
-msgid "Withdrawn on"
-msgstr "Изъято ("
+msgid "Exclude from local holds priority"
+msgstr ""
 
-#: Koha/Database/Columns.pm:218 Koha/Database/Columns.pm:305
+#: Koha/Database/Columns.pm:218
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-msgid "Call number"
-msgstr "Шифр хранения"
+#, fuzzy
+msgid "Current library"
+msgstr "Текущая библиотека: %s"
 
 #: Koha/Database/Columns.pm:219
-msgid "Coded location qualifier"
-msgstr ""
+#, fuzzy
+msgid "Permanent library"
+msgstr "с любой библиотеки"
 
 #: Koha/Database/Columns.pm:220
 msgid "Total checkouts"
 msgstr "Выдач всего"
 
-#: Koha/Database/Columns.pm:221
-#, fuzzy
-msgid "Total renewals"
-msgstr "Текущие продолжения: "
+#: Koha/Database/Columns.pm:221 Koha/Database/Columns.pm:317
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+msgid "Call number"
+msgstr "Шифр хранения"
 
 #: Koha/Database/Columns.pm:222
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 #, fuzzy
-msgid "Total holds"
-msgstr "Полная стоимость"
+msgid "Lost status"
+msgstr "Состояние потери: "
 
 #: Koha/Database/Columns.pm:223
 #, fuzzy
-msgid "Use restrictions"
-msgstr "Описания"
+msgid "Lost on"
+msgstr "Потеряно ("
 
 # Общедоступная заметка:
 # (длинное)
@@ -2314,151 +2318,156 @@ msgid "Public note"
 msgstr "Общедоступн. заметка:"
 
 #: Koha/Database/Columns.pm:226
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 #, fuzzy
-msgid "Current library"
-msgstr "Текущая библиотека: %s"
+msgid "Koha item number (autogenerated)"
+msgstr "Ранг/НомераБиблЕд"
+
+#: Koha/Database/Columns.pm:227 Koha/Database/Columns.pm:309
+#: Koha/Database/Columns.pm:329
+#, fuzzy
+msgid "Koha item type"
+msgstr "Каманда Кохи"
 
 #: Koha/Database/Columns.pm:228
 #, fuzzy
-msgid "Deleted on"
-msgstr "Повреждено ("
+msgid "Total local uses"
+msgstr "Полная стоимость"
 
-#: Koha/Database/Columns.pm:229 Koha/Database/Columns.pm:297
+#: Koha/Database/Columns.pm:229 Koha/Database/Columns.pm:310
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Shelving location"
 msgstr "Общее расположение полки"
 
 #: Koha/Database/Columns.pm:230
-#, fuzzy
-msgid "Permanent shelving location"
-msgstr "Общее расположение полки"
-
-# --Дата возвращения (ибо=return date)
-#: Koha/Database/Columns.pm:231
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-msgid "Due date"
-msgstr "Ожидается на дату"
-
-#: Koha/Database/Columns.pm:232
-#, fuzzy
-msgid "Source of classification / shelving scheme"
-msgstr "Изменение источника классификации"
-
-#: Koha/Database/Columns.pm:233
-#, fuzzy
-msgid "Koha normalized classification for sorting"
-msgstr "Изменение источника классификации"
-
-#: Koha/Database/Columns.pm:234 Koha/Database/Columns.pm:299
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-msgid "Collection"
-msgstr "Собрание"
-
-#: Koha/Database/Columns.pm:235
 msgid "Materials specified"
 msgstr "Указание материалов"
 
-#: Koha/Database/Columns.pm:236
-#, fuzzy
-msgid "Uniform Resource Identifier"
-msgstr "Уникальный идентификатор: "
-
-#: Koha/Database/Columns.pm:237
-#, fuzzy
-msgid "Koha itemtype"
-msgstr "Каманда Кохи"
-
-#: Koha/Database/Columns.pm:238
+#: Koha/Database/Columns.pm:231
 #, fuzzy
 msgid "Additional subfields (XML)"
 msgstr "Редактировать подполя"
 
-#: Koha/Database/Columns.pm:239
+#: Koha/Database/Columns.pm:232
 #, fuzzy
-msgid "Serial enumeraton/chronology"
-msgstr "Нумерация сериаль.изд.: "
+msgid "New status"
+msgstr "Без состояния"
+
+# --Дата возвращения (ибо=return date)
+#: Koha/Database/Columns.pm:234
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+msgid "Due date"
+msgstr "Ожидается на дату"
+
+#: Koha/Database/Columns.pm:235
+#, fuzzy
+msgid "Permanent shelving location"
+msgstr "Общее расположение полки"
+
+#: Koha/Database/Columns.pm:236
+msgid "Price"
+msgstr "Цена"
+
+#: Koha/Database/Columns.pm:237
+#, fuzzy
+msgid "Total renewals"
+msgstr "Текущие продолжения: "
+
+#: Koha/Database/Columns.pm:239
+msgid "Price effective from"
+msgstr ""
 
 #: Koha/Database/Columns.pm:240
-msgid "Copy number"
-msgstr "Порядковий номер комплекту/примірника"
+#, fuzzy
+msgid "Total holds"
+msgstr "Полная стоимость"
 
 #: Koha/Database/Columns.pm:241
+#, fuzzy
+msgid "Use restrictions"
+msgstr "Описания"
+
+#: Koha/Database/Columns.pm:242
+#, fuzzy
+msgid "Shelving control number"
+msgstr "Общее расположение полки"
+
+#: Koha/Database/Columns.pm:243
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 #, fuzzy
 msgid "Inventory number"
 msgstr "Номер счёта-фактуры: "
 
-#: Koha/Database/Columns.pm:242
+#: Koha/Database/Columns.pm:244 Koha/Database/Columns.pm:263
+#: Koha/Database/Columns.pm:294
 #, fuzzy
-msgid "New status"
-msgstr "Без состояния"
+msgid "Modification date"
+msgstr "Протокол изменений"
 
-#: Koha/Database/Columns.pm:243
-msgid "Exclude from local holds priority"
-msgstr ""
+#: Koha/Database/Columns.pm:245
+#, fuzzy
+msgid "Uniform Resource Identifier"
+msgstr "Уникальный идентификатор: "
 
 #: Koha/Database/Columns.pm:246
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+#, fuzzy
+msgid "Withdrawn status"
+msgstr "Изъято ("
+
+#: Koha/Database/Columns.pm:247
+#, fuzzy
+msgid "Withdrawn on"
+msgstr "Изъято ("
+
+#: Koha/Database/Columns.pm:250
 msgid "Abstract"
 msgstr ""
 
-#: Koha/Database/Columns.pm:247 Koha/Database/Columns.pm:312
+#: Koha/Database/Columns.pm:251 Koha/Database/Columns.pm:324
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 msgid "Author"
 msgstr "Автор"
 
-#: Koha/Database/Columns.pm:248 Koha/Database/Columns.pm:266
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
-#, fuzzy
-msgid "Biblio number"
-msgstr "№ библиогр. записи: "
-
-#: Koha/Database/Columns.pm:249 Koha/Database/Columns.pm:315
+#: Koha/Database/Columns.pm:253 Koha/Database/Columns.pm:327
 #, fuzzy
 msgid "Copyright date"
 msgstr "Дата авторского права"
 
-#: Koha/Database/Columns.pm:251
+#: Koha/Database/Columns.pm:255
 msgid "Framework code"
 msgstr "Код структуры"
 
-#: Koha/Database/Columns.pm:252
+#: Koha/Database/Columns.pm:256
 msgid "Medium"
 msgstr ""
 
-#: Koha/Database/Columns.pm:253 Koha/Database/Columns.pm:274
+#: Koha/Database/Columns.pm:257 Koha/Database/Columns.pm:287
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
 msgid "Notes"
 msgstr "Заметки "
 
-#: Koha/Database/Columns.pm:254
+#: Koha/Database/Columns.pm:258
 msgid "Name of part/section of a work"
 msgstr ""
 
-#: Koha/Database/Columns.pm:255
+#: Koha/Database/Columns.pm:259
 msgid "Number of part/section of a work"
 msgstr ""
 
-#: Koha/Database/Columns.pm:256
+#: Koha/Database/Columns.pm:260
 msgid "Is a serial?"
 msgstr ""
 
-#: Koha/Database/Columns.pm:257
+#: Koha/Database/Columns.pm:261
 msgid "Series title"
 msgstr ""
 
-#: Koha/Database/Columns.pm:258
+#: Koha/Database/Columns.pm:262
 msgid "Remainder of title"
 msgstr ""
 
-#: Koha/Database/Columns.pm:259
-#, fuzzy
-msgid "Modification date"
-msgstr "Протокол изменений"
-
-#: Koha/Database/Columns.pm:260 Koha/Database/Columns.pm:283
-#: Koha/Database/Columns.pm:323
+#: Koha/Database/Columns.pm:264 Koha/Database/Columns.pm:335
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
@@ -2467,188 +2476,201 @@ msgstr "Протокол изменений"
 msgid "Title"
 msgstr "Заглавие"
 
-#: Koha/Database/Columns.pm:261
+#: Koha/Database/Columns.pm:265
 msgid "Uniform title"
 msgstr ""
 
-#: Koha/Database/Columns.pm:264
+#: Koha/Database/Columns.pm:268
 #, fuzzy
 msgid "Age restriction"
 msgstr "Добавить описание"
 
-#: Koha/Database/Columns.pm:265
+#: Koha/Database/Columns.pm:271
 #, fuzzy
-msgid "Biblioitem number"
-msgstr "Ранг/НомераБиблЕд"
-
-#: Koha/Database/Columns.pm:267
-msgid "Classification"
+msgid "Classification part"
 msgstr "Классификация"
 
-#: Koha/Database/Columns.pm:268
+#: Koha/Database/Columns.pm:272
 #, fuzzy
-msgid "Dewey/classification"
-msgstr "Классификация"
+msgid "Item part"
+msgstr "Шифр хранения экземпляра"
 
-#: Koha/Database/Columns.pm:269
+#: Koha/Database/Columns.pm:275
 #, fuzzy
-msgid "Illustrations"
-msgstr "Иллюстрации"
+msgid "Call number suffix"
+msgstr "Шифр хранения"
 
-#: Koha/Database/Columns.pm:270 Koha/Database/Columns.pm:316
+#: Koha/Database/Columns.pm:276
+msgid "Series statement"
+msgstr ""
+
+#: Koha/Database/Columns.pm:277
+msgid "Series ISSN"
+msgstr ""
+
+#: Koha/Database/Columns.pm:278
+msgid "Series volume"
+msgstr ""
+
+#: Koha/Database/Columns.pm:279
+msgid "EAN"
+msgstr ""
+
+#: Koha/Database/Columns.pm:280
+msgid "Edition responsibility"
+msgstr ""
+
+#: Koha/Database/Columns.pm:281
+msgid "Edition statement"
+msgstr ""
+
+#: Koha/Database/Columns.pm:282
+#, fuzzy
+msgid "Other physical details"
+msgstr "Без состояния"
+
+#: Koha/Database/Columns.pm:283 Koha/Database/Columns.pm:328
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/lateorders.tt:6
 msgid "ISBN"
 msgstr "ISBN"
 
-#: Koha/Database/Columns.pm:271
+#: Koha/Database/Columns.pm:284
 msgid "ISSN"
 msgstr "ISSN"
 
-#: Koha/Database/Columns.pm:272
+#: Koha/Database/Columns.pm:285
 #, fuzzy
 msgid "Biblio-level item type"
 msgstr "Все типы единиц"
 
-#: Koha/Database/Columns.pm:273
+#: Koha/Database/Columns.pm:286
 msgid "LCCN"
 msgstr "LCCN (ш.х.БК)"
 
-#: Koha/Database/Columns.pm:275
+#: Koha/Database/Columns.pm:288
 msgid "Number"
 msgstr "Номер"
 
-#: Koha/Database/Columns.pm:276
+#: Koha/Database/Columns.pm:289
 #, fuzzy
 msgid "Number of pages"
 msgstr "Количество недель: "
 
 # 110^a - является изданием, публикуемым от имени конференции
-#: Koha/Database/Columns.pm:277 Koha/Database/Columns.pm:320
+#: Koha/Database/Columns.pm:290 Koha/Database/Columns.pm:332
 #, fuzzy
 msgid "Place of publication"
 msgstr "материалы конференций, съездов и т.д."
 
-#: Koha/Database/Columns.pm:278
+#: Koha/Database/Columns.pm:291
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Publication date"
 msgstr "Дата публикации"
 
-#: Koha/Database/Columns.pm:279 Koha/Database/Columns.pm:321
+#: Koha/Database/Columns.pm:292 Koha/Database/Columns.pm:333
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Publisher"
 msgstr "Издатель"
 
-#: Koha/Database/Columns.pm:280
+#: Koha/Database/Columns.pm:293
 msgid "Size"
 msgstr ""
 
-#: Koha/Database/Columns.pm:281
+#: Koha/Database/Columns.pm:295
 #, fuzzy
-msgid "Sub classification"
-msgstr "Классификация"
+msgid "Total checkouts, all items"
+msgstr "Выдач всего"
 
-#: Koha/Database/Columns.pm:284
+#: Koha/Database/Columns.pm:296
 #, fuzzy
 msgid "URL"
 msgstr "URL-ссылка(и)"
 
-#: Koha/Database/Columns.pm:285
+#: Koha/Database/Columns.pm:297
 #, fuzzy
 msgid "Volume number"
 msgstr "Номер выпуска"
 
 # --Дата возвращения (ибо=return date)
-#: Koha/Database/Columns.pm:286
+#: Koha/Database/Columns.pm:298
 #, fuzzy
 msgid "Volume date"
 msgstr "Ожидается на дату"
 
-#: Koha/Database/Columns.pm:287
+#: Koha/Database/Columns.pm:299
 #, fuzzy
 msgid "Volume information"
 msgstr "Календарная информация"
 
-#: Koha/Database/Columns.pm:290
+#: Koha/Database/Columns.pm:303 Koha/Database/Columns.pm:316
+#: Koha/Database/Columns.pm:325
+msgid "Library"
+msgstr "Библиотека"
+
+#: Koha/Database/Columns.pm:306
 #, fuzzy
 msgid "Statistics date and time"
 msgstr "Мастера статистики"
 
-#: Koha/Database/Columns.pm:291 Koha/Database/Columns.pm:304
-#: Koha/Database/Columns.pm:313
-msgid "Library"
-msgstr "Библиотека"
-
-#: Koha/Database/Columns.pm:292
-msgid "Value"
-msgstr "Значение"
-
-#: Koha/Database/Columns.pm:293
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
+#: Koha/Database/Columns.pm:307
 #, fuzzy
-msgid "Transaction type"
-msgstr "Дата создания"
+msgid "Interface"
+msgstr "Внутреннее примечание: "
 
-#: Koha/Database/Columns.pm:294
-msgid "SIP mode"
-msgstr ""
-
-#: Koha/Database/Columns.pm:295
+#: Koha/Database/Columns.pm:308
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 #, fuzzy
 msgid "Item number"
 msgstr "Шифр хранения экземпляра"
 
-#: Koha/Database/Columns.pm:296
-#, fuzzy
-msgid "Koha item type"
-msgstr "Каманда Кохи"
+#: Koha/Database/Columns.pm:311
+msgid "SIP mode"
+msgstr ""
 
-#: Koha/Database/Columns.pm:301
+#: Koha/Database/Columns.pm:312
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
 #, fuzzy
-msgid "Interface"
-msgstr "Внутреннее примечание: "
+msgid "Transaction type"
+msgstr "Дата создания"
 
-#: Koha/Database/Columns.pm:306
+#: Koha/Database/Columns.pm:313
+msgid "Value"
+msgstr "Значение"
+
+#: Koha/Database/Columns.pm:318
 msgid "End date"
 msgstr "Конечная дата"
 
-#: Koha/Database/Columns.pm:307
+#: Koha/Database/Columns.pm:319
 msgid "Location"
 msgstr "Расположение"
 
-#: Koha/Database/Columns.pm:308
+#: Koha/Database/Columns.pm:320
 msgid "Periodicity"
 msgstr "Периодичность"
 
-#: Koha/Database/Columns.pm:309
+#: Koha/Database/Columns.pm:321
 msgid "Start date"
 msgstr "Дата начала"
 
-#: Koha/Database/Columns.pm:314
+#: Koha/Database/Columns.pm:326
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #, fuzzy
 msgid "Collection title"
 msgstr "Название собрания: "
 
-#: Koha/Database/Columns.pm:317
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
-#, fuzzy
-msgid "Item type"
-msgstr "Тип единицы"
-
-#: Koha/Database/Columns.pm:318
+#: Koha/Database/Columns.pm:330
 #, fuzzy
 msgid "Note"
 msgstr "Заметки "
 
 # Patrons
-#: Koha/Database/Columns.pm:319
+#: Koha/Database/Columns.pm:331
 #, fuzzy
 msgid "Patron reason"
 msgstr "Посетители"
@@ -3827,6 +3849,12 @@ msgid "Checkouts"
 msgstr "Выдача"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
+#, fuzzy
+msgid "Item type"
+msgstr "Тип единицы"
+
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 #, fuzzy
 msgid "Last checkout date"
 msgstr "Дата начала"
@@ -3884,6 +3912,11 @@ msgstr "Автор"
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
 msgid "Basket num"
 msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
+#, fuzzy
+msgid "Biblio number"
+msgstr "№ библиогр. записи: "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
 msgid "Fund"
@@ -8932,7 +8965,11 @@ msgid "Other:"
 msgstr "%s Другое имя: "
 
 #, fuzzy
-#~ msgid "Biblio number (internal)"
+#~ msgid "Biblioitem number"
+#~ msgstr "Ранг/НомераБиблЕд"
+
+#, fuzzy
+#~ msgid "Biblionumber (internal)"
 #~ msgstr "№ библиогр. записи: "
 
 #, fuzzy
@@ -8940,11 +8977,23 @@ msgstr "%s Другое имя: "
 #~ msgstr "Імя карыстальніка: "
 
 #, fuzzy
+#~ msgid "Dewey/classification"
+#~ msgstr "Классификация"
+
+#, fuzzy
+#~ msgid "Illustrations"
+#~ msgstr "Иллюстрации"
+
+#, fuzzy
 #~ msgid "Item number (internal)"
 #~ msgstr "№ библиогр. записи: "
 
 #~ msgid "Itemtype"
 #~ msgstr "Тип единицы"
+
+#, fuzzy
+#~ msgid "Koha itemtype"
+#~ msgstr "Каманда Кохи"
 
 # Patrons
 #, fuzzy
@@ -8955,6 +9004,10 @@ msgstr "%s Другое имя: "
 #~ msgctxt "citations"
 #~ msgid "Quotes"
 #~ msgstr "Заметки "
+
+#, fuzzy
+#~ msgid "Sub classification"
+#~ msgstr "Классификация"
 
 #~ msgid "Type"
 #~ msgstr "Тип "
