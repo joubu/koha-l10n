@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Koha 24.05.01.000\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-06-28 04:07+0000\n"
+"POT-Creation-Date: 2024-07-11 03:07+0000\n"
 "PO-Revision-Date: 2022-05-01 10:33-0300\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Koha Translation Team\n"
@@ -700,7 +700,7 @@ msgstr "예약"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:294
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:604
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:606
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:138
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:139
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-topissues.tt:86
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:335
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:674
@@ -1799,7 +1799,7 @@ msgstr "보내기"
 
 #. A
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-authorities.inc:14
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:137
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:138
 #, c-format
 msgid "Term"
 msgstr "용어"
@@ -2184,7 +2184,7 @@ msgstr "나에게 온 메시지"
 msgid "Written on %s by %s"
 msgstr "Written on %s by %s"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-note.inc:14
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-note.inc:15
 #, c-format
 msgid "Dismiss"
 msgstr ""
@@ -5811,6 +5811,7 @@ msgstr "%s이 레코드에는 항목이 없습니다.%s "
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:519
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:583
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:839
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
 #, fuzzy
 msgid "No item was selected"
 msgstr "선택된 구입희망신청이 없습니다"
@@ -10090,7 +10091,7 @@ msgstr "법률논문 "
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:93
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:96
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:100
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:162
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:164
 #, c-format
 msgid "Title:"
 msgstr "표제:"
@@ -11895,7 +11896,7 @@ msgstr "발행/판권년: 구-신 순으로"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:330
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:624
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:626
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:139
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:140
 #, c-format
 msgid "Date added"
 msgstr "날짜 추가"
@@ -12688,12 +12689,12 @@ msgstr "이미지가 성공적으로 업로드되었습니다"
 msgid "%s %stag%stags%s successfully deleted."
 msgstr "이미지가 성공적으로 삭제되었습니다"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:133
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:134
 #, fuzzy, c-format
 msgid "Your tags"
 msgstr "내 태그"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:151
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:153
 #, c-format
 msgid "Tag:"
 msgstr "태그:"
@@ -12701,7 +12702,7 @@ msgstr "태그:"
 #. %1$s:  ELSE 
 #. %2$s:  MY_TAG.term | html 
 #. %3$s:  END 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:153
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:155
 #, fuzzy, c-format
 msgid "%s %s (not approved) %s "
 msgstr "%s %s (%s 취소) %s "
@@ -12712,33 +12713,62 @@ msgstr "%s %s (%s 취소) %s "
 #. %4$s:  END 
 #. %5$s:  END # /IF MY_TAG.XSLTBloc 
 #. %6$s:  INCLUDE 'title-actions-menu.inc' items=MY_TAG 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:162
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:164
 #, fuzzy, c-format
 msgid "%s %s by %s %s %s %s "
 msgstr "%s 저자 %s %s %s "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:172
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:174
 #, c-format
 msgid "Date added:"
 msgstr "추가된 날짜:"
 
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:178
+#, fuzzy, c-format
+msgid "Remove tag"
+msgstr "제거"
+
 #. INPUT type=submit
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:182
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:186
 #, fuzzy
-msgid "Delete selected tags"
-msgstr "선택한 항목 삭제"
+msgid "Remove selected tags"
+msgstr "선택한 자료들 지우기"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:194
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
 #, fuzzy
-msgid "Are you sure you want to delete the selected tag(s)?"
-msgstr "정말로 선택한 뉴스를 삭제하시겠습니까?"
+msgid "Are you sure you want to remove the selected tag from this title?"
+msgstr "정말로 목록에서 이 항목들을 삭제하시겠습니까?"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:194
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
 #, fuzzy
-msgid "Please select a tag to delete."
-msgstr "적어도 하나의 항목을 선택해주세요."
+msgid "Are you sure you want to remove the selected tags from these titles?"
+msgstr "정말로 목록에서 이 항목들을 삭제하시겠습니까?"
+
+#. SCRIPT
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
+#, fuzzy
+msgid "No, do not delete tag"
+msgstr "아니요, 삭제할 수 없습니다"
+
+#. SCRIPT
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
+#, fuzzy
+msgid "No, do not delete tags"
+msgstr "아니요, 삭제할 수 없습니다"
+
+#. SCRIPT
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
+#, fuzzy
+msgid "Yes, delete tag"
+msgstr "네, 삭제합니다"
+
+#. SCRIPT
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
+#, fuzzy
+msgid "Yes, delete tags"
+msgstr "네, 삭제합니다"
 
 #. %1$s:  IF ( LibraryNameTitle ) 
 #. %2$s:  LibraryNameTitle | html 
@@ -14435,6 +14465,10 @@ msgstr "000 "
 #~ msgid "Are you sure you want to check out this item?"
 #~ msgstr "정말로 이 항목을 삭제하시겠습니까?"
 
+#, fuzzy
+#~ msgid "Are you sure you want to delete the selected tag(s)?"
+#~ msgstr "정말로 선택한 뉴스를 삭제하시겠습니까?"
+
 #~ msgid "Are you sure you want to remove this share?"
 #~ msgstr "정말 이 공유 폴더를 삭제하시겠습니까?"
 
@@ -14479,6 +14513,10 @@ msgstr "000 "
 
 #~ msgid "Copyright year: %s "
 #~ msgstr "판권년: %s"
+
+#, fuzzy
+#~ msgid "Delete selected tags"
+#~ msgstr "선택한 항목 삭제"
 
 #~ msgid "Delete this list"
 #~ msgstr "이 목록 삭제"
@@ -14627,6 +14665,10 @@ msgstr "000 "
 #, fuzzy
 #~ msgid "Please note that the attached file is a MARC bibliographic records file which can be imported into personal bibliographic software like EndNote, Reference Manager or ProCite."
 #~ msgstr "Please note that the attached file is a MARC bibliographic records file which can be imported into personal bibliographic software like EndNote, Reference Manager or ProCite."
+
+#, fuzzy
+#~ msgid "Please select a tag to delete."
+#~ msgstr "적어도 하나의 항목을 선택해주세요."
 
 #, c-format
 #~ msgid "Priority:"

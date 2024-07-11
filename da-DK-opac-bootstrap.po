@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Koha 24.05.01.000\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-06-28 04:07+0000\n"
+"POT-Creation-Date: 2024-07-11 03:07+0000\n"
 "PO-Revision-Date: 2023-04-28 14:33+0000\n"
 "Last-Translator: Poul Wachmann <poul@wachmann.dk>\n"
 "Language-Team: Koha Translation Team\n"
@@ -703,7 +703,7 @@ msgstr "Reserveringer "
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:294
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:604
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:606
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:138
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:139
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-topissues.tt:86
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:335
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:674
@@ -1801,7 +1801,7 @@ msgstr "Send"
 
 #. A
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-authorities.inc:14
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:137
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:138
 #, c-format
 msgid "Term"
 msgstr "Begreb"
@@ -2184,7 +2184,7 @@ msgstr "Beskeder til dig"
 msgid "Written on %s by %s"
 msgstr "Skrevet den %s af %s"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-note.inc:14
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-note.inc:15
 #, c-format
 msgid "Dismiss"
 msgstr ""
@@ -5803,6 +5803,7 @@ msgstr "%sDenne post har ingen eksemplarer.%s "
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:519
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:583
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:839
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
 #, fuzzy
 msgid "No item was selected"
 msgstr "Intet eksemplar valgt"
@@ -10081,7 +10082,7 @@ msgstr "juridisk artikel "
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:93
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:96
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:100
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:162
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:164
 #, c-format
 msgid "Title:"
 msgstr "Titel:"
@@ -11882,7 +11883,7 @@ msgstr "Udgivelsesår: ældste til nyeste"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:330
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:624
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:626
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:139
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:140
 #, c-format
 msgid "Date added"
 msgstr "Tilføjelsesdato"
@@ -12680,12 +12681,12 @@ msgstr "%s %smærke%smærker%s er tilføjet korrekt."
 msgid "%s %stag%stags%s successfully deleted."
 msgstr "%s%s mærke%smærker%s er slettet korrekt."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:133
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:134
 #, fuzzy, c-format
 msgid "Your tags"
 msgstr "Dine lister"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:151
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:153
 #, c-format
 msgid "Tag:"
 msgstr "Mærke:"
@@ -12693,7 +12694,7 @@ msgstr "Mærke:"
 #. %1$s:  ELSE 
 #. %2$s:  MY_TAG.term | html 
 #. %3$s:  END 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:153
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:155
 #, c-format
 msgid "%s %s (not approved) %s "
 msgstr "%s %s (ikke godkendt) %s "
@@ -12704,33 +12705,62 @@ msgstr "%s %s (ikke godkendt) %s "
 #. %4$s:  END 
 #. %5$s:  END # /IF MY_TAG.XSLTBloc 
 #. %6$s:  INCLUDE 'title-actions-menu.inc' items=MY_TAG 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:162
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:164
 #, c-format
 msgid "%s %s by %s %s %s %s "
 msgstr "%s %s af %s %s %s %s "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:172
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:174
 #, fuzzy, c-format
 msgid "Date added:"
 msgstr "Tilføjelsesdato"
 
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:178
+#, fuzzy, c-format
+msgid "Remove tag"
+msgstr "Fjerne"
+
 #. INPUT type=submit
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:182
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:186
 #, fuzzy
-msgid "Delete selected tags"
-msgstr "Slette markerede eksemplarer"
+msgid "Remove selected tags"
+msgstr "Fjern de valgte eksemplarer"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:194
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
 #, fuzzy
-msgid "Are you sure you want to delete the selected tag(s)?"
-msgstr "Er du sikker på, at du vil slette de markerede eksemplarer?"
+msgid "Are you sure you want to remove the selected tag from this title?"
+msgstr "Er du sikker på, at du vil fjerne de valgte materialer fra listen?"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:194
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
 #, fuzzy
-msgid "Please select a tag to delete."
-msgstr "Vælg mindst et eksemplar."
+msgid "Are you sure you want to remove the selected tags from these titles?"
+msgstr "Er du sikker på, at du vil fjerne de valgte materialer fra listen?"
+
+#. SCRIPT
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
+#, fuzzy
+msgid "No, do not delete tag"
+msgstr "Nej, slet ikke"
+
+#. SCRIPT
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
+#, fuzzy
+msgid "No, do not delete tags"
+msgstr "Nej, slet ikke"
+
+#. SCRIPT
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
+#, fuzzy
+msgid "Yes, delete tag"
+msgstr "Ja, slet"
+
+#. SCRIPT
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
+#, fuzzy
+msgid "Yes, delete tags"
+msgstr "Ja, slet"
 
 #. %1$s:  IF ( LibraryNameTitle ) 
 #. %2$s:  LibraryNameTitle | html 
@@ -14413,6 +14443,10 @@ msgstr "000 "
 #~ msgstr "Er du sikker på, at du vil slette dette eksemplar?"
 
 #, fuzzy
+#~ msgid "Are you sure you want to delete the selected tag(s)?"
+#~ msgstr "Er du sikker på, at du vil slette de markerede eksemplarer?"
+
+#, fuzzy
 #~ msgid "Are you sure you want to remove this share?"
 #~ msgstr "Er du sikker på, at du vil slette denne liste?"
 
@@ -14457,6 +14491,10 @@ msgstr "000 "
 
 #~ msgid "Copyright year: %s "
 #~ msgstr "Udgivelsesår: %s "
+
+#, fuzzy
+#~ msgid "Delete selected tags"
+#~ msgstr "Slette markerede eksemplarer"
 
 #~ msgid "Delete this list"
 #~ msgstr "Slet denne liste"
@@ -14604,6 +14642,10 @@ msgstr "000 "
 
 #~ msgid "Please note that the attached file is a MARC bibliographic records file which can be imported into personal bibliographic software like EndNote, Reference Manager or ProCite."
 #~ msgstr "Bemærk at den vedhæftede fil er en MARC bibliografisk post fil, som kan importeres til et personligt bibliografisk program som EndNote, Reference Manager eller ProCite."
+
+#, fuzzy
+#~ msgid "Please select a tag to delete."
+#~ msgstr "Vælg mindst et eksemplar."
 
 #, c-format
 #~ msgid "Priority:"

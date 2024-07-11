@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Koha 24.05.01.000\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-06-28 04:07+0000\n"
+"POT-Creation-Date: 2024-07-11 03:07+0000\n"
 "PO-Revision-Date: 2024-05-24 03:00+0000\n"
 "Last-Translator: \"marie.hedbom\" <marie.hedbom@musikochteaterbiblioteket.se>\n"
 "Language-Team: Koha Translation Team\n"
@@ -697,7 +697,7 @@ msgstr "Reservationer "
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:294
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:604
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:606
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:138
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:139
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-topissues.tt:86
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:335
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:674
@@ -1791,7 +1791,7 @@ msgstr "Skicka"
 
 #. A
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-authorities.inc:14
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:137
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:138
 #, c-format
 msgid "Term"
 msgstr "Term"
@@ -2174,7 +2174,7 @@ msgstr "Meddelanden till dig"
 msgid "Written on %s by %s"
 msgstr "Skriven den %s av %s"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-note.inc:14
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-note.inc:15
 #, c-format
 msgid "Dismiss"
 msgstr "Avslå"
@@ -5787,6 +5787,7 @@ msgstr "%sDenna post har inga exemplar.%s "
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:519
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:583
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:839
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
 msgid "No item was selected"
 msgstr "Inget exemplar valdes"
 
@@ -10030,7 +10031,7 @@ msgstr "Skapa artikelbeställning"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:93
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:96
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:100
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:162
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:164
 #, c-format
 msgid "Title:"
 msgstr "Titel:"
@@ -11822,7 +11823,7 @@ msgstr "Datum för utgivning/copyright (äldst till nyast)"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:330
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:624
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:626
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:139
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:140
 #, c-format
 msgid "Date added"
 msgstr "Lades till datum"
@@ -12602,12 +12603,12 @@ msgstr "%s %stagg%staggar%s har lagts till."
 msgid "%s %stag%stags%s successfully deleted."
 msgstr "%s %stagg%staggar%s har tagits bort."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:133
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:134
 #, c-format
 msgid "Your tags"
 msgstr "Dina taggar"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:151
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:153
 #, c-format
 msgid "Tag:"
 msgstr "Tagg:"
@@ -12615,7 +12616,7 @@ msgstr "Tagg:"
 #. %1$s:  ELSE 
 #. %2$s:  MY_TAG.term | html 
 #. %3$s:  END 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:153
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:155
 #, c-format
 msgid "%s %s (not approved) %s "
 msgstr "%s %s (inte godkänd) %s "
@@ -12626,30 +12627,62 @@ msgstr "%s %s (inte godkänd) %s "
 #. %4$s:  END 
 #. %5$s:  END # /IF MY_TAG.XSLTBloc 
 #. %6$s:  INCLUDE 'title-actions-menu.inc' items=MY_TAG 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:162
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:164
 #, c-format
 msgid "%s %s by %s %s %s %s "
 msgstr "%s %s av %s %s %s %s "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:172
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:174
 #, c-format
 msgid "Date added:"
 msgstr "Tillagt den:"
 
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:178
+#, fuzzy, c-format
+msgid "Remove tag"
+msgstr "Ta bort"
+
 #. INPUT type=submit
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:182
-msgid "Delete selected tags"
-msgstr "Ta bort markerade taggar"
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:186
+#, fuzzy
+msgid "Remove selected tags"
+msgstr "Ta bort markerade artiklar"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:194
-msgid "Are you sure you want to delete the selected tag(s)?"
-msgstr "Är du säker på att du vill ta bort denna/dessa tagg(ar)?"
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
+#, fuzzy
+msgid "Are you sure you want to remove the selected tag from this title?"
+msgstr "Är du säker på att du vill ta bort de här artiklarna från listan?"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:194
-msgid "Please select a tag to delete."
-msgstr "Välj tagg du vill ta bort."
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
+#, fuzzy
+msgid "Are you sure you want to remove the selected tags from these titles?"
+msgstr "Är du säker på att du vill ta bort de här artiklarna från listan?"
+
+#. SCRIPT
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
+#, fuzzy
+msgid "No, do not delete tag"
+msgstr "Nej, ta inte bort den"
+
+#. SCRIPT
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
+#, fuzzy
+msgid "No, do not delete tags"
+msgstr "Nej, ta inte bort den"
+
+#. SCRIPT
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
+#, fuzzy
+msgid "Yes, delete tag"
+msgstr "Ja, ta bort"
+
+#. SCRIPT
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
+#, fuzzy
+msgid "Yes, delete tags"
+msgstr "Ja, ta bort"
 
 #. %1$s:  IF ( LibraryNameTitle ) 
 #. %2$s:  LibraryNameTitle | html 
@@ -14328,6 +14361,9 @@ msgstr "000 "
 #~ msgid "Are you sure you want to check out this item?"
 #~ msgstr "Är du säker på att du vill låna detta exemplar?"
 
+#~ msgid "Are you sure you want to delete the selected tag(s)?"
+#~ msgstr "Är du säker på att du vill ta bort denna/dessa tagg(ar)?"
+
 #~ msgid "Are you sure you want to remove this share?"
 #~ msgstr "Är du säker på att du vill ta bort den här delningen?"
 
@@ -14379,6 +14415,9 @@ msgstr "000 "
 
 #~ msgid "Copyright year: %s "
 #~ msgstr "Utgivningsår: %s "
+
+#~ msgid "Delete selected tags"
+#~ msgstr "Ta bort markerade taggar"
 
 #~ msgid "Delete this list"
 #~ msgstr "Ta bort denna lista "
@@ -14528,6 +14567,9 @@ msgstr "000 "
 #, c-format
 #~ msgid "Please save your consent below or log out. Thank you!"
 #~ msgstr "Spara ditt medgivande nedan eller logga ut. Tack!"
+
+#~ msgid "Please select a tag to delete."
+#~ msgstr "Välj tagg du vill ta bort."
 
 #~ msgid "Please use the field 'Login' as well. %s This account has no email address we can send the email to. %s The process of password recovery has already been started for this account %s (\""
 #~ msgstr "Använd fältet \"Logga in\". %s Det här kontot har ingen epostadress som vi kan skicka mejl till. %s Process för återställning av lösenord är redan påbörjad för det här kontot %s (\""

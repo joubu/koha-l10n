@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Koha 24.05.01.000\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-06-28 04:07+0000\n"
+"POT-Creation-Date: 2024-07-11 03:07+0000\n"
 "PO-Revision-Date: 2022-05-01 12:52-0300\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Koha Translation Team\n"
@@ -701,7 +701,7 @@ msgstr "预约 "
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:294
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:604
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:606
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:138
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:139
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-topissues.tt:86
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:335
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:674
@@ -1798,7 +1798,7 @@ msgstr "送出"
 
 #. A
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-authorities.inc:14
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:137
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:138
 #, c-format
 msgid "Term"
 msgstr "学期"
@@ -2181,7 +2181,7 @@ msgstr "给您的讯息"
 msgid "Written on %s by %s"
 msgstr "书写尺寸 %s 乘 %s"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-note.inc:14
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-note.inc:15
 #, c-format
 msgid "Dismiss"
 msgstr ""
@@ -5800,6 +5800,7 @@ msgstr "%s此纪录无馆藏。%s "
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:519
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:583
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:839
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
 #, fuzzy
 msgid "No item was selected"
 msgstr "未选定建议"
@@ -10075,7 +10076,7 @@ msgstr "法律条文 "
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:93
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:96
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:100
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:162
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:164
 #, c-format
 msgid "Title:"
 msgstr "题名："
@@ -11875,7 +11876,7 @@ msgstr "出版/着作权年：最旧至最新"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:330
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:624
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:626
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:139
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:140
 #, c-format
 msgid "Date added"
 msgstr "新增日期"
@@ -12667,12 +12668,12 @@ msgstr "照片上传成功"
 msgid "%s %stag%stags%s successfully deleted."
 msgstr "照片删除成功"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:133
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:134
 #, c-format
 msgid "Your tags"
 msgstr "您的标签"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:151
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:153
 #, c-format
 msgid "Tag:"
 msgstr "栏号："
@@ -12680,7 +12681,7 @@ msgstr "栏号："
 #. %1$s:  ELSE 
 #. %2$s:  MY_TAG.term | html 
 #. %3$s:  END 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:153
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:155
 #, c-format
 msgid "%s %s (not approved) %s "
 msgstr "%s %s (尚未核可) %s "
@@ -12691,33 +12692,62 @@ msgstr "%s %s (尚未核可) %s "
 #. %4$s:  END 
 #. %5$s:  END # /IF MY_TAG.XSLTBloc 
 #. %6$s:  INCLUDE 'title-actions-menu.inc' items=MY_TAG 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:162
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:164
 #, fuzzy, c-format
 msgid "%s %s by %s %s %s %s "
 msgstr "%s 由 %s %s %s %s "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:172
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:174
 #, c-format
 msgid "Date added:"
 msgstr "新增日期："
 
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:178
+#, fuzzy, c-format
+msgid "Remove tag"
+msgstr "移除"
+
 #. INPUT type=submit
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:182
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:186
 #, fuzzy
-msgid "Delete selected tags"
-msgstr "删除选定的馆藏"
+msgid "Remove selected tags"
+msgstr "移除指定的馆藏"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:194
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
 #, fuzzy
-msgid "Are you sure you want to delete the selected tag(s)?"
-msgstr "确定删除指定的最新消息吗？"
+msgid "Are you sure you want to remove the selected tag from this title?"
+msgstr "您确定要从虚拟书架移除这些馆藏吗？"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:194
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
 #, fuzzy
-msgid "Please select a tag to delete."
-msgstr "请至少删除一个读者。"
+msgid "Are you sure you want to remove the selected tags from these titles?"
+msgstr "您确定要从虚拟书架移除这些馆藏吗？"
+
+#. SCRIPT
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
+#, fuzzy
+msgid "No, do not delete tag"
+msgstr "不，不要删除"
+
+#. SCRIPT
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
+#, fuzzy
+msgid "No, do not delete tags"
+msgstr "不，不要删除"
+
+#. SCRIPT
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
+#, fuzzy
+msgid "Yes, delete tag"
+msgstr "是的，删除"
+
+#. SCRIPT
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
+#, fuzzy
+msgid "Yes, delete tags"
+msgstr "是的，删除"
 
 #. %1$s:  IF ( LibraryNameTitle ) 
 #. %2$s:  LibraryNameTitle | html 
@@ -14396,6 +14426,10 @@ msgstr "000 "
 #~ msgid "Are you sure you want to check out this item?"
 #~ msgstr "确定删除此馆藏吗？"
 
+#, fuzzy
+#~ msgid "Are you sure you want to delete the selected tag(s)?"
+#~ msgstr "确定删除指定的最新消息吗？"
+
 #~ msgid "Are you sure you want to remove this share?"
 #~ msgstr "确定移除此共享吗？"
 
@@ -14440,6 +14474,10 @@ msgstr "000 "
 
 #~ msgid "Copyright year: %s "
 #~ msgstr "著作权年：%s "
+
+#, fuzzy
+#~ msgid "Delete selected tags"
+#~ msgstr "删除选定的馆藏"
 
 #~ msgid "Delete this list"
 #~ msgstr "删除这个虚拟书架"
@@ -14587,6 +14625,10 @@ msgstr "000 "
 
 #~ msgid "Please note that the attached file is a MARC bibliographic records file which can be imported into personal bibliographic software like EndNote, Reference Manager or ProCite."
 #~ msgstr "请注意，附档为MARC 书目纪录，可汇入Aigaion、BibSonomy、EndNote、Reference Manager 或 ProCite 等个人书目软体。"
+
+#, fuzzy
+#~ msgid "Please select a tag to delete."
+#~ msgstr "请至少删除一个读者。"
 
 #, c-format
 #~ msgid "Priority:"

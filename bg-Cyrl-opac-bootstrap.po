@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Koha 24.05.01.000\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-06-28 04:07+0000\n"
+"POT-Creation-Date: 2024-07-11 03:07+0000\n"
 "PO-Revision-Date: 2024-07-03 03:52+0000\n"
 "Last-Translator: Илиян Дамянов <aioiliyan@gmail.com>\n"
 "Language-Team: Koha Translation Team\n"
@@ -696,7 +696,7 @@ msgstr "Резервации "
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:294
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:604
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:606
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:138
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:139
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-topissues.tt:86
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:335
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:674
@@ -1790,7 +1790,7 @@ msgstr "Запиши"
 
 #. A
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-authorities.inc:14
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:137
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:138
 #, c-format
 msgid "Term"
 msgstr "Термин"
@@ -2173,7 +2173,7 @@ msgstr "Съобщения"
 msgid "Written on %s by %s"
 msgstr "Написано на %s от %s"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-note.inc:14
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-note.inc:15
 #, c-format
 msgid "Dismiss"
 msgstr "Отхвърляне"
@@ -5774,6 +5774,7 @@ msgstr "%sТози запис няма библиотечен документ.%
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:519
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:583
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:839
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
 msgid "No item was selected"
 msgstr "Не е избран екземпляр"
 
@@ -10011,7 +10012,7 @@ msgstr "Изпратете заявка за статия"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:93
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:96
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:100
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:162
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:164
 #, c-format
 msgid "Title:"
 msgstr "Заглавие:"
@@ -11801,7 +11802,7 @@ msgstr "Дата на издаване (от най-старите към най
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:330
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:624
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:626
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:139
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:140
 #, c-format
 msgid "Date added"
 msgstr "Дата на добавяне"
@@ -12581,12 +12582,12 @@ msgstr "%s %sмаркер%sмаркери%s успешно добавен."
 msgid "%s %stag%stags%s successfully deleted."
 msgstr "%s %sмаркер%sмаркери%s успешно изтрити."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:133
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:134
 #, c-format
 msgid "Your tags"
 msgstr "Маркери"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:151
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:153
 #, c-format
 msgid "Tag:"
 msgstr "Маркер:"
@@ -12594,7 +12595,7 @@ msgstr "Маркер:"
 #. %1$s:  ELSE 
 #. %2$s:  MY_TAG.term | html 
 #. %3$s:  END 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:153
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:155
 #, c-format
 msgid "%s %s (not approved) %s "
 msgstr "%s %s (неодобрен) %s "
@@ -12605,30 +12606,62 @@ msgstr "%s %s (неодобрен) %s "
 #. %4$s:  END 
 #. %5$s:  END # /IF MY_TAG.XSLTBloc 
 #. %6$s:  INCLUDE 'title-actions-menu.inc' items=MY_TAG 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:162
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:164
 #, c-format
 msgid "%s %s by %s %s %s %s "
 msgstr "%s %s от %s %s %s %s "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:172
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:174
 #, c-format
 msgid "Date added:"
 msgstr "Дата на добавяне:"
 
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:178
+#, fuzzy, c-format
+msgid "Remove tag"
+msgstr "Изтриване"
+
 #. INPUT type=submit
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:182
-msgid "Delete selected tags"
-msgstr "Изтрийте избраните маркери"
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:186
+#, fuzzy
+msgid "Remove selected tags"
+msgstr "Премахване на маркираните библиотечни документи"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:194
-msgid "Are you sure you want to delete the selected tag(s)?"
-msgstr "Сигурни ли сте, че искате да изтриете избраните маркери?"
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
+#, fuzzy
+msgid "Are you sure you want to remove the selected tag from this title?"
+msgstr "Сигурни ли сте, че искате да премахнете тези библиотечни документи от списъка?"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:194
-msgid "Please select a tag to delete."
-msgstr "Моля, изберете маркер, който да изтриете."
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
+#, fuzzy
+msgid "Are you sure you want to remove the selected tags from these titles?"
+msgstr "Сигурни ли сте, че искате да премахнете тези библиотечни документи от списъка?"
+
+#. SCRIPT
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
+#, fuzzy
+msgid "No, do not delete tag"
+msgstr "Не, не изтривайте"
+
+#. SCRIPT
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
+#, fuzzy
+msgid "No, do not delete tags"
+msgstr "Не, не изтривайте"
+
+#. SCRIPT
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
+#, fuzzy
+msgid "Yes, delete tag"
+msgstr "Да, изтрийте"
+
+#. SCRIPT
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
+#, fuzzy
+msgid "Yes, delete tags"
+msgstr "Да, изтрийте"
 
 #. %1$s:  IF ( LibraryNameTitle ) 
 #. %2$s:  LibraryNameTitle | html 
@@ -14292,6 +14325,9 @@ msgstr "000 "
 #~ msgid "Are you sure you want to check out this item?"
 #~ msgstr "Наистина ли искате да заемете този библиотечен документ?"
 
+#~ msgid "Are you sure you want to delete the selected tag(s)?"
+#~ msgstr "Сигурни ли сте, че искате да изтриете избраните маркери?"
+
 #~ msgid "Are you sure you want to remove this share?"
 #~ msgstr "Наистина ли искате да преустановите това споделяне?"
 
@@ -14343,6 +14379,9 @@ msgstr "000 "
 
 #~ msgid "Copyright year: %s "
 #~ msgstr "Година на издаване: %s "
+
+#~ msgid "Delete selected tags"
+#~ msgstr "Изтрийте избраните маркери"
 
 #~ msgid "Delete this list"
 #~ msgstr "Изтрийте списъка"
@@ -14494,6 +14533,9 @@ msgstr "000 "
 #, c-format
 #~ msgid "Please save your consent below or log out. Thank you!"
 #~ msgstr "Моля, запазете съгласието си по-долу или излезте. Благодаря ви!"
+
+#~ msgid "Please select a tag to delete."
+#~ msgstr "Моля, изберете маркер, който да изтриете."
 
 #~ msgid "Please use the field 'Login' as well. %s This account has no email address we can send the email to. %s The process of password recovery has already been started for this account %s (\""
 #~ msgstr "Моля, използвайте и полето 'Вход'. %s Този акаунт няма имейл адрес, на който да можем да изпратим имейла. %s Процесът на възстановяване на паролата вече е стартиран за този акаунт %s (\""

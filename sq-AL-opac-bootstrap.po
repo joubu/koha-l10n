@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Koha 24.05.01.000\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-06-28 04:07+0000\n"
+"POT-Creation-Date: 2024-07-11 03:07+0000\n"
 "PO-Revision-Date: 2022-05-01 12:03-0300\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Koha Translation Team\n"
@@ -697,7 +697,7 @@ msgstr "Kopje "
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:294
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:604
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:606
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:138
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:139
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-topissues.tt:86
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:335
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:674
@@ -1793,7 +1793,7 @@ msgstr "Dërgo"
 
 #. A
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-authorities.inc:14
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:137
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:138
 #, c-format
 msgid "Term"
 msgstr "Termi"
@@ -2176,7 +2176,7 @@ msgstr "Mesazhet tuaja"
 msgid "Written on %s by %s"
 msgstr "Shkruar më %s nga %s"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-note.inc:14
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-note.inc:15
 #, c-format
 msgid "Dismiss"
 msgstr ""
@@ -5804,6 +5804,7 @@ msgstr "%sKy rekord nuk ka tituj të regjistruar.%s "
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:519
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:583
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:839
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
 #, fuzzy
 msgid "No item was selected"
 msgstr "Nuk u përzgjodhën sugjerime"
@@ -10074,7 +10075,7 @@ msgstr "Jeni të sigurtë që doni të anullohet ky rezervim?"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:93
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:96
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:100
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:162
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:164
 #, c-format
 msgid "Title:"
 msgstr "Titulli:"
@@ -11872,7 +11873,7 @@ msgstr "Publikimi/E drejta e autorësisë: Nga më e vjetra tek më e reja"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:330
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:624
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:626
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:139
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:140
 #, c-format
 msgid "Date added"
 msgstr "Data e shtimit"
@@ -12668,12 +12669,12 @@ msgstr "%s %s etiket%s etiketa%s të shtuara me sukses."
 msgid "%s %stag%stags%s successfully deleted."
 msgstr "%s%s etiket %s etiketa %s të fshirë me sukses."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:133
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:134
 #, c-format
 msgid "Your tags"
 msgstr "Tag-s tuaja"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:151
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:153
 #, c-format
 msgid "Tag:"
 msgstr "Tag:"
@@ -12681,7 +12682,7 @@ msgstr "Tag:"
 #. %1$s:  ELSE 
 #. %2$s:  MY_TAG.term | html 
 #. %3$s:  END 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:153
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:155
 #, c-format
 msgid "%s %s (not approved) %s "
 msgstr "%s %s (nuk është aprovuar) %s "
@@ -12692,33 +12693,62 @@ msgstr "%s %s (nuk është aprovuar) %s "
 #. %4$s:  END 
 #. %5$s:  END # /IF MY_TAG.XSLTBloc 
 #. %6$s:  INCLUDE 'title-actions-menu.inc' items=MY_TAG 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:162
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:164
 #, fuzzy, c-format
 msgid "%s %s by %s %s %s %s "
 msgstr "%s nga %s %s %s %s "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:172
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:174
 #, c-format
 msgid "Date added:"
 msgstr "Data e shtimit:"
 
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:178
+#, fuzzy, c-format
+msgid "Remove tag"
+msgstr "Fshij"
+
 #. INPUT type=submit
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:182
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:186
 #, fuzzy
-msgid "Delete selected tags"
-msgstr "Fshij të përzgjedhurat"
+msgid "Remove selected tags"
+msgstr "Fshij titujt e përzgjedhur"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:194
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
 #, fuzzy
-msgid "Are you sure you want to delete the selected tag(s)?"
-msgstr "Jeni të sigurtë që dëshironi të fshini titujt e përzgjedhur?"
+msgid "Are you sure you want to remove the selected tag from this title?"
+msgstr "Jeni të sigurtë që dëshironi të fshini këta tituj nga lista?"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:194
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
 #, fuzzy
-msgid "Please select a tag to delete."
-msgstr "Provo përsëri më vonë."
+msgid "Are you sure you want to remove the selected tags from these titles?"
+msgstr "Jeni të sigurtë që dëshironi të fshini këta tituj nga lista?"
+
+#. SCRIPT
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
+#, fuzzy
+msgid "No, do not delete tag"
+msgstr "Jeni të sigurtë që doni të anullohet ky rezervim?"
+
+#. SCRIPT
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
+#, fuzzy
+msgid "No, do not delete tags"
+msgstr "Jeni të sigurtë që doni të anullohet ky rezervim?"
+
+#. SCRIPT
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
+#, fuzzy
+msgid "Yes, delete tag"
+msgstr "Lista e fshirë."
+
+#. SCRIPT
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
+#, fuzzy
+msgid "Yes, delete tags"
+msgstr "Lista e fshirë."
 
 #. %1$s:  IF ( LibraryNameTitle ) 
 #. %2$s:  LibraryNameTitle | html 
@@ -14391,6 +14421,10 @@ msgstr "000 "
 #~ msgid "Are you sure you want to check out this item?"
 #~ msgstr "Jeni të sigurtë që dëshironi të fshini këtë listë?"
 
+#, fuzzy
+#~ msgid "Are you sure you want to delete the selected tag(s)?"
+#~ msgstr "Jeni të sigurtë që dëshironi të fshini titujt e përzgjedhur?"
+
 #~ msgid "Are you sure you want to remove this share?"
 #~ msgstr "Je të sigurtë që dëshironi të fshini këtë bashkëndarje?"
 
@@ -14433,6 +14467,10 @@ msgstr "000 "
 
 #~ msgid "Copyright year: %s "
 #~ msgstr "Viti i të drejtës së autorësisë: %s "
+
+#, fuzzy
+#~ msgid "Delete selected tags"
+#~ msgstr "Fshij të përzgjedhurat"
 
 #~ msgid "Delete this list"
 #~ msgstr "Fshij këtë listë"
@@ -14571,6 +14609,10 @@ msgstr "000 "
 
 #~ msgid "Please note that the attached file is a MARC bibliographic records file which can be imported into personal bibliographic software like EndNote, Reference Manager or ProCite."
 #~ msgstr "Vini re se materiali i bashkëngjitur është një dokument rekordesh bibliografike në formatin MARC i cili mund të importohet në programe të tjera bibliografike si EndNote, Reference Manager apo ProCite."
+
+#, fuzzy
+#~ msgid "Please select a tag to delete."
+#~ msgstr "Provo përsëri më vonë."
 
 #, fuzzy
 #~ msgid "Please use the field 'Login' as well. %s This account has no email address we can send the email to. %s The process of password recovery has already been started for this account %s (\""

@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Koha 24.05.01.000\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-06-28 04:07+0000\n"
+"POT-Creation-Date: 2024-07-11 03:07+0000\n"
 "PO-Revision-Date: 2024-04-15 03:00+0000\n"
 "Last-Translator: Victor Grousset/tuxayo <victor@tuxayo.net>\n"
 "Language-Team: Koha Translation Team\n"
@@ -700,7 +700,7 @@ msgstr "Rezervoj "
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:294
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:604
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:606
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:138
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:139
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-topissues.tt:86
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:335
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:674
@@ -1798,7 +1798,7 @@ msgstr "Sendu"
 
 #. A
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-authorities.inc:14
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:137
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:138
 #, c-format
 msgid "Term"
 msgstr "Termino"
@@ -2182,7 +2182,7 @@ msgstr "Mesaĝoj por vi"
 msgid "Written on %s by %s"
 msgstr "Verkita je %s fare de %s"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-note.inc:14
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-note.inc:15
 #, c-format
 msgid "Dismiss"
 msgstr ""
@@ -5806,6 +5806,7 @@ msgstr "%sTiu ĉi rikordo havas neniujn ekzemplerojn.%s "
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:519
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:583
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:839
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
 #, fuzzy
 msgid "No item was selected"
 msgstr "Neniu propono estis elektita"
@@ -10094,7 +10095,7 @@ msgstr "Faru artikolopeton por %s"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:93
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:96
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:100
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:162
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:164
 #, c-format
 msgid "Title:"
 msgstr "Titolo:"
@@ -11895,7 +11896,7 @@ msgstr "Dato de kopirajto (plej malnova al plej nova)"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:330
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:624
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:626
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:139
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:140
 #, c-format
 msgid "Date added"
 msgstr "Dato de aldono"
@@ -12680,12 +12681,12 @@ msgstr "%s %setikedo%setikedoj%s sukcese aldonita/j."
 msgid "%s %stag%stags%s successfully deleted."
 msgstr "%s%s etikedo%setikedoj%s sukcese forigita/j."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:133
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:134
 #, c-format
 msgid "Your tags"
 msgstr "Viaj etikedoj"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:151
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:153
 #, c-format
 msgid "Tag:"
 msgstr "Etikedo:"
@@ -12693,7 +12694,7 @@ msgstr "Etikedo:"
 #. %1$s:  ELSE 
 #. %2$s:  MY_TAG.term | html 
 #. %3$s:  END 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:153
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:155
 #, c-format
 msgid "%s %s (not approved) %s "
 msgstr "%s %s (neaprobita) %s "
@@ -12704,30 +12705,62 @@ msgstr "%s %s (neaprobita) %s "
 #. %4$s:  END 
 #. %5$s:  END # /IF MY_TAG.XSLTBloc 
 #. %6$s:  INCLUDE 'title-actions-menu.inc' items=MY_TAG 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:162
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:164
 #, fuzzy, c-format
 msgid "%s %s by %s %s %s %s "
 msgstr "%s de %s %s %s%s "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:172
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:174
 #, c-format
 msgid "Date added:"
 msgstr "Dato de aldono:"
 
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:178
+#, fuzzy, c-format
+msgid "Remove tag"
+msgstr "Forigu"
+
 #. INPUT type=submit
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:182
-msgid "Delete selected tags"
-msgstr "Forigu elektitajn editekojn"
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:186
+#, fuzzy
+msgid "Remove selected tags"
+msgstr "Forigu elektitajn erojn"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:194
-msgid "Are you sure you want to delete the selected tag(s)?"
-msgstr "Ĉu vi estas certa, ke vi volas forigi la elektita/j/n etikedo/j/n?"
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
+#, fuzzy
+msgid "Are you sure you want to remove the selected tag from this title?"
+msgstr "Ĉu vi certas, ke vi volas forigi tiujn ĉi erojn de via listo?"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:194
-msgid "Please select a tag to delete."
-msgstr "Bonvolu elekti etikedon por forigo."
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
+#, fuzzy
+msgid "Are you sure you want to remove the selected tags from these titles?"
+msgstr "Ĉu vi certas, ke vi volas forigi tiujn ĉi erojn de via listo?"
+
+#. SCRIPT
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
+#, fuzzy
+msgid "No, do not delete tag"
+msgstr "Ne, ne nuligu"
+
+#. SCRIPT
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
+#, fuzzy
+msgid "No, do not delete tags"
+msgstr "Ne, ne nuligu"
+
+#. SCRIPT
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
+#, fuzzy
+msgid "Yes, delete tag"
+msgstr "Jes, forigu"
+
+#. SCRIPT
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
+#, fuzzy
+msgid "Yes, delete tags"
+msgstr "Jes, forigu"
 
 #. %1$s:  IF ( LibraryNameTitle ) 
 #. %2$s:  LibraryNameTitle | html 
@@ -14401,6 +14434,9 @@ msgstr "000 "
 #~ msgid "Are you sure you want to check out this item?"
 #~ msgstr "Ĉu vi estas certa, ke vi volas pruntepreni tiun ĉi ekzempleron?"
 
+#~ msgid "Are you sure you want to delete the selected tag(s)?"
+#~ msgstr "Ĉu vi estas certa, ke vi volas forigi la elektita/j/n etikedo/j/n?"
+
 #~ msgid "Are you sure you want to remove this share?"
 #~ msgstr "Ĉu vi certas, ke vi volas forigi tiun ĉi kunhavaĵon?"
 
@@ -14448,6 +14484,9 @@ msgstr "000 "
 
 #~ msgid "Copyright year: %s "
 #~ msgstr "Kopirajta jaro: %s "
+
+#~ msgid "Delete selected tags"
+#~ msgstr "Forigu elektitajn editekojn"
 
 #~ msgid "Delete this list"
 #~ msgstr "Forigu tiun ĉi liston"
@@ -14597,6 +14636,9 @@ msgstr "000 "
 #, c-format
 #~ msgid "Please save your consent below or log out. Thank you!"
 #~ msgstr "Bonvolu konfirmi vian konsenton sube aŭ elsaluti. Dankon!"
+
+#~ msgid "Please select a tag to delete."
+#~ msgstr "Bonvolu elekti etikedon por forigo."
 
 #~ msgid "Please use the field 'Login' as well. %s This account has no email address we can send the email to. %s The process of password recovery has already been started for this account %s (\""
 #~ msgstr "Bonvolu uzi la kampon 'Ensaluto'. %s Tiu ĉi konto ne havas retpoŝtan adreson al kiu ni povu sendi retpoŝton. %s La procezo de retrovo de pasvorto estas jam komencita por tiu ĉi konto %s (\""

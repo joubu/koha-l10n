@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Koha 24.05.01.000\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-06-28 04:07+0000\n"
+"POT-Creation-Date: 2024-07-11 03:07+0000\n"
 "PO-Revision-Date: 2024-07-03 03:52+0000\n"
 "Last-Translator: tigran <tigran@flib.sci.am>\n"
 "Language-Team: Koha Translation Team\n"
@@ -696,7 +696,7 @@ msgstr "Պահումներ "
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:294
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:604
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:606
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:138
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:139
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-topissues.tt:86
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:335
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:674
@@ -1790,7 +1790,7 @@ msgstr "Հաստատել"
 
 #. A
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-authorities.inc:14
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:137
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:138
 #, c-format
 msgid "Term"
 msgstr "Տերմին"
@@ -2173,7 +2173,7 @@ msgstr "Հաղորդում քո համար"
 msgid "Written on %s by %s"
 msgstr "Գրված %s կողմից %s"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-note.inc:14
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-note.inc:15
 #, c-format
 msgid "Dismiss"
 msgstr "Հեռացնել"
@@ -5774,6 +5774,7 @@ msgstr "%sԱյս գրառումը չունի նյութեր։%s "
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:519
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:583
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:839
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
 msgid "No item was selected"
 msgstr "Նյութը ընտրված չէ"
 
@@ -10011,7 +10012,7 @@ msgstr "Տեղադրեք հոդվածի պատվեր"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:93
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:96
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:100
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:162
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:164
 #, c-format
 msgid "Title:"
 msgstr "Վերնագիր:"
@@ -11801,7 +11802,7 @@ msgstr "Արտոնագրի ամսաթիվ (հնից դեպի թարմ)"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:330
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:624
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:626
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:139
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:140
 #, c-format
 msgid "Date added"
 msgstr "Ամսաթիվը ավելացված է"
@@ -12581,12 +12582,12 @@ msgstr "%s %sցուցիչ%sցուցիչներs%s հաջողությամբ ավե
 msgid "%s %stag%stags%s successfully deleted."
 msgstr "%s %sցուցիչ%sցուցիչներ%s հաջողությամբ ջնջված."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:133
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:134
 #, c-format
 msgid "Your tags"
 msgstr "Քո ցուցիչները"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:151
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:153
 #, c-format
 msgid "Tag:"
 msgstr "Ցուցիչ:"
@@ -12594,7 +12595,7 @@ msgstr "Ցուցիչ:"
 #. %1$s:  ELSE 
 #. %2$s:  MY_TAG.term | html 
 #. %3$s:  END 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:153
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:155
 #, c-format
 msgid "%s %s (not approved) %s "
 msgstr "%s %s (հաստատված չէ) %s "
@@ -12605,30 +12606,62 @@ msgstr "%s %s (հաստատված չէ) %s "
 #. %4$s:  END 
 #. %5$s:  END # /IF MY_TAG.XSLTBloc 
 #. %6$s:  INCLUDE 'title-actions-menu.inc' items=MY_TAG 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:162
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:164
 #, c-format
 msgid "%s %s by %s %s %s %s "
 msgstr "%s %s %s %s %s %s "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:172
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:174
 #, c-format
 msgid "Date added:"
 msgstr "Ամսաթիվն ավելացված է:"
 
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:178
+#, fuzzy, c-format
+msgid "Remove tag"
+msgstr "Հեռացնել"
+
 #. INPUT type=submit
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:182
-msgid "Delete selected tags"
-msgstr "Ջնջել ընտրված ցուցիչները"
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:186
+#, fuzzy
+msgid "Remove selected tags"
+msgstr "Հեռացրու ընտրված նյութերը"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:194
-msgid "Are you sure you want to delete the selected tag(s)?"
-msgstr "Վստա՞հ ես որ ուզում ես ջնջել ընտրված ցուցիչ(ներ)ը։"
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
+#, fuzzy
+msgid "Are you sure you want to remove the selected tag from this title?"
+msgstr "Վստա՞հ ես որ ուզում ես հեռացնել այս նյութերը ցուցակից։"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:194
-msgid "Please select a tag to delete."
-msgstr "Ջնջելու համար ընտրիր ցուցիչը։"
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
+#, fuzzy
+msgid "Are you sure you want to remove the selected tags from these titles?"
+msgstr "Վստա՞հ ես որ ուզում ես հեռացնել այս նյութերը ցուցակից։"
+
+#. SCRIPT
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
+#, fuzzy
+msgid "No, do not delete tag"
+msgstr "Ոչ, մի ջնջիր"
+
+#. SCRIPT
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
+#, fuzzy
+msgid "No, do not delete tags"
+msgstr "Ոչ, մի ջնջիր"
+
+#. SCRIPT
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
+#, fuzzy
+msgid "Yes, delete tag"
+msgstr "Այո, ջնջիր"
+
+#. SCRIPT
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
+#, fuzzy
+msgid "Yes, delete tags"
+msgstr "Այո, ջնջիր"
 
 #. %1$s:  IF ( LibraryNameTitle ) 
 #. %2$s:  LibraryNameTitle | html 
@@ -14299,6 +14332,9 @@ msgstr "000 "
 #~ msgid "Are you sure you want to check out this item?"
 #~ msgstr "Վստա՞հ ես որ ուզում ես սպասարկել այս նյութը։"
 
+#~ msgid "Are you sure you want to delete the selected tag(s)?"
+#~ msgstr "Վստա՞հ ես որ ուզում ես ջնջել ընտրված ցուցիչ(ներ)ը։"
+
 #~ msgid "Are you sure you want to remove this share?"
 #~ msgstr "Վստա՞հ ես որ ցանկանում ես հեռացնել այս համատեղը։"
 
@@ -14350,6 +14386,9 @@ msgstr "000 "
 
 #~ msgid "Copyright year: %s "
 #~ msgstr "Հեղինակային իրավունքի տարի։ %s "
+
+#~ msgid "Delete selected tags"
+#~ msgstr "Ջնջել ընտրված ցուցիչները"
 
 #~ msgid "Delete this list"
 #~ msgstr "Ջնջիր այս ցուցակը"
@@ -14499,6 +14538,9 @@ msgstr "000 "
 #, c-format
 #~ msgid "Please save your consent below or log out. Thank you!"
 #~ msgstr "Քո համաձայնությունը հիշիր այստեղ, կամ դուրս եկ։ Շնորհակալություն։"
+
+#~ msgid "Please select a tag to delete."
+#~ msgstr "Ջնջելու համար ընտրիր ցուցիչը։"
 
 #~ msgid "Please use the field 'Login' as well. %s This account has no email address we can send the email to. %s The process of password recovery has already been started for this account %s (\""
 #~ msgstr "Օգտագործիր նաև ՛Գրանցաբառ՛ դաշտը։ %s Այս հաշիվը չունի էլ. փոստի հասցե, որին կարող ենք նամակ ուղարկել։ %s Գաղտնաբառի վերականգնման գործընթացը այս հաշվի համար արդեն սկսվել է %s (\""
