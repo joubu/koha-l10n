@@ -1,9 +1,9 @@
 # Compendium of zh_TW.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 23.11.06.000\n"
+"Project-Id-Version: Koha 23.11.06.001\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-06-28 04:47+0000\n"
+"POT-Creation-Date: 2024-07-20 04:00+0000\n"
 "PO-Revision-Date: 2024-04-25 21:31+0000\n"
 "Last-Translator: Frank Chou <frank@sris.com.tw>\n"
 "Language-Team: Koha Translation Team\n"
@@ -25,7 +25,7 @@ msgstr "錯誤：無法找回此 ID的可用性"
 msgid "unknown"
 msgstr "不詳"
 
-#: C4/ILSDI/Services.pm:972 Koha/Database/Columns.pm:212
+#: C4/ILSDI/Services.pm:972 Koha/Database/Columns.pm:234
 msgid "Not for loan"
 msgstr "不外借"
 
@@ -1551,9 +1551,10 @@ msgstr "與前面代碼相同的玩家使用"
 msgid "Basket ID (internal)"
 msgstr "採購籃識別碼(內部)"
 
-#: Koha/Database/Columns.pm:65
-msgid "Biblionumber (internal)"
-msgstr "書目號碼(內部)"
+#: Koha/Database/Columns.pm:65 Koha/Database/Columns.pm:203
+#: Koha/Database/Columns.pm:253 Koha/Database/Columns.pm:271
+msgid "Biblio number (internal)"
+msgstr "書目號碼 (內部)"
 
 #: Koha/Database/Columns.pm:66
 msgid "Fund ID (internal)"
@@ -1604,7 +1605,7 @@ msgstr "預算成本，含稅。"
 msgid "Budgeted cost"
 msgstr "預算成本"
 
-#: Koha/Database/Columns.pm:77 Koha/Database/Columns.pm:251
+#: Koha/Database/Columns.pm:77 Koha/Database/Columns.pm:255
 msgid "Creation date"
 msgstr "建立日期"
 
@@ -1649,7 +1650,7 @@ msgstr "訂單狀態"
 msgid "Parent order number (internal)"
 msgstr "上層訂單號碼(內部的)"
 
-#: Koha/Database/Columns.pm:89 Koha/Database/Columns.pm:323
+#: Koha/Database/Columns.pm:89 Koha/Database/Columns.pm:335
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
@@ -1660,7 +1661,7 @@ msgstr "數量"
 msgid "Quantity received"
 msgstr "接收數量"
 
-#: Koha/Database/Columns.pm:91 Koha/Database/Columns.pm:207
+#: Koha/Database/Columns.pm:91 Koha/Database/Columns.pm:239
 msgid "Replacement price"
 msgstr "重置價格"
 
@@ -1728,8 +1729,7 @@ msgstr "訂單上的稅額"
 msgid "Tax amount on receive"
 msgstr "收到時的稅額"
 
-#: Koha/Database/Columns.pm:109 Koha/Database/Columns.pm:228
-#: Koha/Database/Columns.pm:283
+#: Koha/Database/Columns.pm:109
 msgid "Timestamp"
 msgstr "時間戳記"
 
@@ -1852,7 +1852,7 @@ msgstr "其他地址：郵遞區號"
 msgid "Circulation note"
 msgstr "流通說明"
 
-#: Koha/Database/Columns.pm:141 Koha/Database/Columns.pm:299
+#: Koha/Database/Columns.pm:141 Koha/Database/Columns.pm:303
 msgid "Borrower number"
 msgstr "借閱者號碼"
 
@@ -1866,7 +1866,7 @@ msgstr "所屬圖書館"
 msgid "Card number"
 msgstr "讀者證號碼"
 
-#: Koha/Database/Columns.pm:144 Koha/Database/Columns.pm:301
+#: Koha/Database/Columns.pm:144 Koha/Database/Columns.pm:305
 msgid "Patron category"
 msgstr "讀者證類型"
 
@@ -2105,234 +2105,246 @@ msgid "ZIP/Postal code"
 msgstr "郵遞區號"
 
 #: Koha/Database/Columns.pm:201
-msgid "Biblioitem number (internal)"
-msgstr "書目館藏號 (內部)"
-
-#: Koha/Database/Columns.pm:202
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
 msgid "Barcode"
 msgstr "條碼"
 
-#: Koha/Database/Columns.pm:203
-msgid "Date acquired"
-msgstr "到館日期"
+#: Koha/Database/Columns.pm:202 Koha/Database/Columns.pm:270
+#, fuzzy
+msgid "Biblio item number (internal)"
+msgstr "書目館藏號 (內部)"
 
 #: Koha/Database/Columns.pm:204
+msgid "Bookable"
+msgstr ""
+
+#: Koha/Database/Columns.pm:205
 msgid "Source of acquisition"
 msgstr "採訪來源"
 
-#: Koha/Database/Columns.pm:205
-msgid "Permanent library"
-msgstr "永久圖書館"
+#: Koha/Database/Columns.pm:206 Koha/Database/Columns.pm:306
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+msgid "Collection"
+msgstr "合集"
 
-#: Koha/Database/Columns.pm:206
-msgid "Price"
-msgstr "價格"
+#: Koha/Database/Columns.pm:207 Koha/Database/Columns.pm:274
+msgid "Koha normalized classification for sorting"
+msgstr "Koha正常化分類法供排序之用"
 
-#: Koha/Database/Columns.pm:208
-msgid "Price effective from"
-msgstr "售價啟用自"
+#: Koha/Database/Columns.pm:208 Koha/Database/Columns.pm:275
+#, fuzzy
+msgid "Source of classification or shelving scheme"
+msgstr "分類法來源 / 排架架構"
 
 #: Koha/Database/Columns.pm:209
-msgid "Date last checked out"
-msgstr "最後借出日期"
+msgid "Coded location qualifier"
+msgstr "編碼位置識別碼"
 
 #: Koha/Database/Columns.pm:210
-msgid "Date last seen"
-msgstr "最後出現的日期"
+msgid "Copy number"
+msgstr "複本號"
 
 #: Koha/Database/Columns.pm:211
-msgid "Shelving control number"
-msgstr "排架控制碼"
-
-#: Koha/Database/Columns.pm:213
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Damaged status"
 msgstr "毀損狀態"
 
-#: Koha/Database/Columns.pm:214
+#: Koha/Database/Columns.pm:212
 msgid "Damaged on"
 msgstr "毀損於"
 
+#: Koha/Database/Columns.pm:213
+msgid "Date acquired"
+msgstr "到館日期"
+
+#: Koha/Database/Columns.pm:214
+msgid "Date last checked out"
+msgstr "最後借出日期"
+
 #: Koha/Database/Columns.pm:215
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-msgid "Lost status"
-msgstr "遺失狀態"
+msgid "Date last seen"
+msgstr "最後出現的日期"
 
 #: Koha/Database/Columns.pm:216
-msgid "Lost on"
-msgstr "遺失於"
+msgid "Deleted on"
+msgstr "被刪除"
 
 #: Koha/Database/Columns.pm:217
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-msgid "Withdrawn status"
-msgstr "註銷狀態"
+msgid "Serial enumeraton/chronology"
+msgstr "期刊編號/年份"
 
 #: Koha/Database/Columns.pm:218
-msgid "Withdrawn on"
-msgstr "註銷"
+msgid "Exclude from local holds priority"
+msgstr "從本地預約優先排除"
 
-#: Koha/Database/Columns.pm:219 Koha/Database/Columns.pm:306
+#: Koha/Database/Columns.pm:219
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-msgid "Call number"
-msgstr "索書號"
+msgid "Current library"
+msgstr "當前圖書館"
 
 #: Koha/Database/Columns.pm:220
-msgid "Coded location qualifier"
-msgstr "編碼位置識別碼"
+msgid "Permanent library"
+msgstr "永久圖書館"
 
 #: Koha/Database/Columns.pm:221
 msgid "Total checkouts"
 msgstr "全部借出"
 
-#: Koha/Database/Columns.pm:222
-msgid "Total renewals"
-msgstr "總計續借"
+#: Koha/Database/Columns.pm:222 Koha/Database/Columns.pm:318
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+msgid "Call number"
+msgstr "索書號"
 
 #: Koha/Database/Columns.pm:223
-msgid "Total holds"
-msgstr "總計館藏"
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+msgid "Lost status"
+msgstr "遺失狀態"
 
 #: Koha/Database/Columns.pm:224
-msgid "Use restrictions"
-msgstr "使用限制"
+msgid "Lost on"
+msgstr "遺失於"
 
 #: Koha/Database/Columns.pm:225
 msgid "Public note"
 msgstr "公開說明"
 
 #: Koha/Database/Columns.pm:227
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-msgid "Current library"
-msgstr "當前圖書館"
+#, fuzzy
+msgid "Koha item number (autogenerated)"
+msgstr "書目館藏號 (內部)"
+
+#: Koha/Database/Columns.pm:228 Koha/Database/Columns.pm:310
+#: Koha/Database/Columns.pm:330
+msgid "Koha item type"
+msgstr "Koha館藏類型"
 
 #: Koha/Database/Columns.pm:229
-msgid "Deleted on"
-msgstr "被刪除"
+#, fuzzy
+msgid "Total local uses"
+msgstr "總計館藏"
 
-#: Koha/Database/Columns.pm:230 Koha/Database/Columns.pm:298
+#: Koha/Database/Columns.pm:230 Koha/Database/Columns.pm:311
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Shelving location"
 msgstr "排架位置"
 
 #: Koha/Database/Columns.pm:231
-msgid "Permanent shelving location"
-msgstr "永欠排架位置"
+msgid "Materials specified"
+msgstr "指定的資料"
 
 #: Koha/Database/Columns.pm:232
+msgid "Additional subfields (XML)"
+msgstr "編輯分欄(XML)"
+
+#: Koha/Database/Columns.pm:233
+msgid "New status"
+msgstr "新狀態"
+
+#: Koha/Database/Columns.pm:235
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Due date"
 msgstr "到期日"
 
-#: Koha/Database/Columns.pm:233
-msgid "Source of classification / shelving scheme"
-msgstr "分類法來源 / 排架架構"
-
-#: Koha/Database/Columns.pm:234
-msgid "Koha normalized classification for sorting"
-msgstr "Koha正常化分類法供排序之用"
-
-#: Koha/Database/Columns.pm:235 Koha/Database/Columns.pm:300
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-msgid "Collection"
-msgstr "合集"
-
 #: Koha/Database/Columns.pm:236
-msgid "Materials specified"
-msgstr "指定的資料"
+msgid "Permanent shelving location"
+msgstr "永欠排架位置"
 
 #: Koha/Database/Columns.pm:237
-msgid "Uniform Resource Identifier"
-msgstr "劃一資源標識符"
+msgid "Price"
+msgstr "價格"
 
 #: Koha/Database/Columns.pm:238
-msgid "Koha itemtype"
-msgstr "Koha館藏類型"
-
-#: Koha/Database/Columns.pm:239
-msgid "Additional subfields (XML)"
-msgstr "編輯分欄(XML)"
+msgid "Total renewals"
+msgstr "總計續借"
 
 #: Koha/Database/Columns.pm:240
-msgid "Serial enumeraton/chronology"
-msgstr "期刊編號/年份"
+msgid "Price effective from"
+msgstr "售價啟用自"
 
 #: Koha/Database/Columns.pm:241
-msgid "Copy number"
-msgstr "複本號"
+msgid "Total holds"
+msgstr "總計館藏"
 
 #: Koha/Database/Columns.pm:242
+msgid "Use restrictions"
+msgstr "使用限制"
+
+#: Koha/Database/Columns.pm:243
+msgid "Shelving control number"
+msgstr "排架控制碼"
+
+#: Koha/Database/Columns.pm:244
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Inventory number"
 msgstr "盤點簿發票號碼"
 
-#: Koha/Database/Columns.pm:243
-msgid "New status"
-msgstr "新狀態"
+#: Koha/Database/Columns.pm:245 Koha/Database/Columns.pm:264
+#: Koha/Database/Columns.pm:295
+msgid "Modification date"
+msgstr "修改日期"
 
-#: Koha/Database/Columns.pm:244
-msgid "Exclude from local holds priority"
-msgstr "從本地預約優先排除"
+#: Koha/Database/Columns.pm:246
+msgid "Uniform Resource Identifier"
+msgstr "劃一資源標識符"
 
 #: Koha/Database/Columns.pm:247
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+msgid "Withdrawn status"
+msgstr "註銷狀態"
+
+#: Koha/Database/Columns.pm:248
+msgid "Withdrawn on"
+msgstr "註銷"
+
+#: Koha/Database/Columns.pm:251
 msgid "Abstract"
 msgstr "摘要"
 
-#: Koha/Database/Columns.pm:248 Koha/Database/Columns.pm:313
+#: Koha/Database/Columns.pm:252 Koha/Database/Columns.pm:325
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 msgid "Author"
 msgstr "作者"
 
-#: Koha/Database/Columns.pm:249 Koha/Database/Columns.pm:267
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
-msgid "Biblio number"
-msgstr "書目號碼"
-
-#: Koha/Database/Columns.pm:250 Koha/Database/Columns.pm:316
+#: Koha/Database/Columns.pm:254 Koha/Database/Columns.pm:328
 msgid "Copyright date"
 msgstr "著作權日期"
 
-#: Koha/Database/Columns.pm:252
+#: Koha/Database/Columns.pm:256
 msgid "Framework code"
 msgstr "框架代碼"
 
-#: Koha/Database/Columns.pm:253
+#: Koha/Database/Columns.pm:257
 msgid "Medium"
 msgstr "中等的"
 
-#: Koha/Database/Columns.pm:254 Koha/Database/Columns.pm:275
+#: Koha/Database/Columns.pm:258 Koha/Database/Columns.pm:288
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
 msgid "Notes"
 msgstr "說明"
 
-#: Koha/Database/Columns.pm:255
+#: Koha/Database/Columns.pm:259
 msgid "Name of part/section of a work"
 msgstr "作品的部分/章節名稱"
 
-#: Koha/Database/Columns.pm:256
+#: Koha/Database/Columns.pm:260
 msgid "Number of part/section of a work"
 msgstr "作品的部分/章節名稱"
 
-#: Koha/Database/Columns.pm:257
+#: Koha/Database/Columns.pm:261
 msgid "Is a serial?"
 msgstr "是連續期刊嗎?"
 
-#: Koha/Database/Columns.pm:258
+#: Koha/Database/Columns.pm:262
 msgid "Series title"
 msgstr "期刊題名"
 
-#: Koha/Database/Columns.pm:259
+#: Koha/Database/Columns.pm:263
 msgid "Remainder of title"
 msgstr "題名其餘的部分"
 
-#: Koha/Database/Columns.pm:260
-msgid "Modification date"
-msgstr "修改日期"
-
-#: Koha/Database/Columns.pm:261 Koha/Database/Columns.pm:284
-#: Koha/Database/Columns.pm:324
+#: Koha/Database/Columns.pm:265 Koha/Database/Columns.pm:336
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
@@ -2341,165 +2353,186 @@ msgstr "修改日期"
 msgid "Title"
 msgstr "題名"
 
-#: Koha/Database/Columns.pm:262
+#: Koha/Database/Columns.pm:266
 msgid "Uniform title"
 msgstr "劃一題名"
 
-#: Koha/Database/Columns.pm:265
+#: Koha/Database/Columns.pm:269
 msgid "Age restriction"
 msgstr "年齡限制"
 
-#: Koha/Database/Columns.pm:266
-msgid "Biblioitem number"
-msgstr "書目館藏號"
-
-#: Koha/Database/Columns.pm:268
-msgid "Classification"
+#: Koha/Database/Columns.pm:272
+#, fuzzy
+msgid "Classification part"
 msgstr "分類"
 
-#: Koha/Database/Columns.pm:269
-msgid "Dewey/classification"
-msgstr "杜威/分類法"
+#: Koha/Database/Columns.pm:273
+#, fuzzy
+msgid "Item part"
+msgstr "館藏號"
 
-#: Koha/Database/Columns.pm:270
-msgid "Illustrations"
-msgstr "插圖"
+#: Koha/Database/Columns.pm:276
+#, fuzzy
+msgid "Call number suffix"
+msgstr "索書號"
 
-#: Koha/Database/Columns.pm:271 Koha/Database/Columns.pm:317
+#: Koha/Database/Columns.pm:277
+#, fuzzy
+msgid "Series statement"
+msgstr "期刊題名"
+
+#: Koha/Database/Columns.pm:278
+#, fuzzy
+msgid "Series ISSN"
+msgstr "期刊題名"
+
+#: Koha/Database/Columns.pm:279
+#, fuzzy
+msgid "Series volume"
+msgstr "期刊題名"
+
+#: Koha/Database/Columns.pm:280
+msgid "EAN"
+msgstr ""
+
+#: Koha/Database/Columns.pm:281
+msgid "Edition responsibility"
+msgstr ""
+
+#: Koha/Database/Columns.pm:282
+msgid "Edition statement"
+msgstr ""
+
+#: Koha/Database/Columns.pm:283
+#, fuzzy
+msgid "Other physical details"
+msgstr "供應商價格"
+
+#: Koha/Database/Columns.pm:284 Koha/Database/Columns.pm:329
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/lateorders.tt:6
 msgid "ISBN"
 msgstr "ISBN"
 
-#: Koha/Database/Columns.pm:272
+#: Koha/Database/Columns.pm:285
 msgid "ISSN"
 msgstr "ISSN"
 
-#: Koha/Database/Columns.pm:273
+#: Koha/Database/Columns.pm:286
 msgid "Biblio-level item type"
 msgstr "書目層級的館藏類型"
 
-#: Koha/Database/Columns.pm:274
+#: Koha/Database/Columns.pm:287
 msgid "LCCN"
 msgstr "美國國會圖書館控制號碼"
 
-#: Koha/Database/Columns.pm:276
+#: Koha/Database/Columns.pm:289
 msgid "Number"
 msgstr "數字"
 
-#: Koha/Database/Columns.pm:277
+#: Koha/Database/Columns.pm:290
 msgid "Number of pages"
 msgstr "頁數"
 
-#: Koha/Database/Columns.pm:278 Koha/Database/Columns.pm:321
+#: Koha/Database/Columns.pm:291 Koha/Database/Columns.pm:333
 msgid "Place of publication"
 msgstr "出版地"
 
-#: Koha/Database/Columns.pm:279
+#: Koha/Database/Columns.pm:292
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Publication date"
 msgstr "出版日期"
 
-#: Koha/Database/Columns.pm:280 Koha/Database/Columns.pm:322
+#: Koha/Database/Columns.pm:293 Koha/Database/Columns.pm:334
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Publisher"
 msgstr "出版者"
 
-#: Koha/Database/Columns.pm:281
+#: Koha/Database/Columns.pm:294
 msgid "Size"
 msgstr "大小"
 
-#: Koha/Database/Columns.pm:282
-msgid "Sub classification"
-msgstr "次分類法"
+#: Koha/Database/Columns.pm:296
+msgid "Koha issues (borrowed), all copies"
+msgstr ""
 
-#: Koha/Database/Columns.pm:285
+#: Koha/Database/Columns.pm:297
 msgid "URL"
 msgstr "網址"
 
-#: Koha/Database/Columns.pm:286
+#: Koha/Database/Columns.pm:298
 msgid "Volume number"
 msgstr "冊編號"
 
-#: Koha/Database/Columns.pm:287
+#: Koha/Database/Columns.pm:299
 msgid "Volume date"
 msgstr "容量曰期"
 
-#: Koha/Database/Columns.pm:288
+#: Koha/Database/Columns.pm:300
 msgid "Volume information"
 msgstr "容量資訊"
 
-#: Koha/Database/Columns.pm:291
-msgid "Statistics date and time"
-msgstr "統計資料的曰期與時間"
-
-#: Koha/Database/Columns.pm:292 Koha/Database/Columns.pm:305
-#: Koha/Database/Columns.pm:314
+#: Koha/Database/Columns.pm:304 Koha/Database/Columns.pm:317
+#: Koha/Database/Columns.pm:326
 msgid "Library"
 msgstr "圖書館"
 
-#: Koha/Database/Columns.pm:293
-msgid "Value"
-msgstr "值"
+#: Koha/Database/Columns.pm:307
+msgid "Statistics date and time"
+msgstr "統計資料的曰期與時間"
 
-#: Koha/Database/Columns.pm:294
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
-msgid "Transaction type"
-msgstr "交易類型"
-
-#: Koha/Database/Columns.pm:295
-msgid "SIP mode"
-msgstr "SIP 模式"
-
-#: Koha/Database/Columns.pm:296
-msgid "Item number"
-msgstr "館藏號"
-
-#: Koha/Database/Columns.pm:297
-msgid "Koha item type"
-msgstr "Koha館藏類型"
-
-#: Koha/Database/Columns.pm:302
+#: Koha/Database/Columns.pm:308
 #, fuzzy
 msgid "Interface"
 msgstr "內部說明"
 
-#: Koha/Database/Columns.pm:307
+#: Koha/Database/Columns.pm:309
+msgid "Item number"
+msgstr "館藏號"
+
+#: Koha/Database/Columns.pm:312
+msgid "SIP mode"
+msgstr "SIP 模式"
+
+#: Koha/Database/Columns.pm:313
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
+msgid "Transaction type"
+msgstr "交易類型"
+
+#: Koha/Database/Columns.pm:314
+msgid "Value"
+msgstr "值"
+
+#: Koha/Database/Columns.pm:319
 msgid "End date"
 msgstr "終止日期"
 
-#: Koha/Database/Columns.pm:308
+#: Koha/Database/Columns.pm:320
 msgid "Location"
 msgstr "位置"
 
-#: Koha/Database/Columns.pm:309
+#: Koha/Database/Columns.pm:321
 msgid "Periodicity"
 msgstr "定期"
 
-#: Koha/Database/Columns.pm:310
+#: Koha/Database/Columns.pm:322
 msgid "Start date"
 msgstr "開始日期"
 
-#: Koha/Database/Columns.pm:315
+#: Koha/Database/Columns.pm:327
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 msgid "Collection title"
 msgstr "合集題名"
 
-#: Koha/Database/Columns.pm:318
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
-msgid "Item type"
-msgstr "館藏類型"
-
-#: Koha/Database/Columns.pm:319
+#: Koha/Database/Columns.pm:331
 msgid "Note"
 msgstr "註解"
 
-#: Koha/Database/Columns.pm:320
+#: Koha/Database/Columns.pm:332
 msgid "Patron reason"
 msgstr "讀者理由"
 
@@ -3688,6 +3721,11 @@ msgid "Checkouts"
 msgstr "借出"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
+msgid "Item type"
+msgstr "館藏類型"
+
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 #, fuzzy
 msgid "Not for loan status"
 msgstr "不外借"
@@ -3740,6 +3778,10 @@ msgstr "作者"
 #, fuzzy
 msgid "Basket num"
 msgstr "採購單"
+
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
+msgid "Biblio number"
+msgstr "書目號碼"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
 msgid "Fund"
@@ -3838,7 +3880,7 @@ msgstr ""
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/parcels.tt:11
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/showorder.tt:7
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/spent.tt:12
-#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:150
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:159
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/transferorder.tt:8
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/uncertainprice.tt:15
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/vendor_issues.tt:23
@@ -3852,7 +3894,7 @@ msgstr ""
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/aqplan.tt:13
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/audio_alerts.tt:10
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_subfields_structure.tt:26
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:29
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:26
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authorised_values.tt:27
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authtypes.tt:26
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/background_jobs.tt:14
@@ -4516,7 +4558,7 @@ msgstr "工具"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/aqplan.tt:12
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/audio_alerts.tt:9
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_subfields_structure.tt:25
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:28
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:25
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authorised_values.tt:26
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authtypes.tt:25
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/background_jobs.tt:13
@@ -4601,6 +4643,7 @@ msgstr ""
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/parcels.tt:10
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/showorder.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/spent.tt:11
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:158
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/transferorder.tt:7
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/uncertainprice.tt:14
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/z3950_search.tt:12
@@ -4858,9 +4901,21 @@ msgstr "訂單狀態"
 msgid "Spent"
 msgstr "蛇形號"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:149
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:151
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:180
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:203
 #, fuzzy, perl-brace-format
-msgid "Vendor {vendor}"
+msgid "Modify vendor '{vendor}'"
+msgstr "供應商備註"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:153
+#, fuzzy
+msgid "Add vendor"
+msgstr "供應商備註"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:156
+#, fuzzy, perl-brace-format
+msgid "Vendor '{vendor}'"
 msgstr "供應商備註"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/transferorder.tt:6
@@ -5140,21 +5195,21 @@ msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_subfields_structure.tt:20
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_subfields_structure.tt:48
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:23
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:52
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:20
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:49
 #, perl-brace-format
 msgid "'{authtypecode}' framework"
 msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_subfields_structure.tt:22
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:25
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:22
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marc_subfields_structure.tt:22
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marctagstructure.tt:24
 msgid "Default framework"
 msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_subfields_structure.tt:24
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:27
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:24
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authtypes.tt:24
 #, fuzzy
 msgid "Authority types"
@@ -5166,7 +5221,7 @@ msgid "Confirm deletion of subfield '{tagsubfield}'"
 msgstr "確認刪除的城市 '{城市}'"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:10
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:134
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:125
 #, fuzzy, perl-brace-format
 msgid "Modify tag '{searchfield}'"
 msgstr "修改城市'{城市}'"
@@ -5177,20 +5232,13 @@ msgid "New tag"
 msgstr "新狀態"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:17
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:84
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:194
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:81
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:185
 #, fuzzy, perl-brace-format
 msgid "Confirm deletion of tag '{searchfield}'"
 msgstr "確認刪除的城市 '{城市}'"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:20
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/itemtypes.tt:27
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marctagstructure.tt:19
-#, fuzzy
-msgid "Data deleted"
-msgstr "刪除日期"
-
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:65
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:62
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marctagstructure.tt:12
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marctagstructure.tt:61
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marctagstructure.tt:134
@@ -5198,17 +5246,17 @@ msgstr "刪除日期"
 msgid "Modify tag {searchfield}"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:94
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:86
 #, perl-brace-format
 msgid "{authtypecode} framework"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:123
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:114
 #, perl-brace-format
 msgid "Authority MARC framework for '{authtypecode}'"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:125
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:116
 msgid "Default authority MARC framework"
 msgstr ""
 
@@ -5740,6 +5788,12 @@ msgstr ""
 #, fuzzy, perl-brace-format
 msgid "Confirm deletion of item type '{item_type}'?"
 msgstr "確認刪除的城市 '{城市}'"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/itemtypes.tt:27
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marctagstructure.tt:19
+#, fuzzy
+msgid "Data deleted"
+msgstr "刪除日期"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/itemtypes.tt:29
 #, fuzzy
@@ -8645,8 +8699,11 @@ msgctxt "gender"
 msgid "Other:"
 msgstr "其他"
 
-#~ msgid "Biblio number (internal)"
-#~ msgstr "書目號碼 (內部)"
+#~ msgid "Biblioitem number"
+#~ msgstr "書目館藏號"
+
+#~ msgid "Biblionumber (internal)"
+#~ msgstr "書目號碼(內部)"
 
 #, fuzzy
 #~ msgid "Bookseller name"
@@ -8656,9 +8713,15 @@ msgstr "其他"
 #~ msgid "Confirm deletion of cash register ''{cash_register}''"
 #~ msgstr "確認刪除的城市 '{城市}'"
 
+#~ msgid "Dewey/classification"
+#~ msgstr "杜威/分類法"
+
 #, perl-brace-format
 #~ msgid "Holds waiting over {count} days:"
 #~ msgstr "預約等待超過 {計數} 天："
+
+#~ msgid "Illustrations"
+#~ msgstr "插圖"
 
 #~ msgid "Item number (internal)"
 #~ msgstr "館藏號(內部)"
@@ -8666,10 +8729,16 @@ msgstr "其他"
 #~ msgid "Itemtype"
 #~ msgstr "館藏類型"
 
+#~ msgid "Koha itemtype"
+#~ msgstr "Koha館藏類型"
+
 #, fuzzy
 #~ msgctxt "citations"
 #~ msgid "Quotes"
 #~ msgstr "說明"
+
+#~ msgid "Sub classification"
+#~ msgstr "次分類法"
 
 #~ msgid "Type"
 #~ msgstr "類型"

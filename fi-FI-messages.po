@@ -1,9 +1,9 @@
 # Compendium of fi.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 23.11.06.000\n"
+"Project-Id-Version: Koha 23.11.06.001\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-06-28 04:47+0000\n"
+"POT-Creation-Date: 2024-07-20 04:00+0000\n"
 "PO-Revision-Date: 2024-05-21 03:04+0000\n"
 "Last-Translator: Lari Taskula <lari.taskula@hypernova.fi>\n"
 "Language-Team: Koha Translation Team\n"
@@ -25,7 +25,7 @@ msgstr "Virhe: ei voitu hakea tämän ID:n saatavuutta"
 msgid "unknown"
 msgstr "tuntematon"
 
-#: C4/ILSDI/Services.pm:972 Koha/Database/Columns.pm:212
+#: C4/ILSDI/Services.pm:972 Koha/Database/Columns.pm:234
 msgid "Not for loan"
 msgstr "Ei lainattavissa"
 
@@ -1551,8 +1551,9 @@ msgstr "käyttää samaa pelaajaa kuin edellinen koodi"
 msgid "Basket ID (internal)"
 msgstr "Tilauskorin ID (sisäinen)"
 
-#: Koha/Database/Columns.pm:65
-msgid "Biblionumber (internal)"
+#: Koha/Database/Columns.pm:65 Koha/Database/Columns.pm:203
+#: Koha/Database/Columns.pm:253 Koha/Database/Columns.pm:271
+msgid "Biblio number (internal)"
 msgstr "Tietuenumero (sisäinen)"
 
 #: Koha/Database/Columns.pm:66
@@ -1604,7 +1605,7 @@ msgstr "Budjetoitu, verollinen hinta"
 msgid "Budgeted cost"
 msgstr "Budjetoitu hinta"
 
-#: Koha/Database/Columns.pm:77 Koha/Database/Columns.pm:251
+#: Koha/Database/Columns.pm:77 Koha/Database/Columns.pm:255
 msgid "Creation date"
 msgstr "Luontipvm"
 
@@ -1649,7 +1650,7 @@ msgstr "Tilauksen tila"
 msgid "Parent order number (internal)"
 msgstr "Emotilauksen numero (sisäinen)"
 
-#: Koha/Database/Columns.pm:89 Koha/Database/Columns.pm:323
+#: Koha/Database/Columns.pm:89 Koha/Database/Columns.pm:335
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
@@ -1660,7 +1661,7 @@ msgstr "Määrä"
 msgid "Quantity received"
 msgstr "Vastaanotettu määrä"
 
-#: Koha/Database/Columns.pm:91 Koha/Database/Columns.pm:207
+#: Koha/Database/Columns.pm:91 Koha/Database/Columns.pm:239
 msgid "Replacement price"
 msgstr "Korvaushinta"
 
@@ -1728,8 +1729,7 @@ msgstr "Verojen määrä tilauksessa"
 msgid "Tax amount on receive"
 msgstr "Verojen määrä vastaanotossa"
 
-#: Koha/Database/Columns.pm:109 Koha/Database/Columns.pm:228
-#: Koha/Database/Columns.pm:283
+#: Koha/Database/Columns.pm:109
 msgid "Timestamp"
 msgstr "Aikaleima"
 
@@ -1852,7 +1852,7 @@ msgstr "Vaihtoehtoinen osoite: Postinro"
 msgid "Circulation note"
 msgstr "Huomautus"
 
-#: Koha/Database/Columns.pm:141 Koha/Database/Columns.pm:299
+#: Koha/Database/Columns.pm:141 Koha/Database/Columns.pm:303
 msgid "Borrower number"
 msgstr "Asiakkaan ID tai määre"
 
@@ -1866,7 +1866,7 @@ msgstr "Kotikirjasto"
 msgid "Card number"
 msgstr "Kortin numero"
 
-#: Koha/Database/Columns.pm:144 Koha/Database/Columns.pm:301
+#: Koha/Database/Columns.pm:144 Koha/Database/Columns.pm:305
 msgid "Patron category"
 msgstr "Asiakastyyppi"
 
@@ -2105,234 +2105,246 @@ msgid "ZIP/Postal code"
 msgstr "Postinumero"
 
 #: Koha/Database/Columns.pm:201
-msgid "Biblioitem number (internal)"
-msgstr "Biblioitem numero (sisäinen)"
-
-#: Koha/Database/Columns.pm:202
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
 msgid "Barcode"
 msgstr "Viivakoodi"
 
-#: Koha/Database/Columns.pm:203
-msgid "Date acquired"
-msgstr "Hankintapvm"
+#: Koha/Database/Columns.pm:202 Koha/Database/Columns.pm:270
+#, fuzzy
+msgid "Biblio item number (internal)"
+msgstr "Biblioitem numero (sisäinen)"
 
 #: Koha/Database/Columns.pm:204
+msgid "Bookable"
+msgstr ""
+
+#: Koha/Database/Columns.pm:205
 msgid "Source of acquisition"
 msgstr "Hankintapaikka"
 
-#: Koha/Database/Columns.pm:205
-msgid "Permanent library"
-msgstr "Pysyvä kirjasto"
+#: Koha/Database/Columns.pm:206 Koha/Database/Columns.pm:306
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+msgid "Collection"
+msgstr "Kokoelma"
 
-#: Koha/Database/Columns.pm:206
-msgid "Price"
-msgstr "Hinta"
+#: Koha/Database/Columns.pm:207 Koha/Database/Columns.pm:274
+msgid "Koha normalized classification for sorting"
+msgstr "Kohan normalisoitu luokitus järjestämistä varten"
 
-#: Koha/Database/Columns.pm:208
-msgid "Price effective from"
-msgstr "Hinta voimassa alkaen"
+#: Koha/Database/Columns.pm:208 Koha/Database/Columns.pm:275
+#, fuzzy
+msgid "Source of classification or shelving scheme"
+msgstr "Luokitusjärjestelmä / hyllytysjärjestelmä"
 
 #: Koha/Database/Columns.pm:209
-msgid "Date last checked out"
-msgstr "Viimeisin lainauspvm"
+msgid "Coded location qualifier"
+msgstr "Koodattu paikkamääre"
 
 #: Koha/Database/Columns.pm:210
-msgid "Date last seen"
-msgstr "Viimeisin havaintopvm"
+msgid "Copy number"
+msgstr "Nidenumero"
 
 #: Koha/Database/Columns.pm:211
-msgid "Shelving control number"
-msgstr "Hyllytyksen kontrollinumero"
-
-#: Koha/Database/Columns.pm:213
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Damaged status"
 msgstr "Vahingoittunut-tila"
 
-#: Koha/Database/Columns.pm:214
+#: Koha/Database/Columns.pm:212
 msgid "Damaged on"
 msgstr "Vahingoittunut"
 
+#: Koha/Database/Columns.pm:213
+msgid "Date acquired"
+msgstr "Hankintapvm"
+
+#: Koha/Database/Columns.pm:214
+msgid "Date last checked out"
+msgstr "Viimeisin lainauspvm"
+
 #: Koha/Database/Columns.pm:215
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-msgid "Lost status"
-msgstr "Kadonnut-tila"
+msgid "Date last seen"
+msgstr "Viimeisin havaintopvm"
 
 #: Koha/Database/Columns.pm:216
-msgid "Lost on"
-msgstr "Kadonnut"
+msgid "Deleted on"
+msgstr "Poistopvm"
 
 #: Koha/Database/Columns.pm:217
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-msgid "Withdrawn status"
-msgstr "Pois kierrosta"
+msgid "Serial enumeraton/chronology"
+msgstr "Kausijulkaisun numerointi"
 
 #: Koha/Database/Columns.pm:218
-msgid "Withdrawn on"
-msgstr "Pois kierrosta"
+msgid "Exclude from local holds priority"
+msgstr "Jätä pois paikallisten varausten jonosta"
 
-#: Koha/Database/Columns.pm:219 Koha/Database/Columns.pm:306
+#: Koha/Database/Columns.pm:219
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-msgid "Call number"
-msgstr "Luokka"
+msgid "Current library"
+msgstr "Nykyinen kirjasto"
 
 #: Koha/Database/Columns.pm:220
-msgid "Coded location qualifier"
-msgstr "Koodattu paikkamääre"
+msgid "Permanent library"
+msgstr "Pysyvä kirjasto"
 
 #: Koha/Database/Columns.pm:221
 msgid "Total checkouts"
 msgstr "Yhteensä lainassa"
 
-#: Koha/Database/Columns.pm:222
-msgid "Total renewals"
-msgstr "Uusintoja yhteensä"
+#: Koha/Database/Columns.pm:222 Koha/Database/Columns.pm:318
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+msgid "Call number"
+msgstr "Luokka"
 
 #: Koha/Database/Columns.pm:223
-msgid "Total holds"
-msgstr "Varauksia yhteensä"
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+msgid "Lost status"
+msgstr "Kadonnut-tila"
 
 #: Koha/Database/Columns.pm:224
-msgid "Use restrictions"
-msgstr "Käyttörajoitukset"
+msgid "Lost on"
+msgstr "Kadonnut"
 
 #: Koha/Database/Columns.pm:225
 msgid "Public note"
 msgstr "Yleinen huomautus"
 
 #: Koha/Database/Columns.pm:227
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-msgid "Current library"
-msgstr "Nykyinen kirjasto"
+#, fuzzy
+msgid "Koha item number (autogenerated)"
+msgstr "Biblioitem numero (sisäinen)"
+
+#: Koha/Database/Columns.pm:228 Koha/Database/Columns.pm:310
+#: Koha/Database/Columns.pm:330
+msgid "Koha item type"
+msgstr "Kohan nidetyyppi"
 
 #: Koha/Database/Columns.pm:229
-msgid "Deleted on"
-msgstr "Poistopvm"
+#, fuzzy
+msgid "Total local uses"
+msgstr "Varauksia yhteensä"
 
-#: Koha/Database/Columns.pm:230 Koha/Database/Columns.pm:298
+#: Koha/Database/Columns.pm:230 Koha/Database/Columns.pm:311
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Shelving location"
 msgstr "Hyllypaikka"
 
 #: Koha/Database/Columns.pm:231
-msgid "Permanent shelving location"
-msgstr "Pysyvä hyllypaikka"
+msgid "Materials specified"
+msgstr "Eritellyt materiaalit"
 
 #: Koha/Database/Columns.pm:232
+msgid "Additional subfields (XML)"
+msgstr "ylimääräiset osakentät (XML)"
+
+#: Koha/Database/Columns.pm:233
+msgid "New status"
+msgstr "Uusi tila"
+
+#: Koha/Database/Columns.pm:235
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Due date"
 msgstr "Eräpäivä"
 
-#: Koha/Database/Columns.pm:233
-msgid "Source of classification / shelving scheme"
-msgstr "Luokitusjärjestelmä / hyllytysjärjestelmä"
-
-#: Koha/Database/Columns.pm:234
-msgid "Koha normalized classification for sorting"
-msgstr "Kohan normalisoitu luokitus järjestämistä varten"
-
-#: Koha/Database/Columns.pm:235 Koha/Database/Columns.pm:300
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-msgid "Collection"
-msgstr "Kokoelma"
-
 #: Koha/Database/Columns.pm:236
-msgid "Materials specified"
-msgstr "Eritellyt materiaalit"
+msgid "Permanent shelving location"
+msgstr "Pysyvä hyllypaikka"
 
 #: Koha/Database/Columns.pm:237
-msgid "Uniform Resource Identifier"
-msgstr "URI"
+msgid "Price"
+msgstr "Hinta"
 
 #: Koha/Database/Columns.pm:238
-msgid "Koha itemtype"
-msgstr "Kohan nidetyyppi"
-
-#: Koha/Database/Columns.pm:239
-msgid "Additional subfields (XML)"
-msgstr "ylimääräiset osakentät (XML)"
+msgid "Total renewals"
+msgstr "Uusintoja yhteensä"
 
 #: Koha/Database/Columns.pm:240
-msgid "Serial enumeraton/chronology"
-msgstr "Kausijulkaisun numerointi"
+msgid "Price effective from"
+msgstr "Hinta voimassa alkaen"
 
 #: Koha/Database/Columns.pm:241
-msgid "Copy number"
-msgstr "Nidenumero"
+msgid "Total holds"
+msgstr "Varauksia yhteensä"
 
 #: Koha/Database/Columns.pm:242
+msgid "Use restrictions"
+msgstr "Käyttörajoitukset"
+
+#: Koha/Database/Columns.pm:243
+msgid "Shelving control number"
+msgstr "Hyllytyksen kontrollinumero"
+
+#: Koha/Database/Columns.pm:244
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Inventory number"
 msgstr "Inventaarionumero"
 
-#: Koha/Database/Columns.pm:243
-msgid "New status"
-msgstr "Uusi tila"
+#: Koha/Database/Columns.pm:245 Koha/Database/Columns.pm:264
+#: Koha/Database/Columns.pm:295
+msgid "Modification date"
+msgstr "Muokkauspvm"
 
-#: Koha/Database/Columns.pm:244
-msgid "Exclude from local holds priority"
-msgstr "Jätä pois paikallisten varausten jonosta"
+#: Koha/Database/Columns.pm:246
+msgid "Uniform Resource Identifier"
+msgstr "URI"
 
 #: Koha/Database/Columns.pm:247
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+msgid "Withdrawn status"
+msgstr "Pois kierrosta"
+
+#: Koha/Database/Columns.pm:248
+msgid "Withdrawn on"
+msgstr "Pois kierrosta"
+
+#: Koha/Database/Columns.pm:251
 msgid "Abstract"
 msgstr "Tiivistelmä"
 
-#: Koha/Database/Columns.pm:248 Koha/Database/Columns.pm:313
+#: Koha/Database/Columns.pm:252 Koha/Database/Columns.pm:325
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 msgid "Author"
 msgstr "Tekijä"
 
-#: Koha/Database/Columns.pm:249 Koha/Database/Columns.pm:267
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
-msgid "Biblio number"
-msgstr "Tietuenumero"
-
-#: Koha/Database/Columns.pm:250 Koha/Database/Columns.pm:316
+#: Koha/Database/Columns.pm:254 Koha/Database/Columns.pm:328
 msgid "Copyright date"
 msgstr "Tekijänoikeusvuosi"
 
-#: Koha/Database/Columns.pm:252
+#: Koha/Database/Columns.pm:256
 msgid "Framework code"
 msgstr "Kuvailupohjan tunnus"
 
-#: Koha/Database/Columns.pm:253
+#: Koha/Database/Columns.pm:257
 msgid "Medium"
 msgstr "Meedio"
 
-#: Koha/Database/Columns.pm:254 Koha/Database/Columns.pm:275
+#: Koha/Database/Columns.pm:258 Koha/Database/Columns.pm:288
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
 msgid "Notes"
 msgstr "Huomautukset"
 
-#: Koha/Database/Columns.pm:255
+#: Koha/Database/Columns.pm:259
 msgid "Name of part/section of a work"
 msgstr "Teoksen osan nimeke"
 
-#: Koha/Database/Columns.pm:256
+#: Koha/Database/Columns.pm:260
 msgid "Number of part/section of a work"
 msgstr "Teoksen osan numero"
 
-#: Koha/Database/Columns.pm:257
+#: Koha/Database/Columns.pm:261
 msgid "Is a serial?"
 msgstr "On kausijulkaisu?"
 
-#: Koha/Database/Columns.pm:258
+#: Koha/Database/Columns.pm:262
 msgid "Series title"
 msgstr "Sarjan nimeke"
 
-#: Koha/Database/Columns.pm:259
+#: Koha/Database/Columns.pm:263
 msgid "Remainder of title"
 msgstr "Muut nimeketiedot"
 
-#: Koha/Database/Columns.pm:260
-msgid "Modification date"
-msgstr "Muokkauspvm"
-
-#: Koha/Database/Columns.pm:261 Koha/Database/Columns.pm:284
-#: Koha/Database/Columns.pm:324
+#: Koha/Database/Columns.pm:265 Koha/Database/Columns.pm:336
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
@@ -2341,165 +2353,187 @@ msgstr "Muokkauspvm"
 msgid "Title"
 msgstr "Nimeke"
 
-#: Koha/Database/Columns.pm:262
+#: Koha/Database/Columns.pm:266
 msgid "Uniform title"
 msgstr "Yhtenäistetty nimeke"
 
-#: Koha/Database/Columns.pm:265
+#: Koha/Database/Columns.pm:269
 msgid "Age restriction"
 msgstr "Ikärajoitus"
 
-#: Koha/Database/Columns.pm:266
-msgid "Biblioitem number"
-msgstr "Biblioitem numero"
-
-#: Koha/Database/Columns.pm:268
-msgid "Classification"
+#: Koha/Database/Columns.pm:272
+#, fuzzy
+msgid "Classification part"
 msgstr "Luokitus"
 
-#: Koha/Database/Columns.pm:269
-msgid "Dewey/classification"
-msgstr "Luokitus"
+#: Koha/Database/Columns.pm:273
+#, fuzzy
+msgid "Item part"
+msgstr "Nidehaku"
 
-#: Koha/Database/Columns.pm:270
-msgid "Illustrations"
-msgstr "Kuvitus"
+#: Koha/Database/Columns.pm:276
+#, fuzzy
+msgid "Call number suffix"
+msgstr "Luokka"
 
-#: Koha/Database/Columns.pm:271 Koha/Database/Columns.pm:317
+#: Koha/Database/Columns.pm:277
+#, fuzzy
+msgid "Series statement"
+msgstr "Sarjan nimeke"
+
+#: Koha/Database/Columns.pm:278
+#, fuzzy
+msgid "Series ISSN"
+msgstr "Sarjan nimeke"
+
+#: Koha/Database/Columns.pm:279
+#, fuzzy
+msgid "Series volume"
+msgstr "Sarjan nimeke"
+
+#: Koha/Database/Columns.pm:280
+msgid "EAN"
+msgstr ""
+
+#: Koha/Database/Columns.pm:281
+msgid "Edition responsibility"
+msgstr ""
+
+#: Koha/Database/Columns.pm:282
+#, fuzzy
+msgid "Edition statement"
+msgstr "Lisäsisältö"
+
+#: Koha/Database/Columns.pm:283
+#, fuzzy
+msgid "Other physical details"
+msgstr "Toimittajan fyysinen osoite"
+
+#: Koha/Database/Columns.pm:284 Koha/Database/Columns.pm:329
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/lateorders.tt:6
 msgid "ISBN"
 msgstr "ISBN"
 
-#: Koha/Database/Columns.pm:272
+#: Koha/Database/Columns.pm:285
 msgid "ISSN"
 msgstr "ISSN"
 
-#: Koha/Database/Columns.pm:273
+#: Koha/Database/Columns.pm:286
 msgid "Biblio-level item type"
 msgstr "Tietuetason nidetyypit"
 
-#: Koha/Database/Columns.pm:274
+#: Koha/Database/Columns.pm:287
 msgid "LCCN"
 msgstr "LCCN"
 
-#: Koha/Database/Columns.pm:276
+#: Koha/Database/Columns.pm:289
 msgid "Number"
 msgstr "Numero"
 
-#: Koha/Database/Columns.pm:277
+#: Koha/Database/Columns.pm:290
 msgid "Number of pages"
 msgstr "Sivujen määrä"
 
-#: Koha/Database/Columns.pm:278 Koha/Database/Columns.pm:321
+#: Koha/Database/Columns.pm:291 Koha/Database/Columns.pm:333
 msgid "Place of publication"
 msgstr "Julkaisupaikka"
 
-#: Koha/Database/Columns.pm:279
+#: Koha/Database/Columns.pm:292
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Publication date"
 msgstr "Julkaisuvuosi"
 
-#: Koha/Database/Columns.pm:280 Koha/Database/Columns.pm:322
+#: Koha/Database/Columns.pm:293 Koha/Database/Columns.pm:334
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Publisher"
 msgstr "Julkaisija"
 
-#: Koha/Database/Columns.pm:281
+#: Koha/Database/Columns.pm:294
 msgid "Size"
 msgstr "Koko"
 
-#: Koha/Database/Columns.pm:282
-msgid "Sub classification"
-msgstr "Alaluokitus"
+#: Koha/Database/Columns.pm:296
+msgid "Koha issues (borrowed), all copies"
+msgstr ""
 
-#: Koha/Database/Columns.pm:285
+#: Koha/Database/Columns.pm:297
 msgid "URL"
 msgstr "URL"
 
-#: Koha/Database/Columns.pm:286
+#: Koha/Database/Columns.pm:298
 msgid "Volume number"
 msgstr "Osan numero"
 
-#: Koha/Database/Columns.pm:287
+#: Koha/Database/Columns.pm:299
 msgid "Volume date"
 msgstr "Osan pvm"
 
-#: Koha/Database/Columns.pm:288
+#: Koha/Database/Columns.pm:300
 msgid "Volume information"
 msgstr "Osan tiedot"
 
-#: Koha/Database/Columns.pm:291
-msgid "Statistics date and time"
-msgstr "Tilaston pvm ja aika"
-
-#: Koha/Database/Columns.pm:292 Koha/Database/Columns.pm:305
-#: Koha/Database/Columns.pm:314
+#: Koha/Database/Columns.pm:304 Koha/Database/Columns.pm:317
+#: Koha/Database/Columns.pm:326
 msgid "Library"
 msgstr "Kirjasto"
 
-#: Koha/Database/Columns.pm:293
-msgid "Value"
-msgstr "Arvo"
+#: Koha/Database/Columns.pm:307
+msgid "Statistics date and time"
+msgstr "Tilaston pvm ja aika"
 
-#: Koha/Database/Columns.pm:294
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
-msgid "Transaction type"
-msgstr "Tapahtumatyyppi"
-
-#: Koha/Database/Columns.pm:295
-msgid "SIP mode"
-msgstr "SIP-tila"
-
-#: Koha/Database/Columns.pm:296
-msgid "Item number"
-msgstr "Nidenumero"
-
-#: Koha/Database/Columns.pm:297
-msgid "Koha item type"
-msgstr "Kohan nidetyyppi"
-
-#: Koha/Database/Columns.pm:302
+#: Koha/Database/Columns.pm:308
 #, fuzzy
 msgid "Interface"
 msgstr "Sisäinen huomautus"
 
-#: Koha/Database/Columns.pm:307
+#: Koha/Database/Columns.pm:309
+msgid "Item number"
+msgstr "Nidenumero"
+
+#: Koha/Database/Columns.pm:312
+msgid "SIP mode"
+msgstr "SIP-tila"
+
+#: Koha/Database/Columns.pm:313
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
+msgid "Transaction type"
+msgstr "Tapahtumatyyppi"
+
+#: Koha/Database/Columns.pm:314
+msgid "Value"
+msgstr "Arvo"
+
+#: Koha/Database/Columns.pm:319
 msgid "End date"
 msgstr "Loppumispvm"
 
-#: Koha/Database/Columns.pm:308
+#: Koha/Database/Columns.pm:320
 msgid "Location"
 msgstr "Paikka"
 
-#: Koha/Database/Columns.pm:309
+#: Koha/Database/Columns.pm:321
 msgid "Periodicity"
 msgstr "Ilmestymistiheys"
 
-#: Koha/Database/Columns.pm:310
+#: Koha/Database/Columns.pm:322
 msgid "Start date"
 msgstr "Alkupvm"
 
-#: Koha/Database/Columns.pm:315
+#: Koha/Database/Columns.pm:327
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 msgid "Collection title"
 msgstr "Kokoelman nimi"
 
-#: Koha/Database/Columns.pm:318
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
-msgid "Item type"
-msgstr "Nidetyyppi"
-
-#: Koha/Database/Columns.pm:319
+#: Koha/Database/Columns.pm:331
 msgid "Note"
 msgstr "Huomautus"
 
-#: Koha/Database/Columns.pm:320
+#: Koha/Database/Columns.pm:332
 msgid "Patron reason"
 msgstr "Asiakkaan perustelut"
 
@@ -3665,6 +3699,11 @@ msgid "Checkouts"
 msgstr "Lainat"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
+msgid "Item type"
+msgstr "Nidetyyppi"
+
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Not for loan status"
 msgstr "Ei lainattavissa -tila"
 
@@ -3707,6 +3746,10 @@ msgstr "Tekijä"
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
 msgid "Basket num"
 msgstr "Tilauskorin numero"
+
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
+msgid "Biblio number"
+msgstr "Tietuenumero"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
 msgid "Fund"
@@ -3803,7 +3846,7 @@ msgstr "Raportit"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/parcels.tt:11
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/showorder.tt:7
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/spent.tt:12
-#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:150
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:159
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/transferorder.tt:8
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/uncertainprice.tt:15
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/vendor_issues.tt:23
@@ -3817,7 +3860,7 @@ msgstr "Raportit"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/aqplan.tt:13
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/audio_alerts.tt:10
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_subfields_structure.tt:26
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:29
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:26
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authorised_values.tt:27
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authtypes.tt:26
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/background_jobs.tt:14
@@ -4443,7 +4486,7 @@ msgstr "Työkalut"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/aqplan.tt:12
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/audio_alerts.tt:9
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_subfields_structure.tt:25
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:28
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:25
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authorised_values.tt:26
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authtypes.tt:25
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/background_jobs.tt:13
@@ -4528,6 +4571,7 @@ msgstr "Tietoja Kohasta"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/parcels.tt:10
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/showorder.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/spent.tt:11
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:158
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/transferorder.tt:7
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/uncertainprice.tt:14
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/z3950_search.tt:12
@@ -4769,9 +4813,21 @@ msgstr "Tilauksen tiedot"
 msgid "Spent"
 msgstr "Käytetty"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:149
-#, perl-brace-format
-msgid "Vendor {vendor}"
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:151
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:180
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:203
+#, fuzzy, perl-brace-format
+msgid "Modify vendor '{vendor}'"
+msgstr "Toimittaja {vendor}"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:153
+#, fuzzy
+msgid "Add vendor"
+msgstr "Toimittaja {vendor}"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:156
+#, fuzzy, perl-brace-format
+msgid "Vendor '{vendor}'"
 msgstr "Toimittaja {vendor}"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/transferorder.tt:6
@@ -5038,21 +5094,21 @@ msgstr "Tagi {tag}"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_subfields_structure.tt:20
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_subfields_structure.tt:48
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:23
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:52
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:20
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:49
 #, perl-brace-format
 msgid "'{authtypecode}' framework"
 msgstr "'{authtypecode}' kuvailupohja"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_subfields_structure.tt:22
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:25
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:22
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marc_subfields_structure.tt:22
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marctagstructure.tt:24
 msgid "Default framework"
 msgstr "Oletuskuvailupohja"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_subfields_structure.tt:24
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:27
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:24
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authtypes.tt:24
 msgid "Authority types"
 msgstr "Auktoriteettityypit"
@@ -5063,7 +5119,7 @@ msgid "Confirm deletion of subfield '{tagsubfield}'"
 msgstr "Vahvista osakentän '{tagsubfield}' poisto"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:10
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:134
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:125
 #, perl-brace-format
 msgid "Modify tag '{searchfield}'"
 msgstr "Muokkaa kenttää '{searchfield}'"
@@ -5073,19 +5129,13 @@ msgid "New tag"
 msgstr "Uusi kenttä"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:17
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:84
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:194
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:81
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:185
 #, perl-brace-format
 msgid "Confirm deletion of tag '{searchfield}'"
 msgstr "Vahvista kentän '{searchfield}' poisto"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:20
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/itemtypes.tt:27
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marctagstructure.tt:19
-msgid "Data deleted"
-msgstr "Tieto poistettu"
-
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:65
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:62
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marctagstructure.tt:12
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marctagstructure.tt:61
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marctagstructure.tt:134
@@ -5093,17 +5143,17 @@ msgstr "Tieto poistettu"
 msgid "Modify tag {searchfield}"
 msgstr "Muokkaa kenttää {searchfield}"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:94
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:86
 #, perl-brace-format
 msgid "{authtypecode} framework"
 msgstr "{authtypecode} kuvailupohja"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:123
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:114
 #, perl-brace-format
 msgid "Authority MARC framework for '{authtypecode}'"
 msgstr "MARC-kuvailupohja auktoriteettityypille '{authtypecode}'"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:125
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:116
 msgid "Default authority MARC framework"
 msgstr "Auktoriteettien oletuskuvailupohja"
 
@@ -5617,6 +5667,11 @@ msgstr "Ei voi poistaa nidetyyppiä '{item_type}'"
 #, perl-brace-format
 msgid "Confirm deletion of item type '{item_type}'?"
 msgstr "Vahvista nidetyypin '{item_type}' poisto?"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/itemtypes.tt:27
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marctagstructure.tt:19
+msgid "Data deleted"
+msgstr "Tieto poistettu"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/itemtypes.tt:29
 msgid "Item types"
@@ -8421,7 +8476,10 @@ msgctxt "gender"
 msgid "Other:"
 msgstr "muu"
 
-#~ msgid "Biblio number (internal)"
+#~ msgid "Biblioitem number"
+#~ msgstr "Biblioitem numero"
+
+#~ msgid "Biblionumber (internal)"
 #~ msgstr "Tietuenumero (sisäinen)"
 
 #~ msgid "Bookseller name"
@@ -8431,15 +8489,24 @@ msgstr "muu"
 #~ msgid "Confirm deletion of cash register ''{cash_register}''"
 #~ msgstr "Vahvista kassan ''{cash_register}'' poisto"
 
+#~ msgid "Dewey/classification"
+#~ msgstr "Luokitus"
+
 #, perl-brace-format
 #~ msgid "Holds waiting over {count} days:"
 #~ msgstr "Yli {count} päivää odottaneet varaukset:"
+
+#~ msgid "Illustrations"
+#~ msgstr "Kuvitus"
 
 #~ msgid "Item number (internal)"
 #~ msgstr "Nidenumero (sisäinen)"
 
 #~ msgid "Itemtype"
 #~ msgstr "Nidetyyppi"
+
+#~ msgid "Koha itemtype"
+#~ msgstr "Kohan nidetyyppi"
 
 #, perl-brace-format
 #~ msgid "Modify system preference '{searchfield}'"
@@ -8449,6 +8516,9 @@ msgstr "muu"
 #~ msgctxt "citations"
 #~ msgid "Quotes"
 #~ msgstr "Huomautukset"
+
+#~ msgid "Sub classification"
+#~ msgstr "Alaluokitus"
 
 #~ msgid "Type"
 #~ msgstr "Tyyppi"

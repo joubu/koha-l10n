@@ -1,9 +1,9 @@
 # Compendium of hyw.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 23.11.06.000\n"
+"Project-Id-Version: Koha 23.11.06.001\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-06-28 04:47+0000\n"
+"POT-Creation-Date: 2024-07-20 04:00+0000\n"
 "PO-Revision-Date: 2022-05-01 10:04-0300\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Koha Translation Team\n"
@@ -24,7 +24,7 @@ msgstr ""
 msgid "unknown"
 msgstr "անհայտ"
 
-#: C4/ILSDI/Services.pm:972 Koha/Database/Columns.pm:212
+#: C4/ILSDI/Services.pm:972 Koha/Database/Columns.pm:234
 msgid "Not for loan"
 msgstr "Դուրս տրման համար չէ"
 
@@ -1553,9 +1553,9 @@ msgstr ""
 msgid "Basket ID (internal)"
 msgstr ""
 
-#: Koha/Database/Columns.pm:65
-#, fuzzy
-msgid "Biblionumber (internal)"
+#: Koha/Database/Columns.pm:65 Koha/Database/Columns.pm:203
+#: Koha/Database/Columns.pm:253 Koha/Database/Columns.pm:271
+msgid "Biblio number (internal)"
 msgstr "Բիբլիո համար (ներքին)"
 
 #: Koha/Database/Columns.pm:66
@@ -1607,7 +1607,7 @@ msgstr ""
 msgid "Budgeted cost"
 msgstr ""
 
-#: Koha/Database/Columns.pm:77 Koha/Database/Columns.pm:251
+#: Koha/Database/Columns.pm:77 Koha/Database/Columns.pm:255
 msgid "Creation date"
 msgstr "Ստեղծման ամսաթիվ"
 
@@ -1652,7 +1652,7 @@ msgstr ""
 msgid "Parent order number (internal)"
 msgstr ""
 
-#: Koha/Database/Columns.pm:89 Koha/Database/Columns.pm:323
+#: Koha/Database/Columns.pm:89 Koha/Database/Columns.pm:335
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
@@ -1664,7 +1664,7 @@ msgstr "Քանակ"
 msgid "Quantity received"
 msgstr ""
 
-#: Koha/Database/Columns.pm:91 Koha/Database/Columns.pm:207
+#: Koha/Database/Columns.pm:91 Koha/Database/Columns.pm:239
 msgid "Replacement price"
 msgstr "Փոխարինման գին"
 
@@ -1732,8 +1732,7 @@ msgstr ""
 msgid "Tax amount on receive"
 msgstr ""
 
-#: Koha/Database/Columns.pm:109 Koha/Database/Columns.pm:228
-#: Koha/Database/Columns.pm:283
+#: Koha/Database/Columns.pm:109
 msgid "Timestamp"
 msgstr "Ժամանակի կնիք"
 
@@ -1857,7 +1856,7 @@ msgstr "Այլընտրանքային հասցե։ Փոստային կոդ"
 msgid "Circulation note"
 msgstr "Տացքի նշում"
 
-#: Koha/Database/Columns.pm:141 Koha/Database/Columns.pm:299
+#: Koha/Database/Columns.pm:141 Koha/Database/Columns.pm:303
 msgid "Borrower number"
 msgstr "Պատվիրատուի նամար"
 
@@ -1871,7 +1870,7 @@ msgstr "Տնային գրադարան"
 msgid "Card number"
 msgstr "Քարտի համար"
 
-#: Koha/Database/Columns.pm:144 Koha/Database/Columns.pm:301
+#: Koha/Database/Columns.pm:144 Koha/Database/Columns.pm:305
 msgid "Patron category"
 msgstr "Հաճախորդի դաս"
 
@@ -2110,239 +2109,251 @@ msgid "ZIP/Postal code"
 msgstr "Զիպ/փոստային կոդ"
 
 #: Koha/Database/Columns.pm:201
-msgid "Biblioitem number (internal)"
-msgstr "Բիբլիոնյութի համար (ներքին)"
-
-#: Koha/Database/Columns.pm:202
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
 msgid "Barcode"
 msgstr "Շտրիխկոդ"
 
-#: Koha/Database/Columns.pm:203
-msgid "Date acquired"
-msgstr "Ձեռք բերման ամսաթիվ"
+#: Koha/Database/Columns.pm:202 Koha/Database/Columns.pm:270
+#, fuzzy
+msgid "Biblio item number (internal)"
+msgstr "Բիբլիոնյութի համար (ներքին)"
 
 #: Koha/Database/Columns.pm:204
+msgid "Bookable"
+msgstr ""
+
+#: Koha/Database/Columns.pm:205
 msgid "Source of acquisition"
 msgstr "Համալրման աղբյուր"
 
-#: Koha/Database/Columns.pm:205
-msgid "Permanent library"
-msgstr "Մշտական գրադարան"
+#: Koha/Database/Columns.pm:206 Koha/Database/Columns.pm:306
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+msgid "Collection"
+msgstr "Հավաքածու"
 
-#: Koha/Database/Columns.pm:206
-msgid "Price"
-msgstr "Գին"
+#: Koha/Database/Columns.pm:207 Koha/Database/Columns.pm:274
+msgid "Koha normalized classification for sorting"
+msgstr "Կոհա նորմալացված դասակարգում տեսակավորման համար"
 
-#: Koha/Database/Columns.pm:208
-msgid "Price effective from"
-msgstr "Գինը իրական է սկսած"
+#: Koha/Database/Columns.pm:208 Koha/Database/Columns.pm:275
+#, fuzzy
+msgid "Source of classification or shelving scheme"
+msgstr "Դասակարգման աղբյուր / դասավորման սխեմա"
 
 #: Koha/Database/Columns.pm:209
-msgid "Date last checked out"
-msgstr "վերջին սպասարկման ամսաթիվ"
+msgid "Coded location qualifier"
+msgstr ""
 
 #: Koha/Database/Columns.pm:210
-msgid "Date last seen"
-msgstr "Վերջին տեսած ամսաթիվ"
+msgid "Copy number"
+msgstr "Պատճենի համար"
 
 #: Koha/Database/Columns.pm:211
-msgid "Shelving control number"
-msgstr "Դարակի ստուգիչ համար"
-
-#: Koha/Database/Columns.pm:213
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Damaged status"
 msgstr "Վնասված վիճակ"
 
-#: Koha/Database/Columns.pm:214
+#: Koha/Database/Columns.pm:212
 msgid "Damaged on"
 msgstr "Վնասված է"
 
+#: Koha/Database/Columns.pm:213
+msgid "Date acquired"
+msgstr "Ձեռք բերման ամսաթիվ"
+
+#: Koha/Database/Columns.pm:214
+msgid "Date last checked out"
+msgstr "վերջին սպասարկման ամսաթիվ"
+
 #: Koha/Database/Columns.pm:215
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-msgid "Lost status"
-msgstr "Կորածի կարգավիճակ"
+msgid "Date last seen"
+msgstr "Վերջին տեսած ամսաթիվ"
 
 #: Koha/Database/Columns.pm:216
-msgid "Lost on"
-msgstr "Կորած"
+#, fuzzy
+msgid "Deleted on"
+msgstr "Վնասված է"
 
 #: Koha/Database/Columns.pm:217
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-msgid "Withdrawn status"
-msgstr "Դուրս գրվածի կարգավիճակ"
+msgid "Serial enumeraton/chronology"
+msgstr "Պարբերականի թվարկում/ժամանակագրություն"
 
 #: Koha/Database/Columns.pm:218
-msgid "Withdrawn on"
-msgstr "Դուրս է գրված"
+msgid "Exclude from local holds priority"
+msgstr ""
 
-#: Koha/Database/Columns.pm:219 Koha/Database/Columns.pm:306
+#: Koha/Database/Columns.pm:219
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-msgid "Call number"
-msgstr "Դասիչ"
+msgid "Current library"
+msgstr "Ընթացիկ գրադարան"
 
 #: Koha/Database/Columns.pm:220
-msgid "Coded location qualifier"
-msgstr ""
+msgid "Permanent library"
+msgstr "Մշտական գրադարան"
 
 #: Koha/Database/Columns.pm:221
 msgid "Total checkouts"
 msgstr "Գումարային դուրս տրումներ"
 
-#: Koha/Database/Columns.pm:222
-msgid "Total renewals"
-msgstr "Ընդամենը թարմացումներ"
+#: Koha/Database/Columns.pm:222 Koha/Database/Columns.pm:318
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+msgid "Call number"
+msgstr "Դասիչ"
 
 #: Koha/Database/Columns.pm:223
-msgid "Total holds"
-msgstr "Ընդամենը պահումներ"
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+msgid "Lost status"
+msgstr "Կորածի կարգավիճակ"
 
 #: Koha/Database/Columns.pm:224
-msgid "Use restrictions"
-msgstr "Օգտագործիր արգելանքները"
+msgid "Lost on"
+msgstr "Կորած"
 
 #: Koha/Database/Columns.pm:225
 msgid "Public note"
 msgstr "Հանրային նշում"
 
 #: Koha/Database/Columns.pm:227
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-msgid "Current library"
-msgstr "Ընթացիկ գրադարան"
+#, fuzzy
+msgid "Koha item number (autogenerated)"
+msgstr "Բիբլիոնյութի համար (ներքին)"
+
+#: Koha/Database/Columns.pm:228 Koha/Database/Columns.pm:310
+#: Koha/Database/Columns.pm:330
+#, fuzzy
+msgid "Koha item type"
+msgstr "Կոհա նյութի տեսակ"
 
 #: Koha/Database/Columns.pm:229
 #, fuzzy
-msgid "Deleted on"
-msgstr "Վնասված է"
+msgid "Total local uses"
+msgstr "Ընդամենը պահումներ"
 
-#: Koha/Database/Columns.pm:230 Koha/Database/Columns.pm:298
+#: Koha/Database/Columns.pm:230 Koha/Database/Columns.pm:311
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Shelving location"
 msgstr "Դարակի վրա տեղաբաշխում"
 
 #: Koha/Database/Columns.pm:231
-msgid "Permanent shelving location"
-msgstr "Ժամանակավոր դարակային տեղաբաշխում"
-
-#: Koha/Database/Columns.pm:232
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-msgid "Due date"
-msgstr "Վերադարձի ամսաթիվ"
-
-#: Koha/Database/Columns.pm:233
-msgid "Source of classification / shelving scheme"
-msgstr "Դասակարգման աղբյուր / դասավորման սխեմա"
-
-#: Koha/Database/Columns.pm:234
-msgid "Koha normalized classification for sorting"
-msgstr "Կոհա նորմալացված դասակարգում տեսակավորման համար"
-
-#: Koha/Database/Columns.pm:235 Koha/Database/Columns.pm:300
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-msgid "Collection"
-msgstr "Հավաքածու"
-
-#: Koha/Database/Columns.pm:236
 msgid "Materials specified"
 msgstr "Նյութերը որոշված են"
 
-#: Koha/Database/Columns.pm:237
-#, fuzzy
-msgid "Uniform Resource Identifier"
-msgstr "Պաշարի համընդհանուր բնութագրիչ"
-
-#: Koha/Database/Columns.pm:238
-#, fuzzy
-msgid "Koha itemtype"
-msgstr "Կոհա նյութի տեսակ"
-
-#: Koha/Database/Columns.pm:239
+#: Koha/Database/Columns.pm:232
 msgid "Additional subfields (XML)"
 msgstr "Լրացուցիչ ենթադաշտեր (XML)"
 
-#: Koha/Database/Columns.pm:240
-msgid "Serial enumeraton/chronology"
-msgstr "Պարբերականի թվարկում/ժամանակագրություն"
-
-#: Koha/Database/Columns.pm:241
-msgid "Copy number"
-msgstr "Պատճենի համար"
-
-#: Koha/Database/Columns.pm:242
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-msgid "Inventory number"
-msgstr "Գույքահամար"
-
-#: Koha/Database/Columns.pm:243
+#: Koha/Database/Columns.pm:233
 #, fuzzy
 msgid "New status"
 msgstr "Չկա կարգավիճակ"
 
+#: Koha/Database/Columns.pm:235
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+msgid "Due date"
+msgstr "Վերադարձի ամսաթիվ"
+
+#: Koha/Database/Columns.pm:236
+msgid "Permanent shelving location"
+msgstr "Ժամանակավոր դարակային տեղաբաշխում"
+
+#: Koha/Database/Columns.pm:237
+msgid "Price"
+msgstr "Գին"
+
+#: Koha/Database/Columns.pm:238
+msgid "Total renewals"
+msgstr "Ընդամենը թարմացումներ"
+
+#: Koha/Database/Columns.pm:240
+msgid "Price effective from"
+msgstr "Գինը իրական է սկսած"
+
+#: Koha/Database/Columns.pm:241
+msgid "Total holds"
+msgstr "Ընդամենը պահումներ"
+
+#: Koha/Database/Columns.pm:242
+msgid "Use restrictions"
+msgstr "Օգտագործիր արգելանքները"
+
+#: Koha/Database/Columns.pm:243
+msgid "Shelving control number"
+msgstr "Դարակի ստուգիչ համար"
+
 #: Koha/Database/Columns.pm:244
-msgid "Exclude from local holds priority"
-msgstr ""
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+msgid "Inventory number"
+msgstr "Գույքահամար"
+
+#: Koha/Database/Columns.pm:245 Koha/Database/Columns.pm:264
+#: Koha/Database/Columns.pm:295
+msgid "Modification date"
+msgstr "Ձևափոխման ամսաթիվ"
+
+#: Koha/Database/Columns.pm:246
+#, fuzzy
+msgid "Uniform Resource Identifier"
+msgstr "Պաշարի համընդհանուր բնութագրիչ"
 
 #: Koha/Database/Columns.pm:247
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+msgid "Withdrawn status"
+msgstr "Դուրս գրվածի կարգավիճակ"
+
+#: Koha/Database/Columns.pm:248
+msgid "Withdrawn on"
+msgstr "Դուրս է գրված"
+
+#: Koha/Database/Columns.pm:251
 msgid "Abstract"
 msgstr ""
 
-#: Koha/Database/Columns.pm:248 Koha/Database/Columns.pm:313
+#: Koha/Database/Columns.pm:252 Koha/Database/Columns.pm:325
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 msgid "Author"
 msgstr "Հեղինակ"
 
-#: Koha/Database/Columns.pm:249 Koha/Database/Columns.pm:267
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
-msgid "Biblio number"
-msgstr "Բիբլիո համար"
-
-#: Koha/Database/Columns.pm:250 Koha/Database/Columns.pm:316
+#: Koha/Database/Columns.pm:254 Koha/Database/Columns.pm:328
 #, fuzzy
 msgid "Copyright date"
 msgstr "Հեղինակային իրավունքի ամսաթիվ"
 
-#: Koha/Database/Columns.pm:252
+#: Koha/Database/Columns.pm:256
 msgid "Framework code"
 msgstr "Կառուցվածքի կոդ"
 
-#: Koha/Database/Columns.pm:253
+#: Koha/Database/Columns.pm:257
 msgid "Medium"
 msgstr ""
 
-#: Koha/Database/Columns.pm:254 Koha/Database/Columns.pm:275
+#: Koha/Database/Columns.pm:258 Koha/Database/Columns.pm:288
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
 msgid "Notes"
 msgstr "Նշումներ"
 
-#: Koha/Database/Columns.pm:255
+#: Koha/Database/Columns.pm:259
 msgid "Name of part/section of a work"
 msgstr ""
 
-#: Koha/Database/Columns.pm:256
+#: Koha/Database/Columns.pm:260
 msgid "Number of part/section of a work"
 msgstr ""
 
-#: Koha/Database/Columns.pm:257
+#: Koha/Database/Columns.pm:261
 msgid "Is a serial?"
 msgstr ""
 
-#: Koha/Database/Columns.pm:258
+#: Koha/Database/Columns.pm:262
 msgid "Series title"
 msgstr ""
 
-#: Koha/Database/Columns.pm:259
+#: Koha/Database/Columns.pm:263
 msgid "Remainder of title"
 msgstr ""
 
-#: Koha/Database/Columns.pm:260
-msgid "Modification date"
-msgstr "Ձևափոխման ամսաթիվ"
-
-#: Koha/Database/Columns.pm:261 Koha/Database/Columns.pm:284
-#: Koha/Database/Columns.pm:324
+#: Koha/Database/Columns.pm:265 Koha/Database/Columns.pm:336
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
@@ -2351,170 +2362,185 @@ msgstr "Ձևափոխման ամսաթիվ"
 msgid "Title"
 msgstr "Վերնագիր"
 
-#: Koha/Database/Columns.pm:262
+#: Koha/Database/Columns.pm:266
 msgid "Uniform title"
 msgstr ""
 
-#: Koha/Database/Columns.pm:265
+#: Koha/Database/Columns.pm:269
 msgid "Age restriction"
 msgstr "Տարիքի սահմանափակում"
 
-#: Koha/Database/Columns.pm:266
-msgid "Biblioitem number"
-msgstr "Բիբլիոնյութի համար"
-
-#: Koha/Database/Columns.pm:268
-msgid "Classification"
+#: Koha/Database/Columns.pm:272
+#, fuzzy
+msgid "Classification part"
 msgstr "Դասակարգում"
 
-#: Koha/Database/Columns.pm:269
-msgid "Dewey/classification"
-msgstr "Դյուի/դասակարգում"
+#: Koha/Database/Columns.pm:273
+#, fuzzy
+msgid "Item part"
+msgstr "Նյութի համար"
 
-#: Koha/Database/Columns.pm:270
-msgid "Illustrations"
-msgstr "Ձևավորումներ"
+#: Koha/Database/Columns.pm:276
+#, fuzzy
+msgid "Call number suffix"
+msgstr "Դասիչ"
 
-#: Koha/Database/Columns.pm:271 Koha/Database/Columns.pm:317
+#: Koha/Database/Columns.pm:277
+msgid "Series statement"
+msgstr ""
+
+#: Koha/Database/Columns.pm:278
+msgid "Series ISSN"
+msgstr ""
+
+#: Koha/Database/Columns.pm:279
+msgid "Series volume"
+msgstr ""
+
+#: Koha/Database/Columns.pm:280
+msgid "EAN"
+msgstr ""
+
+#: Koha/Database/Columns.pm:281
+msgid "Edition responsibility"
+msgstr ""
+
+#: Koha/Database/Columns.pm:282
+msgid "Edition statement"
+msgstr ""
+
+#: Koha/Database/Columns.pm:283
+msgid "Other physical details"
+msgstr ""
+
+#: Koha/Database/Columns.pm:284 Koha/Database/Columns.pm:329
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/lateorders.tt:6
 msgid "ISBN"
 msgstr "ISBN"
 
-#: Koha/Database/Columns.pm:272
+#: Koha/Database/Columns.pm:285
 msgid "ISSN"
 msgstr "ISSN"
 
-#: Koha/Database/Columns.pm:273
+#: Koha/Database/Columns.pm:286
 msgid "Biblio-level item type"
 msgstr "Բիբլիո մակարդակի նյութի տեսակ"
 
-#: Koha/Database/Columns.pm:274
+#: Koha/Database/Columns.pm:287
 msgid "LCCN"
 msgstr "LCCN"
 
-#: Koha/Database/Columns.pm:276
+#: Koha/Database/Columns.pm:289
 msgid "Number"
 msgstr "Թիվ"
 
-#: Koha/Database/Columns.pm:277
+#: Koha/Database/Columns.pm:290
 msgid "Number of pages"
 msgstr "Էջերի քանակ"
 
-#: Koha/Database/Columns.pm:278 Koha/Database/Columns.pm:321
+#: Koha/Database/Columns.pm:291 Koha/Database/Columns.pm:333
 msgid "Place of publication"
 msgstr "Հրատարակության վայր"
 
-#: Koha/Database/Columns.pm:279
+#: Koha/Database/Columns.pm:292
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Publication date"
 msgstr "Հրատարակման տարեթիվ"
 
-#: Koha/Database/Columns.pm:280 Koha/Database/Columns.pm:322
+#: Koha/Database/Columns.pm:293 Koha/Database/Columns.pm:334
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Publisher"
 msgstr "Հրատարակիչ"
 
-#: Koha/Database/Columns.pm:281
+#: Koha/Database/Columns.pm:294
 msgid "Size"
 msgstr "Չափ"
 
-#: Koha/Database/Columns.pm:282
-msgid "Sub classification"
-msgstr "Ենթադասակարգում"
+#: Koha/Database/Columns.pm:296
+msgid "Koha issues (borrowed), all copies"
+msgstr ""
 
-#: Koha/Database/Columns.pm:285
+#: Koha/Database/Columns.pm:297
 msgid "URL"
 msgstr "URL"
 
-#: Koha/Database/Columns.pm:286
+#: Koha/Database/Columns.pm:298
 msgid "Volume number"
 msgstr "Հատորի համար"
 
-#: Koha/Database/Columns.pm:287
+#: Koha/Database/Columns.pm:299
 msgid "Volume date"
 msgstr "Հատորի ամսաթիվ"
 
-#: Koha/Database/Columns.pm:288
+#: Koha/Database/Columns.pm:300
 msgid "Volume information"
 msgstr "Հատորի տեղեկատվություն"
 
-#: Koha/Database/Columns.pm:291
-msgid "Statistics date and time"
-msgstr "Վիճակագրության ամսաթիվ և ժամանակ"
-
-#: Koha/Database/Columns.pm:292 Koha/Database/Columns.pm:305
-#: Koha/Database/Columns.pm:314
+#: Koha/Database/Columns.pm:304 Koha/Database/Columns.pm:317
+#: Koha/Database/Columns.pm:326
 msgid "Library"
 msgstr "Գրադարան"
 
-#: Koha/Database/Columns.pm:293
-msgid "Value"
-msgstr "Արժեք"
+#: Koha/Database/Columns.pm:307
+msgid "Statistics date and time"
+msgstr "Վիճակագրության ամսաթիվ և ժամանակ"
 
-#: Koha/Database/Columns.pm:294
+#: Koha/Database/Columns.pm:308
+#, fuzzy
+msgid "Interface"
+msgstr "Ներքին նշում"
+
+#: Koha/Database/Columns.pm:309
+msgid "Item number"
+msgstr "Նյութի համար"
+
+#: Koha/Database/Columns.pm:312
+msgid "SIP mode"
+msgstr ""
+
+#: Koha/Database/Columns.pm:313
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
 #, fuzzy
 msgid "Transaction type"
 msgstr "Ստեղծման ամսաթիվ"
 
-#: Koha/Database/Columns.pm:295
-msgid "SIP mode"
-msgstr ""
+#: Koha/Database/Columns.pm:314
+msgid "Value"
+msgstr "Արժեք"
 
-#: Koha/Database/Columns.pm:296
-msgid "Item number"
-msgstr "Նյութի համար"
-
-#: Koha/Database/Columns.pm:297
-#, fuzzy
-msgid "Koha item type"
-msgstr "Կոհա նյութի տեսակ"
-
-#: Koha/Database/Columns.pm:302
-#, fuzzy
-msgid "Interface"
-msgstr "Ներքին նշում"
-
-#: Koha/Database/Columns.pm:307
+#: Koha/Database/Columns.pm:319
 msgid "End date"
 msgstr "Ամսաթվի վերջ"
 
-#: Koha/Database/Columns.pm:308
+#: Koha/Database/Columns.pm:320
 msgid "Location"
 msgstr "Տեղաբաշխում"
 
-#: Koha/Database/Columns.pm:309
+#: Koha/Database/Columns.pm:321
 msgid "Periodicity"
 msgstr "Պարբերականություն"
 
-#: Koha/Database/Columns.pm:310
+#: Koha/Database/Columns.pm:322
 msgid "Start date"
 msgstr "Սկզբի ամսաթիվ"
 
-#: Koha/Database/Columns.pm:315
+#: Koha/Database/Columns.pm:327
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #, fuzzy
 msgid "Collection title"
 msgstr "Հավաքածուի վերնագիր"
 
-#: Koha/Database/Columns.pm:318
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
-#, fuzzy
-msgid "Item type"
-msgstr "Նյութի տեսակ"
-
-#: Koha/Database/Columns.pm:319
+#: Koha/Database/Columns.pm:331
 #, fuzzy
 msgid "Note"
 msgstr "Նշումներ"
 
-#: Koha/Database/Columns.pm:320
+#: Koha/Database/Columns.pm:332
 #, fuzzy
 msgid "Patron reason"
 msgstr "հաճախորդներ դեպի "
@@ -3692,6 +3718,12 @@ msgid "Checkouts"
 msgstr "Դուրս տրում"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
+#, fuzzy
+msgid "Item type"
+msgstr "Նյութի տեսակ"
+
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 #, fuzzy
 msgid "Not for loan status"
 msgstr "Դուրս տրման համար չէ"
@@ -3743,6 +3775,10 @@ msgstr "Հեղինակ"
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
 msgid "Basket num"
 msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
+msgid "Biblio number"
+msgstr "Բիբլիո համար"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
 msgid "Fund"
@@ -3843,7 +3879,7 @@ msgstr ""
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/parcels.tt:11
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/showorder.tt:7
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/spent.tt:12
-#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:150
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:159
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/transferorder.tt:8
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/uncertainprice.tt:15
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/vendor_issues.tt:23
@@ -3857,7 +3893,7 @@ msgstr ""
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/aqplan.tt:13
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/audio_alerts.tt:10
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_subfields_structure.tt:26
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:29
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:26
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authorised_values.tt:27
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authtypes.tt:26
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/background_jobs.tt:14
@@ -4520,7 +4556,7 @@ msgstr ""
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/aqplan.tt:12
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/audio_alerts.tt:9
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_subfields_structure.tt:25
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:28
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:25
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authorised_values.tt:26
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authtypes.tt:25
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/background_jobs.tt:13
@@ -4605,6 +4641,7 @@ msgstr ""
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/parcels.tt:10
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/showorder.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/spent.tt:11
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:158
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/transferorder.tt:7
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/uncertainprice.tt:14
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/z3950_search.tt:12
@@ -4855,10 +4892,21 @@ msgstr ""
 msgid "Spent"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:149
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:151
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:180
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:203
 #, perl-brace-format
-msgid "Vendor {vendor}"
+msgid "Modify vendor '{vendor}'"
 msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:153
+msgid "Add vendor"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:156
+#, fuzzy, perl-brace-format
+msgid "Vendor '{vendor}'"
+msgstr "Դուրս տրման համար չէ"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/transferorder.tt:6
 #, fuzzy
@@ -5131,21 +5179,21 @@ msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_subfields_structure.tt:20
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_subfields_structure.tt:48
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:23
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:52
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:20
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:49
 #, perl-brace-format
 msgid "'{authtypecode}' framework"
 msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_subfields_structure.tt:22
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:25
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:22
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marc_subfields_structure.tt:22
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marctagstructure.tt:24
 msgid "Default framework"
 msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_subfields_structure.tt:24
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:27
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:24
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authtypes.tt:24
 #, fuzzy
 msgid "Authority types"
@@ -5157,7 +5205,7 @@ msgid "Confirm deletion of subfield '{tagsubfield}'"
 msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:10
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:134
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:125
 #, perl-brace-format
 msgid "Modify tag '{searchfield}'"
 msgstr ""
@@ -5168,19 +5216,13 @@ msgid "New tag"
 msgstr "Չկա կարգավիճակ"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:17
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:84
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:194
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:81
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:185
 #, perl-brace-format
 msgid "Confirm deletion of tag '{searchfield}'"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:20
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/itemtypes.tt:27
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marctagstructure.tt:19
-msgid "Data deleted"
-msgstr ""
-
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:65
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:62
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marctagstructure.tt:12
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marctagstructure.tt:61
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marctagstructure.tt:134
@@ -5188,17 +5230,17 @@ msgstr ""
 msgid "Modify tag {searchfield}"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:94
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:86
 #, perl-brace-format
 msgid "{authtypecode} framework"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:123
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:114
 #, perl-brace-format
 msgid "Authority MARC framework for '{authtypecode}'"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:125
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:116
 msgid "Default authority MARC framework"
 msgstr ""
 
@@ -5727,6 +5769,11 @@ msgstr ""
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/itemtypes.tt:91
 #, perl-brace-format
 msgid "Confirm deletion of item type '{item_type}'?"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/itemtypes.tt:27
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marctagstructure.tt:19
+msgid "Data deleted"
 msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/itemtypes.tt:29
@@ -8613,18 +8660,35 @@ msgctxt "gender"
 msgid "Other:"
 msgstr "Այլ անուն"
 
-#~ msgid "Biblio number (internal)"
+#~ msgid "Biblioitem number"
+#~ msgstr "Բիբլիոնյութի համար"
+
+#, fuzzy
+#~ msgid "Biblionumber (internal)"
 #~ msgstr "Բիբլիո համար (ներքին)"
 
 #, fuzzy
 #~ msgid "Bookseller name"
 #~ msgstr "Օգտվողի անուն"
 
+#~ msgid "Dewey/classification"
+#~ msgstr "Դյուի/դասակարգում"
+
+#~ msgid "Illustrations"
+#~ msgstr "Ձևավորումներ"
+
 #~ msgid "Item number (internal)"
 #~ msgstr "Նյութի համար (ներքին)"
 
 #~ msgid "Itemtype"
 #~ msgstr "Նյութի տեսակ"
+
+#, fuzzy
+#~ msgid "Koha itemtype"
+#~ msgstr "Կոհա նյութի տեսակ"
+
+#~ msgid "Sub classification"
+#~ msgstr "Ենթադասակարգում"
 
 #~ msgid "Type"
 #~ msgstr "Տեսակ"

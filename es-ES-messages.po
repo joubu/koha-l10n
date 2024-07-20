@@ -1,9 +1,9 @@
 # Compendium of es.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 23.11.06.000\n"
+"Project-Id-Version: Koha 23.11.06.001\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-06-28 04:47+0000\n"
+"POT-Creation-Date: 2024-07-20 04:00+0000\n"
 "PO-Revision-Date: 2024-03-19 12:22+0000\n"
 "Last-Translator: Tomás Cohen Arazi <tomascohen@gmail.com>\n"
 "Language-Team: Koha Translation Team\n"
@@ -25,7 +25,7 @@ msgstr "Error: no se pudo obtener la disponibilidad para este ID"
 msgid "unknown"
 msgstr "desconocido"
 
-#: C4/ILSDI/Services.pm:972 Koha/Database/Columns.pm:212
+#: C4/ILSDI/Services.pm:972 Koha/Database/Columns.pm:234
 msgid "Not for loan"
 msgstr "No para préstamo"
 
@@ -1551,8 +1551,9 @@ msgstr "utilizado por el mismo intérprete que el código anterior"
 msgid "Basket ID (internal)"
 msgstr "ID de la cesta (interno)"
 
-#: Koha/Database/Columns.pm:65
-msgid "Biblionumber (internal)"
+#: Koha/Database/Columns.pm:65 Koha/Database/Columns.pm:203
+#: Koha/Database/Columns.pm:253 Koha/Database/Columns.pm:271
+msgid "Biblio number (internal)"
 msgstr "Número de registro (interno)"
 
 #: Koha/Database/Columns.pm:66
@@ -1604,7 +1605,7 @@ msgstr "Costo presupuestado con impuesto incluido"
 msgid "Budgeted cost"
 msgstr "Costo presupuestado"
 
-#: Koha/Database/Columns.pm:77 Koha/Database/Columns.pm:251
+#: Koha/Database/Columns.pm:77 Koha/Database/Columns.pm:255
 msgid "Creation date"
 msgstr "Fecha de creación"
 
@@ -1649,7 +1650,7 @@ msgstr "Estado del pedido"
 msgid "Parent order number (internal)"
 msgstr "Número de pedido principal (interno)"
 
-#: Koha/Database/Columns.pm:89 Koha/Database/Columns.pm:323
+#: Koha/Database/Columns.pm:89 Koha/Database/Columns.pm:335
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
@@ -1660,7 +1661,7 @@ msgstr "Cantidad"
 msgid "Quantity received"
 msgstr "Cantidad recibida"
 
-#: Koha/Database/Columns.pm:91 Koha/Database/Columns.pm:207
+#: Koha/Database/Columns.pm:91 Koha/Database/Columns.pm:239
 msgid "Replacement price"
 msgstr "Precio de reposición"
 
@@ -1728,8 +1729,7 @@ msgstr "Importe del impuesto sobre pedido"
 msgid "Tax amount on receive"
 msgstr "Importe del impuesto al recibir"
 
-#: Koha/Database/Columns.pm:109 Koha/Database/Columns.pm:228
-#: Koha/Database/Columns.pm:283
+#: Koha/Database/Columns.pm:109
 msgid "Timestamp"
 msgstr "Fecha de registro"
 
@@ -1852,7 +1852,7 @@ msgstr "Dirección alternativa: ZIP/Código postal"
 msgid "Circulation note"
 msgstr "Nota de circulación"
 
-#: Koha/Database/Columns.pm:141 Koha/Database/Columns.pm:299
+#: Koha/Database/Columns.pm:141 Koha/Database/Columns.pm:303
 msgid "Borrower number"
 msgstr "Número de usuario"
 
@@ -1866,7 +1866,7 @@ msgstr "Biblioteca de origen"
 msgid "Card number"
 msgstr "Número de Carné"
 
-#: Koha/Database/Columns.pm:144 Koha/Database/Columns.pm:301
+#: Koha/Database/Columns.pm:144 Koha/Database/Columns.pm:305
 msgid "Patron category"
 msgstr "Categoría de usuario"
 
@@ -2105,234 +2105,246 @@ msgid "ZIP/Postal code"
 msgstr "ZIP/Código postal"
 
 #: Koha/Database/Columns.pm:201
-msgid "Biblioitem number (internal)"
-msgstr "Número de ítem bibliográfico (interno)"
-
-#: Koha/Database/Columns.pm:202
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
 msgid "Barcode"
 msgstr "Código de barras"
 
-#: Koha/Database/Columns.pm:203
-msgid "Date acquired"
-msgstr "Fecha de adquisición"
+#: Koha/Database/Columns.pm:202 Koha/Database/Columns.pm:270
+#, fuzzy
+msgid "Biblio item number (internal)"
+msgstr "Número de ítem bibliográfico (interno)"
 
 #: Koha/Database/Columns.pm:204
+msgid "Bookable"
+msgstr ""
+
+#: Koha/Database/Columns.pm:205
 msgid "Source of acquisition"
 msgstr "Fuente de adquisición"
 
-#: Koha/Database/Columns.pm:205
-msgid "Permanent library"
-msgstr "Biblioteca permanente"
+#: Koha/Database/Columns.pm:206 Koha/Database/Columns.pm:306
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+msgid "Collection"
+msgstr "Colección"
 
-#: Koha/Database/Columns.pm:206
-msgid "Price"
-msgstr "Precio"
+#: Koha/Database/Columns.pm:207 Koha/Database/Columns.pm:274
+msgid "Koha normalized classification for sorting"
+msgstr "Clasificación normalizada Koha para ordenación"
 
-#: Koha/Database/Columns.pm:208
-msgid "Price effective from"
-msgstr "Precio de reemplazo"
+#: Koha/Database/Columns.pm:208 Koha/Database/Columns.pm:275
+#, fuzzy
+msgid "Source of classification or shelving scheme"
+msgstr "Fuente de la clasificación / esquema de estantería"
 
 #: Koha/Database/Columns.pm:209
-msgid "Date last checked out"
-msgstr "Fecha del último préstamo"
+msgid "Coded location qualifier"
+msgstr "Calificador de ubicación codificada"
 
 #: Koha/Database/Columns.pm:210
-msgid "Date last seen"
-msgstr "Visto por última vez"
+msgid "Copy number"
+msgstr "Copia número"
 
 #: Koha/Database/Columns.pm:211
-msgid "Shelving control number"
-msgstr "Número de control de estantería"
-
-#: Koha/Database/Columns.pm:213
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Damaged status"
 msgstr "Estado de daño"
 
-#: Koha/Database/Columns.pm:214
+#: Koha/Database/Columns.pm:212
 msgid "Damaged on"
 msgstr "Dañado en"
 
+#: Koha/Database/Columns.pm:213
+msgid "Date acquired"
+msgstr "Fecha de adquisición"
+
+#: Koha/Database/Columns.pm:214
+msgid "Date last checked out"
+msgstr "Fecha del último préstamo"
+
 #: Koha/Database/Columns.pm:215
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-msgid "Lost status"
-msgstr "Estado de pérdida"
+msgid "Date last seen"
+msgstr "Visto por última vez"
 
 #: Koha/Database/Columns.pm:216
-msgid "Lost on"
-msgstr "Perdido en"
+msgid "Deleted on"
+msgstr "Eliminado en"
 
 #: Koha/Database/Columns.pm:217
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-msgid "Withdrawn status"
-msgstr "Estatus retirado"
+msgid "Serial enumeraton/chronology"
+msgstr "Enumeración/cronología de la publicación periódica"
 
 #: Koha/Database/Columns.pm:218
-msgid "Withdrawn on"
-msgstr "Retirado en"
+msgid "Exclude from local holds priority"
+msgstr "Excluir de las reservas locales con prioridad"
 
-#: Koha/Database/Columns.pm:219 Koha/Database/Columns.pm:306
+#: Koha/Database/Columns.pm:219
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-msgid "Call number"
-msgstr "Signatura topográfica"
+msgid "Current library"
+msgstr "Biblioteca actual"
 
 #: Koha/Database/Columns.pm:220
-msgid "Coded location qualifier"
-msgstr "Calificador de ubicación codificada"
+msgid "Permanent library"
+msgstr "Biblioteca permanente"
 
 #: Koha/Database/Columns.pm:221
 msgid "Total checkouts"
 msgstr "Total de préstamos"
 
-#: Koha/Database/Columns.pm:222
-msgid "Total renewals"
-msgstr "Renovaciones totales"
+#: Koha/Database/Columns.pm:222 Koha/Database/Columns.pm:318
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+msgid "Call number"
+msgstr "Signatura topográfica"
 
 #: Koha/Database/Columns.pm:223
-msgid "Total holds"
-msgstr "Reservas totales"
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+msgid "Lost status"
+msgstr "Estado de pérdida"
 
 #: Koha/Database/Columns.pm:224
-msgid "Use restrictions"
-msgstr "Restricciones de uso"
+msgid "Lost on"
+msgstr "Perdido en"
 
 #: Koha/Database/Columns.pm:225
 msgid "Public note"
 msgstr "Nota pública"
 
 #: Koha/Database/Columns.pm:227
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-msgid "Current library"
-msgstr "Biblioteca actual"
+#, fuzzy
+msgid "Koha item number (autogenerated)"
+msgstr "Número de ítem bibliográfico (interno)"
+
+#: Koha/Database/Columns.pm:228 Koha/Database/Columns.pm:310
+#: Koha/Database/Columns.pm:330
+msgid "Koha item type"
+msgstr "Tipo de ítem Koha"
 
 #: Koha/Database/Columns.pm:229
-msgid "Deleted on"
-msgstr "Eliminado en"
+#, fuzzy
+msgid "Total local uses"
+msgstr "Reservas totales"
 
-#: Koha/Database/Columns.pm:230 Koha/Database/Columns.pm:298
+#: Koha/Database/Columns.pm:230 Koha/Database/Columns.pm:311
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Shelving location"
 msgstr "Ubicación en estantería"
 
 #: Koha/Database/Columns.pm:231
-msgid "Permanent shelving location"
-msgstr "Ubicación permanente en estantería"
+msgid "Materials specified"
+msgstr "Materiales especificados"
 
 #: Koha/Database/Columns.pm:232
+msgid "Additional subfields (XML)"
+msgstr "Subcampos adicionales (XML)"
+
+#: Koha/Database/Columns.pm:233
+msgid "New status"
+msgstr "Nuevo estado"
+
+#: Koha/Database/Columns.pm:235
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Due date"
 msgstr "Fecha de vencimiento"
 
-#: Koha/Database/Columns.pm:233
-msgid "Source of classification / shelving scheme"
-msgstr "Fuente de la clasificación / esquema de estantería"
-
-#: Koha/Database/Columns.pm:234
-msgid "Koha normalized classification for sorting"
-msgstr "Clasificación normalizada Koha para ordenación"
-
-#: Koha/Database/Columns.pm:235 Koha/Database/Columns.pm:300
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-msgid "Collection"
-msgstr "Colección"
-
 #: Koha/Database/Columns.pm:236
-msgid "Materials specified"
-msgstr "Materiales especificados"
+msgid "Permanent shelving location"
+msgstr "Ubicación permanente en estantería"
 
 #: Koha/Database/Columns.pm:237
-msgid "Uniform Resource Identifier"
-msgstr "Identificador Uniforme de Recurso"
+msgid "Price"
+msgstr "Precio"
 
 #: Koha/Database/Columns.pm:238
-msgid "Koha itemtype"
-msgstr "Tipo de ítem de Koha"
-
-#: Koha/Database/Columns.pm:239
-msgid "Additional subfields (XML)"
-msgstr "Subcampos adicionales (XML)"
+msgid "Total renewals"
+msgstr "Renovaciones totales"
 
 #: Koha/Database/Columns.pm:240
-msgid "Serial enumeraton/chronology"
-msgstr "Enumeración/cronología de la publicación periódica"
+msgid "Price effective from"
+msgstr "Precio de reemplazo"
 
 #: Koha/Database/Columns.pm:241
-msgid "Copy number"
-msgstr "Copia número"
+msgid "Total holds"
+msgstr "Reservas totales"
 
 #: Koha/Database/Columns.pm:242
+msgid "Use restrictions"
+msgstr "Restricciones de uso"
+
+#: Koha/Database/Columns.pm:243
+msgid "Shelving control number"
+msgstr "Número de control de estantería"
+
+#: Koha/Database/Columns.pm:244
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Inventory number"
 msgstr "Número de inventario"
 
-#: Koha/Database/Columns.pm:243
-msgid "New status"
-msgstr "Nuevo estado"
+#: Koha/Database/Columns.pm:245 Koha/Database/Columns.pm:264
+#: Koha/Database/Columns.pm:295
+msgid "Modification date"
+msgstr "Fecha de modificación"
 
-#: Koha/Database/Columns.pm:244
-msgid "Exclude from local holds priority"
-msgstr "Excluir de las reservas locales con prioridad"
+#: Koha/Database/Columns.pm:246
+msgid "Uniform Resource Identifier"
+msgstr "Identificador Uniforme de Recurso"
 
 #: Koha/Database/Columns.pm:247
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+msgid "Withdrawn status"
+msgstr "Estatus retirado"
+
+#: Koha/Database/Columns.pm:248
+msgid "Withdrawn on"
+msgstr "Retirado en"
+
+#: Koha/Database/Columns.pm:251
 msgid "Abstract"
 msgstr "Resumen"
 
-#: Koha/Database/Columns.pm:248 Koha/Database/Columns.pm:313
+#: Koha/Database/Columns.pm:252 Koha/Database/Columns.pm:325
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 msgid "Author"
 msgstr "Autor"
 
-#: Koha/Database/Columns.pm:249 Koha/Database/Columns.pm:267
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
-msgid "Biblio number"
-msgstr "Número de registro"
-
-#: Koha/Database/Columns.pm:250 Koha/Database/Columns.pm:316
+#: Koha/Database/Columns.pm:254 Koha/Database/Columns.pm:328
 msgid "Copyright date"
 msgstr "Fecha de copyright"
 
-#: Koha/Database/Columns.pm:252
+#: Koha/Database/Columns.pm:256
 msgid "Framework code"
 msgstr "Código de hoja de trabajo"
 
-#: Koha/Database/Columns.pm:253
+#: Koha/Database/Columns.pm:257
 msgid "Medium"
 msgstr "Medio"
 
-#: Koha/Database/Columns.pm:254 Koha/Database/Columns.pm:275
+#: Koha/Database/Columns.pm:258 Koha/Database/Columns.pm:288
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
 msgid "Notes"
 msgstr "Notas"
 
-#: Koha/Database/Columns.pm:255
+#: Koha/Database/Columns.pm:259
 msgid "Name of part/section of a work"
 msgstr "Nombre de parte o sección de la obra"
 
-#: Koha/Database/Columns.pm:256
+#: Koha/Database/Columns.pm:260
 msgid "Number of part/section of a work"
 msgstr "Número de parte o sección de la obra"
 
-#: Koha/Database/Columns.pm:257
+#: Koha/Database/Columns.pm:261
 msgid "Is a serial?"
 msgstr "¿Es una publicación periódica?"
 
-#: Koha/Database/Columns.pm:258
+#: Koha/Database/Columns.pm:262
 msgid "Series title"
 msgstr "Título de la serie"
 
-#: Koha/Database/Columns.pm:259
+#: Koha/Database/Columns.pm:263
 msgid "Remainder of title"
 msgstr "Resto del título"
 
-#: Koha/Database/Columns.pm:260
-msgid "Modification date"
-msgstr "Fecha de modificación"
-
-#: Koha/Database/Columns.pm:261 Koha/Database/Columns.pm:284
-#: Koha/Database/Columns.pm:324
+#: Koha/Database/Columns.pm:265 Koha/Database/Columns.pm:336
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
@@ -2341,165 +2353,187 @@ msgstr "Fecha de modificación"
 msgid "Title"
 msgstr "Título"
 
-#: Koha/Database/Columns.pm:262
+#: Koha/Database/Columns.pm:266
 msgid "Uniform title"
 msgstr "Título uniforme"
 
-#: Koha/Database/Columns.pm:265
+#: Koha/Database/Columns.pm:269
 msgid "Age restriction"
 msgstr "Restricción de edad"
 
-#: Koha/Database/Columns.pm:266
-msgid "Biblioitem number"
-msgstr "Número de ítem bibliográfico"
-
-#: Koha/Database/Columns.pm:268
-msgid "Classification"
+#: Koha/Database/Columns.pm:272
+#, fuzzy
+msgid "Classification part"
 msgstr "Clasificación"
 
-#: Koha/Database/Columns.pm:269
-msgid "Dewey/classification"
-msgstr "Clasificación/Dewey"
+#: Koha/Database/Columns.pm:273
+#, fuzzy
+msgid "Item part"
+msgstr "Búsqueda de ítem"
 
-#: Koha/Database/Columns.pm:270
-msgid "Illustrations"
-msgstr "Ilustraciones"
+#: Koha/Database/Columns.pm:276
+#, fuzzy
+msgid "Call number suffix"
+msgstr "Signatura topográfica"
 
-#: Koha/Database/Columns.pm:271 Koha/Database/Columns.pm:317
+#: Koha/Database/Columns.pm:277
+#, fuzzy
+msgid "Series statement"
+msgstr "Título de la serie"
+
+#: Koha/Database/Columns.pm:278
+#, fuzzy
+msgid "Series ISSN"
+msgstr "Título de la serie"
+
+#: Koha/Database/Columns.pm:279
+#, fuzzy
+msgid "Series volume"
+msgstr "Título de la serie"
+
+#: Koha/Database/Columns.pm:280
+msgid "EAN"
+msgstr ""
+
+#: Koha/Database/Columns.pm:281
+msgid "Edition responsibility"
+msgstr ""
+
+#: Koha/Database/Columns.pm:282
+#, fuzzy
+msgid "Edition statement"
+msgstr "Contenido adicional"
+
+#: Koha/Database/Columns.pm:283
+#, fuzzy
+msgid "Other physical details"
+msgstr "Dirección física de proveedor"
+
+#: Koha/Database/Columns.pm:284 Koha/Database/Columns.pm:329
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/lateorders.tt:6
 msgid "ISBN"
 msgstr "ISBN"
 
-#: Koha/Database/Columns.pm:272
+#: Koha/Database/Columns.pm:285
 msgid "ISSN"
 msgstr "ISSN"
 
-#: Koha/Database/Columns.pm:273
+#: Koha/Database/Columns.pm:286
 msgid "Biblio-level item type"
 msgstr "Nivel-bibliográfico tipo de ítem"
 
-#: Koha/Database/Columns.pm:274
+#: Koha/Database/Columns.pm:287
 msgid "LCCN"
 msgstr "LCCN"
 
-#: Koha/Database/Columns.pm:276
+#: Koha/Database/Columns.pm:289
 msgid "Number"
 msgstr "Número"
 
-#: Koha/Database/Columns.pm:277
+#: Koha/Database/Columns.pm:290
 msgid "Number of pages"
 msgstr "Número de páginas"
 
-#: Koha/Database/Columns.pm:278 Koha/Database/Columns.pm:321
+#: Koha/Database/Columns.pm:291 Koha/Database/Columns.pm:333
 msgid "Place of publication"
 msgstr "Lugar de publicación"
 
-#: Koha/Database/Columns.pm:279
+#: Koha/Database/Columns.pm:292
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Publication date"
 msgstr "Fecha de publicación"
 
-#: Koha/Database/Columns.pm:280 Koha/Database/Columns.pm:322
+#: Koha/Database/Columns.pm:293 Koha/Database/Columns.pm:334
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Publisher"
 msgstr "Editor"
 
-#: Koha/Database/Columns.pm:281
+#: Koha/Database/Columns.pm:294
 msgid "Size"
 msgstr "Tamaño"
 
-#: Koha/Database/Columns.pm:282
-msgid "Sub classification"
-msgstr "Sub clasificación"
+#: Koha/Database/Columns.pm:296
+msgid "Koha issues (borrowed), all copies"
+msgstr ""
 
-#: Koha/Database/Columns.pm:285
+#: Koha/Database/Columns.pm:297
 msgid "URL"
 msgstr "URL"
 
-#: Koha/Database/Columns.pm:286
+#: Koha/Database/Columns.pm:298
 msgid "Volume number"
 msgstr "Número de volumen"
 
-#: Koha/Database/Columns.pm:287
+#: Koha/Database/Columns.pm:299
 msgid "Volume date"
 msgstr "Fecha del volumen"
 
-#: Koha/Database/Columns.pm:288
+#: Koha/Database/Columns.pm:300
 msgid "Volume information"
 msgstr "Información del volumen"
 
-#: Koha/Database/Columns.pm:291
-msgid "Statistics date and time"
-msgstr "Estadísticas fecha y hora"
-
-#: Koha/Database/Columns.pm:292 Koha/Database/Columns.pm:305
-#: Koha/Database/Columns.pm:314
+#: Koha/Database/Columns.pm:304 Koha/Database/Columns.pm:317
+#: Koha/Database/Columns.pm:326
 msgid "Library"
 msgstr "Biblioteca"
 
-#: Koha/Database/Columns.pm:293
-msgid "Value"
-msgstr "Valor"
+#: Koha/Database/Columns.pm:307
+msgid "Statistics date and time"
+msgstr "Estadísticas fecha y hora"
 
-#: Koha/Database/Columns.pm:294
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
-msgid "Transaction type"
-msgstr "Tipo de transacción"
-
-#: Koha/Database/Columns.pm:295
-msgid "SIP mode"
-msgstr "Modo SIP"
-
-#: Koha/Database/Columns.pm:296
-msgid "Item number"
-msgstr "Número de ítem"
-
-#: Koha/Database/Columns.pm:297
-msgid "Koha item type"
-msgstr "Tipo de ítem Koha"
-
-#: Koha/Database/Columns.pm:302
+#: Koha/Database/Columns.pm:308
 #, fuzzy
 msgid "Interface"
 msgstr "Nota interna"
 
-#: Koha/Database/Columns.pm:307
+#: Koha/Database/Columns.pm:309
+msgid "Item number"
+msgstr "Número de ítem"
+
+#: Koha/Database/Columns.pm:312
+msgid "SIP mode"
+msgstr "Modo SIP"
+
+#: Koha/Database/Columns.pm:313
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
+msgid "Transaction type"
+msgstr "Tipo de transacción"
+
+#: Koha/Database/Columns.pm:314
+msgid "Value"
+msgstr "Valor"
+
+#: Koha/Database/Columns.pm:319
 msgid "End date"
 msgstr "Fecha final"
 
-#: Koha/Database/Columns.pm:308
+#: Koha/Database/Columns.pm:320
 msgid "Location"
 msgstr "Ubicación"
 
-#: Koha/Database/Columns.pm:309
+#: Koha/Database/Columns.pm:321
 msgid "Periodicity"
 msgstr "Periodicidad"
 
-#: Koha/Database/Columns.pm:310
+#: Koha/Database/Columns.pm:322
 msgid "Start date"
 msgstr "Fecha de Inicio"
 
-#: Koha/Database/Columns.pm:315
+#: Koha/Database/Columns.pm:327
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 msgid "Collection title"
 msgstr "Título de colección"
 
-#: Koha/Database/Columns.pm:318
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
-#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
-msgid "Item type"
-msgstr "Tipo de ítem"
-
-#: Koha/Database/Columns.pm:319
+#: Koha/Database/Columns.pm:331
 msgid "Note"
 msgstr "Nota"
 
-#: Koha/Database/Columns.pm:320
+#: Koha/Database/Columns.pm:332
 msgid "Patron reason"
 msgstr "Motivo del usuario"
 
@@ -3664,6 +3698,11 @@ msgid "Checkouts"
 msgstr "Préstamos"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
+msgid "Item type"
+msgstr "Tipo de ítem"
+
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Not for loan status"
 msgstr "Estado no para préstamo"
 
@@ -3706,6 +3745,10 @@ msgstr "Autorizado por"
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
 msgid "Basket num"
 msgstr "Número de cesta"
+
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
+msgid "Biblio number"
+msgstr "Número de registro"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
 msgid "Fund"
@@ -3802,7 +3845,7 @@ msgstr "Informes"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/parcels.tt:11
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/showorder.tt:7
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/spent.tt:12
-#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:150
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:159
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/transferorder.tt:8
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/uncertainprice.tt:15
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/vendor_issues.tt:23
@@ -3816,7 +3859,7 @@ msgstr "Informes"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/aqplan.tt:13
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/audio_alerts.tt:10
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_subfields_structure.tt:26
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:29
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:26
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authorised_values.tt:27
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authtypes.tt:26
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/background_jobs.tt:14
@@ -4441,7 +4484,7 @@ msgstr "Herramientas"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/aqplan.tt:12
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/audio_alerts.tt:9
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_subfields_structure.tt:25
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:28
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:25
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authorised_values.tt:26
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authtypes.tt:25
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/background_jobs.tt:13
@@ -4526,6 +4569,7 @@ msgstr "Acerca de Koha"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/parcels.tt:10
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/showorder.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/spent.tt:11
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:158
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/transferorder.tt:7
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/uncertainprice.tt:14
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/z3950_search.tt:12
@@ -4767,9 +4811,21 @@ msgstr "Detalles del pedido"
 msgid "Spent"
 msgstr "Gastado"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:149
-#, perl-brace-format
-msgid "Vendor {vendor}"
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:151
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:180
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:203
+#, fuzzy, perl-brace-format
+msgid "Modify vendor '{vendor}'"
+msgstr "Proveedor {vendor}"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:153
+#, fuzzy
+msgid "Add vendor"
+msgstr "Proveedor {vendor}"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:156
+#, fuzzy, perl-brace-format
+msgid "Vendor '{vendor}'"
 msgstr "Proveedor {vendor}"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/transferorder.tt:6
@@ -5036,21 +5092,21 @@ msgstr "Campo {tag}"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_subfields_structure.tt:20
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_subfields_structure.tt:48
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:23
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:52
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:20
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:49
 #, perl-brace-format
 msgid "'{authtypecode}' framework"
 msgstr "hoja de trabajo '{authtypecode}'"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_subfields_structure.tt:22
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:25
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:22
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marc_subfields_structure.tt:22
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marctagstructure.tt:24
 msgid "Default framework"
 msgstr "Hoja de trabajo predeterminada"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_subfields_structure.tt:24
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:27
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:24
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authtypes.tt:24
 msgid "Authority types"
 msgstr "Tipos de autoridad"
@@ -5061,7 +5117,7 @@ msgid "Confirm deletion of subfield '{tagsubfield}'"
 msgstr "Confirmar eliminación de subcampo '{tagsubfield}'"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:10
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:134
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:125
 #, perl-brace-format
 msgid "Modify tag '{searchfield}'"
 msgstr "Modificar campo '{searchfield}'"
@@ -5071,19 +5127,13 @@ msgid "New tag"
 msgstr "Nuevo campo"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:17
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:84
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:194
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:81
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:185
 #, perl-brace-format
 msgid "Confirm deletion of tag '{searchfield}'"
 msgstr "Confirmar eliminación de campo '{searchfield}'"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:20
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/itemtypes.tt:27
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marctagstructure.tt:19
-msgid "Data deleted"
-msgstr "Datos eliminados"
-
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:65
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:62
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marctagstructure.tt:12
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marctagstructure.tt:61
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marctagstructure.tt:134
@@ -5091,17 +5141,17 @@ msgstr "Datos eliminados"
 msgid "Modify tag {searchfield}"
 msgstr "Modificar campo {searchfield}"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:94
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:86
 #, perl-brace-format
 msgid "{authtypecode} framework"
 msgstr "hoja de trabajo {authtypecode}"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:123
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:114
 #, perl-brace-format
 msgid "Authority MARC framework for '{authtypecode}'"
 msgstr "Hoja de trabajo de autoridades MARC '{authtypecode}'"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:125
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:116
 msgid "Default authority MARC framework"
 msgstr "Hoja de trabajo de autoridades MARC predeterminada"
 
@@ -5615,6 +5665,11 @@ msgstr "No se puede eliminar tipo de útem '{item_type}'"
 #, perl-brace-format
 msgid "Confirm deletion of item type '{item_type}'?"
 msgstr "¿Confirmar eliminación de tipo de ítem '{item_type}'?"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/itemtypes.tt:27
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marctagstructure.tt:19
+msgid "Data deleted"
+msgstr "Datos eliminados"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/itemtypes.tt:29
 msgid "Item types"
@@ -8418,7 +8473,10 @@ msgctxt "gender"
 msgid "Other:"
 msgstr "otro"
 
-#~ msgid "Biblio number (internal)"
+#~ msgid "Biblioitem number"
+#~ msgstr "Número de ítem bibliográfico"
+
+#~ msgid "Biblionumber (internal)"
 #~ msgstr "Número de registro (interno)"
 
 #~ msgid "Bookseller name"
@@ -8428,15 +8486,24 @@ msgstr "otro"
 #~ msgid "Confirm deletion of cash register ''{cash_register}''"
 #~ msgstr "Confirmar eliminación de caja registradora '{cash_register}'"
 
+#~ msgid "Dewey/classification"
+#~ msgstr "Clasificación/Dewey"
+
 #, perl-brace-format
 #~ msgid "Holds waiting over {count} days:"
 #~ msgstr "Reservas en espera durante {count} días:"
+
+#~ msgid "Illustrations"
+#~ msgstr "Ilustraciones"
 
 #~ msgid "Item number (internal)"
 #~ msgstr "Número de ítem (interno)"
 
 #~ msgid "Itemtype"
 #~ msgstr "Tipo de ítem"
+
+#~ msgid "Koha itemtype"
+#~ msgstr "Tipo de ítem de Koha"
 
 #, perl-brace-format
 #~ msgid "Modify system preference '{searchfield}'"
@@ -8446,6 +8513,9 @@ msgstr "otro"
 #~ msgctxt "citations"
 #~ msgid "Quotes"
 #~ msgstr "Notas"
+
+#~ msgid "Sub classification"
+#~ msgstr "Sub clasificación"
 
 #~ msgid "Type"
 #~ msgstr "Tipo"
