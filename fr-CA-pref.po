@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 24.06.00.018\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:13-0300\n"
-"PO-Revision-Date: 2024-07-19 03:00+0000\n"
+"PO-Revision-Date: 2024-07-24 03:00+0000\n"
 "Last-Translator: Caroline Cyr-La-Rose <caroline.cyr-la-rose@inlibro.com>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: fr-CA\n"
@@ -4245,21 +4245,18 @@ msgstr " la possibilité de placer des réservations sur plusieurs notices bibli
 
 # Circulation > Holds policy > emailLibrarianWhenHoldIsPlaced
 # Circulation > Holds policy
-#, fuzzy
 msgid "circulation.pref#EmailPatronWhenHoldIsPlaced# Don't email"
-msgstr "Désactiver"
+msgstr "Ne pas envoyer un courriel"
 
 # Circulation > Holds policy > emailLibrarianWhenHoldIsPlaced
 # Circulation > Holds policy
-#, fuzzy
 msgid "circulation.pref#EmailPatronWhenHoldIsPlaced# Email"
-msgstr "Activer"
+msgstr "Envoyer un courriel"
 
 # Circulation > Holds policy > emailLibrarianWhenHoldIsPlaced
 # Circulation > Holds policy
-#, fuzzy
 msgid "circulation.pref#EmailPatronWhenHoldIsPlaced# a patron when they have placed a hold."
-msgstr "Désactiver"
+msgstr "à l'utilisateur qui vient de faire une réservation."
 
 # Circulation > Holds policy > EnableItemGroupHolds
 # Circulation > Holds policy
@@ -4474,15 +4471,13 @@ msgstr "seulement si tous les exemplaires sont empruntés et la notice est déj�
 
 # Circulation > Holds policy > HoldsSplitQueue
 # Circulation > Holds policy
-#, fuzzy
 msgid "circulation.pref#HoldRatioDefault# ."
 msgstr "."
 
 # Circulation > Interface > HoldsToPullStartDate
 # Circulation > Interface
-#, fuzzy
 msgid "circulation.pref#HoldRatioDefault# Default the holds ratio report to"
-msgstr "Définir la date de début par défaut pour les réservations à traiter dans la liste"
+msgstr "Dans le rapport \"ratios de réservations\", définir le ratio par défaut à"
 
 # Circulation > Checkin policy > HoldsAutoFill
 # Circulation > Checkin policy
@@ -5933,7 +5928,7 @@ msgstr "Utiliser"
 # Circulation > Checkin policy > TrapHoldsOnOrder
 # Circulation > Checkin policy
 msgid "circulation.pref#TrapHoldsOnOrder# items that are not for loan but holdable ( notforloan < 0 ) to fill holds."
-msgstr " des exemplaires qui ont un statut empêchant le prêt mais permettant les réservations ( notforloan < 0 ) pour combler des réservations."
+msgstr "des exemplaires qui ont un statut empêchant le prêt mais permettant les réservations ( notforloan < 0 ) pour combler des réservations."
 
 # Circulation > Checkout policy > UnseenRenewals
 # Circulation > Holds policy
@@ -5972,7 +5967,7 @@ msgstr "Règle générale : si le code de la localisation à gauche du deux-poin
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
 msgid "circulation.pref#UpdateItemLocationOnCheckin# Note: PROC and CART are special values, for these locations the location and permanent_location can differ, in all other cases an update will affect both. Items in the CART location will be returned to their permanent location on checkout.<br/>"
-msgstr "Note : PROC et CART sont des valeurs spéciales, pour ces localisations seulement, la localisation et la localisation permanente peuvent différer. Dans les autres cas, une mise à jour affectera les deux valeurs. Les exemplaires dans la localisation CART seront remis dans leur localisation permanente lors d'un retour.<br/>"
+msgstr "Note : PROC et CART sont des valeurs spéciales. Ce sont les seuls cas pour lesquels la localisation et la localisation permanente peuvent différer. Dans les autres cas, une mise à jour affectera les deux valeurs. Les exemplaires dans la localisation CART seront remis dans leur localisation permanente lors du prêt.<br/>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
@@ -5998,14 +5993,12 @@ msgstr "Le terme spécial _BLANK_ peut être utilisé d'un côté ou de l'autre 
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateItemLocationOnCheckin# This is a list of value pairs. The first value is followed immediately by colon space then the second value."
-msgstr "Ceci est une liste de paires de valeurs. La première valeur est suivie immédiatement d'un deux-points et d'un espace, puis de la deuxième valeur.<br/><br/>"
+msgstr "Ceci est une liste de paires de valeurs. La première valeur est suivie immédiatement d'un deux-points et d'un espace, puis de la deuxième valeur."
 
 # Circulation > Item bundles > BundleLostValue
-#, fuzzy
 msgid "circulation.pref#UpdateItemLocationOnCheckin# Valid values are <a href='/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOC'>LOC</a> authorised values, _BLANK_, _PERM_, and _ALL_.<br><br>"
-msgstr "Utiliser la valeur autorisée <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOST\">LOST</a>"
+msgstr "Les valeurs permises sont les valeurs autorisées <a href='/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOC'>LOC</a>, _BLANK_, _PERM_, et _ALL_.<br><br>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
@@ -6019,75 +6012,63 @@ msgstr "_BLANK_: FIC - ajoutera la localisation Fiction (FIC) à un exemplaire q
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateItemLocationOnCheckout# Examples:<br/>"
 msgstr "Exemples : <br/>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateItemLocationOnCheckout# FIC: GEN - causes an item in the Fiction location to be updated into the General stacks location on check out.<br/>"
-msgstr "FIC: GEN - mettra à jour un exemplaire de la localisation Fiction (FIC) vers la localisation collection générale (GEN) lors du retour. <br/>"
+msgstr "FIC: GEN - mettra à jour un exemplaire de la localisation Fiction (FIC) vers la localisation collection générale (GEN) lors du prêt. <br/>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateItemLocationOnCheckout# FIC: _BLANK_ - causes an item in location FIC to be updated to a blank location on check out.<br/>"
-msgstr "FIC: _BLANK_ - mettra à jour un exemplaire de la localisation Fiction (FIC) et lui assignera une localisation vide lors du retour. <br/>"
+msgstr "FIC: _BLANK_ - mettra à jour un exemplaire de la localisation Fiction (FIC) et lui assignera une localisation vide lors du prêt. <br/>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateItemLocationOnCheckout# General rule: if the location value on the left of the colon (:) matches the item's current location, it will be updated to match the location value on the right of the colon (:).<br/>"
 msgstr "Règle générale : si le code de la localisation à gauche du deux-points (:) correspond à la localisation actuelle de l'exemplaire, la localisation sera mise à jour pour le code inscrit à droite du deux-points (:).<br/>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateItemLocationOnCheckout# Note: PROC and CART are special values, for these locations the location and permanent_location can differ, in all other cases an update will affect both. Items in the CART location will be returned to their permanent location on checkout.<br/>"
-msgstr "Note : PROC et CART sont des valeurs spéciales, pour ces localisations seulement, la localisation et la localisation permanente peuvent différer. Dans les autres cas, une mise à jour affectera les deux valeurs. Les exemplaires dans la localisation CART seront remis dans leur localisation permanente lors d'un retour.<br/>"
+msgstr "Note : PROC et CART sont des valeurs spéciales. Ce sont les seuls cas pour lesquels a localisation et la localisation permanente peuvent différer. Dans les autres cas, une mise à jour affectera les deux valeurs. Les exemplaires dans la localisation CART seront remis dans leur localisation permanente lors d'un prêt.<br/>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateItemLocationOnCheckout# PROC: FIC - causes an item in the Processing Center location to be updated into the Fiction location on check out.<br/>"
-msgstr "PROC: FIC - mettra à jour un exemplaire de la localisation Centre de traitement (PROC) vers la localisation Fiction (FIC) lors du retour. <br/>"
+msgstr "PROC: FIC - mettra à jour un exemplaire de la localisation Centre de traitement (PROC) vers la localisation Fiction (FIC) lors du prêt. <br/>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateItemLocationOnCheckout# PROC: _PERM_ - causes an item that is in the Processing Center to be updated to it's permanent location.<br/><br/>"
-msgstr "PROC: _PERM_ - mettra à jour un exemplaire de la localisation Centre de traitement (PROC) vers la localisation permanente de l'exemplaire lors du retour.<br/><br/>"
+msgstr "PROC: _PERM_ - mettra à jour un exemplaire de la localisation Centre de traitement (PROC) vers la localisation permanente de l'exemplaire lors du prêt.<br/><br/>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateItemLocationOnCheckout# The special term _ALL_ is used on the left side of the colon (:) to affect all items, <strong>and overrides all other rules.</strong>"
 msgstr "Le terme spécial _ALL_ est utilisé à gauche du deux-points (:) pour affecter tous les exemplaires, <strong>et remplace toutes les autres règles.</strong>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateItemLocationOnCheckout# The special term _BLANK_ may be used on either side of a value pair to update or remove the location from items with no location assigned.<br/>"
 msgstr "Le terme spécial _BLANK_ peut être utilisé d'un côté ou de l'autre pour ajouter ou enlever une localisation d'un exemplaire qui n'en aurait pas.<br/>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateItemLocationOnCheckout# This is a list of value pairs. The first value is followed immediately by colon space then the second value.<br/><br/>"
 msgstr "Ceci est une liste de paires de valeurs. La première valeur est suivie immédiatement d'un deux-points et d'un espace, puis de la deuxième valeur.<br/><br/>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateItemLocationOnCheckout# _ALL_: FIC - causes all items to be updated into the Fiction location on check out.<br/>"
-msgstr "_ALL_: FIC - tous les exemplaires sont mis à jour dans l'emplacement Fiction (FIC) lors du retour.<br/>"
+msgstr "_ALL_: FIC - tous les exemplaires sont mis à jour dans la localisation Fiction (FIC) lors du prêt.<br/>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateItemLocationOnCheckout# _BLANK_: FIC - causes an item that has no location to be updated into the Fiction location on check out.<br/>"
-msgstr "_BLANK_: FIC - ajoutera la localisation Fiction (FIC) à un exemplaire qui n'a pas de localisation au moment du retour.<br/>"
+msgstr "_BLANK_: FIC - ajoutera la localisation Fiction (FIC) à un exemplaire qui n'a pas de localisation au moment du prêt.<br/>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
@@ -10684,45 +10665,44 @@ msgstr "qu’un usager qui s’auto-inscrit se vérifie par courrier électroniq
 
 # OPAC > Policy > PurgeListShareInvitesOlderThan
 msgid "opac.pref#PurgeListShareInvitesOlderThan# </ul>"
-msgstr ""
+msgstr "</ul>"
 
 # OPAC > Policy > PurgeListShareInvitesOlderThan
 msgid "opac.pref#PurgeListShareInvitesOlderThan# <li>First priority: Use the --list-invites parameter when the cleanup_database.pl cronjob is run with a --list-invites parameter defining a number of days.</li>"
-msgstr ""
+msgstr "<li>Priorité 1 : Utiliser le paramètre --list-invites lors de l'exécution de la tâche (cronjob) cleanup_database.pl, lorsque celui-ci définit un nombre de jours.</li>"
 
 # OPAC > Policy > PurgeListShareInvitesOlderThan
 msgid "opac.pref#PurgeListShareInvitesOlderThan# <li>Second priority: Use the PurgeListShareInvitesOlderThan system preference when it contains a value.</li>"
-msgstr ""
+msgstr "<li>Priorité 2 : Utiliser la préférence système PurgeListShareInvitesOlderThan lorsqu'elle contient une valeur.</li>"
 
 # OPAC > Policy > PurgeListShareInvitesOlderThan
 msgid "opac.pref#PurgeListShareInvitesOlderThan# <li>Third priority: Use a default of 14 days when the cleanup_database.pl cronjob is run with a --list-invites parameter, but no value AND the PurgeListShareInvitesOlderThan system preference is empty.</li>"
-msgstr ""
+msgstr "<li>Priorité 3 : Utiliser la valeur par défaut de 14 jours lorsque la tâche (cronjob) cleanup_database.pl est exécutée avec le paramètre --list-invites, mais sans valeur de jours, ET QUE la préférence système PurgeListShareInvitesOlderThanest vide.</li>"
 
 # OPAC > Policy > PurgeListShareInvitesOlderThan
 msgid "opac.pref#PurgeListShareInvitesOlderThan# <p><strong>WARNING</strong>: Unaccepted private list shares are deleted using these priorities:"
-msgstr ""
+msgstr "<p><strong>ATTENTION</strong> : les partages non acceptés de listes privées sont supprimés selon ces priorités :"
 
 # OPAC > Policy > PurgeListShareInvitesOlderThan
 msgid "opac.pref#PurgeListShareInvitesOlderThan# <p>Example: [14] Deletes unaccepted private list share invites older than 14 days.</p>"
-msgstr ""
+msgstr "<p>Par exemple, [14] supprime les partages non acceptés de listes privées datant de plus de 14 jours.</p>"
 
 # OPAC > Self registration and modification > PatronSelfRegistrationVerifyByEmail
 # OPAC > Self registration and modification
-#, fuzzy
 msgid "opac.pref#PurgeListShareInvitesOlderThan# <strong>NOTE:</strong> This system preference requires the <code>misc/cronjobs/cleanup_database.pl</code> cronjob. Ask your system administrator to schedule it."
-msgstr "<br><strong>NOTE :</strong> Cette préférence système nécessite la tâche (cronjob) <code>misc/cronjobs/cleanup_database.pl</code>. Demandez à votre gestionnaire de système de la planifier."
+msgstr "<strong>NOTE :</strong> Cette préférence système nécessite la tâche (cronjob) <code>misc/cronjobs/cleanup_database.pl</code>. Demandez à votre gestionnaire de système de la planifier."
 
 # OPAC > Policy > PurgeListShareInvitesOlderThan
 msgid "opac.pref#PurgeListShareInvitesOlderThan# <ul>"
-msgstr ""
+msgstr "<ul>"
 
 # OPAC > Policy > PurgeListShareInvitesOlderThan
 msgid "opac.pref#PurgeListShareInvitesOlderThan# The cleanup_database.pl cronjob automatically deletes unaccepted private list share invites after"
-msgstr ""
+msgstr "La tâche (cronjob) cleanup_database.pl supprime automatiquement les partages non acceptés de listes privées après"
 
 # OPAC > Policy > PurgeListShareInvitesOlderThan
 msgid "opac.pref#PurgeListShareInvitesOlderThan# days."
-msgstr ""
+msgstr "jours."
 
 # OPAC > Features > QuoteOfTheDay
 # OPAC > Features
@@ -11290,27 +11270,23 @@ msgid "patrons.pref#CheckPrevCheckoutDelay# days ago."
 msgstr "jours."
 
 # Patrons > Notices and notifications > EmailFieldPrimary
-#, fuzzy
 msgid "patrons.pref#ChildNeedsGuarantor# A child patron"
-msgstr "Utiliser"
+msgstr "Un utilisateur enfant"
 
 # Patrons > Patron forms > CollapseFieldsPatronAddForm
 # Patrons > Patron forms
-#, fuzzy
 msgid "patrons.pref#ChildNeedsGuarantor# a guarantor when adding the patron."
-msgstr "Informations du garant"
+msgstr "d'un garant lors de la création du dossier."
 
 # Patrons > Notices and notifications > AutoEmailNewUser
 # Patrons > Notices and notifications
-#, fuzzy
 msgid "patrons.pref#ChildNeedsGuarantor# doesn't need"
-msgstr "Ne pas envoyer"
+msgstr "n'a pas besoin"
 
 # Patrons > Patron relationships > PrefillGuaranteeField
 # Patrons > Patron relationships
-#, fuzzy
 msgid "patrons.pref#ChildNeedsGuarantor# must have"
-msgstr "Nom de famille"
+msgstr "a besoin"
 
 # Patrons > Patron forms > CollapseFieldsPatronAddForm
 # Patrons > Patron forms
@@ -12608,65 +12584,55 @@ msgstr ","
 
 # Searching > Results display > defaultSortField
 # Searching > Results display
-#, fuzzy
 msgid "searching.pref#AuthorLinkSortBy# ."
-msgstr ","
+msgstr "."
 
 # Searching > Results display > defaultSortField
 # Searching > Results display
-#, fuzzy
 msgid "searching.pref#AuthorLinkSortBy# By default, sort search results from author links in MARC21 detail pages and result lists by"
-msgstr "Trier par défaut dans l'intranet les résultats de recherche sur le champ"
+msgstr "Par défaut, trier les résultats de recherche résultant d'un clic sur un nom d'auteur dans les résultats de recherche ou les notices détaillées selon"
 
 # Searching > Results display > defaultSortField
 # Searching > Results display
-#, fuzzy
 msgid "searching.pref#AuthorLinkSortBy# ascending"
 msgstr "par ordre croissant"
 
 # Searching > Results display > defaultSortField
 # Searching > Results display
-#, fuzzy
 msgid "searching.pref#AuthorLinkSortBy# call number"
 msgstr "cote"
 
 # Searching > Results display > defaultSortField
 # Searching > Results display
-#, fuzzy
 msgid "searching.pref#AuthorLinkSortBy# date added"
 msgstr "date d'acquisition"
 
 # Searching > Results display > defaultSortField
 # Searching > Results display
-#, fuzzy
 msgid "searching.pref#AuthorLinkSortBy# date of publication"
 msgstr "date de publication"
 
 # Searching > Results display > AuthorLinkSortBy
 msgid "searching.pref#AuthorLinkSortBy# default sort field and order specified in defaultSortField or OPACdefaultSortField"
-msgstr ""
+msgstr "le champ de tri par défaut et l'ordre spécifiés dans defaultSortField ou OPACdefaultSortField"
 
 # Searching > Results display > defaultSortField
 # Searching > Results display
-#, fuzzy
 msgid "searching.pref#AuthorLinkSortBy# descending"
 msgstr "par ordre décroissant"
 
 # Searching > Results display > defaultSortField
 # Searching > Results display
-#, fuzzy
 msgid "searching.pref#AuthorLinkSortBy# from A to Z"
 msgstr "de A à Z"
 
 # Searching > Results display > defaultSortField
 # Searching > Results display
-#, fuzzy
 msgid "searching.pref#AuthorLinkSortBy# from Z to A"
 msgstr "de Z à A"
 
 # Searching > Results display > defaultSortField
 # Searching > Results display
-#, fuzzy
 msgid "searching.pref#AuthorLinkSortBy# title"
 msgstr "titre"
 
