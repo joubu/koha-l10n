@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 23.11.06.001\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:08-0300\n"
-"PO-Revision-Date: 2024-07-15 03:11+0000\n"
+"PO-Revision-Date: 2024-07-24 04:13+0000\n"
 "Last-Translator: Katrin Fischer <katrin.fischer@bsz-bw.de>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: de-DE\n"
@@ -285,13 +285,11 @@ msgid "acquisitions.pref#AcquisitionsDefaultEmailAddress# <br>If left empty, it 
 msgstr "<br>Wenn es frei gelassen wird, wird die erste definierte E-Mail-Adresse in der nachfolgenden Liste verwendet: E-Mail der Bibliothek, , <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
 
 # Acquisitions > Policy > AcquisitionsDefaultEMailAddress
-#, fuzzy
 msgid "acquisitions.pref#AcquisitionsDefaultEmailAddress# Use the from email address"
 msgstr "Verwende als Absender die E-Mail-Adresse"
 
 # Acquisitions > Policy > ClaimsBccCopy
 # Acquisitions > Policy
-#, fuzzy
 msgid "acquisitions.pref#AcquisitionsDefaultEmailAddress# when sending acquisitions order and claim notices."
 msgstr "beim Versand von E-Mail-Benachrichtigungen aus dem Erwerbungmodul (Bestellungen und Reklamationen)."
 
@@ -1067,51 +1065,46 @@ msgstr "Temporäre Dateien"
 
 # Administration > Share anonymous usage statistics > UsageStatsLibraryType
 # Administration > Share anonymous usage statistics
-#, fuzzy
 msgid "admin.pref#StaffLoginLibraryBasedOnIP# No"
-msgstr " "
+msgstr "Nein"
 
 # Administration > Login options > StaffLoginLibraryBasedOnIP
 msgid "admin.pref#StaffLoginLibraryBasedOnIP# Note: If IPs overlap, the first found match will be used."
-msgstr ""
+msgstr "Hinweis: Wenn sich IP-Adressen überlappen, wird die erste gefundene Übereinstimmung verwendet."
 
 # Administration > Login options > StaffLoginLibraryBasedOnIP
 msgid "admin.pref#StaffLoginLibraryBasedOnIP# Set logged in library for staff by matching their current IP to the library configuration: "
-msgstr ""
+msgstr "Wähle die Bibliothek bei Anmeldung durch Abgleich der IP-Adresse mit der Bibliothekskonfiguration aus: "
 
 # Administration > Login options > StaffLoginLibraryBasedOnIP
 msgid "admin.pref#StaffLoginLibraryBasedOnIP# This setting will be overridden by <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=StaffLoginRestrictLibraryByIP\">StaffLoginRestrictLibraryByIP</a> system preference. In the event of multiple libraries with matching IPs, branchcode (alphabetically) will be the tie breaker."
-msgstr ""
+msgstr "admin.pref#StaffLoginLibraryBasedOnIP# Dieser Parameter wird durch <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=StaffLoginRestrictLibraryByIP\">StaffLoginRestrictLibraryByIP</a> überschrieben. Für den Fall, dass die IP-Adresse für mehrere Bibliotheken hinterlegt wurde, wird der alphabetisch erste Bibliothekscode verwendet."
 
 # Administration > Share anonymous usage statistics > UsageStatsLibraryType
 # Administration > Share anonymous usage statistics
-#, fuzzy
 msgid "admin.pref#StaffLoginLibraryBasedOnIP# Yes"
-msgstr " "
+msgstr "Ja"
 
 # Administration > Login options > AutoLocation
 # Administration > Login options
-#, fuzzy
 msgid "admin.pref#StaffLoginRestrictLibraryByIP# <a href=\"/cgi-bin/koha/admin/branches.pl\">Link to library administration</a>"
-msgstr "<a href=\"/cgi-bin/koha/admin/branches.pl\">Link zur Verwaltung der Bibliotheken</a>"
+msgstr "<a href=\"/cgi-bin/koha/admin/branches.pl\">Link zur Bibliothekskonfiguration</a>"
 
 # Administration > Login options > StaffLoginRestrictLibraryByIP
 msgid "admin.pref#StaffLoginRestrictLibraryByIP# Limit the libraries staff can select at login to those where their computer's IP address is within the library's specified range or to libraries without an IP restriction: "
-msgstr ""
+msgstr "Beschränke die Auswahl der Bibliotheken bei Anmeldung auf diejenigen, für welche die IP-Adresse mit der des sich anmeldenden Nutzers übereinstimmt oder für die keine IP-Adressen konfiguriert wurden: "
 
 # Administration > Login options > SessionRestrictionByIP
 # Administration > Login options
-#, fuzzy
 msgid "admin.pref#StaffLoginRestrictLibraryByIP# No"
 msgstr "Nein"
 
 # Administration > Login options > StaffLoginRestrictLibraryByIP
 msgid "admin.pref#StaffLoginRestrictLibraryByIP# Staff can only choose their library at login if they have the \"loggedinlibrary\" permission. This setting will override the <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=StaffLoginLibraryBasedOnIP\">StaffLoginLibraryBasedOnIP</a> system preference. In the event of multiple libraries with matching IPs, branchcode (alphabetically) will be the tie breaker."
-msgstr ""
+msgstr "Das Bibliothekspersonal kann die Bibliothek bei Anmeldung nur dann auswählen, wenn die Berechtigung \"loggedinlibrary\" vergeben wurde. Dieser Paramater überschreibt <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=StaffLoginLibraryBasedOnIP\">StaffLoginLibraryBasedOnIP</a>. Für den Fall, dass es mehrere Bibliothek mit übereinstimmender IP-Adresse gibt, wird der alphabetisch erste Bibliothekscode verwendet."
 
 # Administration > Login options > SessionRestrictionByIP
 # Administration > Login options
-#, fuzzy
 msgid "admin.pref#StaffLoginRestrictLibraryByIP# Yes"
 msgstr "Ja"
 
@@ -4666,9 +4659,8 @@ msgstr "das Benutzerkonto geschlossen"
 
 # Circulation > Interface > CircAutoPrintQuickSlip
 # Circulation > Interface
-#, fuzzy
 msgid "circulation.pref#CircAutoPrintQuickSlip# do nothing"
-msgstr "."
+msgstr "passiert nichts"
 
 # Circulation > Interface > CircAutoPrintQuickSlip
 # Circulation > Interface
@@ -10641,7 +10633,7 @@ msgstr "Definieren Sie Regeln, nach denen bestimmte Exemplare in der Suche und d
 # OPAC > Policy > OpacHiddenItemsExceptions
 # OPAC > Policy
 msgid "opac.pref#OpacHiddenItemsExceptions# List of patron categories, that can see items otherwise hidden by <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpacHiddenItems\">OpacHiddenItems</a>:"
-msgstr "Eine Liste von Benutzertypen|, deren Benutzer Titel und Exemplare im OPAC sehen kann, die über <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpacHiddenItems\">OpacHiddenItems</a> ausgeblendet wurden:"
+msgstr "Eine Liste von Benutzertypen, getrennt mit `|`, deren Benutzer Titel und Exemplare im OPAC sehen kann, die über <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpacHiddenItems\">OpacHiddenItems</a> ausgeblendet wurden:"
 
 # OPAC > Policy > OpacHiddenItemsHidesRecord
 # OPAC > Appearance
