@@ -1,7 +1,7 @@
 # Compendium of zh_CN.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.06.00.018\n"
+"Project-Id-Version: Koha 24.06.00.020\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:37-0300\n"
 "PO-Revision-Date: 2024-07-22 22:54+0000\n"
@@ -4579,51 +4579,56 @@ msgid "Recalled item awaiting pickup"
 msgstr "催还待提取的馆藏"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:90
+#, fuzzy
+msgid "Return recalled item"
+msgstr "催还馆藏通知"
+
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:92
 msgid "Details of patron who recalled item"
 msgstr "催还馆藏的读者详细资料"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:91
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93
 msgid "Confirmation of disabling two factor authentication"
 msgstr "确认禁用双因素身份验证"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:92
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94
 msgid "Confirmation of enabling two factor authentication"
 msgstr "确认启用双因素身份验证"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95
 msgid "New OPAC self-registration"
 msgstr "新的 OPAC 自助注册"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95
 msgid "New OPAC self-registration submitted"
 msgstr "已提交新的 OPAC 自助注册"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96
 msgid "Send list"
 msgstr "送出虚拟书架"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96
 msgid "Your list: [% listname | html %]"
 msgstr "你的虚拟书架: [% 列表名称 | html %]"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:97
 msgid "Send cart"
 msgstr "送出书目清单"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:97
 msgid "Your cart"
 msgstr "您的书目清单"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:98
 #, fuzzy
 msgid "Train item slip"
 msgstr "转移"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:97
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:99
 msgid "Hold is confirmed"
 msgstr ""
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:97
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:99
 msgid "Your hold on [% hold.biblio.title %] is confirmed"
 msgstr ""
 
@@ -5656,184 +5661,193 @@ msgstr "支付金额: %s"
 msgid "Amount remaining: %s"
 msgstr "剩余金额: %s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:90:mul:3
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:90:mul:1
+msgid "Your item has been recalled: %s (%s). Please return it by %s."
+msgstr ""
+
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:91:mul:1
+#, fuzzy
+msgid "A recalled item: %s (%s) is ready for you to pick up at %s. Please collect by %s."
+msgstr "您对以下馆藏请求催还：%s / %s (%s) 现在可以在 %s 取件。请在 %s 之前取走您的馆藏。"
+
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:92:mul:3
 msgid "Recall for pickup at %s"
 msgstr "催还 %s 取书"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:90:mul:9
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:92:mul:9
 msgid "ITEM RECALLED"
 msgstr "馆藏催还"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:90:mul:10
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:92:mul:10
 msgid "%s by %s"
 msgstr "%s 由 %s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:90:mul:12
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:92:mul:12
 msgid "Callnumber: %s"
 msgstr "索书号：%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:91:mul:1
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:1
 msgid "%sDear %s %s,%s"
 msgstr "%s亲爱的%s %s,%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:91:mul:2
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:2
 msgid "%sThis is to confirm that someone disabled two factor authentication on your account.%s"
 msgstr "%s这是为了确认有人在您的账号上停用了双因素身份验证。%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:91:mul:3
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:3
 msgid "%sIf you did not do this, someone else may be using your account. Please contact technical support.%s"
 msgstr "%s如果您没有这样做，其他人可能正在使用您的账户。请联系技术的支持。%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:91:mul:4
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:4
 msgid "%sYour library%s"
 msgstr "%s你的图书馆%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:92:mul:2
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:2
 msgid "%sThis is to confirm that someone enabled two factor authentication on your account.%s"
 msgstr "%s这是为了确认有人在您的账号上启用了双因素身份验证。%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:1
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95:mul:1
 msgid "%sNew OPAC self-registration%s"
 msgstr "%s新的 OPAC 自助注册%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:2
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95:mul:2
 msgid "%s%sSelf-registration made:%s"
 msgstr "%s%s自助注册:%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:5
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95:mul:5
 msgid "%s%sCardnumber: %s%s%s"
 msgstr "%s%s卡号: %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:6
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95:mul:6
 msgid "%s%sEmail: %s%s%s"
 msgstr "%s%s电子邮件: %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:7
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95:mul:7
 msgid "%s%sPhone: %s%s%s"
 msgstr "%s%s电话: %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:8
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95:mul:8
 msgid "%s%sMobile: %s%s%s"
 msgstr "%s%s移动电话: %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:9
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95:mul:9
 msgid "%s%sFax: %s%s%s"
 msgstr "%s%s传真: %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:10
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95:mul:10
 msgid "%s%sSecondary email: %s%s%s"
 msgstr "%s%s次要电子邮件: %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:11
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95:mul:11
 msgid "%s%sSecondary phone: %s%s%s"
 msgstr "%s%s次要电话: %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:12
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95:mul:12
 msgid "%s%sHome library: %s%s%s"
 msgstr "%s%s本馆: %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:13
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95:mul:13
 msgid "%s%sTemporary patron category: %s%s%s"
 msgstr "%s%s临时读者目录: %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:5
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:5
 msgid "Hi,%s%s"
 msgstr "嗨,%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:6
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:6
 msgid "%s %s sent you a list from our online catalog called: %s.%s"
 msgstr "%s %s 从我们的在线目录发送给您的书目清单叫做: %s.%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:7
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:7
 msgid "Please note that the attached file is a MARC bibliographic records file which can be imported into personal bibliographic software like EndNote, Reference Manager or ProCite.%s"
 msgstr "请注意，附文件为 MARC 书目纪录，可汇入 Aigaion、BibSonomy、EndNote、Reference Manager 或 ProCite 等个人书目软件。%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:12
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:12
 msgid "%sAuthor(s): %s%s%s%s%s; %s%s%s%s%s%s%s;%s%s%s%s%s"
 msgstr "%s作者: %s%s%s%s%s; %s%s%s%s%s%s%s;%s%s%s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:13
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:13
 msgid "%s%sISBN: %s%s%s; %s%s%s%s"
 msgstr "%s%sISBN: %s%s%s; %s%s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:14
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:14
 msgid "%sPublished by: %s%s in %s%s%s, %s%s%s%s"
 msgstr "%s发布者: %s%s in %s%s%s, %s%s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:15
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:15
 msgid "%sCollection: %s%s%s"
 msgstr "%s馆藏: %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:16
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:16
 msgid "%sCopyright year: %s%s%s"
 msgstr "%s出版年: %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:17
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:17
 msgid "%sNotes: %s%s%s"
 msgstr "%s注释: %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:18
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:18
 msgid "%sUnified title: %s%s%s"
 msgstr "%s划一题名: %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:19
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:19
 msgid "%sSerial: %s%s%s"
 msgstr "%s期刊: %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:20
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:20
 msgid "%sLCCN: %s%s%s"
 msgstr "%s美国国会图书馆控制号码: %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:21
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:21
 msgid "%sIn: %s%s %s%s%s%s%s%s"
 msgstr "%s在: %s%s %s%s%s%s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:22
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:22
 msgid "%sURL: %s%s%s"
 msgstr "%s网址: %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:23
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:23
 msgid "[%sView in online catalog%s"
 msgstr "[%s查看在线目录%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:24
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:24
 msgid "%s%sItems: %s%s%s%s"
 msgstr "%s%s馆藏: %s%s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95:mul:6
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:97:mul:6
 msgid "%s %s sent you a cart from our online catalog.%s"
 msgstr "%s %s 从我们的在线目录，将书目列表送给您。%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95:mul:23
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:97:mul:23
 msgid "%sView in online catalog%s"
 msgstr "%s查看在线目录%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:4
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:98:mul:4
 #, fuzzy
 msgid "Train name: %s"
 msgstr "用户名称："
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:5
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:98:mul:5
 #, fuzzy
 msgid "Sent on: %s"
 msgstr "%s 在借出："
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:9
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:98:mul:9
 #, fuzzy
 msgid "Item number #%s"
 msgstr "索书号：%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:97:mul:1
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:99:mul:1
 #, fuzzy
 msgid "Hello %s %s (%s),"
 msgstr "欢迎光临，%s "
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:97:mul:2
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:99:mul:2
 #, fuzzy
 msgid "Your hold on %s (%s) has been confirmed."
 msgstr "已移除此共享。"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:97:mul:3
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:99:mul:3
 msgid "You will be notified by the library when your item is available for pickup."
 msgstr ""
 

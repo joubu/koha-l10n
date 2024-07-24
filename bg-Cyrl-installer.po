@@ -1,7 +1,7 @@
 # Compendium of bg.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.06.00.018\n"
+"Project-Id-Version: Koha 24.06.00.020\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:06-0300\n"
 "PO-Revision-Date: 2024-07-13 03:01+0000\n"
@@ -4570,50 +4570,55 @@ msgid "Recalled item awaiting pickup"
 msgstr "Recalled екземпляр, очакващ получаване"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:90
+#, fuzzy
+msgid "Return recalled item"
+msgstr "Известие за връщане на recalled екземпляр"
+
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:92
 msgid "Details of patron who recalled item"
 msgstr "Подробности за читателя, който е recalled екземпляра"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:91
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93
 msgid "Confirmation of disabling two factor authentication"
 msgstr "Потвърждение за деактивиране на двуфакторно удостоверяване"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:92
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94
 msgid "Confirmation of enabling two factor authentication"
 msgstr "Потвърждение за активиране на двуфакторно удостоверяване"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95
 msgid "New OPAC self-registration"
 msgstr "Нова саморегистрация в OPAC"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95
 msgid "New OPAC self-registration submitted"
 msgstr "Нова саморегистрация в OPAC е подадена"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96
 msgid "Send list"
 msgstr "Изпрати списък"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96
 msgid "Your list: [% listname | html %]"
 msgstr "Вашият списъкt: [% listname | html %]"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:97
 msgid "Send cart"
 msgstr "Изпрати количка"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:97
 msgid "Your cart"
 msgstr "Количката за книги"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:98
 msgid "Train item slip"
 msgstr "Трансферен фиш"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:97
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:99
 msgid "Hold is confirmed"
 msgstr "Резервацията е потвърдена"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:97
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:99
 msgid "Your hold on [% hold.biblio.title %] is confirmed"
 msgstr "Резервацията за [% hold.biblio.title %] е потвърдена"
 
@@ -5645,179 +5650,188 @@ msgstr "Платено: %s"
 msgid "Amount remaining: %s"
 msgstr "Оставаща сума: %s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:90:mul:3
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:90:mul:1
+msgid "Your item has been recalled: %s (%s). Please return it by %s."
+msgstr ""
+
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:91:mul:1
+#, fuzzy
+msgid "A recalled item: %s (%s) is ready for you to pick up at %s. Please collect by %s."
+msgstr "A recall , което поискахте за следния екземпляр: %s / %s (%s), вече е готово да го вземете в %s. Моля, вземете своя екземпляр до %s."
+
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:92:mul:3
 msgid "Recall for pickup at %s"
 msgstr "Recall за вземане от %s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:90:mul:9
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:92:mul:9
 msgid "ITEM RECALLED"
 msgstr "ЕКЗЕМПЛЯР RECALLED"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:90:mul:10
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:92:mul:10
 msgid "%s by %s"
 msgstr "%s от %s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:90:mul:12
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:92:mul:12
 msgid "Callnumber: %s"
 msgstr "Сигнатура: %s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:91:mul:1
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:1
 msgid "%sDear %s %s,%s"
 msgstr "%sУважаеми %s %s,%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:91:mul:2
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:2
 msgid "%sThis is to confirm that someone disabled two factor authentication on your account.%s"
 msgstr "%sТова е, за да потвърдите, че е деактивирано двуфакторното удостоверяване за Вашия акаунт.%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:91:mul:3
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:3
 msgid "%sIf you did not do this, someone else may be using your account. Please contact technical support.%s"
 msgstr "%sако не сте направили това, някой друг може да използва вашия акаунт. Моля, свържете се с техническата поддръжка.%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:91:mul:4
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:4
 msgid "%sYour library%s"
 msgstr "%sБиблиотеката%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:92:mul:2
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:2
 msgid "%sThis is to confirm that someone enabled two factor authentication on your account.%s"
 msgstr "%sТова е, за да потвърдите, че е активирано двуфакторното удостоверяване за Вашия акаунт.%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:1
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95:mul:1
 msgid "%sNew OPAC self-registration%s"
 msgstr "%sНова саморегистрация в OPAC%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:2
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95:mul:2
 msgid "%s%sSelf-registration made:%s"
 msgstr "%s%sНаправена самостоятелна регистрация:%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:5
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95:mul:5
 msgid "%s%sCardnumber: %s%s%s"
 msgstr "%s%sНомер на читателска карта: %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:6
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95:mul:6
 msgid "%s%sEmail: %s%s%s"
 msgstr "%s%sИмейл: %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:7
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95:mul:7
 msgid "%s%sPhone: %s%s%s"
 msgstr "%s%sТелефон: %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:8
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95:mul:8
 msgid "%s%sMobile: %s%s%s"
 msgstr "%s%sМобилен:%s %s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:9
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95:mul:9
 msgid "%s%sFax: %s%s%s"
 msgstr "%s%sФакс: %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:10
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95:mul:10
 msgid "%s%sSecondary email: %s%s%s"
 msgstr "%s%sДопълнителен имейл: %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:11
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95:mul:11
 msgid "%s%sSecondary phone: %s%s%s"
 msgstr "%s%sДопълнителен телефон: %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:12
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95:mul:12
 msgid "%s%sHome library: %s%s%s"
 msgstr "%s%sТекуща библиотека: %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:13
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95:mul:13
 msgid "%s%sTemporary patron category: %s%s%s"
 msgstr "%s%sКатегория временни читатели: %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:5
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:5
 msgid "Hi,%s%s"
 msgstr "Здравейте, %s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:6
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:6
 msgid "%s %s sent you a list from our online catalog called: %s.%s"
 msgstr "%s %s ви изпрати списък от нашия онлайн каталог, наречен: %s.%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:7
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:7
 msgid "Please note that the attached file is a MARC bibliographic records file which can be imported into personal bibliographic software like EndNote, Reference Manager or ProCite.%s"
 msgstr "Моля, обърнете внимание, че прикаченият файл е MARC файл с библиографски записи, който може да бъде импортиран в личен библиографски софтуер като EndNote, Reference Manager или ProCite.%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:12
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:12
 msgid "%sAuthor(s): %s%s%s%s%s; %s%s%s%s%s%s%s;%s%s%s%s%s"
 msgstr "%sАвтор(и): %s%s%s%s%s; %s%s%s%s%s%s%s;%s%s%s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:13
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:13
 msgid "%s%sISBN: %s%s%s; %s%s%s%s"
 msgstr "%s%sISBN: %s%s%s; %s%s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:14
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:14
 msgid "%sPublished by: %s%s in %s%s%s, %s%s%s%s"
 msgstr "%sПубликувано от: %s%s в %s%s%s, %s%s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:15
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:15
 msgid "%sCollection: %s%s%s"
 msgstr "%sКолекция: %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:16
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:16
 msgid "%sCopyright year: %s%s%s"
 msgstr "%sГодина на издаване: %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:17
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:17
 msgid "%sNotes: %s%s%s"
 msgstr "%sБележка: %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:18
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:18
 msgid "%sUnified title: %s%s%s"
 msgstr "%sОбединено заглавие: %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:19
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:19
 msgid "%sSerial: %s%s%s"
 msgstr "%sПериодично издание: %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:20
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:20
 msgid "%sLCCN: %s%s%s"
 msgstr "%sLCCN: %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:21
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:21
 msgid "%sIn: %s%s %s%s%s%s%s%s"
 msgstr "%sЧаст от: %s%s %s%s%s%s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:22
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:22
 msgid "%sURL: %s%s%s"
 msgstr "%sURL: %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:23
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:23
 msgid "[%sView in online catalog%s"
 msgstr "[%sИзглед в онлайн каталог%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:24
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:24
 msgid "%s%sItems: %s%s%s%s"
 msgstr "%s%sекземпляри: %s%s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95:mul:6
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:97:mul:6
 msgid "%s %s sent you a cart from our online catalog.%s"
 msgstr "%s %s Ви изпрати в количка за книги от нашия онлайн каталог.%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95:mul:23
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:97:mul:23
 msgid "%sView in online catalog%s"
 msgstr "%sИзглед в онлайн каталог%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:4
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:98:mul:4
 msgid "Train name: %s"
 msgstr "Име на ползвателя: %s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:5
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:98:mul:5
 msgid "Sent on: %s"
 msgstr "Изпратено на: %s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:9
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:98:mul:9
 msgid "Item number #%s"
 msgstr "Екземплярен номер #%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:97:mul:1
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:99:mul:1
 msgid "Hello %s %s (%s),"
 msgstr "Здравейте %s %s (%s),"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:97:mul:2
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:99:mul:2
 msgid "Your hold on %s (%s) has been confirmed."
 msgstr "Вашето презаписване за %s (%s) е потвърдено."
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:97:mul:3
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:99:mul:3
 msgid "You will be notified by the library when your item is available for pickup."
 msgstr "Ще бъдете уведомени, когато книгата е налична."
 

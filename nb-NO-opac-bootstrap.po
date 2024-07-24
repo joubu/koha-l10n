@@ -1,9 +1,9 @@
 # Compendium of nb.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.06.00.018\n"
+"Project-Id-Version: Koha 24.06.00.020\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-07-23 03:01+0000\n"
+"POT-Creation-Date: 2024-07-24 03:03+0000\n"
 "PO-Revision-Date: 2024-06-25 03:00+0000\n"
 "Last-Translator: Magnus Enger <magnus@enger.priv.no>\n"
 "Language-Team: Koha Translation Team\n"
@@ -830,7 +830,7 @@ msgstr "Lagre"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:253
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:324
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-issue-note.tt:56
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:246
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:249
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-passwd.tt:96
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:164
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:108
@@ -8344,13 +8344,13 @@ msgstr "Faks"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:687
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:689
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:217
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:220
 #, c-format
 msgid "Preferred language for notices: "
 msgstr "Foretrukket språk for meddelelser: "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:692
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:219
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:222
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-privacy.tt:87
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-privacy.tt:89
 #, c-format
@@ -8523,166 +8523,176 @@ msgstr "Kun sammendrag "
 msgid "You can ask for a digest to reduce the number of messages. Messages will be saved and sent as a single message."
 msgstr "Du kan be om et sammendrag for å redusere antall meldinger. Meldinger vil bli lagret og sendt som én enkelt melding."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:64
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:65
 #, c-format
 msgid "Item due"
 msgstr "Forfallsdato"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:65
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:66
 #, c-format
 msgid "Advance notice"
 msgstr "Forhåndsvarsel"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:66
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:67
 #, c-format
 msgid "Hold filled"
 msgstr "Reservasjon funnet"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:67
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:68
 #, c-format
 msgid "Hold reminder"
 msgstr "Reservasjonspåminnelse"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:68
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:69
 #, c-format
 msgid "Item check-in"
 msgstr "Innlevering"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:71
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:72
 #, c-format
 msgid "Item checkout and renewal"
 msgstr "Utlån og fornying"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:73
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:74
 #, c-format
 msgid "Item checkout"
 msgstr "Utlån"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:75
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:76
 #, c-format
 msgid "Interlibrary loan ready"
 msgstr "Fjernlån klart"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:76
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:77
 #, c-format
 msgid "Interlibrary loan unavailable"
 msgstr "Fjernlån utilgjengelig"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:77
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:78
 #, c-format
 msgid "Interlibrary loan updated"
 msgstr "Fjernlån oppdatert"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:78
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:79
 #, c-format
 msgid "Auto renewal"
 msgstr "Automatisk fornying"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:79
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:201
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:80
+#, fuzzy, c-format
+msgid "Recall awaiting pickup"
+msgstr "Avbryt henting"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:81
+#, fuzzy, c-format
+msgid "Return recalled item"
+msgstr "Lever tilbake dette lånet"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:82
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:204
 #, c-format
 msgid "Unknown"
 msgstr "Ukjent"
 
 #. SELECT name=[% messaging_preference.message_attribute_id | html %]-DAYS
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:81
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:84
 msgid "Choose how many days in advance you wish to receive the message"
 msgstr "Velg hvor mange dager i forkant du ønsker å bli varslet"
 
 #. INPUT type=checkbox name=[% messaging_preference.message_attribute_id | html %]
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:97
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:100
 msgid "Unselect SMS messaging"
 msgstr "Deaktivér SMS-meldinger"
 
 #. INPUT type=checkbox name=[% messaging_preference.message_attribute_id | html %]
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:99
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:102
 msgid "Select SMS messaging"
 msgstr "Velg SMS-meldinger"
 
 #. INPUT type=checkbox name=[% messaging_preference.message_attribute_id | html %]
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:110
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:113
 msgid "Unselect notification by phone"
 msgstr "Avbryt varsling pr telefon"
 
 #. INPUT type=checkbox name=[% messaging_preference.message_attribute_id | html %]
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:117
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:120
 msgid "Select notification by phone"
 msgstr "Velg varsling pr telefon"
 
 #. INPUT type=checkbox name=[% messaging_preference.message_attribute_id | html %]
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:133
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:136
 msgid "Unselect itiva messaging"
 msgstr "Av-velg itiva-meldinger"
 
 #. INPUT type=checkbox name=[% messaging_preference.message_attribute_id | html %]
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:140
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:143
 msgid "Select itiva messaging"
 msgstr "Velg itiva-meldinger"
 
 #. INPUT type=checkbox name=[% messaging_preference.message_attribute_id | html %]
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:156
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:159
 msgid "Unselect email messaging"
 msgstr "Av-velg epost-meldinger"
 
 #. INPUT type=checkbox name=[% messaging_preference.message_attribute_id | html %]
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:158
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:161
 msgid "Select email messaging"
 msgstr "Velg varsling via epost"
 
 #. INPUT type=checkbox name=digest
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:168
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:171
 msgid "Unselect digests"
 msgstr "Deaktiver sammendrag"
 
 #. INPUT type=checkbox name=digest
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:168
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:170
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:171
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:173
 msgid "You must select a digestible transport to select digests"
 msgstr "Du må velge en kanal som kan sende sammendrag for å kunne velge sammendrag"
 
 #. INPUT type=checkbox name=digest
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:170
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:173
 msgid "Select digests"
 msgstr "Aktivér sammendrag"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:189
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:192
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:64
 #, c-format
 msgid "Notice:"
 msgstr "Notis:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:189
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:192
 #, c-format
 msgid "Some charges for text messages may be incurred when using this service. Please check with your mobile service provider if you have questions. "
 msgstr "Noen gebyrer for tekstmeldinger kan påløpe ved bruk av denne tjenesten. Spør mobiltjenesteleverandøren din hvis du har spørsmål. "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:192
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:195
 #, c-format
 msgid "SMS number:"
 msgstr "SMS-nummer:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:194
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:197
 #, c-format
 msgid "Please enter numbers only. Prefix the number with + or 00 if including the country code."
 msgstr "Legg bare inn tall. Skriv et pluss-tegn eller 00 foran om du tar med landekoden."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:199
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:202
 #, c-format
 msgid "SMS provider:"
 msgstr "SMS-leverandør:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:210
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:213
 #, c-format
 msgid "Please contact a library staff member if you are unsure of your mobile service provider, or you do not see your provider in this list."
 msgstr "Kontakt en ansatt ved biblioteket hvis du er usikker på hvem som er din mobiltjenesteleverandør, eller hvis du ikke ser leverandøren i denne listen."
 
 #. INPUT type=submit
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:245
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:248
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:1091
 msgid "Submit changes"
 msgstr "Lagre endringer"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:251
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:254
 #, c-format
 msgid "You are not allowed to call this page directly"
 msgstr "Du er ikke autorisert til å hente denne siden direkte"

@@ -1,7 +1,7 @@
 # Compendium of hi.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.06.00.018\n"
+"Project-Id-Version: Koha 24.06.00.020\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:15-0300\n"
 "PO-Revision-Date: 2024-07-03 03:00+0000\n"
@@ -4571,50 +4571,55 @@ msgid "Recalled item awaiting pickup"
 msgstr "वापस मंगाया गया आइटम पिकअप की प्रतीक्षा में है"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:90
+#, fuzzy
+msgid "Return recalled item"
+msgstr "वापस बुलाए गए आइटम को वापस करने की अधिसूचना"
+
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:92
 msgid "Details of patron who recalled item"
 msgstr "आइटम को वापस बुलाने वाले संरक्षक का विवरण"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:91
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93
 msgid "Confirmation of disabling two factor authentication"
 msgstr "दो कारक प्रमाणीकरण को अक्षम करने की पुष्टि"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:92
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94
 msgid "Confirmation of enabling two factor authentication"
 msgstr "दो कारक प्रमाणीकरण को सक्षम करने की पुष्टि"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95
 msgid "New OPAC self-registration"
 msgstr "नया ओपैक स्व-पंजीकरण "
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95
 msgid "New OPAC self-registration submitted"
 msgstr "नया ओपैक स्व-पंजीकरण सत्यापन जमा किया"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96
 msgid "Send list"
 msgstr "सूची भेजें "
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96
 msgid "Your list: [% listname | html %]"
 msgstr "आपकी सूची: [% listname | html %]"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:97
 msgid "Send cart"
 msgstr "कार्ट भेजे"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:97
 msgid "Your cart"
 msgstr "आपकी कार्ट"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:98
 msgid "Train item slip"
 msgstr "ट्रेन आइटम पर्ची"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:97
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:99
 msgid "Hold is confirmed"
 msgstr "होल्ड की पुष्टि की जाती है"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:97
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:99
 msgid "Your hold on [% hold.biblio.title %] is confirmed"
 msgstr "आपकी होल्ड [% hold.biblio.title %] की पुष्टि की जाती है"
 
@@ -5646,179 +5651,188 @@ msgstr "भुगतान की गई राशि: %s"
 msgid "Amount remaining: %s"
 msgstr "शेष राशि: %s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:90:mul:3
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:90:mul:1
+msgid "Your item has been recalled: %s (%s). Please return it by %s."
+msgstr ""
+
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:91:mul:1
+#, fuzzy
+msgid "A recalled item: %s (%s) is ready for you to pick up at %s. Please collect by %s."
+msgstr "एक स्मरण जो आपने निम्नलिखित मद पर अनुरोध किया था: %s / %s (%s) अब आप को लेने के लिए तैयार है %s. कृपया इसके द्वारा अपनी आइटम उठाएं %s."
+
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:92:mul:3
 msgid "Recall for pickup at %s"
 msgstr "पिकअप के लिए रिकॉल करें %s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:90:mul:9
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:92:mul:9
 msgid "ITEM RECALLED"
 msgstr "आइटम रिकॉल किया गया"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:90:mul:10
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:92:mul:10
 msgid "%s by %s"
 msgstr "%s द्वारा%s "
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:90:mul:12
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:92:mul:12
 msgid "Callnumber: %s"
 msgstr "कॉलनंबर: %s "
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:91:mul:1
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:1
 msgid "%sDear %s %s,%s"
 msgstr "%sप्रिय %s %s,%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:91:mul:2
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:2
 msgid "%sThis is to confirm that someone disabled two factor authentication on your account.%s"
 msgstr "%sयह पुष्टि करने के लिए है कि किसी ने आपके खाते पर दो कारक प्रमाणीकरण अक्षम कर दिया है.%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:91:mul:3
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:3
 msgid "%sIf you did not do this, someone else may be using your account. Please contact technical support.%s"
 msgstr "%sअगर आपने ऐसा नहीं किया, तो हो सकता है कि कोई और आपके खाते का इस्तेमाल कर रहा हो. कृपया तकनीकी सहायता से संपर्क करें।%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:91:mul:4
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:4
 msgid "%sYour library%s"
 msgstr "%sआपका पुस्तकालय%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:92:mul:2
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:2
 msgid "%sThis is to confirm that someone enabled two factor authentication on your account.%s"
 msgstr "%sयह पुष्टि करने के लिए है कि किसी ने आपके खाते पर दो कारक प्रमाणीकरण अक्षम कर दिया है.%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:1
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95:mul:1
 msgid "%sNew OPAC self-registration%s"
 msgstr "%sनय़ा ओपैक स्व-पंजीकरण%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:2
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95:mul:2
 msgid "%s%sSelf-registration made:%s"
 msgstr "%s%sस्व-पंजीकरण किया गया:%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:5
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95:mul:5
 msgid "%s%sCardnumber: %s%s%s"
 msgstr "%s%sकार्ड संख्या: %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:6
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95:mul:6
 msgid "%s%sEmail: %s%s%s"
 msgstr "%s%sईमेल: %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:7
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95:mul:7
 msgid "%s%sPhone: %s%s%s"
 msgstr "%s%sफोन: %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:8
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95:mul:8
 msgid "%s%sMobile: %s%s%s"
 msgstr "%s%sमोबाइल: %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:9
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95:mul:9
 msgid "%s%sFax: %s%s%s"
 msgstr "%s%sफैक्स %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:10
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95:mul:10
 msgid "%s%sSecondary email: %s%s%s"
 msgstr "%s %s माध्यमिक ईमेलः %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:11
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95:mul:11
 msgid "%s%sSecondary phone: %s%s%s"
 msgstr "%s%sद्वितीयक फोन: %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:12
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95:mul:12
 msgid "%s%sHome library: %s%s%s"
 msgstr "%s%sहोम लाइब्रेरी: %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:13
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95:mul:13
 msgid "%s%sTemporary patron category: %s%s%s"
 msgstr "%s%sअस्थायी संरक्षक श्रेणी:%s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:5
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:5
 msgid "Hi,%s%s"
 msgstr "नमस्ते,%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:6
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:6
 msgid "%s %s sent you a list from our online catalog called: %s.%s"
 msgstr "%s %s आपको हमारी ऑनलाइन कैटलॉग से एक सूची भेजी: %s.%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:7
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:7
 msgid "Please note that the attached file is a MARC bibliographic records file which can be imported into personal bibliographic software like EndNote, Reference Manager or ProCite.%s"
 msgstr "कृपया ध्यान दें कि संलग्न फाइल में एक मार्क ग्रंथ सूची रिकॉर्ड फ़ाइल जो एंडनोट, संदर्भ प्रबंधक या ProCite जैसे व्यक्तिगत ग्रंथ सूची सॉफ्टवेयर में आयात किया जा सकता है.%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:12
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:12
 msgid "%sAuthor(s): %s%s%s%s%s; %s%s%s%s%s%s%s;%s%s%s%s%s"
 msgstr "%sलेखक(को): %s%s%s%s%s; %s%s%s%s%s%s%s;%s%s%s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:13
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:13
 msgid "%s%sISBN: %s%s%s; %s%s%s%s"
 msgstr "%s%sआईएसबीएन: %s%s%s; %s%s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:14
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:14
 msgid "%sPublished by: %s%s in %s%s%s, %s%s%s%s"
 msgstr "%sद्वारा प्रकाशित: %s%s in %s%s%s, %s%s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:15
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:15
 msgid "%sCollection: %s%s%s"
 msgstr "%sसग्रंह: %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:16
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:16
 msgid "%sCopyright year: %s%s%s"
 msgstr "%sकॉपीराइट वर्ष: %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:17
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:17
 msgid "%sNotes: %s%s%s"
 msgstr "%sटिप्पणीयाँ: %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:18
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:18
 msgid "%sUnified title: %s%s%s"
 msgstr "%sएकीकृत शीर्षक: %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:19
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:19
 msgid "%sSerial: %s%s%s"
 msgstr "%sसीरियल: %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:20
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:20
 msgid "%sLCCN: %s%s%s"
 msgstr "%sएलसीसीएन: %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:21
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:21
 msgid "%sIn: %s%s %s%s%s%s%s%s"
 msgstr "%sअंदर: %s%s %s%s%s%s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:22
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:22
 msgid "%sURL: %s%s%s"
 msgstr "%sयूआरएल: %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:23
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:23
 msgid "[%sView in online catalog%s"
 msgstr "[%sऑनलाइन कैटलॉग में देखें%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:24
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:24
 msgid "%s%sItems: %s%s%s%s"
 msgstr "%s%sआइटमों: %s%s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95:mul:6
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:97:mul:6
 msgid "%s %s sent you a cart from our online catalog.%s"
 msgstr "%s %s हमारे ऑनलाइन केटालॉग से आपको कार्ट भेजा गया.%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95:mul:23
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:97:mul:23
 msgid "%sView in online catalog%s"
 msgstr "%sऑनलाइन कैटलॉग में देखें%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:4
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:98:mul:4
 msgid "Train name: %s"
 msgstr "ट्रेन नाम: %s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:5
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:98:mul:5
 msgid "Sent on: %s"
 msgstr "पर भेजा: %s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:9
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:98:mul:9
 msgid "Item number #%s"
 msgstr "आइटम सँख्या #%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:97:mul:1
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:99:mul:1
 msgid "Hello %s %s (%s),"
 msgstr "हैलो %s %s (%s),"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:97:mul:2
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:99:mul:2
 msgid "Your hold on %s (%s) has been confirmed."
 msgstr "आपके होल्ड पर %s (%s) पुष्टि की गई ।"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:97:mul:3
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:99:mul:3
 msgid "You will be notified by the library when your item is available for pickup."
 msgstr "आपको लाइब्रेरी द्वारा सूचित किया जाएगा जब आपका आइटम पिकअप के लिए उपलब्ध होगा।"
 

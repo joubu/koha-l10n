@@ -1,7 +1,7 @@
 # Compendium of hy.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.06.00.018\n"
+"Project-Id-Version: Koha 24.06.00.020\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:16-0300\n"
 "PO-Revision-Date: 2024-07-04 03:01+0000\n"
@@ -4570,50 +4570,55 @@ msgid "Recalled item awaiting pickup"
 msgstr "Հետ կանչված նյութը սպասում է վերցնելուն"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:90
+#, fuzzy
+msgid "Return recalled item"
+msgstr "Հայտարարություն հետ կանչված նյութի վերադարձի մասին"
+
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:92
 msgid "Details of patron who recalled item"
 msgstr "Այցելուի մանրամասները, ով հետ է կանչել նյութը"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:91
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93
 msgid "Confirmation of disabling two factor authentication"
 msgstr "Երկու գործոնով նույնականացման անջատման հաստատում"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:92
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94
 msgid "Confirmation of enabling two factor authentication"
 msgstr "Երկու գործոնով նույնականացման միացման հաստատում"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95
 msgid "New OPAC self-registration"
 msgstr "Նոր ՀՕԱՔ ինքնագրանցում"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95
 msgid "New OPAC self-registration submitted"
 msgstr "Նոր ՀՕԱՔ ինքնագրանցումը ներկայացված է"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96
 msgid "Send list"
 msgstr "Ուղարկիր ցուցակը"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96
 msgid "Your list: [% listname | html %]"
 msgstr "Ձեր ցուցակը: [% listname | html %]"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:97
 msgid "Send cart"
 msgstr "Ուղարկել զամբյուղ"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:97
 msgid "Your cart"
 msgstr "Ձեր զամբյուղը"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:98
 msgid "Train item slip"
 msgstr "Գնացքի նյութի թերթիկ"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:97
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:99
 msgid "Hold is confirmed"
 msgstr "Պահումը հաստատված է"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:97
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:99
 msgid "Your hold on [% hold.biblio.title %] is confirmed"
 msgstr "Ձեր պահումը [% hold.biblio.title %] հաստատված է"
 
@@ -5645,179 +5650,188 @@ msgstr "Վճարված գումար: %s"
 msgid "Amount remaining: %s"
 msgstr "Մնացած գումարը: %s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:90:mul:3
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:90:mul:1
+msgid "Your item has been recalled: %s (%s). Please return it by %s."
+msgstr ""
+
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:91:mul:1
+#, fuzzy
+msgid "A recalled item: %s (%s) is ready for you to pick up at %s. Please collect by %s."
+msgstr "Հետկանչումը, որը դուք խնդրել եք հետևյալ նյութի համար %s / %s (%s) այժմ պատրաստ է վերցնելու համար %s -ից: Խնդրում ենք վերցնել ձեր նյութը մինչ %s:"
+
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:92:mul:3
 msgid "Recall for pickup at %s"
 msgstr "Հետ կանչ ստացման համար %s -ից"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:90:mul:9
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:92:mul:9
 msgid "ITEM RECALLED"
 msgstr "ՆՅՈՒԹԸ ՀԵՏ Է ԿԱՆՉՎԱԾ"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:90:mul:10
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:92:mul:10
 msgid "%s by %s"
 msgstr "%s %s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:90:mul:12
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:92:mul:12
 msgid "Callnumber: %s"
 msgstr "Դասիչ: %s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:91:mul:1
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:1
 msgid "%sDear %s %s,%s"
 msgstr "%sՀարգելի %s %s,%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:91:mul:2
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:2
 msgid "%sThis is to confirm that someone disabled two factor authentication on your account.%s"
 msgstr "%sՍա հաստատելու համար, որ ինչ-որ մեկն անջատել է ձեր հաշվի երկու գործոնային նույնականացումը:%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:91:mul:3
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:3
 msgid "%sIf you did not do this, someone else may be using your account. Please contact technical support.%s"
 msgstr "%sԵթե դուք չեք արել դա, ապա ինչ-որ մեկը կարող է օգտագործել ձեր հաշիվը: Խնդրում ենք կապվել տեխնիկական աջակցության հետ:%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:91:mul:4
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:4
 msgid "%sYour library%s"
 msgstr "%sՁեր գրադարանը%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:92:mul:2
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:2
 msgid "%sThis is to confirm that someone enabled two factor authentication on your account.%s"
 msgstr "%sՍա հաստատելու համար, որ ինչ-որ մեկը միացրել է ձեր հաշվի երկու գործոնային նույնականացումը:%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:1
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95:mul:1
 msgid "%sNew OPAC self-registration%s"
 msgstr "%sՆոր ՀՕԱՔ ինքնագրանցում%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:2
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95:mul:2
 msgid "%s%sSelf-registration made:%s"
 msgstr "%s%sԿատարվել է ինքնագրանցում:%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:5
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95:mul:5
 msgid "%s%sCardnumber: %s%s%s"
 msgstr "%s%sCardnumber : %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:6
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95:mul:6
 msgid "%s%sEmail: %s%s%s"
 msgstr "%s%sէլ. փոստ: %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:7
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95:mul:7
 msgid "%s%sPhone: %s%s%s"
 msgstr "%s%sՀեռախոս: %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:8
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95:mul:8
 msgid "%s%sMobile: %s%s%s"
 msgstr "%s%sԲջջային: %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:9
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95:mul:9
 msgid "%s%sFax: %s%s%s"
 msgstr "%s%sՖաքս: %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:10
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95:mul:10
 msgid "%s%sSecondary email: %s%s%s"
 msgstr "%s%sԵրկրորդային էլ փոստ: %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:11
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95:mul:11
 msgid "%s%sSecondary phone: %s%s%s"
 msgstr "%s%sԵրկրորդային հեռախոս: %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:12
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95:mul:12
 msgid "%s%sHome library: %s%s%s"
 msgstr "%s%sՏնային գրադարան: %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:93:mul:13
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95:mul:13
 msgid "%s%sTemporary patron category: %s%s%s"
 msgstr "%s%sԺամանակավոր ընթերցողի դաս: %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:5
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:5
 msgid "Hi,%s%s"
 msgstr "Ողջույն,%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:6
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:6
 msgid "%s %s sent you a list from our online catalog called: %s.%s"
 msgstr "%s %s ուղարկեց ձեզ ցուցակ մեր առցանց քարտարանից, որը կոչվում է: %s.%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:7
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:7
 msgid "Please note that the attached file is a MARC bibliographic records file which can be imported into personal bibliographic software like EndNote, Reference Manager or ProCite.%s"
 msgstr "Նկատի ունեցիր որ կցված նիշքը դա ՄԵԸՔ մատենագիտական գրառումների նիշք է, որը կարելի է ներմուծել անձնական մատենագիտական ծրագրաշար, ինչպիսիք են EndNote, Reference Manager կամ ProCite.%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:12
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:12
 msgid "%sAuthor(s): %s%s%s%s%s; %s%s%s%s%s%s%s;%s%s%s%s%s"
 msgstr "%sՀեղինակ(ներ): %s%s%s%s%s; %s%s%s%s%s%s%s;%s%s%s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:13
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:13
 msgid "%s%sISBN: %s%s%s; %s%s%s%s"
 msgstr "%s%sISBN: %s%s%s; %s%s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:14
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:14
 msgid "%sPublished by: %s%s in %s%s%s, %s%s%s%s"
 msgstr "%sՀրատարակվել է: %s%s in %s%s%s, %s%s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:15
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:15
 msgid "%sCollection: %s%s%s"
 msgstr "%sՀավաքածու: %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:16
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:16
 msgid "%sCopyright year: %s%s%s"
 msgstr "%sՀեղինակային իրավունքի տարի։ %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:17
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:17
 msgid "%sNotes: %s%s%s"
 msgstr "%sՆշումներ: %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:18
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:18
 msgid "%sUnified title: %s%s%s"
 msgstr "%sՄիավորված վերնագիր: %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:19
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:19
 msgid "%sSerial: %s%s%s"
 msgstr "%sՊարբերական: %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:20
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:20
 msgid "%sLCCN: %s%s%s"
 msgstr "%sLCCN: %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:21
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:21
 msgid "%sIn: %s%s %s%s%s%s%s%s"
 msgstr "%sՆերսում: %s%s %s%s%s%s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:22
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:22
 msgid "%sURL: %s%s%s"
 msgstr "%sURL: %s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:23
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:23
 msgid "[%sView in online catalog%s"
 msgstr "[%sՏեսքը առցանց քարտարանում%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:94:mul:24
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:24
 msgid "%s%sItems: %s%s%s%s"
 msgstr "%s%sՆյութեր: %s%s%s%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95:mul:6
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:97:mul:6
 msgid "%s %s sent you a cart from our online catalog.%s"
 msgstr "%s %s քեզ ուղարկվել է սայլակ մեր առցանց քարտարանից։%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:95:mul:23
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:97:mul:23
 msgid "%sView in online catalog%s"
 msgstr "%sՏեսքը առցանց քարտարանում%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:4
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:98:mul:4
 msgid "Train name: %s"
 msgstr "Գնացքի անուն՝ %s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:5
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:98:mul:5
 msgid "Sent on: %s"
 msgstr "Ուղարկված՝ %s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:9
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:98:mul:9
 msgid "Item number #%s"
 msgstr "Նյութի թիվը՝ #%s"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:97:mul:1
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:99:mul:1
 msgid "Hello %s %s (%s),"
 msgstr "Ողջույն %s %s (%s),"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:97:mul:2
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:99:mul:2
 msgid "Your hold on %s (%s) has been confirmed."
 msgstr "ՁԵր %s (%s) պահումը հաստատվել է:"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:97:mul:3
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:99:mul:3
 msgid "You will be notified by the library when your item is available for pickup."
 msgstr "Գրադարանը ձեզ կտեղեկացնի, երբ ձեր նյութը հասանելի լինի վերցնելու համար:"
 
