@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 24.06.00.021\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:12-0300\n"
-"PO-Revision-Date: 2024-07-27 03:00+0000\n"
+"PO-Revision-Date: 2024-07-30 17:49+0000\n"
 "Last-Translator: pknuuti <paivi.knuutinen@joensuu.fi>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: fi-FI\n"
@@ -1981,7 +1981,7 @@ msgstr "Täytä oletuskieli kenttään 008 merkkipaikkoihin 35-37 MARC21-tietuee
 
 # Cataloging > Interface > DefaultSaveRecordFileID
 msgid "cataloguing.pref#DefaultSaveRecordFileID# When saving in a MARC/MARCXML file in the advanced cataloging editor or exporting from the detail page in the staff interface, use the"
-msgstr "Kun tallennetaan MARC/MARCXML-tietue kehittyneessä kuvailueditorissa tai se viedään virkailijatyökalun perusnäytöltä, käytä"
+msgstr "Kun tallennetaan MARC/MARCXML-tietue kehittyneessä kuvailueditorissa tai se viedään virkailijaliittymän perusnäytöltä, käytä"
 
 # Cataloging > Interface > DefaultSaveRecordFileID
 # Cataloging > Record structure
@@ -2582,7 +2582,7 @@ msgstr "UNIMARC: \"995$f 995$h 995$j\""
 # Cataloging > Record structure > SubfieldsToUseWhenPrefill
 # Cataloging > Record structure
 msgid "cataloguing.pref#SubfieldsToUseWhenPrefill# Define a list of subfields to use when prefilling items (separated by space):"
-msgstr "Listaa esitäytettävät niteen osakentät (erottele välilyönnein)"
+msgstr "Listaa esitäytettävät niteen osakentät (erottele välilyönnein):"
 
 # Cataloging > Record structure > SubfieldsToUseWhenPrefill
 # Cataloging > Record structure
@@ -2824,7 +2824,6 @@ msgstr "Noutopalvelumoduuli"
 
 # Circulation
 # Circulation > Fines Policy
-#, fuzzy
 msgid "circulation.pref Fines policy"
 msgstr "Maksuasetukset"
 
@@ -2850,9 +2849,8 @@ msgstr "Nidepaketit"
 
 # Circulation
 # Circulation > Holds Policy
-#, fuzzy
 msgid "circulation.pref Lost item policy"
-msgstr "Varausasetukset"
+msgstr "Kadonneiden niteiden asetukset"
 
 # Circulation
 # Circulation > Checkin Policy
@@ -3087,33 +3085,28 @@ msgstr "varattujen niteiden lainaaminen toiselle asiakkaalle automaatin kautta."
 
 # Circulation > Checkout policy > AllowItemsOnHoldCheckoutSIP
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#AllowItemsOnLoanCheckoutSIP# Allow"
 msgstr "Salli"
 
 # Circulation > Checkout policy > AllowItemsOnHoldCheckoutSIP
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#AllowItemsOnLoanCheckoutSIP# Don't allow"
 msgstr "Älä salli"
 
 # Circulation > Checkout policy > AllowItemsOnHoldCheckoutSIP
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#AllowItemsOnLoanCheckoutSIP# If allowed do not generate ISSUED_TO_ANOTHER warning."
-msgstr "Jos sallittu, älä generoi VARATTU-varoitusta."
+msgstr "Jos sallittu, älä generoi LAINATTU TOISELLE-varoitusta."
 
 # Circulation > Checkout policy > AllowItemsOnHoldCheckoutSIP
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#AllowItemsOnLoanCheckoutSIP# This allows self checkouts for those items."
-msgstr "Salli"
+msgstr "Tämä sallii niteiden itsepalvelulainauksen."
 
 # Circulation > Checkout policy > AllowItemsOnHoldCheckoutSIP
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#AllowItemsOnLoanCheckoutSIP# checkouts of items already checked out to someone else via SIP checkout messages."
-msgstr "varattujen niteiden lainaaminen toiselle asiakkaalle automaatin kautta."
+msgstr "toiselle lainattujen niteiden lainaaminen asiakkaalle automaatin kautta."
 
 # Circulation > Checkout policy > AllowMultipleIssuesOnABiblio
 # Circulation > Checkout policy
@@ -4493,7 +4486,7 @@ msgstr "."
 # Circulation > Holds policy > HoldsSplitQueue
 # Circulation > Holds policy
 msgid "circulation.pref#HoldsSplitQueue# In the staff interface, split the holds queue into separate tables by"
-msgstr "Virkailijatyökalussa, jaa varausjono eri tauluihin seuraavasti"
+msgstr "Virkailijaliittymässä, jaa varausjono eri tauluihin seuraavasti"
 
 # Circulation > Holds policy > HoldsSplitQueue
 # Circulation > Holds policy
@@ -5097,18 +5090,15 @@ msgstr "asiakkaan rajoitustyypin määrittäminen, kun rajoitus lisätään käs
 
 # Acquisitions > Policy > EmailPurchaseSuggestions
 # Acquisitions > Policy
-#, fuzzy
 msgid "circulation.pref#PlaceHoldsOnOrdersFromSuggestions# Do"
 msgstr "Tee varaus"
 
 # Acquisitions > Policy > EmailPurchaseSuggestions
 # Acquisitions > Policy
-#, fuzzy
 msgid "circulation.pref#PlaceHoldsOnOrdersFromSuggestions# Don't"
 msgstr "Älä tee varausta"
 
 # Acquisitions > Policy > CancelOrdersInClosedBaskets
-#, fuzzy
 msgid "circulation.pref#PlaceHoldsOnOrdersFromSuggestions# place a hold when ordering from a suggestion."
 msgstr "kun tilaus tehdään hankintaehdotuksen pohjalta."
 
@@ -5358,7 +5348,7 @@ msgstr "estä"
 # Circulation > Patron restrictions > RestrictionBlockRenewing
 # Circulation > Checkout policy
 msgid "circulation.pref#RestrictionBlockRenewing# renewing of items from the staff interface and via the <code>misc/cronjobs/automatic_renewals.pl</code> cronjob."
-msgstr "Niteiden uusinta virkailijatyökalulla ja cronjobin <code>misc/cronjobs/automatic_renewals.pl</code> avulla."
+msgstr "Niteiden uusinta virkailijaliittymässä ja cronjobin <code>misc/cronjobs/automatic_renewals.pl</code> avulla."
 
 # Circulation > Checkout policy > ReturnBeforeExpiry
 # Circulation > Checkout policy
@@ -5660,7 +5650,7 @@ msgstr "henkilökunnan määrittää palautuspäivä palautettaessa."
 # Circulation > Checkout policy > StaffSearchResultsDisplayBranch
 # Circulation > Checkout policy
 msgid "circulation.pref#StaffSearchResultsDisplayBranch# For search results in the staff interface, display"
-msgstr "Virkailijatyökalun hakutuloksissa, näytä"
+msgstr "Virkailijaliittymän hakutuloksissa, näytä"
 
 # Circulation > Checkout policy > StaffSearchResultsDisplayBranch
 # Circulation > Checkout policy
@@ -6150,7 +6140,6 @@ msgstr "Käytä"
 
 # Circulation > Interface > UseCirculationDesks
 # Circulation > Interface
-#, fuzzy
 msgid "circulation.pref#UseCirculationDesks# circulation desks."
 msgstr "lainaustiskejä lainauksessa."
 
@@ -6929,7 +6918,7 @@ msgstr "Näytä"
 # Enhanced content > All > FRBRizeEditions
 # Enhanced content > All
 msgid "enhanced_content.pref#FRBRizeEditions# other editions of an item on the staff interface (if found by one of the services below)."
-msgstr "muut teoksen painokset virkailijatyökalussa (jos löytyy alla olevista palveluista)."
+msgstr "muut teoksen painokset virkailijaliittymässä (jos löytyy alla olevista palveluista)."
 
 # Enhanced content > Google > GoogleJackets
 # Enhanced content > Google
@@ -7243,7 +7232,7 @@ msgstr "."
 # Enhanced content > Novelist Select > NovelistSelectView
 # Enhanced content > Novelist Select
 msgid "enhanced_content.pref#NovelistSelectView# Display Novelist Select content"
-msgstr "Näytä Novelist Select -sisältö."
+msgstr "Näytä Novelist Select -sisältö"
 
 # Enhanced content > Novelist Select > NovelistSelectView
 # Enhanced content > Novelist Select
@@ -8132,7 +8121,7 @@ msgstr "Jokaiselle pyyntötyypille on mahdollista tehdä kolme asetusmäärityst
 
 # Interlibrary loans > Workflow > ILLModuleDisclaimerByType
 msgid "interlibrary_loans.pref#ILLModuleDisclaimerByType# If the ILL backend supports it, adding YAML will enable the request type disclaimer stage in request creation, prompting the user with a request type specific disclaimer as defined (staff interface and OPAC)."
-msgstr "Jos kaukalainayhteys tukee sitä, YAML sallii pyyntötyypin vastuunvapausvaiheen pyyntöä luotaessa antaen käyttäjälle pyyntötyyppiä vastaavan vastuunvapausilmoituksen (virkailijaliittymä ja verkkokirjasto)."
+msgstr "Jos kaukolainayhteys tukee sitä, YAML sallii pyyntötyypin vastuunvapausvaiheen pyyntöä luotaessa antaen käyttäjälle pyyntötyyppiä vastaavan vastuunvapausilmoituksen (virkailijaliittymä ja verkkokirjasto)."
 
 # Interlibrary loans > Features > ILLModule
 # Circulation > Housebound module
@@ -8552,21 +8541,18 @@ msgstr "lisätyistä, poistetuista tai muutetuista kausijulkaisuista."
 
 # Logging > Logging > SubscriptionLog
 # Logging > Logging
-#, fuzzy
 msgid "logs.pref#SuggestionsLog# Don't log"
 msgstr "Älä kerää lokia"
 
 # Logging > Logging > SubscriptionLog
 # Logging > Logging
-#, fuzzy
 msgid "logs.pref#SuggestionsLog# Log"
 msgstr "Kerää loki"
 
 # OPAC > Suggestions > suggestion
 # OPAC > Features
-#, fuzzy
 msgid "logs.pref#SuggestionsLog# any changes to purchase suggestions (create, modify, delete )."
-msgstr "asiakkaiden tehdä hankintaehdotuksia verkkokirjastossa.<br>"
+msgstr "mitä tahansa muutoksia hankintaehdotuksiin (luoda, muokata, poistaa)."
 
 # OPAC
 msgid "opac.pref"
@@ -8724,31 +8710,27 @@ msgstr "MARC-formaatin mukaisesti."
 
 # OPAC > Policy > BlockExpiredPatronOpacActions
 # OPAC > Policy
-#, fuzzy
 msgid "opac.pref#BlockExpiredPatronOpacActions# <p><strong>NOTE:</strong> OPAC actions blocked using the patron category setting take priority over this system preference.</p>"
-msgstr "vanhentuneilta asiakkailta verkkokirjaston toiminnot kuten varaaminen tai uusinta. Huomaa, että asiakastyypin asetus menee tämän järjestelmäasetuksen edelle."
+msgstr "<p><strong>HUOM!</strong> Asiakastyypin asetus menee tämän järjestelmäasetuksen edelle.</p>"
 
 # OPAC > Policy > BlockExpiredPatronOpacActions
 msgid "opac.pref#BlockExpiredPatronOpacActions# Expired patrons are blocked from performing the following actions in the OPAC:"
-msgstr ""
+msgstr "Seuraavien toimintojen teko verkkokirjastossa on estetty vanhentuneilta asiakkailta:"
 
 # OPAC > Policy > BlockExpiredPatronOpacActions
 # OPAC > Policy
-#, fuzzy
 msgid "opac.pref#BlockExpiredPatronOpacActions# Placing a hold on an item"
-msgstr "Estä"
+msgstr "Varauksen teko"
 
 # OPAC > Policy > BlockExpiredPatronOpacActions
 # OPAC > Policy
-#, fuzzy
 msgid "opac.pref#BlockExpiredPatronOpacActions# Placing an ILL request"
-msgstr "Estä"
+msgstr "Kaukopalvelupyynnön teko"
 
 # OPAC > Policy > BlockExpiredPatronOpacActions
 # OPAC > Policy
-#, fuzzy
 msgid "opac.pref#BlockExpiredPatronOpacActions# Renewing an item"
-msgstr "Estä"
+msgstr "Niteen uusinta"
 
 # OPAC > Appearance > COinSinOPACResults
 msgid "opac.pref#COinSinOPACResults# <br/><a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLResolverURL\">OpenURLResolverURL</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACShowOpenURL\">OPACShowOpenURL</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACOpenURLItemTypes\">OPACOpenURLItemTypes</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLText\">OpenURLText</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLImageLocation\">OpenURLImageLocation</a>"
@@ -9336,21 +9318,18 @@ msgstr "asiakkaille verkkokirjastossa."
 
 # OPAC > Appearance > OPACShowMusicalInscripts
 # OPAC > Shelf browser
-#, fuzzy
 msgid "opac.pref#OPACShowLibraries# Don't show"
 msgstr "Älä näytä"
 
 # OPAC > Appearance > OPACShowMusicalInscripts
 # OPAC > Appearance
-#, fuzzy
 msgid "opac.pref#OPACShowLibraries# Show"
 msgstr "Näytä"
 
 # OPAC > Features > OPACpatronimages
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OPACShowLibraries# a link to a page in the OPAC showing information about each library."
-msgstr "asiakas verkkokirjaston käyttäjätietosivulla."
+msgstr "linkki verkkokirjastoon kunkin kirjaston tietoihin."
 
 # OPAC > Appearance > OPACShowMusicalInscripts
 # OPAC > Shelf browser
@@ -10088,37 +10067,34 @@ msgstr "Tämä kuvaus näkyy hakutuloksissa (160 merkkiä)."
 
 # OPAC > Appearance > OpacMetaRobots
 msgid "opac.pref#OpacMetaRobots# <br/><strong>noindex:</strong> This option instructs search engines not to index the OPAC at all. This means the OPAC won't appear in search results. This might be useful for internal library catalogs that are not intended for public search."
-msgstr ""
+msgstr "<br/><strong>noindex:</strong> Tällä asetuksella estetään hakukoneita indeksoimasta verkkokirjaston sisältöä. Tämä tarkoittaa, että verkkokirjasto ei näy hakutuloksissa. Tämä voi olla hyödyllistä kirjaston sisäiseen käyttöön tehdyllä tietokannalla, jota ei ole tarkoitettu asiakkaiden haettavaksi."
 
 # OPAC > Appearance > OpacMetaRobots
 msgid "opac.pref#OpacMetaRobots# <br><strong>both:</strong> Search engines won't follow any links on the OPAC and won't index the OPAC itself."
-msgstr ""
+msgstr "<br><strong>both:</strong> Hakukoneet eivät seuraa mitään linkkejä verkkokirjastossa eivätkä indeksoi verkkokirjaston sisältöä."
 
 # OPAC > Appearance > OpacMetaRobots
 msgid "opac.pref#OpacMetaRobots# <br><strong>nofollow:</strong> This option tells search engines not to follow any links on the OPAC. If you don't specify this rule, search engines may use links on the page to discover those linked pages."
-msgstr ""
+msgstr "<br><strong>nofollow:</strong> Tämä valinta estää hakukoneita seuraamasta linkkejä verkkokirjastossa. Jos et määrittele tätä sääntöä, hakukoneet voivat käyttää sivulla olevia linkkejä linkitettyjen sivujen löytämiseen."
 
 # OPAC > Appearance > OpacMetaRobots
 msgid "opac.pref#OpacMetaRobots# Control how search engines index the OPAC by adding a robots meta tag with"
-msgstr ""
+msgstr "Kontrolloi kuinka hakukoneet indeksoivat verkkokirjastoa lisäämällä hakumoottoreiden meta-elementtejä"
 
 # OPAC > Features > OpacHoldNotes
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OpacMetaRobots# nofollow"
-msgstr "Salli"
+msgstr "nofollow"
 
 # OPAC > Appearance > OpacStarRatings
 # OPAC > Appearance
-#, fuzzy
 msgid "opac.pref#OpacMetaRobots# noindex"
-msgstr "ei missään"
+msgstr "noindex"
 
 # OPAC > Appearance > OpacStarRatings
 # OPAC > Appearance
-#, fuzzy
 msgid "opac.pref#OpacMetaRobots# options.<br>"
-msgstr "."
+msgstr "valinta.<br>"
 
 # OPAC > Features > OpacNewsLibrarySelect
 # OPAC > Features
@@ -10589,7 +10565,7 @@ msgstr "<p>Esimerkki: [14] Poistaa hyväksymättömät yksityiset listajaot, jot
 # OPAC > Self registration and modification > PatronSelfRegistrationVerifyByEmail
 # Patrons > General > LockExpiredDelay
 msgid "opac.pref#PurgeListShareInvitesOlderThan# <strong>NOTE:</strong> This system preference requires the <code>misc/cronjobs/cleanup_database.pl</code> cronjob. Ask your system administrator to schedule it."
-msgstr "<br><strong>HUOM:</strong> Tämä järjestelmäasetus vaatii <code>misc/cronjobs/cleanup_database.pl</code> -cronjobin. Pyydä ylläpitäjiä ajastamaan se."
+msgstr "<strong>HUOM:</strong> Tämä järjestelmäasetus vaatii <code>misc/cronjobs/cleanup_database.pl</code> -cronjobin. Pyydä ylläpitäjiä ajastamaan se."
 
 # OPAC > Policy > PurgeListShareInvitesOlderThan
 msgid "opac.pref#PurgeListShareInvitesOlderThan# <ul>"
@@ -12099,9 +12075,8 @@ msgstr "<br>Jos haluat lähettää tekstiviestin sähköpostitse, aseta SMSSendD
 
 # Patrons > Notices and notifications > SMSSendDriver
 # Patrons > Notices and notifications
-#, fuzzy
 msgid "patrons.pref#SMSSendDriver# <br>Limit messages to"
-msgstr "SMS-viestien lähettämiseen."
+msgstr "<br>Rajoita viestien koko"
 
 # Patrons > Notices and notifications > SMSSendDriver
 # Patrons > Notices and notifications
@@ -12110,9 +12085,8 @@ msgstr "Käytä SMS::Send:: -ajuria"
 
 # Patrons > Notices and notifications > SMSSendDriver
 # Patrons > Notices and notifications
-#, fuzzy
 msgid "patrons.pref#SMSSendDriver# characters (no limitation if empty)."
-msgstr "SMS-viestien lähettämiseen."
+msgstr "merkkiin (ei rajoitusta, jos tyhjä)."
 
 # Patrons > Notices and notifications > SMSSendDriver
 # Patrons > Notices and notifications
@@ -12288,7 +12262,6 @@ msgstr "Älä salli"
 
 # Patrons > General > intranetreadinghistory
 # Patrons > General
-#, fuzzy
 msgid "patrons.pref#intranetreadinghistory# staff to access a patron's checkout history (checkout history is still stored, regardless of staff being allowed access or not)."
 msgstr "henkilökunnan nähdä asiakkaan lainahistoria(a) (lainahistoria tallennetaan, vaikka henkilökunnalla ei olisikaan oikeutta nähdä sitä)."
 
@@ -12528,7 +12501,7 @@ msgstr "Salli"
 # Searching > Features > BrowseResultSelection
 # Searching > Features
 msgid "searching.pref#BrowseResultSelection# browsing search results from the bibliographic record detail page in staff interface."
-msgstr "selata hakutulosta nimekkeen perustiedot-näytöllä virkailijatyökalussa."
+msgstr "selata hakutulosta nimekkeen perustiedot-näytöllä virkailijaliittymässä."
 
 # Searching > Results display > DisplayLibraryFacets
 # Searching > Results display
@@ -12634,25 +12607,21 @@ msgstr "kussakin kategoriassa."
 
 # Searching > Features > IncludeSeeFromInSearches
 # Searching > Features
-#, fuzzy
 msgid "searching.pref#IncludeSeeAlsoFromInSearches# <em>see also from</em> headings in bibliographic searches. Please note: you will need to reindex your bibliographic database when changing this preference."
 msgstr "<em>katso myös</em> (ei suositeltava muoto) otsikot nimekehaussa. Huomaa: tietokanta pitää uudelleenindeksoida, kun tätä asetusta muutetaan."
 
 # Searching > Features > IncludeSeeFromInSearches
 # Searching > Features
-#, fuzzy
 msgid "searching.pref#IncludeSeeAlsoFromInSearches# Don't include"
 msgstr "Älä sisällytä"
 
 # Searching > Features > IncludeSeeFromInSearches
 # Searching > Features
-#, fuzzy
 msgid "searching.pref#IncludeSeeAlsoFromInSearches# Include"
 msgstr "Sisällytä"
 
 # Searching > Features > IncludeSeeFromInSearches
 # Searching > Features
-#, fuzzy
 msgid "searching.pref#IncludeSeeFromInSearches# <em>see from</em> (non-preferred form) headings in bibliographic searches. Please note: you will need to reindex your bibliographic database when changing this system preference."
 msgstr "<em>katso myös</em> (ei suositeltava muoto) otsikot nimekehaussa. Huomaa: tietokanta pitää uudelleenindeksoida, kun tätä asetusta muutetaan."
 
@@ -13289,23 +13258,23 @@ msgstr "tuloksia sivulla -valikko(a) virkailijaliittymän hakutulossivulla."
 
 # Searching > Features > z3950Status
 msgid "searching.pref#z3950Status# <pre>ccode: [REF,ARC]</pre><br/>  - would mark all REF and ARC collections (Reference and Archives) items as unavailable in Z3950 results.<br/><br/>"
-msgstr ""
+msgstr "searching.pref#z3950Status# <pre>ccode: [REF,ARC]</pre><br/>  - would mark all REF and ARC collections (Reference and Archives) items as unavailable in Z3950 results.<br/><br/>"
 
 # Searching > Features > z3950Status
 msgid "searching.pref#z3950Status# <pre>itype: [REF]<br/>holdingbranch: [REPAIR]</pre><br/>  - would mark all reference items AND items at the REPAIR branch as unavailable."
-msgstr ""
+msgstr "searching.pref#z3950Status# <pre>itype: [REF]<br/>holdingbranch: [REPAIR]</pre><br/>  - would mark all reference items AND items at the REPAIR branch as unavailable."
 
 # Searching > Features > z3950Status
 msgid "searching.pref#z3950Status# Define custom rules to show specific items as not available in Z3950. Rules are defined with item database fields as keys and an array of values.<br/>"
-msgstr ""
+msgstr "searching.pref#z3950Status# Define custom rules to show specific items as not available in Z3950. Rules are defined with item database fields as keys and an array of values.<br/>"
 
 # Searching > Features > z3950Status
 msgid "searching.pref#z3950Status# Examples:<br/><br/>"
-msgstr ""
+msgstr "searching.pref#z3950Status# Esimerkit:<br/><br/>"
 
 # Searching > Features > z3950Status
 msgid "searching.pref#z3950Status# You can define multiple keys and values, items meeting ANY of the criteria will be marked unavailable:<br/><br/>"
-msgstr ""
+msgstr "searching.pref#z3950Status# You can define multiple keys and values, items meeting ANY of the criteria will be marked unavailable:<br/><br/>"
 
 # Serials
 msgid "serials.pref"
@@ -13748,7 +13717,7 @@ msgstr "yläreunassa"
 # Staff interface > Appearance > StaffLoginInstructions
 # Staff interface > Appearance
 msgid "staff_interface.pref#StaffLoginInstructions# Show the following HTML on the staff interface login page"
-msgstr "Näytä seuraava HTML virkailijatyökalun kirjautumissivulla"
+msgstr "Näytä seuraava HTML virkailijaliittymän kirjautumissivulla"
 
 # Staff interface > Authentication > TwoFactorAuthentication
 # Staff interface > Options
