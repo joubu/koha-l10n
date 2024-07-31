@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 24.05.02.000\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-07-31 03:07+0000\n"
-"PO-Revision-Date: 2024-07-31 03:05+0000\n"
+"PO-Revision-Date: 2024-08-01 03:07+0000\n"
 "Last-Translator: pknuuti <paivi.knuutinen@joensuu.fi>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: fi-FI\n"
@@ -13292,7 +13292,7 @@ msgstr "Vaihda luokka"
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patron_messages.inc:116
 #, c-format
 msgid "The patron's current category (%s) is limited to other libraries."
-msgstr "Asiakkaan nykyinen asiakastyyppi (%s) ei ole käytettävissä tälle kirjastolle."
+msgstr "Asiakkaan nykyinen asiakastyyppi (%s) ei ole käytössä tässä kirjastossa."
 
 #. For the first occurrence,
 #. %1$s:  charges_guarantors_guarantees | $Price 
@@ -14013,7 +14013,7 @@ msgstr "Hallinnoida äänihälytyksiä "
 #: koha-tmpl/intranet-tmpl/prog/en/includes/permissions.inc:271
 #, c-format
 msgid "Manage additional fields (requires the corresponding permission, one of edit_subscription, order_manage, edit_invoices, or remaining_permissions under updatecharges) "
-msgstr "Hallinnoida lisäkenttiä (vaaditaan lisäksi osiota vastaava käyttäjäoikeus eli joko edit_subscription, order_manage, edit_invoices tai remaining_permissions oikeuden updatecharges alta) "
+msgstr "Hallinnoida tilauskorien tai kausijulkaisutilausten lisäkenttiä (vaaditaan oikeuksia joko edit_subscription, order_manage, edit_invoices tai remaining_permissions asiakkaan maksujen osalta) "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/permissions.inc:276
 #, c-format
@@ -38991,7 +38991,7 @@ msgstr "IP-osoitteesi on muuttunut. Kirjaudu uudelleen "
 #: koha-tmpl/intranet-tmpl/prog/en/modules/auth.tt:69
 #, c-format
 msgid "StaffLoginRestrictLibraryByIP is switched on and you are logging in with an IP address that doesn't match your library. "
-msgstr "StaffLoginRestrictLibraryByIP-järjestelmäasetus on päällä ja yrität kirjautua IP-osoitteesta, joka ei täsmää kirjastosi sallittujen osoitteiden kanssa. "
+msgstr "StaffLoginRestrictLibraryByIP-asetus on päällä ja yrität kirjautua IP-osoitteesta, joka ei täsmää kirjastosi osoitteiden kanssa. "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/auth.tt:73
 #, c-format
@@ -39063,7 +39063,7 @@ msgstr "Oma kirjasto"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/auth.tt:162
 #, c-format
 msgid "Note: Your selection may be overridden if your current IP matches a specified IP for a branch in Koha"
-msgstr "Huomioi: Valintasi voi vaihtua automaattisesti, jos nykyinen IP-osoitteesi vastaa jollekin kirjastolle määritettyä IP-osoitetta"
+msgstr "Huomaa: Valintasi voidaan ylikirjoittaa, jos nykyinen IP-osoitteesi vastaa tiettyä kirjaston IP-osoitetta"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/auth.tt:168
 #, c-format
@@ -44444,7 +44444,7 @@ msgstr "Rajoitus ohitetaan väliaikaisesti."
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:619
 #, c-format
 msgid "The item is booked for another patron"
-msgstr "Tämä nide on ennakkovarattu toiselle asiakkaalle"
+msgstr "Tämä aineisto varattu toiselle asiakkaalle."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:632
 #, c-format
@@ -46562,7 +46562,7 @@ msgstr "Aineistotyyppi"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:1270
 #, c-format
 msgid "Item was not checked in"
-msgstr "Nidettä ei palautettu"
+msgstr "Nidettä ei ole palautettu"
 
 #. %1$s:  riloo.duedate | $KohaDates as_due_date => 1 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:1274
@@ -53143,7 +53143,7 @@ msgstr "Ei huomautuksia SMS-ohjaimelta"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/notices.tt:106
 #, c-format
 msgid "The SMS driver could not be loaded"
-msgstr "SMS-ajuria ei voitu ladata"
+msgstr "SMS-ohjainta ei voitu ladata"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/notices.tt:107
 #, c-format
@@ -58632,12 +58632,12 @@ msgstr "Varaus pitää tehdä tietueeseen "
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:739
 #, c-format
 msgid "Holdable items"
-msgstr "Varattavia niteitä"
+msgstr "Varattavissa olevat niteet"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:767
 #, c-format
 msgid "No holdable items in this item group."
-msgstr "Ei varattavia niteitä nideryhmässä."
+msgstr "Ei varattavissa olevia niteitä tässä nideryhmässä."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:803
 #, c-format
@@ -58882,7 +58882,7 @@ msgstr "Varaa tämä?"
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:1493
 msgid "Please make sure all selected titles have a pickup location set"
-msgstr "Varmista, että kaikilla valituilla nimekkeillä on noutopaikka asetettuna"
+msgstr "Varmista, että kaikilla valituilla nimekkeillä on noutopaikka"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:1493
