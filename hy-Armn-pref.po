@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 23.05.13.000\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:16-0300\n"
-"PO-Revision-Date: 2024-02-12 03:09+0000\n"
+"PO-Revision-Date: 2024-08-05 17:51+0000\n"
 "Last-Translator: tigran <tigran@flib.sci.am>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: hy-Armn\n"
@@ -12,7 +12,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.4-dev\n"
+"X-Generator: Weblate 5.6.2\n"
 "X-Pootle-Revision: 1\n"
 "X-Pootle-Path: /hy/22.11/hy-Armn-pref.po\n"
 "X-POOTLE-MTIME: 1697606788.763976\n"
@@ -631,7 +631,7 @@ msgstr "admin.pref#AutoLocation# <a href=\"/cgi-bin/koha/admin/branches.pl\">Հ�
 
 # Administration > Login options > AutoLocation
 msgid "admin.pref#AutoLocation# Limit the libraries staff can select at login to those where their computer's IP address is within the library's specified range or to libraries without an IP restriction: "
-msgstr ""
+msgstr "admin.pref#AutoLocation# Սահմանափակել գրադարանների աշխատակիցները, որոնք կարող են ընտրել մուտքի ժամանակ նրանցով, որտեղ իրենց համակարգչի IP հասցեն գտնվում է գրադարանի նշված տիրույթում կամ գրադարանների համար՝ առանց IP սահմանափակման: "
 
 # Administration > Login options > AutoLocation
 # Administration > Login options
@@ -640,7 +640,7 @@ msgstr "admin.pref#AutoLocation# Ոչ"
 
 # Administration > Login options > AutoLocation
 msgid "admin.pref#AutoLocation# Staff can only choose their library at login if they have the \"loggedinlibrary\" permission. This setting will override the <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=StaffLoginBranchBasedOnIP\">StaffLoginBranchBasedOnIP</a> system preference. In the event of multiple libraries with matching IPs, branchcode (alphabetically) will be the tie breaker."
-msgstr ""
+msgstr "admin.pref#AutoLocation# Անձնակազմը մուտք գործելիս կարող է ընտրել իր գրադարանը միայն այն դեպքում, երբ նրանք ունեն \"loggedinlibrary\" թույլտվություն: Այս կարգավորումը կչեղարկի <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=StaffLoginBranchBasedOnIP\">StaffLoginBranchBasedOnIP</a> համակարգի նախապատվությունը: Համապատասխան IP-ներով բազմաթիվ գրադարանների դեպքում ճյուղային ծածկագիրը (այբբենական կարգով) կլինի կապի անջատիչը:"
 
 # Administration > Login options > AutoLocation
 # Administration > Login options
@@ -1017,27 +1017,25 @@ msgstr "admin.pref#SessionStorage# Ժամանակավոր նիշքեր"
 
 # Administration > Login options > AutoLocation
 # Administration > Login options
-#, fuzzy
 msgid "admin.pref#StaffLoginBranchBasedOnIP# No"
-msgstr "admin.pref#AutoLocation# Ոչ"
+msgstr "admin.pref#StaffLoginBranchBasedOnIP# Ոչ"
 
 # Administration > Login options > StaffLoginBranchBasedOnIP
 msgid "admin.pref#StaffLoginBranchBasedOnIP# Note: If IPs overlap, the first found match will be used."
-msgstr ""
+msgstr "admin.pref#StaffLoginBranchBasedOnIP# Նշում` եթե IP-ները համընկնում են, ապա կօգտագործվի առաջին հայտնաբերված համընկնումը:"
 
 # Administration > Login options > StaffLoginBranchBasedOnIP
 msgid "admin.pref#StaffLoginBranchBasedOnIP# Set logged in library for staff by matching their current IP to the library configuration: "
-msgstr ""
+msgstr "admin.pref#StaffLoginBranchBasedOnIP# Սահմանել մուտք գործած գրադարան անձնակազմի համար՝ համապատասխանեցնելով նրանց ընթացիկ IP-ն գրադարանի կազմաձևին: "
 
 # Administration > Login options > StaffLoginBranchBasedOnIP
 msgid "admin.pref#StaffLoginBranchBasedOnIP# This setting will be overridden by <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=AutoLocation\">AutoLocation</a> system preference. In the event of multiple branches with matching IPs, branchcode (alphabetically) will be the tie breaker."
-msgstr ""
+msgstr "admin.pref#StaffLoginBranchBasedOnIP# Այս կարգավորումը կչեղարկվի <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=AutoLocation\">AutoLocation</a> համակարգի նախապատվությունով: Համապատասխան IP-ներով մի քանի մասնաճյուղերի դեպքում ճյուղային ծածկագիրը (այբբենական կարգով) կլինի կապի անջատիչը:"
 
 # Administration > Login options > AutoLocation
 # Administration > Login options
-#, fuzzy
 msgid "admin.pref#StaffLoginBranchBasedOnIP# Yes"
-msgstr "admin.pref#AutoLocation# Այո"
+msgstr "admin.pref#StaffLoginBranchBasedOnIP# Այո"
 
 # Administration > Share anonymous usage statistics > UsageStats
 # Administration > Share anonymous usage statistics
@@ -12434,9 +12432,8 @@ msgstr "patrons.pref#autoMemberNum# լռակյաց քարտի համարի դա�
 
 # Patrons > Patron relationships > borrowerRelationship
 # Patrons > Patron relationships
-#, fuzzy
 msgid "patrons.pref#borrowerRelationship# (input multiple choices separated by |)."
-msgstr "patrons.pref#borrowerRelationship# (մուտք արա բազմակի հնարավորությունները բաժանված ըստ |)։ Թող դատարկ՝ ապաակտիվացնելու համար."
+msgstr "patrons.pref#borrowerRelationship# (մուտքագրեք մի քանի ընտրություն՝ առանձնացված | ով):"
 
 # Patrons > Patron relationships > borrowerRelationship
 # Patrons > Patron relationships
