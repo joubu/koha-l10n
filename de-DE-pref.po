@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 23.05.14.000\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:08-0300\n"
-"PO-Revision-Date: 2024-07-24 04:17+0000\n"
+"PO-Revision-Date: 2024-08-17 04:56+0000\n"
 "Last-Translator: Katrin Fischer <katrin.fischer@bsz-bw.de>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: de-DE\n"
@@ -631,7 +631,7 @@ msgstr "<a href=\"/cgi-bin/koha/admin/branches.pl\">Link zur Verwaltung der Bibl
 
 # Administration > Login options > AutoLocation
 msgid "admin.pref#AutoLocation# Limit the libraries staff can select at login to those where their computer's IP address is within the library's specified range or to libraries without an IP restriction: "
-msgstr ""
+msgstr "Beschränke die Auswahl der Bibliotheken bei der Anmeldung in Dienstoberfläche auf die Bibliotheken, bei denen die IP-Adresse mit den für die Bibliothek definierten IP-Bereichen übereinstimmt oder für die keine IP-Adressen hinterlegt wurden. "
 
 # Administration > Login options > AutoLocation
 # Administration > Login options
@@ -640,7 +640,7 @@ msgstr "Nein"
 
 # Administration > Login options > AutoLocation
 msgid "admin.pref#AutoLocation# Staff can only choose their library at login if they have the \"loggedinlibrary\" permission. This setting will override the <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=StaffLoginBranchBasedOnIP\">StaffLoginBranchBasedOnIP</a> system preference. In the event of multiple libraries with matching IPs, branchcode (alphabetically) will be the tie breaker."
-msgstr ""
+msgstr "Bibliothekspersonal kann die Bibliothek bei Anmeldung in der Dienstoberfläche nur dann auswählen, wenn die Berechtigung \"loggedinlibrary\" erteilt wurde. Dies überschreibt den Systemparameter <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=StaffLoginBranchBasedOnIP\">StaffLoginBranchBasedOnIP</a>. Falls die IP-Adresse des Nutzers auf mehrere Bibliotheken passt, wird der alphabetisch erste Bibliothekscode verwendet."
 
 # Administration > Login options > AutoLocation
 # Administration > Login options
@@ -1017,25 +1017,23 @@ msgstr "Temporäre Dateien"
 
 # Administration > Login options > AutoLocation
 # Administration > Login options
-#, fuzzy
 msgid "admin.pref#StaffLoginBranchBasedOnIP# No"
 msgstr "Nein"
 
 # Administration > Login options > StaffLoginBranchBasedOnIP
 msgid "admin.pref#StaffLoginBranchBasedOnIP# Note: If IPs overlap, the first found match will be used."
-msgstr ""
+msgstr "Hinweis: Wenn die IP-Adressen sich überschneiden, wird der erste Treffer verwendet."
 
 # Administration > Login options > StaffLoginBranchBasedOnIP
 msgid "admin.pref#StaffLoginBranchBasedOnIP# Set logged in library for staff by matching their current IP to the library configuration: "
-msgstr ""
+msgstr "Wählen die Bibliothek für sich anmeldendes Bibliothekspersonal nach deren aktueller IP und der Bibliothekskonfiguration aus: "
 
 # Administration > Login options > StaffLoginBranchBasedOnIP
 msgid "admin.pref#StaffLoginBranchBasedOnIP# This setting will be overridden by <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=AutoLocation\">AutoLocation</a> system preference. In the event of multiple branches with matching IPs, branchcode (alphabetically) will be the tie breaker."
-msgstr ""
+msgstr "Diese Einstellung überschreibt den Systemparameter <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=AutoLocation\">AutoLocation</a>. Sollte es mehrere Bibliotheken mit übereinstimmenden IP-Adressen geben, wird der alphabetisch erste Bibliothekscode verwendet."
 
 # Administration > Login options > AutoLocation
 # Administration > Login options
-#, fuzzy
 msgid "admin.pref#StaffLoginBranchBasedOnIP# Yes"
 msgstr "Ja"
 
@@ -12436,9 +12434,8 @@ msgstr "der nächsten verfügbaren Ausweisnummer in der Anmeldemaske für neue B
 
 # Patrons > Patron relationships > borrowerRelationship
 # Patrons > Patron relationships
-#, fuzzy
 msgid "patrons.pref#borrowerRelationship# (input multiple choices separated by |)."
-msgstr "(mehrere Felder mit | trennen). Frei lassen, wenn nicht verwendet."
+msgstr "(mehrere Einträge mit | trennen)."
 
 # Patrons > Patron relationships > borrowerRelationship
 # Patrons > Patron relationships
