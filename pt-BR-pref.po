@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 24.06.00.023\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:29-0300\n"
-"PO-Revision-Date: 2024-08-13 03:00+0000\n"
+"PO-Revision-Date: 2024-08-24 03:00+0000\n"
 "Last-Translator: Tiago Murakami <trmurakami@gmail.com>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: pt-BR\n"
@@ -289,9 +289,8 @@ msgstr "quando um funcionário tenta criar uma nota com número duplicado."
 
 # Administration > Interface options > AddressForFailedOverdueNotices
 # Administration > Interface options
-#, fuzzy
 msgid "acquisitions.pref#AcquisitionsDefaultEmailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
-msgstr "Se deixado em branco, ele retornará ao primeiro endereço definido na lista a seguir: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a> e <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>"
+msgstr "<br>Se deixado em branco, ele retornará ao primeiro endereço definido na lista a seguir: e-mail da biblioteca, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
 
 # Acquisitions > Policy > AcquisitionsDefaultEMailAddress
 #, fuzzy
@@ -306,9 +305,8 @@ msgstr "Cópia oculta (BCC) ao enviar notificações de sinistros ou aquisiçõe
 
 # Administration > Interface options > AddressForFailedOverdueNotices
 # Administration > Interface options
-#, fuzzy
 msgid "acquisitions.pref#AcquisitionsDefaultReplyTo# <br>If left empty, it will fall back to the first defined address in the following list: library reply-to, library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
-msgstr "Se deixado em branco, ele retornará ao primeiro endereço definido na lista a seguir: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a> e <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>"
+msgstr "<br>Se deixado em branco, ele retornará ao primeiro endereço definido na lista a seguir: resposta da biblioteca, e-mail da biblioteca, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
 
 # Acquisitions > Policy > AcquisitionsDefaultReplyTo
 msgid "acquisitions.pref#AcquisitionsDefaultReplyTo# Use the reply-to email address"
@@ -482,15 +480,13 @@ msgstr "nenhum"
 
 # Acquisitions > Policy > MarcFieldsToOrder
 # Acquisitions > Policy
-#, fuzzy
 msgid "acquisitions.pref#MarcFieldsToOrder# <p>For example:<br/>price: 947$a|947$c<br/>quantity: 969$h<br/>budget_code: 922$a</p>"
-msgstr "<br/>Por exemplo:<br/>preço: 947$a|947$c<br/>quantidade: 969$h<br/>cód_orçamento: 922$a"
+msgstr "<p>Por exemplo:<br/>price: 947$a|947$c<br/>quantity: 969$h<br/>budget_code: 922$a</p>"
 
 # Acquisitions > Policy > MarcFieldsToOrder
 # Acquisitions > Policy
-#, fuzzy
 msgid "acquisitions.pref#MarcFieldsToOrder# <p>You can use the following fields: price, replacementprice, quantity, budget_code, discount, sort1, sort2</p>"
-msgstr "Você pode usar os seguintes campos: price, quantity, budget_code, discount, sort1, sort2"
+msgstr "<p>Você pode usar os seguintes campos: price, replacementprice, quantity, budget_code, discount, sort1, sort2</p>"
 
 # Acquisitions > Policy > MarcFieldsToOrder
 # Acquisitions > Policy
@@ -956,7 +952,7 @@ msgstr "Não"
 # Administration > Login options > IndependentBranches
 # Administration > Login options
 msgid "admin.pref#IndependentBranches# Prevent staff (but not superlibrarians) from modifying objects (holds, items, patrons, etc.) belonging to other libraries: "
-msgstr "Evita que funcionários (não os administradores) modifiquem objetos (reservas, exemplares, usuários, etc.) pertencentes a outras bibliotecas:"
+msgstr "Impedir que a equipe (mas não os superbibliotecários) modifique objetos (reservas, itens, usuários, etc.) pertencentes a outras bibliotecas: "
 
 # Administration > Login options > IndependentBranches
 # Administration > Login options
@@ -1001,12 +997,12 @@ msgstr "(Esse é o endereço padrão para emails, a menos que haja um específic
 # Administration > Interface options > KohaAdminEmailAddress
 # Administration > Interface options
 msgid "admin.pref#KohaAdminEmailAddress# Email address for the administrator of Koha: "
-msgstr "Endereço de e-mail para o administrador de Koha:"
+msgstr "Endereço de e-mail para o administrador de Koha: "
 
 # Administration > Interface options > ReplytoDefault
 # Administration > Interface options
 msgid "admin.pref#ReplytoDefault# Email address to be set as the replyto in emails: "
-msgstr "Endereço de e-mail a ser definido como resposta em e-mails:"
+msgstr "Endereço de e-mail a ser definido como resposta em e-mails: "
 
 # Administration > Interface options > ReturnpathDefault
 # Administration > Interface options
@@ -1016,7 +1012,7 @@ msgstr "Se você deixar este campo vazio, o endereço De será usado (geralmente
 # Administration > Interface options > ReturnpathDefault
 # Administration > Interface options
 msgid "admin.pref#ReturnpathDefault# Return path or bounce address for undeliverable mail messages: "
-msgstr "Endereço de retorno para mensagens não entregues:"
+msgstr "Caminho de retorno ou endereço de rejeição para mensagens de e-mail não entregues: "
 
 # Administration > Search engine > SearchEngine
 # Administration > Search engine
@@ -1026,7 +1022,7 @@ msgstr "Elasticsearch"
 # Administration > Search engine > SearchEngine
 # Administration > Search engine
 msgid "admin.pref#SearchEngine# Use following search engine: "
-msgstr "Use o seguinte mecanismo de pesquisa:"
+msgstr "Utilize o seguinte mecanismo de busca: "
 
 # Administration > Search engine > SearchEngine
 # Administration > Search engine
@@ -1041,7 +1037,7 @@ msgstr "(Deixe este campo vazio para enviar mensagens ao destinatário normal.)"
 # Administration > Interface options > SendAllEmailsTo
 # Administration > Interface options
 msgid "admin.pref#SendAllEmailsTo# Email to redirect all messages to: "
-msgstr "E-mail para redirecionar todas as mensagens:"
+msgstr "E-mail para redirecionar todas as mensagens: "
 
 # Administration > Login options > SessionRestrictionByIP
 # Administration > Login options
@@ -1051,7 +1047,7 @@ msgstr "(Desativar somente quando o endereço IP remoto muda com freqüência.)"
 # Administration > Login options > SessionRestrictionByIP
 # Administration > Login options
 msgid "admin.pref#SessionRestrictionByIP# Enable check for change in remote IP address for session security: "
-msgstr "Habilite a verificação de alterações no endereço IP remoto para segurança da sessão:"
+msgstr "Habilite a verificação de alterações no endereço IP remoto para segurança da sessão: "
 
 # Administration > Login options > SessionRestrictionByIP
 # Administration > Login options
@@ -1081,12 +1077,12 @@ msgstr "PostgreSQL database (não suportado)"
 # Administration > Login options > SessionStorage
 # Administration > Login options
 msgid "admin.pref#SessionStorage# Storage of login session information: "
-msgstr "Armazenamento de informações da sessão de login:"
+msgstr "Armazenamento de informações da sessão de login: "
 
 # Administration > Login options > SessionStorage
 # Administration > Login options
 msgid "admin.pref#SessionStorage# Temporary files"
-msgstr "Arquivos temporários "
+msgstr "Arquivos temporários"
 
 # Administration > Login options > AutoLocation
 # Administration > Login options
@@ -3965,15 +3961,15 @@ msgstr "Ao verificar um exemplar com taxas de aluguel,"
 
 # Circulation > Checkout policy > ConsiderLibraryHoursInCirculation
 msgid "circulation.pref#ConsiderLibraryHoursInCirculation# do not consider the library's opening hours."
-msgstr ""
+msgstr "não considere o horário de funcionamento da biblioteca."
 
 # Circulation > Checkout policy > ConsiderLibraryHoursInCirculation
 msgid "circulation.pref#ConsiderLibraryHoursInCirculation# extend the loan period and set the checkout to be due at the library's open time."
-msgstr ""
+msgstr "estender o período de empréstimo e definir o vencimento do empréstimo no horário de funcionamento da biblioteca."
 
 # Circulation > Checkout policy > ConsiderLibraryHoursInCirculation
 msgid "circulation.pref#ConsiderLibraryHoursInCirculation# shorten the loan period and set the checkout to be due at the library's close time."
-msgstr ""
+msgstr "encurtar o período de empréstimo e definir o vencimento do empréstimo no horário de fechamento da biblioteca."
 
 # Circulation > Checkout policy > ConsiderOnSiteCheckoutsAsNormalCheckouts
 # Circulation > Checkout policy
@@ -4183,7 +4179,7 @@ msgstr "<br> Deixe este campo vazio se você não quiser cobrar do usuário por 
 
 # Circulation > Checkout policy > DefaultLongOverduePatronCategories
 msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>WARNING - This preference overrides the DefaultLongOverduePatronCategories preference, so the DefaultLongOverduePatronCategories filter will not take effect."
-msgstr ""
+msgstr "<br>AVISO - Esta preferência substitui a preferência DefaultLongOverduePatronCategories, portanto o filtro DefaultLongOverduePatronCategories não terá efeito."
 
 # Circulation > Checkout policy > DefaultLongOverdueLostValue
 # Circulation > Checkout policy
@@ -4711,7 +4707,7 @@ msgstr "usuários de emprestar exemplares cujo aluguel ultrapasse o limite."
 
 # Circulation > Checkout policy > ItemsDeniedRenewal
 msgid "circulation.pref#ItemsDeniedRenewal# <br /><strong>Configuration:</strong> <a href='/cgi-bin/koha/admin/authorised_values.pl?searchfield=CCODE'>Collections (CCODE)</a> | <a href='/cgi-bin/koha/admin/itemtypes.pl'>Item types</a>"
-msgstr ""
+msgstr "circulation.pref#ItemsDeniedRenewal# <br /><strong>Configuração:</strong> <a href='/cgi-bin/koha/admin/authorised_values.pl?searchfield=CCODE'>Colecões (CCODE)</a> | <a href='/cgi-bin/koha/admin/itemtypes.pl'>Tipos de exemplares</a>"
 
 # Circulation > Checkout policy > ItemsDeniedRenewal
 # Circulation > Checkout policy
@@ -6139,11 +6135,11 @@ msgstr "ao catalogar um exemplar"
 
 # Circulation > Checkout policy > UpdateItemLostStatusWhenWriteoff
 msgid "circulation.pref#UpdateItemLostStatusWhenWriteoff# Update item status to"
-msgstr ""
+msgstr "Atualizar status do exemplar para"
 
 # Circulation > Checkout policy > UpdateItemLostStatusWhenWriteoff
 msgid "circulation.pref#UpdateItemLostStatusWhenWriteoff# when the outstanding balance is written off."
-msgstr ""
+msgstr "quando o saldo devedor for quitado."
 
 # Circulation > Holds policy > UpdateItemWhenLostFromHoldList
 # Circulation > Holds policy
@@ -6195,7 +6191,7 @@ msgstr "Exemplos: <br/>"
 
 # Circulation > Checkin policy > UpdateNotForLoanStatusOnCheckin
 msgid "circulation.pref#UpdateNotForLoanStatusOnCheckin# Each item type needs to be defined on a separate line on the left side of the colon (:).<br/>Each pair of not for loan values, for that item type, should be listed on separate lines below the item type, each indented by a leading space<br/><br/>"
-msgstr ""
+msgstr "Cada tipo de exemplar precisa ser definido em uma linha separada no lado esquerdo dos dois pontos (:).<br/>Cada par de valores não emprestados, para esse tipo de exemplar, deve ser listado em linhas separadas abaixo do tipo de exemplar, cada uma recuada por um espaço à esquerda<br/><br/>"
 
 # Circulation > Checkin policy > UpdateNotForLoanStatusOnCheckin
 # Circulation > Checkin policy
@@ -6216,7 +6212,7 @@ msgstr "Use o valor autorizado <a href=\"/cgi-bin/koha/admin/authorised_values.p
 
 # Circulation > Checkin policy > UpdateNotForLoanStatusOnCheckin
 msgid "circulation.pref#UpdateNotForLoanStatusOnCheckin# When an item is checked in, if it's item type matches CR then when the value on the left (1) matches the items' not for loan value it will be updated to the value on the right.<br/><br/>The special term _ALL_ is used on the left side of the colon (:) to affect all item types, <strong>this does not override all other rules</strong><br/><br/>"
-msgstr ""
+msgstr "Quando um exemplar é verificado, se o tipo de exemplar corresponder a CR, então quando o valor à esquerda (1) corresponder ao valor não emprestado do exemplar, ele será atualizado para o valor à direita.<br/><br/>O termo especial _ALL_ é usado no lado esquerdo dos dois pontos (:) para afetar todos os tipos de exemplares, <strong>isso não substitui todas as outras regras</strong><br/><br/>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
@@ -8226,15 +8222,15 @@ msgstr "o módulo de empréstimos entre bibliotecas (interruptor principal)."
 
 # Interlibrary loans > Workflow > ILLModuleDisclaimerByType
 msgid "interlibrary_loans.pref#ILLModuleDisclaimerByType# &nbsp;&nbsp;&lt;h2&gt;HTML title&lt;/h2&gt;<br>"
-msgstr ""
+msgstr "&nbsp;&nbsp;&lt;h2&gt;Título HTML&lt;/h2&gt;<br>"
 
 # Interlibrary loans > Workflow > ILLModuleDisclaimerByType
 msgid "interlibrary_loans.pref#ILLModuleDisclaimerByType# &nbsp;&nbsp;&lt;p&gt;This is an HTML paragraph&lt;/p&gt;<br>"
-msgstr ""
+msgstr "&nbsp;&nbsp;&lt;p&gt;Este é um parágrafo HTML&lt;/p&gt;<br>"
 
 # Interlibrary loans > Workflow > ILLModuleDisclaimerByType
 msgid "interlibrary_loans.pref#ILLModuleDisclaimerByType# &nbsp;&nbsp;&lt;p&gt;This is another HTML paragraph&lt;/p&gt;<br>"
-msgstr ""
+msgstr "&nbsp;&nbsp;&lt;p&gt;Este é outro parágrafo HTML&lt;/p&gt;<br>"
 
 # Interlibrary loans > Features > ILLModuleUnmediated
 # Circulation > Interlibrary loans
@@ -8250,7 +8246,7 @@ msgstr "Ativar"
 
 # Interlibrary loans > Workflow > ILLModuleDisclaimerByType
 msgid "interlibrary_loans.pref#ILLModuleDisclaimerByType# &nbsp;text: copyright text for all article type requests<br>"
-msgstr ""
+msgstr "&nbsp;texto: texto de direitos autorais para todos os tipos de solicitações de artigos<br>"
 
 # Interlibrary loans > Features > ILLModule
 # Circulation > Interlibrary loans
@@ -8272,15 +8268,15 @@ msgstr "Desativar"
 
 # Interlibrary loans > Workflow > ILLModuleDisclaimerByType
 msgid "interlibrary_loans.pref#ILLModuleDisclaimerByType# <li><code>av_category_code</code> is the authorised values category that will be used for the options being presented at the disclaimer stage.</li>"
-msgstr ""
+msgstr "<li><code>av_category_code</code> é a categoria de valores autorizada que será usada para as opções apresentadas no estágio de isenção de responsabilidade.</li>"
 
 # Interlibrary loans > Workflow > ILLModuleDisclaimerByType
 msgid "interlibrary_loans.pref#ILLModuleDisclaimerByType# <li><code>bypass</code> allows for a specific request type to skip the disclaimer stage.</li></ul>"
-msgstr ""
+msgstr "<li><code>bypass</code> permite que um tipo específico de solicitação pule o estágio de isenção de responsabilidade.</li></ul>"
 
 # Interlibrary loans > Workflow > ILLModuleDisclaimerByType
 msgid "interlibrary_loans.pref#ILLModuleDisclaimerByType# <li><code>text</code> is the HTML that will be visible for the specified request type.</li>"
-msgstr ""
+msgstr "<li><code>text</code> é o HTML que ficará visível para o tipo de solicitação especificado.</li>"
 
 # Interlibrary loans > Features > ILLModule
 # Circulation > Interlibrary loans
@@ -8290,11 +8286,11 @@ msgstr "o módulo de empréstimos entre bibliotecas (interruptor principal)."
 
 # Interlibrary loans > Workflow > ILLModuleDisclaimerByType
 msgid "interlibrary_loans.pref#ILLModuleDisclaimerByType# For each request type, you can have 3 configuration options: <code>text</code>, <code>av_category_code</code> and <code>bypass</code><ul>"
-msgstr ""
+msgstr "Para cada tipo de solicitação, você pode ter 3 opções de configuração: <code>text</code>, <code>av_category_code</code> e <code>bypass</code><ul>"
 
 # Interlibrary loans > Workflow > ILLModuleDisclaimerByType
 msgid "interlibrary_loans.pref#ILLModuleDisclaimerByType# If the ILL backend supports it, adding YAML will enable the request type disclaimer stage in request creation, prompting the user with a request type specific disclaimer as defined (staff interface and OPAC)."
-msgstr ""
+msgstr "Se o backend do EEB oferecer suporte, adicionar YAML habilitará o estágio de isenção de responsabilidade do tipo de solicitação na criação da solicitação, solicitando ao usuário uma isenção de responsabilidade específica do tipo de solicitação, conforme definido (interface da equipe e OPAC)."
 
 # Interlibrary loans > Features > ILLModule
 # Circulation > Interlibrary loans
@@ -8896,7 +8892,7 @@ msgstr "usuários expirados de ações OPAC, como colocar uma suspensão ou reno
 
 # OPAC > Policy > BlockExpiredPatronOpacActions
 msgid "opac.pref#BlockExpiredPatronOpacActions# Expired patrons are blocked from performing the following actions in the OPAC:"
-msgstr ""
+msgstr "Os usuários vencidos estão impedidos de realizar as seguintes ações no OPAC:"
 
 # OPAC > Policy > BlockExpiredPatronOpacActions
 # OPAC > Policy
@@ -9052,7 +9048,7 @@ msgstr "os detalhes de aquisição na página de detalhes do OPAC."
 
 # OPAC > Features > OPACAuthorIdentifiersAndInformation
 msgid "opac.pref#OPACAuthorIdentifiersAndInformation# <strong>NOTE:</strong> Identifiers for authors and contributors - valid codes to use in the source subfield (024$2) are currently: orcid (ORCID), scopus (ScopusID), loop (Loop ID), rid (Publons ID), and viaf (VIAF ID)."
-msgstr ""
+msgstr "<strong>NOTA:</strong> Identificadores para autores e colaboradores - códigos válidos para uso no subcampo de origem (024$2) são atualmente: orcid (ORCID), scopus (ScopusID), loop (Loop ID), rid (Publons ID) e viaf (VIAF ID)."
 
 # OPAC > Features > OPACAuthorIdentifiers
 # OPAC > Appearance
@@ -10263,19 +10259,19 @@ msgstr "Esta descrição será exibida nos resultados do mecanismo de pesquisa (
 
 # OPAC > Appearance > OpacMetaRobots
 msgid "opac.pref#OpacMetaRobots# <br/><strong>noindex:</strong> This option instructs search engines not to index the OPAC at all. This means the OPAC won't appear in search results. This might be useful for internal library catalogs that are not intended for public search."
-msgstr ""
+msgstr "<br/><strong>noindex:</strong> Esta opção instrui os mecanismos de busca a não indexar o OPAC de forma alguma. Isso significa que o OPAC não aparecerá nos resultados da busca. Isso pode ser útil para catálogos internos de bibliotecas que não são destinados à busca pública."
 
 # OPAC > Appearance > OpacMetaRobots
 msgid "opac.pref#OpacMetaRobots# <br><strong>both:</strong> Search engines won't follow any links on the OPAC and won't index the OPAC itself."
-msgstr ""
+msgstr "<br><strong>ambos:</strong> Os mecanismos de busca não seguirão nenhum link no OPAC e não indexarão o OPAC em si."
 
 # OPAC > Appearance > OpacMetaRobots
 msgid "opac.pref#OpacMetaRobots# <br><strong>nofollow:</strong> This option tells search engines not to follow any links on the OPAC. If you don't specify this rule, search engines may use links on the page to discover those linked pages."
-msgstr ""
+msgstr "<br><strong>nofollow:</strong> Esta opção informa aos mecanismos de busca para não seguirem nenhum link no OPAC. Se você não especificar esta regra, os mecanismos de busca podem usar links na página para descobrir essas páginas vinculadas."
 
 # OPAC > Appearance > OpacMetaRobots
 msgid "opac.pref#OpacMetaRobots# Control how search engines index the OPAC by adding a robots meta tag with"
-msgstr ""
+msgstr "Controle como os mecanismos de busca indexam o OPAC adicionando uma meta tag de robôs com"
 
 # OPAC > Features > OpacHoldNotes
 # OPAC > Features
@@ -10746,27 +10742,27 @@ msgstr "que um usuário auto-cadastrante se verifique via e-mail."
 
 # OPAC > Policy > PurgeListShareInvitesOlderThan
 msgid "opac.pref#PurgeListShareInvitesOlderThan# </ul>"
-msgstr ""
+msgstr "</ul>"
 
 # OPAC > Policy > PurgeListShareInvitesOlderThan
 msgid "opac.pref#PurgeListShareInvitesOlderThan# <li>First priority: Use the --list-invites parameter when the cleanup_database.pl cronjob is run with a --list-invites parameter defining a number of days.</li>"
-msgstr ""
+msgstr "<li>Primeira prioridade: use o parâmetro --list-invites quando o cronjob cleanup_database.pl for executado com um parâmetro --list-invites definindo um número de dias.</li>"
 
 # OPAC > Policy > PurgeListShareInvitesOlderThan
 msgid "opac.pref#PurgeListShareInvitesOlderThan# <li>Second priority: Use the PurgeListShareInvitesOlderThan system preference when it contains a value.</li>"
-msgstr ""
+msgstr "<li>Segunda prioridade: use a preferência do sistema PurgeListShareInvitesOlderThan quando ela contiver um valor.</li>"
 
 # OPAC > Policy > PurgeListShareInvitesOlderThan
 msgid "opac.pref#PurgeListShareInvitesOlderThan# <li>Third priority: Use a default of 14 days when the cleanup_database.pl cronjob is run with a --list-invites parameter, but no value AND the PurgeListShareInvitesOlderThan system preference is empty.</li>"
-msgstr ""
+msgstr "<li>Terceira prioridade: use um padrão de 14 dias quando o cronjob cleanup_database.pl for executado com um parâmetro --list-invites, mas sem valor E a preferência do sistema PurgeListShareInvitesOlderThan estiver vazia.</li>"
 
 # OPAC > Policy > PurgeListShareInvitesOlderThan
 msgid "opac.pref#PurgeListShareInvitesOlderThan# <p><strong>WARNING</strong>: Unaccepted private list shares are deleted using these priorities:"
-msgstr ""
+msgstr "<p><strong>AVISO</strong>: Compartilhamentos de listas privadas não aceitos são excluídos usando estas prioridades:"
 
 # OPAC > Policy > PurgeListShareInvitesOlderThan
 msgid "opac.pref#PurgeListShareInvitesOlderThan# <p>Example: [14] Deletes unaccepted private list share invites older than 14 days.</p>"
-msgstr ""
+msgstr "<p>Exemplo: [14] Exclui convites de compartilhamento de lista privada não aceitos com mais de 14 dias.</p>"
 
 # OPAC > Self registration and modification > PatronSelfRegistrationVerifyByEmail
 # OPAC > Self registration and modification
@@ -10776,15 +10772,15 @@ msgstr "<br><strong>NOTE:</strong> Esta preferência de sistema requer o cronjob
 
 # OPAC > Policy > PurgeListShareInvitesOlderThan
 msgid "opac.pref#PurgeListShareInvitesOlderThan# <ul>"
-msgstr ""
+msgstr "<ul>"
 
 # OPAC > Policy > PurgeListShareInvitesOlderThan
 msgid "opac.pref#PurgeListShareInvitesOlderThan# The cleanup_database.pl cronjob automatically deletes unaccepted private list share invites after"
-msgstr ""
+msgstr "O cronjob cleanup_database.pl exclui automaticamente convites de compartilhamento de lista privada não aceitos após"
 
 # OPAC > Policy > PurgeListShareInvitesOlderThan
 msgid "opac.pref#PurgeListShareInvitesOlderThan# days."
-msgstr ""
+msgstr "dias."
 
 # OPAC > Features > QuoteOfTheDay
 # OPAC > Features
@@ -11459,7 +11455,7 @@ msgstr "Ao adicionar novos usuários ou editar usuários existentes, recolha os 
 
 # Patrons > Privacy > CookieConsent
 msgid "patrons.pref#CookieConsent# <br><strong>NOTE:</strong> The cookie banner can be customised using the <a href=\"/cgi-bin/koha/tools/additional-contents.pl?category=html_customizations\" target=\"_blank\">CookieConsentBar</a> html customisation."
-msgstr ""
+msgstr "<br><strong>NOTA:</strong> O banner de cookies pode ser personalizado usando a personalização HTML <a href=\"/cgi-bin/koha/tools/additional-contents.pl?category=html_customizations\" target=\"_blank\">CookieConsentBar</a>."
 
 # Patrons > Security > RequireStrongPassword
 # Patrons > Security
@@ -11481,11 +11477,11 @@ msgstr "resultados por página na interface STAFF."
 
 # Patrons > Privacy > CookieConsentedJS
 msgid "patrons.pref#CookieConsentedJS# <br><strong>NOTE:</strong> The cookie consent modal can be customised using the <a href=\"/cgi-bin/koha/tools/additional-contents.pl?category=html_customizations\" target=\"_blank\">CookieConsentPopup</a> html customisation."
-msgstr ""
+msgstr "<br><strong>NOTA:</strong> O modal de consentimento de cookie pode ser personalizado usando a personalização HTML <a href=\"/cgi-bin/koha/tools/additional-contents.pl?category=html_customizations\" target=\"_blank\">CookieConsentPopup</a>."
 
 # Patrons > Privacy > CookieConsentedJS
 msgid "patrons.pref#CookieConsentedJS# Run the following JavaScript if cookie consent is provided (e.g. tracking code)."
-msgstr ""
+msgstr "Execute o seguinte JavaScript se o consentimento do cookie for fornecido (por exemplo, código de rastreamento)."
 
 # Patrons > General > DefaultPatronSearchFields
 # Patrons > General
@@ -12291,7 +12287,7 @@ msgstr "Sobrenome"
 
 # Patrons > Patron relationships > RedirectGuaranteeEmail
 msgid "patrons.pref#RedirectGuaranteeEmail# sending emails to both guarantees and their guarantor. This does not affect patrons without guarantors."
-msgstr ""
+msgstr "enviando e-mails para ambos os responsáveis e seus garantidos. Isso não afeta usuários sem garantidos."
 
 # Patrons > Security > RequireStrongPassword
 # Patrons > Security
@@ -12356,7 +12352,7 @@ msgstr "Definir um nome de usuário / login"
 
 # Patrons > Notices and notifications > SMSSendUsername
 msgid "patrons.pref#SMSSendUsername# If the SMS::Send driver requires more options than just username/login and password, enter them here as YAML key/value pairs:"
-msgstr ""
+msgstr "Se o driver SMS::Send exigir mais opções além de nome de usuário/login e senha, insira-as aqui como pares de chave/valor YAML:"
 
 # Patrons > Notices and notifications > SMSSendUsername
 # Patrons > Notices and notifications
@@ -12618,7 +12614,7 @@ msgstr "Use o valor autorizado <a href=\"/cgi-bin/koha/admin/authorised_values.p
 
 # Preservation > Interface > PreservationNotForLoanDefaultTrainIn
 msgid "preservation.pref#PreservationNotForLoanDefaultTrainIn# to apply to items added to a train."
-msgstr ""
+msgstr "para aplicar a exemplares adicionados a um lote."
 
 # Circulation > Item bundles > BundleNotLoanValue
 #, fuzzy
@@ -12627,7 +12623,7 @@ msgstr "Use o valor autorizado <a href=\"/cgi-bin/koha/admin/authorised_values.p
 
 # Preservation > Interface > PreservationNotForLoanWaitingListIn
 msgid "preservation.pref#PreservationNotForLoanWaitingListIn# to apply to items added to the waiting list."
-msgstr ""
+msgstr "para aplicar aos exemplares adicionados à lista de espera."
 
 # Searching
 msgid "searching.pref"
@@ -12727,7 +12723,7 @@ msgstr "data de publicação"
 
 # Searching > Results display > AuthorLinkSortBy
 msgid "searching.pref#AuthorLinkSortBy# default sort field and order specified in defaultSortField or OPACdefaultSortField"
-msgstr ""
+msgstr "campo de classificação padrão e ordem especificada em defaultSortField ou OPACdefaultSortField"
 
 # Searching > Results display > defaultSortField
 # Searching > Results display
@@ -12811,7 +12807,7 @@ msgstr "biblioteca de origem"
 
 # Searching > Features > ESPreventAutoTruncate
 msgid "searching.pref#ESPreventAutoTruncate# List of search fields (separated by | or ,) that should not be autotruncated by Elasticsearch even if <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=QueryAutoTruncate'>QueryAutoTruncate</a> is set to 'Yes':"
-msgstr ""
+msgstr "Lista de campos de busca (separados por | ou ,) que não devem ser truncados automaticamente pelo Elasticsearch, mesmo que <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=QueryAutoTruncate'>QueryAutoTruncate</a> esteja definido como 'Sim':"
 
 # Searching > Features > ElasticsearchCrossFields
 # Searching > Features
@@ -13135,7 +13131,7 @@ msgstr "<br />(O asterisco \"*\" pode ser usado para buscas como: <cite>Har*</ci
 
 # Searching > Features > QueryAutoTruncate
 msgid "searching.pref#QueryAutoTruncate# <strong>NOTE:</strong> Record identifiers (biblionumber, authid) will never be autotruncated."
-msgstr ""
+msgstr "<strong>NOTA:</strong> Os identificadores de registro (biblionumber, authid) nunca serão truncados automaticamente."
 
 # Searching > Features > QueryAutoTruncate
 # Searching > Features
@@ -13546,23 +13542,23 @@ msgstr "resultados por página suspensa em resultados de pesquisa na interface d
 
 # Searching > Features > z3950Status
 msgid "searching.pref#z3950Status# <pre>ccode: [REF,ARC]</pre><br/>  - would mark all REF and ARC collections (Reference and Archives) items as unavailable in Z3950 results.<br/><br/>"
-msgstr ""
+msgstr "<pre>ccode: [REF,ARC]</pre><br/> - marcaria todos os itens das coleções REF e ARC (Referência e Arquivos) como indisponíveis nos resultados do Z3950.<br/><br/>"
 
 # Searching > Features > z3950Status
 msgid "searching.pref#z3950Status# <pre>itype: [REF]<br/>holdingbranch: [REPAIR]</pre><br/>  - would mark all reference items AND items at the REPAIR branch as unavailable."
-msgstr ""
+msgstr "<pre>type: [REF]<br/>holdingbranch: [REPAIR]</pre><br/> - marcaria todos os exemplares de referência E exemplares no branch REPAIR como indisponíveis."
 
 # Searching > Features > z3950Status
 msgid "searching.pref#z3950Status# Define custom rules to show specific items as not available in Z3950. Rules are defined with item database fields as keys and an array of values.<br/>"
-msgstr ""
+msgstr "Defina regras personalizadas para mostrar exemplares específicos como não disponíveis no Z3950. As regras são definidas com campos de banco de dados de exemplares como chaves e uma matriz de valores.<br/>"
 
 # Searching > Features > z3950Status
 msgid "searching.pref#z3950Status# Examples:<br/><br/>"
-msgstr ""
+msgstr "Exemplos:<br/><br/>"
 
 # Searching > Features > z3950Status
 msgid "searching.pref#z3950Status# You can define multiple keys and values, items meeting ANY of the criteria will be marked unavailable:<br/><br/>"
-msgstr ""
+msgstr "Você pode definir várias chaves e valores, os exemplares que atendem a QUALQUER um dos critérios serão marcados como indisponíveis:<br/><br/>"
 
 # Serials
 msgid "serials.pref"
@@ -13697,7 +13693,7 @@ msgstr "Exiba os"
 
 # Serials > Features > SerialsSearchResultsLimit
 msgid "serials.pref#SerialsSearchResultsLimit# first serials when performing an advanced serials search."
-msgstr ""
+msgstr "primeiros seriados ao realizar uma busca avançada de seriados."
 
 # Serials > Features > StaffSerialIssueDisplayCount
 # Serials
