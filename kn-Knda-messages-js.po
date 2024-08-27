@@ -1,9 +1,9 @@
 # Compendium of kn.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.06.00.024\n"
+"Project-Id-Version: Koha 24.06.00.026\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-08-24 03:02+0000\n"
+"POT-Creation-Date: 2024-08-27 03:02+0000\n"
 "PO-Revision-Date: 2023-03-25 14:51+0000\n"
 "Last-Translator: R S Wodeyar <raviwodeyar@gmail.com>\n"
 "Language-Team: Koha Translation Team\n"
@@ -768,7 +768,7 @@ msgid "Resolve"
 msgstr "ಪರಿಹರಿಸು"
 
 #: koha-tmpl/intranet-tmpl/prog/js/checkouts.js:1120
-#: koha-tmpl/intranet-tmpl/prog/js/tables/bookings.js:71
+#: koha-tmpl/intranet-tmpl/prog/js/tables/bookings.js:110
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesFormImport.vue:107
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/KohaTable.vue:89
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsShow.vue:376
@@ -797,7 +797,7 @@ msgstr "ಅಪ್ಡೇಟ್"
 
 #: koha-tmpl/intranet-tmpl/prog/js/checkouts.js:1216
 #: koha-tmpl/intranet-tmpl/prog/js/holds.js:415
-#: koha-tmpl/intranet-tmpl/prog/js/tables/bookings.js:82
+#: koha-tmpl/intranet-tmpl/prog/js/tables/bookings.js:121
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Admin/RecordSources/FormAdd.vue:48
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/AgreementsFormAdd.vue:162
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalPackagesFormAdd.vue:79
@@ -1699,6 +1699,7 @@ msgid "The recall may have already been expired. Please refresh the page."
 msgstr "ಹಿಂಪಡೆಯುವಿಕೆ ಈಗಾಗಲೇ ಅವಧಿ ಮೀರಿರಬಹುದು. ದಯವಿಟ್ಟು ಪುಟವನ್ನು ರಿಫ್ರೆಶ್ ಮಾಡಿ."
 
 #: koha-tmpl/intranet-tmpl/prog/js/recalls.js:34
+#: koha-tmpl/intranet-tmpl/prog/js/tables/bookings.js:48
 msgid "Expired"
 msgstr "ಅವಧಿ ಮುಕ್ತಾಯವಾಗಿದೆ"
 
@@ -1956,11 +1957,30 @@ msgstr "ಫಿಲ್ಟರ್‌ಗಳನ್ನು ನಿಷ್ಕ್ರಿಯ�
 msgid "Activate filters"
 msgstr "ಫಿಲ್ಟರ್‌ಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ"
 
-#: koha-tmpl/intranet-tmpl/prog/js/tables/bookings.js:19
+#: koha-tmpl/intranet-tmpl/prog/js/tables/bookings.js:33
 msgid "Booking ID"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/js/tables/bookings.js:23
+#: koha-tmpl/intranet-tmpl/prog/js/tables/bookings.js:37
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/AgreementLicenses.vue:35
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/AgreementsFormAdd.vue:47
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/AgreementsList.vue:290
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/AgreementsShow.vue:52
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/AgreementsShow.vue:156
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/LicensesFormAdd.vue:71
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/LicensesList.vue:195
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/LicensesShow.vue:56
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProviderDetails.vue:18
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:327
+msgid "Status"
+msgstr "ಸ್ಥಿತಿ"
+
+#: koha-tmpl/intranet-tmpl/prog/js/tables/bookings.js:55
+#, fuzzy
+msgid "Active"
+msgstr "ಕ್ರಮಗಳು"
+
+#: koha-tmpl/intranet-tmpl/prog/js/tables/bookings.js:62
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsEBSCOPackageTitlesList.vue:13
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsEBSCOTitlesList.vue:216
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesList.vue:173
@@ -1968,29 +1988,39 @@ msgstr ""
 msgid "Title"
 msgstr "ಶೀರ್ಷಿಕೆ"
 
-#: koha-tmpl/intranet-tmpl/prog/js/tables/bookings.js:34
+#: koha-tmpl/intranet-tmpl/prog/js/tables/bookings.js:73
 msgid "Item"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/js/tables/bookings.js:37
+#: koha-tmpl/intranet-tmpl/prog/js/tables/bookings.js:76
 #, fuzzy
 msgid "Any item"
 msgstr "ಐಟಂ ಸೇರಿಸಿ"
 
-#: koha-tmpl/intranet-tmpl/prog/js/tables/bookings.js:53
+#: koha-tmpl/intranet-tmpl/prog/js/tables/bookings.js:92
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/AgreementPeriods.vue:20
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesFormAddResources.vue:54
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/LicensesFormAdd.vue:93
 msgid "Start date"
 msgstr "ಆರಂಭದ ದಿನಾಂಕ"
 
-#: koha-tmpl/intranet-tmpl/prog/js/tables/bookings.js:62
+#: koha-tmpl/intranet-tmpl/prog/js/tables/bookings.js:101
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/AgreementPeriods.vue:33
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesFormAddResources.vue:65
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/LicensesFormAdd.vue:103
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:227
 msgid "End date"
 msgstr "ಮುಕ್ತಾಯ ದಿನಾಂಕ "
+
+#: koha-tmpl/intranet-tmpl/prog/js/tables/bookings.js:136
+#, fuzzy
+msgid "Show expired"
+msgstr "ಫಿಲ್ಟರ್‌ಗಳನ್ನು ತೋರಿಸಿ"
+
+#: koha-tmpl/intranet-tmpl/prog/js/tables/bookings.js:137
+#, fuzzy
+msgid "Hide expired"
+msgstr "ಅವಧಿ ಮುಗಿದ ಪ್ರಕಾರ ಫಿಲ್ಟರ್ ಮಾಡಿ"
 
 #: koha-tmpl/intranet-tmpl/prog/js/upload-images.js:71
 msgid "Are you sure you want to delete this cover image?"
@@ -2033,6 +2063,7 @@ msgid "An error occurred while uploading."
 msgstr "ಅಪ್‌ಲೋಡ್ ಮಾಡುವಾಗ ದೋಷ ಸಂಭವಿಸಿದೆ."
 
 #: koha-tmpl/intranet-tmpl/prog/js/upload-images.js:173
+#: koha-tmpl/opac-tmpl/bootstrap/js/barcode-generator.js:25
 msgid "Error:"
 msgstr "ತಪ್ಪು:"
 
@@ -2199,19 +2230,6 @@ msgstr "ಈ ಪರವಾನಗಿಯನ್ನು ತೆಗೆದುಹಾಕಿ"
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/AgreementLicenses.vue:20
 msgid "License"
 msgstr "ಪರವಾನಗಿ"
-
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/AgreementLicenses.vue:35
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/AgreementsFormAdd.vue:47
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/AgreementsList.vue:290
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/AgreementsShow.vue:52
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/AgreementsShow.vue:156
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/LicensesFormAdd.vue:71
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/LicensesList.vue:195
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/LicensesShow.vue:56
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProviderDetails.vue:18
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:327
-msgid "Status"
-msgstr "ಸ್ಥಿತಿ"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/AgreementLicenses.vue:57
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/AgreementsShow.vue:157
