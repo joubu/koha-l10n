@@ -4,8 +4,8 @@ msgstr ""
 "Project-Id-Version: Koha 24.05.03.000\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:28-0300\n"
-"PO-Revision-Date: 2024-07-09 03:39+0000\n"
-"Last-Translator: Urszula <matoga@biblos.pk.edu.pl>\n"
+"PO-Revision-Date: 2024-08-29 03:04+0000\n"
+"Last-Translator: Ilona <szczudlo@biblos.pk.edu.pl>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: pl-PL\n"
 "MIME-Version: 1.0\n"
@@ -491,9 +491,8 @@ msgstr "Wprowadź mapowanie wartości nowego zamówienia z przygotowanego pliku 
 
 # Acquisitions > Policy > MarcItemFieldsToOrder
 # Acquisitions > Policy
-#, fuzzy
 msgid "acquisitions.pref#MarcItemFieldsToOrder# <br/>For example:<br/>holdingbranch: 975$b<br/>itype: 975$9|975$z"
-msgstr "<p>Na przykład:<br/>holdingbranch: 975$b<br/>itype: 975$9|975$z</p>"
+msgstr "<br/>Na przykład:<br/>holdingbranch: 975$b<br/>itype: 975$9|975$z"
 
 # Acquisitions > Policy > MarcItemFieldsToOrder
 msgid "acquisitions.pref#MarcItemFieldsToOrder# <p>If a field is missing or not mapped, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=MarcFieldsToOrder\">MarcFieldsToOrder</a> will be checked and used for that field (except quantity).</p>"
@@ -860,7 +859,7 @@ msgstr "Wymagaj"
 # OPAC > Features > OpacNewsLibrarySelect
 # OPAC > Features
 msgid "admin.pref#ForceLibrarySelection# library selection when logging into the staff interface."
-msgstr "listy bibliotek/filii i ich aktualności w OPAC."
+msgstr "wyboru biblioteki przy logowaniu do interfejsu bibliotekarza."
 
 # Administration > Google OpenID Connect > GoogleOAuth2ClientID
 # Patrons > Notices and notifications > PhoneNotification
@@ -1099,17 +1098,16 @@ msgstr "Nie"
 
 # Administration > Login options > StaffLoginLibraryBasedOnIP
 msgid "admin.pref#StaffLoginLibraryBasedOnIP# Note: If IPs overlap, the first found match will be used."
-msgstr ""
+msgstr "Uwaga: Jeżeli adresy IP się pokrywają, używane będzie pierwsze dopasowanie."
 
 # Administration > Login options > StaffLoginLibraryBasedOnIP
 msgid "admin.pref#StaffLoginLibraryBasedOnIP# Set logged in library for staff by matching their current IP to the library configuration: "
-msgstr ""
+msgstr "Ustawiaj bibliotekarzom bibliotekę logowania, porównując ich aktualny adres IP z ustawieniami biblioteki: "
 
 # OPAC > Suggestions > AnonSuggestions
 # OPAC > Privacy
-#, fuzzy
 msgid "admin.pref#StaffLoginLibraryBasedOnIP# This setting will be overridden by <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=StaffLoginRestrictLibraryByIP\">StaffLoginRestrictLibraryByIP</a> system preference. In the event of multiple libraries with matching IPs, branchcode (alphabetically) will be the tie breaker."
-msgstr "niezalogowanym użytkownikom na wysyłanie propozycji zakupu. Propozycje połączone są z opcją <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=AnonymousPatron\">AnonymousPatron</a>."
+msgstr "To ustawienie będzie będzie traktowane jako mniej ważne niż ustawienie systemowe <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=StaffLoginRestrictLibraryByIP\">StaffLoginRestrictLibraryByIP</a>. Jeżeli będzie kilka bibliotek z pasującymi adresami IP, remisy będzie rozstrzygać pole branchcode (posortowane alfabetycznie)."
 
 # Administration > Login options > AutoLocation
 # Administration > Login options
@@ -1125,7 +1123,7 @@ msgstr "<a href=\"/cgi-bin/koha/admin/branches.pl\">Link do biblioteki</a>"
 
 # Administration > Login options > StaffLoginRestrictLibraryByIP
 msgid "admin.pref#StaffLoginRestrictLibraryByIP# Limit the libraries staff can select at login to those where their computer's IP address is within the library's specified range or to libraries without an IP restriction: "
-msgstr ""
+msgstr "Ogranicz biblioteki, które bibliotekarz może wybrać podczas logowania, do tych, w których adres IP komputera należy do zakresu ustawionego dla biblioteki, lub do bibliotek bez ograniczenia IP: "
 
 # Administration > Login options > SessionRestrictionByIP
 # Administration > Login options
@@ -1135,9 +1133,8 @@ msgstr "Nie"
 
 # Circulation > Checkout policy > HoldsInNoissuesCharge
 # Circulation > Checkout policy
-#, fuzzy
 msgid "admin.pref#StaffLoginRestrictLibraryByIP# Staff can only choose their library at login if they have the \"loggedinlibrary\" permission. This setting will override the <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=StaffLoginLibraryBasedOnIP\">StaffLoginLibraryBasedOnIP</a> system preference. In the event of multiple libraries with matching IPs, branchcode (alphabetically) will be the tie breaker."
-msgstr ", kiedy sumujesz obciążenia za <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=noissuescharge\">noissuescharge</a>."
+msgstr "Bibliotekarz może wybrać bibliotekę podczas logowania, tylko jeżeli ma uprawnienie \"loggedinlibrary\". To ustawienie jest ważniejsze od ustawienia systemowego <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=StaffLoginLibraryBasedOnIP\">StaffLoginLibraryBasedOnIP</a>. Jeżeli będzie kilka bibliotek z pasującymi adresami IP, remisy będzie rozstrzygać pole branchcode (posortowane alfabetycznie)."
 
 # Administration > Login options > SessionRestrictionByIP
 # Administration > Login options
@@ -1616,11 +1613,11 @@ msgstr "9XX"
 # Authorities > General > AutoCreateAuthorities
 # Authorities > General
 msgid "authorities.pref#DefaultAuthorityTab# When viewing authority details default to the"
-msgstr "Podczas przeglądania szczegółów haseł wzorcowych domyślnie wyświetla się"
+msgstr "W szczegółach hasłach wzorcowego wybieraj"
 
 # Authorities > General > DefaultAuthorityTab
 msgid "authorities.pref#DefaultAuthorityTab# tab. If the selected tab does not exist, the view will default to the first tab."
-msgstr "zakładka. Jeżeli wybrana zakładka nie istnieje, domyślnym widokiem będzie pierwsza zakładka."
+msgstr "jako domyślną zakładkę. Jeżeli wybrana zakładka nie istnieje, wybrana będzie pierwsza zakładka."
 
 # Authorities > General > GenerateAuthorityField667
 # OPAC > Privacy
@@ -2246,7 +2243,7 @@ msgstr "wyświetli:"
 # Cataloging > Record structure > NewItemsDefaultLocation
 # Cataloging > Record structure
 msgid "cataloguing.pref#NewItemsDefaultLocation# (should be a <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOC\">location code</a>, or blank to disable)."
-msgstr "(powinien to być <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOC\">kod lokalizacji</a> lub pusty, aby wyłączyć)."
+msgstr "(podaj <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOC\">kod lokalizacji</a> albo pozostaw puste, jeśli chcesz wyłączyć opcję)."
 
 # Cataloging > Record structure > NewItemsDefaultLocation
 # Cataloging > Record structure
@@ -2280,7 +2277,7 @@ msgstr "(Pozostaw puste, jeśli nie chcesz używać tej opcji. Zdefiniuj zakres 
 
 # Cataloging > Display > OpacSuppression
 msgid "cataloguing.pref#OpacSuppression# <br /> A custom message can be shown on the redirect page for suppressed bibliographic records by creating an <a href='/cgi-bin/koha/tools/additional-contents.pl?category=html_customizations'>HTML customization</a> in the OpacSuppressionMessage region."
-msgstr "<br/>Na stronie przekierowania dla zawieszonych rekordów bibliograficznych można wyświetlić niestandardowy komunikat, tworząc <a href='/cgi-bin/koha/tools/additional-contents.pl?category=html_customizations'>HTML customization</a> w OpacSuppressionMessage."
+msgstr "<br />Można skonfigurować komunikat wyświetlany na stronie, na którą następuje przekierowanie z ukrytego rekordu, przez stworzenie <a href='/cgi-bin/koha/tools/additional-contents.pl?category=html_customizations'>dostosowania HTML</a> dla lokalizacji OpacSuppressionMessage."
 
 # Cataloging > Display > OpacSuppression
 # Cataloging > Display
