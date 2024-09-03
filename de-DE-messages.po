@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Koha 24.06.00.026\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-08-31 03:03+0000\n"
+"POT-Creation-Date: 2024-09-03 03:01+0000\n"
 "PO-Revision-Date: 2024-08-23 03:00+0000\n"
 "Last-Translator: Christian Stelzenmüller <christian.stelzenmueller@bsz-bw.de>\n"
 "Language-Team: Koha Translation Team\n"
@@ -4190,6 +4190,27 @@ msgstr "Reports"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/rotating_collections/editCollections.tt:17
 #: koha-tmpl/intranet-tmpl/prog/en/modules/rotating_collections/rotatingCollections.tt:10
 #: koha-tmpl/intranet-tmpl/prog/en/modules/rotating_collections/transferCollection.tt:12
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/acqui-search-result.tt:8
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/acqui-search.tt:7
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/checkexpiration.tt:10
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:15
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/result.tt:8
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/routing-preview-slip.tt:9
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/routing-preview.tt:9
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/routing.tt:16
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-collection.tt:14
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-edit.tt:13
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-home.tt:11
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:14
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-add.tt:18
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-batchedit.tt:12
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-bib-search.tt:7
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-detail.tt:18
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-frequencies.tt:15
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-history.tt:10
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-numberpatterns.tt:14
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-renew.tt:15
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/viewalerts.tt:8
 #: koha-tmpl/intranet-tmpl/prog/en/modules/suggestion/suggestion.tt:24
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tags/list.tt:12
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tags/review.tt:17
@@ -4739,6 +4760,8 @@ msgstr "Bestellpostensuche"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/addbooks.tt:10
 #: koha-tmpl/intranet-tmpl/prog/en/modules/labels/result.tt:36
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/member.tt:19
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/result.tt:6
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:12
 msgid "Search results"
 msgstr "Suchergebnisse"
 
@@ -6143,6 +6166,7 @@ msgid "Authority search results"
 msgstr "Suchergebnisse in Normdaten"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/basket/basket.tt:32
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-basket.tt:14
 msgid "Your cart"
 msgstr "Ihr Korb"
 
@@ -6200,6 +6224,7 @@ msgid "MARC details for {title}"
 msgstr "MARC-Details zu {title}"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/advsearch.tt:9
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-advsearch.tt:9
 msgid "Advanced search"
 msgstr "Erweiterte Suche"
 
@@ -6999,6 +7024,7 @@ msgstr "Exemplare hinzufügen"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/course_reserves/course-reserves.tt:9
 #: koha-tmpl/intranet-tmpl/prog/en/modules/course_reserves/course.tt:12
 #: koha-tmpl/intranet-tmpl/prog/en/modules/course_reserves/invalid-course.tt:6
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-reserves.tt:10
 msgid "Course reserves"
 msgstr "Semesterapparate"
 
@@ -7034,7 +7060,7 @@ msgstr "Kursdetails für {course_name}"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/course_reserves/course-details.tt:89
 #: koha-tmpl/intranet-tmpl/prog/en/modules/course_reserves/course-reserves.tt:55
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-reserves.tt:38
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-reserves.tt:41
 msgctxt "Semester"
 msgid "Term"
 msgstr "Semester"
@@ -7050,7 +7076,7 @@ msgstr "Neuer Kurs"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/course_reserves/course.tt:107
 #: koha-tmpl/intranet-tmpl/prog/en/modules/course_reserves/course.tt:120
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:37
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:41
 msgctxt "Semester"
 msgid "Term:"
 msgstr "Semester:"
@@ -7659,6 +7685,7 @@ msgstr "Rückrufe"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/picture-upload.tt:8
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/upload.tt:17
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/viewlog.tt:13
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-authoritiessearchresultlist.tt:44
 msgid "Results"
 msgstr "Ergebnisse"
 
@@ -7872,9 +7899,177 @@ msgstr "Sammlung transferieren"
 msgid "Transfer collection '{collection_title}'"
 msgstr "Sammlung '{collection_title}' transferieren"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/routing.tt:146
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/acqui-search-result.tt:6
+#, fuzzy
+msgid "Vendor search results"
+msgstr "Suchergebnisse in Normdaten"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/acqui-search-result.tt:7
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/acqui-search.tt:6
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/checkexpiration.tt:9
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:14
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/result.tt:7
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/routing-preview-slip.tt:8
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/routing-preview.tt:8
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/routing.tt:15
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-collection.tt:13
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-edit.tt:12
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:13
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-add.tt:17
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-batchedit.tt:11
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-bib-search.tt:6
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-detail.tt:17
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-frequencies.tt:14
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-history.tt:9
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-numberpatterns.tt:13
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-renew.tt:14
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/viewalerts.tt:7
+msgid "Serials"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/acqui-search.tt:5
+#, fuzzy
+msgid "Search for vendor"
+msgstr "Suche nach Lieferanten {vendor}"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/checkexpiration.tt:8
+#, fuzzy
+msgid "Check expiration"
+msgstr "Dublettenprüfung für Benutzer"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/checkexpiration.tt:81
+#, perl-brace-format
+msgid "Your search returned 1 subscription expiring before {date}"
+msgid_plural "Your search returned {count} subscriptions expiring before {date}"
+msgstr[0] ""
+msgstr[1] ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:11
+#, fuzzy, perl-brace-format
+msgid "Claims for {vendor}"
+msgstr "Vereinbarungen für {vendor}"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:13
+msgid "Claims"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/routing-preview-slip.tt:7
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/routing-preview-slip.tt:19
+#, fuzzy, perl-brace-format
+msgid "Routing slip for {title}"
+msgstr "Details zu {title}"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/routing-preview.tt:6
+#, fuzzy
+msgid "Preview routing list"
+msgstr "Benachrichtigungsvorschau"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/routing.tt:10
+#, fuzzy
+msgid "New routing list"
+msgstr "Neue Benutzerliste"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/routing.tt:12
+#, fuzzy
+msgid "Modify routing list"
+msgstr "Nachrichteneintrag bearbeiten"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/routing.tt:156
 msgid "Add recipients"
 msgstr "Empfänger hinzufügen"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-collection.tt:11
+#, fuzzy
+msgid "Serial collection information"
+msgstr "Information zum Band"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-edit.tt:7
+#, fuzzy
+msgid "Serial edition"
+msgstr "Band/Heft"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-home.tt:10
+#, fuzzy, perl-brace-format
+msgid "Serials {biblionumber}"
+msgstr "(Titelsatz {biblionumber})"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-add.tt:12
+#, fuzzy
+msgid "Modify subscription"
+msgstr "Abonnement"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-add.tt:15
+#, fuzzy
+msgid "New subscription"
+msgstr "Abonnement"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-batchedit.tt:10
+#, fuzzy
+msgid "Batch edit"
+msgstr "Stapel"
+
+# Added <span class="patrons-length"></span> patrons to<a></a>
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-bib-search.tt:5
+#, fuzzy
+msgid "Catalog search"
+msgstr "Benutzersuche"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-detail.tt:15
+#, fuzzy
+msgid "Subscription details"
+msgstr "Abo-ID (intern)"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-frequencies.tt:8
+#, fuzzy
+msgid "New frequency"
+msgstr "Neue Währung"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-frequencies.tt:10
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-frequencies.tt:49
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-frequencies.tt:70
+#, fuzzy, perl-brace-format
+msgid "Modify frequency '{description}'"
+msgstr "Sortierregel '{description}' bearbeiten"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-frequencies.tt:13
+msgid "Frequencies"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-history.tt:7
+#, fuzzy
+msgid "Subscription history"
+msgstr "Umlauflisten von"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-numberpatterns.tt:8
+#, fuzzy
+msgid "New numbering pattern"
+msgstr "Exemplarnummer (intern)"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-numberpatterns.tt:10
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-numberpatterns.tt:40
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-numberpatterns.tt:65
+#, perl-brace-format
+msgid "Modify numbering pattern '{pattern}'"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-numberpatterns.tt:12
+#, fuzzy
+msgid "Numbering patterns"
+msgstr "Anzahl Seiten"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-renew.tt:9
+#, fuzzy
+msgid "Renew subscription"
+msgstr "Abonnement"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-renew.tt:12
+#, fuzzy
+msgid "Renew subscriptions"
+msgstr "Abonnement"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/viewalerts.tt:5
+msgid "Alert subscribers"
+msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/suggestion/suggestion.tt:15
 #, perl-brace-format
@@ -8422,6 +8617,15 @@ msgctxt "Request to cancel hold button"
 msgid "Request to cancel"
 msgstr "Stornierung anfragen"
 
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/html_helpers.inc:174
+#, fuzzy, perl-brace-format
+msgid "{library} catalog"
+msgstr "Kalender für {library}"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/html_helpers.inc:176
+msgid "Koha online catalog"
+msgstr ""
+
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:197
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:199
 msgid "Search the catalog by keyword"
@@ -8557,11 +8761,163 @@ msgstr "Weniger Sammlungen anzeigen"
 msgid "Show fewer languages"
 msgstr "Weniger Sprachen anzeigen"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-authoritiessearchresultlist.tt:118
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/errors/errorpage.tt:9
+msgid "An error has occurred"
+msgstr ""
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/ilsdi.tt:10
+msgid "GetAvailability"
+msgstr ""
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/ilsdi.tt:12
+#, fuzzy
+msgid "GetRecords"
+msgstr "Titel #"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/ilsdi.tt:14
+#, fuzzy
+msgid "GetAuthorityRecords"
+msgstr "Normdaten"
+
+# Added <span class="patrons-length"></span> patrons to<a></a>
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/ilsdi.tt:16
+#, fuzzy
+msgid "LookupPatron"
+msgstr "Benutzer"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/ilsdi.tt:18
+#, fuzzy
+msgid "AuthenticatePatron"
+msgstr "Authentifizierungsmethode"
+
+# Added <span class="patrons-length"></span> patrons to<a></a>
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/ilsdi.tt:20
+#, fuzzy
+msgid "GetPatronInfo"
+msgstr "Benutzer"
+
+# Added <span class="patrons-length"></span> patrons to<a></a>
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/ilsdi.tt:22
+#, fuzzy
+msgid "GetPatronStatus"
+msgstr "Benutzer"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/ilsdi.tt:24
+msgid "GetServices"
+msgstr ""
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/ilsdi.tt:26
+msgid "RenewLoan"
+msgstr ""
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/ilsdi.tt:28
+#, fuzzy
+msgid "HoldTitle"
+msgstr "Titel"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/ilsdi.tt:30
+#, fuzzy
+msgid "HoldItem"
+msgstr "Vormerkung"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/ilsdi.tt:32
+#, fuzzy
+msgid "CancelHold"
+msgstr "Stornieren"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/ilsdi.tt:34
+msgid "ILS-DI"
+msgstr ""
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/maintenance.tt:12
+#, fuzzy
+msgid "System maintenance"
+msgstr "Systemparameter"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-ISBDdetail.tt:7
+#, fuzzy, perl-brace-format
+msgid "ISBD view for: {title}"
+msgstr "ISBD für {title}"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-ISBDdetail.tt:19
+#, fuzzy, perl-brace-format
+msgid "ISBD view for {title}"
+msgstr "ISBD für {title}"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-MARCdetail.tt:7
+#, fuzzy, perl-brace-format
+msgid "MARC view for: {title}"
+msgstr "MARC-Details zu {title}"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-account.tt:16
+#, fuzzy
+msgid "Your charges"
+msgstr "Ihr Korb"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-addbybiblionumber.tt:6
+#, fuzzy
+msgid "Add to your list"
+msgstr "Zur Liste hinzufügen"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-alert-subscribe.tt:8
+#, fuzzy
+msgid "Subscribe to a subscription alert"
+msgstr "Abonnementstatistik"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-alert-subscribe.tt:10
+#, fuzzy
+msgid "Unsubscribe from a subscription alert"
+msgstr "Bestellposten für ein Abonnement anlegen"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth-MARCdetail.tt:12
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth-MARCdetail.tt:38
+#, fuzzy
+msgid "MARC view"
+msgstr "MARC-Import"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth-detail.tt:16
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-authorities-home.tt:10
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-authoritiessearchresultlist.tt:45
+#, fuzzy
+msgid "Authority search"
+msgstr "Suchergebnisse in Normdaten"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth.tt:12
+#, fuzzy
+msgid "Log in to your account"
+msgstr "In Koha anmelden"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth.tt:14
+#, fuzzy
+msgid "Catalog login disabled"
+msgstr "Plugins sind deaktiviert"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-authoritiessearchresultlist.tt:124
 msgid "record"
 msgid_plural "records"
 msgstr[0] "Titel"
 msgstr[1] "Titel"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-blocked.tt:8
+#, fuzzy
+msgid "Record blocked"
+msgstr "Datenquellen"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-browse.tt:11
+#, fuzzy
+msgid "Browse search"
+msgstr "Bestellpostensuche"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-browser.tt:10
+msgid "Browse our catalog"
+msgstr ""
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:13
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:29
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:38
+#, fuzzy, perl-brace-format
+msgid "Course reserves for '{course_name}'"
+msgstr "Kursdetails für {course_name}"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:240
 msgid "checkout"
@@ -8622,9 +8978,6 @@ msgstr "Divers:"
 #~ msgid "Illustrations"
 #~ msgstr "Illustrationen"
 
-#~ msgid "Item number (internal)"
-#~ msgstr "Exemplarnummer (intern)"
-
 #~ msgid "Itemtype"
 #~ msgstr "Medientyp"
 
@@ -8634,10 +8987,6 @@ msgstr "Divers:"
 #, perl-brace-format
 #~ msgid "Modify system preference '{searchfield}'"
 #~ msgstr "Systemparameter '{searchfield}' bearbeiten"
-
-# Added <span class="patrons-length"></span> patrons to<a></a>
-#~ msgid "Patron search"
-#~ msgstr "Benutzersuche"
 
 #~ msgctxt "citations"
 #~ msgid "Quotes"
