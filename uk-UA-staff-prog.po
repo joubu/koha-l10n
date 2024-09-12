@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 23.11.08.001\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-09-11 03:10+0000\n"
-"PO-Revision-Date: 2024-06-25 03:10+0000\n"
+"PO-Revision-Date: 2024-09-13 04:11+0000\n"
 "Last-Translator: Serhij Dubyk <dubyk@ukr.net>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: uk-UA\n"
@@ -12,7 +12,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Weblate 5.5.5\n"
+"X-Generator: Weblate 5.6.2\n"
 "X-Pootle-Revision: 1\n"
 "X-Pootle-Path: /uk/22.11/uk-UA-staff-prog.po\n"
 "X-POOTLE-MTIME: 1699367296.799426\n"
@@ -11913,7 +11913,7 @@ msgstr "Користувача не створено, введений паро�
 #: koha-tmpl/intranet-tmpl/prog/en/includes/onboarding_messages.inc:32
 #, c-format
 msgid "The patron has not been created the entered password was too weak, must contain at least one uppercase, and lower case letter and one number"
-msgstr "Користувача не створено, введений пароль занадто слабкий, повинен містити принаймні одну велику й малу літери та одну цифру."
+msgstr "Користувача не створено, введений пароль занадто слабкий, повинен містити принаймні одну ВЕЛИКУ й малу латинські літери та одну цифру"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/onboarding_messages.inc:34
 #, c-format
@@ -11957,12 +11957,12 @@ msgstr "Пароль містить початкові та/або кінцев�
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/includes/password_check.inc:3
 msgid "Password must contain at least %s characters"
-msgstr "Пароль повинен складатися принаймні з %s символів"
+msgstr "Пароль повинен містити принаймні %s латинських символів"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/includes/password_check.inc:3
 msgid "Password must contain at least %s characters, including UPPERCASE, lowercase and numbers"
-msgstr "Пароль повинен складатися принаймні з %s символів, включаючи ВЕРХНІЙ і нижній регістр та цифри"
+msgstr "Пароль повинен містити принаймні %s латинських символів, включаючи ВЕРХНІЙ й нижній регістр та цифри"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/includes/password_check.inc:3
@@ -30417,9 +30417,9 @@ msgid "Library deleted successfully."
 msgstr "Бібліотеку/підрозділ успішно вилучено."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/branches.tt:98
-#, fuzzy, c-format
+#, c-format
 msgid "This library cannot be deleted. Patrons or items are still using it"
-msgstr "Цей примірник не можна продовжити, це видача на місці"
+msgstr "Ця бібліотека/підрозділ не можуть бути вилучені. Користувачі або примірники все ще їх використовують"
 
 #. %1$s:  m.data.patrons_count | html 
 #. %2$s:  m.data.items_count | html 
@@ -30430,9 +30430,9 @@ msgstr "%s Завжди додавати примірники"
 
 #. %1$s:  m.data.patrons_count | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/branches.tt:102
-#, fuzzy, c-format
+#, c-format
 msgid "(%s patrons)."
-msgstr "Додаємо користувачів"
+msgstr "(користувачі: %s)."
 
 #. %1$s:  m.data.items_count | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/branches.tt:104
@@ -44729,9 +44729,9 @@ msgstr "Видача на місці"
 #. %6$s:  END 
 #. %7$s:  issue.date_due | $KohaDates as_due_date => 1 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:858
-#, fuzzy, c-format
+#, c-format
 msgid "%s (%s). %s %s %s. %s Due on %s "
-msgstr "%s %s %s %s %s %s %s Перейти до: %s "
+msgstr "%s (%s). %s %s %s. %s Термін повернення: %s "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:858
 #, c-format
@@ -44790,9 +44790,9 @@ msgstr "Бібліотека / підрозділ: %s"
 
 #. %1$s:  INCLUDE 'patron-title.inc' 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation_batch_checkouts.tt:36
-#, fuzzy, c-format
+#, c-format
 msgid "Check out to %s"
-msgstr "Видано, дата"
+msgstr "Видача користувачу: %s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation_batch_checkouts.tt:61
 #, c-format
@@ -45001,9 +45001,9 @@ msgstr "Штрих-код „%s“ не знайдений. "
 
 #. %1$s:  checkout_info.issue.date_due | $KohaDates as_due_date => 1 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation_batch_checkouts.tt:311
-#, fuzzy, c-format
+#, c-format
 msgid "Due on %s"
-msgstr "Повернення %s"
+msgstr "Термін повернення: %s"
 
 #. INPUT type=submit
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation_batch_checkouts.tt:331
@@ -51352,7 +51352,7 @@ msgstr "Пароль повинен складатися принаймні з %
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:163
 #, c-format
 msgid "Password must contain at least one digit, one lowercase and one uppercase."
-msgstr "Пароль повинен містити принаймні одну цифру, одну малу і одну велику літери."
+msgstr "Пароль повинен містити принаймні одну цифру, одну малу і одну велику латинські літери."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/member-password.tt:73
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:166
