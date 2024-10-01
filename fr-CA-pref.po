@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 24.05.03.003\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:13-0300\n"
-"PO-Revision-Date: 2024-09-19 03:06+0000\n"
+"PO-Revision-Date: 2024-10-02 03:05+0000\n"
 "Last-Translator: Caroline Cyr-La-Rose <caroline.cyr-la-rose@inlibro.com>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: fr-CA\n"
@@ -3408,27 +3408,23 @@ msgstr "Les articles peuvent être demandés dans les formats suivants :"
 
 # Circulation > Return claims > ClaimReturnedLostValue
 # Circulation > Return claims
-#, fuzzy
 msgid "circulation.pref#AutoClaimReturnStatusOnCheckin# Automatically resolve the claim and change the resolution to the <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=RETURN_CLAIM_RESOLUTION\">RETURN_CLAIM_RESOLUTION</a> authorized value"
-msgstr "Utiliser la valeur autorisée <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOST\">LOST</a>"
+msgstr "Résoudre automatiquement la déclaration de retour et changer la résolution pour la valeur autorisée <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=RETURN_CLAIM_RESOLUTION\">RETURN_CLAIM_RESOLUTION</a>"
 
 # Circulation > Return claims > ClaimReturnedChargeFee
 # Circulation > Return claims
-#, fuzzy
 msgid "circulation.pref#AutoClaimReturnStatusOnCheckin# upon check in."
-msgstr " ."
+msgstr "au moment du retour."
 
 # Circulation > Return claims > ClaimReturnedLostValue
 # Circulation > Return claims
-#, fuzzy
 msgid "circulation.pref#AutoClaimReturnStatusOnCheckout# Automatically resolve the claim and change the resolution to the <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=RETURN_CLAIM_RESOLUTION\">RETURN_CLAIM_RESOLUTION</a> authorized value"
-msgstr "Utiliser la valeur autorisée <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOST\">LOST</a>"
+msgstr "Résoudre automatiquement la déclaration de retour et changer la résolution pour la valeur autorisée <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=RETURN_CLAIM_RESOLUTION\">RETURN_CLAIM_RESOLUTION</a>"
 
 # Circulation > Checkout policy > RecordStaffUserOnCheckout
 # Circulation > Interface
-#, fuzzy
 msgid "circulation.pref#AutoClaimReturnStatusOnCheckout# upon check out."
-msgstr "ne pas enregistrer"
+msgstr "au moment du prêt."
 
 # Circulation > Patron restrictions > AutoRemoveOverduesRestrictions
 # Circulation > Checkout policy
@@ -4049,9 +4045,8 @@ msgstr "<br>Laisser ce champ vide si vous ne voulez pas facturer les documents p
 
 # Circulation > Checkout policy > DefaultLongOverdueChargeValue
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverdueChargeValue# Charge a lost item to the patron's account when the <a href='/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOST'>LOST</a> value of the item changes to:"
-msgstr "Facturer les exemplaires perdus aux utilisateurs quand la valeur LOST de l'exemplaire passe à :"
+msgstr "Facturer les exemplaires perdus aux utilisateurs quand la <a href='/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOST'>valeur LOST</a> de l'exemplaire passe à :"
 
 # Circulation > Checkout policy > DefaultLongOverdueLostValue
 # Circulation > Checkout policy
@@ -4061,23 +4056,21 @@ msgstr "<br>(Utilisée lorsque le script longoverdue.pl est exécuté sans le pa
 # Circulation > Checkout policy > DefaultLongOverdueLostValue
 # Circulation > Checkout policy
 msgid "circulation.pref#DefaultLongOverdueLostValue# <br><strong>NOTE:</strong> This system preference requires the <code>misc/cronjobs/longoverdue.pl</code> cronjob. Ask your system administrator to schedule it."
-msgstr "<br><strong>NOTE :</strong> Cette préférence système nécessite la tâche (cronjob) <code>misc/cronjobs/longoverdue.pl</code>. Demandez à votre gestionnaire de système de la planifier."
+msgstr "<br><strong>NOTE :</strong> Cette préférence système nécessite la tâche (cron job) <code>misc/cronjobs/longoverdue.pl</code>. Demandez à votre gestionnaire de système de la planifier."
 
 # Circulation > Checkout policy > DefaultLongOverdueLostValue
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverdueLostValue# <br>Example: [1] [30] Sets an item to the <a href='/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOST'>LOST</a> value 1 when it has been overdue for more than 30 days."
-msgstr "<br>Par exemple, [1] [30] va changer la valeur LOST à 1 lorsque l'exemplaire est en retard depuis plus de 30 jours."
+msgstr "<br>Par exemple, [1] [30] change la <a href='/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOST'>valeur LOST</a> pour 1 lorsque l'exemplaire est en retard depuis plus de 30 jours."
 
 # Circulation > Checkout policy > DefaultLongOverdueLostValue
 # Circulation > Checkout policy
 msgid "circulation.pref#DefaultLongOverdueLostValue# <br>WARNING — These preferences will activate the automatic item loss process. Leave these fields empty if you don't want to activate this feature."
-msgstr "<br>Attention : Ces préférences activent le processus de traitement automatique des pertes d'exemplaire. Laissez ces champs vides si vous ne voulez pas activer cette fonctionnalité."
+msgstr "<br>ATTENTION : Ces préférences activent le changement automatique de statut perdu des exemplaires très en retard. Laissez ces champs vides si vous ne voulez pas activer cette fonctionnalité."
 
 # Circulation > Item bundles > BundleLostValue
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverdueLostValue# By default, set the <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOST\">LOST</a> value of an item to"
-msgstr "Utiliser la valeur autorisée <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOST\">LOST</a>"
+msgstr "Par défaut, changer la <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOST\"> valeur LOST</a> d'un exemplaire pour"
 
 # Circulation > Checkout policy > DefaultLongOverdueLostValue
 # Circulation > Checkout policy
@@ -4087,59 +4080,51 @@ msgstr "jours."
 # Circulation > Checkout policy > DefaultLongOverdueLostValue
 # Circulation > Checkout policy
 msgid "circulation.pref#DefaultLongOverdueLostValue# when the item has been overdue for more than"
-msgstr "quand les exemplaires sont en retard depuis plus de"
+msgstr "lorsque l'exemplaire est en retard depuis plus de"
 
 # Circulation > Checkout policy > DefaultLongOverdueSkipLostStatuses
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>"
-msgstr "."
+msgstr "<br>"
 
 # Circulation > Checkout policy > DefaultLongOverdueChargeValue
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>(Used when the longoverdue.pl script is called without the --category parameter)"
-msgstr "<br>(Utilisée lorsque le script longoverdue.pl est exécuté sans le paramètre --charge)"
+msgstr "<br>(Utilisée lorsque le script longoverdue.pl est exécuté sans le paramètre --category)"
 
 # Circulation > Checkout policy > DefaultLongOverdueChargeValue
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>(Used when the longoverdue.pl script is called without the --skip-category parameter)"
-msgstr "<br>(Utilisée lorsque le script longoverdue.pl est exécuté sans le paramètre --charge)"
+msgstr "<br>(Utilisée lorsque le script longoverdue.pl est exécuté sans le paramètre --skip-category)"
 
 # Circulation > Checkout policy > DefaultLongOverdueChargeValue
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverduePatronCategories# <br><strong>NOTE:</strong> This system preference requires the <code>misc/cronjobs/longoverdue.pl</code> cronjob. Ask your system administrator to schedule it."
-msgstr "<br><strong>NOTE :</strong> Cette préférence système nécessite la tâche (cronjob) <code>misc/cronjobs/longoverdue.pl</code>. Demandez à votre gestionnaire de système de la planifier."
+msgstr "<br><strong>NOTE :</strong> Cette préférence système nécessite la tâche (cron job) <code>misc/cronjobs/longoverdue.pl</code>. Demandez à votre gestionnaire de système de la planifier."
 
 # Circulation > Checkout policy > DefaultLongOverdueChargeValue
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>Leave this field empty if you want to process overdues for all patron categories."
-msgstr "<br>Laisser ce champ vide si vous ne voulez pas facturer les documents perdus aux utilisateurs."
+msgstr "<br>Laisser ce champ vide si vous ne voulez traiter les longs retards des utilisateurs de toutes les catégories."
 
 # Circulation > Checkout policy > DefaultLongOverduePatronCategories
 msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>WARNING - This preference overrides the DefaultLongOverduePatronCategories preference, so the DefaultLongOverduePatronCategories filter will not take effect."
-msgstr ""
+msgstr "<br>ATTENTION - Cette préférence outrepasse la préférence DefaultLongOverduePatronCategories, les valeurs dans cette préférence seront ignorées."
 
 # Circulation > Checkout policy > DefaultLongOverdueLostValue
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>WARNING — This preference will be active only if DefaultLongOverdueSkipPatronCategories is empty."
-msgstr "<br>Attention : Ces préférences activent le processus de traitement automatique des pertes d'exemplaire. Laissez ces champs vides si vous ne voulez pas activer cette fonctionnalité."
+msgstr "<br>ATTENTION : Cette préférence ne sera active que si DefaultLongOverdueSkipPatronCategories est vide."
 
 # Circulation > Checkout policy > DefaultLongOverdueLostValue
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverduePatronCategories# Set the default patron categories to <i>not</i> receive overdues to"
-msgstr "Par défaut, fixer la valeur de LOST à"
+msgstr "Par défaut, les longs retards de ces catégories d'utilisateurs ne seront <i>pas</i> traités"
 
 # Circulation > Checkout policy > DefaultLongOverdueLostValue
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverduePatronCategories# Set the default patron categories to receive overdues to"
-msgstr "Par défaut, fixer la valeur de LOST à"
+msgstr "Par défaut, seuls les longs retards de ces catégories d'utilisateurs seront traités"
 
 # Circulation > Checkout policy > DefaultLongOverdueSkipLostStatuses
 # Circulation > Checkout policy
@@ -4148,9 +4133,8 @@ msgstr "."
 
 # Circulation > Checkout policy > DefaultLongOverdueSkipLostStatuses
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverdueSkipLostStatuses# <br>Leave this field empty if you don't want to skip any <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOST\">LOST</a> statuses."
-msgstr "<br>Laisser ce paramètre vide pour ne pas ignorer de statuts perdu."
+msgstr "<br>Laisser ce paramètre vide pour ne pas ignorer de <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOST\">statut LOST</a>."
 
 # Circulation > Checkout policy > DefaultLongOverdueSkipLostStatuses
 # Circulation > Checkout policy
@@ -4159,9 +4143,8 @@ msgstr "<br>Entrer une liste de valeurs, séparées par des virgules, par exempl
 
 # Circulation > Checkout policy > DefaultLongOverdueSkipLostStatuses
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverdueSkipLostStatuses# When using the automatic item loss process, skip items with <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOST\">LOST</a> values matching any of"
-msgstr "Lorsque processus de traitement automatique des pertes d'exemplaires est activé, ignorer les exemplaires dont le statut perdu est parmi les suivants"
+msgstr "Lorsque processus de traitement automatique des longs retards est activé, ignorer les exemplaires dont la <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOST\">valeur LOST</a> est parmi les suivantes"
 
 # Circulation > Interface > DisplayClearScreenButton
 # Circulation > Interface
@@ -5405,9 +5388,8 @@ msgstr "le retour d'exemplaires par les utilisateurs via le module de prêt en l
 
 # Circulation > Batch checkout > BatchCheckoutsValidCategories
 # Circulation > Batch checkout
-#, fuzzy
 msgid "circulation.pref#SCOBatchCheckoutsValidCategories# Patron categories allowed to check out in a batch while logged into the self checkout system:"
-msgstr "Les utilisateurs des catégories suivantes ont le droit d'emprunter en lot :"
+msgstr "Les utilisateurs des catégories suivantes ont le droit d'emprunter en lot lorsqu'ils sont connectés au système de prêt en libre service :"
 
 # Circulation > Interface > ShowAllCheckins
 # Circulation > Interface
@@ -10438,17 +10420,17 @@ msgstr "<br><strong>ATTENTION : N'utilisez pas une catégorie d'utilisateurs ré
 
 # OPAC > Self registration and modification > PatronSelfRegistrationDefaultCategory
 msgid "opac.pref#PatronSelfRegistrationDefaultCategory# <br>If the <code>misc/cronjobs/cleanup_database.pl</code> cronjob is setup to delete unverified and unfinished OPAC self registrations, it will permanently and unrecoverably delete all patrons that have registered more than <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=PatronSelfRegistrationExpireTemporaryAccountsDelay'>PatronSelfRegistrationExpireTemporaryAccountsDelay</a> days ago (unless that delay is empty or zero)."
-msgstr "<br>Si la tâche (cronjob) <code>misc/cronjobs/cleanup_database.pl</code> est paramétrée pour supprimer les inscriptions non vérifiées et non terminées, cela supprimera de manière permanente et irrémédiable les utilisateurs qui se sont inscrits depuis plus que le nombre de jours dans la préférence <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=PatronSelfRegistrationExpireTemporaryAccountsDelay'>PatronSelfRegistrationExpireTemporaryAccountsDelay</a> jours (à moins que cette valeur soit vide ou à 0)."
+msgstr "<br>Si la tâche (cron job) <code>misc/cronjobs/cleanup_database.pl</code> est paramétrée pour supprimer les inscriptions non vérifiées et non terminées, cela supprimera de manière permanente et irrémédiable les utilisateurs qui se sont inscrits depuis plus que le nombre de jours dans la préférence <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=PatronSelfRegistrationExpireTemporaryAccountsDelay'>PatronSelfRegistrationExpireTemporaryAccountsDelay</a> (à moins que cette valeur soit vide ou 0)."
 
 # OPAC > Self registration and modification > PatronSelfRegistrationDefaultCategory
 # OPAC > Self registration and modification
 msgid "opac.pref#PatronSelfRegistrationDefaultCategory# Use"
-msgstr "Utiliser"
+msgstr "Utiliser la catégorie d'utilisateurs"
 
 # OPAC > Self registration and modification > PatronSelfRegistrationDefaultCategory
 # OPAC > Self registration and modification
 msgid "opac.pref#PatronSelfRegistrationDefaultCategory# as the default patron category for patrons registered via the OPAC."
-msgstr "comme catégorie d'utilisateur par défaut pour les utilisateurs enregistrés à partir de l'OPAC."
+msgstr "comme catégorie d'utilisateurs par défaut pour les utilisateurs inscrits à partir de l'OPAC."
 
 # OPAC > Self registration and modification > PatronSelfRegistrationEmailMustBeUnique
 # OPAC > Self registration and modification
