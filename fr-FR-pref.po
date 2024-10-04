@@ -4,8 +4,8 @@ msgstr ""
 "Project-Id-Version: Koha 24.06.00.035\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:13-0300\n"
-"PO-Revision-Date: 2024-09-27 03:00+0000\n"
-"Last-Translator: mathsaby <mathsabypro@gmail.com>\n"
+"PO-Revision-Date: 2024-10-05 03:00+0000\n"
+"Last-Translator: Emmanuel Bétemps <e.betemps@gmail.com>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: fr-FR\n"
 "MIME-Version: 1.0\n"
@@ -1103,11 +1103,11 @@ msgstr "Non"
 
 # Administration > Login options > StaffLoginLibraryBasedOnIP
 msgid "admin.pref#StaffLoginLibraryBasedOnIP# Note: If IPs overlap, the first found match will be used."
-msgstr "Note : si plusieurs IP se chevauchent, la première adresse correspondant sera utilisée."
+msgstr "Note : en cas de chevauchement d'adresse IP, la première correspondance trouvée sera utilisée."
 
 # Administration > Login options > StaffLoginLibraryBasedOnIP
 msgid "admin.pref#StaffLoginLibraryBasedOnIP# Set logged in library for staff by matching their current IP to the library configuration: "
-msgstr "Paramétrer la connexion des bibliothécaires à une bibliothèque en faisant correspondre leur adresse IP actuelle avec la configuration de la bibliothèque : "
+msgstr "Choisir la connexion des bibliothécaires à la bibliothèque en faisant correspondre leur adresse IP actuelle avec la configuration de la bibliothèque : "
 
 # OPAC > Suggestions > AnonSuggestions
 # OPAC > Privacy
@@ -3752,9 +3752,8 @@ msgstr "réinitialiser l'écran"
 
 # Circulation > Interface > CircAutoPrintQuickSlip
 # Circulation > Interface
-#, fuzzy
 msgid "circulation.pref#CircAutoPrintQuickSlip# do nothing"
-msgstr "."
+msgstr "ne rien faire"
 
 # Circulation > Interface > CircAutoPrintQuickSlip
 # Circulation > Interface
@@ -5981,51 +5980,43 @@ msgstr "circulation.pref#UpdateItemLocationOnCheckout# Règle générale : si lo
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateItemLocationOnCheckout# Note: PROC and CART are special values, for these locations the location and permanent_location can differ, in all other cases an update will affect both. Items in the CART location will be returned to their permanent location on checkout.<br/>"
-msgstr "Note : PROC et CART sont des valeurs spéciales. Ce sont seuls cas pour lesquels la localisation et la localisation permanente peuvent être différentes. Dans tous les autres cas, une mise à jour affectera les deux. Des exemplaires avec la localisation CART seront mis à jour avec la valeur de localisation permanente.<br/>"
+msgstr "Note : PROC et CART sont des valeurs spéciales. Ce sont les seuls cas pour lesquels la localisation et la localisation permanente peuvent être différentes. Dans tous les autres cas, une mise à jour affectera les deux. Des exemplaires avec la localisation CART seront mis à jour avec la valeur de localisation permanente lors de leur prêt.<br/>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateItemLocationOnCheckout# PROC: FIC - causes an item in the Processing Center location to be updated into the Fiction location on check out.<br/>"
-msgstr "PROC: FIC - un exemplaire localisé en Salle d'équipement sera mis à jour avec la localisation Fiction lors de son retour.<br/>"
+msgstr "PROC: FIC - un exemplaire localisé en Salle d'équipement sera mis à jour avec la localisation Fiction lors de son prêt.<br/>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateItemLocationOnCheckout# PROC: _PERM_ - causes an item that is in the Processing Center to be updated to it's permanent location.<br/><br/>"
-msgstr "PROC: _PERM_ - un exemplaire localisé en Salle d'équipement sera mis à jour avec sa localisation permanente lors de son retour.<br/><br/>"
+msgstr "PROC: _PERM_ - un exemplaire localisé en Salle d'équipement sera mis à jour avec sa localisation permanente.<br/><br/>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateItemLocationOnCheckout# The special term _ALL_ is used on the left side of the colon (:) to affect all items, <strong>and overrides all other rules.</strong>"
-msgstr "L'expression _ALL_ est utilisée à gauche des deux points (:) pour agir sur tous les exemplaires, <strong>et remplace toutes les autres règles.</strong>"
+msgstr "L'expression _ALL_ est utilisée à gauche des deux points (:) pour agir sur tous les exemplaires, <strong>et outrepasse toutes les autres règles.</strong>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateItemLocationOnCheckout# The special term _BLANK_ may be used on either side of a value pair to update or remove the location from items with no location assigned.<br/>"
-msgstr "L'expression _BLANK_ peut être utilisée de n'importe quel côté de la paire pour mettre à jour ou retirer la localisation d'exemplaires sans localisation précisée.<br/>"
+msgstr "L'expression _BLANK_ peut être utilisée de n'importe quel côté de la paire pour mettre à jour ou retirer la localisation des exemplaires sans localisation précisée.<br/>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateItemLocationOnCheckout# This is a list of value pairs. The first value is followed immediately by colon space then the second value.<br/><br/>"
 msgstr "C'est une liste de paires de valeurs. La première valeur est immédiatement suivie de deux points (:), d'un espace puis de la seconde valeur.<br/><br/>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateItemLocationOnCheckout# _ALL_: FIC - causes all items to be updated into the Fiction location on check out.<br/>"
-msgstr "_ALL_: FIC - tous les exemplaires seront mis à jour avec la localisation Fiction lors de leur retour.<br/>"
+msgstr "_ALL_: FIC - tous les exemplaires seront mis à jour avec la localisation Fiction lors de leur prêt.<br/>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateItemLocationOnCheckout# _BLANK_: FIC - causes an item that has no location to be updated into the Fiction location on check out.<br/>"
-msgstr "_BLANK_: FIC - un exemplaire sans localisation sera mis à jour avec la localisation Fiction lors de son retour.<br/>"
+msgstr "_BLANK_: FIC - un exemplaire sans localisation sera mis à jour avec la localisation Fiction lors de son prêt.<br/>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
@@ -6089,7 +6080,7 @@ msgstr "CR:<br/>"
 
 # Circulation > Checkin policy > UpdateNotForLoanStatusOnCheckin
 msgid "circulation.pref#UpdateNotForLoanStatusOnCheckin# Each item type needs to be defined on a separate line on the left side of the colon (:).<br/>Each pair of not for loan values, for that item type, should be listed on separate lines below the item type, each indented by a leading space<br/><br/>"
-msgstr ""
+msgstr "Chaque type de document doit être sur une ligne distincte, suivi de deux-points (:).<br/>Chaque paire de valeurs de statut, pour ce type de document, devrait être sur des lignes distinctes sous le type de document, chacune précédée d'un espace<br/><br/>"
 
 # Circulation > Checkin policy > UpdateNotForLoanStatusOnCheckin
 # Circulation > Checkin policy
@@ -7441,14 +7432,13 @@ msgstr "nécessaire"
 
 # Enhanced content > OverDrive > OverDriveCirculation
 # Enhanced content > OverDrive
-#, fuzzy
 msgid "enhanced_content.pref#OverDriveCirculation# card number"
 msgstr "numéro de carte"
 
 # Enhanced content > OverDrive > OverDriveCirculation
 # Enhanced content > OverDrive
 msgid "enhanced_content.pref#OverDriveCirculation# for user access to OverDrive. <br />"
-msgstr "de l'utilisateur pour accéder à OverDrive. <br />"
+msgstr "à l'utilisateur pour accéder à OverDrive. <br />"
 
 # Enhanced content > OverDrive > OverDriveCirculation
 # Enhanced content > OverDrive
@@ -10733,7 +10723,7 @@ msgstr "<br><strong>Note :</strong> Cette préférence système nécessite le cr
 
 # OPAC > Policy > PurgeListShareInvitesOlderThan
 msgid "opac.pref#PurgeListShareInvitesOlderThan# <ul>"
-msgstr ""
+msgstr "<ul>"
 
 # OPAC > Policy > PurgeListShareInvitesOlderThan
 msgid "opac.pref#PurgeListShareInvitesOlderThan# The cleanup_database.pl cronjob automatically deletes unaccepted private list share invites after"
