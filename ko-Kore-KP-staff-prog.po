@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Koha 22.11.20.000\n"
-"POT-Creation-Date: 2024-08-17 05:00+0000\n"
+"POT-Creation-Date: 2024-10-08 03:17+0000\n"
 "PO-Revision-Date: 2022-05-01 10:33-0300\n"
 "Language-Team: Koha Translation Team \n"
 "Language: ko\n"
@@ -10443,9 +10443,10 @@ msgstr "레코드 자료"
 msgid "(ref)"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/merge-record.inc:72
-#, c-format
-msgid "Destination record"
+#. %1$s:  authtypetext | html 
+#: koha-tmpl/intranet-tmpl/prog/en/includes/merge-record.inc:73
+#, fuzzy, c-format
+msgid "Destination record (%s)"
 msgstr "대상 레코드"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/messaging-preference-form.inc:9
@@ -13614,6 +13615,7 @@ msgstr "검색중"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/additional-contents.tt:404
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/additional-contents.tt:478
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/additional-contents.tt:480
+#: koha-tmpl/intranet-tmpl/prog/en/modules/tools/viewlog.tt:158
 #, fuzzy, c-format
 msgid "Staff interface"
 msgstr "직원 주기"
@@ -18178,7 +18180,7 @@ msgstr "인쇄 목록"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/virtualshelves/merge/selection.tt:1
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/invoices.tt:220
-#: koha-tmpl/intranet-tmpl/prog/en/modules/authorities/merge.tt:114
+#: koha-tmpl/intranet-tmpl/prog/en/modules/authorities/merge.tt:118
 #: koha-tmpl/intranet-tmpl/prog/en/modules/authorities/searchresultlist.tt:105
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/merge.tt:182
 #, c-format
@@ -39351,6 +39353,11 @@ msgstr "참고문헌 병합"
 #, c-format
 msgid "Using framework:"
 msgstr "프레임워크 사용:"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/authorities/merge.tt:115
+#, c-format
+msgid "Multiple authority types are used. There may be data loss when merging."
+msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/authorities/searchresultlist-auth.tt:24
 #: koha-tmpl/intranet-tmpl/prog/en/modules/authorities/searchresultlist.tt:32
@@ -69332,11 +69339,6 @@ msgstr "수서일"
 msgid "Acquisition order"
 msgstr "수서일"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/tools/viewlog.tt:158
-#, c-format
-msgid "Intranet"
-msgstr "인트라넷"
-
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/viewlog.tt:160
 #, fuzzy, c-format
 msgid "SIP"
@@ -71694,6 +71696,10 @@ msgstr "000 "
 
 #~ msgid "Inner counter "
 #~ msgstr "내부 개수"
+
+#, c-format
+#~ msgid "Intranet"
+#~ msgstr "인트라넷"
 
 #, fuzzy
 #~ msgid "Inventory "
