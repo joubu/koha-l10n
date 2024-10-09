@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 23.11.08.001\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:13-0300\n"
-"PO-Revision-Date: 2024-10-05 03:08+0000\n"
+"PO-Revision-Date: 2024-10-10 03:32+0000\n"
 "Last-Translator: Caroline Cyr-La-Rose <caroline.cyr-la-rose@inlibro.com>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: fr-CA\n"
@@ -465,15 +465,13 @@ msgstr "aucune"
 
 # Acquisitions > Policy > MarcFieldsToOrder
 # Acquisitions > Policy
-#, fuzzy
 msgid "acquisitions.pref#MarcFieldsToOrder# <p>For example:<br/>price: 947$a|947$c<br/>quantity: 969$h<br/>budget_code: 922$a</p>"
-msgstr "<br/>Par exemple:<br/>price: 947$a|947$c<br/>quantity: 969$h<br/>budget_code: 922$a"
+msgstr "<p>Par exemple :<br/>prix : 947$a|947$c<br/>quantité : 969$h<br/>budget_code : 922$a</p>"
 
 # Acquisitions > Policy > MarcFieldsToOrder
 # Acquisitions > Policy
-#, fuzzy
 msgid "acquisitions.pref#MarcFieldsToOrder# <p>You can use the following fields: price, replacementprice, quantity, budget_code, discount, sort1, sort2</p>"
-msgstr "Vous pouvez utiliser les champs suivants: price, quantity, budget_code, discount, sort1, sort2"
+msgstr "<p>Vous pouvez utiliser les champs suivants : price, replacementprice, quantity, budget_code, discount, sort1, sort2</p>"
 
 # Acquisitions > Policy > MarcFieldsToOrder
 # Acquisitions > Policy
@@ -488,7 +486,7 @@ msgstr "<br/>Par exemple:<br/>holdingbranch: 975$b<br/>itype: 975$9|975$z"
 
 # Acquisitions > Policy > MarcItemFieldsToOrder
 msgid "acquisitions.pref#MarcItemFieldsToOrder# <p>If a field is missing or not mapped, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=MarcFieldsToOrder\">MarcFieldsToOrder</a> will be checked and used for that field (except quantity).</p>"
-msgstr ""
+msgstr "<p>Si un champ est manquant ou n'a pas de correspondance, la correspondance dans la préférence système <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=MarcFieldsToOrder\">MarcFieldsToOrder</a> sera utilisée pour ce champ (sauf la quantité).</p>"
 
 # Acquisitions > Policy > MarcItemFieldsToOrder
 # Acquisitions > Policy
@@ -3178,9 +3176,8 @@ msgstr "affichera : "
 
 # Cataloging > Record structure > NewItemsDefaultLocation
 # Cataloging > Record structure
-#, fuzzy
 msgid "cataloguing.pref#NewItemsDefaultLocation# (should be a <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOC\">location code</a>, or blank to disable)."
-msgstr "(doit être un code de localisation valide ou bien laissé vide pour désactiver cette fonctionnalité)."
+msgstr "(doit être un <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOC\">code de localisation</a> valide, ou laissée vide pour désactiver cette fonctionnalité)."
 
 # Cataloging > Record structure > NewItemsDefaultLocation
 # Cataloging > Record structure
@@ -3214,7 +3211,7 @@ msgstr "(Laissez vide si ce n'est pas utilisé. Définir une plage comme <code>1
 
 # Cataloging > Display > OpacSuppression
 msgid "cataloguing.pref#OpacSuppression# <br /> A custom message can be shown on the redirect page for suppressed bibliographic records by creating an <a href='/cgi-bin/koha/tools/additional-contents.pl?category=html_customizations'>HTML customization</a> in the OpacSuppressionMessage region."
-msgstr ""
+msgstr "<br /> Un message personnalisé peut être affiché sur la page de redirection des notices bibliographiques masquées en créant une <a href='/cgi-bin/koha/tools/additional-contents.pl?category=html_customizations'>personnalisation HTML</a> avec la localisation OpacSuppressionMessage."
 
 # Cataloging > Display > OpacSuppression
 # Cataloging > Display
@@ -4351,31 +4348,27 @@ msgstr "Les articles peuvent être demandés dans les formats suivants :"
 
 # Circulation > Patron restrictions > AutoRemoveOverduesRestrictions
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#AutoRemoveOverduesRestrictions# When returning items"
-msgstr "Ne pas supprimer"
+msgstr "Au retour des exemplaires,"
 
 # Circulation > Patron restrictions > AutoRemoveOverduesRestrictions
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#AutoRemoveOverduesRestrictions# don't"
-msgstr "Ne pas supprimer"
+msgstr "ne pas"
 
 # Circulation > Patron restrictions > AutoRemoveOverduesRestrictions
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#AutoRemoveOverduesRestrictions# if patron has no remaining items that is cause for debarment"
-msgstr "Ne pas supprimer"
+msgstr "si l'utilisateur n'a plus de prêts justifiant une suspension,"
 
 # Circulation > Patron restrictions > AutoRemoveOverduesRestrictions
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#AutoRemoveOverduesRestrictions# if patron has no remaining overdue items"
-msgstr "Ne pas supprimer"
+msgstr "si l'utilisateur n'a plus de prêts en retard,"
 
 # Circulation > Patron restrictions > AutoRemoveOverduesRestrictions
 msgid "circulation.pref#AutoRemoveOverduesRestrictions# remove OVERDUES restriction triggered by sent notices. The difference between removing restriction when no remaining overdue items exists and doing so only when any of the items would result in debarment is that the latter option will respect possible grace periods of overdue rules also on returns and not only when generating overdue notices."
-msgstr ""
+msgstr "enlever la suspension OVERDUES générée par les avis de retard. La différence entre retirer la suspension s'il ne reste plus de prêts en retard et le faire seulement s'il n'y plus de prêts justifiant une suspension est que cette seconde option respectera une possible période de grâce des règles de retard au retour aussi, et pas seulement à la génération des avis de retard."
 
 # Circulation > Holds policy > AutoResumeSuspendedHolds
 # Circulation > Holds policy
@@ -4464,13 +4457,11 @@ msgstr " la redirection automatique vers un autre utilisateur lorsqu'un code à 
 
 # Circulation > Holds policy > AutoResumeSuspendedHolds
 # Circulation > Holds policy
-#, fuzzy
 msgid "circulation.pref#AutomaticCheckinAutoFill# <br><strong>NOTE:</strong> This system preference requires the <code>misc/cronjobs/automatic_checkin.pl</code> cronjob. Ask your system administrator to schedule it."
-msgstr "<br><strong>NOTE :</strong> Cette préférence système nécessite la tâche (cronjob) <code>misc/cronjobs/holds/auto_unsuspend_holds.pl</code>. Demandez à votre gestionnaire de système de la planifier."
+msgstr "<br><strong>NOTE :</strong> Cette préférence système nécessite la tâche (cronjob) <code>misc/cronjobs/automatic_checkin.pl</code>. Demandez à votre gestionnaire de système de la planifier."
 
 # Circulation > Batch checkout > BatchCheckouts
 # Circulation > Batch checkout
-#, fuzzy
 msgid "circulation.pref#AutomaticCheckinAutoFill# Allow"
 msgstr "Permettre"
 
@@ -6301,9 +6292,8 @@ msgid "circulation.pref#SIP2SortBinMapping# CPL:itype:eq:BOOK:1 - Will return so
 msgstr "CPL:itype:eq:BOOK:1 - Retournera le bac de tri 1 pour un exemplaire dont le type de document est 'BOOK' retourné à la bibliothèque CPL.<br/>"
 
 # Circulation > SIP2 > SIP2SortBinMapping
-#, fuzzy
 msgid "circulation.pref#SIP2SortBinMapping# CPL:itype:eq:BOOK:ccode:eq:TEEN:5 - Will return sort bin 5 for an item of itemtype 'BOOK' and a ccode 'TEEN' returned to CPL.<br/><br/>"
-msgstr "CPL:itype:eq:BOOK:1 - Retournera le bac de tri 1 pour un exemplaire dont le type de document est 'BOOK' retourné à la bibliothèque CPL.<br/>"
+msgstr "CPL:itype:eq:BOOK:ccode:eq:TEEN:5 - Un exemplaire de type 'BOOK' et avec un ccode 'TEEN' retourné à la bibliothèque CPL sera envoyé dans le bac de tri 5.<br/><br/>"
 
 # Circulation > SIP2 > SIP2SortBinMapping
 # Circulation > Checkin policy
