@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 24.06.00.036\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-12 03:03+0000\n"
-"PO-Revision-Date: 2024-10-12 03:01+0000\n"
+"PO-Revision-Date: 2024-10-17 03:00+0000\n"
 "Last-Translator: \"marie.hedbom\" <marie.hedbom@musikochteaterbiblioteket.se>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: sv-SE\n"
@@ -1353,9 +1353,9 @@ msgstr "Ingen ändring"
 #. %5$s:  END 
 #. %6$s:  END 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/additional-fields-entry.inc:81
-#, fuzzy, c-format
+#, c-format
 msgid "%s This value will be filled with the %s subfield of the selected bibliographic record. %s This value will be saved to the %s subfield of the selected bibliographic record. %s %s "
-msgstr "%s %s Detta värde kommer att bli ifyllt med %s delfältet från den valda bibliografiska posten. %s Detta värde kommer att sparas till %s delfältet i den valda bibliografiska posten. %s "
+msgstr "%s Detta värde kommer att bli ifyllt med %s delfältet från den valda bibliografiska posten. %s Detta värde kommer att sparas till %s delfältet i den valda bibliografiska posten. %s%s "
 
 #. %1$s:  authorised_value_category | html 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/additional-fields-entry.inc:81
@@ -1367,9 +1367,9 @@ msgstr "(Auktoriserade värden för %s)"
 #. %2$s:  field.marcfield | html 
 #. %3$s:  END 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/additional-fields-entry.inc:93
-#, fuzzy, c-format
+#, c-format
 msgid "%s This value will be filled with the %s subfield of the selected bibliographic record. %s "
-msgstr "Detta värde kommer att fyllas i med delfält %s för vald biblio. %s "
+msgstr "%s Detta värde kommer att fyllas i med delfält %s för vald biblio. %s "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/additional-fields-entry.inc:105
 #: koha-tmpl/intranet-tmpl/prog/en/includes/additional-fields-entry.inc:121
@@ -2316,7 +2316,7 @@ msgstr "Återlämna"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/viewlog.tt:123
 #, c-format
 msgid "Renew"
-msgstr "Förnya"
+msgstr "Låna om"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/adv-search.inc:30
 #: koha-tmpl/intranet-tmpl/prog/en/includes/home-search.inc:44
@@ -4622,9 +4622,9 @@ msgid "The budget is locked, fund creation is not possible."
 msgstr "Budgeten är låst, så det går inte att skapa budgetställe."
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/blocking_errors.inc:25
-#, fuzzy, c-format
+#, c-format
 msgid "Necessary Elasticsearch packages are not installed on your server. Please contact your server admin if you wish to configure Elasticsearch."
-msgstr "Nödvändiga Elasticsearch-paket är inte installerade på din server. Kontakta din serveradministratör om du önskar konfigurera Elasticsearch"
+msgstr "Nödvändiga Elasticsearch-paket är inte installerade på din server. Kontakta din serveradministratör om du önskar konfigurera Elasticsearch."
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/blocking_errors.inc:27
 #, c-format
@@ -4634,7 +4634,7 @@ msgstr "Du har inte behörighet att fortsätta."
 #: koha-tmpl/intranet-tmpl/prog/en/includes/blocking_errors.inc:29
 #, c-format
 msgid "MARC field not added to MARC bibliographic framework. MARC tag already exists in framework."
-msgstr ""
+msgstr "MARC-fältet lades inte till i det bibliografiska MARC-ramverket. MARC-taggen finns redan i ramverket."
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/branch-selector.inc:3
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers.inc:225
@@ -5450,15 +5450,13 @@ msgstr "Ladda upp bild"
 
 #. LI
 #: koha-tmpl/intranet-tmpl/prog/en/includes/cat-toolbar.inc:133
-#, fuzzy
 msgid "%s item(s) are attached to this record. You must delete all items before deleting this record"
-msgstr "%s exemplar är kopplade till denna post. Du måste ta bort alla exemplar innan posten kan tas bort."
+msgstr "%s exemplar är kopplade till denna post. Du måste ta bort alla exemplar innan posten kan tas bort"
 
 #. LI
 #: koha-tmpl/intranet-tmpl/prog/en/includes/cat-toolbar.inc:137
-#, fuzzy
 msgid "%s subscription(s) are attached to this record. You must delete all subscriptions before deleting this record"
-msgstr "%s prenumerationer är kopplade till denna post. Du måste ta bort alla prenumerationer innan posten kan tas bort."
+msgstr "%s prenumerationer är kopplade till denna post. Du måste ta bort alla prenumerationer innan posten kan tas bort"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/cat-toolbar.inc:162
 #: koha-tmpl/intranet-tmpl/prog/en/includes/cat-toolbar.inc:166
@@ -7033,15 +7031,15 @@ msgstr "Kategori: "
 
 #. %1$s:  Branches.GetName( patron.branchcode ) | html 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/circ-menu.inc:139
-#, fuzzy, c-format
+#, c-format
 msgid "Home library: %s "
-msgstr "Hembibliotek: %s"
+msgstr "Hembibliotek: %s "
 
 #. %1$s:  patron.borrowernumber | html 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/circ-menu.inc:142
-#, fuzzy, c-format
+#, c-format
 msgid "Borrowernumber: %s "
-msgstr "Låntagarnummer: %s"
+msgstr "Låntagarnummer: %s "
 
 #. %1$s:  patron.updated_on | $KohaDates with_hours => 1 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/circ-menu.inc:146
@@ -9427,9 +9425,9 @@ msgid "Adding content to this region will enable the copyright clearance stage i
 msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html-customization-help.inc:25
-#, fuzzy, c-format
+#, c-format
 msgid "Include this content in its own section on the main page of the staff interface "
-msgstr "Visa det här innehållet i en egen kolumn på förstasidan i OPAC:en. "
+msgstr "Visa det här innehållet i en egen kolumn på förstasidan i personalgränssnittet "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html-customization-help.inc:29
 #, c-format
@@ -10881,9 +10879,8 @@ msgstr "De angivna lösenorden matchar inte"
 
 #. BUTTON
 #: koha-tmpl/intranet-tmpl/prog/en/includes/intranet-bottom.inc:16
-#, fuzzy
 msgid "Toggle navigation"
-msgstr "Tangentbordslayout"
+msgstr "Växelnavigering"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/intranet-bottom.inc:108
 #: koha-tmpl/intranet-tmpl/prog/en/includes/intranet-bottom.inc:149
@@ -10928,9 +10925,9 @@ msgstr "Förlorad"
 
 #. %1$s:  checkout.date_due | $KohaDates 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/item-status.inc:26
-#, fuzzy, c-format
+#, c-format
 msgid "Due: %s"
-msgstr "Återlämningsdatum: %s "
+msgstr "Återlämningsdatum: %s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/item-status.inc:68
 #, fuzzy, c-format
@@ -10940,9 +10937,9 @@ msgstr "Väntande reservationer"
 #. %1$s:  Branches.GetName(hold.get_column('branchcode')) | html 
 #. %2$s:  hold.waitingdate | $KohaDates 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/item-status.inc:75
-#, fuzzy, c-format
+#, c-format
 msgid "Waiting at %s since %s."
-msgstr "Väntar på %s sedan %s"
+msgstr "Väntar på %s sedan %s."
 
 #. %1$s:  hold.reservedate | $KohaDates 
 #. %2$s:  Branches.GetName(hold.get_column('branchcode')) | html 
@@ -11905,9 +11902,9 @@ msgstr "(ref)"
 
 #. %1$s:  authtypetext | html 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/merge-record.inc:73
-#, fuzzy, c-format
+#, c-format
 msgid "Destination record (%s)"
-msgstr "Destinationspost"
+msgstr "Målpost (%s)"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/messaging-preference-form.inc:9
 #, c-format
@@ -12025,9 +12022,9 @@ msgid "Recall awaiting pickup"
 msgstr "Återkrav väntar på hämtning"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/messaging-preference-form.inc:39
-#, fuzzy, c-format
+#, c-format
 msgid "Return recalled item"
-msgstr "Påstås återlämnad"
+msgstr "Återlämna återkrävt exemplar"
 
 #. INPUT type=checkbox name=digest
 #: koha-tmpl/intranet-tmpl/prog/en/includes/messaging-preference-form.inc:197
@@ -12089,14 +12086,14 @@ msgid "Are you sure you want to cancel this booking?"
 msgstr "Är du säker på att du vill ta bort den här bokningen?"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/modals/cancel_booking.inc:16
-#, fuzzy, c-format
+#, c-format
 msgid "Yes, cancel booking"
-msgstr "Ta bort bokning"
+msgstr "Ja, ta bort bokning"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/modals/cancel_booking.inc:17
-#, fuzzy, c-format
+#, c-format
 msgid "No, do not cancel"
-msgstr "Nej, annullera inte (N)"
+msgstr "Nej, ta inte bort"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/modals/cashup_summary.inc:6
 #, c-format
@@ -12272,7 +12269,7 @@ msgid "Pickup at:"
 msgstr "Hämta på:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/modals/place_booking.inc:35
-#, fuzzy, c-format
+#, c-format
 msgid "Itemtype: "
 msgstr "Exemplartyp: "
 
@@ -12419,7 +12416,7 @@ msgid "Administrator account created!"
 msgstr "Administratörskonto skapat!"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/onboarding_messages.inc:14
-#, fuzzy, c-format
+#, c-format
 msgid "The patron was not created! The card number or username already exists."
 msgstr "Låntagaren skapades inte. Lånekortsnummer eller användarnamn finns redan."
 
@@ -12615,14 +12612,14 @@ msgid "Patron has no current article requests."
 msgstr "Låntagaren har inga aktuella artikelbeställningar."
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patron-detail-tabs.inc:12
-#, fuzzy, c-format
+#, c-format
 msgid "Relatives' checkouts"
-msgstr "Familjemedlemmars lån (%s)"
+msgstr "Familjemedlemmars lån"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patron-detail-tabs.inc:18
-#, fuzzy, c-format
+#, c-format
 msgid "Guarantees' charges"
-msgstr "Skulder för person under förmyndarskap (%s)"
+msgstr "Skulder för person under förmyndarskap"
 
 #. %1$s:  bookings_count || 0 | html 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patron-detail-tabs.inc:29
@@ -12784,15 +12781,15 @@ msgstr "Låntagare har inga reservationer."
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patron-detail-tabs.inc:219
 #: koha-tmpl/intranet-tmpl/prog/en/modules/bookings/list.tt:47
 #: koha-tmpl/intranet-tmpl/prog/en/modules/bookings/list.tt:79
-#, fuzzy, c-format
+#, c-format
 msgid "Show expired"
-msgstr "utgången "
+msgstr "Visa utgången"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patron-detail-tabs.inc:224
 #: koha-tmpl/intranet-tmpl/prog/en/modules/bookings/list.tt:79
-#, fuzzy, c-format
+#, c-format
 msgid "Hide expired"
-msgstr "utgången"
+msgstr "Göm utgången"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patron-detail-tabs.inc:228
 #, c-format
@@ -12937,7 +12934,7 @@ msgstr "Söktyp:"
 
 # Det verkar som att förslagshantering (suggestions) är utlyft ur gruppen inköp (acquisition) och nu är en egen grupp, därav förslag på ändring i texten.
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patron-search.inc:132
-#, fuzzy, c-format
+#, c-format
 msgid "Only staff with superlibrarian or full suggestions permissions are returned in the search results"
 msgstr "Bara personal med rättigheterna för superbibliotekarie eller förslagshantering (\"suggestions\") visas i sökresultaten"
 
@@ -13605,9 +13602,9 @@ msgid "Edit message"
 msgstr "Redigera meddelande"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patron_messages.inc:391
-#, fuzzy, c-format
+#, c-format
 msgid "Message is for: "
-msgstr "Meddelande gäller:"
+msgstr "Meddelande gäller: "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patroncards-errors.inc:1
 #, c-format
@@ -14304,19 +14301,19 @@ msgid "Add manual credits to a patron account "
 msgstr "Lägga till kredit manuellt på låntagarkonto "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/permissions.inc:441
-#, fuzzy, c-format
+#, c-format
 msgid "Create purchase suggestions "
-msgstr "Hantera inköpsförslag "
+msgstr "Skapa inköpsförslag "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/permissions.inc:446
-#, fuzzy, c-format
+#, c-format
 msgid "Edit purchase suggestions "
-msgstr "Redigera inköpsförslag #%s"
+msgstr "Redigera inköpsförslag "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/permissions.inc:451
-#, fuzzy, c-format
+#, c-format
 msgid "Delete purchase suggestions "
-msgstr "inköpsförslag"
+msgstr "Ta bort inköpsförslag "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/permissions.inc:456
 #, c-format
@@ -14635,9 +14632,9 @@ msgid "Use administrative plugins "
 msgstr "Använd insticksprogram för rapporter "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/permissions.inc:771
-#, fuzzy, c-format
+#, c-format
 msgid "Create public lists "
-msgstr "Ta bort offentliga listor "
+msgstr "Skapa offentliga listor "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/permissions.inc:776
 #, c-format
@@ -14655,9 +14652,9 @@ msgid "Edit public lists contents "
 msgstr "Redigera innehåll i publika listor "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/permissions.inc:791
-#, fuzzy, c-format
+#, c-format
 msgid "Use public lists "
-msgstr "Ta bort offentliga listor "
+msgstr "Använd offentliga listor "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/permissions.inc:796
 #, c-format
@@ -15146,7 +15143,7 @@ msgstr "%s ( %s ): Omlånad - återlämningsdatum %s"
 #: koha-tmpl/intranet-tmpl/prog/en/includes/renew_results.inc:8
 #, c-format
 msgid "%s ( %s ): Not renewed - %s"
-msgstr "%s ( %s ): Ej förnyad - %s"
+msgstr "%s ( %s ): Ej omlånad - %s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/renew_strings.inc:3
 #, c-format
@@ -15362,9 +15359,9 @@ msgid "Average loan time"
 msgstr "Genomsnittlig lånetid"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/reports-toolbar.inc:4
-#, fuzzy, c-format
+#, c-format
 msgid "New report"
-msgstr "Ny rapport "
+msgstr "Ny rapport"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/reports-toolbar.inc:6
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/guided_reports_start.tt:426
@@ -15411,9 +15408,9 @@ msgstr "Schema "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/reports-toolbar.inc:98
 #: koha-tmpl/intranet-tmpl/prog/en/includes/serials-toolbar.inc:100
-#, fuzzy, c-format
+#, c-format
 msgid "Report mistake"
-msgstr "Rapportera misstag "
+msgstr "Rapportera misstag"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/reports-toolbar.inc:114
 #, c-format
@@ -16118,9 +16115,8 @@ msgstr "Öppna om"
 #. DIV
 #: koha-tmpl/intranet-tmpl/prog/en/includes/serials-toolbar.inc:88
 #: koha-tmpl/intranet-tmpl/prog/en/includes/serials-toolbar.inc:92
-#, fuzzy
 msgid "Share the subscription with other libraries. Your email address will be associated to your sharing"
-msgstr "Dela prenumerationen med andra bibliotek. Din e-postadress kommer att kopplas ihop med din delning."
+msgstr "Dela prenumerationen med andra bibliotek. Din e-post kommer att kopplas ihop med din delning"
 
 #. %1$s:  bibliotitle | html 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/serials-toolbar.inc:152
@@ -19627,9 +19623,9 @@ msgid "Dedications"
 msgstr "Dedikationer"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:59
-#, fuzzy, c-format
+#, c-format
 msgid "Koha Community"
-msgstr "Koha hem"
+msgstr "Koha-gemenskap"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:70
 #, c-format
@@ -24603,9 +24599,9 @@ msgid "Are you sure you want to delete this file?"
 msgstr "Är du säker på att du vill ta bort denna fil?"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/invoice.tt:12
-#, fuzzy, c-format
+#, c-format
 msgid "&nbsp;Show inactive: "
-msgstr "&nbsp;Visa inaktiva:"
+msgstr "&nbsp;Visa inaktiva: "
 
 #. %1$s:  invoicenumber | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/invoice.tt:54
@@ -25759,9 +25755,9 @@ msgstr "Uppskattat leveransdatum: "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/neworderempty.tt:760
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/neworderempty.tt:777
-#, fuzzy, c-format
+#, c-format
 msgid "Add multiple items"
-msgstr "Lägg till flera låntagare"
+msgstr "Lägg till flera exemplar"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/neworderempty.tt:764
 #, c-format
@@ -26241,9 +26237,9 @@ msgid "Previous order"
 msgstr "Föregående beställning"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/orderreceive.tt:413
-#, fuzzy, c-format
+#, c-format
 msgid "Next order "
-msgstr "Nästa beställning"
+msgstr "Nästa beställning "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/orderreceive.tt:433
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/orderreceive.tt:462
@@ -27740,9 +27736,9 @@ msgid "The field has been deleted."
 msgstr "Fältet har tagits bort."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:108
-#, fuzzy, c-format
+#, c-format
 msgid "The field could not be deleted. Check the log for details."
-msgstr "Fältet kunde inte tas bort. Titta i loggarna för att hitta felet."
+msgstr "Fältet kunde inte tas bort. Titta i loggarna för detaljer."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:119
 #, c-format
@@ -27906,7 +27902,7 @@ msgstr "Du kan inte välja en kategori för auktoriserade värden och ett MARC-f
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:287
 msgid "You cannot set a MARC field as repeatable"
-msgstr ""
+msgstr "Du kan inte sätta MARC-fältet som upprepningsbart"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/admin-home.tt:29
 #: koha-tmpl/intranet-tmpl/prog/en/modules/intranet-main.tt:173
@@ -31250,9 +31246,9 @@ msgid "Initial float: "
 msgstr "Startbelopp: "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/cash_registers.tt:164
-#, fuzzy, c-format
+#, c-format
 msgid "Filter by library:"
-msgstr "Filtrera per bibliotek"
+msgstr "Filtrera per bibliotek:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/cash_registers.tt:176
 #: koha-tmpl/intranet-tmpl/prog/en/modules/auth.tt:190
@@ -45851,7 +45847,7 @@ msgstr "%s %s%s%sIngen kvetteringsmall hittad%s %s "
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/renew.tt:49
 #, c-format
 msgid "Cannot renew:"
-msgstr "Kan inte förnya:"
+msgstr "Kan inte låna om:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/renew.tt:53
 #, c-format
