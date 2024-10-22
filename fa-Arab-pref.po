@@ -1,7 +1,7 @@
 # Compendium of fa.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.06.00.036\n"
+"Project-Id-Version: Koha 24.06.00.037\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:12-0300\n"
 "PO-Revision-Date: 2024-10-20 03:00+0000\n"
@@ -4178,33 +4178,41 @@ msgstr "circulation.pref#پیش فرض هزینه دیرکرد# <br>(برای د
 msgid "circulation.pref#DefaultLongOverduePatronCategories# <br><strong>NOTE:</strong> This system preference requires the <code>misc/cronjobs/longoverdue.pl</code> cronjob. Ask your system administrator to schedule it."
 msgstr "circulation.pref#پیش فرض هزینه دیرکرد# <br><strong>توجه:</strong> برای پیش نمایش سیستم نیاز به <code>misc/cronjobs/longoverdue.pl</code> cronjob. درخواست کنید از مدیریت برای برنامه ریزی آن"
 
-# Circulation > Checkout policy > DefaultLongOverdueChargeValue
-# Circulation > Checkout Policy
-#, fuzzy
-msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>Leave this field empty if you want to process overdues for all patron categories."
-msgstr "circulation.pref#پیش فرض هزینه دیرکرد طولانی مدت# <br>اگر شما می خواهید از کاربر بخاطر اقلامی که گم کرده هزینه دریافت نکنید، این قسمت را خالی بگذارید."
-
-# Circulation > Checkout policy > DefaultLongOverduePatronCategories
-msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>WARNING - This preference overrides the DefaultLongOverduePatronCategories preference, so the DefaultLongOverduePatronCategories filter will not take effect."
-msgstr ""
-
 # Circulation > Checkout policy > DefaultLongOverdueLostValue
 # Circulation > Checkout Policy
 #, fuzzy
-msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>WARNING — This preference will be active only if DefaultLongOverdueSkipPatronCategories is empty."
+msgid "circulation.pref#DefaultLongOverduePatronCategories# <br><strong>WARNING:</strong> This preference overrides the DefaultLongOverduePatronCategories preference, so the DefaultLongOverduePatronCategories filter will not take effect."
 msgstr "circulation.pref#پیش فرض هزینه دیرکرد طولانی مدت# <br>هشدار — بطور اتوماتیک براساس اقلام گمشده تنظیم می شود. اگر نمی خواهید این ویژگی را فعال کنید این قسمت را خالی بگذارید."
 
 # Circulation > Checkout policy > DefaultLongOverdueLostValue
 # Circulation > Checkout Policy
 #, fuzzy
-msgid "circulation.pref#DefaultLongOverduePatronCategories# Set the default patron categories to <i>not</i> receive overdues to"
+msgid "circulation.pref#DefaultLongOverduePatronCategories# <br><strong>WARNING:</strong> This preference will be active only if DefaultLongOverdueSkipPatronCategories is empty."
+msgstr "circulation.pref#پیش فرض هزینه دیرکرد طولانی مدت# <br>هشدار — بطور اتوماتیک براساس اقلام گمشده تنظیم می شود. اگر نمی خواهید این ویژگی را فعال کنید این قسمت را خالی بگذارید."
+
+# Circulation > Checkout policy > DefaultLongOverdueChargeValue
+# Circulation > Checkout Policy
+#, fuzzy
+msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>Leave this field empty if you want to process long overdues for all patron categories."
+msgstr "circulation.pref#پیش فرض هزینه دیرکرد طولانی مدت# <br>اگر شما می خواهید از کاربر بخاطر اقلامی که گم کرده هزینه دریافت نکنید، این قسمت را خالی بگذارید."
+
+# Circulation > Checkout policy > DefaultLongOverdueLostValue
+# Circulation > Checkout Policy
+#, fuzzy
+msgid "circulation.pref#DefaultLongOverduePatronCategories# The long overdue process <i>does not</i> affect patrons in the"
 msgstr "circulation.pref#پیش فرض هزینه دیرکرد طولانی مدت# بطور پیش فرض, از یک مورد به بعد مقدار را روی LOST تنظیم کنید."
 
 # Circulation > Checkout policy > DefaultLongOverdueLostValue
 # Circulation > Checkout Policy
 #, fuzzy
-msgid "circulation.pref#DefaultLongOverduePatronCategories# Set the default patron categories to receive overdues to"
+msgid "circulation.pref#DefaultLongOverduePatronCategories# The long overdue process affects patrons in the"
 msgstr "circulation.pref#پیش فرض هزینه دیرکرد طولانی مدت# بطور پیش فرض, از یک مورد به بعد مقدار را روی LOST تنظیم کنید."
+
+# Circulation > Checkout policy > DefaultLongOverdueSkipLostStatuses
+# Circulation > Checkout Policy
+#, fuzzy
+msgid "circulation.pref#DefaultLongOverduePatronCategories# categories."
+msgstr "circulation.pref#حذف حالت پیش فرض هزینه دیرکرد طولانی مدت# ."
 
 # Circulation > Checkout policy > DefaultLongOverdueSkipLostStatuses
 # Circulation > Checkout Policy
@@ -13344,6 +13352,20 @@ msgstr "searching.pref#ذخیره فیلترهای جستجو# فعال کنید
 # Searching > Features > SavedSearchFilters
 msgid "searching.pref#SavedSearchFilters# the option for staff with permission to create/edit custom saved search filters."
 msgstr "searching.pref#ذخیره فیلترهای جستجو# گزینه ای برای کارکنانی که اجازه ایجاد/ویرایش فیلترهای جستجوی ذخیره شده سفارشی را دارند."
+
+# Searching > Features > SearchCancelledAndInvalidISBNandISSN
+msgid "searching.pref#SearchCancelledAndInvalidISBNandISSN# Do"
+msgstr ""
+
+# Searching > Results display > SearchWithISBNVariations
+# Searching > Results display
+#, fuzzy
+msgid "searching.pref#SearchCancelledAndInvalidISBNandISSN# Don't"
+msgstr "عدم نمایش"
+
+# Searching > Features > SearchCancelledAndInvalidISBNandISSN
+msgid "searching.pref#SearchCancelledAndInvalidISBNandISSN# search for cancelled or invalid forms of ISBN/ISSN when performing ISBN/ISSN search (when using Elasticsearch)."
+msgstr ""
 
 # Searching > Results display > SearchLimitLibrary
 msgid "searching.pref#SearchLimitLibrary# When limiting search results with a library or library group, limit by the item's"

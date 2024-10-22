@@ -1,7 +1,7 @@
 # Compendium of de_CH.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.06.00.036\n"
+"Project-Id-Version: Koha 24.06.00.037\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:08-0300\n"
 "PO-Revision-Date: 2022-05-01 08:48-0300\n"
@@ -4465,33 +4465,41 @@ msgstr "<br>(Wird verwendet, wenn das Skript longoverdue.pl ohne den --charge Pa
 msgid "circulation.pref#DefaultLongOverduePatronCategories# <br><strong>NOTE:</strong> This system preference requires the <code>misc/cronjobs/longoverdue.pl</code> cronjob. Ask your system administrator to schedule it."
 msgstr ""
 
-# Circulation > Checkout policy > DefaultLongOverdueChargeValue
-# Circulation > Checkout Policy
-#, fuzzy
-msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>Leave this field empty if you want to process overdues for all patron categories."
-msgstr "<br> Lassen Sie das Feld frei, wenn Sie nicht automatisch für verlorene Exemplare Buchersatzgebühren erheben möchten."
-
-# Circulation > Checkout policy > DefaultLongOverduePatronCategories
-msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>WARNING - This preference overrides the DefaultLongOverduePatronCategories preference, so the DefaultLongOverduePatronCategories filter will not take effect."
-msgstr ""
-
 # Circulation > Checkout policy > DefaultLongOverdueLostValue
 # Circulation > Checkout policy
 #, fuzzy
-msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>WARNING — This preference will be active only if DefaultLongOverdueSkipPatronCategories is empty."
+msgid "circulation.pref#DefaultLongOverduePatronCategories# <br><strong>WARNING:</strong> This preference overrides the DefaultLongOverduePatronCategories preference, so the DefaultLongOverduePatronCategories filter will not take effect."
 msgstr " <br>Achtung: Dieser Systemparameter aktiviert den automatischen Buchersatzworkflow. Lassen Sie das Feld frei, wenn das Feature nicht aktiviert werden soll."
 
 # Circulation > Checkout policy > DefaultLongOverdueLostValue
 # Circulation > Checkout policy
 #, fuzzy
-msgid "circulation.pref#DefaultLongOverduePatronCategories# Set the default patron categories to <i>not</i> receive overdues to"
+msgid "circulation.pref#DefaultLongOverduePatronCategories# <br><strong>WARNING:</strong> This preference will be active only if DefaultLongOverdueSkipPatronCategories is empty."
+msgstr " <br>Achtung: Dieser Systemparameter aktiviert den automatischen Buchersatzworkflow. Lassen Sie das Feld frei, wenn das Feature nicht aktiviert werden soll."
+
+# Circulation > Checkout policy > DefaultLongOverdueChargeValue
+# Circulation > Checkout Policy
+#, fuzzy
+msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>Leave this field empty if you want to process long overdues for all patron categories."
+msgstr "<br> Lassen Sie das Feld frei, wenn Sie nicht automatisch für verlorene Exemplare Buchersatzgebühren erheben möchten."
+
+# Circulation > Checkout policy > DefaultLongOverdueLostValue
+# Circulation > Checkout policy
+#, fuzzy
+msgid "circulation.pref#DefaultLongOverduePatronCategories# The long overdue process <i>does not</i> affect patrons in the"
 msgstr "Setze den Verloren-Status eines Exemplars auf den Code"
 
 # Circulation > Checkout policy > DefaultLongOverdueLostValue
 # Circulation > Checkout policy
 #, fuzzy
-msgid "circulation.pref#DefaultLongOverduePatronCategories# Set the default patron categories to receive overdues to"
+msgid "circulation.pref#DefaultLongOverduePatronCategories# The long overdue process affects patrons in the"
 msgstr "Setze den Verloren-Status eines Exemplars auf den Code"
+
+# Circulation > Checkout policy > DefaultLongOverdueSkipLostStatuses
+# Circulation > Checkout policy
+#, fuzzy
+msgid "circulation.pref#DefaultLongOverduePatronCategories# categories."
+msgstr "Tagen überfällig ist."
 
 # Circulation > Checkout policy > DefaultLongOverdueSkipLostStatuses
 # Circulation > Checkout policy
@@ -14132,6 +14140,20 @@ msgstr "Aktiviere"
 
 # Searching > Features > SavedSearchFilters
 msgid "searching.pref#SavedSearchFilters# the option for staff with permission to create/edit custom saved search filters."
+msgstr ""
+
+# Searching > Features > SearchCancelledAndInvalidISBNandISSN
+msgid "searching.pref#SearchCancelledAndInvalidISBNandISSN# Do"
+msgstr ""
+
+# Searching > Results display > SearchWithISBNVariations
+# Searching > Results display
+#, fuzzy
+msgid "searching.pref#SearchCancelledAndInvalidISBNandISSN# Don't"
+msgstr "suche nicht"
+
+# Searching > Features > SearchCancelledAndInvalidISBNandISSN
+msgid "searching.pref#SearchCancelledAndInvalidISBNandISSN# search for cancelled or invalid forms of ISBN/ISSN when performing ISBN/ISSN search (when using Elasticsearch)."
 msgstr ""
 
 # Searching > Results display > SearchLimitLibrary

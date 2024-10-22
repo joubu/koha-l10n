@@ -1,7 +1,7 @@
 # Compendium of hy.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.06.00.036\n"
+"Project-Id-Version: Koha 24.06.00.037\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:16-0300\n"
 "PO-Revision-Date: 2024-10-21 07:04+0000\n"
@@ -4128,29 +4128,40 @@ msgstr "circulation.pref#DefaultLongOverduePatronCategories# <br>(Օգտագոր
 msgid "circulation.pref#DefaultLongOverduePatronCategories# <br><strong>NOTE:</strong> This system preference requires the <code>misc/cronjobs/longoverdue.pl</code> cronjob. Ask your system administrator to schedule it."
 msgstr "circulation.pref#DefaultLongOverduePatronCategories# <br><strong>ՆՇՈՒՄ:</strong> Համակարգի այս նախապատվությունը պահանջում է <code>misc/cronjobs/longoverdue.pl</code> կրոն աշխատանք։ Ասա կառավարչին, որ այն պլանավորի։"
 
-# Circulation > Checkout policy > DefaultLongOverdueChargeValue
-# Circulation > Checkout policy
-msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>Leave this field empty if you want to process overdues for all patron categories."
-msgstr "circulation.pref#DefaultLongOverduePatronCategories# <br>Այս դաշտը թող դատարկ եթե չես ցանկանում կորած նյութերի համար հարկել օգտվողների բոլոր դասերին։"
-
 # Circulation > Checkout policy > DefaultLongOverduePatronCategories
-msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>WARNING - This preference overrides the DefaultLongOverduePatronCategories preference, so the DefaultLongOverduePatronCategories filter will not take effect."
+#, fuzzy
+msgid "circulation.pref#DefaultLongOverduePatronCategories# <br><strong>WARNING:</strong> This preference overrides the DefaultLongOverduePatronCategories preference, so the DefaultLongOverduePatronCategories filter will not take effect."
 msgstr "circulation.pref#DefaultLongOverduePatronCategories# <br>ԶԳՈՒՇԱՑՈՒՄ. Այս նախապատվությունը վերագրում է DefaultLongOverduePatronCategories նախապատվությունը, ուստի DefaultLongOverduePatronCategories զտիչը ուժի մեջ չի մտնի:"
 
 # Circulation > Checkout policy > DefaultLongOverdueLostValue
 # Circulation > Checkout policy
-msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>WARNING — This preference will be active only if DefaultLongOverdueSkipPatronCategories is empty."
+#, fuzzy
+msgid "circulation.pref#DefaultLongOverduePatronCategories# <br><strong>WARNING:</strong> This preference will be active only if DefaultLongOverdueSkipPatronCategories is empty."
 msgstr "circulation.pref#DefaultLongOverduePatronCategories# <br>Զգուշացում — Այս նախապատվությունը ակտիվ կլինի միայն այն դեպքում, եթե DefaultLongOverdueSkipPatronCategories-ը դատարկ է:"
+
+# Circulation > Checkout policy > DefaultLongOverdueChargeValue
+# Circulation > Checkout policy
+#, fuzzy
+msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>Leave this field empty if you want to process long overdues for all patron categories."
+msgstr "circulation.pref#DefaultLongOverduePatronCategories# <br>Այս դաշտը թող դատարկ եթե չես ցանկանում կորած նյութերի համար հարկել օգտվողների բոլոր դասերին։"
 
 # Circulation > Checkout policy > DefaultLongOverdueLostValue
 # Circulation > Checkout policy
-msgid "circulation.pref#DefaultLongOverduePatronCategories# Set the default patron categories to <i>not</i> receive overdues to"
+#, fuzzy
+msgid "circulation.pref#DefaultLongOverduePatronCategories# The long overdue process <i>does not</i> affect patrons in the"
 msgstr "circulation.pref#DefaultLongOverduePatronCategories# Նախադրված հովանավորների դասերը սահմանեք որպես <i>ոչ</i> ժամկետանցերը ստանալու համար"
 
 # Circulation > Checkout policy > DefaultLongOverdueLostValue
 # Circulation > Checkout policy
-msgid "circulation.pref#DefaultLongOverduePatronCategories# Set the default patron categories to receive overdues to"
+#, fuzzy
+msgid "circulation.pref#DefaultLongOverduePatronCategories# The long overdue process affects patrons in the"
 msgstr "circulation.pref#DefaultLongOverduePatronCategories# Սահմանեք այցելուի լռելյայն դասերը՝ ստանալու ժամկետանցները"
+
+# Circulation > Checkout policy > DefaultLongOverdueSkipLostStatuses
+# Circulation > Checkout policy
+#, fuzzy
+msgid "circulation.pref#DefaultLongOverduePatronCategories# categories."
+msgstr "circulation.pref#DefaultLongOverduePatronCategories# <br>"
 
 # Circulation > Checkout policy > DefaultLongOverdueSkipLostStatuses
 # Circulation > Checkout policy
@@ -13132,6 +13143,20 @@ msgstr "searching.pref#SavedSearchFilters# Միացնել"
 # Searching > Features > SavedSearchFilters
 msgid "searching.pref#SavedSearchFilters# the option for staff with permission to create/edit custom saved search filters."
 msgstr "searching.pref#SavedSearchFilters# անհատական պահպանված որոնման զտիչներ ստեղծելու/խմբագրելու թույլտվություն ունեցող անձնակազմի տարբերակը:"
+
+# Searching > Features > SearchCancelledAndInvalidISBNandISSN
+msgid "searching.pref#SearchCancelledAndInvalidISBNandISSN# Do"
+msgstr ""
+
+# Searching > Results display > SearchWithISBNVariations
+# Searching > Results display
+#, fuzzy
+msgid "searching.pref#SearchCancelledAndInvalidISBNandISSN# Don't"
+msgstr "searching.pref#expandedSearchOption# ցույց մի տուր"
+
+# Searching > Features > SearchCancelledAndInvalidISBNandISSN
+msgid "searching.pref#SearchCancelledAndInvalidISBNandISSN# search for cancelled or invalid forms of ISBN/ISSN when performing ISBN/ISSN search (when using Elasticsearch)."
+msgstr ""
 
 # Searching > Results display > SearchLimitLibrary
 msgid "searching.pref#SearchLimitLibrary# When limiting search results with a library or library group, limit by the item's"

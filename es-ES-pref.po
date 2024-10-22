@@ -1,7 +1,7 @@
 # Compendium of es.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.06.00.036\n"
+"Project-Id-Version: Koha 24.06.00.037\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:11-0300\n"
 "PO-Revision-Date: 2024-09-26 03:02+0000\n"
@@ -4139,29 +4139,40 @@ msgstr "<br>(Se utiliza cuando el script longoverdue.pl se llama sin el parámet
 msgid "circulation.pref#DefaultLongOverduePatronCategories# <br><strong>NOTE:</strong> This system preference requires the <code>misc/cronjobs/longoverdue.pl</code> cronjob. Ask your system administrator to schedule it."
 msgstr "<br><strong>NOTA:</strong> Esta preferencia de sistema requiere el cronjob <code>misc/cronjobs/longoverdue.pl</code>. Pídale al administrador del sistema que la programe."
 
-# Circulation > Checkout policy > DefaultLongOverdueChargeValue
-# Circulation > Checkout policy
-msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>Leave this field empty if you want to process overdues for all patron categories."
-msgstr "<br>Deje este campo vacío si quiere procesar retrasos para todas las categorías de usuario."
-
 # Circulation > Checkout policy > DefaultLongOverduePatronCategories
-msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>WARNING - This preference overrides the DefaultLongOverduePatronCategories preference, so the DefaultLongOverduePatronCategories filter will not take effect."
+#, fuzzy
+msgid "circulation.pref#DefaultLongOverduePatronCategories# <br><strong>WARNING:</strong> This preference overrides the DefaultLongOverduePatronCategories preference, so the DefaultLongOverduePatronCategories filter will not take effect."
 msgstr "<br>ALERTA - Esta preferencia de sistema pisa DefaultLongOverduePatronCategories, así que el filtro definido en la preferencia DefaultLongOverduePatronCategories no tendrá efecto."
 
 # Circulation > Checkout policy > DefaultLongOverdueLostValue
 # Circulation > Checkout Policy
-msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>WARNING — This preference will be active only if DefaultLongOverdueSkipPatronCategories is empty."
+#, fuzzy
+msgid "circulation.pref#DefaultLongOverduePatronCategories# <br><strong>WARNING:</strong> This preference will be active only if DefaultLongOverdueSkipPatronCategories is empty."
 msgstr "<br>ADVERTENCIA - Esta preferencia se activará solamente si DefaultLongOverdueSkipPatronCategories se encuentra vacía."
+
+# Circulation > Checkout policy > DefaultLongOverdueChargeValue
+# Circulation > Checkout policy
+#, fuzzy
+msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>Leave this field empty if you want to process long overdues for all patron categories."
+msgstr "<br>Deje este campo vacío si quiere procesar retrasos para todas las categorías de usuario."
 
 # Circulation > Checkout policy > DefaultLongOverdueLostValue
 # Circulation > Checkout Policy
-msgid "circulation.pref#DefaultLongOverduePatronCategories# Set the default patron categories to <i>not</i> receive overdues to"
+#, fuzzy
+msgid "circulation.pref#DefaultLongOverduePatronCategories# The long overdue process <i>does not</i> affect patrons in the"
 msgstr "Definir las categorías de usuario por defecto a <i>no</i> recibir retrasos como"
 
 # Circulation > Checkout policy > DefaultLongOverdueLostValue
 # Circulation > Checkout Policy
-msgid "circulation.pref#DefaultLongOverduePatronCategories# Set the default patron categories to receive overdues to"
+#, fuzzy
+msgid "circulation.pref#DefaultLongOverduePatronCategories# The long overdue process affects patrons in the"
 msgstr "Establecer la categoría de usuario predeterminada, al recibir retrasos, como"
+
+# Circulation > Checkout policy > DefaultLongOverdueSkipLostStatuses
+# Circulation > Checkout policy
+#, fuzzy
+msgid "circulation.pref#DefaultLongOverduePatronCategories# categories."
+msgstr "<br>"
 
 # Circulation > Checkout policy > DefaultLongOverdueSkipLostStatuses
 # Circulation > Checkout policy
@@ -13193,6 +13204,20 @@ msgstr "Habilitar"
 # Searching > Features > SavedSearchFilters
 msgid "searching.pref#SavedSearchFilters# the option for staff with permission to create/edit custom saved search filters."
 msgstr "la opción al personal administrativo con permisos para crear/editar filtros de búsqueda personalizados."
+
+# Searching > Features > SearchCancelledAndInvalidISBNandISSN
+msgid "searching.pref#SearchCancelledAndInvalidISBNandISSN# Do"
+msgstr ""
+
+# Searching > Results display > SearchWithISBNVariations
+# Searching > Results Display
+#, fuzzy
+msgid "searching.pref#SearchCancelledAndInvalidISBNandISSN# Don't"
+msgstr "no buscar"
+
+# Searching > Features > SearchCancelledAndInvalidISBNandISSN
+msgid "searching.pref#SearchCancelledAndInvalidISBNandISSN# search for cancelled or invalid forms of ISBN/ISSN when performing ISBN/ISSN search (when using Elasticsearch)."
+msgstr ""
 
 # Searching > Results display > SearchLimitLibrary
 msgid "searching.pref#SearchLimitLibrary# When limiting search results with a library or library group, limit by the item's"
