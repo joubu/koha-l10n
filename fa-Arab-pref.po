@@ -1,7 +1,7 @@
 # Compendium of fa.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.06.00.038\n"
+"Project-Id-Version: Koha 24.06.00.043\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:12-0300\n"
 "PO-Revision-Date: 2024-10-20 03:00+0000\n"
@@ -4870,6 +4870,18 @@ msgstr "circulation.pref#شارژ هزینه بدون وثیقه# اگر کار�
 # Circulation > Checkout Policy
 msgid "circulation.pref#NoIssuesChargeGuarantorsWithGuarantees# [% local_currency %] in fines."
 msgstr "circulation.pref#شارژ هزینه بدون وثیقه# [% ارز- محلی %] در جریمه ها."
+
+# Circulation > Fines Policy > NoRefundOnLostReturnedItemsAge
+# Circulation > Interface
+#, fuzzy
+msgid "circulation.pref#NoRefundOnLostFinesPaidAge# Don't refund lost fees if the fee was paid in full or if the balance of the fee was paid more than"
+msgstr "circulation.pref#بدون بازپرداخت در مورد اقلام گمشده بازگشتی کهنه# در صورتی که منابع گم شده بیش از بیش امانت داده شده باشد، هزینه های مفقودی را پرداخت نکنید"
+
+# Circulation > Fines Policy > NoRefundOnLostReturnedItemsAge
+# Circulation > Checkout policy
+#, fuzzy
+msgid "circulation.pref#NoRefundOnLostFinesPaidAge# days ago."
+msgstr "circulation.pref#بدون بازپرداخت در مورد اقلام گمشده بازگشتی کهنه# چند روز پس از علامت گذاری گمشده."
 
 # Circulation > Fines Policy > NoRefundOnLostReturnedItemsAge
 # Circulation > Interface
@@ -12395,6 +12407,28 @@ msgstr "patrons.pref#نیاز به گذرواژه قوی# نیاز دارد"
 # Patrons > General
 msgid "patrons.pref#RequireStrongPassword# a strong password for staff and patrons"
 msgstr "patrons.pref#نیازبه گذرواژه قوی#یک گذرواژه قوی برای کارکنان و اعضا"
+
+# Patrons > Membership expiry > MembershipExpiryDaysNotice
+# Patrons > General
+#, fuzzy
+msgid "patrons.pref#RestrictPatronsWithFailedNotices# <br><strong>NOTE:</strong> This system preference requires the <code>misc/cronjobs/restrict_patrons_with_failed_notices.pl</code> cronjob. Ask your system administrator to schedule it."
+msgstr "patrons.pref#اعلان روزهای انقضاء عضویت# <br><strong>توجه:</strong> این اولویت سیستم نیاز به تنظیم<code>misc/cronjobs/membership_expiry.pl</code> cronjob. از مدیریت سیستم بخواهید تا آن را برنامه ریزی کند."
+
+# Patrons > General > patronimages
+# Patrons > General
+#, fuzzy
+msgid "patrons.pref#RestrictPatronsWithFailedNotices# Apply"
+msgstr "اجازه دادن"
+
+# Patrons > General > patronimages
+# Patrons > General
+#, fuzzy
+msgid "patrons.pref#RestrictPatronsWithFailedNotices# Don't apply"
+msgstr "اجازه ندادن"
+
+# Patrons > Patron relationships > RestrictPatronsWithFailedNotices
+msgid "patrons.pref#RestrictPatronsWithFailedNotices# a restriction to a patron when their email and SMS messages fail to send at the Koha level."
+msgstr ""
 
 # Patrons > Notices and notifications > SMSSendDriver
 msgid "patrons.pref#SMSSendDriver# <br><strong>NOTE:</strong> Many mobile providers have deprecated support for this feature and it is not recommended for use unless you have a dedicated SMS to Email gateway."

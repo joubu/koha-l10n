@@ -1,9 +1,9 @@
 # Compendium of el.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.06.00.038\n"
+"Project-Id-Version: Koha 24.06.00.043\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-10-22 03:03+0000\n"
+"POT-Creation-Date: 2024-10-25 03:03+0000\n"
 "PO-Revision-Date: 2024-10-15 03:00+0000\n"
 "Last-Translator: Michalis Gerolimos <m.gerolimos@gmail.com>\n"
 "Language-Team: Koha Translation Team\n"
@@ -742,14 +742,6 @@ msgstr "Custom εικόνα εξωφύλλου"
 msgid "%s(MM/DD/YYYY)%s(DD/MM/YYYY)%s(YYYY-MM-DD)%s"
 msgstr "%s(ΜΜ/ΗΗ/ΕΕΕΕ)%s(ΗΗ/MM/ΕΕΕΕ)%s(ΕΕΕΕ-MM-ΗΗ)%s"
 
-#. %1$s: ~ USE Koha ~
-#. %2$s: ~ USE raw ~
-#. %3$s: ~ BLOCK 'display-library-address' ~
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/display-library-address.inc:1
-#, c-format
-msgid "%s %s %s [%%~ SET line_break = \""
-msgstr "%s %s %s [%%~ SET line_break = \""
-
 #. LINK
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/doc-head-close.inc:64
 msgid "Search %s"
@@ -1035,83 +1027,6 @@ msgstr "Διαγράψτε την ημερομηνία για να αναστε�
 #, c-format
 msgid "Resume all suspended holds"
 msgstr "Περίληψη όλων των κρατήσεων που έχουν ανασταλεί"
-
-#. %1$s:  END 
-#. %2$s:  END 
-#. %3$s:  BLOCK biblio_a_href -
-#. %4$s: - IF Koha.Preference('BiblioDefaultView') == 'marc' -
-#. %5$s: - SET this_biblio_href = "/cgi-bin/koha/opac-MARCdetail.pl?biblionumber=" -
-#. %6$s: - ELSIF Koha.Preference('BiblioDefaultView') == 'isbd' -
-#. %7$s: - SET this_biblio_href = "/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=" -
-#. %8$s: - ELSE -
-#. %9$s: - SET this_biblio_href = "/cgi-bin/koha/opac-detail.pl?biblionumber=" -
-#. %10$s: - END -
-#. %11$s: - this_biblio_href | url 
-#. %12$s:  biblionumber | url -
-#. %13$s: - END 
-#. %14$s:  # BOOTSTRAP TAB WRAPPER USAGE                                                                         
-#. %15$s:  #     [ WRAPPER tabs id= "tabs_container_id" ]                                                        
-#. %16$s:  #         [ WRAPPER tabs_nav ]                                                                        
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/html_helpers.inc:22
-#, fuzzy, c-format
-msgid "%s %s %s %s %s %s %s %s %s %s %s%s %s %s %s %s [%% # [ WRAPPER tab_item tabname= \"tab_name_1\" bt_active= 1 ] "
-msgstr "%s %s %s %s %s %s %s %s %s %s %s%s %s %s %s %s [%% # [ WRAPPER tab_item tabname= \"tab_name_1\" bt_active= 1 ] "
-
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/html_helpers.inc:40
-#, fuzzy, c-format
-msgid "Tab text 1"
-msgstr "Καθάρισμα ημερομηνίας"
-
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/html_helpers.inc:40
-#, c-format
-msgid "[ END ] %%] [%% # [ WRAPPER tab_item tabname= \"tab_name_2\" ] "
-msgstr ""
-
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/html_helpers.inc:41
-#, fuzzy, c-format
-msgid "Tab text 2"
-msgstr "Καθάρισμα ημερομηνίας"
-
-#. %1$s:  #             ...                                                                                     
-#. %2$s:  #         [ END ]                                                                                     
-#. %3$s:  #         [ WRAPPER tab_panels ]                                                                      
-#. %4$s:  #             [ WRAPPER tab_panel tabname="tab_name_1" bt_active= 1 ] Panel contents 1 [ END ]        
-#. %5$s:  #             [ WRAPPER tab_panel tabname="tab_name_2" ] Panel contents 2 [ END ]                     
-#. %6$s:  #             ...                                                                                     
-#. %7$s:  #         [ END ]                                                                                     
-#. %8$s:  #     [ END ]                                                                                         
-#. %9$s:  BLOCK tabs 
-#. %10$s:  IF ( id ) 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/html_helpers.inc:41
-#, fuzzy, c-format
-msgid "[ END ] %%] %s %s %s %s %s %s %s %s %s %s "
-msgstr "Συγγραφέας(-είς): %s%s%s %s %s; %s %s %s %s%s %s %s;%s %s %s "
-
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/html_helpers.inc:111
-#, c-format
-msgid "Module "
-msgstr "Υπομονάδα "
-
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/html_helpers.inc:116
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/html_helpers.inc:124
-#, fuzzy, c-format
-msgid "Module page "
-msgstr "Αποτελέσματα ανά σελίδα: "
-
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/html_helpers.inc:119
-#, fuzzy, c-format
-msgid "Add form"
-msgstr "Οποιαδήποτε μορφή"
-
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/html_helpers.inc:127
-#, fuzzy, c-format
-msgid "Confirm deletion"
-msgstr "Υποβολή της πρότασής σας"
-
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/html_helpers.inc:132
-#, c-format
-msgid "Module page"
-msgstr "Σελίδα υπομονάδας"
 
 #. NAV
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/html_helpers.inc:140
@@ -14052,11 +13967,19 @@ msgstr "MARC προβολή"
 msgid "000 "
 msgstr "000 "
 
+#, fuzzy, c-format
+#~ msgid "%s %s %s %s %s %s %s %s %s %s %s%s %s %s %s %s [%% # [ WRAPPER tab_item tabname= \"tab_name_1\" bt_active= 1 ] "
+#~ msgstr "%s %s %s %s %s %s %s %s %s %s %s%s %s %s %s %s [%% # [ WRAPPER tab_item tabname= \"tab_name_1\" bt_active= 1 ] "
+
 #~ msgid "%s %s %s %s %s%s%sKoha online%s catalog &rsaquo; Your payment %s %s%s "
 #~ msgstr "%s %s %s %s %s%s%sKoha%s κατάλογος &rsaquo; Η πληρωμή σας %s %s%s "
 
 #~ msgid "%s %s %s %s Item in transit from "
 #~ msgstr "%s %s %s %s Το τεκμήριο είναι σε μεταφορά από "
+
+#, c-format
+#~ msgid "%s %s %s [%%~ SET line_break = \""
+#~ msgstr "%s %s %s [%%~ SET line_break = \""
 
 #, c-format
 #~ msgid "%s %s Did you mean: "
@@ -14197,6 +14120,10 @@ msgstr "000 "
 #~ msgid ": %sa list:%s"
 #~ msgstr ": %sμία λίστα:%s"
 
+#, fuzzy, c-format
+#~ msgid "Add form"
+#~ msgstr "Οποιαδήποτε μορφή"
+
 #, c-format
 #~ msgid "Add to your list &rsaquo; %s%s%sKoha online%s catalog"
 #~ msgstr "Εισαγωγή στη λίστα σας &rsaquo; %s%s%sKoha online%s κατάλογος"
@@ -14263,6 +14190,10 @@ msgstr "000 "
 
 #~ msgid "Collection: %s "
 #~ msgstr "Συλλογή: %s "
+
+#, fuzzy, c-format
+#~ msgid "Confirm deletion"
+#~ msgstr "Υποβολή της πρότασής σας"
 
 #, fuzzy, c-format
 #~ msgid "Cookie consents"
@@ -14411,6 +14342,18 @@ msgstr "000 "
 #~ msgid "MARC details for record no. %s &rsaquo; %s%s%sKoha online%s catalog"
 #~ msgstr "Στοιχεία MARC για την εγγραφή no. %s &rsaquo; %s%s%sKoha online%s κατάλογος"
 
+#, c-format
+#~ msgid "Module "
+#~ msgstr "Υπομονάδα "
+
+#, c-format
+#~ msgid "Module page"
+#~ msgstr "Σελίδα υπομονάδας"
+
+#, fuzzy, c-format
+#~ msgid "Module page "
+#~ msgstr "Αποτελέσματα ανά σελίδα: "
+
 #~ msgid "No data available in table"
 #~ msgstr "Δεν υπάρχουν διαθέσιμα δεδομένα στον πίνακα"
 
@@ -14550,6 +14493,14 @@ msgstr "000 "
 #~ msgid "Subject: %s "
 #~ msgstr "Θέματα: %s "
 
+#, fuzzy, c-format
+#~ msgid "Tab text 1"
+#~ msgstr "Καθάρισμα ημερομηνίας"
+
+#, fuzzy, c-format
+#~ msgid "Tab text 2"
+#~ msgstr "Καθάρισμα ημερομηνίας"
+
 #~ msgid "Tags added: "
 #~ msgstr "Επισημειώσεις που προστέθηκαν: "
 
@@ -14630,6 +14581,10 @@ msgstr "000 "
 
 #~ msgid "Your rating: %s, "
 #~ msgstr "Η βαθμολόγησή σας: %s, "
+
+#, fuzzy, c-format
+#~ msgid "[ END ] %%] %s %s %s %s %s %s %s %s %s %s "
+#~ msgstr "Συγγραφέας(-είς): %s%s%s %s %s; %s %s %s %s%s %s %s;%s %s %s "
 
 #, c-format
 #~ msgid "[ New list ]"

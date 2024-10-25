@@ -1,7 +1,7 @@
 # Compendium of nl_NL.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.06.00.038\n"
+"Project-Id-Version: Koha 24.06.00.043\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:26-0300\n"
 "PO-Revision-Date: 2024-08-21 03:00+0000\n"
@@ -4833,6 +4833,18 @@ msgstr "Voorkom dat een lener kan uitlenen indien deze borgstellers heeft en de 
 # Circulation > Checkout Policy
 msgid "circulation.pref#NoIssuesChargeGuarantorsWithGuarantees# [% local_currency %] in fines."
 msgstr "[% local_currency %] aan boetes."
+
+# Circulation > Fines Policy > NoRefundOnLostReturnedItemsAge
+# Circulation > Interface
+#, fuzzy
+msgid "circulation.pref#NoRefundOnLostFinesPaidAge# Don't refund lost fees if the fee was paid in full or if the balance of the fee was paid more than"
+msgstr "Geen teruggave van zoekkosten als een zoek exemplaar vaker ingenomen is dan"
+
+# Circulation > Fines Policy > NoRefundOnLostReturnedItemsAge
+# Circulation > Checkout Policy
+#, fuzzy
+msgid "circulation.pref#NoRefundOnLostFinesPaidAge# days ago."
+msgstr "dagen nadat het zoekgemeld is."
 
 # Circulation > Fines Policy > NoRefundOnLostReturnedItemsAge
 # Circulation > Interface
@@ -12275,6 +12287,28 @@ msgstr "Verplichten"
 # Patrons > Security
 msgid "patrons.pref#RequireStrongPassword# a strong password for staff and patrons"
 msgstr "van een sterk wachtwoord voor staf en leners"
+
+# Patrons > Membership expiry > MembershipExpiryDaysNotice
+# Circulation > Fines Policy
+#, fuzzy
+msgid "patrons.pref#RestrictPatronsWithFailedNotices# <br><strong>NOTE:</strong> This system preference requires the <code>misc/cronjobs/restrict_patrons_with_failed_notices.pl</code> cronjob. Ask your system administrator to schedule it."
+msgstr "<br><strong>LET OP:</strong> Deze systeemvoorkeur vereist de <code>misc/cronjobs/membership_expiry.pl</code> cronjob. Vraag de systeembeheerder om deze in te plannen."
+
+# Patrons > General > patronimages
+# OPAC > Features
+#, fuzzy
+msgid "patrons.pref#RestrictPatronsWithFailedNotices# Apply"
+msgstr "Toestaan"
+
+# Patrons > General > patronimages
+# OPAC > Features
+#, fuzzy
+msgid "patrons.pref#RestrictPatronsWithFailedNotices# Don't apply"
+msgstr "Niet toestaan"
+
+# Patrons > Patron relationships > RestrictPatronsWithFailedNotices
+msgid "patrons.pref#RestrictPatronsWithFailedNotices# a restriction to a patron when their email and SMS messages fail to send at the Koha level."
+msgstr ""
 
 # Patrons > Notices and notifications > SMSSendDriver
 msgid "patrons.pref#SMSSendDriver# <br><strong>NOTE:</strong> Many mobile providers have deprecated support for this feature and it is not recommended for use unless you have a dedicated SMS to Email gateway."

@@ -1,9 +1,9 @@
 # Compendium of ru.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.06.00.038\n"
+"Project-Id-Version: Koha 24.06.00.043\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-10-22 03:03+0000\n"
+"POT-Creation-Date: 2024-10-25 03:03+0000\n"
 "PO-Revision-Date: 2024-10-17 10:01+0000\n"
 "Last-Translator: \"Igor A. Sychev\" <Igor.A.Sychev@mail.ru>\n"
 "Language-Team: Koha Translation Team\n"
@@ -745,14 +745,6 @@ msgstr "Пользовательское изображение обложки"
 msgid "%s(MM/DD/YYYY)%s(DD/MM/YYYY)%s(YYYY-MM-DD)%s"
 msgstr "%s(MM/DD/YYYY)%s(DD/MM/YYYY)%s(YYYY-MM-DD)%s"
 
-#. %1$s: ~ USE Koha ~
-#. %2$s: ~ USE raw ~
-#. %3$s: ~ BLOCK 'display-library-address' ~
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/display-library-address.inc:1
-#, c-format
-msgid "%s %s %s [%%~ SET line_break = \""
-msgstr "%s %s %s [%%~ SET line_break = \""
-
 # Search — ../../koha-tmpl/opac-tmpl/prog/en/modules/ilsdi.tmpl (название функции в ILS-DI)
 #. LINK
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/doc-head-close.inc:64
@@ -1039,83 +1031,6 @@ msgstr "Очистить дату, чтобы приостановить на н
 #, c-format
 msgid "Resume all suspended holds"
 msgstr "Восстановить все приостановленые резервирования"
-
-#. %1$s:  END 
-#. %2$s:  END 
-#. %3$s:  BLOCK biblio_a_href -
-#. %4$s: - IF Koha.Preference('BiblioDefaultView') == 'marc' -
-#. %5$s: - SET this_biblio_href = "/cgi-bin/koha/opac-MARCdetail.pl?biblionumber=" -
-#. %6$s: - ELSIF Koha.Preference('BiblioDefaultView') == 'isbd' -
-#. %7$s: - SET this_biblio_href = "/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=" -
-#. %8$s: - ELSE -
-#. %9$s: - SET this_biblio_href = "/cgi-bin/koha/opac-detail.pl?biblionumber=" -
-#. %10$s: - END -
-#. %11$s: - this_biblio_href | url 
-#. %12$s:  biblionumber | url -
-#. %13$s: - END 
-#. %14$s:  # BOOTSTRAP TAB WRAPPER USAGE                                                                         
-#. %15$s:  #     [ WRAPPER tabs id= "tabs_container_id" ]                                                        
-#. %16$s:  #         [ WRAPPER tabs_nav ]                                                                        
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/html_helpers.inc:22
-#, c-format
-msgid "%s %s %s %s %s %s %s %s %s %s %s%s %s %s %s %s [%% # [ WRAPPER tab_item tabname= \"tab_name_1\" bt_active= 1 ] "
-msgstr "%s %s %s %s %s %s %s %s %s %s %s%s %s %s %s %s [%% # [ WRAPPER tab_item tabname= \"tab_name_1\" bt_active= 1 ] "
-
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/html_helpers.inc:40
-#, c-format
-msgid "Tab text 1"
-msgstr "Вкладка текст 1"
-
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/html_helpers.inc:40
-#, c-format
-msgid "[ END ] %%] [%% # [ WRAPPER tab_item tabname= \"tab_name_2\" ] "
-msgstr "[ END ] %%] [%% # [ WRAPPER tab_item tabname= \"tab_name_2\" ] "
-
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/html_helpers.inc:41
-#, c-format
-msgid "Tab text 2"
-msgstr "Вкладка текст 2"
-
-#. %1$s:  #             ...                                                                                     
-#. %2$s:  #         [ END ]                                                                                     
-#. %3$s:  #         [ WRAPPER tab_panels ]                                                                      
-#. %4$s:  #             [ WRAPPER tab_panel tabname="tab_name_1" bt_active= 1 ] Panel contents 1 [ END ]        
-#. %5$s:  #             [ WRAPPER tab_panel tabname="tab_name_2" ] Panel contents 2 [ END ]                     
-#. %6$s:  #             ...                                                                                     
-#. %7$s:  #         [ END ]                                                                                     
-#. %8$s:  #     [ END ]                                                                                         
-#. %9$s:  BLOCK tabs 
-#. %10$s:  IF ( id ) 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/html_helpers.inc:41
-#, c-format
-msgid "[ END ] %%] %s %s %s %s %s %s %s %s %s %s "
-msgstr "[ END ] %%] %s %s %s %s %s %s %s %s %s %s "
-
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/html_helpers.inc:111
-#, c-format
-msgid "Module "
-msgstr "Модуль "
-
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/html_helpers.inc:116
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/html_helpers.inc:124
-#, c-format
-msgid "Module page "
-msgstr "Страница модуля "
-
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/html_helpers.inc:119
-#, c-format
-msgid "Add form"
-msgstr "Добавить форму"
-
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/html_helpers.inc:127
-#, c-format
-msgid "Confirm deletion"
-msgstr "Подтвердите удаление"
-
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/html_helpers.inc:132
-#, c-format
-msgid "Module page"
-msgstr "Страница модуля"
 
 #. NAV
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/html_helpers.inc:140
@@ -14137,11 +14052,19 @@ msgstr "Просмотр в MARC"
 msgid "000 "
 msgstr "000 "
 
+#, c-format
+#~ msgid "%s %s %s %s %s %s %s %s %s %s %s%s %s %s %s %s [%% # [ WRAPPER tab_item tabname= \"tab_name_1\" bt_active= 1 ] "
+#~ msgstr "%s %s %s %s %s %s %s %s %s %s %s%s %s %s %s %s [%% # [ WRAPPER tab_item tabname= \"tab_name_1\" bt_active= 1 ] "
+
 #~ msgid "%s %s %s %s %s%s%sKoha online%s catalog &rsaquo; Your payment %s %s%s "
 #~ msgstr "%s %s %s %s %s%s%sKoha онлайн%s &rsaquo; Электронный каталог &rsaquo; Ваша оплата %s %s%s "
 
 #~ msgid "%s %s %s %s Item in transit from "
 #~ msgstr "%s %s %s %s Экземпляр в пути от: "
+
+#, c-format
+#~ msgid "%s %s %s [%%~ SET line_break = \""
+#~ msgstr "%s %s %s [%%~ SET line_break = \""
 
 #, c-format
 #~ msgid "%s %s Did you mean: "
@@ -14279,6 +14202,10 @@ msgstr "000 "
 #~ msgstr ": %s к списку: %s"
 
 #, c-format
+#~ msgid "Add form"
+#~ msgstr "Добавить форму"
+
+#, c-format
 #~ msgid "Add to your list &rsaquo; %s%s%sKoha online%s catalog"
 #~ msgstr "Добавить в ваш список &rsaquo; %s%s%sKoha онлайн%s каталог"
 
@@ -14344,6 +14271,10 @@ msgstr "000 "
 
 #~ msgid "Collection: %s "
 #~ msgstr "Собрание: %s "
+
+#, c-format
+#~ msgid "Confirm deletion"
+#~ msgstr "Подтвердите удаление"
 
 #, fuzzy, c-format
 #~ msgid "Cookie consents"
@@ -14493,6 +14424,18 @@ msgstr "000 "
 #~ msgid "MARC details for record no. %s &rsaquo; %s%s%sKoha online%s catalog"
 #~ msgstr "Подробности MARC для записи № %s &rsaquo; %s%s%sКаталог%s Koha"
 
+#, c-format
+#~ msgid "Module "
+#~ msgstr "Модуль "
+
+#, c-format
+#~ msgid "Module page"
+#~ msgstr "Страница модуля"
+
+#, c-format
+#~ msgid "Module page "
+#~ msgstr "Страница модуля "
+
 #~ msgid "No data available in table"
 #~ msgstr "Нет данных в таблице"
 
@@ -14629,6 +14572,14 @@ msgstr "000 "
 #~ msgid "Subject: %s "
 #~ msgstr "Предмет: %s "
 
+#, c-format
+#~ msgid "Tab text 1"
+#~ msgstr "Вкладка текст 1"
+
+#, c-format
+#~ msgid "Tab text 2"
+#~ msgstr "Вкладка текст 2"
+
 #~ msgid "Tags added: "
 #~ msgstr "Добавлено меток: "
 
@@ -14709,6 +14660,14 @@ msgstr "000 "
 
 #~ msgid "Your rating: %s, "
 #~ msgstr "Ваш рейтинг: %s, "
+
+#, c-format
+#~ msgid "[ END ] %%] %s %s %s %s %s %s %s %s %s %s "
+#~ msgstr "[ END ] %%] %s %s %s %s %s %s %s %s %s %s "
+
+#, c-format
+#~ msgid "[ END ] %%] [%% # [ WRAPPER tab_item tabname= \"tab_name_2\" ] "
+#~ msgstr "[ END ] %%] [%% # [ WRAPPER tab_item tabname= \"tab_name_2\" ] "
 
 #, c-format
 #~ msgid "[ New list ]"

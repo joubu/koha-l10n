@@ -1,7 +1,7 @@
 # Compendium of ar.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.06.00.038\n"
+"Project-Id-Version: Koha 24.06.00.043\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:04-0300\n"
 "PO-Revision-Date: 2024-05-12 03:00+0000\n"
@@ -4854,6 +4854,18 @@ msgstr "منع المستفيد من الإعارة إذا كان له كفلا�
 # Circulation > Checkout policy
 msgid "circulation.pref#NoIssuesChargeGuarantorsWithGuarantees# [% local_currency %] in fines."
 msgstr "[% local_currency %] في الغرامات."
+
+# Circulation > Fines Policy > NoRefundOnLostReturnedItemsAge
+# Circulation > Fines Policy
+#, fuzzy
+msgid "circulation.pref#NoRefundOnLostFinesPaidAge# Don't refund lost fees if the fee was paid in full or if the balance of the fee was paid more than"
+msgstr "عدم رد أموال رسوم المادة الضائعة إذا تم رد المادة فيما يزيد عن"
+
+# Circulation > Fines Policy > NoRefundOnLostReturnedItemsAge
+# Circulation > Fines Policy
+#, fuzzy
+msgid "circulation.pref#NoRefundOnLostFinesPaidAge# days ago."
+msgstr "يوماً بعد الإشارة إلى ضياعها."
 
 # Circulation > Fines Policy > NoRefundOnLostReturnedItemsAge
 # Circulation > Fines Policy
@@ -12338,6 +12350,28 @@ msgstr "إلزام"
 # Patrons > Security
 msgid "patrons.pref#RequireStrongPassword# a strong password for staff and patrons"
 msgstr "كلمة مرور قوية للموظفين والمستفيدين"
+
+# Patrons > Membership expiry > MembershipExpiryDaysNotice
+# Patrons > Membership expiry
+#, fuzzy
+msgid "patrons.pref#RestrictPatronsWithFailedNotices# <br><strong>NOTE:</strong> This system preference requires the <code>misc/cronjobs/restrict_patrons_with_failed_notices.pl</code> cronjob. Ask your system administrator to schedule it."
+msgstr "<br><strong>ملاحظة:</strong> يتطلب هذا التفضيل كرون <code>misc/cronjobs/membership_expiry.pl</code>. اطلب من مدير النظام جدولته."
+
+# Patrons > General > patronimages
+# Patrons > General
+#, fuzzy
+msgid "patrons.pref#RestrictPatronsWithFailedNotices# Apply"
+msgstr "السماح"
+
+# Patrons > General > patronimages
+# Patrons > General
+#, fuzzy
+msgid "patrons.pref#RestrictPatronsWithFailedNotices# Don't apply"
+msgstr "عدم السماح"
+
+# Patrons > Patron relationships > RestrictPatronsWithFailedNotices
+msgid "patrons.pref#RestrictPatronsWithFailedNotices# a restriction to a patron when their email and SMS messages fail to send at the Koha level."
+msgstr ""
 
 # Patrons > Notices and notifications > SMSSendDriver
 msgid "patrons.pref#SMSSendDriver# <br><strong>NOTE:</strong> Many mobile providers have deprecated support for this feature and it is not recommended for use unless you have a dedicated SMS to Email gateway."

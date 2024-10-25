@@ -1,9 +1,9 @@
 # Compendium of zh_CN.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.06.00.038\n"
+"Project-Id-Version: Koha 24.06.00.043\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-10-22 03:03+0000\n"
+"POT-Creation-Date: 2024-10-25 03:03+0000\n"
 "PO-Revision-Date: 2024-09-28 03:01+0000\n"
 "Last-Translator: Atron Chen <atron@customer-support.com.tw>\n"
 "Language-Team: Koha Translation Team\n"
@@ -740,14 +740,6 @@ msgstr "客制书封图片"
 msgid "%s(MM/DD/YYYY)%s(DD/MM/YYYY)%s(YYYY-MM-DD)%s"
 msgstr "%s(MM/DD/YYYY)%s(DD/MM/YYYY)%s(YYYY-MM-DD)%s"
 
-#. %1$s: ~ USE Koha ~
-#. %2$s: ~ USE raw ~
-#. %3$s: ~ BLOCK 'display-library-address' ~
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/display-library-address.inc:1
-#, c-format
-msgid "%s %s %s [%%~ SET line_break = \""
-msgstr "%s %s %s [%%~ SET line_break = \""
-
 #. LINK
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/doc-head-close.inc:64
 msgid "Search %s"
@@ -1033,83 +1025,6 @@ msgstr "无限延搁清除曰期"
 #, c-format
 msgid "Resume all suspended holds"
 msgstr "复原所有待决预约"
-
-#. %1$s:  END 
-#. %2$s:  END 
-#. %3$s:  BLOCK biblio_a_href -
-#. %4$s: - IF Koha.Preference('BiblioDefaultView') == 'marc' -
-#. %5$s: - SET this_biblio_href = "/cgi-bin/koha/opac-MARCdetail.pl?biblionumber=" -
-#. %6$s: - ELSIF Koha.Preference('BiblioDefaultView') == 'isbd' -
-#. %7$s: - SET this_biblio_href = "/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=" -
-#. %8$s: - ELSE -
-#. %9$s: - SET this_biblio_href = "/cgi-bin/koha/opac-detail.pl?biblionumber=" -
-#. %10$s: - END -
-#. %11$s: - this_biblio_href | url 
-#. %12$s:  biblionumber | url -
-#. %13$s: - END 
-#. %14$s:  # BOOTSTRAP TAB WRAPPER USAGE                                                                         
-#. %15$s:  #     [ WRAPPER tabs id= "tabs_container_id" ]                                                        
-#. %16$s:  #         [ WRAPPER tabs_nav ]                                                                        
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/html_helpers.inc:22
-#, c-format
-msgid "%s %s %s %s %s %s %s %s %s %s %s%s %s %s %s %s [%% # [ WRAPPER tab_item tabname= \"tab_name_1\" bt_active= 1 ] "
-msgstr "%s %s %s %s %s %s %s %s %s %s %s%s %s %s %s %s [%% # [ WRAPPER tab_item tabname= \"tab_name_1\" bt_active= 1 ] "
-
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/html_helpers.inc:40
-#, c-format
-msgid "Tab text 1"
-msgstr "卷标文字 1"
-
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/html_helpers.inc:40
-#, c-format
-msgid "[ END ] %%] [%% # [ WRAPPER tab_item tabname= \"tab_name_2\" ] "
-msgstr "[ END ] %%] [%% # [ WRAPPER tab_item tabname= \"tab_name_2\" ] "
-
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/html_helpers.inc:41
-#, c-format
-msgid "Tab text 2"
-msgstr "卷标文字 2"
-
-#. %1$s:  #             ...                                                                                     
-#. %2$s:  #         [ END ]                                                                                     
-#. %3$s:  #         [ WRAPPER tab_panels ]                                                                      
-#. %4$s:  #             [ WRAPPER tab_panel tabname="tab_name_1" bt_active= 1 ] Panel contents 1 [ END ]        
-#. %5$s:  #             [ WRAPPER tab_panel tabname="tab_name_2" ] Panel contents 2 [ END ]                     
-#. %6$s:  #             ...                                                                                     
-#. %7$s:  #         [ END ]                                                                                     
-#. %8$s:  #     [ END ]                                                                                         
-#. %9$s:  BLOCK tabs 
-#. %10$s:  IF ( id ) 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/html_helpers.inc:41
-#, c-format
-msgid "[ END ] %%] %s %s %s %s %s %s %s %s %s %s "
-msgstr "[ END ] %%] %s %s %s %s %s %s %s %s %s %s "
-
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/html_helpers.inc:111
-#, c-format
-msgid "Module "
-msgstr "模块 "
-
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/html_helpers.inc:116
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/html_helpers.inc:124
-#, c-format
-msgid "Module page "
-msgstr "模块页面 "
-
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/html_helpers.inc:119
-#, c-format
-msgid "Add form"
-msgstr "新增自"
-
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/html_helpers.inc:127
-#, fuzzy, c-format
-msgid "Confirm deletion"
-msgstr "送出您的建议"
-
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/html_helpers.inc:132
-#, c-format
-msgid "Module page"
-msgstr "模块页面"
 
 #. NAV
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/html_helpers.inc:140
@@ -14035,12 +13950,20 @@ msgstr "MARC 检视"
 msgid "000 "
 msgstr "000 "
 
+#, c-format
+#~ msgid "%s %s %s %s %s %s %s %s %s %s %s%s %s %s %s %s [%% # [ WRAPPER tab_item tabname= \"tab_name_1\" bt_active= 1 ] "
+#~ msgstr "%s %s %s %s %s %s %s %s %s %s %s%s %s %s %s %s [%% # [ WRAPPER tab_item tabname= \"tab_name_1\" bt_active= 1 ] "
+
 #, fuzzy
 #~ msgid "%s %s %s %s %s%s%sKoha online%s catalog &rsaquo; Your payment %s %s%s "
 #~ msgstr "%s%s%s%sKoha 在线%s 编目 &rsaquo; 您的付款%s %s%s "
 
 #~ msgid "%s %s %s %s Item in transit from "
 #~ msgstr "%s %s %s %s 馆藏转送自​​ "
+
+#, c-format
+#~ msgid "%s %s %s [%%~ SET line_break = \""
+#~ msgstr "%s %s %s [%%~ SET line_break = \""
 
 #, c-format
 #~ msgid "%s %s Did you mean: "
@@ -14168,6 +14091,10 @@ msgstr "000 "
 #~ msgid ": %sa list:%s"
 #~ msgstr ": %s一个虚拟书架:%s"
 
+#, c-format
+#~ msgid "Add form"
+#~ msgstr "新增自"
+
 #, fuzzy, c-format
 #~ msgid "Add to your list &rsaquo; %s%s%sKoha online%s catalog"
 #~ msgstr "%s%s%sKoha 线上%s 目录"
@@ -14238,6 +14165,10 @@ msgstr "000 "
 
 #~ msgid "Collection: %s "
 #~ msgstr "馆藏：%s "
+
+#, fuzzy, c-format
+#~ msgid "Confirm deletion"
+#~ msgstr "送出您的建议"
 
 #, fuzzy, c-format
 #~ msgid "Cookie consents"
@@ -14382,6 +14313,18 @@ msgstr "000 "
 #~ msgid "Loading... "
 #~ msgstr "装入中..."
 
+#, c-format
+#~ msgid "Module "
+#~ msgstr "模块 "
+
+#, c-format
+#~ msgid "Module page"
+#~ msgstr "模块页面"
+
+#, c-format
+#~ msgid "Module page "
+#~ msgstr "模块页面 "
+
 #~ msgid "No data available in table"
 #~ msgstr "表单内无可用的资料"
 
@@ -14509,6 +14452,14 @@ msgstr "000 "
 #~ msgid "Subject: %s "
 #~ msgstr "主题：%s "
 
+#, c-format
+#~ msgid "Tab text 1"
+#~ msgstr "卷标文字 1"
+
+#, c-format
+#~ msgid "Tab text 2"
+#~ msgstr "卷标文字 2"
+
 #~ msgid "Tags added: "
 #~ msgstr "新增标签："
 
@@ -14581,6 +14532,14 @@ msgstr "000 "
 #, fuzzy
 #~ msgid "Your rating: %s, "
 #~ msgstr "您的虚拟书架：%s "
+
+#, c-format
+#~ msgid "[ END ] %%] %s %s %s %s %s %s %s %s %s %s "
+#~ msgstr "[ END ] %%] %s %s %s %s %s %s %s %s %s %s "
+
+#, c-format
+#~ msgid "[ END ] %%] [%% # [ WRAPPER tab_item tabname= \"tab_name_2\" ] "
+#~ msgstr "[ END ] %%] [%% # [ WRAPPER tab_item tabname= \"tab_name_2\" ] "
 
 #, c-format
 #~ msgid "[ New list ]"
