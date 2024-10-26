@@ -1,7 +1,7 @@
 # Compendium of fr_CA.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.06.00.043\n"
+"Project-Id-Version: Koha 24.06.00.046\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:13-0300\n"
 "PO-Revision-Date: 2024-10-10 03:00+0000\n"
@@ -4520,6 +4520,16 @@ msgstr "Confirmer"
 msgid "circulation.pref#HoldsNeedProcessingSIP# holds automatically if matching item is returned via SIP protocol."
 msgstr "automatiquement les réservations sur les documents retournés via un protocole SIP."
 
+# Circulation > Holds policy > RealTimeHoldsQueue
+# Circulation > Holds policy
+#, fuzzy
+msgid "circulation.pref#HoldsQueueParallelLoopsCount# When building the holds queue, calculate hold matches using"
+msgstr "Si la file des réservations est divisée, afficher"
+
+# Circulation > Interface > HoldsQueueParallelLoopsCount
+msgid "circulation.pref#HoldsQueueParallelLoopsCount# parallel loop(s). The more loops used, the faster it will calculate and the more computing resources it will use."
+msgstr ""
+
 # Circulation > Holds policy > HoldsQueuePrioritizeBranch
 msgid "circulation.pref#HoldsQueuePrioritizeBranch# The holds queue should prioritize filling a hold by matching the patron's home library with an item having a matching"
 msgstr "La file d'attente des réservations doit donner la priorité au remplissage d'une réservation en faisant correspondre la bibliothèque personnelle de l'usager avec un exemplaire ayant une correspondance"
@@ -8987,9 +8997,61 @@ msgid "opac.pref#OPACAuthorIdentifiersAndInformation# <strong>NOTE:</strong> Ide
 msgstr "<strong>NOTE :</strong> Les codes de sources valides pour les identifiants des auteurs et contributeurs (consignés dans 024$2) sont actuellement : orcid (ORCID), scopus (ScopusID), loop (Loop ID), rid (Publons ID), et viaf (VIAF ID)."
 
 # OPAC > Features > OPACAuthorIdentifiers
+# OPAC > Features
+#, fuzzy
+msgid "opac.pref#OPACAuthorIdentifiersAndInformation# Activity (372$a$s$t)"
+msgstr "Afficher"
+
+# OPAC > Features > OPACAuthorIdentifiers
+# OPAC > Features
+#, fuzzy
+msgid "opac.pref#OPACAuthorIdentifiersAndInformation# Address (371$a$b$d$e)"
+msgstr "Ne pas afficher"
+
+# OPAC > Features > OPACAuthorIdentifiersAndInformation
+msgid "opac.pref#OPACAuthorIdentifiersAndInformation# Associated group (373$a$s$t$u$v$0)"
+msgstr ""
+
+# OPAC > Features > OPACAuthorIdentifiers
 # OPAC > Appearance
 msgid "opac.pref#OPACAuthorIdentifiersAndInformation# Display this information about authors and contributors on OPAC detail pages:"
 msgstr "Afficher ces informations à propos des auteurs et contributeurs dans l'affichage détaillé de la notice à l'OPAC :"
+
+# OPAC > Features > OPACAuthorIdentifiers
+# OPAC > Features
+#, fuzzy
+msgid "opac.pref#OPACAuthorIdentifiersAndInformation# Electronic mail address (371$m)"
+msgstr "Ne pas afficher"
+
+# OPAC > Features > OPACAuthorIdentifiers
+# OPAC > Features
+#, fuzzy
+msgid "opac.pref#OPACAuthorIdentifiersAndInformation# Identifiers (024$2$a)"
+msgstr "Afficher"
+
+# OPAC > Features > OPACAuthorIdentifiers
+# OPAC > Features
+#, fuzzy
+msgid "opac.pref#OPACAuthorIdentifiersAndInformation# Occupation (374$a$s$t$u$v$0)"
+msgstr "Ne pas afficher"
+
+# OPAC > Features > OPACAuthorIdentifiers
+# OPAC > Features
+#, fuzzy
+msgid "opac.pref#OPACAuthorIdentifiersAndInformation# Place of birth (370$a)"
+msgstr "Ne pas afficher"
+
+# OPAC > Features > OPACAuthorIdentifiers
+# OPAC > Features
+#, fuzzy
+msgid "opac.pref#OPACAuthorIdentifiersAndInformation# Place of death (370$b)"
+msgstr "Ne pas afficher"
+
+# OPAC > Features > OPACAuthorIdentifiers
+# OPAC > Features
+#, fuzzy
+msgid "opac.pref#OPACAuthorIdentifiersAndInformation# URI (371$u)"
+msgstr "Afficher"
 
 # OPAC > Appearance > OPACBaseURL
 # OPAC > Appearance
@@ -15955,16 +16017,6 @@ msgstr " lignes d'un rapport demandé par le service Web de rapports."
 # OPAC > Policy
 #~ msgid "opac.pref#BlockExpiredPatronOpacActions# Don't block"
 #~ msgstr "Ne pas empêcher"
-
-# OPAC > Features > OPACAuthorIdentifiers
-# OPAC > Features
-#~ msgid "opac.pref#OPACAuthorIdentifiers# Display"
-#~ msgstr "Afficher"
-
-# OPAC > Features > OPACAuthorIdentifiers
-# OPAC > Features
-#~ msgid "opac.pref#OPACAuthorIdentifiers# Don't display"
-#~ msgstr "Ne pas afficher"
 
 # OPAC > Features > OPACAuthorIdentifiers
 #~ msgid "opac.pref#OPACAuthorIdentifiers# This feature requires authorities with 024$2 and 024$a."
