@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Koha 24.05.04.000\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-10-10 03:06+0000\n"
+"POT-Creation-Date: 2024-10-26 04:07+0000\n"
 "PO-Revision-Date: 2024-10-22 04:07+0000\n"
 "Last-Translator: Katrin Fischer <katrin.fischer@bsz-bw.de>\n"
 "Language-Team: Koha Translation Team\n"
@@ -8740,7 +8740,7 @@ msgstr "%s %s %s %s%s/%s/images/favicon.ico %s "
 
 #. %1$s:  OPACBaseURL | url 
 #. %2$s:  query_cgi | replace('&', '&#38;') | $raw 
-#. %3$s:  limit_cgi | $raw 
+#. %3$s:  limit_cgi | replace('&', '&#38;') | $raw 
 #. %4$s:  sort_by | uri 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:41
 #, c-format
@@ -8779,9 +8779,9 @@ msgstr "%s/cgi-bin/koha/opac-search.pl?%s%s&#38;format=atom"
 #. %6$s:  limit_desc | html 
 #. %7$s:  END 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:151
-#, c-format
-msgid "%s Search %sfor '%s'%s%s&nbsp;with limit(s):&nbsp;'%s'%s"
-msgstr "%s Suche %snach '%s'%s%s&nbsp;mit Eingrenzung(en):&nbsp;'%s'%s"
+#, fuzzy, c-format
+msgid "%s Search %sfor '%s'%s%s with limit(s): '%s'%s"
+msgstr "Sie suchten %sin '%s'%s%s mit den Einschränkungen: '%s'%s"
 
 #. %1$s:  END 
 #. %2$s:  END 
@@ -14278,6 +14278,10 @@ msgstr "000 "
 
 #~ msgid "%s Requested %s Overdue to be returned %s In transit to %s %s Ready for pickup %s "
 #~ msgstr "%s Angefordert %s Rückgabe überfällig %s Im Transport nach %s %s Bereit zur Abholung %s "
+
+#, c-format
+#~ msgid "%s Search %sfor '%s'%s%s&nbsp;with limit(s):&nbsp;'%s'%s"
+#~ msgstr "%s Suche %snach '%s'%s%s&nbsp;mit Eingrenzung(en):&nbsp;'%s'%s"
 
 #~ msgid "%s Subscribe to a subscription alert %s Unsubscribe from a subscription alert %s "
 #~ msgstr "%s E-Mail zu neuen Zeitschriftenheften abonnieren %s E-Mail-Abonnement über neue Zeitschriftenhefte löschen %s "

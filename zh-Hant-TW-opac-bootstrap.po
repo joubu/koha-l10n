@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Koha 24.05.04.000\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-10-10 03:06+0000\n"
+"POT-Creation-Date: 2024-10-26 04:07+0000\n"
 "PO-Revision-Date: 2024-10-24 04:08+0000\n"
 "Last-Translator: Frank Chou <frank@sris.com.tw>\n"
 "Language-Team: Koha Translation Team\n"
@@ -8740,7 +8740,7 @@ msgstr "%s %s %s %s%s/%s/images/favicon.ico %s "
 
 #. %1$s:  OPACBaseURL | url 
 #. %2$s:  query_cgi | replace('&', '&#38;') | $raw 
-#. %3$s:  limit_cgi | $raw 
+#. %3$s:  limit_cgi | replace('&', '&#38;') | $raw 
 #. %4$s:  sort_by | uri 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:41
 #, fuzzy, c-format
@@ -8779,9 +8779,9 @@ msgstr "%s/cgi-bin/koha/opac-search.pl?%s%s&amp;format=atom"
 #. %6$s:  limit_desc | html 
 #. %7$s:  END 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:151
-#, c-format
-msgid "%s Search %sfor '%s'%s%s&nbsp;with limit(s):&nbsp;'%s'%s"
-msgstr "%s 搜尋 %s對象 '%s'%s%s&nbsp;限制是:&nbsp;'%s'%s"
+#, fuzzy, c-format
+msgid "%s Search %sfor '%s'%s%s with limit(s): '%s'%s"
+msgstr "您搜尋 %s 供 '%s'%s%s 限制是：'%s'%s"
 
 #. %1$s:  END 
 #. %2$s:  END 
@@ -14282,6 +14282,10 @@ msgstr "000 "
 
 #~ msgid "%s Requested %s Overdue to be returned %s In transit to %s %s Ready for pickup %s "
 #~ msgstr "%s 請求 %s 逾期退還 %s 轉移到 %s %s 準備取書 %s "
+
+#, c-format
+#~ msgid "%s Search %sfor '%s'%s%s&nbsp;with limit(s):&nbsp;'%s'%s"
+#~ msgstr "%s 搜尋 %s對象 '%s'%s%s&nbsp;限制是:&nbsp;'%s'%s"
 
 #~ msgid "%s Subscribe to a subscription alert %s Unsubscribe from a subscription alert %s "
 #~ msgstr "%s 啟用訂閱提示 %s 停用訂閱提示 %s "

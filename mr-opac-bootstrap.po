@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Koha 24.05.04.000\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-10-10 03:06+0000\n"
+"POT-Creation-Date: 2024-10-26 04:07+0000\n"
 "PO-Revision-Date: 2022-05-01 10:48-0300\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Koha Translation Team\n"
@@ -8777,7 +8777,7 @@ msgstr ""
 
 #. %1$s:  OPACBaseURL | url 
 #. %2$s:  query_cgi | replace('&', '&#38;') | $raw 
-#. %3$s:  limit_cgi | $raw 
+#. %3$s:  limit_cgi | replace('&', '&#38;') | $raw 
 #. %4$s:  sort_by | uri 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:41
 #, fuzzy, c-format
@@ -8817,7 +8817,7 @@ msgstr "/cgi-bin/koha/opac-search.pl?q="
 #. %7$s:  END 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-opensearch.tt:151
 #, fuzzy, c-format
-msgid "%s Search %sfor '%s'%s%s&nbsp;with limit(s):&nbsp;'%s'%s"
+msgid "%s Search %sfor '%s'%s%s with limit(s): '%s'%s"
 msgstr "&nbsp;मर्यादा:&nbsp;'%s'"
 
 #. %1$s:  END 
@@ -14381,6 +14381,10 @@ msgstr ""
 #, fuzzy
 #~ msgid "%s Purchase suggestions %s %s Your purchase suggestions %s Purchase suggestions %s %s "
 #~ msgstr "सारिणी &rsaquo; ग्रंथालय घर "
+
+#, fuzzy, c-format
+#~ msgid "%s Search %sfor '%s'%s%s&nbsp;with limit(s):&nbsp;'%s'%s"
+#~ msgstr "&nbsp;मर्यादा:&nbsp;'%s'"
 
 #, fuzzy
 #~ msgid "%s Subscribe to a subscription alert %s Unsubscribe from a subscription alert %s "
