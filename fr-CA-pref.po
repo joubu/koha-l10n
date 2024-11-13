@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 24.06.00.048\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:13-0300\n"
-"PO-Revision-Date: 2024-10-10 03:00+0000\n"
+"PO-Revision-Date: 2024-11-14 03:00+0000\n"
 "Last-Translator: Caroline Cyr-La-Rose <caroline.cyr-la-rose@inlibro.com>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: fr-CA\n"
@@ -3540,7 +3540,7 @@ msgstr "Interdire"
 # Circulation > Self check-out module > AutoSelfCheckAllowed
 # Circulation > Self check-out module
 msgid "circulation.pref#AutoSelfCheckAllowed# Note: Any patron entered here will be unable to log into the OPAC."
-msgstr " Note : L'utilisateur entré ici perdra l'accès à son compte sur l'OPAC."
+msgstr "Note : L'utilisateur entré ici perdra l'accès à son compte sur l'OPAC."
 
 # Circulation > Self check-out module > AutoSelfCheckAllowed
 # Circulation > Self check-out module
@@ -3580,19 +3580,17 @@ msgstr "<br><strong>NOTE :</strong> Cette préférence système nécessite la t�
 # Circulation > Batch checkout > BatchCheckouts
 # Circulation > Batch checkout
 msgid "circulation.pref#AutomaticCheckinAutoFill# Allow"
-msgstr "Permettre"
+msgstr "Confirmer"
 
 # Circulation > Batch checkout > BatchCheckouts
 # Circulation > Batch checkout
-#, fuzzy
 msgid "circulation.pref#AutomaticCheckinAutoFill# Don't allow"
-msgstr "Interdire"
+msgstr "Ne pas confirmer"
 
 # Circulation > Checkout policy > AutomaticItemReturn
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#AutomaticCheckinAutoFill# holds to be automatically filled after being automatically checked in."
-msgstr "automatiquement les exemplaires à leur bibliothèque propriétaire quand ils sont retournés."
+msgstr "automatiquement les réservations lors d'un retour automatique."
 
 # Circulation > Checkin policy > AutomaticConfirmTransfer
 # Circulation > Checkout policy
@@ -4370,9 +4368,8 @@ msgstr "Montrer"
 
 # Circulation > Interface > ExportCircHistory
 # Circulation > Interface
-#, fuzzy
 msgid "circulation.pref#ExportCircHistory# the option to export patron checkouts."
-msgstr "Les options d'exportation de l'historique des prêts de l'utilisateur. "
+msgstr "l'option pour exporter les prêts en cours des utilisateurs."
 
 # Circulation > Interface > ExportRemoveFields
 # Circulation > Interface
@@ -4381,9 +4378,8 @@ msgstr "(zones séparées par un espace, par exemple 100a 200b 300c)."
 
 # Circulation > Interface > ExportRemoveFields
 # Circulation > Interface
-#, fuzzy
 msgid "circulation.pref#ExportRemoveFields# The following fields should be excluded from the patron checkout CSV or MARC (ISO 2709) export:"
-msgstr "Les zones suivantes doivent être exclues de l'exportation en format CSV ou MARC (ISO 2709) de l'historique de circulation de l'utilisateur :"
+msgstr "Les zones suivantes doivent être exclues de l'exportation des prêts en cours de l'utilisateur en format CSV ou MARC (ISO 2709) :"
 
 # Circulation > Interface > FilterBeforeOverdueReport
 # Circulation > Interface
@@ -4676,13 +4672,12 @@ msgstr "les utilisateurs d'emprunter un exemplaire dont le coût de prêt dépas
 
 # Circulation > Checkout policy > ItemsDeniedRenewal
 msgid "circulation.pref#ItemsDeniedRenewal# <br /><strong>Configuration:</strong> <a href='/cgi-bin/koha/admin/authorised_values.pl?searchfield=CCODE'>Collections (CCODE)</a> | <a href='/cgi-bin/koha/admin/itemtypes.pl'>Item types</a>"
-msgstr ""
+msgstr "<br /><strong>Configuration :</strong> <a href='/cgi-bin/koha/admin/authorised_values.pl?searchfield=CCODE'>Collections (CCODE)</a> | <a href='/cgi-bin/koha/admin/itemtypes.pl'>Types de documents</a>"
 
 # Circulation > Checkout policy > ItemsDeniedRenewal
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#ItemsDeniedRenewal# <br /><strong>NOTE:</strong> The word 'NULL' can be used to block renewal on undefined fields, while an empty string \"\" will block on an empty (but defined) field."
-msgstr "<br /> <strong>NOTE :</strong> Le mot 'null' peut être utilisé pour bloquer le renouvellement sur des champs non définis, tandis qu'une chaîne vide \"\" bloquera sur un champ vide (mais défini)."
+msgstr "<br /> <strong>NOTE :</strong> Le mot 'NULL' peut être utilisé pour bloquer le renouvellement sur des champs non définis, tandis qu'une chaîne vide \"\" bloquera sur un champ vide (mais défini)."
 
 # Circulation > Checkout policy > ItemsDeniedRenewal
 # Circulation > Checkout policy
@@ -4691,9 +4686,8 @@ msgstr " <br />Peut nommer n’importe quel champ de la table suivi de deux poin
 
 # Circulation > Checkout policy > ItemsDeniedRenewal
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#ItemsDeniedRenewal# <br />ccode: [NEWFIC,NULL,DVD]"
-msgstr " <br />ccode: [NEWFIC,NULL,DVD]"
+msgstr "<br />ccode: [NEWFIC,NULL,DVD]"
 
 # Circulation > Checkout policy > ItemsDeniedRenewal
 # Circulation > Checkout policy
@@ -4717,11 +4711,11 @@ msgstr " une liste encadrée de valeurs séparées par des virgules."
 
 # Circulation > Checkout policy > LoadCheckoutsTableDelay
 msgid "circulation.pref#LoadCheckoutsTableDelay# Delay the automatic loading of the checkouts table on the checkouts page by"
-msgstr ""
+msgstr "Reporter le chargement automatique des prêts dans la page des prêts de"
 
 # Circulation > Checkout policy > LoadCheckoutsTableDelay
 msgid "circulation.pref#LoadCheckoutsTableDelay# seconds when \"Always show checkouts automatically\" is enabled."
-msgstr ""
+msgstr "secondes lorsque \"chargement automatique des prêts\" est activé."
 
 # Circulation > Holds policy > LocalHoldsPriority
 # Circulation > Holds policy
@@ -5092,9 +5086,8 @@ msgstr "la bibliothèque propriétaire de l'exemplaire"
 
 # Circulation > Checkout policy > OverdueNoticeFrom
 # Circulation > Holds policy
-#, fuzzy
 msgid "circulation.pref#OverdueNoticeFrom# patron home library"
-msgstr "la bibliothèque propriétaire de l'exemplaire"
+msgstr "la bibliothèque de l'utilisateur"
 
 # Circulation > Checkout policy > OverduesBlockCirc
 # Circulation > Checkout policy
@@ -5475,21 +5468,18 @@ msgstr "Les utilisateurs des catégories suivantes ont le droit d'emprunter en l
 
 # Circulation > Interface > ShowAllCheckins
 # Circulation > Interface
-#, fuzzy
 msgid "circulation.pref#SCOLoadCheckoutsByDefault# Don't show"
 msgstr "Ne pas afficher"
 
 # Circulation > Batch checkout > BatchCheckouts
 # Circulation > Batch checkout
-#, fuzzy
 msgid "circulation.pref#SCOLoadCheckoutsByDefault# Show"
-msgstr "Permettre"
+msgstr "Afficher"
 
 # Circulation > Self check-out module > ShowPatronImageInWebBasedSelfCheck
 # Circulation > Self check-out module
-#, fuzzy
 msgid "circulation.pref#SCOLoadCheckoutsByDefault# the patron's list of current checkouts by default when they log in to the self checkout module."
-msgstr "la photo de l'utilisateur (s'il y en a une) lorsqu'il utilise le module Web de prêt en libre-service."
+msgstr "par défaut la liste des prêts en cours de l'utilisateur lors de la connection au module de prêt en libre service."
 
 # Circulation > Self check-out module > SCOUserCSS
 # Circulation > Self check-out module
@@ -5503,21 +5493,18 @@ msgstr "Inclure le JavaScript suivant sur toutes les pages dans le prêt libre-s
 
 # Circulation > Interface > AllowAllMessageDeletion
 # Circulation > Interface
-#, fuzzy
 msgid "circulation.pref#SIP2AddOpacMessagesToScreenMessage# Don't send"
-msgstr "Interdire"
+msgstr "Ne pas envoyer"
 
 # Circulation > Interface > AllowAllMessageDeletion
 # Circulation > Interface
-#, fuzzy
 msgid "circulation.pref#SIP2AddOpacMessagesToScreenMessage# OPAC patron messages in the SIP2 screen message field."
-msgstr "Interdire"
+msgstr "les messages OPAC de l'utilisateur dans l'écran des messages SIP2."
 
 # Circulation > Course reserves > UseCourseReserves
 # Circulation > Course reserves
-#, fuzzy
 msgid "circulation.pref#SIP2AddOpacMessagesToScreenMessage# Send"
-msgstr "Utiliser"
+msgstr "Envoyer"
 
 # Circulation > SIP2 > SIP2SortBinMapping
 msgid "circulation.pref#SIP2SortBinMapping# - 'branchcode' is the location where the checkin is being performed (i.e. branch assigned to SIP user)<br/>"
@@ -5540,12 +5527,10 @@ msgid "circulation.pref#SIP2SortBinMapping# - 'sort bin number' is the expected 
 msgstr "- 'numéro de bac de tri' est la valeur attendue dans le champ CL de la réponse SIP pour un exemplaire correspondant à la règle<br/><br/>"
 
 # Circulation > SIP2 > SIP2SortBinMapping
-#, fuzzy
 msgid "circulation.pref#SIP2SortBinMapping# CPL:homebranch:ne:\\$holdingbranch:X - Will return sort bin 'X' for an item returned to CPL where the holdingbranch is not equal to the homebranch (i.e. any item belonging to a different branch than CPL).<br/>"
-msgstr "CPL:homebranch:ne:\\$holdingbranch:X - Retournera le bac de tri 'X' pour un exemplaire retourné à la bibliothèque CPL lorsque la bibliothèque dépositaire n'est pas équivalente à la bibliothèque propriétaire de l'exemplaire (c.-à-d. tout exemplaire appartenant à une autre bibliothèque que CPL).<br/><br/>"
+msgstr "CPL:homebranch:ne:\\$holdingbranch:X - Retournera le bac de tri 'X' pour un exemplaire retourné à la bibliothèque CPL lorsque la bibliothèque dépositaire n'est pas équivalente à la bibliothèque propriétaire de l'exemplaire (c.-à-d. tout exemplaire appartenant à une autre bibliothèque que CPL).<br/>"
 
 # Circulation > SIP2 > SIP2SortBinMapping
-#, fuzzy
 msgid "circulation.pref#SIP2SortBinMapping# CPL:itemcallnumber:<:339.6:3 - Will return sort bin 3 for an item with a callnumber less than 339.6 returned to CPL.<br/>"
 msgstr "CPL:itemcallnumber:<:339.6:3 - Retournera le bac de tri 3 pour un exemplaire avec une cote inférieure à 339.6 retourné à la bibliothèque CPL.<br/>"
 
@@ -5567,9 +5552,8 @@ msgid "circulation.pref#SIP2SortBinMapping# NOTE: Specifying 'item_field_value' 
 msgstr "NOTE : Précéder un nom de champ d'exemplaire avec un '\\$' dans la valeur du champ d'exemplaire utilisera la valeur de ce champ pour la comparaison :<br/>"
 
 # Circulation > SIP2 > SIP2SortBinMapping
-#, fuzzy
 msgid "circulation.pref#SIP2SortBinMapping# The field comparison triplet, 'item field:comparator:item field value', is repeatable within a single line to allow for more complex cases"
-msgstr "Les correspondances doivent être au format 'code de bibliothèque:champ d'exemplaire:comparateur:valeur du champ d'exemplaire:numéro de bac de tri', avec une règle par ligne.<br/>"
+msgstr "Le triplet 'champ d'exemplaire:comparateur:valeur du champ', est répétable au sein d'une ligne pour permettre de gérer les cas les plus complexes"
 
 # Circulation > SIP2 > SIP2SortBinMapping
 msgid "circulation.pref#SIP2SortBinMapping# The mapping should be of the form 'branchcode:item field:comparator:item field value:sort bin number', with one mapping per line.<br/>"
@@ -5703,14 +5687,12 @@ msgid "circulation.pref#ShowPatronImageInWebBasedSelfCheck# the patron's picture
 msgstr "la photo de l'utilisateur (s'il y en a une) lorsqu'il utilise le module Web de prêt en libre-service."
 
 # Circulation > Item bundles > BundleNotLoanValue
-#, fuzzy
 msgid "circulation.pref#SkipHoldTrapOnNotForLoanValue# (list of <a href='/cgi-bin/koha/admin/authorised_values.pl?searchfield=NOT_LOAN'>not for loan</a> authorized values separated with a pipe '|')"
-msgstr "Utiliser la valeur autorisée <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=NOT_LOAN\">NOT_LOAN</a>"
+msgstr "(liste de valeurs autorisées <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=NOT_LOAN\">NOT_LOAN</a> séparées par une barre verticale '|')"
 
 # Circulation > Item bundles > BundleNotLoanValue
-#, fuzzy
 msgid "circulation.pref#SkipHoldTrapOnNotForLoanValue# Never trap items with <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=NOT_LOAN\">'not for loan'</a> authorized values of"
-msgstr "Utiliser la valeur autorisée <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=NOT_LOAN\">NOT_LOAN</a>"
+msgstr "Ne jamais utiliser les exemplaires dont la valeur <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=NOT_LOAN\">'exclu du prêt'</a> est"
 
 # Circulation > Checkin policy > SkipHoldTrapOnNotForLoanValue
 # Circulation > Checkin policy
@@ -5987,13 +5969,11 @@ msgstr "Note : PROC et CART sont des valeurs spéciales. Ce sont les seuls cas p
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateItemLocationOnCheckin# PROC: FIC - causes an item in the Processing center location to be updated into the Fiction location on check in.<br/>"
 msgstr "PROC: FIC - mettra à jour un exemplaire de la localisation Centre de traitement (PROC) vers la localisation Fiction (FIC) lors du retour. <br/>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateItemLocationOnCheckin# PROC: _PERM_ - causes an item that is in the Processing center to be updated to it's permanent location.<br/><br/>"
 msgstr "PROC: _PERM_ - mettra à jour un exemplaire de la localisation Centre de traitement (PROC) vers la localisation permanente de l'exemplaire lors du retour.<br/><br/>"
 
