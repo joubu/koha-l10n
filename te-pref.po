@@ -1,7 +1,7 @@
 # Compendium of te.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.06.00.048\n"
+"Project-Id-Version: Koha 24.06.00.063\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:34-0300\n"
 "PO-Revision-Date: 2022-05-01 12:17-0300\n"
@@ -531,6 +531,24 @@ msgstr "acquisitions.pref#MarcItemFieldsToOrder# స్టేజ్డ్ ఫై
 #, fuzzy
 msgid "acquisitions.pref#MarcItemFieldsToOrder# You can use the following fields: homebranch, holdingbranch, itype, nonpublic_note, public_note, loc, ccode, notforloan, uri, copyno, price, replacementprice, itemcallnumber, coded_location_qualifier, barcode, and enumchron. Special fields: quantity and budget_code"
 msgstr "acquisitions.pref#MarcItemFieldsToOrder# మీరు ఈ క్రింది ఫీల్డ్‌లను ఉపయోగించవచ్చు: హోమ్‌బ్రాంచ్, హోల్డింగ్‌బ్రాంచ్, ఐటైప్, నాన్‌పబ్లిక్_నోట్, పబ్లిక్_నోట్, లోక్, కోకోడ్, నోట్‌ఫోర్లోన్, యూరి, కాపీనో, ధర, రీప్లేస్‌మెంట్ ప్రైస్ మరియు ఐటెమ్‌కాల్నంబర్. ప్రత్యేక ఫీల్డ్‌లు: పరిమాణం మరియు బడ్జెట్_కోడ్"
+
+# Acquisitions > Printing > OrderPdfFormat
+# Acquisitions > Printing
+#, fuzzy
+msgid "acquisitions.pref#MarcOrderingAutomation# Disable"
+msgstr "acquisitions.pref#OrderPdfFormat# ఉపయోగించడానికి"
+
+# Acquisitions > Printing > OrderPdfFormat
+# Acquisitions > Printing
+#, fuzzy
+msgid "acquisitions.pref#MarcOrderingAutomation# Enable"
+msgstr "acquisitions.pref#OrderPdfFormat# ఇంగ్లీష్ 2-పేజీ"
+
+# Acquisitions > Policy > MarcFieldsToOrder
+# Acquisitions > Policy
+#, fuzzy
+msgid "acquisitions.pref#MarcOrderingAutomation# automatic order line creation from MARC records."
+msgstr "acquisitions.pref#MarcFieldsToOrder# స్టేజ్డ్ ఫైల్‌లో మార్క్ రికార్డ్ నుండి సృష్టించబడిన క్రొత్త ఆర్డర్ లైన్ కోసం మ్యాపింగ్ విలువలను సెట్ చేయండి."
 
 # Acquisitions > Printing > OrderPdfFormat
 # Acquisitions > Printing
@@ -3410,6 +3428,22 @@ msgstr "అనుమతించవద్దు"
 msgid "circulation.pref#AllowTooManyOverride# staff to override and check out items when the patron has reached the maximum number of allowed checkouts."
 msgstr "పోషకుడు అనుమతించబడిన చెక్‌అవుట్‌ల గరిష్ట సంఖ్యకు చేరుకున్నప్పుడు అంశాలను భర్తీ చేయడానికి మరియు తనిఖీ చేయడానికి సిబ్బంది."
 
+# Circulation > Batch checkout > BatchCheckouts
+# Circulation > Batch checkout
+#, fuzzy
+msgid "circulation.pref#AlwaysLoadCheckoutsTable# Do"
+msgstr "అనుమతించు"
+
+# Circulation > Interface > ShowAllCheckins
+# Circulation > Interface
+#, fuzzy
+msgid "circulation.pref#AlwaysLoadCheckoutsTable# Don't"
+msgstr "చూపించకు"
+
+# Circulation > Checkout policy > AlwaysLoadCheckoutsTable
+msgid "circulation.pref#AlwaysLoadCheckoutsTable# always load the checkouts table immediately on opening the patron account in the staff interface."
+msgstr ""
+
 # Circulation > Article requests > ArticleRequests
 # Circulation > Article requests
 msgid "circulation.pref#ArticleRequests# Don't enable"
@@ -4939,9 +4973,11 @@ msgstr "కామాలతో వేరు చేయబడిన విలువ
 msgid "circulation.pref#LoadCheckoutsTableDelay# Delay the automatic loading of the checkouts table on the checkouts page by"
 msgstr ""
 
-# Circulation > Checkout policy > LoadCheckoutsTableDelay
-msgid "circulation.pref#LoadCheckoutsTableDelay# seconds when \"Always show checkouts automatically\" is enabled."
-msgstr ""
+# Circulation > Holds policy > OPACAllowHoldDateInFuture
+# Circulation > Holds policy
+#, fuzzy
+msgid "circulation.pref#LoadCheckoutsTableDelay# seconds when \"Always show checkouts automatically\" or <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=AlwaysLoadCheckoutsTable\">AlwaysLoadCheckoutsTable</a> are enabled."
+msgstr "circulation.pref#OPACAllowHoldDateInFuture# భవిష్యత్ తేదీ వరకు వెయిటింగ్ లిస్టులో ప్రవేశించని హోల్డ్స్ ఉంచడానికి పోషకులు. (<a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=AllowHoldDateInFuture\">AllowHoldDateInFuture</a> తప్పక ప్రారంభించబడాలి)."
 
 # Circulation > Holds policy > LocalHoldsPriority
 # Circulation > Holds policy
@@ -7705,6 +7741,24 @@ msgstr "చూపించు"
 msgid "enhanced_content.pref#OPACLocalCoverImages# local cover images on OPAC search and details pages."
 msgstr "ఒపాక్ శోధన మరియు వివరాల పేజీలలో స్థానిక కవర్ చిత్రాలు."
 
+# Enhanced content > OverDrive > OverDriveCirculation
+# Enhanced content > OverDrive
+#, fuzzy
+msgid "enhanced_content.pref#OPACOverDrive# Don't enable"
+msgstr "ప్రారంభించవద్దు"
+
+# Enhanced content > OverDrive > OverDriveCirculation
+# Enhanced content > OverDrive
+#, fuzzy
+msgid "enhanced_content.pref#OPACOverDrive# Enable"
+msgstr "ప్రారంభించు"
+
+# Enhanced content > OverDrive > OverDriveCirculation
+# Enhanced content > OverDrive
+#, fuzzy
+msgid "enhanced_content.pref#OPACOverDrive# OverDrive integration in the OPAC."
+msgstr "కోహాకు వ్యతిరేకంగా పోషక ప్రామాణీకరణ కోసం ఓవర్‌డ్రైవ్"
+
 # Enhanced content > Coce cover images cache > OpacCoce
 # Enhanced content > Coce cover images cache
 msgid "enhanced_content.pref#OpacCoce# Don't enable"
@@ -7792,7 +7846,8 @@ msgstr "కోహాకు వ్యతిరేకంగా పోషక ప్
 
 # Enhanced content > OverDrive > OverDriveCirculation
 # Enhanced content > OverDrive
-msgid "enhanced_content.pref#OverDriveCirculation# Overdrive uses the patron's"
+#, fuzzy
+msgid "enhanced_content.pref#OverDriveCirculation# OverDrive uses the patron's"
 msgstr "ఓవర్‌డ్రైవ్ పోషకుడిని ఉపయోగిస్తుంది"
 
 # Enhanced content > OverDrive > OverDriveCirculation
@@ -9628,6 +9683,32 @@ msgstr "లైబ్రరీ, స్థానం మరియు కాల్ �
 msgid "opac.pref#OPACItemLocation# only library"
 msgstr "లైబ్రరీ మాత్రమే"
 
+# OPAC > Features > OPACDetailQRCode
+# OPAC > Features
+#, fuzzy
+msgid "opac.pref#OPACLoginLabelTextContent# Use"
+msgstr "పని చేయకుండా చేయు"
+
+# OPAC > Appearance > OPACLoginLabelTextContent
+msgid "opac.pref#OPACLoginLabelTextContent# as the label of the userid input field on the OPAC login form."
+msgstr ""
+
+# OPAC > Features > OpacItemLocation
+# OPAC > Features
+#, fuzzy
+msgid "opac.pref#OPACLoginLabelTextContent# card number"
+msgstr "లైబ్రరీ మరియు కాల్ నంబర్"
+
+# OPAC > Appearance > OPACLoginLabelTextContent
+msgid "opac.pref#OPACLoginLabelTextContent# card number or username"
+msgstr ""
+
+# OPAC > Features > ShowReviewer
+# OPAC > Features
+#, fuzzy
+msgid "opac.pref#OPACLoginLabelTextContent# username"
+msgstr "యూజర్పేరు"
+
 # OPAC > Appearance > OPACMySummaryHTML
 # OPAC > Appearance
 msgid "opac.pref#OPACMySummaryHTML# <br />Note: The placeholders {BIBLIONUMBER}, {TITLE}, {ISBN} and {AUTHOR} will be replaced with information from the displayed record."
@@ -11062,6 +11143,10 @@ msgid "opac.pref#OpenURLText# Text of OpenURL links (or image title if <a href=\
 msgstr "opac.pref#OpenURLText# OpenURL లింకుల వచనం (లేదా చిత్ర శీర్షిక ఉంటే <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLImageLocation\">OpenURLImageLocation</a> నిర్వచించబడింది):"
 
 # OPAC > Self registration and modification > PatronSelfModificationBorrowerUnwantedField
+msgid "opac.pref#PatronSelfModificationBorrowerUnwantedField# <br /> NOTE: preferred_name will be set to firstname if not included in the form. It should also be selected in <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=BorrowerUnwantedField\">BorrowerUnwantedField</a> if selected here."
+msgstr ""
+
+# OPAC > Self registration and modification > PatronSelfModificationBorrowerUnwantedField
 # OPAC > Self registration and modification
 msgid "opac.pref#PatronSelfModificationBorrowerUnwantedField# The following <a href='http://schema.koha-community.org/__VERSION__/tables/borrowers.html' target='blank'>database columns</a> will not appear on the patron self-modification screen:"
 msgstr "కిందివి <a href='http://schema.koha-community.org/__VERSION__/tables/borrowers.html' target='blank'>డేటాబేస్ నిలువు వరుసలు</a> పోషకుడి స్వీయ-మార్పు తెరపై కనిపించదు:"
@@ -11096,6 +11181,10 @@ msgstr "OPAC ద్వారా ఖాతా కోసం నమోదు చే
 # OPAC > Self registration and modification
 msgid "opac.pref#PatronSelfRegistrationBorrowerMandatoryField# The following <a href='http://schema.koha-community.org/__VERSION__/tables/borrowers.html' target='blank'>database columns</a> must be filled in on the patron entry screen:"
 msgstr "కిందివి <a href='http://schema.koha-community.org/__VERSION__/tables/borrowers.html' target='blank'>డేటాబేస్ నిలువు వరుసలు</a> పోషక ప్రవేశ తెరపై తప్పక నింపాలి:"
+
+# OPAC > Self registration and modification > PatronSelfRegistrationBorrowerUnwantedField
+msgid "opac.pref#PatronSelfRegistrationBorrowerUnwantedField# <br /> NOTE: preferred_name will be set to firstname if not included in the form."
+msgstr ""
 
 # OPAC > Self registration and modification > PatronSelfRegistrationBorrowerUnwantedField
 # OPAC > Self registration and modification
@@ -11772,6 +11861,10 @@ msgid "patrons.pref#BorrowerRenewalPeriodBase# the latter of the current and exp
 msgstr "ప్రస్తుత మరియు గడువు తేదీ యొక్క తరువాతి."
 
 # Patrons > Patron forms > BorrowerUnwantedField
+msgid "patrons.pref#BorrowerUnwantedField# <br /> NOTE: preferred_name will be set to firstname if not included in the form. It should also be selected in <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=PatronSelfModificationBorrowerUnwantedField\">PatronSelfModificationBorrowerUnwantedField</a> if selected here."
+msgstr ""
+
+# Patrons > Patron forms > BorrowerUnwantedField
 # Patrons > Patron forms
 msgid "patrons.pref#BorrowerUnwantedField# The following <a href='http://schema.koha-community.org/__VERSION__/tables/borrowers.html' target='blank'>database columns</a> will not appear on the patron entry screen:"
 msgstr "కిందివి <a href='http://schema.koha-community.org/__VERSION__/tables/borrowers.html' target='blank'>డేటాబేస్ నిలువు వరుసలు</a> పోషక ప్రవేశ తెరపై కనిపించదు:"
@@ -11979,7 +12072,7 @@ msgstr ""
 # Patrons > General > DefaultPatronSearchFields
 # Patrons > General
 #, fuzzy
-msgid "patrons.pref#DefaultPatronSearchFields# If empty Koha will default to \"firstname|middle_name|surname|othernames|cardnumber|userid\". Additional fields added to this preference will be added as search options in the dropdown menu on the patron search page."
+msgid "patrons.pref#DefaultPatronSearchFields# If empty Koha will default to \"firstname|preferred_name|middle_name|surname|othernames|cardnumber|userid\". Additional fields added to this preference will be added as search options in the dropdown menu on the patron search page."
 msgstr "ఖాళీగా ఉంటే కోహా \"ఇంటిపేరు, మొదటి పేరు, ఇతర పేర్లు, కార్డ్ నంబర్, యూజరిడ్\" గా డిఫాల్ట్ అవుతుంది. ఈ ప్రాధాన్యతకు జోడించిన అదనపు ఫీల్డ్‌లు పోషక శోధన పేజీలోని డ్రాప్‌డౌన్ మెనులో శోధన ఎంపికలుగా చేర్చబడతాయి."
 
 # Patrons > General > DefaultPatronSearchFields
@@ -12231,6 +12324,22 @@ msgstr "లేదు"
 # Patrons > General
 msgid "patrons.pref#FeeOnChangePatronCategory# charge a fee when a patron changes to a category with an enrollment fee."
 msgstr "నమోదు రుసుముతో ఒక వర్గానికి ఒక పోషకుడు మారినప్పుడు రుసుము వసూలు చేయండి."
+
+# Patrons > Security > EnableExpiredPasswordReset
+# Patrons > General
+#, fuzzy
+msgid "patrons.pref#ForcePasswordResetWhenSetByStaff# Don't force"
+msgstr "ప్రారంభించవద్దు"
+
+# Patrons > Security > EnableExpiredPasswordReset
+# Patrons > General
+#, fuzzy
+msgid "patrons.pref#ForcePasswordResetWhenSetByStaff# Force"
+msgstr "ప్రారంభించు"
+
+# Patrons > Security > ForcePasswordResetWhenSetByStaff
+msgid "patrons.pref#ForcePasswordResetWhenSetByStaff# a staff created patron account to reset its password after its first OPAC login."
+msgstr ""
 
 # Patrons > General > intranetreadinghistory
 # Patrons > General
@@ -12954,6 +13063,12 @@ msgstr "లేదు"
 # Patrons > General
 #, fuzzy
 msgid "patrons.pref#TrackLastPatronActivityTriggers# Connecting to Koha via SIP or ILSDI"
+msgstr "లేదు"
+
+# Patrons > General > TrackLastPatronActivity
+# Patrons > General
+#, fuzzy
+msgid "patrons.pref#TrackLastPatronActivityTriggers# Creating a patron"
 msgstr "లేదు"
 
 # Patrons > General > TrackLastPatronActivity
@@ -14394,7 +14509,19 @@ msgstr "staff_interface.pref#AudioAlerts# నిర్వచించిన స�
 # Staff interface > Appearance > AuthorityXSLTResultsDisplay
 # Staff interface > Appearance
 #, fuzzy
-msgid "staff_interface.pref#AuthorityXSLTResultsDisplay# <br />Options:<ul><li>Put a path to define a xslt file</li><li>Put an URL for an external specific stylesheet.</li></ul>{langcode} will be replaced with current interface language and {authtypecode} will be replaced by the authority type code"
+msgid "staff_interface.pref#AuthorityXSLTDetailsDisplay# <br />Options:<ul><li>Put a path to define a XSLT file</li><li>Put an URL for an external specific stylesheet.</li></ul>{langcode} will be replaced with current interface language and {authtypecode} will be replaced by the authority type code"
+msgstr " <br />Options:<ul><li>Enter \"<a href=\"#\" class=\"set_syspref\" data-syspref=\"XSLTResultsDisplay\" data-value=\"default\">default</a>\" for the default one</li><li>Put a path to define a xslt file</li><li>బాహ్య నిర్దిష్ట కోసం ఒక URL ఉంచండి stylesheet.</li></ul>{langcode} ప్రస్తుత ఇంటర్ఫేస్ భాషతో భర్తీ చేయబడుతుంది"
+
+# Staff interface > Appearance > AuthorityXSLTResultsDisplay
+# Staff interface > Appearance
+#, fuzzy
+msgid "staff_interface.pref#AuthorityXSLTDetailsDisplay# Display authority details in the staff interface using XSLT stylesheet at: "
+msgstr "XSLT స్టైల్షీట్ ఉపయోగించి స్టాఫ్ ఇంటర్ఫేస్లో ఫలితాలను ప్రదర్శించండి: "
+
+# Staff interface > Appearance > AuthorityXSLTResultsDisplay
+# Staff interface > Appearance
+#, fuzzy
+msgid "staff_interface.pref#AuthorityXSLTResultsDisplay# <br />Options:<ul><li>Put a path to define a XSLT file</li><li>Put an URL for an external specific stylesheet.</li></ul>{langcode} will be replaced with current interface language and {authtypecode} will be replaced by the authority type code"
 msgstr " <br />Options:<ul><li>Enter \"<a href=\"#\" class=\"set_syspref\" data-syspref=\"XSLTResultsDisplay\" data-value=\"default\">default</a>\" for the default one</li><li>Put a path to define a xslt file</li><li>బాహ్య నిర్దిష్ట కోసం ఒక URL ఉంచండి stylesheet.</li></ul>{langcode} ప్రస్తుత ఇంటర్ఫేస్ భాషతో భర్తీ చేయబడుతుంది"
 
 # Staff interface > Appearance > AuthorityXSLTResultsDisplay

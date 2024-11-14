@@ -1,9 +1,9 @@
 # Compendium of ko.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.06.00.048\n"
+"Project-Id-Version: Koha 24.06.00.063\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-10-29 03:03+0000\n"
+"POT-Creation-Date: 2024-11-14 13:50+0000\n"
 "PO-Revision-Date: 2022-05-01 10:33-0300\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Koha Translation Team\n"
@@ -25,7 +25,7 @@ msgstr ""
 msgid "unknown"
 msgstr "알려지지 않음"
 
-#: C4/ILSDI/Services.pm:975 Koha/Database/Columns.pm:233
+#: C4/ILSDI/Services.pm:975 Koha/Database/Columns.pm:234
 msgid "Not for loan"
 msgstr "대출할 수 없습니다"
 
@@ -36,7 +36,7 @@ msgid "not available"
 msgstr "사용할 수 없음"
 
 # 그냥 '대출'로 통일해서 번역하는게 나을 것 같습니다.
-#: C4/ILSDI/Services.pm:977
+#: C4/ILSDI/Services.pm:977 Koha/ILL/Request.pm:658
 msgid "Checked out"
 msgstr "대출됨"
 
@@ -1570,8 +1570,8 @@ msgstr ""
 msgid "Basket ID (internal)"
 msgstr "항목 번호 (내부)"
 
-#: Koha/Database/Columns.pm:65 Koha/Database/Columns.pm:202
-#: Koha/Database/Columns.pm:252 Koha/Database/Columns.pm:270
+#: Koha/Database/Columns.pm:65 Koha/Database/Columns.pm:203
+#: Koha/Database/Columns.pm:253 Koha/Database/Columns.pm:271
 msgid "Biblio number (internal)"
 msgstr "도서기호 (내부)"
 
@@ -1629,7 +1629,7 @@ msgstr ""
 msgid "Budgeted cost"
 msgstr ""
 
-#: Koha/Database/Columns.pm:77 Koha/Database/Columns.pm:254
+#: Koha/Database/Columns.pm:77 Koha/Database/Columns.pm:255
 msgid "Creation date"
 msgstr "생성일"
 
@@ -1651,7 +1651,7 @@ msgstr ""
 msgid "Vendor price"
 msgstr ""
 
-#: Koha/Database/Columns.pm:83 Koha/Database/Columns.pm:225
+#: Koha/Database/Columns.pm:83 Koha/Database/Columns.pm:226
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
 msgid "Internal note"
 msgstr "내부 주기"
@@ -1678,7 +1678,7 @@ msgstr "상태 설정"
 msgid "Parent order number (internal)"
 msgstr "항목 번호 (내부)"
 
-#: Koha/Database/Columns.pm:88 Koha/Database/Columns.pm:334
+#: Koha/Database/Columns.pm:88 Koha/Database/Columns.pm:335
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
@@ -1690,7 +1690,7 @@ msgstr "수량"
 msgid "Quantity received"
 msgstr ""
 
-#: Koha/Database/Columns.pm:90 Koha/Database/Columns.pm:238
+#: Koha/Database/Columns.pm:90 Koha/Database/Columns.pm:239
 msgid "Replacement price"
 msgstr "대체 가격"
 
@@ -1781,12 +1781,12 @@ msgid "Actual cost"
 msgstr ""
 
 #: Koha/Database/Columns.pm:115
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:18
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:19
 msgid "Address"
 msgstr "주소"
 
 #: Koha/Database/Columns.pm:116
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:19
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:20
 msgid "Address 2"
 msgstr "주소 2"
 
@@ -1882,11 +1882,11 @@ msgid "Alternate address: ZIP/Postal code"
 msgstr "다른 주소: 연락처 주기"
 
 #: Koha/Database/Columns.pm:139
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:53
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:54
 msgid "Circulation note"
 msgstr "대출 주기"
 
-#: Koha/Database/Columns.pm:140 Koha/Database/Columns.pm:302
+#: Koha/Database/Columns.pm:140 Koha/Database/Columns.pm:303
 msgid "Borrower number"
 msgstr "대출자 번호"
 
@@ -1897,10 +1897,11 @@ msgstr "지정 도서관"
 
 #: Koha/Database/Columns.pm:142
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:8
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/html_helpers.inc:183
 msgid "Card number"
 msgstr "카드 번호"
 
-#: Koha/Database/Columns.pm:143 Koha/Database/Columns.pm:304
+#: Koha/Database/Columns.pm:143 Koha/Database/Columns.pm:305
 msgid "Patron category"
 msgstr "이용자분류"
 
@@ -1909,7 +1910,7 @@ msgid "Check for previous checkouts"
 msgstr ""
 
 #: Koha/Database/Columns.pm:145
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:20
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:21
 msgid "City"
 msgstr "시"
 
@@ -1922,7 +1923,7 @@ msgid "Alternate contact: Title"
 msgstr "다른 연락처: 제목"
 
 #: Koha/Database/Columns.pm:150
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:23
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:24
 msgid "Country"
 msgstr "국가"
 
@@ -1931,17 +1932,17 @@ msgid "Account renewal date"
 msgstr ""
 
 #: Koha/Database/Columns.pm:152
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:43
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:44
 msgid "Registration date"
 msgstr "등록일"
 
 #: Koha/Database/Columns.pm:153
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:44
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:45
 msgid "Expiry date"
 msgstr "만기일"
 
 #: Koha/Database/Columns.pm:154
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:40
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:41
 msgid "Date of birth"
 msgstr "생일"
 
@@ -1956,18 +1957,18 @@ msgid "Comment"
 msgstr "설명"
 
 #: Koha/Database/Columns.pm:157
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:24
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:25
 msgid "Primary email"
 msgstr "주요 이메일"
 
 #: Koha/Database/Columns.pm:158
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:28
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:29
 #, fuzzy
 msgid "Secondary email"
 msgstr "부차적인 이메일:"
 
 #: Koha/Database/Columns.pm:159
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:27
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:28
 msgid "Fax"
 msgstr "팩스"
 
@@ -1985,7 +1986,7 @@ msgid "Gone no address flag"
 msgstr ""
 
 #: Koha/Database/Columns.pm:163
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:14
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:15
 msgid "Initials"
 msgstr "머리글자"
 
@@ -2008,7 +2009,7 @@ msgid "Lost card flag"
 msgstr "분실 카드"
 
 #: Koha/Database/Columns.pm:168
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:11
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:12
 msgid "Middle name"
 msgstr ""
 
@@ -2017,12 +2018,12 @@ msgid "Other phone"
 msgstr "다른 전화"
 
 #: Koha/Database/Columns.pm:170
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:58
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:59
 msgid "OPAC note"
 msgstr "OPAC 주기"
 
 #: Koha/Database/Columns.pm:171
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:13
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:14
 msgid "Other name"
 msgstr "다른 이름"
 
@@ -2040,361 +2041,367 @@ msgid "Password"
 msgstr "비밀번호"
 
 #: Koha/Database/Columns.pm:175
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:25
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:26
 msgid "Primary phone"
 msgstr "주요 전화"
 
 #: Koha/Database/Columns.pm:176
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:29
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:30
 msgid "Secondary phone"
 msgstr "부차적인 전화"
 
 #: Koha/Database/Columns.pm:177
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:11
+msgid "Preferred name"
+msgstr ""
+
+#: Koha/Database/Columns.pm:178
 #, fuzzy
 msgid "Primary contact method"
 msgstr "주요 전화"
 
-#: Koha/Database/Columns.pm:178
+#: Koha/Database/Columns.pm:179
 msgid "Show checkouts to guarantor"
 msgstr ""
 
-#: Koha/Database/Columns.pm:179
+#: Koha/Database/Columns.pm:180
 msgid "Show fines to guarantor"
 msgstr ""
 
-#: Koha/Database/Columns.pm:180
+#: Koha/Database/Columns.pm:181
 msgid "Privacy settings"
 msgstr "프라이버시 설정"
 
-#: Koha/Database/Columns.pm:181
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:15
+#: Koha/Database/Columns.pm:182
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:16
 msgid "Pronouns"
 msgstr ""
 
-#: Koha/Database/Columns.pm:182
+#: Koha/Database/Columns.pm:183
 msgid "Protected"
 msgstr ""
 
-#: Koha/Database/Columns.pm:183
+#: Koha/Database/Columns.pm:184
 msgid "Relationship"
 msgstr "관계"
 
-#: Koha/Database/Columns.pm:184
+#: Koha/Database/Columns.pm:185
 msgid "Secret (2FA)"
 msgstr ""
 
-#: Koha/Database/Columns.pm:185
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:55
+#: Koha/Database/Columns.pm:186
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:56
 msgid "Gender"
 msgstr "성별"
 
-#: Koha/Database/Columns.pm:186
+#: Koha/Database/Columns.pm:187
 #, fuzzy
 msgid "SMS provider ID (internal)"
 msgstr "항목 번호 (내부)"
 
-#: Koha/Database/Columns.pm:187
+#: Koha/Database/Columns.pm:188
 msgid "Mobile phone number"
 msgstr "휴대폰 번호"
 
-#: Koha/Database/Columns.pm:188
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:60
+#: Koha/Database/Columns.pm:189
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:61
 msgid "Sort 1"
 msgstr "정렬 1"
 
-#: Koha/Database/Columns.pm:189
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:61
+#: Koha/Database/Columns.pm:190
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:62
 msgid "Sort 2"
 msgstr "정렬 2"
 
-#: Koha/Database/Columns.pm:190
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:21
+#: Koha/Database/Columns.pm:191
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:22
 msgid "State"
 msgstr "상태"
 
-#: Koha/Database/Columns.pm:191
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:16
+#: Koha/Database/Columns.pm:192
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:17
 msgid "Street number"
 msgstr "번지"
 
-#: Koha/Database/Columns.pm:192
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:17
+#: Koha/Database/Columns.pm:193
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:18
 msgid "Street type"
 msgstr "도로 형식"
 
-#: Koha/Database/Columns.pm:193
+#: Koha/Database/Columns.pm:194
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:9
 msgid "Surname"
 msgstr "성"
 
-#: Koha/Database/Columns.pm:194
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:12
+#: Koha/Database/Columns.pm:195
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:13
 msgid "Salutation"
 msgstr "인사말"
 
-#: Koha/Database/Columns.pm:195
+#: Koha/Database/Columns.pm:196
 #, fuzzy
 msgid "Last update date"
 msgstr "시작일"
 
-#: Koha/Database/Columns.pm:196
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:57
+#: Koha/Database/Columns.pm:197
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:58
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/html_helpers.inc:185
 msgid "Username"
 msgstr "사용자 이름"
 
-#: Koha/Database/Columns.pm:197
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:22
+#: Koha/Database/Columns.pm:198
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:23
 msgid "ZIP/Postal code"
 msgstr ""
 
-#: Koha/Database/Columns.pm:200
+#: Koha/Database/Columns.pm:201
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
 msgid "Barcode"
 msgstr "바코드"
 
-#: Koha/Database/Columns.pm:201 Koha/Database/Columns.pm:269
+#: Koha/Database/Columns.pm:202 Koha/Database/Columns.pm:270
 #, fuzzy
 msgid "Biblio item number (internal)"
 msgstr "도서기호 (내부)"
 
-#: Koha/Database/Columns.pm:203
+#: Koha/Database/Columns.pm:204
 msgid "Bookable"
 msgstr ""
 
-#: Koha/Database/Columns.pm:204
+#: Koha/Database/Columns.pm:205
 msgid "Source of acquisition"
 msgstr "수서 자료"
 
-#: Koha/Database/Columns.pm:205 Koha/Database/Columns.pm:305
+#: Koha/Database/Columns.pm:206 Koha/Database/Columns.pm:306
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Collection"
 msgstr "장서"
 
-#: Koha/Database/Columns.pm:206 Koha/Database/Columns.pm:273
+#: Koha/Database/Columns.pm:207 Koha/Database/Columns.pm:274
 msgid "Koha normalized classification for sorting"
 msgstr "Koha 정규분류 정렬"
 
-#: Koha/Database/Columns.pm:207 Koha/Database/Columns.pm:274
+#: Koha/Database/Columns.pm:208 Koha/Database/Columns.pm:275
 #, fuzzy
 msgid "Source of classification or shelving scheme"
 msgstr "분류 자료 / 서가 계획"
 
-#: Koha/Database/Columns.pm:208
+#: Koha/Database/Columns.pm:209
 msgid "Coded location qualifier"
 msgstr ""
 
-#: Koha/Database/Columns.pm:209
+#: Koha/Database/Columns.pm:210
 msgid "Copy number"
 msgstr "복본 기호"
 
-#: Koha/Database/Columns.pm:210
+#: Koha/Database/Columns.pm:211
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Damaged status"
 msgstr "손상 상태"
 
-#: Koha/Database/Columns.pm:211
+#: Koha/Database/Columns.pm:212
 #, fuzzy
 msgid "Damaged on"
 msgstr "손상됨("
 
-#: Koha/Database/Columns.pm:212
+#: Koha/Database/Columns.pm:213
 msgid "Date acquired"
 msgstr "취득일"
 
-#: Koha/Database/Columns.pm:213
+#: Koha/Database/Columns.pm:214
 msgid "Date last checked out"
 msgstr "최근 대출일"
 
-#: Koha/Database/Columns.pm:214
+#: Koha/Database/Columns.pm:215
 msgid "Date last seen"
 msgstr "최근 본 날짜"
 
-#: Koha/Database/Columns.pm:215
+#: Koha/Database/Columns.pm:216
 #, fuzzy
 msgid "Deleted on"
 msgstr "손상됨("
 
-#: Koha/Database/Columns.pm:216
+#: Koha/Database/Columns.pm:217
 #, fuzzy
 msgid "Serial enumeraton/chronology"
 msgstr "연속간행물 번호:"
 
-#: Koha/Database/Columns.pm:217
+#: Koha/Database/Columns.pm:218
 msgid "Exclude from local holds priority"
 msgstr ""
 
-#: Koha/Database/Columns.pm:218
+#: Koha/Database/Columns.pm:219
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Current library"
 msgstr "현재 도서관 "
 
-#: Koha/Database/Columns.pm:219
+#: Koha/Database/Columns.pm:220
 msgid "Permanent library"
 msgstr "영구도서관"
 
-#: Koha/Database/Columns.pm:220
+#: Koha/Database/Columns.pm:221
 msgid "Total checkouts"
 msgstr "모든 대출"
 
-#: Koha/Database/Columns.pm:221 Koha/Database/Columns.pm:317
+#: Koha/Database/Columns.pm:222 Koha/Database/Columns.pm:318
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Call number"
 msgstr "청구기호"
 
-#: Koha/Database/Columns.pm:222
+#: Koha/Database/Columns.pm:223
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Lost status"
 msgstr "분실 상태"
 
-#: Koha/Database/Columns.pm:223
+#: Koha/Database/Columns.pm:224
 msgid "Lost on"
 msgstr "분실은"
 
-#: Koha/Database/Columns.pm:224
+#: Koha/Database/Columns.pm:225
 msgid "Public note"
 msgstr "공개 주기"
 
-#: Koha/Database/Columns.pm:226
+#: Koha/Database/Columns.pm:227
 #, fuzzy
 msgid "Koha item number (autogenerated)"
 msgstr "도서기호 (내부)"
 
-#: Koha/Database/Columns.pm:227 Koha/Database/Columns.pm:309
-#: Koha/Database/Columns.pm:329
+#: Koha/Database/Columns.pm:228 Koha/Database/Columns.pm:310
+#: Koha/Database/Columns.pm:330
 #, fuzzy
 msgid "Koha item type"
 msgstr "Koha 항목 형식"
 
-#: Koha/Database/Columns.pm:228
+#: Koha/Database/Columns.pm:229
 #, fuzzy
 msgid "Total local uses"
 msgstr "전체 예약"
 
-#: Koha/Database/Columns.pm:229 Koha/Database/Columns.pm:310
+#: Koha/Database/Columns.pm:230 Koha/Database/Columns.pm:311
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Shelving location"
 msgstr "배가 위치"
 
-#: Koha/Database/Columns.pm:230
+#: Koha/Database/Columns.pm:231
 msgid "Materials specified"
 msgstr "명기된 자료"
 
-#: Koha/Database/Columns.pm:231
+#: Koha/Database/Columns.pm:232
 msgid "Additional subfields (XML)"
 msgstr "추가적인 하위분야 (XML)"
 
-#: Koha/Database/Columns.pm:232
+#: Koha/Database/Columns.pm:233
 #, fuzzy
 msgid "New status"
 msgstr "상태 설정"
 
-#: Koha/Database/Columns.pm:234
+#: Koha/Database/Columns.pm:235
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Due date"
 msgstr "만기일"
 
-#: Koha/Database/Columns.pm:235
+#: Koha/Database/Columns.pm:236
 msgid "Permanent shelving location"
 msgstr "영구적인 서가위치"
 
-#: Koha/Database/Columns.pm:236
+#: Koha/Database/Columns.pm:237
 msgid "Price"
 msgstr "가격"
 
-#: Koha/Database/Columns.pm:237
+#: Koha/Database/Columns.pm:238
 msgid "Total renewals"
 msgstr "총 갱신"
 
-#: Koha/Database/Columns.pm:239
+#: Koha/Database/Columns.pm:240
 msgid "Price effective from"
 msgstr "실질적인 가격"
 
-#: Koha/Database/Columns.pm:240
+#: Koha/Database/Columns.pm:241
 msgid "Total holds"
 msgstr "전체 예약"
 
-#: Koha/Database/Columns.pm:241
+#: Koha/Database/Columns.pm:242
 msgid "Use restrictions"
 msgstr "사용 제한"
 
-#: Koha/Database/Columns.pm:242
+#: Koha/Database/Columns.pm:243
 msgid "Shelving control number"
 msgstr "배가 제어번호"
 
-#: Koha/Database/Columns.pm:243
+#: Koha/Database/Columns.pm:244
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Inventory number"
 msgstr "인벤토리 번호"
 
-#: Koha/Database/Columns.pm:244 Koha/Database/Columns.pm:263
-#: Koha/Database/Columns.pm:294
+#: Koha/Database/Columns.pm:245 Koha/Database/Columns.pm:264
+#: Koha/Database/Columns.pm:295
 msgid "Modification date"
 msgstr "수정일"
 
-#: Koha/Database/Columns.pm:245
+#: Koha/Database/Columns.pm:246
 #, fuzzy
 msgid "Uniform Resource Identifier"
 msgstr "URI (Uniform Resource Identifier)"
 
-#: Koha/Database/Columns.pm:246
+#: Koha/Database/Columns.pm:247
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Withdrawn status"
 msgstr "중지 상태"
 
-#: Koha/Database/Columns.pm:247
+#: Koha/Database/Columns.pm:248
 msgid "Withdrawn on"
 msgstr "중지 중"
 
-#: Koha/Database/Columns.pm:250
+#: Koha/Database/Columns.pm:251
 msgid "Abstract"
 msgstr ""
 
-#: Koha/Database/Columns.pm:251 Koha/Database/Columns.pm:324
+#: Koha/Database/Columns.pm:252 Koha/Database/Columns.pm:325
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 msgid "Author"
 msgstr "저자"
 
-#: Koha/Database/Columns.pm:253 Koha/Database/Columns.pm:327
+#: Koha/Database/Columns.pm:254 Koha/Database/Columns.pm:328
 #, fuzzy
 msgid "Copyright date"
 msgstr "판권년"
 
-#: Koha/Database/Columns.pm:255
+#: Koha/Database/Columns.pm:256
 msgid "Framework code"
 msgstr "프레임워크 코드"
 
-#: Koha/Database/Columns.pm:256
+#: Koha/Database/Columns.pm:257
 msgid "Medium"
 msgstr ""
 
-#: Koha/Database/Columns.pm:257 Koha/Database/Columns.pm:287
+#: Koha/Database/Columns.pm:258 Koha/Database/Columns.pm:288
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
 msgid "Notes"
 msgstr "주"
 
-#: Koha/Database/Columns.pm:258
+#: Koha/Database/Columns.pm:259
 msgid "Name of part/section of a work"
 msgstr ""
 
-#: Koha/Database/Columns.pm:259
+#: Koha/Database/Columns.pm:260
 msgid "Number of part/section of a work"
 msgstr ""
 
-#: Koha/Database/Columns.pm:260
+#: Koha/Database/Columns.pm:261
 msgid "Is a serial?"
 msgstr ""
 
-#: Koha/Database/Columns.pm:261
+#: Koha/Database/Columns.pm:262
 msgid "Series title"
 msgstr ""
 
-#: Koha/Database/Columns.pm:262
+#: Koha/Database/Columns.pm:263
 msgid "Remainder of title"
 msgstr ""
 
-#: Koha/Database/Columns.pm:264 Koha/Database/Columns.pm:335
+#: Koha/Database/Columns.pm:265 Koha/Database/Columns.pm:336
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
@@ -2403,192 +2410,277 @@ msgstr ""
 msgid "Title"
 msgstr "표제"
 
-#: Koha/Database/Columns.pm:265
+#: Koha/Database/Columns.pm:266
 msgid "Uniform title"
 msgstr ""
 
-#: Koha/Database/Columns.pm:268
+#: Koha/Database/Columns.pm:269
 msgid "Age restriction"
 msgstr "연령 제한"
 
-#: Koha/Database/Columns.pm:271
+#: Koha/Database/Columns.pm:272
 #, fuzzy
 msgid "Classification part"
 msgstr "분류"
 
-#: Koha/Database/Columns.pm:272
+#: Koha/Database/Columns.pm:273
 #, fuzzy
 msgid "Item part"
 msgstr "항목 번호"
 
-#: Koha/Database/Columns.pm:275
+#: Koha/Database/Columns.pm:276
 #, fuzzy
 msgid "Call number suffix"
 msgstr "청구기호"
 
-#: Koha/Database/Columns.pm:276
+#: Koha/Database/Columns.pm:277
 msgid "Series statement"
 msgstr ""
 
-#: Koha/Database/Columns.pm:277
+#: Koha/Database/Columns.pm:278
 msgid "Series ISSN"
 msgstr ""
 
-#: Koha/Database/Columns.pm:278
+#: Koha/Database/Columns.pm:279
 msgid "Series volume"
 msgstr ""
 
-#: Koha/Database/Columns.pm:279
+#: Koha/Database/Columns.pm:280
 msgid "EAN"
 msgstr ""
 
-#: Koha/Database/Columns.pm:280
+#: Koha/Database/Columns.pm:281
 msgid "Edition responsibility"
 msgstr ""
 
-#: Koha/Database/Columns.pm:281
+#: Koha/Database/Columns.pm:282
 msgid "Edition statement"
 msgstr ""
 
-#: Koha/Database/Columns.pm:282
+#: Koha/Database/Columns.pm:283
 #, fuzzy
 msgid "Other physical details"
 msgstr "상태 설정"
 
-#: Koha/Database/Columns.pm:283 Koha/Database/Columns.pm:328
+#: Koha/Database/Columns.pm:284 Koha/Database/Columns.pm:329
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/lateorders.tt:6
 msgid "ISBN"
 msgstr "ISBN"
 
-#: Koha/Database/Columns.pm:284
+#: Koha/Database/Columns.pm:285
 msgid "ISSN"
 msgstr "ISSN"
 
-#: Koha/Database/Columns.pm:285
+#: Koha/Database/Columns.pm:286
 msgid "Biblio-level item type"
 msgstr "도서-수준 항목형식"
 
-#: Koha/Database/Columns.pm:286
+#: Koha/Database/Columns.pm:287
 msgid "LCCN"
 msgstr "미국의회도서관 청구기호"
 
-#: Koha/Database/Columns.pm:288
+#: Koha/Database/Columns.pm:289
 msgid "Number"
 msgstr "호"
 
-#: Koha/Database/Columns.pm:289
+#: Koha/Database/Columns.pm:290
 msgid "Number of pages"
 msgstr "페이지 수"
 
-#: Koha/Database/Columns.pm:290 Koha/Database/Columns.pm:332
+#: Koha/Database/Columns.pm:291 Koha/Database/Columns.pm:333
 msgid "Place of publication"
 msgstr "출판지"
 
-#: Koha/Database/Columns.pm:291
+#: Koha/Database/Columns.pm:292
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Publication date"
 msgstr "출판일"
 
-#: Koha/Database/Columns.pm:292 Koha/Database/Columns.pm:333
+#: Koha/Database/Columns.pm:293 Koha/Database/Columns.pm:334
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Publisher"
 msgstr "발행인"
 
-#: Koha/Database/Columns.pm:293
+#: Koha/Database/Columns.pm:294
 msgid "Size"
 msgstr ""
 
-#: Koha/Database/Columns.pm:295
+#: Koha/Database/Columns.pm:296
 #, fuzzy
 msgid "Total checkouts, all items"
 msgstr "모든 대출"
 
-#: Koha/Database/Columns.pm:296
+#: Koha/Database/Columns.pm:297
 msgid "URL"
 msgstr "인터넷 주소"
 
-#: Koha/Database/Columns.pm:297
+#: Koha/Database/Columns.pm:298
 msgid "Volume number"
 msgstr "권차"
 
-#: Koha/Database/Columns.pm:298
+#: Koha/Database/Columns.pm:299
 #, fuzzy
 msgid "Volume date"
 msgstr "만기일"
 
-#: Koha/Database/Columns.pm:299
+#: Koha/Database/Columns.pm:300
 msgid "Volume information"
 msgstr "권 정보"
 
-#: Koha/Database/Columns.pm:303 Koha/Database/Columns.pm:316
-#: Koha/Database/Columns.pm:325
+#: Koha/Database/Columns.pm:304 Koha/Database/Columns.pm:317
+#: Koha/Database/Columns.pm:326
 msgid "Library"
 msgstr "도서관"
 
-#: Koha/Database/Columns.pm:306
+#: Koha/Database/Columns.pm:307
 msgid "Statistics date and time"
 msgstr "통계 날짜 및 시각"
 
-#: Koha/Database/Columns.pm:307
+#: Koha/Database/Columns.pm:308
 #, fuzzy
 msgid "Interface"
 msgstr "내부 주기"
 
-#: Koha/Database/Columns.pm:308
+#: Koha/Database/Columns.pm:309
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Item number"
 msgstr "항목 번호"
 
-#: Koha/Database/Columns.pm:311
+#: Koha/Database/Columns.pm:312
 msgid "SIP mode"
 msgstr ""
 
-#: Koha/Database/Columns.pm:312
+#: Koha/Database/Columns.pm:313
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
 #, fuzzy
 msgid "Transaction type"
 msgstr "생성일"
 
-#: Koha/Database/Columns.pm:313
+#: Koha/Database/Columns.pm:314
 msgid "Value"
 msgstr "값"
 
-#: Koha/Database/Columns.pm:318
+#: Koha/Database/Columns.pm:319
 msgid "End date"
 msgstr "종료일"
 
-#: Koha/Database/Columns.pm:319
+#: Koha/Database/Columns.pm:320
 msgid "Location"
 msgstr "로케이션"
 
-#: Koha/Database/Columns.pm:320
+#: Koha/Database/Columns.pm:321
 msgid "Periodicity"
 msgstr "주기성"
 
-#: Koha/Database/Columns.pm:321
+#: Koha/Database/Columns.pm:322
 msgid "Start date"
 msgstr "시작일"
 
-#: Koha/Database/Columns.pm:326
+#: Koha/Database/Columns.pm:327
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #, fuzzy
 msgid "Collection title"
 msgstr "장서 제목"
 
-#: Koha/Database/Columns.pm:330
+#: Koha/Database/Columns.pm:331
 #, fuzzy
 msgid "Note"
 msgstr "주"
 
-#: Koha/Database/Columns.pm:331
+#: Koha/Database/Columns.pm:332
 #, fuzzy
 msgid "Patron reason"
 msgstr "이용자"
+
+#: Koha/ILL/Backend/Standard.pm:172
+#, fuzzy
+msgid "Switched provider"
+msgstr "항목 번호 (내부)"
+
+#: Koha/ILL/Backend/Standard.pm:173
+#, fuzzy
+msgid "Switch provider"
+msgstr "항목 번호 (내부)"
+
+#: Koha/ILL/Backend/Standard.pm:181
+msgid "Edited item metadata"
+msgstr ""
+
+#: Koha/ILL/Backend/Standard.pm:182
+msgid "Edit item metadata"
+msgstr ""
+
+#: Koha/ILL/Request.pm:584 Koha/ILL/Request.pm:585
+#, fuzzy
+msgid "New request"
+msgstr "현재 도서관 "
+
+#: Koha/ILL/Request.pm:595
+msgid "Requested"
+msgstr ""
+
+#: Koha/ILL/Request.pm:596
+#, fuzzy
+msgid "Confirm request"
+msgstr "생일"
+
+#: Koha/ILL/Request.pm:604
+msgid "Requested from partners"
+msgstr ""
+
+#: Koha/ILL/Request.pm:605
+msgid "Place request with partners"
+msgstr ""
+
+#: Koha/ILL/Request.pm:613
+msgid "Request reverted"
+msgstr ""
+
+#: Koha/ILL/Request.pm:614
+msgid "Revert request"
+msgstr ""
+
+#: Koha/ILL/Request.pm:622
+msgid "Queued request"
+msgstr ""
+
+#: Koha/ILL/Request.pm:631
+#, fuzzy
+msgid "Cancellation requested"
+msgstr "이용자"
+
+#: Koha/ILL/Request.pm:640
+msgid "Completed"
+msgstr ""
+
+#: Koha/ILL/Request.pm:641
+msgid "Mark completed"
+msgstr ""
+
+#: Koha/ILL/Request.pm:650
+#, fuzzy
+msgid "Delete request"
+msgstr "손상됨("
+
+#: Koha/ILL/Request.pm:659
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patron-search.inc:494
+msgid "Check out"
+msgstr "대출"
+
+#: Koha/ILL/Request.pm:671
+#, fuzzy
+msgid "Returned to library"
+msgstr "영구도서관"
+
+#: Koha/ILL/Request.pm:672
+#, fuzzy
+msgid "Check in"
+msgstr "대출"
 
 #: Koha/SuggestionEngine/Plugin/ExplodedTerms.pm:77
 msgid "Search also for narrower subjects"
@@ -3969,7 +4061,7 @@ msgstr ""
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/uncertainprice.tt:15
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/vendor_issues.tt:23
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/z3950_search.tt:14
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:20
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:21
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/admin-home.tt:8
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/adveditorshortcuts.tt:10
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/aqbudgetperiods.tt:76
@@ -3991,7 +4083,7 @@ msgstr ""
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/cities.tt:21
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/classsources.tt:28
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/clone-rules.tt:11
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/columns_settings.tt:192
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/columns_settings.tt:195
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/credit_types.tt:20
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/curbside_pickup.tt:12
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/currency.tt:22
@@ -4052,7 +4144,7 @@ msgstr ""
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/detail.tt:35
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/imageviewer.tt:10
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/issuehistory.tt:14
-#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/itemsearch.tt:171
+#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/itemsearch.tt:174
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/labeledMARCdetail.tt:15
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/moredetail.tt:15
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/results.tt:34
@@ -4357,10 +4449,6 @@ msgid_plural "({age} years)"
 msgstr[0] ""
 msgstr[1] ""
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patron-search.inc:495
-msgid "Check out"
-msgstr "대출"
-
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:3
 msgid "Standard"
 msgstr ""
@@ -4384,197 +4472,197 @@ msgstr "다른 전화"
 msgid "Borrowernumber"
 msgstr "대출자 번호"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:26
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:27
 #, fuzzy
 msgid "Mobile phone"
 msgstr "휴대폰 번호"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:30
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:31
 #, fuzzy
 msgid "Alternate street number"
 msgstr "다른 주소: 번지"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:31
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:32
 #, fuzzy
 msgid "Alternate street type"
 msgstr "다른 주소: 거리 형식"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:32
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:33
 #, fuzzy
 msgid "Alternate address"
 msgstr "다른 주소:시"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:33
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:34
 #, fuzzy
 msgid "Alternate address line 2"
 msgstr "다른 주소: 전화번호"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:34
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:35
 #, fuzzy
 msgid "Alternate city"
 msgstr "다른 연락처: 도시"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:35
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:36
 #, fuzzy
 msgid "Alternate state"
 msgstr "다른 주소: 주"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:36
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:37
 #, fuzzy
 msgid "Alternate zip code"
 msgstr "다른 연락처: 주소"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:37
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:38
 #, fuzzy
 msgid "Alternate country"
 msgstr "다른 연락처: 국가"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:38
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:39
 #, fuzzy
 msgid "Alternate email"
 msgstr "다른 주소: 이메일"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:39
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:40
 #, fuzzy
 msgid "Alternate phone"
 msgstr "다른 연락처: 전화번호"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:41
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:42
 #, fuzzy
 msgid "Library (code)"
 msgstr "도서관"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:42
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:43
 #, fuzzy
 msgid "Category (code)"
 msgstr "프레임워크 코드"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:45
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:46
 msgid "Gone no address"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:46
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:47
 #, fuzzy
 msgid "Lost card"
 msgstr "분실 카드"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:47
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:48
 #, fuzzy
 msgid "Restricted"
 msgstr "제한됨"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:48
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:49
 #, fuzzy
 msgid "Restriction reason"
 msgstr "이용자"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:49
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:50
 msgid "Guarantor surname"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:50
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:51
 msgid "Guarantor firstname"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:51
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:52
 msgid "Guarantor title"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:52
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:53
 msgid "Guarantor ID"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:54
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:55
 #, fuzzy
 msgid "Guarantor relationship"
 msgstr "관계"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:56
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:57
 #, fuzzy
 msgid "Permissions (code)"
 msgstr "시스템 권한"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:59
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:60
 #, fuzzy
 msgid "Contact note"
 msgstr "이름"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:62
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:63
 #, fuzzy
 msgid "Alternate contact first name"
 msgstr "다른 연락처: 이름"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:63
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:64
 #, fuzzy
 msgid "Alternate contact surname"
 msgstr "다른 연락처: 성"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:64
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:65
 #, fuzzy
 msgid "Alternate contact address"
 msgstr "다른 연락처: 주소"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:65
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:66
 #, fuzzy
 msgid "Alternate contact address 2"
 msgstr "다른 연락처: 주소 2"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:66
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:67
 #, fuzzy
 msgid "Alternate contact city"
 msgstr "다른 연락처: 도시"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:67
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:68
 #, fuzzy
 msgid "Alternate contact state"
 msgstr "다른 연락처: 주"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:68
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:69
 #, fuzzy
 msgid "Alternate contact ZIP/postal code"
 msgstr "다른 연락처: 주기"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:69
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:70
 #, fuzzy
 msgid "Alternate contact country"
 msgstr "다른 연락처: 국가"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:70
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:71
 #, fuzzy
 msgid "Alternate contact phone"
 msgstr "다른 연락처: 전화번호"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:71
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:72
 #, fuzzy
 msgid "SMS alert number"
 msgstr "번지"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:72
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:73
 #, fuzzy
 msgid "SMS provider"
 msgstr "항목 번호 (내부)"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:73
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:74
 #, fuzzy
 msgid "Privacy (code)"
 msgstr "프라이버시 설정"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:74
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:75
 #, fuzzy
 msgid "Guarantor can view checkouts"
 msgstr "모든 대출"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:75
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:76
 #, fuzzy
 msgid "Last updated"
 msgstr "시작일"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:76
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:77
 #, fuzzy
 msgid "Last seen"
 msgstr "최근 본 날짜"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:77
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:78
 #, fuzzy
 msgid "Check previous checkout"
 msgstr "항목 대출"
@@ -4598,6 +4686,10 @@ msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/restriction-types.inc:8
 msgid "Discharge"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/includes/virtualshelves-toolbar.inc:20
+msgid "Are you sure you want to delete this list?"
 msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/wrapper-staff-tool-plugin.inc:12
@@ -4656,7 +4748,7 @@ msgid "Tools"
 msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/wrapper-staff-tool-plugin.inc:16
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:19
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:20
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/admin-home.tt:7
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/adveditorshortcuts.tt:9
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/aqbudgetperiods.tt:75
@@ -4677,7 +4769,7 @@ msgstr ""
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/cities.tt:20
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/classsources.tt:27
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/clone-rules.tt:10
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/columns_settings.tt:191
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/columns_settings.tt:194
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/credit_types.tt:19
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/curbside_pickup.tt:11
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/currency.tt:21
@@ -4810,7 +4902,7 @@ msgstr "작성자:"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/ordered.tt:46
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/orderreceive.tt:112
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/parcel.tt:267
-#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/parcel.tt:538
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/parcel.tt:537
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/spent.tt:47
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/transferorder.tt:51
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/transferorder.tt:111
@@ -4919,6 +5011,10 @@ msgstr ""
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/invoice-files.tt:9
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/invoice.tt:19
 msgid "Invoice"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/invoice.tt:145
+msgid "Are you sure you want to delete this invoice?"
 msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/invoice.tt:234
@@ -5078,37 +5174,41 @@ msgstr "다른 이름"
 msgid "Order from external source"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:10
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:50
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:11
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:51
 #, perl-brace-format
 msgid "Modify field '{field_name}'"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:12
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:57
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:13
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:58
 msgid "New field"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:14
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:16
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:47
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:54
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:66
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:15
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:17
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:48
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:55
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:67
 #, perl-brace-format
 msgid "Table '{table_name}'"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:18
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:19
 #, fuzzy
 msgid "Additional fields"
 msgstr "추가적인 하위분야 (XML)"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:202
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:193
+msgid "Are you sure you want to delete this field?"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:205
 #, perl-brace-format
 msgid "Modify field '{field_name}' for table '{table_name}'"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:204
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:207
 #, perl-brace-format
 msgid "New field for table '{table_name}'"
 msgstr ""
@@ -5534,14 +5634,14 @@ msgstr "주기성"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:21
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:71
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:482
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:517
 #, perl-brace-format
 msgid "Cannot delete category '{categorycode}'"
 msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:23
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:75
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:484
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:519
 #, perl-brace-format
 msgid "Confirm deletion of category '{categorycode}'"
 msgstr ""
@@ -5626,7 +5726,7 @@ msgstr ""
 msgid "Circulation and fine rules"
 msgstr "대출 주기"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/columns_settings.tt:190
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/columns_settings.tt:193
 #, fuzzy
 msgid "Table settings"
 msgstr "프라이버시 설정"
@@ -5702,7 +5802,7 @@ msgstr "현재 도서관 "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/currency.tt:18
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/currency.tt:59
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/currency.tt:189
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/currency.tt:197
 #, perl-brace-format
 msgid "Confirm deletion of currency '{currency_name}'"
 msgstr ""
@@ -5935,7 +6035,7 @@ msgstr "로케이션"
 msgid "Record overlay rules"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marc-overlay-rules.tt:78
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marc-overlay-rules.tt:79
 msgctxt "noun"
 msgid "Filter"
 msgstr ""
@@ -5945,7 +6045,7 @@ msgid "Edit subfield constraints"
 msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marc_subfields_structure.tt:72
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marc_subfields_structure.tt:320
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marc_subfields_structure.tt:319
 #, perl-brace-format
 msgid "Confirm deletion of subfield '{subfield}'?"
 msgstr ""
@@ -5960,12 +6060,12 @@ msgstr ""
 msgid "Tag {tag} subfield constraints"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marc_subfields_structure.tt:343
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marc_subfields_structure.tt:342
 #, perl-brace-format
 msgid "Tag {tag} subfield structure (framework {frameworkcode})"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marc_subfields_structure.tt:345
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marc_subfields_structure.tt:344
 #, perl-brace-format
 msgid "Tag {tag} subfield structure (default framework)"
 msgstr ""
@@ -6113,56 +6213,56 @@ msgstr ""
 msgid "Search engine configuration (Elasticsearch)"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:47
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:46
 #, fuzzy, perl-brace-format
 msgid "An error occurred when updating mappings: {message}."
 msgstr "이미지를 삭제하는중에 오류가 발생했습니다"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:49
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:48
 #, fuzzy
 msgid "An error occurred when deleting the existing mappings. Nothing has been changed!"
 msgstr "이미지를 삭제하는중에 오류가 발생했습니다"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:50
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:49
 #, perl-brace-format
 msgid "(search field {field_name} with mapping {marc_field}.)"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:52
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:51
 #, perl-brace-format
 msgid "Invalid field weight '{weight}', must be a positive decimal number."
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:54
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:53
 msgid "You attempted to delete all mappings for a required index, you must leave at least one mapping"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:56
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:55
 #, fuzzy, perl-brace-format
 msgid "An error occurred when updating Elasticsearch index mappings: {message}."
 msgstr "이미지를 삭제하는중에 오류가 발생했습니다"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:58
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:57
 #, perl-brace-format
 msgid "Index '{index}' needs to be reindexed."
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:60
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:59
 #, perl-brace-format
 msgid "Index '{index}' needs to be recreated."
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:62
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:61
 #, fuzzy
 msgid "Mappings updated successfully."
 msgstr "성공적으로 업데이트되었습니다"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:64
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:63
 #, fuzzy
 msgid "Mappings have been reset successfully."
 msgstr "맵핑이 저장되었습니다"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:66
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:65
 #, fuzzy
 msgid "Elasticsearch is currently disabled."
 msgstr "현재 사용 가능한 %s가 없습니다."
@@ -6378,7 +6478,7 @@ msgstr ""
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/detail.tt:34
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/imageviewer.tt:9
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/issuehistory.tt:13
-#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/itemsearch.tt:170
+#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/itemsearch.tt:173
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/labeledMARCdetail.tt:14
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/moredetail.tt:14
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/results.tt:33
@@ -6451,13 +6551,13 @@ msgstr ""
 msgid "Checkout history for {title}"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/itemsearch.tt:169
+#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/itemsearch.tt:172
 #, fuzzy
 msgid "Item search"
 msgstr "항목 번호"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/itemsearch.tt:322
-#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/itemsearch.tt:324
+#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/itemsearch.tt:325
+#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/itemsearch.tt:327
 msgctxt "On specific date"
 msgid "On"
 msgstr ""
@@ -6495,7 +6595,7 @@ msgstr ""
 msgid "You did not specify any search criteria"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/results.tt:614
+#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/results.tt:616
 #: koha-tmpl/intranet-tmpl/prog/en/modules/virtualshelves/tables/shelves_results.tt:17
 #, fuzzy, perl-brace-format
 msgid "{count} item"
@@ -7075,7 +7175,7 @@ msgstr "대출"
 msgid "Checking out to {patron}"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:874
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:888
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:339
 #, fuzzy, perl-brace-format
 msgid "Bundle of {count} item"
@@ -7319,7 +7419,7 @@ msgstr ""
 msgid "E-resource management"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/erm/erm.tt:54
+#: koha-tmpl/intranet-tmpl/prog/en/modules/erm/erm.tt:55
 #, fuzzy
 msgid "Select user"
 msgstr "장서"
@@ -7645,23 +7745,23 @@ msgstr ""
 msgid "Modify patron"
 msgstr "수정일"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:473
-#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:475
-#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:485
+#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:488
+#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:490
+#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:500
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/moremember-brief.tt:44
-#: koha-tmpl/intranet-tmpl/prog/en/modules/members/moremember.tt:190
+#: koha-tmpl/intranet-tmpl/prog/en/modules/members/moremember.tt:196
 #, fuzzy
 msgctxt "gender"
 msgid "Other"
 msgstr "다른 이름"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:1506
+#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:1521
 #, fuzzy
 msgctxt "patron restriction created on"
 msgid "Created"
 msgstr "작성자"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:2078
+#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:2093
 msgid "Add guarantor"
 msgstr ""
 
@@ -7813,7 +7913,7 @@ msgstr ""
 msgid "Patron card creator"
 msgstr "이용자분류"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/patroncards/edit-batch.tt:389
+#: koha-tmpl/intranet-tmpl/prog/en/modules/patroncards/edit-batch.tt:394
 #, fuzzy
 msgid "Add patrons"
 msgstr "수정일"
@@ -8934,14 +9034,19 @@ msgctxt "Request to cancel hold button"
 msgid "Request to cancel"
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/html_helpers.inc:174
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/html_helpers.inc:175
 #, perl-brace-format
 msgid "{library} catalog"
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/html_helpers.inc:176
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/html_helpers.inc:177
 msgid "Koha online catalog"
 msgstr ""
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/html_helpers.inc:187
+#, fuzzy
+msgid "Card number or username"
+msgstr "청구기호"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:201
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:203
@@ -9271,7 +9376,7 @@ msgid_plural "messages"
 msgstr[0] "메세지"
 msgstr[1] "메세지"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:437
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:446
 #, fuzzy
 msgctxt "gender"
 msgid "Other:"

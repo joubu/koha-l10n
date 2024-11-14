@@ -1,9 +1,9 @@
 # Compendium of uk.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.06.00.048\n"
+"Project-Id-Version: Koha 24.06.00.063\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-10-29 03:03+0000\n"
+"POT-Creation-Date: 2024-11-14 13:50+0000\n"
 "PO-Revision-Date: 2024-11-04 08:16+0000\n"
 "Last-Translator: Serhij Dubyk <dubyk@ukr.net>\n"
 "Language-Team: Koha Translation Team\n"
@@ -29,7 +29,7 @@ msgstr "Помилка: не вдалося отримати доступніс�
 msgid "unknown"
 msgstr "невідомо"
 
-#: C4/ILSDI/Services.pm:975 Koha/Database/Columns.pm:233
+#: C4/ILSDI/Services.pm:975 Koha/Database/Columns.pm:234
 msgid "Not for loan"
 msgstr "не для випозичання"
 
@@ -39,7 +39,7 @@ msgstr "не для випозичання"
 msgid "not available"
 msgstr "недоступно"
 
-#: C4/ILSDI/Services.pm:977
+#: C4/ILSDI/Services.pm:977 Koha/ILL/Request.pm:658
 msgid "Checked out"
 msgstr "Видано"
 
@@ -1559,8 +1559,8 @@ msgstr "використовується тим самим виконавцем,
 msgid "Basket ID (internal)"
 msgstr "Номер примірника (внутрішній)"
 
-#: Koha/Database/Columns.pm:65 Koha/Database/Columns.pm:202
-#: Koha/Database/Columns.pm:252 Koha/Database/Columns.pm:270
+#: Koha/Database/Columns.pm:65 Koha/Database/Columns.pm:203
+#: Koha/Database/Columns.pm:253 Koha/Database/Columns.pm:271
 msgid "Biblio number (internal)"
 msgstr "№ бібліографічного запису (внутрішній)"
 
@@ -1615,7 +1615,7 @@ msgstr ""
 msgid "Budgeted cost"
 msgstr ""
 
-#: Koha/Database/Columns.pm:77 Koha/Database/Columns.pm:254
+#: Koha/Database/Columns.pm:77 Koha/Database/Columns.pm:255
 msgid "Creation date"
 msgstr "Дата створення"
 
@@ -1637,7 +1637,7 @@ msgstr ""
 msgid "Vendor price"
 msgstr ""
 
-#: Koha/Database/Columns.pm:83 Koha/Database/Columns.pm:225
+#: Koha/Database/Columns.pm:83 Koha/Database/Columns.pm:226
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
 msgid "Internal note"
 msgstr "Внутрішня примітка"
@@ -1663,7 +1663,7 @@ msgstr "Стан замовлення"
 msgid "Parent order number (internal)"
 msgstr "Номер примірника (внутрішній)"
 
-#: Koha/Database/Columns.pm:88 Koha/Database/Columns.pm:334
+#: Koha/Database/Columns.pm:88 Koha/Database/Columns.pm:335
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
@@ -1674,7 +1674,7 @@ msgstr "Кількість"
 msgid "Quantity received"
 msgstr "Отримана кількість"
 
-#: Koha/Database/Columns.pm:90 Koha/Database/Columns.pm:238
+#: Koha/Database/Columns.pm:90 Koha/Database/Columns.pm:239
 msgid "Replacement price"
 msgstr "Ціна для заміни"
 
@@ -1765,12 +1765,12 @@ msgid "Actual cost"
 msgstr "Фактична вартість"
 
 #: Koha/Database/Columns.pm:115
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:18
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:19
 msgid "Address"
 msgstr "Адреса"
 
 #: Koha/Database/Columns.pm:116
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:19
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:20
 msgid "Address 2"
 msgstr "Адреса, решту"
 
@@ -1863,11 +1863,11 @@ msgid "Alternate address: ZIP/Postal code"
 msgstr "Запасна адреса: поштовий індекс"
 
 #: Koha/Database/Columns.pm:139
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:53
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:54
 msgid "Circulation note"
 msgstr "Примітка для бібліотекаря"
 
-#: Koha/Database/Columns.pm:140 Koha/Database/Columns.pm:302
+#: Koha/Database/Columns.pm:140 Koha/Database/Columns.pm:303
 msgid "Borrower number"
 msgstr "Номер абонента бібліотеки"
 
@@ -1878,10 +1878,11 @@ msgstr "Джерельна бібліотека"
 
 #: Koha/Database/Columns.pm:142
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:8
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/html_helpers.inc:183
 msgid "Card number"
 msgstr "Номер читацького квитка"
 
-#: Koha/Database/Columns.pm:143 Koha/Database/Columns.pm:304
+#: Koha/Database/Columns.pm:143 Koha/Database/Columns.pm:305
 msgid "Patron category"
 msgstr "Категорія користувача"
 
@@ -1890,7 +1891,7 @@ msgid "Check for previous checkouts"
 msgstr "Перевірка щодо попередніх видач"
 
 #: Koha/Database/Columns.pm:145
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:20
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:21
 msgid "City"
 msgstr "Населений пункт"
 
@@ -1903,7 +1904,7 @@ msgid "Alternate contact: Title"
 msgstr "Запасні дані для зв’язку: вітання"
 
 #: Koha/Database/Columns.pm:150
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:23
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:24
 msgid "Country"
 msgstr "Країна"
 
@@ -1912,17 +1913,17 @@ msgid "Account renewal date"
 msgstr "Дата поновлення облікового запису"
 
 #: Koha/Database/Columns.pm:152
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:43
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:44
 msgid "Registration date"
 msgstr "Дата реєстрації"
 
 #: Koha/Database/Columns.pm:153
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:44
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:45
 msgid "Expiry date"
 msgstr "Дата завершення терміну"
 
 #: Koha/Database/Columns.pm:154
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:40
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:41
 msgid "Date of birth"
 msgstr "Дата народження"
 
@@ -1935,17 +1936,17 @@ msgid "Comment"
 msgstr "Коментар "
 
 #: Koha/Database/Columns.pm:157
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:24
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:25
 msgid "Primary email"
 msgstr "Ел.пошта (основна)"
 
 #: Koha/Database/Columns.pm:158
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:28
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:29
 msgid "Secondary email"
 msgstr "Ел. пошта (додаткова)"
 
 #: Koha/Database/Columns.pm:159
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:27
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:28
 msgid "Fax"
 msgstr "Факс"
 
@@ -1963,7 +1964,7 @@ msgid "Gone no address flag"
 msgstr "Позначка про не вказану чи недійсну адресу"
 
 #: Koha/Database/Columns.pm:163
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:14
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:15
 msgid "Initials"
 msgstr "Ініціали"
 
@@ -1984,7 +1985,7 @@ msgid "Lost card flag"
 msgstr "Позначка про втрачений квиток"
 
 #: Koha/Database/Columns.pm:168
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:11
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:12
 msgid "Middle name"
 msgstr "По батькові"
 
@@ -1993,12 +1994,12 @@ msgid "Other phone"
 msgstr "Інший телефон"
 
 #: Koha/Database/Columns.pm:170
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:58
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:59
 msgid "OPAC note"
 msgstr "Повідомлення для користувача"
 
 #: Koha/Database/Columns.pm:171
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:13
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:14
 msgid "Other name"
 msgstr "Інше ім’я"
 
@@ -2015,357 +2016,363 @@ msgid "Password"
 msgstr "Пароль"
 
 #: Koha/Database/Columns.pm:175
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:25
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:26
 msgid "Primary phone"
 msgstr "Основний телефон"
 
 #: Koha/Database/Columns.pm:176
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:29
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:30
 msgid "Secondary phone"
 msgstr "Додатковий телефон"
 
 #: Koha/Database/Columns.pm:177
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:11
+msgid "Preferred name"
+msgstr ""
+
+#: Koha/Database/Columns.pm:178
 msgid "Primary contact method"
 msgstr "Основний спосіб для звʼязку"
 
-#: Koha/Database/Columns.pm:178
+#: Koha/Database/Columns.pm:179
 msgid "Show checkouts to guarantor"
 msgstr "Показувати видачі поручителю"
 
-#: Koha/Database/Columns.pm:179
+#: Koha/Database/Columns.pm:180
 msgid "Show fines to guarantor"
 msgstr "Показувати штрафи поручителю"
 
-#: Koha/Database/Columns.pm:180
+#: Koha/Database/Columns.pm:181
 msgid "Privacy settings"
 msgstr "Параметри конфіденційності"
 
-#: Koha/Database/Columns.pm:181
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:15
+#: Koha/Database/Columns.pm:182
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:16
 msgid "Pronouns"
 msgstr "Займенники"
 
-#: Koha/Database/Columns.pm:182
+#: Koha/Database/Columns.pm:183
 msgid "Protected"
 msgstr ""
 
-#: Koha/Database/Columns.pm:183
+#: Koha/Database/Columns.pm:184
 msgid "Relationship"
 msgstr "Спорідненість"
 
-#: Koha/Database/Columns.pm:184
+#: Koha/Database/Columns.pm:185
 msgid "Secret (2FA)"
 msgstr "Секретне слово (2FA)"
 
-#: Koha/Database/Columns.pm:185
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:55
+#: Koha/Database/Columns.pm:186
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:56
 msgid "Gender"
 msgstr "Стать"
 
-#: Koha/Database/Columns.pm:186
+#: Koha/Database/Columns.pm:187
 msgid "SMS provider ID (internal)"
 msgstr "Ідентифікатор провайдера SMS (внутрішній)"
 
-#: Koha/Database/Columns.pm:187
+#: Koha/Database/Columns.pm:188
 msgid "Mobile phone number"
 msgstr "Номер мобільного телефону"
 
-#: Koha/Database/Columns.pm:188
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:60
+#: Koha/Database/Columns.pm:189
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:61
 msgid "Sort 1"
 msgstr "Сортувальне поле 1 "
 
-#: Koha/Database/Columns.pm:189
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:61
+#: Koha/Database/Columns.pm:190
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:62
 msgid "Sort 2"
 msgstr "Сортувальне поле 2 "
 
-#: Koha/Database/Columns.pm:190
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:21
+#: Koha/Database/Columns.pm:191
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:22
 msgid "State"
 msgstr "Область, район"
 
-#: Koha/Database/Columns.pm:191
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:16
+#: Koha/Database/Columns.pm:192
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:17
 msgid "Street number"
 msgstr "Номер будинку, квартири"
 
-#: Koha/Database/Columns.pm:192
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:17
+#: Koha/Database/Columns.pm:193
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:18
 msgid "Street type"
 msgstr "Тип вулиці"
 
-#: Koha/Database/Columns.pm:193
+#: Koha/Database/Columns.pm:194
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:9
 msgid "Surname"
 msgstr "Прізвище"
 
-#: Koha/Database/Columns.pm:194
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:12
+#: Koha/Database/Columns.pm:195
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:13
 msgid "Salutation"
 msgstr "Вітання"
 
-#: Koha/Database/Columns.pm:195
+#: Koha/Database/Columns.pm:196
 msgid "Last update date"
 msgstr "Дата останнього оновлення"
 
-#: Koha/Database/Columns.pm:196
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:57
+#: Koha/Database/Columns.pm:197
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:58
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/html_helpers.inc:185
 msgid "Username"
 msgstr "Логін"
 
-#: Koha/Database/Columns.pm:197
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:22
+#: Koha/Database/Columns.pm:198
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:23
 msgid "ZIP/Postal code"
 msgstr "Поштовий індекс"
 
-#: Koha/Database/Columns.pm:200
+#: Koha/Database/Columns.pm:201
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
 msgid "Barcode"
 msgstr "Штрих-код"
 
-#: Koha/Database/Columns.pm:201 Koha/Database/Columns.pm:269
+#: Koha/Database/Columns.pm:202 Koha/Database/Columns.pm:270
 #, fuzzy
 msgid "Biblio item number (internal)"
 msgstr "Бібліо-примірниковий № (внутрішній)"
 
-#: Koha/Database/Columns.pm:203
+#: Koha/Database/Columns.pm:204
 msgid "Bookable"
 msgstr ""
 
-#: Koha/Database/Columns.pm:204
+#: Koha/Database/Columns.pm:205
 msgid "Source of acquisition"
 msgstr "Джерело надходження"
 
-#: Koha/Database/Columns.pm:205 Koha/Database/Columns.pm:305
+#: Koha/Database/Columns.pm:206 Koha/Database/Columns.pm:306
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Collection"
 msgstr "Зібрання"
 
-#: Koha/Database/Columns.pm:206 Koha/Database/Columns.pm:273
+#: Koha/Database/Columns.pm:207 Koha/Database/Columns.pm:274
 msgid "Koha normalized classification for sorting"
 msgstr "Нормалізована класифікація для сортування в Коха"
 
-#: Koha/Database/Columns.pm:207 Koha/Database/Columns.pm:274
+#: Koha/Database/Columns.pm:208 Koha/Database/Columns.pm:275
 #, fuzzy
 msgid "Source of classification or shelving scheme"
 msgstr "Джерело класифікації чи схема поличного розташування"
 
-#: Koha/Database/Columns.pm:208
+#: Koha/Database/Columns.pm:209
 msgid "Coded location qualifier"
 msgstr ""
 
-#: Koha/Database/Columns.pm:209
+#: Koha/Database/Columns.pm:210
 msgid "Copy number"
 msgstr "Порядковий номер комплекту/примірника"
 
-#: Koha/Database/Columns.pm:210
+#: Koha/Database/Columns.pm:211
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Damaged status"
 msgstr "Стан пошкодження"
 
-#: Koha/Database/Columns.pm:211
+#: Koha/Database/Columns.pm:212
 msgid "Damaged on"
 msgstr "Пошкоджено на"
 
-#: Koha/Database/Columns.pm:212
+#: Koha/Database/Columns.pm:213
 msgid "Date acquired"
 msgstr "Дата надходження"
 
-#: Koha/Database/Columns.pm:213
+#: Koha/Database/Columns.pm:214
 msgid "Date last checked out"
 msgstr "Дата останнього випожичання чи повернення"
 
-#: Koha/Database/Columns.pm:214
+#: Koha/Database/Columns.pm:215
 msgid "Date last seen"
 msgstr "Дата коли останній раз бачено"
 
-#: Koha/Database/Columns.pm:215
+#: Koha/Database/Columns.pm:216
 #, fuzzy
 msgid "Deleted on"
 msgstr "Пошкоджено на"
 
-#: Koha/Database/Columns.pm:216
+#: Koha/Database/Columns.pm:217
 msgid "Serial enumeraton/chronology"
 msgstr "Нумерування/хронологія серіальних видань"
 
-#: Koha/Database/Columns.pm:217
+#: Koha/Database/Columns.pm:218
 msgid "Exclude from local holds priority"
 msgstr ""
 
-#: Koha/Database/Columns.pm:218
+#: Koha/Database/Columns.pm:219
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Current library"
 msgstr "Поточна бібліотека"
 
-#: Koha/Database/Columns.pm:219
+#: Koha/Database/Columns.pm:220
 msgid "Permanent library"
 msgstr "Постійна бібліотека"
 
-#: Koha/Database/Columns.pm:220
+#: Koha/Database/Columns.pm:221
 msgid "Total checkouts"
 msgstr "Видач загалом"
 
-#: Koha/Database/Columns.pm:221 Koha/Database/Columns.pm:317
+#: Koha/Database/Columns.pm:222 Koha/Database/Columns.pm:318
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Call number"
 msgstr "Шифр зберігання"
 
-#: Koha/Database/Columns.pm:222
+#: Koha/Database/Columns.pm:223
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Lost status"
 msgstr "Стан втрати/відсутності"
 
-#: Koha/Database/Columns.pm:223
+#: Koha/Database/Columns.pm:224
 msgid "Lost on"
 msgstr "Втрачено на"
 
 # Загальнодоступна нотатка:
 # (задовге)
-#: Koha/Database/Columns.pm:224
+#: Koha/Database/Columns.pm:225
 msgid "Public note"
 msgstr "Примітка"
 
-#: Koha/Database/Columns.pm:226
+#: Koha/Database/Columns.pm:227
 #, fuzzy
 msgid "Koha item number (autogenerated)"
 msgstr "Бібліо-примірниковий № (внутрішній)"
 
-#: Koha/Database/Columns.pm:227 Koha/Database/Columns.pm:309
-#: Koha/Database/Columns.pm:329
+#: Koha/Database/Columns.pm:228 Koha/Database/Columns.pm:310
+#: Koha/Database/Columns.pm:330
 msgid "Koha item type"
 msgstr "Тип одиниці в Коха"
 
-#: Koha/Database/Columns.pm:228
+#: Koha/Database/Columns.pm:229
 #, fuzzy
 msgid "Total local uses"
 msgstr "Загалом замовлень"
 
-#: Koha/Database/Columns.pm:229 Koha/Database/Columns.pm:310
+#: Koha/Database/Columns.pm:230 Koha/Database/Columns.pm:311
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Shelving location"
 msgstr "Загальне розташування полиці"
 
-#: Koha/Database/Columns.pm:230
+#: Koha/Database/Columns.pm:231
 msgid "Materials specified"
 msgstr "Зазначення матеріалів"
 
-#: Koha/Database/Columns.pm:231
+#: Koha/Database/Columns.pm:232
 msgid "Additional subfields (XML)"
 msgstr "Додаткові підполя (XML)"
 
-#: Koha/Database/Columns.pm:232
+#: Koha/Database/Columns.pm:233
 msgid "New status"
 msgstr "Стан новизни"
 
 # --Дата повернення (бо=return date)
-#: Koha/Database/Columns.pm:234
+#: Koha/Database/Columns.pm:235
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Due date"
 msgstr "Очікується на дату"
 
-#: Koha/Database/Columns.pm:235
+#: Koha/Database/Columns.pm:236
 msgid "Permanent shelving location"
 msgstr "Постійне розташування полиці"
 
-#: Koha/Database/Columns.pm:236
+#: Koha/Database/Columns.pm:237
 msgid "Price"
 msgstr "Ціна"
 
-#: Koha/Database/Columns.pm:237
+#: Koha/Database/Columns.pm:238
 msgid "Total renewals"
 msgstr "Загалом продовжень"
 
-#: Koha/Database/Columns.pm:239
+#: Koha/Database/Columns.pm:240
 msgid "Price effective from"
 msgstr "Ціна дійсна з"
 
-#: Koha/Database/Columns.pm:240
+#: Koha/Database/Columns.pm:241
 msgid "Total holds"
 msgstr "Загалом замовлень"
 
-#: Koha/Database/Columns.pm:241
+#: Koha/Database/Columns.pm:242
 msgid "Use restrictions"
 msgstr "Стан обмеження доступу"
 
-#: Koha/Database/Columns.pm:242
+#: Koha/Database/Columns.pm:243
 msgid "Shelving control number"
 msgstr "Шифр зберігання"
 
-#: Koha/Database/Columns.pm:243
+#: Koha/Database/Columns.pm:244
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Inventory number"
 msgstr "Інвентарний номер"
 
-#: Koha/Database/Columns.pm:244 Koha/Database/Columns.pm:263
-#: Koha/Database/Columns.pm:294
+#: Koha/Database/Columns.pm:245 Koha/Database/Columns.pm:264
+#: Koha/Database/Columns.pm:295
 msgid "Modification date"
 msgstr "Дата внесення змін"
 
-#: Koha/Database/Columns.pm:245
+#: Koha/Database/Columns.pm:246
 #, fuzzy
 msgid "Uniform Resource Identifier"
 msgstr "Універсальний ідентифікатор ресурсу"
 
-#: Koha/Database/Columns.pm:246
+#: Koha/Database/Columns.pm:247
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Withdrawn status"
 msgstr "Стан списання"
 
-#: Koha/Database/Columns.pm:247
+#: Koha/Database/Columns.pm:248
 msgid "Withdrawn on"
 msgstr "Вилучено на"
 
-#: Koha/Database/Columns.pm:250
+#: Koha/Database/Columns.pm:251
 msgid "Abstract"
 msgstr "Анотація"
 
-#: Koha/Database/Columns.pm:251 Koha/Database/Columns.pm:324
+#: Koha/Database/Columns.pm:252 Koha/Database/Columns.pm:325
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 msgid "Author"
 msgstr "Автор"
 
-#: Koha/Database/Columns.pm:253 Koha/Database/Columns.pm:327
+#: Koha/Database/Columns.pm:254 Koha/Database/Columns.pm:328
 msgid "Copyright date"
 msgstr "Дата авторського права"
 
-#: Koha/Database/Columns.pm:255
+#: Koha/Database/Columns.pm:256
 msgid "Framework code"
 msgstr "Код структури"
 
-#: Koha/Database/Columns.pm:256
+#: Koha/Database/Columns.pm:257
 #, fuzzy
 msgid "Medium"
 msgstr "середній"
 
-#: Koha/Database/Columns.pm:257 Koha/Database/Columns.pm:287
+#: Koha/Database/Columns.pm:258 Koha/Database/Columns.pm:288
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
 msgid "Notes"
 msgstr "Примітки "
 
-#: Koha/Database/Columns.pm:258
+#: Koha/Database/Columns.pm:259
 msgid "Name of part/section of a work"
 msgstr ""
 
-#: Koha/Database/Columns.pm:259
+#: Koha/Database/Columns.pm:260
 msgid "Number of part/section of a work"
 msgstr ""
 
-#: Koha/Database/Columns.pm:260
+#: Koha/Database/Columns.pm:261
 msgid "Is a serial?"
 msgstr ""
 
-#: Koha/Database/Columns.pm:261
+#: Koha/Database/Columns.pm:262
 msgid "Series title"
 msgstr ""
 
-#: Koha/Database/Columns.pm:262
+#: Koha/Database/Columns.pm:263
 msgid "Remainder of title"
 msgstr ""
 
-#: Koha/Database/Columns.pm:264 Koha/Database/Columns.pm:335
+#: Koha/Database/Columns.pm:265 Koha/Database/Columns.pm:336
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
@@ -2374,190 +2381,275 @@ msgstr ""
 msgid "Title"
 msgstr "Назва"
 
-#: Koha/Database/Columns.pm:265
+#: Koha/Database/Columns.pm:266
 msgid "Uniform title"
 msgstr ""
 
-#: Koha/Database/Columns.pm:268
+#: Koha/Database/Columns.pm:269
 msgid "Age restriction"
 msgstr "Обмеження за віком"
 
-#: Koha/Database/Columns.pm:271
+#: Koha/Database/Columns.pm:272
 #, fuzzy
 msgid "Classification part"
 msgstr "Класифікація"
 
-#: Koha/Database/Columns.pm:272
+#: Koha/Database/Columns.pm:273
 #, fuzzy
 msgid "Item part"
 msgstr "Номер примірника"
 
-#: Koha/Database/Columns.pm:275
+#: Koha/Database/Columns.pm:276
 #, fuzzy
 msgid "Call number suffix"
 msgstr "Шифр зберігання"
 
-#: Koha/Database/Columns.pm:276
+#: Koha/Database/Columns.pm:277
 msgid "Series statement"
 msgstr ""
 
-#: Koha/Database/Columns.pm:277
+#: Koha/Database/Columns.pm:278
 msgid "Series ISSN"
 msgstr ""
 
-#: Koha/Database/Columns.pm:278
+#: Koha/Database/Columns.pm:279
 msgid "Series volume"
 msgstr ""
 
-#: Koha/Database/Columns.pm:279
+#: Koha/Database/Columns.pm:280
 msgid "EAN"
 msgstr ""
 
-#: Koha/Database/Columns.pm:280
+#: Koha/Database/Columns.pm:281
 msgid "Edition responsibility"
 msgstr ""
 
-#: Koha/Database/Columns.pm:281
+#: Koha/Database/Columns.pm:282
 msgid "Edition statement"
 msgstr ""
 
-#: Koha/Database/Columns.pm:282
+#: Koha/Database/Columns.pm:283
 #, fuzzy
 msgid "Other physical details"
 msgstr "Стан замовлення"
 
-#: Koha/Database/Columns.pm:283 Koha/Database/Columns.pm:328
+#: Koha/Database/Columns.pm:284 Koha/Database/Columns.pm:329
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/lateorders.tt:6
 msgid "ISBN"
 msgstr "ISBN"
 
-#: Koha/Database/Columns.pm:284
+#: Koha/Database/Columns.pm:285
 msgid "ISSN"
 msgstr "ISSN"
 
-#: Koha/Database/Columns.pm:285
+#: Koha/Database/Columns.pm:286
 msgid "Biblio-level item type"
 msgstr "Тип одиниці (рівень запису)"
 
-#: Koha/Database/Columns.pm:286
+#: Koha/Database/Columns.pm:287
 msgid "LCCN"
 msgstr "LCCN (ш.з.БК)"
 
-#: Koha/Database/Columns.pm:288
+#: Koha/Database/Columns.pm:289
 msgid "Number"
 msgstr "Номер"
 
-#: Koha/Database/Columns.pm:289
+#: Koha/Database/Columns.pm:290
 msgid "Number of pages"
 msgstr "Кількість сторінок"
 
 # 110^a - Публікація конференції
-#: Koha/Database/Columns.pm:290 Koha/Database/Columns.pm:332
+#: Koha/Database/Columns.pm:291 Koha/Database/Columns.pm:333
 msgid "Place of publication"
 msgstr "Місце публікації"
 
-#: Koha/Database/Columns.pm:291
+#: Koha/Database/Columns.pm:292
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Publication date"
 msgstr "Дата публікації"
 
-#: Koha/Database/Columns.pm:292 Koha/Database/Columns.pm:333
+#: Koha/Database/Columns.pm:293 Koha/Database/Columns.pm:334
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Publisher"
 msgstr "Видавництво"
 
-#: Koha/Database/Columns.pm:293
+#: Koha/Database/Columns.pm:294
 msgid "Size"
 msgstr "Розмір"
 
-#: Koha/Database/Columns.pm:295
+#: Koha/Database/Columns.pm:296
 #, fuzzy
 msgid "Total checkouts, all items"
 msgstr "Видач загалом"
 
-#: Koha/Database/Columns.pm:296
+#: Koha/Database/Columns.pm:297
 msgid "URL"
 msgstr "URL-посилання"
 
-#: Koha/Database/Columns.pm:297
+#: Koha/Database/Columns.pm:298
 msgid "Volume number"
 msgstr "Номер тому"
 
 # --Дата повернення (бо=return date)
-#: Koha/Database/Columns.pm:298
+#: Koha/Database/Columns.pm:299
 msgid "Volume date"
 msgstr "Дата тому"
 
-#: Koha/Database/Columns.pm:299
+#: Koha/Database/Columns.pm:300
 msgid "Volume information"
 msgstr "Інформація про том"
 
-#: Koha/Database/Columns.pm:303 Koha/Database/Columns.pm:316
-#: Koha/Database/Columns.pm:325
+#: Koha/Database/Columns.pm:304 Koha/Database/Columns.pm:317
+#: Koha/Database/Columns.pm:326
 msgid "Library"
 msgstr "Бібліотека"
 
-#: Koha/Database/Columns.pm:306
+#: Koha/Database/Columns.pm:307
 msgid "Statistics date and time"
 msgstr "Статистичні дата та час"
 
-#: Koha/Database/Columns.pm:307
+#: Koha/Database/Columns.pm:308
 #, fuzzy
 msgid "Interface"
 msgstr "Внутрішня примітка"
 
-#: Koha/Database/Columns.pm:308
+#: Koha/Database/Columns.pm:309
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Item number"
 msgstr "Номер примірника"
 
-#: Koha/Database/Columns.pm:311
+#: Koha/Database/Columns.pm:312
 msgid "SIP mode"
 msgstr ""
 
-#: Koha/Database/Columns.pm:312
+#: Koha/Database/Columns.pm:313
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
 #, fuzzy
 msgid "Transaction type"
 msgstr "Дата створення"
 
-#: Koha/Database/Columns.pm:313
+#: Koha/Database/Columns.pm:314
 msgid "Value"
 msgstr "Значення"
 
-#: Koha/Database/Columns.pm:318
+#: Koha/Database/Columns.pm:319
 msgid "End date"
 msgstr "Кінцева дата "
 
-#: Koha/Database/Columns.pm:319
+#: Koha/Database/Columns.pm:320
 msgid "Location"
 msgstr "Розташування"
 
-#: Koha/Database/Columns.pm:320
+#: Koha/Database/Columns.pm:321
 msgid "Periodicity"
 msgstr "Періодичність"
 
-#: Koha/Database/Columns.pm:321
+#: Koha/Database/Columns.pm:322
 msgid "Start date"
 msgstr "Дата початку"
 
-#: Koha/Database/Columns.pm:326
+#: Koha/Database/Columns.pm:327
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 msgid "Collection title"
 msgstr "Назва зібрання"
 
-#: Koha/Database/Columns.pm:330
+#: Koha/Database/Columns.pm:331
 msgid "Note"
 msgstr "Примітка"
 
-#: Koha/Database/Columns.pm:331
+#: Koha/Database/Columns.pm:332
 msgid "Patron reason"
 msgstr "Причина від користувача"
+
+#: Koha/ILL/Backend/Standard.pm:172
+#, fuzzy
+msgid "Switched provider"
+msgstr "Ідентифікатор провайдера SMS (внутрішній)"
+
+#: Koha/ILL/Backend/Standard.pm:173
+#, fuzzy
+msgid "Switch provider"
+msgstr "Ідентифікатор провайдера SMS (внутрішній)"
+
+#: Koha/ILL/Backend/Standard.pm:181
+msgid "Edited item metadata"
+msgstr ""
+
+#: Koha/ILL/Backend/Standard.pm:182
+msgid "Edit item metadata"
+msgstr ""
+
+#: Koha/ILL/Request.pm:584 Koha/ILL/Request.pm:585
+#, fuzzy
+msgid "New request"
+msgstr "Грошова одиниця"
+
+#: Koha/ILL/Request.pm:595
+msgid "Requested"
+msgstr ""
+
+#: Koha/ILL/Request.pm:596
+#, fuzzy
+msgid "Confirm request"
+msgstr "Дата вилучення"
+
+#: Koha/ILL/Request.pm:604
+msgid "Requested from partners"
+msgstr ""
+
+#: Koha/ILL/Request.pm:605
+msgid "Place request with partners"
+msgstr ""
+
+#: Koha/ILL/Request.pm:613
+msgid "Request reverted"
+msgstr ""
+
+#: Koha/ILL/Request.pm:614
+msgid "Revert request"
+msgstr ""
+
+#: Koha/ILL/Request.pm:622
+msgid "Queued request"
+msgstr ""
+
+#: Koha/ILL/Request.pm:631
+#, fuzzy
+msgid "Cancellation requested"
+msgstr "Причина скасування"
+
+#: Koha/ILL/Request.pm:640
+msgid "Completed"
+msgstr ""
+
+#: Koha/ILL/Request.pm:641
+msgid "Mark completed"
+msgstr ""
+
+#: Koha/ILL/Request.pm:650
+#, fuzzy
+msgid "Delete request"
+msgstr "Пошкоджено на"
+
+#: Koha/ILL/Request.pm:659
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patron-search.inc:494
+msgid "Check out"
+msgstr "Видача"
+
+#: Koha/ILL/Request.pm:671
+#, fuzzy
+msgid "Returned to library"
+msgstr "Постійна бібліотека"
+
+#: Koha/ILL/Request.pm:672
+#, fuzzy
+msgid "Check in"
+msgstr "Видача"
 
 #: Koha/SuggestionEngine/Plugin/ExplodedTerms.pm:77
 msgid "Search also for narrower subjects"
@@ -3941,7 +4033,7 @@ msgstr ""
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/uncertainprice.tt:15
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/vendor_issues.tt:23
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/z3950_search.tt:14
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:20
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:21
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/admin-home.tt:8
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/adveditorshortcuts.tt:10
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/aqbudgetperiods.tt:76
@@ -3963,7 +4055,7 @@ msgstr ""
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/cities.tt:21
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/classsources.tt:28
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/clone-rules.tt:11
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/columns_settings.tt:192
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/columns_settings.tt:195
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/credit_types.tt:20
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/curbside_pickup.tt:12
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/currency.tt:22
@@ -4024,7 +4116,7 @@ msgstr ""
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/detail.tt:35
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/imageviewer.tt:10
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/issuehistory.tt:14
-#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/itemsearch.tt:171
+#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/itemsearch.tt:174
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/labeledMARCdetail.tt:15
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/moredetail.tt:15
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/results.tt:34
@@ -4330,10 +4422,6 @@ msgstr[0] "({age} рік)"
 msgstr[1] "({age} роки)"
 msgstr[2] "({age} років)"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patron-search.inc:495
-msgid "Check out"
-msgstr "Видача"
-
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:3
 msgid "Standard"
 msgstr ""
@@ -4356,198 +4444,198 @@ msgstr "металофон"
 msgid "Borrowernumber"
 msgstr "Системний № користувача"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:26
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:27
 #, fuzzy
 msgid "Mobile phone"
 msgstr "Номер мобільного телефону"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:30
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:31
 #, fuzzy
 msgid "Alternate street number"
 msgstr "Запасна адреса: номер будинку, квартири"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:31
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:32
 #, fuzzy
 msgid "Alternate street type"
 msgstr "Запасна адреса: тип вулиці"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:32
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:33
 #, fuzzy
 msgid "Alternate address"
 msgstr "Запасна адреса: місто"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:33
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:34
 #, fuzzy
 msgid "Alternate address line 2"
 msgstr "Запасна адреса: телефон"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:34
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:35
 #, fuzzy
 msgid "Alternate city"
 msgstr "Запасні дані для зв’язку: місто"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:35
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:36
 #, fuzzy
 msgid "Alternate state"
 msgstr "Запасна адреса: область, район"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:36
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:37
 #, fuzzy
 msgid "Alternate zip code"
 msgstr "Запасні дані для зв’язку: адреса"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:37
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:38
 #, fuzzy
 msgid "Alternate country"
 msgstr "Запасні дані для зв’язку: країна"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:38
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:39
 #, fuzzy
 msgid "Alternate email"
 msgstr "Запасна адреса: електронна пошта"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:39
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:40
 #, fuzzy
 msgid "Alternate phone"
 msgstr "Запасні дані для зв’язку: телефон"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:41
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:42
 #, fuzzy
 msgid "Library (code)"
 msgstr "Бібліотека"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:42
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:43
 #, fuzzy
 msgid "Category (code)"
 msgstr "Код структури"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:45
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:46
 #, fuzzy
 msgid "Gone no address"
 msgstr "Позначка про не вказану чи недійсну адресу"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:46
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:47
 #, fuzzy
 msgid "Lost card"
 msgstr "Позначка про втрачений квиток"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:47
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:48
 #, fuzzy
 msgid "Restricted"
 msgstr "Позначка про блокування [дочасу]"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:48
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:49
 #, fuzzy
 msgid "Restriction reason"
 msgstr "Причина від користувача"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:49
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:50
 msgid "Guarantor surname"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:50
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:51
 msgid "Guarantor firstname"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:51
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:52
 msgid "Guarantor title"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:52
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:53
 msgid "Guarantor ID"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:54
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:55
 #, fuzzy
 msgid "Guarantor relationship"
 msgstr "Спорідненість"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:56
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:57
 #, fuzzy
 msgid "Permissions (code)"
 msgstr "Системні привілеї"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:59
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:60
 #, fuzzy
 msgid "Contact note"
 msgstr "Ім’я"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:62
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:63
 #, fuzzy
 msgid "Alternate contact first name"
 msgstr "Запасні дані для зв’язку: ім’я"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:63
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:64
 #, fuzzy
 msgid "Alternate contact surname"
 msgstr "Запасні дані для зв’язку: прізвище"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:64
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:65
 #, fuzzy
 msgid "Alternate contact address"
 msgstr "Запасні дані для зв’язку: адреса"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:65
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:66
 #, fuzzy
 msgid "Alternate contact address 2"
 msgstr "Запасні дані для зв’язку: адреса, решту"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:66
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:67
 #, fuzzy
 msgid "Alternate contact city"
 msgstr "Запасні дані для зв’язку: місто"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:67
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:68
 #, fuzzy
 msgid "Alternate contact state"
 msgstr "Запасні дані для зв’язку: область, район"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:68
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:69
 #, fuzzy
 msgid "Alternate contact ZIP/postal code"
 msgstr "Запасні дані для зв’язку: поштовий індекс"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:69
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:70
 #, fuzzy
 msgid "Alternate contact country"
 msgstr "Запасні дані для зв’язку: країна"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:70
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:71
 #, fuzzy
 msgid "Alternate contact phone"
 msgstr "Запасні дані для зв’язку: телефон"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:71
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:72
 #, fuzzy
 msgid "SMS alert number"
 msgstr "Номер будинку, квартири"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:72
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:73
 #, fuzzy
 msgid "SMS provider"
 msgstr "Ідентифікатор провайдера SMS (внутрішній)"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:73
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:74
 #, fuzzy
 msgid "Privacy (code)"
 msgstr "Параметри конфіденційності"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:74
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:75
 #, fuzzy
 msgid "Guarantor can view checkouts"
 msgstr "Видач загалом"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:75
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:76
 #, fuzzy
 msgid "Last updated"
 msgstr "Дата останнього оновлення"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:76
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:77
 #, fuzzy
 msgid "Last seen"
 msgstr "Дата коли останній раз бачено"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:77
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:78
 #, fuzzy
 msgid "Check previous checkout"
 msgstr "Перевірка щодо попередніх видач"
@@ -4571,6 +4659,10 @@ msgstr "Призупинення"
 #: koha-tmpl/intranet-tmpl/prog/en/includes/restriction-types.inc:8
 msgid "Discharge"
 msgstr "Обхідний лист"
+
+#: koha-tmpl/intranet-tmpl/prog/en/includes/virtualshelves-toolbar.inc:20
+msgid "Are you sure you want to delete this list?"
+msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/wrapper-staff-tool-plugin.inc:12
 #: koha-tmpl/intranet-tmpl/prog/en/modules/plugins/plugins-disabled.tt:6
@@ -4628,7 +4720,7 @@ msgid "Tools"
 msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/wrapper-staff-tool-plugin.inc:16
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:19
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:20
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/admin-home.tt:7
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/adveditorshortcuts.tt:9
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/aqbudgetperiods.tt:75
@@ -4649,7 +4741,7 @@ msgstr ""
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/cities.tt:20
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/classsources.tt:27
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/clone-rules.tt:10
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/columns_settings.tt:191
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/columns_settings.tt:194
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/credit_types.tt:19
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/curbside_pickup.tt:11
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/currency.tt:21
@@ -4782,7 +4874,7 @@ msgstr "Створено: "
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/ordered.tt:46
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/orderreceive.tt:112
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/parcel.tt:267
-#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/parcel.tt:538
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/parcel.tt:537
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/spent.tt:47
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/transferorder.tt:51
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/transferorder.tt:111
@@ -4894,6 +4986,10 @@ msgstr "Профілі"
 #, fuzzy
 msgid "Invoice"
 msgstr "голос – чоловічий"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/invoice.tt:145
+msgid "Are you sure you want to delete this invoice?"
+msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/invoice.tt:234
 msgid "Are you sure you want to delete this adjustment?"
@@ -5057,37 +5153,41 @@ msgstr "Інше ім’я"
 msgid "Order from external source"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:10
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:50
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:11
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:51
 #, perl-brace-format
 msgid "Modify field '{field_name}'"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:12
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:57
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:13
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:58
 msgid "New field"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:14
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:16
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:47
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:54
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:66
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:15
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:17
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:48
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:55
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:67
 #, perl-brace-format
 msgid "Table '{table_name}'"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:18
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:19
 #, fuzzy
 msgid "Additional fields"
 msgstr "Додаткові підполя (XML)"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:202
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:193
+msgid "Are you sure you want to delete this field?"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:205
 #, perl-brace-format
 msgid "Modify field '{field_name}' for table '{table_name}'"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:204
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:207
 #, perl-brace-format
 msgid "New field for table '{table_name}'"
 msgstr ""
@@ -5517,14 +5617,14 @@ msgstr "Редагування категорії „{categorycode}“"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:21
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:71
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:482
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:517
 #, perl-brace-format
 msgid "Cannot delete category '{categorycode}'"
 msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:23
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:75
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:484
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:519
 #, perl-brace-format
 msgid "Confirm deletion of category '{categorycode}'"
 msgstr ""
@@ -5609,7 +5709,7 @@ msgstr ""
 msgid "Circulation and fine rules"
 msgstr "Примітка для бібліотекаря"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/columns_settings.tt:190
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/columns_settings.tt:193
 #, fuzzy
 msgid "Table settings"
 msgstr "Параметри конфіденційності"
@@ -5686,7 +5786,7 @@ msgstr "Грошова одиниця"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/currency.tt:18
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/currency.tt:59
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/currency.tt:189
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/currency.tt:197
 #, perl-brace-format
 msgid "Confirm deletion of currency '{currency_name}'"
 msgstr ""
@@ -5919,7 +6019,7 @@ msgstr "Розташування"
 msgid "Record overlay rules"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marc-overlay-rules.tt:78
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marc-overlay-rules.tt:79
 msgctxt "noun"
 msgid "Filter"
 msgstr "Фільтр"
@@ -5929,7 +6029,7 @@ msgid "Edit subfield constraints"
 msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marc_subfields_structure.tt:72
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marc_subfields_structure.tt:320
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marc_subfields_structure.tt:319
 #, perl-brace-format
 msgid "Confirm deletion of subfield '{subfield}'?"
 msgstr ""
@@ -5944,12 +6044,12 @@ msgstr ""
 msgid "Tag {tag} subfield constraints"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marc_subfields_structure.tt:343
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marc_subfields_structure.tt:342
 #, perl-brace-format
 msgid "Tag {tag} subfield structure (framework {frameworkcode})"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marc_subfields_structure.tt:345
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marc_subfields_structure.tt:344
 #, perl-brace-format
 msgid "Tag {tag} subfield structure (default framework)"
 msgstr ""
@@ -6100,53 +6200,53 @@ msgstr "архілют"
 msgid "Search engine configuration (Elasticsearch)"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:47
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:46
 #, perl-brace-format
 msgid "An error occurred when updating mappings: {message}."
 msgstr "Під час оновлення зіставлення сталася помилка: {message}."
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:49
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:48
 msgid "An error occurred when deleting the existing mappings. Nothing has been changed!"
 msgstr "Під час вилучення існуючих зіставлень сталася помилка. Нічого не змінилося!"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:50
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:49
 #, perl-brace-format
 msgid "(search field {field_name} with mapping {marc_field}.)"
 msgstr "(поле пошуку {field_name} зі зіставленням {marc_field}.)"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:52
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:51
 #, perl-brace-format
 msgid "Invalid field weight '{weight}', must be a positive decimal number."
 msgstr "Недійсна вага поля „{weight}“, має бути позитивним десятковим числом."
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:54
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:53
 msgid "You attempted to delete all mappings for a required index, you must leave at least one mapping"
 msgstr "Ви намагалися вилучити усі відображення для необхідного індексу, необхідно залишити принаймні одне відображення"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:56
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:55
 #, perl-brace-format
 msgid "An error occurred when updating Elasticsearch index mappings: {message}."
 msgstr "Сталася помилка при оновленні зіставлення індексів Elasticsearch: {message}."
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:58
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:57
 #, perl-brace-format
 msgid "Index '{index}' needs to be reindexed."
 msgstr "Індекс „{index}“ потрібно переіндексувати повторно."
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:60
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:59
 #, perl-brace-format
 msgid "Index '{index}' needs to be recreated."
 msgstr "Індекс „{index}“ потребує перестворення."
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:62
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:61
 msgid "Mappings updated successfully."
 msgstr "Зіставлення успішно оновлене."
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:64
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:63
 msgid "Mappings have been reset successfully."
 msgstr "Зіставлення успішно скинуті."
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:66
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:65
 msgid "Elasticsearch is currently disabled."
 msgstr "Наразі Elasticsearch вимкнено."
 
@@ -6362,7 +6462,7 @@ msgstr ""
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/detail.tt:34
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/imageviewer.tt:9
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/issuehistory.tt:13
-#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/itemsearch.tt:170
+#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/itemsearch.tt:173
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/labeledMARCdetail.tt:14
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/moredetail.tt:14
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/results.tt:33
@@ -6437,13 +6537,13 @@ msgstr ""
 msgid "Checkout history for {title}"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/itemsearch.tt:169
+#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/itemsearch.tt:172
 #, fuzzy
 msgid "Item search"
 msgstr "Номер примірника"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/itemsearch.tt:322
-#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/itemsearch.tt:324
+#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/itemsearch.tt:325
+#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/itemsearch.tt:327
 msgctxt "On specific date"
 msgid "On"
 msgstr ""
@@ -6481,7 +6581,7 @@ msgstr ""
 msgid "You did not specify any search criteria"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/results.tt:614
+#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/results.tt:616
 #: koha-tmpl/intranet-tmpl/prog/en/modules/virtualshelves/tables/shelves_results.tt:17
 #, perl-brace-format
 msgid "{count} item"
@@ -7061,7 +7161,7 @@ msgstr "Примітки щодо книговидачі"
 msgid "Checking out to {patron}"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:874
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:888
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:339
 #, perl-brace-format
 msgid "Bundle of {count} item"
@@ -7305,7 +7405,7 @@ msgstr ""
 msgid "E-resource management"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/erm/erm.tt:54
+#: koha-tmpl/intranet-tmpl/prog/en/modules/erm/erm.tt:55
 #, fuzzy
 msgid "Select user"
 msgstr "електронний, електро-музичний"
@@ -7638,22 +7738,22 @@ msgstr ""
 msgid "Modify patron"
 msgstr "Дата внесення змін"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:473
-#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:475
-#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:485
+#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:488
+#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:490
+#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:500
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/moremember-brief.tt:44
-#: koha-tmpl/intranet-tmpl/prog/en/modules/members/moremember.tt:190
+#: koha-tmpl/intranet-tmpl/prog/en/modules/members/moremember.tt:196
 #, fuzzy
 msgctxt "gender"
 msgid "Other"
 msgstr "інше"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:1506
+#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:1521
 msgctxt "patron restriction created on"
 msgid "Created"
 msgstr "Створено"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:2078
+#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:2093
 msgid "Add guarantor"
 msgstr ""
 
@@ -7805,7 +7905,7 @@ msgstr ""
 msgid "Patron card creator"
 msgstr "Категорія користувача"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/patroncards/edit-batch.tt:389
+#: koha-tmpl/intranet-tmpl/prog/en/modules/patroncards/edit-batch.tt:394
 #, fuzzy
 msgid "Add patrons"
 msgstr "Дата внесення змін"
@@ -8931,14 +9031,19 @@ msgctxt "Request to cancel hold button"
 msgid "Request to cancel"
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/html_helpers.inc:174
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/html_helpers.inc:175
 #, perl-brace-format
 msgid "{library} catalog"
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/html_helpers.inc:176
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/html_helpers.inc:177
 msgid "Koha online catalog"
 msgstr ""
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/html_helpers.inc:187
+#, fuzzy
+msgid "Card number or username"
+msgstr "Шифр зберігання"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:201
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:203
@@ -9276,7 +9381,7 @@ msgstr[0] "повідомлення"
 msgstr[1] "повідомлення"
 msgstr[2] "повідомлень"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:437
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:446
 #, fuzzy
 msgctxt "gender"
 msgid "Other:"

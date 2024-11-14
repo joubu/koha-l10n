@@ -1,7 +1,7 @@
 # Compendium of ru.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.06.00.048\n"
+"Project-Id-Version: Koha 24.06.00.063\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:30-0300\n"
 "PO-Revision-Date: 2024-10-17 10:01+0000\n"
@@ -517,6 +517,24 @@ msgstr "Установить значения соответствия для н
 #, fuzzy
 msgid "acquisitions.pref#MarcItemFieldsToOrder# You can use the following fields: homebranch, holdingbranch, itype, nonpublic_note, public_note, loc, ccode, notforloan, uri, copyno, price, replacementprice, itemcallnumber, coded_location_qualifier, barcode, and enumchron. Special fields: quantity and budget_code"
 msgstr "Вы можете использовать следующие поля: homebranch, holdingbranch, itype, nonpublic_note, public_note, loc, ccode, notforloan, uri, copyno, price, replacementprice and itemcallnumber. Специальные поля: quantity and budget_code"
+
+# Acquisitions > Printing > OrderPdfFormat
+# Acquisitions > Printing
+#, fuzzy
+msgid "acquisitions.pref#MarcOrderingAutomation# Disable"
+msgstr "Использовать"
+
+# Acquisitions > Printing > OrderPdfFormat
+# Acquisitions > Printing
+#, fuzzy
+msgid "acquisitions.pref#MarcOrderingAutomation# Enable"
+msgstr "Английский 1-страничный"
+
+# Acquisitions > Policy > MarcFieldsToOrder
+# Acquisitions > Policy
+#, fuzzy
+msgid "acquisitions.pref#MarcOrderingAutomation# automatic order line creation from MARC records."
+msgstr "Установить значения соответствия для новой строки заказа, созданной из записи MARC в подготовленном файле."
 
 # Acquisitions > Printing > OrderPdfFormat
 # Acquisitions > Printing
@@ -3320,6 +3338,22 @@ msgstr "Запретить"
 msgid "circulation.pref#AllowTooManyOverride# staff to override and check out items when the patron has reached the maximum number of allowed checkouts."
 msgstr "библиотекарям отменять и выдавать экземпляры, когда читатель достиг максимального количества разрешенных книговыдач."
 
+# Circulation > Batch checkout > BatchCheckouts
+# Circulation > Batch checkout
+#, fuzzy
+msgid "circulation.pref#AlwaysLoadCheckoutsTable# Do"
+msgstr "Показать"
+
+# Circulation > Interface > ShowAllCheckins
+# Circulation > Interface
+#, fuzzy
+msgid "circulation.pref#AlwaysLoadCheckoutsTable# Don't"
+msgstr "Скрыть"
+
+# Circulation > Checkout policy > AlwaysLoadCheckoutsTable
+msgid "circulation.pref#AlwaysLoadCheckoutsTable# always load the checkouts table immediately on opening the patron account in the staff interface."
+msgstr ""
+
 # Circulation > Article requests > ArticleRequests
 # Circulation > Article requests
 msgid "circulation.pref#ArticleRequests# Don't enable"
@@ -4800,9 +4834,11 @@ msgstr "список значений в квадратных скобках, р
 msgid "circulation.pref#LoadCheckoutsTableDelay# Delay the automatic loading of the checkouts table on the checkouts page by"
 msgstr ""
 
-# Circulation > Checkout policy > LoadCheckoutsTableDelay
-msgid "circulation.pref#LoadCheckoutsTableDelay# seconds when \"Always show checkouts automatically\" is enabled."
-msgstr ""
+# Circulation > Holds policy > OPACAllowHoldDateInFuture
+# Circulation > Holds policy
+#, fuzzy
+msgid "circulation.pref#LoadCheckoutsTableDelay# seconds when \"Always show checkouts automatically\" or <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=AlwaysLoadCheckoutsTable\">AlwaysLoadCheckoutsTable</a> are enabled."
+msgstr "читателям размещать резервирования, которые не попадают в список ожидания до определенной даты в будущем. (<a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=AllowHoldDateInFuture\">AllowHoldDateInFuture</a> также должен быть включен)."
 
 # Circulation > Holds policy > LocalHoldsPriority
 # Circulation > Holds policy
@@ -7520,6 +7556,24 @@ msgstr "Показать"
 msgid "enhanced_content.pref#OPACLocalCoverImages# local cover images on OPAC search and details pages."
 msgstr "локальные изображения обложек на страницах поиска и подробностей в ЭК."
 
+# Enhanced content > OverDrive > OverDriveCirculation
+# Enhanced content > OverDrive
+#, fuzzy
+msgid "enhanced_content.pref#OPACOverDrive# Don't enable"
+msgstr "Отключить"
+
+# Enhanced content > OverDrive > OverDriveCirculation
+# Enhanced content > OverDrive
+#, fuzzy
+msgid "enhanced_content.pref#OPACOverDrive# Enable"
+msgstr "Включить"
+
+# Enhanced content > OverDrive > OverDriveCirculation
+# Enhanced content > OverDrive
+#, fuzzy
+msgid "enhanced_content.pref#OPACOverDrive# OverDrive integration in the OPAC."
+msgstr "OverDrive для аутентификации читателя вопреки Koha"
+
 # Enhanced content > Coce cover images cache > OpacCoce
 # Enhanced content > Coce cover images cache
 msgid "enhanced_content.pref#OpacCoce# Don't enable"
@@ -7607,7 +7661,8 @@ msgstr "OverDrive для аутентификации читателя вопр�
 
 # Enhanced content > OverDrive > OverDriveCirculation
 # Enhanced content > OverDrive
-msgid "enhanced_content.pref#OverDriveCirculation# Overdrive uses the patron's"
+#, fuzzy
+msgid "enhanced_content.pref#OverDriveCirculation# OverDrive uses the patron's"
 msgstr "Overdrive использует читательский"
 
 # Enhanced content > OverDrive > OverDriveCirculation
@@ -9393,6 +9448,32 @@ msgstr "библиотека, местонахождение и шифр хра�
 msgid "opac.pref#OPACItemLocation# only library"
 msgstr "только библиотека"
 
+# OPAC > Features > OPACDetailQRCode
+# OPAC > Features
+#, fuzzy
+msgid "opac.pref#OPACLoginLabelTextContent# Use"
+msgstr "Не включать"
+
+# OPAC > Appearance > OPACLoginLabelTextContent
+msgid "opac.pref#OPACLoginLabelTextContent# as the label of the userid input field on the OPAC login form."
+msgstr ""
+
+# OPAC > Features > OpacItemLocation
+# OPAC > Features
+#, fuzzy
+msgid "opac.pref#OPACLoginLabelTextContent# card number"
+msgstr "библиотека и шифр хранения"
+
+# OPAC > Appearance > OPACLoginLabelTextContent
+msgid "opac.pref#OPACLoginLabelTextContent# card number or username"
+msgstr ""
+
+# OPAC > Features > ShowReviewer
+# OPAC > Features
+#, fuzzy
+msgid "opac.pref#OPACLoginLabelTextContent# username"
+msgstr "никнейм"
+
 # OPAC > Appearance > OPACMySummaryHTML
 # OPAC > Appearance
 msgid "opac.pref#OPACMySummaryHTML# <br />Note: The placeholders {BIBLIONUMBER}, {TITLE}, {ISBN} and {AUTHOR} will be replaced with information from the displayed record."
@@ -10804,6 +10885,10 @@ msgid "opac.pref#OpenURLText# Text of OpenURL links (or image title if <a href=\
 msgstr "Текст ссылок OpenURL (или заглавие изображения, если определен <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLImageLocation\">OpenURLImageLocation</a>):"
 
 # OPAC > Self registration and modification > PatronSelfModificationBorrowerUnwantedField
+msgid "opac.pref#PatronSelfModificationBorrowerUnwantedField# <br /> NOTE: preferred_name will be set to firstname if not included in the form. It should also be selected in <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=BorrowerUnwantedField\">BorrowerUnwantedField</a> if selected here."
+msgstr ""
+
+# OPAC > Self registration and modification > PatronSelfModificationBorrowerUnwantedField
 # OPAC > Self registration and modification
 msgid "opac.pref#PatronSelfModificationBorrowerUnwantedField# The following <a href='http://schema.koha-community.org/__VERSION__/tables/borrowers.html' target='blank'>database columns</a> will not appear on the patron self-modification screen:"
 msgstr "Следующие <a href='http://schema.koha-community.org/__VERSION__/tables/borrowers.html' target='blank'> столбцы базы данных </a> не будут отображаться на экране самостоятельного изменения читателя:"
@@ -10837,6 +10922,10 @@ msgstr "читателям библиотеки регистрировать у�
 # OPAC > Self registration and modification
 msgid "opac.pref#PatronSelfRegistrationBorrowerMandatoryField# The following <a href='http://schema.koha-community.org/__VERSION__/tables/borrowers.html' target='blank'>database columns</a> must be filled in on the patron entry screen:"
 msgstr "Следующие <a href='http://schema.koha-community.org/__VERSION__/tables/borrowers.html' target='blank'>столбцы базы данных</a> должны быть заполнены на экране записи читателя:"
+
+# OPAC > Self registration and modification > PatronSelfRegistrationBorrowerUnwantedField
+msgid "opac.pref#PatronSelfRegistrationBorrowerUnwantedField# <br /> NOTE: preferred_name will be set to firstname if not included in the form."
+msgstr ""
 
 # OPAC > Self registration and modification > PatronSelfRegistrationBorrowerUnwantedField
 # OPAC > Self registration and modification
@@ -11496,6 +11585,10 @@ msgid "patrons.pref#BorrowerRenewalPeriodBase# the latter of the current and exp
 msgstr "последнюю из текущей даты и даты истечения срока действия."
 
 # Patrons > Patron forms > BorrowerUnwantedField
+msgid "patrons.pref#BorrowerUnwantedField# <br /> NOTE: preferred_name will be set to firstname if not included in the form. It should also be selected in <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=PatronSelfModificationBorrowerUnwantedField\">PatronSelfModificationBorrowerUnwantedField</a> if selected here."
+msgstr ""
+
+# Patrons > Patron forms > BorrowerUnwantedField
 # Patrons > Patron forms
 msgid "patrons.pref#BorrowerUnwantedField# The following <a href='http://schema.koha-community.org/__VERSION__/tables/borrowers.html' target='blank'>database columns</a> will not appear on the patron entry screen:"
 msgstr "Следующие <a href='http://schema.koha-community.org/__VERSION__/tables/borrowers.html' target='blank'>столбцы базы данных</a> не будут отображаться на экране записи читателя:"
@@ -11701,7 +11794,7 @@ msgstr ""
 # Patrons > General > DefaultPatronSearchFields
 # Patrons > General
 #, fuzzy
-msgid "patrons.pref#DefaultPatronSearchFields# If empty Koha will default to \"firstname|middle_name|surname|othernames|cardnumber|userid\". Additional fields added to this preference will be added as search options in the dropdown menu on the patron search page."
+msgid "patrons.pref#DefaultPatronSearchFields# If empty Koha will default to \"firstname|preferred_name|middle_name|surname|othernames|cardnumber|userid\". Additional fields added to this preference will be added as search options in the dropdown menu on the patron search page."
 msgstr "Если пусто, по умолчанию устанавливается \"firstname,middle_name,surname,othernames,cardnumber,userid\". Дополнительные поля, добавленные к этому предпочтению, будут добавлены в качестве параметров поиска в раскрывающемся меню на странице поиска читателей."
 
 # Patrons > General > DefaultPatronSearchFields
@@ -11941,6 +12034,23 @@ msgstr "Не"
 # Patrons > General
 msgid "patrons.pref#FeeOnChangePatronCategory# charge a fee when a patron changes to a category with an enrollment fee."
 msgstr "взимать плату, когда читатель меняет тип с регистрационным взносом."
+
+# Patrons > Security > EnableExpiredPasswordReset
+# Patrons > General
+#, fuzzy
+msgid "patrons.pref#ForcePasswordResetWhenSetByStaff# Don't force"
+msgstr "Отключить"
+
+# Patrons > Security > EnableExpiredPasswordReset
+# Patrons > General
+#, fuzzy
+msgid "patrons.pref#ForcePasswordResetWhenSetByStaff# Force"
+msgstr "Включить"
+
+# Patrons > Security > EnableExpiredPasswordReset
+#, fuzzy
+msgid "patrons.pref#ForcePasswordResetWhenSetByStaff# a staff created patron account to reset its password after its first OPAC login."
+msgstr "возможность для читателей напрямую сбросить свой пароль по истечении срока его действия."
 
 # Patrons > General > intranetreadinghistory
 # Patrons > General
@@ -12641,6 +12751,12 @@ msgstr "Не"
 # Patrons > General
 #, fuzzy
 msgid "patrons.pref#TrackLastPatronActivityTriggers# Connecting to Koha via SIP or ILSDI"
+msgstr "Не"
+
+# Patrons > General > TrackLastPatronActivity
+# Patrons > General
+#, fuzzy
+msgid "patrons.pref#TrackLastPatronActivityTriggers# Creating a patron"
 msgstr "Не"
 
 # Patrons > General > TrackLastPatronActivity
@@ -14057,7 +14173,20 @@ msgstr "звуковые оповещения для событий, опред�
 
 # Staff interface > Appearance > AuthorityXSLTResultsDisplay
 # Staff interface > Appearance
-msgid "staff_interface.pref#AuthorityXSLTResultsDisplay# <br />Options:<ul><li>Put a path to define a xslt file</li><li>Put an URL for an external specific stylesheet.</li></ul>{langcode} will be replaced with current interface language and {authtypecode} will be replaced by the authority type code"
+#, fuzzy
+msgid "staff_interface.pref#AuthorityXSLTDetailsDisplay# <br />Options:<ul><li>Put a path to define a XSLT file</li><li>Put an URL for an external specific stylesheet.</li></ul>{langcode} will be replaced with current interface language and {authtypecode} will be replaced by the authority type code"
+msgstr "<br />Options:<ul><li>Укажите путь для определения файла xslt</li><li>Поместите URL-адрес для внешней таблицы стилей.</li></ul>{langcode} будет заменен текущим языком интерфейса, а {authtypecode} будет заменен кодом типа авторитетного источника"
+
+# Staff interface > Appearance > AuthorityXSLTResultsDisplay
+# Staff interface > Appearance
+#, fuzzy
+msgid "staff_interface.pref#AuthorityXSLTDetailsDisplay# Display authority details in the staff interface using XSLT stylesheet at: "
+msgstr "Показать информацию в служебном интерфейсе с помощью таблицы стилей XSLT по адресу: "
+
+# Staff interface > Appearance > AuthorityXSLTResultsDisplay
+# Staff interface > Appearance
+#, fuzzy
+msgid "staff_interface.pref#AuthorityXSLTResultsDisplay# <br />Options:<ul><li>Put a path to define a XSLT file</li><li>Put an URL for an external specific stylesheet.</li></ul>{langcode} will be replaced with current interface language and {authtypecode} will be replaced by the authority type code"
 msgstr "<br />Options:<ul><li>Укажите путь для определения файла xslt</li><li>Поместите URL-адрес для внешней таблицы стилей.</li></ul>{langcode} будет заменен текущим языком интерфейса, а {authtypecode} будет заменен кодом типа авторитетного источника"
 
 # Staff interface > Appearance > AuthorityXSLTResultsDisplay

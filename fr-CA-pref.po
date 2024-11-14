@@ -1,7 +1,7 @@
 # Compendium of fr_CA.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.06.00.048\n"
+"Project-Id-Version: Koha 24.06.00.063\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:13-0300\n"
 "PO-Revision-Date: 2024-11-14 03:00+0000\n"
@@ -504,6 +504,24 @@ msgstr "Paramétrer les valeurs pour un nouvel exemplaire créé à partir d'un 
 # Acquisitions > Policy
 msgid "acquisitions.pref#MarcItemFieldsToOrder# You can use the following fields: homebranch, holdingbranch, itype, nonpublic_note, public_note, loc, ccode, notforloan, uri, copyno, price, replacementprice, itemcallnumber, coded_location_qualifier, barcode, and enumchron. Special fields: quantity and budget_code"
 msgstr "Vous pouvez utiliser les champs suivants: homebranch, holdingbranch, itype, nonpublic_note, public_note, loc, ccode, notforloan, uri, copyno, price, replacementprice, itemcallnumber, coded_location_qualifier, barcode, et enumchron. Champs spéciaux : quantity et budget_code"
+
+# Acquisitions > Printing > OrderPdfFormat
+# Acquisitions > Printing
+#, fuzzy
+msgid "acquisitions.pref#MarcOrderingAutomation# Disable"
+msgstr "Utiliser la mise en page"
+
+# Acquisitions > Printing > OrderPdfFormat
+# Acquisitions > Printing
+#, fuzzy
+msgid "acquisitions.pref#MarcOrderingAutomation# Enable"
+msgstr "1 page en anglais"
+
+# Acquisitions > Policy > MarcFieldsToOrder
+# Acquisitions > Policy
+#, fuzzy
+msgid "acquisitions.pref#MarcOrderingAutomation# automatic order line creation from MARC records."
+msgstr " Fixer les valeurs d'une nouvelle ligne de commande créée à partir d'un fichier MARC téléchargé."
 
 # Acquisitions > Printing > OrderPdfFormat
 # Acquisitions > Printing
@@ -3270,6 +3288,23 @@ msgstr "Interdire"
 msgid "circulation.pref#AllowTooManyOverride# staff to override and check out items when the patron has reached the maximum number of allowed checkouts."
 msgstr "au personnel d'outrepasser et de prêter des exemplaires lorsque l'utilisateur a atteint le nombre maximum de prêt autorisés."
 
+# Circulation > Batch checkout > BatchCheckouts
+# Circulation > Batch checkout
+#, fuzzy
+msgid "circulation.pref#AlwaysLoadCheckoutsTable# Do"
+msgstr "Afficher"
+
+# Circulation > Interface > ShowAllCheckins
+# Circulation > Interface
+#, fuzzy
+msgid "circulation.pref#AlwaysLoadCheckoutsTable# Don't"
+msgstr "Ne pas afficher"
+
+# Circulation > Checkout policy > LoadCheckoutsTableDelay
+#, fuzzy
+msgid "circulation.pref#AlwaysLoadCheckoutsTable# always load the checkouts table immediately on opening the patron account in the staff interface."
+msgstr "Reporter le chargement automatique des prêts dans la page des prêts de"
+
 # Circulation > Article requests > ArticleRequests
 # Circulation > Article requests
 msgid "circulation.pref#ArticleRequests# Don't enable"
@@ -4714,7 +4749,8 @@ msgid "circulation.pref#LoadCheckoutsTableDelay# Delay the automatic loading of 
 msgstr "Reporter le chargement automatique des prêts dans la page des prêts de"
 
 # Circulation > Checkout policy > LoadCheckoutsTableDelay
-msgid "circulation.pref#LoadCheckoutsTableDelay# seconds when \"Always show checkouts automatically\" is enabled."
+#, fuzzy
+msgid "circulation.pref#LoadCheckoutsTableDelay# seconds when \"Always show checkouts automatically\" or <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=AlwaysLoadCheckoutsTable\">AlwaysLoadCheckoutsTable</a> are enabled."
 msgstr "secondes lorsque \"chargement automatique des prêts\" est activé."
 
 # Circulation > Holds policy > LocalHoldsPriority
@@ -7392,6 +7428,24 @@ msgstr "Afficher"
 msgid "enhanced_content.pref#OPACLocalCoverImages# local cover images on OPAC search and details pages."
 msgstr "images de couverture locales sur la recherche à l'OPAC et sur les pages de détails."
 
+# Enhanced content > OverDrive > OverDriveCirculation
+# Enhanced content > OverDrive
+#, fuzzy
+msgid "enhanced_content.pref#OPACOverDrive# Don't enable"
+msgstr "Ne pas autoriser"
+
+# Enhanced content > OverDrive > OverDriveCirculation
+# Enhanced content > OverDrive
+#, fuzzy
+msgid "enhanced_content.pref#OPACOverDrive# Enable"
+msgstr "Autoriser"
+
+# Enhanced content > OverDrive > OverDriveCirculation
+# Enhanced content > OverDrive
+#, fuzzy
+msgid "enhanced_content.pref#OPACOverDrive# OverDrive integration in the OPAC."
+msgstr " OverDrive pour l'authentification client auprès de Koha"
+
 # Enhanced content > Coce cover images cache > OpacCoce
 # Enhanced content > Coce cover images cache
 msgid "enhanced_content.pref#OpacCoce# Don't enable"
@@ -7479,7 +7533,8 @@ msgstr " OverDrive pour l'authentification client auprès de Koha"
 
 # Enhanced content > OverDrive > OverDriveCirculation
 # Enhanced content > OverDrive
-msgid "enhanced_content.pref#OverDriveCirculation# Overdrive uses the patron's"
+#, fuzzy
+msgid "enhanced_content.pref#OverDriveCirculation# OverDrive uses the patron's"
 msgstr "Overdrive utilise le"
 
 # Enhanced content > OverDrive > OverDriveCirculation
@@ -9254,6 +9309,32 @@ msgstr "la bibliothèque, la localisation, et la cote"
 msgid "opac.pref#OPACItemLocation# only library"
 msgstr "la bibliothèque seulement"
 
+# OPAC > Features > OPACDetailQRCode
+# OPAC > Features
+#, fuzzy
+msgid "opac.pref#OPACLoginLabelTextContent# Use"
+msgstr "Ne pas afficher"
+
+# OPAC > Appearance > OPACLoginLabelTextContent
+msgid "opac.pref#OPACLoginLabelTextContent# as the label of the userid input field on the OPAC login form."
+msgstr ""
+
+# OPAC > Features > OpacItemLocation
+# OPAC > Features
+#, fuzzy
+msgid "opac.pref#OPACLoginLabelTextContent# card number"
+msgstr "la bibliothèque et la cote"
+
+# OPAC > Appearance > OPACLoginLabelTextContent
+msgid "opac.pref#OPACLoginLabelTextContent# card number or username"
+msgstr ""
+
+# OPAC > Features > ShowReviewer
+# OPAC > Features
+#, fuzzy
+msgid "opac.pref#OPACLoginLabelTextContent# username"
+msgstr "l'identifiant"
+
 # OPAC > Appearance > OPACMySummaryHTML
 # OPAC > Appearance
 msgid "opac.pref#OPACMySummaryHTML# <br />Note: The placeholders {BIBLIONUMBER}, {TITLE}, {ISBN} and {AUTHOR} will be replaced with information from the displayed record."
@@ -10662,6 +10743,10 @@ msgid "opac.pref#OpenURLText# Text of OpenURL links (or image title if <a href=\
 msgstr "Texte du lien OpenURL (ou titre de l'image si la préférence système <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLImageLocation\">OpenURLImageLocation</a> est paramétrée) :"
 
 # OPAC > Self registration and modification > PatronSelfModificationBorrowerUnwantedField
+msgid "opac.pref#PatronSelfModificationBorrowerUnwantedField# <br /> NOTE: preferred_name will be set to firstname if not included in the form. It should also be selected in <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=BorrowerUnwantedField\">BorrowerUnwantedField</a> if selected here."
+msgstr ""
+
+# OPAC > Self registration and modification > PatronSelfModificationBorrowerUnwantedField
 # OPAC > Self registration and modification
 msgid "opac.pref#PatronSelfModificationBorrowerUnwantedField# The following <a href='http://schema.koha-community.org/__VERSION__/tables/borrowers.html' target='blank'>database columns</a> will not appear on the patron self-modification screen:"
 msgstr "Les colonnes suivantes<a href='http://schema.koha-community.org/__VERSION__/tables/borrowers.html' target='blank'>de la base de données</a> n’apparaîtront pas dans le formulaire de modification de la fiche de l'utilisateur:"
@@ -10695,6 +10780,10 @@ msgstr "aux utilisateurs de se créer un compte de bibliothèque via l'OPAC."
 # OPAC > Self registration and modification
 msgid "opac.pref#PatronSelfRegistrationBorrowerMandatoryField# The following <a href='http://schema.koha-community.org/__VERSION__/tables/borrowers.html' target='blank'>database columns</a> must be filled in on the patron entry screen:"
 msgstr "Les <a href='http://schema.koha-community.org/__VERSION__/tables/borrowers.html' target='blank'>champs de la base de données</a> suivants doivent être remplis lors de l'inscription en ligne d'un utilisateur :"
+
+# OPAC > Self registration and modification > PatronSelfRegistrationBorrowerUnwantedField
+msgid "opac.pref#PatronSelfRegistrationBorrowerUnwantedField# <br /> NOTE: preferred_name will be set to firstname if not included in the form."
+msgstr ""
 
 # OPAC > Self registration and modification > PatronSelfRegistrationBorrowerUnwantedField
 # OPAC > Self registration and modification
@@ -11353,6 +11442,10 @@ msgid "patrons.pref#BorrowerRenewalPeriodBase# the latter of the current and exp
 msgstr "la plus éloignée des dates courantes et d'expiration. "
 
 # Patrons > Patron forms > BorrowerUnwantedField
+msgid "patrons.pref#BorrowerUnwantedField# <br /> NOTE: preferred_name will be set to firstname if not included in the form. It should also be selected in <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=PatronSelfModificationBorrowerUnwantedField\">PatronSelfModificationBorrowerUnwantedField</a> if selected here."
+msgstr ""
+
+# Patrons > Patron forms > BorrowerUnwantedField
 # Patrons > Patron forms
 msgid "patrons.pref#BorrowerUnwantedField# The following <a href='http://schema.koha-community.org/__VERSION__/tables/borrowers.html' target='blank'>database columns</a> will not appear on the patron entry screen:"
 msgstr "Les champs suivants <a href='http://schema.koha-community.org/__VERSION__/tables/borrowers.html' target='blank'>de la base de données</a> n’apparaîtront pas lors de la création d'un nouvel utilisateur."
@@ -11552,7 +11645,7 @@ msgstr "Exécuter le JavaScript suivant si l'utilisateur consent à l'utilisatio
 # Patrons > General > DefaultPatronSearchFields
 # Patrons > General
 #, fuzzy
-msgid "patrons.pref#DefaultPatronSearchFields# If empty Koha will default to \"firstname|middle_name|surname|othernames|cardnumber|userid\". Additional fields added to this preference will be added as search options in the dropdown menu on the patron search page."
+msgid "patrons.pref#DefaultPatronSearchFields# If empty Koha will default to \"firstname|preferred_name|middle_name|surname|othernames|cardnumber|userid\". Additional fields added to this preference will be added as search options in the dropdown menu on the patron search page."
 msgstr "Si cette préférence est vide, Koha utilisera les champs \"firstname,middle_name,surname,othernames,cardnumber,userid\" (prénom, second prénom, nom de famille, autres noms, numéro de carte, identifiant) par défaut. Les champs supplémentaires ajoutés ici seront ajoutés comme options de recherche dans le menu déroulant sur la page de recherche d'utilisateurs."
 
 # Patrons > General > DefaultPatronSearchFields
@@ -11789,6 +11882,23 @@ msgstr "Ne pas charger"
 # Patrons > General
 msgid "patrons.pref#FeeOnChangePatronCategory# charge a fee when a patron changes to a category with an enrollment fee."
 msgstr "des frais quand un utilisateur change de catégorie avec un coût d'abonnement."
+
+# Patrons > Security > EnableExpiredPasswordReset
+# Patrons > General
+#, fuzzy
+msgid "patrons.pref#ForcePasswordResetWhenSetByStaff# Don't force"
+msgstr "Désactiver"
+
+# Patrons > Security > EnableExpiredPasswordReset
+# Patrons > General
+#, fuzzy
+msgid "patrons.pref#ForcePasswordResetWhenSetByStaff# Force"
+msgstr "Activer"
+
+# Patrons > Security > EnableExpiredPasswordReset
+#, fuzzy
+msgid "patrons.pref#ForcePasswordResetWhenSetByStaff# a staff created patron account to reset its password after its first OPAC login."
+msgstr "la possibilité pour les utilisateurs de réinitialiser directement leur mot de passe lorsqu'il est expiré."
 
 # Patrons > General > intranetreadinghistory
 # Patrons > General
@@ -12487,6 +12597,12 @@ msgstr "Prêt d'un exemplaire"
 # Patrons > General
 msgid "patrons.pref#TrackLastPatronActivityTriggers# Connecting to Koha via SIP or ILSDI"
 msgstr "Connexion à Koha par SIP ou ILSDI"
+
+# Patrons > General > TrackLastPatronActivity
+# Patrons > General
+#, fuzzy
+msgid "patrons.pref#TrackLastPatronActivityTriggers# Creating a patron"
+msgstr "Renouvellement d'un prêt"
 
 # Patrons > General > TrackLastPatronActivity
 # Patrons > General
@@ -13871,7 +13987,20 @@ msgstr "les alertes sonores pour les événements définis dans la section <a hr
 
 # Staff interface > Appearance > AuthorityXSLTResultsDisplay
 # Staff Client > Appearance
-msgid "staff_interface.pref#AuthorityXSLTResultsDisplay# <br />Options:<ul><li>Put a path to define a xslt file</li><li>Put an URL for an external specific stylesheet.</li></ul>{langcode} will be replaced with current interface language and {authtypecode} will be replaced by the authority type code"
+#, fuzzy
+msgid "staff_interface.pref#AuthorityXSLTDetailsDisplay# <br />Options:<ul><li>Put a path to define a XSLT file</li><li>Put an URL for an external specific stylesheet.</li></ul>{langcode} will be replaced with current interface language and {authtypecode} will be replaced by the authority type code"
+msgstr "<br />Options :<ul><li>Inscrire un chemin vers un fichier xslt</li><li>Inscrire une URL pour une feuille de style externe spécifique.</li></ul>le code {langcode} sera remplacé par la langue de l'interface actuelle et le code {authtypecode} sera remplacé par le code de type d'autorité"
+
+# Staff interface > Appearance > AuthorityXSLTResultsDisplay
+# Staff interface > Appearance
+#, fuzzy
+msgid "staff_interface.pref#AuthorityXSLTDetailsDisplay# Display authority details in the staff interface using XSLT stylesheet at: "
+msgstr "Afficher les résultats de recherche d'autorités dans l'intranet en utilisant la feuille de style XSLT à l'adresse : "
+
+# Staff interface > Appearance > AuthorityXSLTResultsDisplay
+# Staff Client > Appearance
+#, fuzzy
+msgid "staff_interface.pref#AuthorityXSLTResultsDisplay# <br />Options:<ul><li>Put a path to define a XSLT file</li><li>Put an URL for an external specific stylesheet.</li></ul>{langcode} will be replaced with current interface language and {authtypecode} will be replaced by the authority type code"
 msgstr "<br />Options :<ul><li>Inscrire un chemin vers un fichier xslt</li><li>Inscrire une URL pour une feuille de style externe spécifique.</li></ul>le code {langcode} sera remplacé par la langue de l'interface actuelle et le code {authtypecode} sera remplacé par le code de type d'autorité"
 
 # Staff interface > Appearance > AuthorityXSLTResultsDisplay

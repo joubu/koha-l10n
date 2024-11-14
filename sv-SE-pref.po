@@ -1,7 +1,7 @@
 # Compendium of sv.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.06.00.048\n"
+"Project-Id-Version: Koha 24.06.00.063\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:32-0300\n"
 "PO-Revision-Date: 2024-11-13 14:33+0000\n"
@@ -500,6 +500,24 @@ msgstr "Ställ in mappningsvärden för en ny beställningsrad skapad från en M
 # Acquisitions > Policy
 msgid "acquisitions.pref#MarcItemFieldsToOrder# You can use the following fields: homebranch, holdingbranch, itype, nonpublic_note, public_note, loc, ccode, notforloan, uri, copyno, price, replacementprice, itemcallnumber, coded_location_qualifier, barcode, and enumchron. Special fields: quantity and budget_code"
 msgstr "Du kan använda följande fält: homebranch, holdingbranch, itype, nonpublic_note, public_note, loc, ccode, notforloan, uri, copyno, price, replacementprice och itemcallnumber. Specialfält: quantity och budget_code"
+
+# Acquisitions > Printing > OrderPdfFormat
+# Acquisitions > Printing
+#, fuzzy
+msgid "acquisitions.pref#MarcOrderingAutomation# Disable"
+msgstr "Använd"
+
+# Acquisitions > Printing > OrderPdfFormat
+# Acquisitions > Printing
+#, fuzzy
+msgid "acquisitions.pref#MarcOrderingAutomation# Enable"
+msgstr "Engelska 1 sida"
+
+# Acquisitions > Policy > MarcFieldsToOrder
+# Acquisitions > Policy
+#, fuzzy
+msgid "acquisitions.pref#MarcOrderingAutomation# automatic order line creation from MARC records."
+msgstr "Ställ in mappningsvärden för en ny beställningsrad skapad från en MARC-post i en förberedd fil."
 
 # Acquisitions > Printing > OrderPdfFormat
 # Acquisitions > Printing
@@ -3254,6 +3272,23 @@ msgstr "Tillåt inte"
 msgid "circulation.pref#AllowTooManyOverride# staff to override and check out items when the patron has reached the maximum number of allowed checkouts."
 msgstr "personal att åsidosätta och låna ut exemplar när låntagaren har nått det maximala antalet tillåtna lån."
 
+# Circulation > Batch checkout > BatchCheckouts
+# Circulation > Batch checkout
+#, fuzzy
+msgid "circulation.pref#AlwaysLoadCheckoutsTable# Do"
+msgstr "Visa"
+
+# Circulation > Interface > ShowAllCheckins
+# Circulation > Interface
+#, fuzzy
+msgid "circulation.pref#AlwaysLoadCheckoutsTable# Don't"
+msgstr "Visa inte"
+
+# Circulation > Checkout policy > LoadCheckoutsTableDelay
+#, fuzzy
+msgid "circulation.pref#AlwaysLoadCheckoutsTable# always load the checkouts table immediately on opening the patron account in the staff interface."
+msgstr "Läs in utlåningstabellen på utlåningssidan med en fördröjning på"
+
 # Circulation > Article requests > ArticleRequests
 # Circulation > Article requests
 msgid "circulation.pref#ArticleRequests# Don't enable"
@@ -4695,7 +4730,8 @@ msgid "circulation.pref#LoadCheckoutsTableDelay# Delay the automatic loading of 
 msgstr "Läs in utlåningstabellen på utlåningssidan med en fördröjning på"
 
 # Circulation > Checkout policy > LoadCheckoutsTableDelay
-msgid "circulation.pref#LoadCheckoutsTableDelay# seconds when \"Always show checkouts automatically\" is enabled."
+#, fuzzy
+msgid "circulation.pref#LoadCheckoutsTableDelay# seconds when \"Always show checkouts automatically\" or <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=AlwaysLoadCheckoutsTable\">AlwaysLoadCheckoutsTable</a> are enabled."
 msgstr "sekunder när \"Visa alltid utlån automatiskt\" är aktiverad."
 
 # Circulation > Holds policy > LocalHoldsPriority
@@ -7358,6 +7394,24 @@ msgstr "Visa"
 msgid "enhanced_content.pref#OPACLocalCoverImages# local cover images on OPAC search and details pages."
 msgstr "lokala omslagsbilder på detaljsidor och sidor för OPAC-sökning."
 
+# Enhanced content > OverDrive > OverDriveCirculation
+# Enhanced content > OverDrive
+#, fuzzy
+msgid "enhanced_content.pref#OPACOverDrive# Don't enable"
+msgstr "Möjliggör inte"
+
+# Enhanced content > OverDrive > OverDriveCirculation
+# Enhanced content > OverDrive
+#, fuzzy
+msgid "enhanced_content.pref#OPACOverDrive# Enable"
+msgstr "Möjliggör"
+
+# Enhanced content > OverDrive > OverDriveCirculation
+# Enhanced content > OverDrive
+#, fuzzy
+msgid "enhanced_content.pref#OPACOverDrive# OverDrive integration in the OPAC."
+msgstr "OverDrive för låntagarautentisering i Koha"
+
 # Enhanced content > Coce cover images cache > OpacCoce
 # Enhanced Content > Coce Cover images cache
 msgid "enhanced_content.pref#OpacCoce# Don't enable"
@@ -7444,7 +7498,8 @@ msgstr "OverDrive för låntagarautentisering i Koha"
 
 # Enhanced content > OverDrive > OverDriveCirculation
 # Enhanced content > OverDrive
-msgid "enhanced_content.pref#OverDriveCirculation# Overdrive uses the patron's"
+#, fuzzy
+msgid "enhanced_content.pref#OverDriveCirculation# OverDrive uses the patron's"
 msgstr "Overdrive använder låntagarens"
 
 # Enhanced content > OverDrive > OverDriveCirculation
@@ -9206,6 +9261,32 @@ msgstr "bibliotek, placering och hyllsignum"
 msgid "opac.pref#OPACItemLocation# only library"
 msgstr "enbart bibliotek"
 
+# OPAC > Features > OPACDetailQRCode
+# OPAC > Appearance
+#, fuzzy
+msgid "opac.pref#OPACLoginLabelTextContent# Use"
+msgstr "Avaktivera"
+
+# OPAC > Appearance > OPACLoginLabelTextContent
+msgid "opac.pref#OPACLoginLabelTextContent# as the label of the userid input field on the OPAC login form."
+msgstr ""
+
+# OPAC > Features > OpacItemLocation
+# OPAC > Features
+#, fuzzy
+msgid "opac.pref#OPACLoginLabelTextContent# card number"
+msgstr "bibliotek och hyllsignum"
+
+# OPAC > Appearance > OPACLoginLabelTextContent
+msgid "opac.pref#OPACLoginLabelTextContent# card number or username"
+msgstr ""
+
+# OPAC > Features > ShowReviewer
+# OPAC > Features
+#, fuzzy
+msgid "opac.pref#OPACLoginLabelTextContent# username"
+msgstr "användarnamn"
+
 # OPAC > Appearance > OPACMySummaryHTML
 # OPAC > Appearance
 msgid "opac.pref#OPACMySummaryHTML# <br />Note: The placeholders {BIBLIONUMBER}, {TITLE}, {ISBN} and {AUTHOR} will be replaced with information from the displayed record."
@@ -10600,6 +10681,10 @@ msgid "opac.pref#OpenURLText# Text of OpenURL links (or image title if <a href=\
 msgstr "Text till OpenURL-länkar (eller bildtitel om <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLImageLocation\">OpenURLImageLocation</a> är definierad):"
 
 # OPAC > Self registration and modification > PatronSelfModificationBorrowerUnwantedField
+msgid "opac.pref#PatronSelfModificationBorrowerUnwantedField# <br /> NOTE: preferred_name will be set to firstname if not included in the form. It should also be selected in <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=BorrowerUnwantedField\">BorrowerUnwantedField</a> if selected here."
+msgstr ""
+
+# OPAC > Self registration and modification > PatronSelfModificationBorrowerUnwantedField
 # OPAC > Self registration and modification
 msgid "opac.pref#PatronSelfModificationBorrowerUnwantedField# The following <a href='http://schema.koha-community.org/__VERSION__/tables/borrowers.html' target='blank'>database columns</a> will not appear on the patron self-modification screen:"
 msgstr "Följande <a href='http://schema.koha-community.org/__VERSION__/tables/borrowers.html' target='blank'>databaskolumner</a> kommer inte visas i formuläret där låntagaren kan ändra uppgifter:"
@@ -10633,6 +10718,10 @@ msgstr "bibliotekslåntagare att registrera sig för ett konto via OPAC."
 # OPAC > Self registration and modification
 msgid "opac.pref#PatronSelfRegistrationBorrowerMandatoryField# The following <a href='http://schema.koha-community.org/__VERSION__/tables/borrowers.html' target='blank'>database columns</a> must be filled in on the patron entry screen:"
 msgstr "Följande <a href='http://schema.koha-community.org/__VERSION__/tables/borrowers.html' target='blank'>databaskolumner</a> ska vara obligatoriska i formuläret för självregistrering:"
+
+# OPAC > Self registration and modification > PatronSelfRegistrationBorrowerUnwantedField
+msgid "opac.pref#PatronSelfRegistrationBorrowerUnwantedField# <br /> NOTE: preferred_name will be set to firstname if not included in the form."
+msgstr ""
 
 # OPAC > Self registration and modification > PatronSelfRegistrationBorrowerUnwantedField
 # OPAC > Self registration and modification
@@ -11283,6 +11372,10 @@ msgid "patrons.pref#BorrowerRenewalPeriodBase# the latter of the current and exp
 msgstr "det senare av dagens datum eller utgångsdatumet."
 
 # Patrons > Patron forms > BorrowerUnwantedField
+msgid "patrons.pref#BorrowerUnwantedField# <br /> NOTE: preferred_name will be set to firstname if not included in the form. It should also be selected in <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=PatronSelfModificationBorrowerUnwantedField\">PatronSelfModificationBorrowerUnwantedField</a> if selected here."
+msgstr ""
+
+# Patrons > Patron forms > BorrowerUnwantedField
 # Patrons > Patron forms
 msgid "patrons.pref#BorrowerUnwantedField# The following <a href='http://schema.koha-community.org/__VERSION__/tables/borrowers.html' target='blank'>database columns</a> will not appear on the patron entry screen:"
 msgstr "Följande <a href='http://schema.koha-community.org/__VERSION__/tables/borrowers.html' target='blank'>databaskolumner</a> kommer inte att synas i låntagarposten:"
@@ -11477,7 +11570,8 @@ msgstr "Kör följande JavaScript om samtycke till cookies tillhandahålls (t.ex
 
 # Patrons > General > DefaultPatronSearchFields
 # Patrons > General
-msgid "patrons.pref#DefaultPatronSearchFields# If empty Koha will default to \"firstname|middle_name|surname|othernames|cardnumber|userid\". Additional fields added to this preference will be added as search options in the dropdown menu on the patron search page."
+#, fuzzy
+msgid "patrons.pref#DefaultPatronSearchFields# If empty Koha will default to \"firstname|preferred_name|middle_name|surname|othernames|cardnumber|userid\". Additional fields added to this preference will be added as search options in the dropdown menu on the patron search page."
 msgstr "Om det här fältet är tomt så kommer Koha använda följande fält som standard: \"firstname|middle_name|surname|othernames|cardnumber|userid\". Ytterligare fält som läggs in i den här inställningen kommer att läggas till som sökalternativ i rullistan på Sök låntagare-sidan."
 
 # Patrons > General > DefaultPatronSearchFields
@@ -11710,6 +11804,23 @@ msgstr "Debitera inte"
 # Patrons > General
 msgid "patrons.pref#FeeOnChangePatronCategory# charge a fee when a patron changes to a category with an enrollment fee."
 msgstr "en avgift när en låntagare byter till en kategori med en inskrivningsavgift."
+
+# Patrons > Security > EnableExpiredPasswordReset
+# Patrons > General
+#, fuzzy
+msgid "patrons.pref#ForcePasswordResetWhenSetByStaff# Don't force"
+msgstr "Aktivera inte"
+
+# Patrons > Security > EnableExpiredPasswordReset
+# Patrons > General
+#, fuzzy
+msgid "patrons.pref#ForcePasswordResetWhenSetByStaff# Force"
+msgstr "Aktivera"
+
+# Patrons > Security > EnableExpiredPasswordReset
+#, fuzzy
+msgid "patrons.pref#ForcePasswordResetWhenSetByStaff# a staff created patron account to reset its password after its first OPAC login."
+msgstr "möjlighet för låntagare att direkt återställa sitt lösenord när det har blivit för gammalt."
 
 # Patrons > General > intranetreadinghistory
 # Patrons > General
@@ -12399,6 +12510,12 @@ msgstr "Utlån"
 # Patrons > General
 msgid "patrons.pref#TrackLastPatronActivityTriggers# Connecting to Koha via SIP or ILSDI"
 msgstr "Uppkoppling mot Koha via SIP eller ILSDI"
+
+# Patrons > General > TrackLastPatronActivity
+# Patrons > General
+#, fuzzy
+msgid "patrons.pref#TrackLastPatronActivityTriggers# Creating a patron"
+msgstr "Omlån"
 
 # Patrons > General > TrackLastPatronActivity
 # Patrons > General
@@ -13769,7 +13886,19 @@ msgid "staff_interface.pref#AudioAlerts# audio alerts for events defined in the 
 msgstr "ljudvarningar för händelser som definieras i <a href=\"/cgi-bin/koha/admin/audio_alerts.pl\">audio alerts</a>-delen av administrationen."
 
 # Staff interface > Appearance > AuthorityXSLTResultsDisplay
-msgid "staff_interface.pref#AuthorityXSLTResultsDisplay# <br />Options:<ul><li>Put a path to define a xslt file</li><li>Put an URL for an external specific stylesheet.</li></ul>{langcode} will be replaced with current interface language and {authtypecode} will be replaced by the authority type code"
+#, fuzzy
+msgid "staff_interface.pref#AuthorityXSLTDetailsDisplay# <br />Options:<ul><li>Put a path to define a XSLT file</li><li>Put an URL for an external specific stylesheet.</li></ul>{langcode} will be replaced with current interface language and {authtypecode} will be replaced by the authority type code"
+msgstr "<br />Alternativ:<ul><li>Ange sökväg för att definera en xslt-fil</li><li>Ange URL för extern stilmall.</li></ul>{langcode} kommer att ersättas med kod för auktoritetsypen"
+
+# Staff interface > Appearance > AuthorityXSLTResultsDisplay
+# Staff interface > Appearance
+#, fuzzy
+msgid "staff_interface.pref#AuthorityXSLTDetailsDisplay# Display authority details in the staff interface using XSLT stylesheet at: "
+msgstr "Visa auktoritetsresultat i personalklienten med XSLT-stilmallen: "
+
+# Staff interface > Appearance > AuthorityXSLTResultsDisplay
+#, fuzzy
+msgid "staff_interface.pref#AuthorityXSLTResultsDisplay# <br />Options:<ul><li>Put a path to define a XSLT file</li><li>Put an URL for an external specific stylesheet.</li></ul>{langcode} will be replaced with current interface language and {authtypecode} will be replaced by the authority type code"
 msgstr "<br />Alternativ:<ul><li>Ange sökväg för att definera en xslt-fil</li><li>Ange URL för extern stilmall.</li></ul>{langcode} kommer att ersättas med kod för auktoritetsypen"
 
 # Staff interface > Appearance > AuthorityXSLTResultsDisplay

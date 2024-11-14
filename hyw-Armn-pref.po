@@ -1,7 +1,7 @@
 # Compendium of hyw.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.06.00.048\n"
+"Project-Id-Version: Koha 24.06.00.063\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:16-0300\n"
 "PO-Revision-Date: 2022-05-01 10:04-0300\n"
@@ -520,6 +520,24 @@ msgstr "acquisitions.pref#MarcItemFieldsToOrder# Կարգաբերի նոր նյ�
 #, fuzzy
 msgid "acquisitions.pref#MarcItemFieldsToOrder# You can use the following fields: homebranch, holdingbranch, itype, nonpublic_note, public_note, loc, ccode, notforloan, uri, copyno, price, replacementprice, itemcallnumber, coded_location_qualifier, barcode, and enumchron. Special fields: quantity and budget_code"
 msgstr "acquisitions.pref#MarcItemFieldsToOrder# Դու կարող ես օգտագործել հետևյալ դաշտերը՝ homebranch, holdingbranch, itype, nonpublic_note, public_note, loc, ccode, notforloan, uri, copyno, price, replacementprice և itemcallnumber։ Հատուկ դաշտերն են: quantity և budget_code"
+
+# Acquisitions > Printing > OrderPdfFormat
+# Acquisitions > Printing
+#, fuzzy
+msgid "acquisitions.pref#MarcOrderingAutomation# Disable"
+msgstr "acquisitions.pref#OrderPdfFormat# Օգտագործիր"
+
+# Acquisitions > Printing > OrderPdfFormat
+# Acquisitions > Printing
+#, fuzzy
+msgid "acquisitions.pref#MarcOrderingAutomation# Enable"
+msgstr "acquisitions.pref#OrderPdfFormat# English 2-page"
+
+# Acquisitions > Policy > MarcFieldsToOrder
+# Acquisitions > Policy
+#, fuzzy
+msgid "acquisitions.pref#MarcOrderingAutomation# automatic order line creation from MARC records."
+msgstr "acquisitions.pref#MarcFieldsToOrder# Տեղադրի քարտեզավորման արժեքները նոր տեսակավորման տողի համար, որը ստեղծվել է ՄԵԸՔ գրառումից աստիճանակարգված ֆայլից։"
 
 # Acquisitions > Printing > OrderPdfFormat
 # Acquisitions > Printing
@@ -3456,6 +3474,22 @@ msgstr "circulation.pref#AllowTooManyOverride# Մի թույլատրի"
 msgid "circulation.pref#AllowTooManyOverride# staff to override and check out items when the patron has reached the maximum number of allowed checkouts."
 msgstr "circulation.pref#AllowTooManyOverride# որպեսզի աշխատակազմը վերագրի և դուրս տա նյութերը երբ ընթերցողը հասել է դւրս տրման ամենամեծ քանակին։"
 
+# Circulation > Batch checkout > BatchCheckouts
+# Circulation > Batch checkout
+#, fuzzy
+msgid "circulation.pref#AlwaysLoadCheckoutsTable# Do"
+msgstr "circulation.pref#BatchCheckouts# Թույլատրել"
+
+# Circulation > Interface > ShowAllCheckins
+# Circulation > Interface
+#, fuzzy
+msgid "circulation.pref#AlwaysLoadCheckoutsTable# Don't"
+msgstr "circulation.pref#ShowAllCheckins# Ցույց մի տուր"
+
+# Circulation > Checkout policy > AlwaysLoadCheckoutsTable
+msgid "circulation.pref#AlwaysLoadCheckoutsTable# always load the checkouts table immediately on opening the patron account in the staff interface."
+msgstr ""
+
 # Circulation > Article requests > ArticleRequests
 # Circulation > Article requests
 msgid "circulation.pref#ArticleRequests# Don't enable"
@@ -4972,9 +5006,11 @@ msgstr "circulation.pref#ItemsDeniedRenewal# ստորակետներով բաժա
 msgid "circulation.pref#LoadCheckoutsTableDelay# Delay the automatic loading of the checkouts table on the checkouts page by"
 msgstr ""
 
-# Circulation > Checkout policy > LoadCheckoutsTableDelay
-msgid "circulation.pref#LoadCheckoutsTableDelay# seconds when \"Always show checkouts automatically\" is enabled."
-msgstr ""
+# Circulation > Holds policy > OPACAllowHoldDateInFuture
+# Circulation > Holds policy
+#, fuzzy
+msgid "circulation.pref#LoadCheckoutsTableDelay# seconds when \"Always show checkouts automatically\" or <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=AlwaysLoadCheckoutsTable\">AlwaysLoadCheckoutsTable</a> are enabled."
+msgstr "circulation.pref#OPACAllowHoldDateInFuture# ընթերցողները պահում դնելու համար որոնք մուտք չեն անում սպասման ցուցակ մինչև որոշակի ապագա ամսաթիվ։ (AllowHoldDateInFuture նուկնպես պետք է թույլատրված լինի)։"
 
 # Circulation > Holds policy > LocalHoldsPriority
 # Circulation > Holds policy
@@ -7783,6 +7819,24 @@ msgstr "enhanced_content.pref#OPACAmazonCoverImages# Ցույց տուր"
 msgid "enhanced_content.pref#OPACLocalCoverImages# local cover images on OPAC search and details pages."
 msgstr "enhanced_content.pref#OPACLocalCoverImages# Տեղային կազմի պատկերներ ՀՕԱՔ-ի որոնման և էջի մանրամասների։"
 
+# Enhanced content > OverDrive > OverDriveCirculation
+# Enhanced content > OverDrive
+#, fuzzy
+msgid "enhanced_content.pref#OPACOverDrive# Don't enable"
+msgstr "enhanced_content.pref#OverDriveCirculation# Մի արտոնիր"
+
+# Enhanced content > OverDrive > OverDriveCirculation
+# Enhanced content > OverDrive
+#, fuzzy
+msgid "enhanced_content.pref#OPACOverDrive# Enable"
+msgstr "enhanced_content.pref#OverDriveCirculation# Արտոնիր"
+
+# Enhanced content > OverDrive > OverDriveCirculation
+# Enhanced content > OverDrive
+#, fuzzy
+msgid "enhanced_content.pref#OPACOverDrive# OverDrive integration in the OPAC."
+msgstr "enhanced_content.pref#OverDriveCirculation# OverDrive ընթերցողի փոխճանաչման համար Կոհային հակակշիռ"
+
 # Enhanced content > Coce cover images cache > OpacCoce
 # Enhanced content > Coce cover images cache
 msgid "enhanced_content.pref#OpacCoce# Don't enable"
@@ -7871,7 +7925,8 @@ msgstr "enhanced_content.pref#OverDriveCirculation# OverDrive ընթերցողի
 
 # Enhanced content > OverDrive > OverDriveCirculation
 # Enhanced content > OverDrive
-msgid "enhanced_content.pref#OverDriveCirculation# Overdrive uses the patron's"
+#, fuzzy
+msgid "enhanced_content.pref#OverDriveCirculation# OverDrive uses the patron's"
 msgstr "enhanced_content.pref#OverDriveCirculation# Overdrive-ը օգտագործում է օգտվողների"
 
 # Enhanced content > OverDrive > OverDriveCirculation
@@ -9677,6 +9732,32 @@ msgstr "opac.pref#OpacItemLocation# միայն դարականիշներ"
 msgid "opac.pref#OPACItemLocation# only library"
 msgstr "opac.pref#OpacItemLocation# Ցույց տուր"
 
+# OPAC > Features > OPACDetailQRCode
+# OPAC > Features
+#, fuzzy
+msgid "opac.pref#OPACLoginLabelTextContent# Use"
+msgstr "opac.pref#OPACDetailQRCode# Թույլատրել"
+
+# OPAC > Appearance > OPACLoginLabelTextContent
+msgid "opac.pref#OPACLoginLabelTextContent# as the label of the userid input field on the OPAC login form."
+msgstr ""
+
+# OPAC > Features > OpacItemLocation
+# OPAC > Features
+#, fuzzy
+msgid "opac.pref#OPACLoginLabelTextContent# card number"
+msgstr "opac.pref#OpacItemLocation# միայն դարականիշներ"
+
+# OPAC > Appearance > OPACLoginLabelTextContent
+msgid "opac.pref#OPACLoginLabelTextContent# card number or username"
+msgstr ""
+
+# OPAC > Features > ShowReviewer
+# OPAC > Features
+#, fuzzy
+msgid "opac.pref#OPACLoginLabelTextContent# username"
+msgstr "opac.pref#ShowReviewer# օգտվողի անուն"
+
 # OPAC > Appearance > OPACMySummaryHTML
 # OPAC > Appearance
 msgid "opac.pref#OPACMySummaryHTML# <br />Note: The placeholders {BIBLIONUMBER}, {TITLE}, {ISBN} and {AUTHOR} will be replaced with information from the displayed record."
@@ -11131,6 +11212,10 @@ msgid "opac.pref#OpenURLText# Text of OpenURL links (or image title if <a href=\
 msgstr "opac.pref#OpenURLText# OpenURL հղումների տեքստը (կամ պատկերի վերնագիրը, եթե OpenURLImageLocation սահմանված է):"
 
 # OPAC > Self registration and modification > PatronSelfModificationBorrowerUnwantedField
+msgid "opac.pref#PatronSelfModificationBorrowerUnwantedField# <br /> NOTE: preferred_name will be set to firstname if not included in the form. It should also be selected in <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=BorrowerUnwantedField\">BorrowerUnwantedField</a> if selected here."
+msgstr ""
+
+# OPAC > Self registration and modification > PatronSelfModificationBorrowerUnwantedField
 # OPAC > Self registration and modification
 msgid "opac.pref#PatronSelfModificationBorrowerUnwantedField# The following <a href='http://schema.koha-community.org/__VERSION__/tables/borrowers.html' target='blank'>database columns</a> will not appear on the patron self-modification screen:"
 msgstr "opac.pref#PatronSelfModificationBorrowerUnwantedField# Հետևյալը <a href='http://schema.koha-community.org/__VERSION__/tables/borrowers.html' target='blank'>database columns</a> չի հայտնվի ընթերցողի ինքնաթարմացման պաստառին:"
@@ -11167,6 +11252,10 @@ msgstr "opac.pref#PatronSelfRegistration# գրադարանի հաճախորդն�
 # OPAC > Self registration and modification
 msgid "opac.pref#PatronSelfRegistrationBorrowerMandatoryField# The following <a href='http://schema.koha-community.org/__VERSION__/tables/borrowers.html' target='blank'>database columns</a> must be filled in on the patron entry screen:"
 msgstr "opac.pref#PatronSelfRegistrationBorrowerMandatoryField# Հետևյալը <a href='http://schema.koha-community.org/__VERSION__/tables/borrowers.html' target='blank'>database columns</a> պետք է լրացվի ընթերցողի մուտքի պաստառից:"
+
+# OPAC > Self registration and modification > PatronSelfRegistrationBorrowerUnwantedField
+msgid "opac.pref#PatronSelfRegistrationBorrowerUnwantedField# <br /> NOTE: preferred_name will be set to firstname if not included in the form."
+msgstr ""
 
 # OPAC > Self registration and modification > PatronSelfRegistrationBorrowerUnwantedField
 # OPAC > Self registration and modification
@@ -11855,6 +11944,10 @@ msgid "patrons.pref#BorrowerRenewalPeriodBase# the latter of the current and exp
 msgstr "patrons.pref#BorrowerRenewalPeriodBase# ընթացիկ և ժամկետանցի ամսաթվերից ամենաուշը։"
 
 # Patrons > Patron forms > BorrowerUnwantedField
+msgid "patrons.pref#BorrowerUnwantedField# <br /> NOTE: preferred_name will be set to firstname if not included in the form. It should also be selected in <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=PatronSelfModificationBorrowerUnwantedField\">PatronSelfModificationBorrowerUnwantedField</a> if selected here."
+msgstr ""
+
+# Patrons > Patron forms > BorrowerUnwantedField
 # Patrons > Patron forms
 msgid "patrons.pref#BorrowerUnwantedField# The following <a href='http://schema.koha-community.org/__VERSION__/tables/borrowers.html' target='blank'>database columns</a> will not appear on the patron entry screen:"
 msgstr "patrons.pref#BorrowerUnwantedField# Հետևյալը <a href='http://schema.koha-community.org/__VERSION__/tables/borrowers.html' target='blank'>database columns</a> չի արտածվի ընթերցողի մուտքի պաստառում:"
@@ -12068,7 +12161,7 @@ msgstr ""
 # Patrons > General > DefaultPatronSearchFields
 # Patrons > General
 #, fuzzy
-msgid "patrons.pref#DefaultPatronSearchFields# If empty Koha will default to \"firstname|middle_name|surname|othernames|cardnumber|userid\". Additional fields added to this preference will be added as search options in the dropdown menu on the patron search page."
+msgid "patrons.pref#DefaultPatronSearchFields# If empty Koha will default to \"firstname|preferred_name|middle_name|surname|othernames|cardnumber|userid\". Additional fields added to this preference will be added as search options in the dropdown menu on the patron search page."
 msgstr "patrons.pref#DefaultPatronSearchFields# Ստորակետներով առանձնացված ցուցակը, որը սահմանում է լռելյայն դաշտերը, որոնք պետք է օգտագործվեն ընթերցողների որոնման ընթացքում՝ օգտագործելով «ստանդարտ» տարբերակը: Եթե դատարկ է, Կոհայի լռելյայնն է, \"\"surname,firstname,othernames,cardnumber,userid\"։ Այս նախապատվությանը ավելացված լրացուցիչ դաշտերը ընթերցողի որոնման էջում կավելացվեն որպես փնտրման ընտրանքներ բացվող ընտրացանկում:"
 
 # Patrons > General > DefaultPatronSearchFields
@@ -12316,6 +12409,20 @@ msgstr "patrons.pref#FeeOnChangePatronCategory# Մի արա"
 # Patrons > General
 msgid "patrons.pref#FeeOnChangePatronCategory# charge a fee when a patron changes to a category with an enrollment fee."
 msgstr "patrons.pref#FeeOnChangePatronCategory# փոխիր գանձման գումարը երբ հաճախորդը փոխվում է դասի որին անդամակցումը վճարովի է։"
+
+# OPAC > Features > OpacNewsLibrarySelect
+# OPAC > Features
+#, fuzzy
+msgid "patrons.pref#ForcePasswordResetWhenSetByStaff# Don't force"
+msgstr "opac.pref#OpacNewsLibrarySelect# Մի արտածիր"
+
+# Patrons > Security > ForcePasswordResetWhenSetByStaff
+msgid "patrons.pref#ForcePasswordResetWhenSetByStaff# Force"
+msgstr ""
+
+# Patrons > Security > ForcePasswordResetWhenSetByStaff
+msgid "patrons.pref#ForcePasswordResetWhenSetByStaff# a staff created patron account to reset its password after its first OPAC login."
+msgstr ""
 
 # Patrons > General > intranetreadinghistory
 # Patrons > General
@@ -13057,6 +13164,12 @@ msgstr "patrons.pref#TrackLastPatronActivity# Մի արա"
 # Patrons > General
 #, fuzzy
 msgid "patrons.pref#TrackLastPatronActivityTriggers# Connecting to Koha via SIP or ILSDI"
+msgstr "patrons.pref#TrackLastPatronActivity# Մի արա"
+
+# Patrons > General > TrackLastPatronActivity
+# Patrons > General
+#, fuzzy
+msgid "patrons.pref#TrackLastPatronActivityTriggers# Creating a patron"
 msgstr "patrons.pref#TrackLastPatronActivity# Մի արա"
 
 # Patrons > General > TrackLastPatronActivity
@@ -14523,7 +14636,19 @@ msgstr "staff_client.pref#AudioAlerts# Կառավարման ձայնային ա�
 # Staff interface > Appearance > AuthorityXSLTResultsDisplay
 # Staff Client > Appearance
 #, fuzzy
-msgid "staff_interface.pref#AuthorityXSLTResultsDisplay# <br />Options:<ul><li>Put a path to define a xslt file</li><li>Put an URL for an external specific stylesheet.</li></ul>{langcode} will be replaced with current interface language and {authtypecode} will be replaced by the authority type code"
+msgid "staff_interface.pref#AuthorityXSLTDetailsDisplay# <br />Options:<ul><li>Put a path to define a XSLT file</li><li>Put an URL for an external specific stylesheet.</li></ul>{langcode} will be replaced with current interface language and {authtypecode} will be replaced by the authority type code"
+msgstr "staff_client.pref#XSLTResultsDisplay# <br />Ընտրանքներ:<ul><li>Մուտք \"<a href=\"#\" class=\"set_syspref\" data-syspref=\"XSLTResultsDisplay\" data-value=\"default\">լռակյաց</a>\" լռակյացի համար</li><li>Տեղադրեք ուղին, սահմանելու համար xslt նիշքը</li><li>Տեղադրեք URL-ը արտաքին կոնկրետ ոճերի համար։ </li></ul>{langcode} կփոխարինվի միջերեսի ընթացիկ լեզվով։"
+
+# Staff interface > Appearance > AuthorityXSLTResultsDisplay
+# Staff Client > Appearance
+#, fuzzy
+msgid "staff_interface.pref#AuthorityXSLTDetailsDisplay# Display authority details in the staff interface using XSLT stylesheet at: "
+msgstr "staff_client.pref#XSLTResultsDisplay# Արտածիր արդյունքները աշխատակազմի հաճախորդում օգտագործելով XSLT ձևաթուղթ: "
+
+# Staff interface > Appearance > AuthorityXSLTResultsDisplay
+# Staff Client > Appearance
+#, fuzzy
+msgid "staff_interface.pref#AuthorityXSLTResultsDisplay# <br />Options:<ul><li>Put a path to define a XSLT file</li><li>Put an URL for an external specific stylesheet.</li></ul>{langcode} will be replaced with current interface language and {authtypecode} will be replaced by the authority type code"
 msgstr "staff_client.pref#XSLTResultsDisplay# <br />Ընտրանքներ:<ul><li>Մուտք \"<a href=\"#\" class=\"set_syspref\" data-syspref=\"XSLTResultsDisplay\" data-value=\"default\">լռակյաց</a>\" լռակյացի համար</li><li>Տեղադրեք ուղին, սահմանելու համար xslt նիշքը</li><li>Տեղադրեք URL-ը արտաքին կոնկրետ ոճերի համար։ </li></ul>{langcode} կփոխարինվի միջերեսի ընթացիկ լեզվով։"
 
 # Staff interface > Appearance > AuthorityXSLTResultsDisplay
