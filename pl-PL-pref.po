@@ -4,8 +4,8 @@ msgstr ""
 "Project-Id-Version: Koha 23.11.09.000\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:28-0300\n"
-"PO-Revision-Date: 2024-11-14 10:16+0000\n"
-"Last-Translator: Urszula <matoga@biblos.pk.edu.pl>\n"
+"PO-Revision-Date: 2024-11-15 14:10+0000\n"
+"Last-Translator: Ilona <szczudlo@biblos.pk.edu.pl>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: pl-PL\n"
 "MIME-Version: 1.0\n"
@@ -4040,7 +4040,7 @@ msgstr "Nie zezwalaj"
 # Circulation > Checkout policy > AllowItemsOnHoldCheckoutSIP
 # Circulation > Checkout policy
 msgid "circulation.pref#AllowItemsOnHoldCheckoutSIP# If allowed do not generate RESERVED warning."
-msgstr "Po wybraniu \"Zezwalaj\", nie twórz ostrzeżenia RESERVED."
+msgstr "Kiedy wybrane jest \"Zezwalaj\", nie generuje się ostrzeżenie RESERVED."
 
 # Circulation > Checkout policy > AllowItemsOnHoldCheckoutSIP
 # Circulation > Checkout policy
@@ -4363,21 +4363,21 @@ msgstr "Podczas zwracania egzemplarzy"
 # Circulation > Patron restrictions > AutoRemoveOverduesRestrictions
 # Circulation > Checkout policy
 msgid "circulation.pref#AutoRemoveOverduesRestrictions# don't"
-msgstr "nie usuwaj"
+msgstr "nie usuwaj ograniczeń"
 
 # Circulation > Patron restrictions > AutoRemoveOverduesRestrictions
 # Circulation > Checkout policy
 msgid "circulation.pref#AutoRemoveOverduesRestrictions# if patron has no remaining items that is cause for debarment"
-msgstr "jeśli użytkownik nie ma żadnych pozostałych egzemplarzy, co stanowi powód do wykluczenia"
+msgstr "usuwaj, jeżeli użytkownik nie ma na koncie egzemplarzy będących powodem blokady, ograniczenia"
 
 # Circulation > Patron restrictions > AutoRemoveOverduesRestrictions
 # Circulation > Checkout policy
 msgid "circulation.pref#AutoRemoveOverduesRestrictions# if patron has no remaining overdue items"
-msgstr "jeśli użytkownik nie ma żadnych zaległych egzemplarzy"
+msgstr "usuwaj, jeżeli użytkownik nie ma już na koncie przetrzymanych egzemplarzy, ograniczenia"
 
 # Circulation > Patron restrictions > AutoRemoveOverduesRestrictions
 msgid "circulation.pref#AutoRemoveOverduesRestrictions# remove OVERDUES restriction triggered by sent notices. The difference between removing restriction when no remaining overdue items exists and doing so only when any of the items would result in debarment is that the latter option will respect possible grace periods of overdue rules also on returns and not only when generating overdue notices."
-msgstr "usuń ograniczenie OVERDUES wywołane przez wysłane powiadomienia. Różnica między usunięciem ograniczenia, gdy nie istnieją żadne zaległe pozycje, a zrobieniem tego tylko wtedy, gdy którakolwiek z pozycji spowodowałaby wykluczenie, polega na tym, że ta druga opcja będzie respektować możliwe okresy karencji zasad przeterminowania również w przypadku zwrotów, a nie tylko podczas generowania zaległych powiadomień."
+msgstr "za przetrzymanie nałożone przy wysyłaniu powiadomień. Różnica między usunięciem ograniczenia, kiedy nie ma już przetrzymanych egzemplarzy i kiedy żaden egzemplarz nie jest powodem blokady, jest taka, że w drugim przypadku okresy karencji z zasad udostępniania są uwzględniane przy zwrotach, a nie tylko przy generowaniu powiadomień o przetrzymaniu."
 
 # Circulation > Holds policy > AutoResumeSuspendedHolds
 # Circulation > Holds policy
@@ -4467,7 +4467,7 @@ msgstr "automatyczne przekierowanie do konta użytkownika, gdy jego numer zostan
 # Circulation > Holds policy > AutoResumeSuspendedHolds
 # Circulation > Holds policy
 msgid "circulation.pref#AutomaticCheckinAutoFill# <br><strong>NOTE:</strong> This system preference requires the <code>misc/cronjobs/automatic_checkin.pl</code> cronjob. Ask your system administrator to schedule it."
-msgstr "<br><strong>UWAGA:</strong> Opcja systemowa wymaga <code>misc/cronjobs/automatic_checkin.pl</code> zadania crona. Poproś administratora systemu o jego włączenie."
+msgstr "<br><strong>UWAGA:</strong> Opcja systemowa wymaga pracy skryptu <code>misc/cronjobs/automatic_checkin.pl</code>. Poproś administratora systemu o jego włączenie."
 
 # Circulation > Batch checkout > BatchCheckouts
 # Circulation > Batch checkout
@@ -5040,7 +5040,7 @@ msgstr "Włącz"
 # Circulation > Holds policy > DisplayMultiPlaceHold
 # Circulation > Holds policy
 msgid "circulation.pref#DisplayMultiPlaceHold# the ability to place holds on multiple bibliographic records from the search results"
-msgstr "wielokrotne zamawianie tych samych egzemplarzy z listy wyników wyszukiwania"
+msgstr "zamawianie wielu pozycji z listy wyników wyszukiwania."
 
 # Circulation > Holds policy > emailLibrarianWhenHoldIsPlaced
 # Circulation > Holds policy
@@ -5162,17 +5162,17 @@ msgstr "na anulowanie wygasłych zamówień w dni, kiedy biblioteka jest zamkni�
 # Circulation > Interface > ExportCircHistory
 # Circulation > Interface
 msgid "circulation.pref#ExportCircHistory# Don't show"
-msgstr "Nie wyświetlaj"
+msgstr "Nie wyświetlaj opcji"
 
 # Circulation > Interface > ExportCircHistory
 # Circulation > Interface
 msgid "circulation.pref#ExportCircHistory# Show"
-msgstr "Wyświetlaj"
+msgstr "Wyświetlaj opcję"
 
 # Circulation > Interface > ExportCircHistory
 # Circulation > Interface
 msgid "circulation.pref#ExportCircHistory# the option to export patron checkouts."
-msgstr "opcje eksportu historii wypożyczeń użytkownika."
+msgstr "eksportu wypożyczeń użytkownika."
 
 # Circulation > Interface > ExportRemoveFields
 # Circulation > Interface
@@ -5455,7 +5455,7 @@ msgstr "użytkownikowi na wypożyczanie egzemplarza, którego opłata za wypoży
 
 # Circulation > Checkout policy > ItemsDeniedRenewal
 msgid "circulation.pref#ItemsDeniedRenewal# <br /><strong>Configuration:</strong> <a href='/cgi-bin/koha/admin/authorised_values.pl?searchfield=CCODE'>Collections (CCODE)</a> | <a href='/cgi-bin/koha/admin/itemtypes.pl'>Item types</a>"
-msgstr "<br /><strong>Konfiguracja:</strong> <a href='/cgi-bin/koha/admin/authorised_values.pl?searchfield=CCODE'>Kolekcja (CCODE)</a> | <a href='/cgi-bin/koha/admin/itemtypes.pl'>Typ dokumentu</a>"
+msgstr "<br /><strong>Konfiguracja:</strong> <a href='/cgi-bin/koha/admin/authorised_values.pl?searchfield=CCODE'>Kolekcje (CCODE)</a> | <a href='/cgi-bin/koha/admin/itemtypes.pl'>Typy egzemplarzy</a>"
 
 # Circulation > Checkout policy > ItemsDeniedRenewal
 # Circulation > Checkout policy
@@ -6248,7 +6248,7 @@ msgstr "Nie wysyłaj"
 # Circulation > Interface > AllowAllMessageDeletion
 # Circulation > Interface
 msgid "circulation.pref#SIP2AddOpacMessagesToScreenMessage# OPAC patron messages in the SIP2 screen message field."
-msgstr "użytkownikowi wiadomości w OPAC poprzez SIP2."
+msgstr "wiadomości dla użytkownika OPAC w polu SIP2 przeznaczonym na wiadomość wyświetlaną na ekranie."
 
 # Circulation > Course reserves > UseCourseReserves
 # Circulation > Course reserves
@@ -6277,7 +6277,7 @@ msgstr "- 'sort bin number' jest oczekiwaną wartością zwracaną w polu CL odp
 
 # Circulation > SIP2 > SIP2SortBinMapping
 msgid "circulation.pref#SIP2SortBinMapping# CPL:homebranch:ne:\\$holdingbranch:X - Will return sort bin 'X' for an item returned to CPL where the holdingbranch is not equal to the homebranch (i.e. any item belonging to a different branch than CPL).<br/>"
-msgstr "CPL:homebranch:ne:\\$holdingbranch:X - Zostanie zwrócona wartość 'X' dla egzemplarza zwracanego do CPL, gdzie obecna biblioteka nie jest równa bibliotece macierzystej (tj. dowolny egzemplarz należący do innych bibliotek/filii niż CPL).<br/>"
+msgstr "CPL:homebranch:ne:\\$holdingbranch:X - Zostanie zwrócona wartość \"X\" dla egzemplarza zwracanego do CPL, gdy obecna biblioteka nie jest równa bibliotece macierzystej (tj. dowolnego egzemplarza należącego do innych bibliotek/filii niż CPL).<br/>"
 
 # Circulation > SIP2 > SIP2SortBinMapping
 msgid "circulation.pref#SIP2SortBinMapping# CPL:itemcallnumber:<:339.6:3 - Will return sort bin 3 for an item with a callnumber less than 339.6 returned to CPL.<br/>"
@@ -6302,7 +6302,7 @@ msgstr "UWAGA: Określenie 'item_field_value' z '\\$' i nazwą pola egzemplarza 
 
 # Circulation > SIP2 > SIP2SortBinMapping
 msgid "circulation.pref#SIP2SortBinMapping# The field comparison triplet, 'item field:comparator:item field value', is repeatable within a single line to allow for more complex cases"
-msgstr "Porównanie pól, 'item field:comparator:item field value', jest powtarzalne w jednym wierszu, aby umożliwić bardziej złożone przypadki"
+msgstr "Trójka \"item field:comparator:item field value\" definiująca porównanie pól jest powtarzalna w obrębie linii, co pozwala na opisanie bardziej złożonych przypadków"
 
 # Circulation > SIP2 > SIP2SortBinMapping
 msgid "circulation.pref#SIP2SortBinMapping# The mapping should be of the form 'branchcode:item field:comparator:item field value:sort bin number', with one mapping per line.<br/>"
@@ -6438,17 +6438,17 @@ msgstr "użytkownika (jeśli zostało dodane), kiedy korzysta z opcji Samoobsłu
 # Circulation > Item bundles > BundleNotLoanValue
 # Circulation > Return claims
 msgid "circulation.pref#SkipHoldTrapOnNotForLoanValue# (list of <a href='/cgi-bin/koha/admin/authorised_values.pl?searchfield=NOT_LOAN'>not for loan</a> authorized values separated with a pipe '|')"
-msgstr "(lista <a href='/cgi-bin/koha/admin/authorised_values.pl?searchfield=NOT_LOAN'>not for loan</a> dopuszczonych wartości oddzielonych separatorem'|')"
+msgstr "(lista dopuszczonych wartości <a href='/cgi-bin/koha/admin/authorised_values.pl?searchfield=NOT_LOAN'>nie do wypożyczenia</a> rozdzielonych pionową kreską \"|\")"
 
 # Circulation > Item bundles > BundleNotLoanValue
 # Circulation > Return claims
 msgid "circulation.pref#SkipHoldTrapOnNotForLoanValue# Never trap items with <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=NOT_LOAN\">'not for loan'</a> authorized values of"
-msgstr "Nigdy nie przechwytuj egzemplarzy z <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=NOT_LOAN\">'not for loan'</a> dopuszczonych wartości"
+msgstr "Nigdy nie przekazuj egzemplarzy z dopuszczonymi wartościami <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=NOT_LOAN\">nie do wypożyczenia</a>"
 
 # Circulation > Checkin policy > SkipHoldTrapOnNotForLoanValue
 # Circulation > Checkin policy
 msgid "circulation.pref#SkipHoldTrapOnNotForLoanValue# to fill holds."
-msgstr "do zamówienia."
+msgstr "do realizacji zamówienia."
 
 # Circulation > Interface > SpecifyDueDate
 # Circulation > Interface
@@ -6727,7 +6727,7 @@ msgstr "PROC: FIC - powoduje zmianę lokalizacji zwracanego egzemplarza z dopusz
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
 msgid "circulation.pref#UpdateItemLocationOnCheckin# PROC: _PERM_ - causes an item that is in the Processing center to be updated to it's permanent location.<br/><br/>"
-msgstr "PROC: _PERM_ - powoduje zmianę lokalizacji zwracanego egzemplarza z dopuszczonej wartości PROC na jego stałą lokalizację (wartość PERM).<br/><br/>"
+msgstr "PROC: _PERM_ - powoduje zmianę lokalizacji zwracanego egzemplarza z dopuszczonej wartości PROC na jego stałą lokalizację.<br/><br/>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
@@ -6747,7 +6747,7 @@ msgstr "Lista par dopuszczonych wartości dla lokalizacji egzemplarza. Wartości
 # Circulation > Item bundles > BundleLostValue
 # Circulation > Return claims
 msgid "circulation.pref#UpdateItemLocationOnCheckin# Valid values are <a href='/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOC'>LOC</a> authorised values, _BLANK_, _PERM_, and _ALL_.<br><br>"
-msgstr "Prawidłowe wartości to <a href='/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOC'>LOC</a> dopuszczone wartości, _BLANK_, _PERM_, i _ALL_.<br><br>"
+msgstr "Dozwolone są dopuszczone wartości typu <a href='/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOC'>LOC</a>, _BLANK_, _PERM_ i _ALL_.<br><br>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
@@ -6777,12 +6777,12 @@ msgstr "FIC: _BLANK_ - powoduje zmianę lokalizacji wypożyczanego egzemplarza z
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
 msgid "circulation.pref#UpdateItemLocationOnCheckout# General rule: if the location value on the left of the colon (:) matches the item's current location, it will be updated to match the location value on the right of the colon (:).<br/>"
-msgstr "Ogólna zasada: jeśli dopuszczona wartość lokalizacji po lewej stronie dwukropka (:) odpowiada obecnej lokalizacji egzemplarza, podczas zwrotu egzemplarza lokalizacja zostanie zmieniona na wartość z prawej strony dwukropka (:).<br/>"
+msgstr "Ogólna zasada: jeśli dopuszczona wartość lokalizacji po lewej stronie dwukropka (:) odpowiada obecnej lokalizacji egzemplarza, podczas wypożyczania egzemplarza lokalizacja zostanie zmieniona na wartość z prawej strony dwukropka (:).<br/>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
 msgid "circulation.pref#UpdateItemLocationOnCheckout# Note: PROC and CART are special values, for these locations the location and permanent_location can differ, in all other cases an update will affect both. Items in the CART location will be returned to their permanent location on checkout.<br/>"
-msgstr "Uwaga: PROC i CART to specjalne wartości dla lokalizacji - w ich przypadku location i permanent_location mogą się różnić (w przypadku pozostałych wartości zmiana dotyczyć będzie zarówno location jak i permanent_location). Egzemplarze oznaczone wartością CART będą zwrócone do lokalizacji, z której zostały wypożyczone.<br/>"
+msgstr "Uwaga: PROC i CART to specjalne wartości dla lokalizacji - w ich przypadku location i permanent_location mogą się różnić (w przypadku pozostałych wartości zmiana dotyczyć będzie zarówno location jak i permanent_location). Egzemplarzom oznaczonym wartością CART, gdy będą wypożyczane, będzie przywracana lokalizacja, z której pochodzą.<br/>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
@@ -6797,12 +6797,12 @@ msgstr "PROC: _PERM_ - powoduje zmianę lokalizacji egzemplarza z dopuszczonej w
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
 msgid "circulation.pref#UpdateItemLocationOnCheckout# The special term _ALL_ is used on the left side of the colon (:) to affect all items, <strong>and overrides all other rules.</strong>"
-msgstr "Specjalna wartość _ALL_ wstawiona po lewej stronie dwukropka (:) zmienia wszystkie egzemplarze, <strong>i będzie nadrzędna w stosunku do innych zasad.</strong>"
+msgstr "Specjalna wartość _ALL_ wstawiona po lewej stronie dwukropka (:) zmienia wszystkie egzemplarze <strong>i będzie nadrzędna w stosunku do innych zasad.</strong>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
 msgid "circulation.pref#UpdateItemLocationOnCheckout# The special term _BLANK_ may be used on either side of a value pair to update or remove the location from items with no location assigned.<br/>"
-msgstr "Specjalna wartość _BLANK_ może być używana po każdej stronie pary, w celu zmiany lub usunięcia lokalizacji zwracanego egzemplarza, który nie ma przypisanej lokalizacji.<br/>"
+msgstr "Specjalna wartość _BLANK_ może być używana po każdej stronie pary, w celu zmiany lub usunięcia lokalizacji wypożyczanego egzemplarza, który nie ma przypisanej lokalizacji.<br/>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
@@ -6817,7 +6817,7 @@ msgstr "_ALL_: FIC - powoduje zmianę lokalizacji wszystkich wypożyczanych egze
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
 msgid "circulation.pref#UpdateItemLocationOnCheckout# _BLANK_: FIC - causes an item that has no location to be updated into the Fiction location on check out.<br/>"
-msgstr "_BLANK_: FIC - powoduje zmianę wypożyczanego egzemplarza, który nie ma lokalizacji, na dopuszczoną wartość FIC.<br/>"
+msgstr "_BLANK_: FIC - powoduje ustawienie lokalizacji wypożyczanego egzemplarza, który nie ma lokalizacji, na dopuszczoną wartość FIC.<br/>"
 
 # Circulation > Holds policy > UpdateItemWhenLostFromHoldList
 # Circulation > Holds policy
@@ -6861,26 +6861,26 @@ msgstr "CR:<br/>"
 
 # Circulation > Checkin policy > UpdateNotForLoanStatusOnCheckin
 msgid "circulation.pref#UpdateNotForLoanStatusOnCheckin# Each item type needs to be defined on a separate line on the left side of the colon (:).<br/>Each pair of not for loan values, for that item type, should be listed on separate lines below the item type, each indented by a leading space<br/><br/>"
-msgstr "Każdy typ dokumentu musi być zdefiniowany w osobnym wierszu po lewej stronie dwukropka (:).<br/>Każda para wartości nie do wypożyczenia dla tego typu dokumentu powinna być wymieniona w osobnych wierszach poniżej typu dokumentu, każda z początkową spacją<br/><br/>"
+msgstr "Każdy typ dokumentu musi być zdefiniowany w osobnej linii po lewej stronie dwukropka (:).<br/>Każda para wartości \"nie do wypożyczenia\" dla tego typu dokumentu powinna zostać wprowadzona w osobnej linii pod typem dokumentu, ze spacją na początku każdej linii<br/><br/>"
 
 # Circulation > Checkin policy > UpdateNotForLoanStatusOnCheckin
 # Circulation > Checkin policy
 msgid "circulation.pref#UpdateNotForLoanStatusOnCheckin# ONLYMESSAGE can be used for showing only the not for loan description. E.g. '-1: ONLYMESSAGE'<br/><br/>"
-msgstr "ONLYMESSAGE może być używany do wyświetlania opisu nie do wypożyczenia. Przykł. '-1: ONLYMESSAGE'<br/><br/>"
+msgstr "Można używać ONLYMESSAGE do wyświetlenia informacji o dostępności egzemplarza bez zmiany statusu. Przykład: \"-1: ONLYMESSAGE\".<br/><br/>"
 
 # Circulation > Checkin policy > UpdateNotForLoanStatusOnCheckin
 # Circulation > Checkin policy
 msgid "circulation.pref#UpdateNotForLoanStatusOnCheckin# This is a list of item types and value pairs.<br/><br/>"
-msgstr "Lista typów dokumentów i par wartości <br/><br/>"
+msgstr "To jest lista par typów dokumentu i wartości.<br/><br/>"
 
 # Circulation > Item bundles > BundleNotLoanValue
 # Circulation > Return claims
 msgid "circulation.pref#UpdateNotForLoanStatusOnCheckin# Valid values are <a href='/cgi-bin/koha/admin/authorised_values.pl?searchfield=NOT_LOAN'>NOT_LOAN</a> authorized values and ONLYMESSAGE.<br/><br/>"
-msgstr "Prawidłowe wartości<a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=NOT_LOAN\">NOT_LOAN</a>dopuszczonej wartości i ONLYMESSAGE.<br/><br/>"
+msgstr "Dozwolone są dopuszczone wartości typu <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=NOT_LOAN\">NOT_LOAN</a> i ONLYMESSAGE.<br/><br/>"
 
 # Circulation > Checkin policy > UpdateNotForLoanStatusOnCheckin
 msgid "circulation.pref#UpdateNotForLoanStatusOnCheckin# When an item is checked in, if it's item type matches CR then when the value on the left (1) matches the items' not for loan value it will be updated to the value on the right.<br/><br/>The special term _ALL_ is used on the left side of the colon (:) to affect all item types, <strong>this does not override all other rules</strong><br/><br/>"
-msgstr "Gdy egzemplarz jest przekazywany, jeśli jego typ dokumentu pasuje do CR, to gdy wartość po lewej stronie (1) pasuje do wartości egzemplarza \"nie do wypożyczenia\", zostanie zaktualizowana do wartości po prawej stronie.<br/><br/>Specjalny termin _ALL_ jest używany po lewej stronie dwukropka (:), aby wpływać na wszystkie typy dokumentów, <strong>to nie zastępuje wszystkich innych reguł.</strong><br/><br/>"
+msgstr "Kiedy egzemplarz jest zwracany, którego typ dokumentu to CR, a wartość po lewej (1) jest taka sama jak dostępność egzemplarza, dostępność zostanie zmieniona na wartość po prawej.<br/><br/>Specjalna wartość _ALL_ może być używana po lewej stronie dwukropka (:), pozwalając na modyfikację wszystkich typów dokumentu, <strong>co nie unieważnia wszystkich pozostałych zasad</strong><br/><br/>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
@@ -7083,7 +7083,7 @@ msgstr "Anuluj"
 # Circulation > Fines Policy > WhenLostForgiveFine
 # Circulation > Fines Policy
 msgid "circulation.pref#WhenLostForgiveFine# the fines on an item when it is marked as lost."
-msgstr "zapłaty należności za zagubiony egzemplarz."
+msgstr "należności za przetrzymanie, kiedy egzemplarz jest oznaczany jako zagubiony."
 
 # Circulation > Holds policy > canreservefromotherbranches
 # Circulation > Holds policy
@@ -7177,12 +7177,12 @@ msgstr "Włącz"
 # Administration > Interface options > AddressForFailedOverdueNotices
 # Administration > Interface options
 msgid "circulation.pref#emailLibrarianWhenHoldIsPlaced# The first email address set from this list will be used: library reply-to, library email, <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault'>ReplytoDefault</a>, <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress'>KohaAdminEmailAddress</a>."
-msgstr "Jeśli pozostawisz pole puste, powiadomienia będą wracać na pierwszy zdefiniowany adres z tej listy: library reply-to, library email, <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault'>ReplytoDefault</a>, <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress'>KohaAdminEmailAddress</a>."
+msgstr "Powiadomienia będą wysyłane na pierwszy zdefiniowany adres z tej listy: adres odpowiedzi biblioteki, adres biblioteki, <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault'>ReplytoDefault</a>, <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress'>KohaAdminEmailAddress</a>."
 
 # Circulation > Holds policy > emailLibrarianWhenHoldIsPlaced
 # Circulation > Holds policy
 msgid "circulation.pref#emailLibrarianWhenHoldIsPlaced# sending an email to the patron's library whenever a hold request is placed."
-msgstr "wysyłanie powiadomień na email biblioteki użytkownika, po złożeniu każdego zamówienia."
+msgstr "wysyłanie powiadomień na e-mail biblioteki użytkownika po złożeniu każdego zamówienia."
 
 # Circulation > Fines Policy > finesCalendar
 # Circulation > Fines Policy
@@ -8866,15 +8866,15 @@ msgstr "Dodanie tekstu spowoduje dodanie kroku poinformowania o prawach autorski
 
 # Interlibrary loans > Workflow > ILLModuleDisclaimerByType
 msgid "interlibrary_loans.pref#ILLModuleDisclaimerByType# &nbsp;&nbsp;&lt;h2&gt;HTML title&lt;/h2&gt;<br>"
-msgstr "&nbsp;&nbsp;&lt;h2&gt;HTML title&lt;/h2&gt;<br>"
+msgstr "&nbsp;&nbsp;&lt;h2&gt;Tytuł HTML&lt;/h2&gt;<br>"
 
 # Interlibrary loans > Workflow > ILLModuleDisclaimerByType
 msgid "interlibrary_loans.pref#ILLModuleDisclaimerByType# &nbsp;&nbsp;&lt;p&gt;This is an HTML paragraph&lt;/p&gt;<br>"
-msgstr "&nbsp;&nbsp;&lt;p&gt;To jest HTML &lt;/p&gt;<br>"
+msgstr "&nbsp;&nbsp;&lt;p&gt;To jest akapit HTML&lt;/p&gt;<br>"
 
 # Interlibrary loans > Workflow > ILLModuleDisclaimerByType
 msgid "interlibrary_loans.pref#ILLModuleDisclaimerByType# &nbsp;&nbsp;&lt;p&gt;This is another HTML paragraph&lt;/p&gt;<br>"
-msgstr "&nbsp;&nbsp;&lt;p&gt;This is inny HTML &lt;/p&gt;<br>"
+msgstr "&nbsp;&nbsp;&lt;p&gt;To jest kolejny akapit HTML&lt;/p&gt;<br>"
 
 # Interlibrary loans > Features > ILLModuleUnmediated
 # Circulation > Interlibrary loans
@@ -8888,7 +8888,7 @@ msgstr "&nbsp;bypass: 1<br>"
 
 # Interlibrary loans > Workflow > ILLModuleDisclaimerByType
 msgid "interlibrary_loans.pref#ILLModuleDisclaimerByType# &nbsp;text: copyright text for all article type requests<br>"
-msgstr "&nbsp;text: tekst praw autorskich dla wszystkich typów zamówień na kopię<br>"
+msgstr "&nbsp;text: informacja o prawach autorskich dla wszystkich zamówień na artykuł<br>"
 
 # Interlibrary loans > Features > ILLModule
 # Circulation > Interlibrary loans
@@ -9001,7 +9001,7 @@ msgstr "Dziennik zdarzeń"
 # Logging
 # Logging > Debugging
 msgid "logs.pref Debugging"
-msgstr "Usuwanie"
+msgstr "Dane diagnostyczne"
 
 # Logging
 # Logging > Logging
@@ -9388,7 +9388,7 @@ msgstr "Prywatność"
 # OPAC
 # OPAC > Restricted page
 msgid "opac.pref Restricted page"
-msgstr "Ograniczenie strony"
+msgstr "Strona zastrzeżona"
 
 # OPAC
 # OPAC > Self registration and modification
@@ -9990,7 +9990,7 @@ msgstr "bieżącej biblioteki"
 # OPAC > Appearance > OPACResultsLibrary
 # OPAC > Appearance
 msgid "opac.pref#OPACResultsLibrary# home library"
-msgstr "biblioteki głównej"
+msgstr "biblioteki macierzystej"
 
 # OPAC > Appearance > OPACResultsMaxItems
 msgid "opac.pref#OPACResultsMaxItems# . (NOTE: For large consortia we recommend to group unavailable items by 'substatus only', listing item counts per substatus. Similarly the option 'library only' results in unavailable item counts per library.)"
@@ -10947,7 +10947,7 @@ msgstr "Użyj"
 # OPAC > Policy > OpacRenewalBranch
 # OPAC > Policy
 msgid "opac.pref#OpacRenewalBranch# as branchcode to store in the statistics table."
-msgstr "jako kod biblioteki/filii, który zostanie zapisany w statistics table."
+msgstr "jako kodu biblioteki/filii, który zostanie zapisany w tabeli statistics."
 
 # OPAC > Policy > OpacRenewalBranch
 # OPAC > Policy
@@ -11360,17 +11360,17 @@ msgstr "(Użyj | jako separatora.)"
 
 # OPAC > Appearance > Reference_NFL_Statuses
 msgid "opac.pref#Reference_NFL_Statuses# List the following <a href='/cgi-bin/koha/admin/authorised_values.pl?searchfield=NOT_LOAN'>not for loan</a> statuses as available for reference in OPAC search results:"
-msgstr "Wyświetl następujące statusy nie do wypożyczenia <a href='/cgi-bin/koha/admin/authorised_values.pl?searchfield=NOT_LOAN'>not for loan</a> jako dostępne na miejscu w wynikach wyszukiwania OPAC:"
+msgstr "Wyświetl następujące statusy <a href='/cgi-bin/koha/admin/authorised_values.pl?searchfield=NOT_LOAN'>nie do wypożyczenia</a> jako dostępne na miejscu w wynikach wyszukiwania OPAC:"
 
 # OPAC > Restricted page > RestrictedPageContent
 # OPAC > Restricted page
 msgid "opac.pref#RestrictedPageContent# HTML content of your restricted page (available at /cgi-bin/koha/opac-restrictedpage.pl)"
-msgstr "Zawartość ograniczonej strony w HTML (dostępna na at /cgi-bin/koha/opac-restrictedpage.pl)"
+msgstr "Zawartość zastrzeżonej strony w HTML-u (dostępnej pod adresem /cgi-bin/koha/opac-restrictedpage.pl)"
 
 # OPAC > Restricted page > RestrictedPageLocalIPs
 # OPAC > Restricted page
 msgid "opac.pref#RestrictedPageLocalIPs# Access from IP addresses beginning with"
-msgstr "Dostęp z adresu IP zaczyna się od"
+msgstr "Dostęp z adresów IP zaczynających się od"
 
 # OPAC > Restricted page > RestrictedPageLocalIPs
 # OPAC > Restricted page
@@ -11385,7 +11385,7 @@ msgstr "Użyj"
 # OPAC > Restricted page > RestrictedPageTitle
 # OPAC > Restricted page
 msgid "opac.pref#RestrictedPageTitle# as title of your restricted page (appears in the breadcrumb and on the top of the restricted page)."
-msgstr "jako tytuł Twojej ograniczonej strony (wyświetla się w menu nawigacji i w nagłówku ograniczonej strony)."
+msgstr "jako tytułu Twojej ograniczonej strony (wyświetla się w menu nawigacji i w nagłówku zastrzeżonej strony)."
 
 # OPAC > Policy > SearchMyLibraryFirst
 # OPAC > Policy
@@ -12076,7 +12076,7 @@ msgstr "Wysyłaj użytkownikom powiadomienia na"
 
 # Patrons > Notices and notifications > EmailFieldPrimary
 msgid "patrons.pref#EmailFieldPrimary# alternate email"
-msgstr "dodatkowy adres e-mail"
+msgstr "e-mail z dodatkowych danych adresowych"
 
 # Patrons > Notices and notifications > EmailFieldPrimary
 msgid "patrons.pref#EmailFieldPrimary# card number"
@@ -12249,7 +12249,7 @@ msgstr "Nie zezwalaj"
 # Patrons > General > intranetreadinghistory
 # Patrons > General
 msgid "patrons.pref#IntranetReadingHistoryHolds# staff to access a patron's hold history (hold history is still stored, regardless of staff being allowed access or not)."
-msgstr "bibliotekarzom na dostęp do historii wypożyczeń i zamówień użytkowników (historia jest przechowywana, niezależnie od zaznaczonej opcji)."
+msgstr "bibliotekarzom na dostęp do historii zamówień użytkowników (historia zamówień jest przechowywana niezależnie od zaznaczonej opcji)."
 
 # Patrons > General > ListOwnershipUponPatronDeletion
 msgid "patrons.pref#ListOwnershipUponPatronDeletion# <br/>When changing owner at patron deletion, use borrowernumber "
@@ -12978,7 +12978,7 @@ msgstr "(oddziel wybory znakiem |). Pozostaw puste, jeśli chcesz wyłączyć op
 # Patrons > Patron relationships > borrowerRelationship
 # Patrons > Patron relationships
 msgid "patrons.pref#borrowerRelationship# Guarantors can be the following of those they guarantee:"
-msgstr "Poręczycielami mogą być:"
+msgstr "Poręczyciele mogą być w następujących relacjach z tymi, za których poręczają:"
 
 # Patrons > General > intranetreadinghistory
 # Patrons > General
@@ -13159,7 +13159,7 @@ msgstr "."
 # Searching > Results display > defaultSortField
 # Searching > Results display
 msgid "searching.pref#AuthorLinkSortBy# By default, sort search results from author links in MARC21 detail pages and result lists by"
-msgstr "Domyślnie sortuj wyniki wyszukiwania na podstawie linków autorów w szczegółach MARC21"
+msgstr "Domyślnie, sortuj wyniki wyszukiwania na podstawie linków autorów w szczegółach MARC21 i wyświetlaj według"
 
 # Searching > Results display > defaultSortField
 # Searching > Results display
@@ -13169,17 +13169,17 @@ msgstr "rosnąco"
 # Searching > Results display > defaultSortField
 # Searching > Results display
 msgid "searching.pref#AuthorLinkSortBy# call number"
-msgstr "sygnaturę"
+msgstr "sygnatury"
 
 # Searching > Results display > defaultSortField
 # Searching > Results display
 msgid "searching.pref#AuthorLinkSortBy# date added"
-msgstr "datę dodania"
+msgstr "daty dodania"
 
 # Searching > Results display > defaultSortField
 # Searching > Results display
 msgid "searching.pref#AuthorLinkSortBy# date of publication"
-msgstr "datę publikacji"
+msgstr "daty publikacji"
 
 # Searching > Results display > AuthorLinkSortBy
 msgid "searching.pref#AuthorLinkSortBy# default sort field and order specified in defaultSortField or OPACdefaultSortField"
@@ -13257,7 +13257,7 @@ msgstr "biblioteki głównej"
 
 # Searching > Features > ESPreventAutoTruncate
 msgid "searching.pref#ESPreventAutoTruncate# List of search fields (separated by | or ,) that should not be autotruncated by Elasticsearch even if <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=QueryAutoTruncate'>QueryAutoTruncate</a> is set to 'Yes':"
-msgstr "Lista pól wyszukiwania (oddzielonych znakami | lub ,), które nie powinny być automatycznie pobierane przez Elasticsearch, nawet jeśli <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=QueryAutoTruncate'>QueryAutoTruncate</a> jest ustawione"
+msgstr "Lista pól wyszukiwawczych (rozdzielonych | lub ,), dla których wyszukiwanie wieloznaczne ma nie być wykonywane przez Elasticsearch, nawet jeśli <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=QueryAutoTruncate'>QueryAutoTruncate</a> jest ustawione na \"Tak\":"
 
 # Searching > Features > ElasticsearchCrossFields
 # Searching > Features
@@ -13340,12 +13340,12 @@ msgstr "<em>see from</em> (odrzucone formy haseł wzorcowych) przy wyszukiwaniu.
 # Searching > Features > IncludeSeeFromInSearches
 # Searching > Features
 msgid "searching.pref#IncludeSeeFromInSearches# Don't include"
-msgstr "Nie uwzględniaj"
+msgstr "Nie uwzględniaj odsyłaczy"
 
 # Searching > Features > IncludeSeeFromInSearches
 # Searching > Features
 msgid "searching.pref#IncludeSeeFromInSearches# Include"
-msgstr "Uwzględniaj"
+msgstr "Uwzględniaj odsyłacze"
 
 # Searching > Search form > IntranetNumbersPreferPhrase
 # Searching > Search form
@@ -13562,7 +13562,7 @@ msgstr "<br />(znak * może być użyty jako:<cite>Mal*</cite> albo <cite>*rstwo
 
 # Searching > Features > QueryAutoTruncate
 msgid "searching.pref#QueryAutoTruncate# <strong>NOTE:</strong> Record identifiers (biblionumber, authid) will never be autotruncated."
-msgstr "<strong>UWAGA:</strong> Identyfikatory rekordów (biblionumber, authid) nigdy nie będą automatycznie uruchamiane."
+msgstr "<strong>UWAGA:</strong> Wyszukiwanie wieloznaczne nigdy nie będzie wykonywane dla identyfikatorów rekordów (biblionumber, authid)."
 
 # Searching > Features > QueryAutoTruncate
 # Searching > Features
@@ -14045,31 +14045,31 @@ msgstr "właściwości/form list(y) obiegu w module 'Czasopisma'."
 # Administration > Interface options > AddressForFailedOverdueNotices
 # Administration > Interface options
 msgid "serials.pref#SerialsDefaultEmailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
-msgstr "<br>Jeśli pozostawisz pole puste, powiadomienia będą wracać na pierwszy zdefiniowany adres z tej listy: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a> i <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
+msgstr "<br>Jeśli pozostawisz pole puste, użyty będzie pierwszy zdefiniowany adres z tej listy: adres biblioteki, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
 
 # Administration > Interface options > ReplytoDefault
 # Administration > Interface options
 msgid "serials.pref#SerialsDefaultEmailAddress# Use the from email address"
-msgstr "Adres e-mail, który zostanie ustawiony w odpowiedziach na wiadomości e-mail"
+msgstr "Użyj"
 
 # Acquisitions > Policy > ClaimsBccCopy
 # Acquisitions > Policy
 msgid "serials.pref#SerialsDefaultEmailAddress# when sending serial claim notices."
-msgstr "do kopii powiadomień podczas wysyłania reklamacji w prenumeracie."
+msgstr "jako adresu nadawcy podczas wysyłania reklamacji czasopism."
 
 # Administration > Interface options > AddressForFailedOverdueNotices
 # Administration > Interface options
 msgid "serials.pref#SerialsDefaultReplyTo# <br>If left empty, it will fall back to the first defined address in the following list: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
-msgstr "<br>Jeśli pozostawisz pole puste, powiadomienia będą wracać na pierwszy zdefiniowany adres z tej listy: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a> i <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
+msgstr "<br>Jeśli pozostawisz pole puste, używany będzie pierwszy zdefiniowany adres z tej listy: adres odpowiedzi biblioteki, adres biblioteki, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
 
 # Acquisitions > Policy > SerialsDefaultReplyTo
 msgid "serials.pref#SerialsDefaultReplyTo# Use the reply-to email address"
-msgstr "Użyj adresu e-mail jako zwrotnego"
+msgstr "Użyj"
 
 # Acquisitions > Policy > ClaimsBccCopy
 # Acquisitions > Policy
 msgid "serials.pref#SerialsDefaultReplyTo# when sending serial claim notices."
-msgstr "do kopii powiadomień podczas wysyłania reklamacji w prenumeracie."
+msgstr "jako domyślnego adresu odpowiedzi podczas wysyłania reklamacji w prenumeracie."
 
 # Serials > Features > OPACSerialIssueDisplayCount
 # Serials
