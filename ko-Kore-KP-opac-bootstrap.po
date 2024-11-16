@@ -1,9 +1,9 @@
 # Compendium of ko.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.05.05.000\n"
+"Project-Id-Version: Koha 24.05.05.001\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-10-26 04:07+0000\n"
+"POT-Creation-Date: 2024-11-16 03:06+0000\n"
 "PO-Revision-Date: 2022-05-01 10:33-0300\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Koha Translation Team\n"
@@ -5101,6 +5101,12 @@ msgstr "구독 알림 신청 취소"
 msgid "You have not subscribed to email alerts for any subscriptions."
 msgstr "%s %s %s %s 새 간행물에 대한 이메일 알림을 구독하고 계십니다"
 
+#. SCRIPT
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-alert-subscriptions.tt:101
+#, fuzzy
+msgid "Are you sure you want to unsubscribe %s from email alerts for %s?"
+msgstr "정말 모든 예약을 일시적으로 중단하겠습니까?"
+
 #. %1$s:  authtypetext | html 
 #. %2$s:  IF ( LibraryNameTitle ) 
 #. %3$s:  LibraryNameTitle | html 
@@ -5674,7 +5680,7 @@ msgstr "모두 제거"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-basket.tt:369
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:583
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:359
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:848
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:847
 #, fuzzy, c-format
 msgid "Select titles to: "
 msgstr "항목 선택 :"
@@ -5810,7 +5816,7 @@ msgstr "%s이 레코드에는 항목이 없습니다.%s "
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-basket.tt:369
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:519
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:583
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:848
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:847
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
 #, fuzzy
 msgid "No item was selected"
@@ -5821,7 +5827,7 @@ msgstr "선택된 구입희망신청이 없습니다"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-basket.tt:369
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1464
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:583
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:848
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:847
 msgid "No tag was specified."
 msgstr "지정된 태그가 없습니다."
 
@@ -5829,7 +5835,7 @@ msgstr "지정된 태그가 없습니다."
 #. SCRIPT
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-basket.tt:369
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:583
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:848
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:847
 msgid "With selected titles: "
 msgstr "선택된 자료:"
 
@@ -9051,9 +9057,8 @@ msgstr "비밀번호를 변경하세요"
 msgid "Your password has been changed "
 msgstr "귀하의 비밀번호가 변경되었습니다 "
 
-#. INPUT type=submit
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-passwd.tt:113
-#, fuzzy
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-passwd.tt:110
+#, fuzzy, c-format
 msgid "Return to my account"
 msgstr "계정 정보 요약으로 돌아가기"
 
@@ -10797,7 +10802,7 @@ msgid "suggestions"
 msgstr "희망자료신청"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:149
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:848
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:847
 #, fuzzy, c-format
 msgid "Sort"
 msgstr "정렬1"
@@ -10974,7 +10979,7 @@ msgstr "검색중"
 #. For the first occurrence,
 #. SCRIPT
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:583
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:848
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:847
 msgid "You must be logged in to create or add to lists"
 msgstr "목록에 새 항목을 생성하거나 추가하기 위해서는 반드시 로그인이 되어 있어야 합니다"
 
@@ -12048,69 +12053,69 @@ msgid "No private lists."
 msgstr "개인 목록이 없습니다."
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:848
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:847
 msgid "Are you sure you want to delete this list?"
 msgstr "정말로 이 목록을 삭제하시겠습니까?"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:848
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:847
 #, fuzzy
 msgid "Are you sure you want to remove sharing? You will no longer have access to the list."
 msgstr "정말로 목록에서 이 항목들을 삭제하시겠습니까?"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:848
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:847
 msgid "Are you sure you want to remove these items from the list?"
 msgstr "정말로 목록에서 이 항목들을 삭제하시겠습니까?"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:848
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:847
 msgid "Are you sure you want to remove this item from the list?"
 msgstr "정말 이 자료들을 리스트에서 삭제하시겠습니까?"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:848
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:847
 #, fuzzy
 msgid "Items on this list:"
 msgstr "이 목록에서 지우기"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:848
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:847
 msgid "No, do not delete"
 msgstr "아니요, 삭제할 수 없습니다"
 
 #. For the first occurrence,
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:848
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:847
 #, fuzzy
 msgid "No, do not remove from list"
 msgstr "아니요, 삭제할 수 없습니다"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:848
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:847
 #, fuzzy
 msgid "No, do not remove sharing"
 msgstr "아니요, 삭제할 수 없습니다"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:848
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:847
 msgid "This list is shared. Other users will lose access to it."
 msgstr ""
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:848
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:847
 msgid "Yes, delete"
 msgstr "네, 삭제합니다"
 
 #. For the first occurrence,
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:848
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:847
 #, fuzzy
 msgid "Yes, remove from list"
 msgstr "목록에서 지우기"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:848
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:847
 #, fuzzy
 msgid "Yes, remove sharing"
 msgstr "공유 지우기"

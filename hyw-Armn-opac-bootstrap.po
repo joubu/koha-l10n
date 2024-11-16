@@ -1,9 +1,9 @@
 # Compendium of hyw.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.05.05.000\n"
+"Project-Id-Version: Koha 24.05.05.001\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-10-26 04:07+0000\n"
+"POT-Creation-Date: 2024-11-16 03:06+0000\n"
 "PO-Revision-Date: 2022-05-01 10:04-0300\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Koha Translation Team\n"
@@ -5078,6 +5078,12 @@ msgstr "Չեղյալ արա բաժանորդագրության ահազանգե�
 msgid "You have not subscribed to email alerts for any subscriptions."
 msgstr "Դու բաժանորդագրվել ես նոր ստացումների մասին էլ փոստով ծանուցումներին։ "
 
+#. SCRIPT
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-alert-subscriptions.tt:101
+#, fuzzy
+msgid "Are you sure you want to unsubscribe %s from email alerts for %s?"
+msgstr "Վսհա՞հ ես որ ցանկանում ես կասեցնել բոլոր պահումները։"
+
 #. %1$s:  authtypetext | html 
 #. %2$s:  IF ( LibraryNameTitle ) 
 #. %3$s:  LibraryNameTitle | html 
@@ -5649,7 +5655,7 @@ msgstr "Մաքրիր բոլորը"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-basket.tt:369
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:583
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:359
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:848
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:847
 #, c-format
 msgid "Select titles to: "
 msgstr "Ընտրիր վերնագրերը "
@@ -5785,7 +5791,7 @@ msgstr "%sԱյս գրառումը չունի նյութեր։%s "
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-basket.tt:369
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:519
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:583
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:848
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:847
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
 #, fuzzy
 msgid "No item was selected"
@@ -5796,7 +5802,7 @@ msgstr "Ոչ մի առաջարկ չի ընտրվել"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-basket.tt:369
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1464
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:583
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:848
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:847
 msgid "No tag was specified."
 msgstr "Ցուցիչը չի սահմանված"
 
@@ -5804,7 +5810,7 @@ msgstr "Ցուցիչը չի սահմանված"
 #. SCRIPT
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-basket.tt:369
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:583
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:848
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:847
 msgid "With selected titles: "
 msgstr "Ընտրված վերնագրերով "
 
@@ -9014,8 +9020,8 @@ msgstr "Դու չես կարող փոխել քո գաղտնաբառը։"
 msgid "Your password has been changed "
 msgstr "Քո գաղտնաբառը փոխված է "
 
-#. INPUT type=submit
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-passwd.tt:113
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-passwd.tt:110
+#, c-format
 msgid "Return to my account"
 msgstr "Վերադարձիր իմ հաշվին"
 
@@ -10751,7 +10757,7 @@ msgid "suggestions"
 msgstr "առաջարկություններ"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:149
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:848
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:847
 #, c-format
 msgid "Sort"
 msgstr "Տեսակավորում"
@@ -10925,7 +10931,7 @@ msgstr "Փնտրում է %s..."
 #. For the first occurrence,
 #. SCRIPT
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:583
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:848
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:847
 msgid "You must be logged in to create or add to lists"
 msgstr "Դու պետք է մուտք գործած լինես Ցուցակ ստեղծելու կամ ավելացնելու համար։"
 
@@ -11997,66 +12003,66 @@ msgid "No private lists."
 msgstr "Չկան մասնավոր ցուցակներ։"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:848
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:847
 msgid "Are you sure you want to delete this list?"
 msgstr "Վստա՞հ ես որ ուզում ես ջնջել այս ցուցակը։"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:848
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:847
 msgid "Are you sure you want to remove sharing? You will no longer have access to the list."
 msgstr "Վստա՞հ ես որ ուզում ես հեռացնել կիսումը։ Դուք այլևս մուտք չեք ունենա ցուցակ:"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:848
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:847
 msgid "Are you sure you want to remove these items from the list?"
 msgstr "Վստա՞հ ես որ ուզում ես հեռացնել այս նյութերը ցուցակից։"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:848
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:847
 msgid "Are you sure you want to remove this item from the list?"
 msgstr "Վսհա՞հ ես որ ցանկանում ես հեռացնել այս նյութը ցուցակից։"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:848
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:847
 msgid "Items on this list:"
 msgstr "Նյութեր ցուցակից։"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:848
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:847
 msgid "No, do not delete"
 msgstr "Ոչ, մի ջնջիր"
 
 #. For the first occurrence,
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:848
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:847
 #, fuzzy
 msgid "No, do not remove from list"
 msgstr "Ոչ, մի ջնջիր"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:848
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:847
 msgid "No, do not remove sharing"
 msgstr "Ոչ, մի հեռացրու կիսումը"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:848
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:847
 msgid "This list is shared. Other users will lose access to it."
 msgstr "Այս ցուցակը համօգտագործվում է: Այլ օգտվողներ կկորցնեն դրան հասանելիությունը:"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:848
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:847
 msgid "Yes, delete"
 msgstr "Այո, ջնջիր"
 
 #. For the first occurrence,
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:848
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:847
 #, fuzzy
 msgid "Yes, remove from list"
 msgstr "Հեռացրու ցուցակից"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:848
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:847
 msgid "Yes, remove sharing"
 msgstr "Այո, հեռացրու համատեղումը"
 

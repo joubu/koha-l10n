@@ -1,9 +1,9 @@
 # Compendium of bg.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.05.05.000\n"
+"Project-Id-Version: Koha 24.05.05.001\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-11-15 13:05+0000\n"
+"POT-Creation-Date: 2024-11-16 03:06+0000\n"
 "PO-Revision-Date: 2024-11-07 09:16+0000\n"
 "Last-Translator: Илиян Дамянов <aioiliyan@gmail.com>\n"
 "Language-Team: Koha Translation Team\n"
@@ -4186,6 +4186,27 @@ msgstr "Отчети"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/rotating_collections/editCollections.tt:17
 #: koha-tmpl/intranet-tmpl/prog/en/modules/rotating_collections/rotatingCollections.tt:10
 #: koha-tmpl/intranet-tmpl/prog/en/modules/rotating_collections/transferCollection.tt:12
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/acqui-search-result.tt:8
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/acqui-search.tt:7
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/checkexpiration.tt:10
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:15
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/result.tt:8
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/routing-preview-slip.tt:9
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/routing-preview.tt:9
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/routing.tt:16
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-collection.tt:14
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-edit.tt:13
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-home.tt:11
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:14
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-add.tt:18
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-batchedit.tt:11
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-bib-search.tt:7
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-detail.tt:18
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-frequencies.tt:15
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-history.tt:10
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-numberpatterns.tt:14
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-renew.tt:15
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/viewalerts.tt:8
 #: koha-tmpl/intranet-tmpl/prog/en/modules/suggestion/suggestion.tt:24
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tags/list.tt:12
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tags/review.tt:17
@@ -4734,6 +4755,8 @@ msgstr "Търсене на поръчки"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/addbooks.tt:10
 #: koha-tmpl/intranet-tmpl/prog/en/modules/labels/result.tt:28
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/member.tt:19
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/result.tt:6
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:12
 msgid "Search results"
 msgstr "Резултати от търсенето"
 
@@ -5758,12 +5781,12 @@ msgstr "Маркер {tag} структура на подполетата"
 msgid "Tag {tag} subfield constraints"
 msgstr "Маркер {tag} ограничения на подполетата"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marc_subfields_structure.tt:345
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marc_subfields_structure.tt:343
 #, perl-brace-format
 msgid "Tag {tag} subfield structure (framework {frameworkcode})"
 msgstr "Маркер {tag} структура на подполетата (рамка {frameworkcode})"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marc_subfields_structure.tt:347
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marc_subfields_structure.tt:345
 #, perl-brace-format
 msgid "Tag {tag} subfield structure (default framework)"
 msgstr "Маркер {tag} структура на подполетата (рамка по подразбиране)"
@@ -7791,7 +7814,7 @@ msgstr "Потвърдете резервациите"
 msgid "Holds"
 msgstr "Резервации"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:1280
+#: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:1279
 msgid "Hold"
 msgid_plural "Holds"
 msgstr[0] "Резервация"
@@ -7857,9 +7880,176 @@ msgstr "Движение на колекцията"
 msgid "Transfer collection '{collection_title}'"
 msgstr "Движение на колекцията '{collection_title}'"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/routing.tt:166
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/acqui-search-result.tt:6
+#, fuzzy
+msgid "Vendor search results"
+msgstr "Резултати от търсене на класификатори"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/acqui-search-result.tt:7
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/acqui-search.tt:6
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/checkexpiration.tt:9
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:14
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/result.tt:7
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/routing-preview-slip.tt:8
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/routing-preview.tt:8
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/routing.tt:15
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-collection.tt:13
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-edit.tt:12
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:13
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-add.tt:17
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-batchedit.tt:10
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-bib-search.tt:6
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-detail.tt:17
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-frequencies.tt:14
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-history.tt:9
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-numberpatterns.tt:13
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-renew.tt:14
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/viewalerts.tt:7
+msgid "Serials"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/acqui-search.tt:5
+#, fuzzy
+msgid "Search for vendor"
+msgstr "Търсене на доставчик {vendor}"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/checkexpiration.tt:8
+#, fuzzy
+msgid "Check expiration"
+msgstr "Проверете дублиране на читател"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/checkexpiration.tt:81
+#, perl-brace-format
+msgid "Your search returned 1 subscription expiring before {date}"
+msgid_plural "Your search returned {count} subscriptions expiring before {date}"
+msgstr[0] ""
+msgstr[1] ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:11
+#, fuzzy, perl-brace-format
+msgid "Claims for {vendor}"
+msgstr "Договори с {vendor}"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:13
+msgid "Claims"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/routing-preview-slip.tt:7
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/routing-preview-slip.tt:19
+#, fuzzy, perl-brace-format
+msgid "Routing slip for {title}"
+msgstr "Подробна информация за {title}"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/routing-preview.tt:6
+#, fuzzy
+msgid "Preview routing list"
+msgstr "Вижте шаблон за известия"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/routing.tt:10
+#, fuzzy
+msgid "New routing list"
+msgstr "Нов читателски списък"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/routing.tt:12
+#, fuzzy
+msgid "Modify routing list"
+msgstr "Редакция на новина"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/routing.tt:176
 msgid "Add recipients"
 msgstr "Добавяне на получатели"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-collection.tt:11
+#, fuzzy
+msgid "Serial collection information"
+msgstr "Информация за том"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-edit.tt:7
+#, fuzzy
+msgid "Serial edition"
+msgstr "Периодични издания номериране"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-home.tt:10
+#, fuzzy, perl-brace-format
+msgid "Serials {biblionumber}"
+msgstr "(Запис #{biblionumber})"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-add.tt:12
+#, fuzzy
+msgid "Modify subscription"
+msgstr "абонамент"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-add.tt:15
+#, fuzzy
+msgid "New subscription"
+msgstr "абонамент"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-batchedit.tt:9
+#, fuzzy
+msgid "Batch edit"
+msgstr "Списък на партиди"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-bib-search.tt:5
+#, fuzzy
+msgid "Catalog search"
+msgstr "Търсене на читател"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-detail.tt:15
+#, fuzzy
+msgid "Subscription details"
+msgstr "Номер на абонамента (вътрешен)"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-frequencies.tt:8
+#, fuzzy
+msgid "New frequency"
+msgstr "Нова валута"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-frequencies.tt:10
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-frequencies.tt:49
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-frequencies.tt:70
+#, fuzzy, perl-brace-format
+msgid "Modify frequency '{description}'"
+msgstr "Редактирайте правилото за подаване '{description}'"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-frequencies.tt:13
+msgid "Frequencies"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-history.tt:7
+#, fuzzy
+msgid "Subscription history"
+msgstr "Списък за маршрутизиране на абонамента за"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-numberpatterns.tt:8
+#, fuzzy
+msgid "New numbering pattern"
+msgstr "Екземплярен номер (вътрешен)"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-numberpatterns.tt:10
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-numberpatterns.tt:40
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-numberpatterns.tt:65
+#, perl-brace-format
+msgid "Modify numbering pattern '{pattern}'"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-numberpatterns.tt:12
+#, fuzzy
+msgid "Numbering patterns"
+msgstr "Брой страници"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-renew.tt:9
+#, fuzzy
+msgid "Renew subscription"
+msgstr "абонамент"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-renew.tt:12
+#, fuzzy
+msgid "Renew subscriptions"
+msgstr "абонамент"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/viewalerts.tt:5
+msgid "Alert subscribers"
+msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/suggestion/suggestion.tt:15
 #, perl-brace-format
@@ -8566,9 +8756,6 @@ msgstr "Други:"
 #~ msgid "Illustrations"
 #~ msgstr "Илюстрации"
 
-#~ msgid "Item number (internal)"
-#~ msgstr "Екземплярен номер (вътрешен)"
-
 #~ msgid "Itemtype"
 #~ msgstr "Вид библиотечен документ"
 
@@ -8578,9 +8765,6 @@ msgstr "Други:"
 #, perl-brace-format
 #~ msgid "Modify system preference '{searchfield}'"
 #~ msgstr "Редактиране на системна настройка '{searchfield}"
-
-#~ msgid "Patron search"
-#~ msgstr "Търсене на читател"
 
 #~ msgctxt "citations"
 #~ msgid "Quotes"

@@ -1,9 +1,9 @@
 # Compendium of fi.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.05.05.000\n"
+"Project-Id-Version: Koha 24.05.05.001\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-10-26 04:07+0000\n"
+"POT-Creation-Date: 2024-11-16 03:06+0000\n"
 "PO-Revision-Date: 2024-11-12 08:16+0000\n"
 "Last-Translator: Anneli Österman <anneli.osterman@koha-suomi.fi>\n"
 "Language-Team: Koha Translation Team\n"
@@ -5073,6 +5073,12 @@ msgstr "Lopeta saapumisilmoituksen tilaus"
 msgid "You have not subscribed to email alerts for any subscriptions."
 msgstr "Et ole tilannut kausijulkaisutilausten saapumisilmoituksia."
 
+#. SCRIPT
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-alert-subscriptions.tt:101
+#, fuzzy
+msgid "Are you sure you want to unsubscribe %s from email alerts for %s?"
+msgstr "Haluatko varmasti keskeyttää varaukset?"
+
 #. %1$s:  authtypetext | html 
 #. %2$s:  IF ( LibraryNameTitle ) 
 #. %3$s:  LibraryNameTitle | html 
@@ -5643,7 +5649,7 @@ msgstr "Tyhjennä kaikki"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-basket.tt:369
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:583
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:359
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:848
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:847
 #, c-format
 msgid "Select titles to: "
 msgstr "Valitse nide listalle: "
@@ -5779,7 +5785,7 @@ msgstr "%sTeoksella ei ole niteitä.%s "
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-basket.tt:369
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:519
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:583
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:848
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:847
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:198
 msgid "No item was selected"
 msgstr "Nimekettä ei valittu"
@@ -5789,7 +5795,7 @@ msgstr "Nimekettä ei valittu"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-basket.tt:369
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1464
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:583
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:848
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:847
 msgid "No tag was specified."
 msgstr "Valintaa ei ole tehty."
 
@@ -5797,7 +5803,7 @@ msgstr "Valintaa ei ole tehty."
 #. SCRIPT
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-basket.tt:369
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:583
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:848
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:847
 msgid "With selected titles: "
 msgstr "Valitut nimekkeet: "
 
@@ -8990,8 +8996,8 @@ msgstr "Et voi vaihtaa salasanaa."
 msgid "Your password has been changed "
 msgstr "Salasana vaihdettu "
 
-#. INPUT type=submit
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-passwd.tt:113
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-passwd.tt:110
+#, c-format
 msgid "Return to my account"
 msgstr "Palaa omiin tietoihini"
 
@@ -10722,7 +10728,7 @@ msgid "suggestions"
 msgstr "ehdotukset"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:149
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:848
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:847
 #, c-format
 msgid "Sort"
 msgstr "Järjestä"
@@ -10895,7 +10901,7 @@ msgstr "Haetaan %s..."
 #. For the first occurrence,
 #. SCRIPT
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:583
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:848
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:847
 msgid "You must be logged in to create or add to lists"
 msgstr "Sinun pitää olla kirjautuneena sisään, jos muokkaat listoja"
 
@@ -11966,66 +11972,66 @@ msgid "No private lists."
 msgstr "Ei yksityisiä listoja."
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:848
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:847
 msgid "Are you sure you want to delete this list?"
 msgstr "Haluatko varmasti poistaa tämän listan?"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:848
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:847
 msgid "Are you sure you want to remove sharing? You will no longer have access to the list."
 msgstr "Haluatko varmasti poistaa jaon? Menetät pääsyoikeuden listaan."
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:848
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:847
 msgid "Are you sure you want to remove these items from the list?"
 msgstr "Haluatko varmasti poistaa nämä nimekkeet listalta?"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:848
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:847
 msgid "Are you sure you want to remove this item from the list?"
 msgstr "Haluatko varmasti poistaa nimekkeen listalta?"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:848
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:847
 msgid "Items on this list:"
 msgstr "Niteet tällä listalla:"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:848
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:847
 msgid "No, do not delete"
 msgstr "Ei, älä poista"
 
 #. For the first occurrence,
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:848
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:847
 #, fuzzy
 msgid "No, do not remove from list"
 msgstr "Ei, älä poista listalta"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:848
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:847
 msgid "No, do not remove sharing"
 msgstr "Älä poista jakoa"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:848
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:847
 msgid "This list is shared. Other users will lose access to it."
 msgstr "Tämä lista on jaettu. Muut käyttäjät menettävät pääsyn listaan."
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:848
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:847
 msgid "Yes, delete"
 msgstr "Kyllä, poista"
 
 #. For the first occurrence,
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:848
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:847
 #, fuzzy
 msgid "Yes, remove from list"
 msgstr "Poista listalta"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:848
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:847
 msgid "Yes, remove sharing"
 msgstr "Poista jako"
 
