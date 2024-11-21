@@ -1,9 +1,9 @@
 # Compendium of fi.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.06.00.063\n"
+"Project-Id-Version: Koha 24.06.00.064\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-11-20 03:02+0000\n"
+"POT-Creation-Date: 2024-11-21 03:03+0000\n"
 "PO-Revision-Date: 2024-10-17 10:01+0000\n"
 "Last-Translator: Anneli Österman <anneli.osterman@koha-suomi.fi>\n"
 "Language-Team: Koha Translation Team\n"
@@ -33,6 +33,15 @@ msgstr "Tilin käyttösumma ylittää jakson budjetoinnin"
 msgid "New budget-parent is beneath budget"
 msgstr "Uusi emobudjetti on alle budjetin"
 
+#: koha-tmpl/intranet-tmpl/prog/js/additem.js:10
+msgid "Form not submitted because of the following problem(s)"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/js/additem.js:14
+#, javascript-format
+msgid "%s item mandatory fields empty"
+msgstr ""
+
 #: koha-tmpl/intranet-tmpl/prog/js/additem.js:31
 #: koha-tmpl/intranet-tmpl/prog/js/additem.js:64
 msgid "Update item"
@@ -43,7 +52,7 @@ msgid "You can't receive any more items"
 msgstr "Et voi vastaanottaa enempää niteitä"
 
 #: koha-tmpl/intranet-tmpl/prog/js/additem.js:105
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/KohaTable.vue:194
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/KohaTable.vue:187
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsShow.vue:655
 msgid "Edit"
 msgstr "Muokkaa"
@@ -58,7 +67,7 @@ msgstr "Muokkaa"
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesShow.vue:17
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/LicensesShow.vue:17
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:25
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/KohaTable.vue:200
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/KohaTable.vue:193
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessingsShow.vue:15
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsShow.vue:104
 msgid "Delete"
@@ -173,6 +182,8 @@ msgstr "Virhe; tietojasi ei ehkä tallennettu"
 #: koha-tmpl/intranet-tmpl/prog/js/ajax.js:35
 #: koha-tmpl/intranet-tmpl/prog/js/datatables.js:20
 #: koha-tmpl/intranet-tmpl/prog/js/letter.js:4
+#: koha-tmpl/intranet-tmpl/prog/js/pages/circulation.js:98
+#: koha-tmpl/intranet-tmpl/prog/js/pages/circulation.js:105
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Dialog.vue:114
 #: koha-tmpl/opac-tmpl/bootstrap/js/datatables.js:21
 msgid "Loading..."
@@ -581,10 +592,31 @@ msgid "Category code can only contain the following characters: letters, numbers
 msgstr "Luokkatunnus voi sisältää ainoastaan seuraavia merkkejä: kirjaimia, numeroita, - ja _."
 
 #: koha-tmpl/intranet-tmpl/prog/js/categories.js:32
-#: koha-tmpl/intranet-tmpl/prog/js/categories.js:110
-#: koha-tmpl/intranet-tmpl/prog/js/categories.js:115
+#: koha-tmpl/intranet-tmpl/prog/js/categories.js:111
+#: koha-tmpl/intranet-tmpl/prog/js/categories.js:116
 msgid "Please choose an enrollment period in months OR by date."
 msgstr "Valitse ilmoittautuminen kuukausissa tai päivämäärän mukaan."
+
+#: koha-tmpl/intranet-tmpl/prog/js/categories.js:124
+#, fuzzy
+msgid "Please select ..."
+msgstr "Ole hyvä ja tee valinta."
+
+#: koha-tmpl/intranet-tmpl/prog/js/categories.js:127
+#, fuzzy
+msgid "All selected"
+msgstr "Valittu"
+
+#: koha-tmpl/intranet-tmpl/prog/js/categories.js:128
+#, fuzzy, javascript-format
+msgid "# of % selected"
+msgstr "Ei valittu"
+
+# Tieto näkyy mm. asiakashaussa, kun hakua vastaavia tietoja ei löytynyt. Tietue-sana on tässä yhteydessä hämäävä, joten muutettu muotoon "tietoja". Se käy muihinkin yhteyksiin, vaikka ei olekaan yhtä tarkka.
+#: koha-tmpl/intranet-tmpl/prog/js/categories.js:129
+#, fuzzy
+msgid "No matches found"
+msgstr "Vastaavia tietueita ei löytynyt"
 
 #: koha-tmpl/intranet-tmpl/prog/js/checkout_renewals_modal.js:13
 #, javascript-format
@@ -769,6 +801,11 @@ msgstr "Avoimia päiviä ei löydy"
 msgid "reason unknown"
 msgstr "tuntematon syy"
 
+#: koha-tmpl/intranet-tmpl/prog/js/checkouts.js:796
+#, fuzzy
+msgid "There are no items to be renewed."
+msgstr "Nimekkeitä ei ole määritelty"
+
 #: koha-tmpl/intranet-tmpl/prog/js/checkouts.js:1080
 msgid "Double click to edit"
 msgstr "Kaksoisnapsauta muokataksesi"
@@ -780,7 +817,7 @@ msgstr "Ratkaise"
 #: koha-tmpl/intranet-tmpl/prog/js/checkouts.js:1133
 #: koha-tmpl/intranet-tmpl/prog/js/tables/bookings.js:100
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesFormImport.vue:107
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/KohaTable.vue:168
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/KohaTable.vue:161
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsShow.vue:400
 msgid "Actions"
 msgstr "Toiminnot"
@@ -841,7 +878,7 @@ msgid "Last"
 msgstr "Viimeinen"
 
 #: koha-tmpl/intranet-tmpl/prog/js/datatables.js:15
-#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:1035
+#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:1042
 #: koha-tmpl/opac-tmpl/bootstrap/js/datatables.js:16
 msgid "No data available in table"
 msgstr "Taulukossa ei ole tietoja"
@@ -926,12 +963,10 @@ msgstr "Excel"
 
 #: koha-tmpl/intranet-tmpl/prog/js/datatables.js:41
 #: koha-tmpl/intranet-tmpl/prog/js/datatables.js:43
-#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:658
-#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:660
+#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:657
+#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:659
 #: koha-tmpl/opac-tmpl/bootstrap/js/datatables.js:61
 #: koha-tmpl/opac-tmpl/bootstrap/js/datatables.js:63
-#: koha-tmpl/opac-tmpl/bootstrap/js/datatables.js:274
-#: koha-tmpl/opac-tmpl/bootstrap/js/datatables.js:276
 msgid "Clear filter"
 msgstr "Tyhjennä suodatin"
 
@@ -968,40 +1003,40 @@ msgstr ""
 msgid "Something went wrong when loading the table."
 msgstr "Jotain meni pieleen taulua ladattaessa."
 
-#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:675
-#: koha-tmpl/opac-tmpl/bootstrap/js/datatables.js:291
+#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:692
 msgid "Columns settings"
 msgstr "Sarakeasetukset"
 
-#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:676
-#: koha-tmpl/opac-tmpl/bootstrap/js/datatables.js:292
+#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:693
 msgid "Columns"
 msgstr "Sarakkeet"
 
-#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:690
-#: koha-tmpl/opac-tmpl/bootstrap/js/datatables.js:306
+#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:707
 msgid "Export or print"
 msgstr "Vie tai tulosta"
 
-#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:691
-#: koha-tmpl/opac-tmpl/bootstrap/js/datatables.js:307
+#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:708
 msgid "Export"
 msgstr "Vie"
 
-#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:702
-#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:703
+#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:719
+#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:720
 msgid "Copy shareable link"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:729
+#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:734
+msgid "Copied!"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:746
 msgid "Configure table"
 msgstr "Määrittele"
 
-#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:730
+#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:747
 msgid "Configure"
 msgstr "Määrittele"
 
-#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:829
+#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:837
 #, javascript-format
 msgid "%s search"
 msgstr "%s haku"
@@ -2119,6 +2154,11 @@ msgstr "Tiedostotyyppi:"
 #: koha-tmpl/intranet-tmpl/prog/js/upload-images.js:182
 msgid "File size:"
 msgstr "Tiedoston koko:"
+
+#: koha-tmpl/intranet-tmpl/prog/js/upload-images.js:214
+#: koha-tmpl/intranet-tmpl/prog/js/upload-images.js:219
+msgid "An error occurred on deleting this image"
+msgstr "Kuvaa poistettaessa tapahtui virhe"
 
 #: koha-tmpl/intranet-tmpl/prog/js/viewlog.js:16
 msgid "View comparison"
@@ -3707,7 +3747,7 @@ msgstr "Ohje"
 msgid "Loading more options..."
 msgstr "Ladataan lisää vaihtoehtoja..."
 
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/KohaTable.vue:206
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/KohaTable.vue:199
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsFormAddItem.vue:91
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsFormAddItems.vue:85
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsShow.vue:674
@@ -4595,9 +4635,6 @@ msgstr "Yhtä tai useampaa tagia ei voida lisätä."
 
 #~ msgid "Agreement user"
 #~ msgstr "Sopimuskäyttäjä"
-
-#~ msgid "An error occurred on deleting this image"
-#~ msgstr "Kuvaa poistettaessa tapahtui virhe"
 
 #~ msgid "Are you sure you want to delete this vendor?"
 #~ msgstr "Haluatko varmasti poistaa tämän toimittajan?"

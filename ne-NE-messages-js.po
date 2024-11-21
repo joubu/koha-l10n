@@ -1,9 +1,9 @@
 # Compendium of ne.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.06.00.063\n"
+"Project-Id-Version: Koha 24.06.00.064\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-11-20 03:02+0000\n"
+"POT-Creation-Date: 2024-11-21 03:03+0000\n"
 "PO-Revision-Date: 2022-05-01 11:00-0300\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Koha Translation Team\n"
@@ -32,6 +32,15 @@ msgstr ""
 msgid "New budget-parent is beneath budget"
 msgstr ""
 
+#: koha-tmpl/intranet-tmpl/prog/js/additem.js:10
+msgid "Form not submitted because of the following problem(s)"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/js/additem.js:14
+#, javascript-format
+msgid "%s item mandatory fields empty"
+msgstr ""
+
 #: koha-tmpl/intranet-tmpl/prog/js/additem.js:31
 #: koha-tmpl/intranet-tmpl/prog/js/additem.js:64
 msgid "Update item"
@@ -42,7 +51,7 @@ msgid "You can't receive any more items"
 msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/js/additem.js:105
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/KohaTable.vue:194
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/KohaTable.vue:187
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsShow.vue:655
 msgid "Edit"
 msgstr ""
@@ -57,7 +66,7 @@ msgstr ""
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesShow.vue:17
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/LicensesShow.vue:17
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:25
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/KohaTable.vue:200
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/KohaTable.vue:193
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessingsShow.vue:15
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsShow.vue:104
 msgid "Delete"
@@ -172,6 +181,8 @@ msgstr ""
 #: koha-tmpl/intranet-tmpl/prog/js/ajax.js:35
 #: koha-tmpl/intranet-tmpl/prog/js/datatables.js:20
 #: koha-tmpl/intranet-tmpl/prog/js/letter.js:4
+#: koha-tmpl/intranet-tmpl/prog/js/pages/circulation.js:98
+#: koha-tmpl/intranet-tmpl/prog/js/pages/circulation.js:105
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Dialog.vue:114
 #: koha-tmpl/opac-tmpl/bootstrap/js/datatables.js:21
 msgid "Loading..."
@@ -574,9 +585,26 @@ msgid "Category code can only contain the following characters: letters, numbers
 msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/js/categories.js:32
-#: koha-tmpl/intranet-tmpl/prog/js/categories.js:110
-#: koha-tmpl/intranet-tmpl/prog/js/categories.js:115
+#: koha-tmpl/intranet-tmpl/prog/js/categories.js:111
+#: koha-tmpl/intranet-tmpl/prog/js/categories.js:116
 msgid "Please choose an enrollment period in months OR by date."
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/js/categories.js:124
+msgid "Please select ..."
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/js/categories.js:127
+msgid "All selected"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/js/categories.js:128
+#, javascript-format
+msgid "# of % selected"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/js/categories.js:129
+msgid "No matches found"
 msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/js/checkout_renewals_modal.js:13
@@ -760,6 +788,10 @@ msgstr ""
 msgid "reason unknown"
 msgstr ""
 
+#: koha-tmpl/intranet-tmpl/prog/js/checkouts.js:796
+msgid "There are no items to be renewed."
+msgstr ""
+
 #: koha-tmpl/intranet-tmpl/prog/js/checkouts.js:1080
 msgid "Double click to edit"
 msgstr ""
@@ -771,7 +803,7 @@ msgstr ""
 #: koha-tmpl/intranet-tmpl/prog/js/checkouts.js:1133
 #: koha-tmpl/intranet-tmpl/prog/js/tables/bookings.js:100
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesFormImport.vue:107
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/KohaTable.vue:168
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/KohaTable.vue:161
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsShow.vue:400
 msgid "Actions"
 msgstr ""
@@ -830,7 +862,7 @@ msgid "Last"
 msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/js/datatables.js:15
-#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:1035
+#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:1042
 #: koha-tmpl/opac-tmpl/bootstrap/js/datatables.js:16
 msgid "No data available in table"
 msgstr ""
@@ -914,12 +946,10 @@ msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/js/datatables.js:41
 #: koha-tmpl/intranet-tmpl/prog/js/datatables.js:43
-#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:658
-#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:660
+#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:657
+#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:659
 #: koha-tmpl/opac-tmpl/bootstrap/js/datatables.js:61
 #: koha-tmpl/opac-tmpl/bootstrap/js/datatables.js:63
-#: koha-tmpl/opac-tmpl/bootstrap/js/datatables.js:274
-#: koha-tmpl/opac-tmpl/bootstrap/js/datatables.js:276
 msgid "Clear filter"
 msgstr ""
 
@@ -953,40 +983,40 @@ msgstr ""
 msgid "Something went wrong when loading the table."
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:675
-#: koha-tmpl/opac-tmpl/bootstrap/js/datatables.js:291
+#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:692
 msgid "Columns settings"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:676
-#: koha-tmpl/opac-tmpl/bootstrap/js/datatables.js:292
+#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:693
 msgid "Columns"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:690
-#: koha-tmpl/opac-tmpl/bootstrap/js/datatables.js:306
+#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:707
 msgid "Export or print"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:691
-#: koha-tmpl/opac-tmpl/bootstrap/js/datatables.js:307
+#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:708
 msgid "Export"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:702
-#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:703
+#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:719
+#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:720
 msgid "Copy shareable link"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:729
+#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:734
+msgid "Copied!"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:746
 msgid "Configure table"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:730
+#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:747
 msgid "Configure"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:829
+#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:837
 #, javascript-format
 msgid "%s search"
 msgstr ""
@@ -2098,6 +2128,11 @@ msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/js/upload-images.js:182
 msgid "File size:"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/js/upload-images.js:214
+#: koha-tmpl/intranet-tmpl/prog/js/upload-images.js:219
+msgid "An error occurred on deleting this image"
 msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/js/viewlog.js:16
@@ -3688,7 +3723,7 @@ msgstr ""
 msgid "Loading more options..."
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/KohaTable.vue:206
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/KohaTable.vue:199
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsFormAddItem.vue:91
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsFormAddItems.vue:85
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsShow.vue:674

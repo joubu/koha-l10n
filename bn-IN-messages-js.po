@@ -1,9 +1,9 @@
 # Compendium of bn.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.06.00.063\n"
+"Project-Id-Version: Koha 24.06.00.064\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-11-20 03:02+0000\n"
+"POT-Creation-Date: 2024-11-21 03:03+0000\n"
 "PO-Revision-Date: 2022-05-01 08:28-0300\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Koha Translation Team\n"
@@ -32,6 +32,15 @@ msgstr "ফান্ড পরিমাণ সময়ের বরাদ্দ
 msgid "New budget-parent is beneath budget"
 msgstr ""
 
+#: koha-tmpl/intranet-tmpl/prog/js/additem.js:10
+msgid "Form not submitted because of the following problem(s)"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/js/additem.js:14
+#, javascript-format
+msgid "%s item mandatory fields empty"
+msgstr ""
+
 #: koha-tmpl/intranet-tmpl/prog/js/additem.js:31
 #: koha-tmpl/intranet-tmpl/prog/js/additem.js:64
 #, fuzzy
@@ -43,7 +52,7 @@ msgid "You can't receive any more items"
 msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/js/additem.js:105
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/KohaTable.vue:194
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/KohaTable.vue:187
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsShow.vue:655
 msgid "Edit"
 msgstr "সংশোধন"
@@ -58,7 +67,7 @@ msgstr "সংশোধন"
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesShow.vue:17
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/LicensesShow.vue:17
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:25
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/KohaTable.vue:200
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/KohaTable.vue:193
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessingsShow.vue:15
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsShow.vue:104
 msgid "Delete"
@@ -177,6 +186,8 @@ msgstr ""
 #: koha-tmpl/intranet-tmpl/prog/js/ajax.js:35
 #: koha-tmpl/intranet-tmpl/prog/js/datatables.js:20
 #: koha-tmpl/intranet-tmpl/prog/js/letter.js:4
+#: koha-tmpl/intranet-tmpl/prog/js/pages/circulation.js:98
+#: koha-tmpl/intranet-tmpl/prog/js/pages/circulation.js:105
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Dialog.vue:114
 #: koha-tmpl/opac-tmpl/bootstrap/js/datatables.js:21
 msgid "Loading..."
@@ -594,10 +605,29 @@ msgid "Category code can only contain the following characters: letters, numbers
 msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/js/categories.js:32
-#: koha-tmpl/intranet-tmpl/prog/js/categories.js:110
-#: koha-tmpl/intranet-tmpl/prog/js/categories.js:115
+#: koha-tmpl/intranet-tmpl/prog/js/categories.js:111
+#: koha-tmpl/intranet-tmpl/prog/js/categories.js:116
 msgid "Please choose an enrollment period in months OR by date."
 msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/js/categories.js:124
+msgid "Please select ..."
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/js/categories.js:127
+#, fuzzy
+msgid "All selected"
+msgstr "% এর মধ্যে % নির্বাচিত"
+
+#: koha-tmpl/intranet-tmpl/prog/js/categories.js:128
+#, fuzzy, javascript-format
+msgid "# of % selected"
+msgstr "% এর মধ্যে % নির্বাচিত"
+
+#: koha-tmpl/intranet-tmpl/prog/js/categories.js:129
+#, fuzzy
+msgid "No matches found"
+msgstr "কোন মিল পাওয়া যায়নি ।"
 
 #: koha-tmpl/intranet-tmpl/prog/js/checkout_renewals_modal.js:13
 #, javascript-format
@@ -803,6 +833,11 @@ msgstr ""
 msgid "reason unknown"
 msgstr "অজানা"
 
+#: koha-tmpl/intranet-tmpl/prog/js/checkouts.js:796
+#, fuzzy
+msgid "There are no items to be renewed."
+msgstr "কোন রেকর্ড নির্বাচন করা হয় নি "
+
 #: koha-tmpl/intranet-tmpl/prog/js/checkouts.js:1080
 msgid "Double click to edit"
 msgstr ""
@@ -814,7 +849,7 @@ msgstr ""
 #: koha-tmpl/intranet-tmpl/prog/js/checkouts.js:1133
 #: koha-tmpl/intranet-tmpl/prog/js/tables/bookings.js:100
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesFormImport.vue:107
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/KohaTable.vue:168
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/KohaTable.vue:161
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsShow.vue:400
 msgid "Actions"
 msgstr "একশনস"
@@ -876,7 +911,7 @@ msgid "Last"
 msgstr "বিগত"
 
 #: koha-tmpl/intranet-tmpl/prog/js/datatables.js:15
-#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:1035
+#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:1042
 #: koha-tmpl/opac-tmpl/bootstrap/js/datatables.js:16
 msgid "No data available in table"
 msgstr "টেবিলে কোন ডেটা উপলব্ধ নেই"
@@ -964,12 +999,10 @@ msgstr "উদ্ধৃতাংশ"
 
 #: koha-tmpl/intranet-tmpl/prog/js/datatables.js:41
 #: koha-tmpl/intranet-tmpl/prog/js/datatables.js:43
-#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:658
-#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:660
+#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:657
+#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:659
 #: koha-tmpl/opac-tmpl/bootstrap/js/datatables.js:61
 #: koha-tmpl/opac-tmpl/bootstrap/js/datatables.js:63
-#: koha-tmpl/opac-tmpl/bootstrap/js/datatables.js:274
-#: koha-tmpl/opac-tmpl/bootstrap/js/datatables.js:276
 #, fuzzy
 msgid "Clear filter"
 msgstr "ফাইল আপলোড করুন"
@@ -1004,45 +1037,45 @@ msgstr ""
 msgid "Something went wrong when loading the table."
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:675
-#: koha-tmpl/opac-tmpl/bootstrap/js/datatables.js:291
+#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:692
 #, fuzzy
 msgid "Columns settings"
 msgstr "ইস্যু সেটিংস"
 
-#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:676
-#: koha-tmpl/opac-tmpl/bootstrap/js/datatables.js:292
+#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:693
 #, fuzzy
 msgid "Columns"
 msgstr "কলম"
 
-#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:690
-#: koha-tmpl/opac-tmpl/bootstrap/js/datatables.js:306
+#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:707
 #, fuzzy
 msgid "Export or print"
 msgstr "রপ্তানি"
 
-#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:691
-#: koha-tmpl/opac-tmpl/bootstrap/js/datatables.js:307
+#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:708
 msgid "Export"
 msgstr "রপ্তানি"
 
-#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:702
-#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:703
+#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:719
+#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:720
 msgid "Copy shareable link"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:729
+#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:734
+msgid "Copied!"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:746
 #, fuzzy
 msgid "Configure table"
 msgstr "নিশ্চিত করুন"
 
-#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:730
+#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:747
 #, fuzzy
 msgid "Configure"
 msgstr "নিশ্চিত করুন"
 
-#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:829
+#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:837
 #, fuzzy, javascript-format
 msgid "%s search"
 msgstr "খুজুন"
@@ -2208,6 +2241,12 @@ msgstr "ফাইলের নাম"
 #, fuzzy
 msgid "File size:"
 msgstr "ফাইলের নাম"
+
+#: koha-tmpl/intranet-tmpl/prog/js/upload-images.js:214
+#: koha-tmpl/intranet-tmpl/prog/js/upload-images.js:219
+#, fuzzy
+msgid "An error occurred on deleting this image"
+msgstr "এই লিস্ট টি বাদ দেয়ার সময় একটি ত্রুটি হয়েছে"
 
 #: koha-tmpl/intranet-tmpl/prog/js/viewlog.js:16
 msgid "View comparison"
@@ -3878,7 +3917,7 @@ msgstr ""
 msgid "Loading more options..."
 msgstr "লোড হচ্ছে...."
 
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/KohaTable.vue:206
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/KohaTable.vue:199
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsFormAddItem.vue:91
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsFormAddItems.vue:85
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsShow.vue:674
@@ -4808,10 +4847,6 @@ msgstr ""
 #, fuzzy, javascript-format
 #~ msgid "%s linked biblio record"
 #~ msgstr "ত্রুতিঃ আমরা এই বিবলিওগ্রাফিক নথিটি খুঁজে পাইনি"
-
-#, fuzzy
-#~ msgid "An error occurred on deleting this image"
-#~ msgstr "এই লিস্ট টি বাদ দেয়ার সময় একটি ত্রুটি হয়েছে"
 
 #, fuzzy
 #~ msgid "Are you sure you want to delete this vendor?"

@@ -1,9 +1,9 @@
 # Compendium of cs.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.06.00.063\n"
+"Project-Id-Version: Koha 24.06.00.064\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-11-20 03:02+0000\n"
+"POT-Creation-Date: 2024-11-21 03:03+0000\n"
 "PO-Revision-Date: 2024-09-07 03:00+0000\n"
 "Last-Translator: DagmarS <dagmar.sikova@seznam.cz>\n"
 "Language-Team: Koha Translation Team\n"
@@ -33,6 +33,15 @@ msgstr "Zvolená velikost fondu přesahuje celkový rozpočet"
 msgid "New budget-parent is beneath budget"
 msgstr "Nový mateřský rozpočet je dílčímrozpočtem tohoto rozpočtu"
 
+#: koha-tmpl/intranet-tmpl/prog/js/additem.js:10
+msgid "Form not submitted because of the following problem(s)"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/js/additem.js:14
+#, javascript-format
+msgid "%s item mandatory fields empty"
+msgstr ""
+
 #: koha-tmpl/intranet-tmpl/prog/js/additem.js:31
 #: koha-tmpl/intranet-tmpl/prog/js/additem.js:64
 msgid "Update item"
@@ -43,7 +52,7 @@ msgid "You can't receive any more items"
 msgstr "Nemůžete přijmout žádné další jednotky"
 
 #: koha-tmpl/intranet-tmpl/prog/js/additem.js:105
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/KohaTable.vue:194
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/KohaTable.vue:187
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsShow.vue:655
 msgid "Edit"
 msgstr "Upravit"
@@ -58,7 +67,7 @@ msgstr "Upravit"
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesShow.vue:17
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/LicensesShow.vue:17
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:25
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/KohaTable.vue:200
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/KohaTable.vue:193
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessingsShow.vue:15
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsShow.vue:104
 msgid "Delete"
@@ -173,6 +182,8 @@ msgstr "Chyba; vaše data nemusela být uložena"
 #: koha-tmpl/intranet-tmpl/prog/js/ajax.js:35
 #: koha-tmpl/intranet-tmpl/prog/js/datatables.js:20
 #: koha-tmpl/intranet-tmpl/prog/js/letter.js:4
+#: koha-tmpl/intranet-tmpl/prog/js/pages/circulation.js:98
+#: koha-tmpl/intranet-tmpl/prog/js/pages/circulation.js:105
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Dialog.vue:114
 #: koha-tmpl/opac-tmpl/bootstrap/js/datatables.js:21
 msgid "Loading..."
@@ -581,10 +592,30 @@ msgid "Category code can only contain the following characters: letters, numbers
 msgstr "Kód kategorie může obsahovat pouze následující znaky: písmena, čísla, - a _."
 
 #: koha-tmpl/intranet-tmpl/prog/js/categories.js:32
-#: koha-tmpl/intranet-tmpl/prog/js/categories.js:110
-#: koha-tmpl/intranet-tmpl/prog/js/categories.js:115
+#: koha-tmpl/intranet-tmpl/prog/js/categories.js:111
+#: koha-tmpl/intranet-tmpl/prog/js/categories.js:116
 msgid "Please choose an enrollment period in months OR by date."
 msgstr "Prosím zvolte délku členství zadáním počtu měsíců NEBO data konce členství."
+
+#: koha-tmpl/intranet-tmpl/prog/js/categories.js:124
+#, fuzzy
+msgid "Please select ..."
+msgstr "Vyberte si prosím."
+
+#: koha-tmpl/intranet-tmpl/prog/js/categories.js:127
+#, fuzzy
+msgid "All selected"
+msgstr "Je vybráno"
+
+#: koha-tmpl/intranet-tmpl/prog/js/categories.js:128
+#, fuzzy, javascript-format
+msgid "# of % selected"
+msgstr "Nevybráno"
+
+#: koha-tmpl/intranet-tmpl/prog/js/categories.js:129
+#, fuzzy
+msgid "No matches found"
+msgstr "Nebyly nalezeny žádné odpovídající záznamy"
 
 #: koha-tmpl/intranet-tmpl/prog/js/checkout_renewals_modal.js:13
 #, javascript-format
@@ -767,6 +798,11 @@ msgstr "Nelze najít otevírací den"
 msgid "reason unknown"
 msgstr "neznámý důvod"
 
+#: koha-tmpl/intranet-tmpl/prog/js/checkouts.js:796
+#, fuzzy
+msgid "There are no items to be renewed."
+msgstr "Nejsou definovány žádné tituly"
+
 #: koha-tmpl/intranet-tmpl/prog/js/checkouts.js:1080
 msgid "Double click to edit"
 msgstr "Upravte dvojitým kliknutím"
@@ -778,7 +814,7 @@ msgstr "Vyřešit"
 #: koha-tmpl/intranet-tmpl/prog/js/checkouts.js:1133
 #: koha-tmpl/intranet-tmpl/prog/js/tables/bookings.js:100
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitlesFormImport.vue:107
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/KohaTable.vue:168
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/KohaTable.vue:161
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsShow.vue:400
 msgid "Actions"
 msgstr "Akce"
@@ -839,7 +875,7 @@ msgid "Last"
 msgstr "Poslední"
 
 #: koha-tmpl/intranet-tmpl/prog/js/datatables.js:15
-#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:1035
+#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:1042
 #: koha-tmpl/opac-tmpl/bootstrap/js/datatables.js:16
 msgid "No data available in table"
 msgstr "Tabulka neobsahuje žádné údaje"
@@ -923,12 +959,10 @@ msgstr "Excel"
 
 #: koha-tmpl/intranet-tmpl/prog/js/datatables.js:41
 #: koha-tmpl/intranet-tmpl/prog/js/datatables.js:43
-#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:658
-#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:660
+#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:657
+#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:659
 #: koha-tmpl/opac-tmpl/bootstrap/js/datatables.js:61
 #: koha-tmpl/opac-tmpl/bootstrap/js/datatables.js:63
-#: koha-tmpl/opac-tmpl/bootstrap/js/datatables.js:274
-#: koha-tmpl/opac-tmpl/bootstrap/js/datatables.js:276
 msgid "Clear filter"
 msgstr "Zrušit filtr"
 
@@ -965,40 +999,40 @@ msgstr ""
 msgid "Something went wrong when loading the table."
 msgstr "Při načítání tabulky se něco pokazilo."
 
-#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:675
-#: koha-tmpl/opac-tmpl/bootstrap/js/datatables.js:291
+#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:692
 msgid "Columns settings"
 msgstr "Nastavení sloupců"
 
-#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:676
-#: koha-tmpl/opac-tmpl/bootstrap/js/datatables.js:292
+#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:693
 msgid "Columns"
 msgstr "Sloupce"
 
-#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:690
-#: koha-tmpl/opac-tmpl/bootstrap/js/datatables.js:306
+#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:707
 msgid "Export or print"
 msgstr "Export nebo tisk"
 
-#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:691
-#: koha-tmpl/opac-tmpl/bootstrap/js/datatables.js:307
+#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:708
 msgid "Export"
 msgstr "Exportovat"
 
-#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:702
-#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:703
+#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:719
+#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:720
 msgid "Copy shareable link"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:729
+#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:734
+msgid "Copied!"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:746
 msgid "Configure table"
 msgstr "Nastavení tabulky"
 
-#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:730
+#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:747
 msgid "Configure"
 msgstr "Nastavit"
 
-#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:829
+#: koha-tmpl/intranet-tmpl/prog/js/datatables.js:837
 #, javascript-format
 msgid "%s search"
 msgstr "%s hledání"
@@ -2118,6 +2152,11 @@ msgstr "Typ souboru:"
 #: koha-tmpl/intranet-tmpl/prog/js/upload-images.js:182
 msgid "File size:"
 msgstr "Velikost souboru:"
+
+#: koha-tmpl/intranet-tmpl/prog/js/upload-images.js:214
+#: koha-tmpl/intranet-tmpl/prog/js/upload-images.js:219
+msgid "An error occurred on deleting this image"
+msgstr "Při odstraňování obrázku se vyskytla chyba"
 
 #: koha-tmpl/intranet-tmpl/prog/js/viewlog.js:16
 msgid "View comparison"
@@ -3723,7 +3762,7 @@ msgstr ""
 msgid "Loading more options..."
 msgstr "Načítání dalších možností..."
 
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/KohaTable.vue:206
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/KohaTable.vue:199
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsFormAddItem.vue:91
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsFormAddItems.vue:85
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsShow.vue:674
@@ -4602,9 +4641,6 @@ msgstr "Nelze přidat jeden nebo více štítků."
 
 #~ msgid "Activate filters"
 #~ msgstr "Zapnout filtry"
-
-#~ msgid "An error occurred on deleting this image"
-#~ msgstr "Při odstraňování obrázku se vyskytla chyba"
 
 #~ msgid "Are you sure you want to delete this vendor?"
 #~ msgstr "Opravdu chcete odstranit tohoto dodavatele?"
