@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Koha 23.11.10.001\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-11-16 04:04+0000\n"
+"POT-Creation-Date: 2024-12-10 05:08+0000\n"
 "PO-Revision-Date: 2024-11-21 16:09+0000\n"
 "Last-Translator: tigran <tigran@flib.sci.am>\n"
 "Language-Team: Koha Translation Team\n"
@@ -632,6 +632,7 @@ msgid "Suspend"
 msgstr "Կասեցնել"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:32
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:43
 #, c-format
 msgid "Modify"
 msgstr "Ձևափոխիր"
@@ -725,7 +726,7 @@ msgstr "Պահպանել"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:246
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-passwd.tt:94
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:163
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:119
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:107
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-review.tt:52
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-sendbasketform.tt:49
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-sendshelfform.tt:47
@@ -1655,7 +1656,6 @@ msgstr "Շտրիխ կոդ"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/modals/checkout.inc:24
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:42
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:103
 #, c-format
 msgid "Due date"
 msgstr "Վերադարձի ամսաթիվ"
@@ -4943,6 +4943,12 @@ msgstr "Չեղարկել էլ․ փոստի ահազանգերը"
 msgid "You have not subscribed to email alerts for any subscriptions."
 msgstr "Դու չեք բաժանորդագրվել էլ փոստով ծանուցումների ահազանգերին։"
 
+#. SCRIPT
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-alert-subscriptions.tt:100
+#, fuzzy
+msgid "Are you sure you want to unsubscribe %s from email alerts for %s?"
+msgstr "Վստա՞հ ես որ ցանկանում ես կասեցնել բոլոր պահումները։"
+
 #. %1$s:  authtypetext | html 
 #. %2$s:  IF ( LibraryNameTitle ) 
 #. %3$s:  LibraryNameTitle | html 
@@ -7248,7 +7254,7 @@ msgid "Any item type"
 msgstr "Ինչ որ նյութի տեսակ"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:148
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:97
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:86
 #, c-format
 msgid "Fulfilled"
 msgstr "Իրականացված"
@@ -7448,7 +7454,6 @@ msgid "Collection library:"
 msgstr "Հավաքածուի գրադարան:"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:203
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:85
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:473
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:882
 #, c-format
@@ -9417,7 +9422,7 @@ msgid "Confirm recalls for: %s (%s)"
 msgstr "Հաստատիր հետկանչերը՝ %s (%s) համար"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:37
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:133
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:121
 #, c-format
 msgid "Recalls have not been enabled. Please contact your library."
 msgstr "Հետկանչերը չեն թույլատրվել։ Կապվիր քո գրադարանի հետ։"
@@ -9472,7 +9477,6 @@ msgid "Place a recall on "
 msgstr "Դիր հետ կանչ "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:70
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:81
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:253
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:878
 #, c-format
@@ -9605,66 +9609,44 @@ msgstr "Ձեր հետկանչերի պատմությունը &rsaquo; %s%s%sԿո
 msgid "Your recalls history"
 msgstr "Քո հետկանչերի պատմությունը"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:61
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:860
-#, c-format
-msgid "Recall date:"
-msgstr "Հետ կանչի ամսաթիվ:"
-
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:68
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:73
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:867
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:872
-#, c-format
-msgid "Expiration:"
-msgstr "Ժամկետի լրացում:"
-
-#. SPAN
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:72
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:77
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:871
-msgid "0000-00-00"
-msgstr "0000-00-00"
-
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:73
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:872
-#, c-format
-msgid "Never expires "
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:66
+#, fuzzy, c-format
+msgid "Never expires"
 msgstr "Անժամկետ "
 
 #. For the first occurrence,
 #. %1$s:  RECALL.library.branchname | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:87
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:76
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:888
 #, c-format
 msgid "In transit to %s"
 msgstr "Տեղափոխման մեջ է դեպի %s"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:89
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:78
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:890
 #, c-format
 msgid "Ready for pickup"
 msgstr "Պատրաստ է վերցնելու համար"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:91
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:80
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:886
 #, c-format
 msgid "Overdue to be returned"
 msgstr "Ժամկետանցը վերադարձման ենթակա է"
 
 #. %1$s:  RECALL.expiration_date | $KohaDates 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:93
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:82
 #, c-format
 msgid "Expired on %s"
 msgstr "Լրանում է %s ին"
 
 #. %1$s:  RECALL.completed_date | $KohaDates 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:95
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:84
 #, c-format
 msgid "Cancelled on %s"
 msgstr "Չեղարկված %s"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:99
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:88
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:474
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:884
 #, c-format
@@ -9672,25 +9654,25 @@ msgid "Requested"
 msgstr "Հարցված"
 
 #. %1$s:  RECALL.checkout.date_due | $KohaDates as_due_date => 1 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:105
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:93
 #, c-format
 msgid "Due to be returned by %s"
 msgstr "Ենթակա է վերադարձի %s"
 
 #. %1$s:  RECALL.expiration_date | $KohaDates 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:107
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:95
 #, c-format
 msgid "Pick up by %s"
 msgstr "Վերցնել %s կողմից"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:130
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:118
 #, c-format
 msgid "No recalls have been made."
 msgstr "Հետկանչներ չեն արվել։"
 
 #. For the first occurrence,
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:144
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:132
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:1074
 msgid "Are you sure you want to remove this recall?"
 msgstr "Վստա՞հ ես որ ցանկանում ես հեռացնել այս հաետկանչը։"
@@ -13245,6 +13227,27 @@ msgstr "Հետ կանչեր "
 #, c-format
 msgid "Item recalled: %s"
 msgstr "Նյութը հետ է կանչված։ %s"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:860
+#, c-format
+msgid "Recall date:"
+msgstr "Հետ կանչի ամսաթիվ:"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:867
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:872
+#, c-format
+msgid "Expiration:"
+msgstr "Ժամկետի լրացում:"
+
+#. SPAN
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:871
+msgid "0000-00-00"
+msgstr "0000-00-00"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:872
+#, c-format
+msgid "Never expires "
+msgstr "Անժամկետ "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:915
 #, c-format

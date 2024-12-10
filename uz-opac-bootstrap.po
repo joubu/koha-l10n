@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Koha 23.11.10.001\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-11-16 04:04+0000\n"
+"POT-Creation-Date: 2024-12-10 05:08+0000\n"
 "PO-Revision-Date: 2022-10-11 04:23+0000\n"
 "Last-Translator: Shvetsova Darya <darya.shveczova.99@bk.ru>\n"
 "Language-Team: none\n"
@@ -635,6 +635,7 @@ msgid "Suspend"
 msgstr ""
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:32
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:43
 #, c-format
 msgid "Modify"
 msgstr ""
@@ -728,7 +729,7 @@ msgstr ""
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:246
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-passwd.tt:94
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:163
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:119
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:107
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-review.tt:52
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-sendbasketform.tt:49
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-sendshelfform.tt:47
@@ -1658,7 +1659,6 @@ msgstr ""
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/modals/checkout.inc:24
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:42
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:103
 #, c-format
 msgid "Due date"
 msgstr ""
@@ -4946,6 +4946,11 @@ msgstr ""
 msgid "You have not subscribed to email alerts for any subscriptions."
 msgstr ""
 
+#. SCRIPT
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-alert-subscriptions.tt:100
+msgid "Are you sure you want to unsubscribe %s from email alerts for %s?"
+msgstr ""
+
 #. %1$s:  authtypetext | html 
 #. %2$s:  IF ( LibraryNameTitle ) 
 #. %3$s:  LibraryNameTitle | html 
@@ -7251,7 +7256,7 @@ msgid "Any item type"
 msgstr ""
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:148
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:97
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:86
 #, c-format
 msgid "Fulfilled"
 msgstr ""
@@ -7451,7 +7456,6 @@ msgid "Collection library:"
 msgstr ""
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:203
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:85
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:473
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:882
 #, c-format
@@ -9420,7 +9424,7 @@ msgid "Confirm recalls for: %s (%s)"
 msgstr ""
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:37
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:133
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:121
 #, c-format
 msgid "Recalls have not been enabled. Please contact your library."
 msgstr ""
@@ -9475,7 +9479,6 @@ msgid "Place a recall on "
 msgstr ""
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:70
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:81
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:253
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:878
 #, c-format
@@ -9608,66 +9611,44 @@ msgstr ""
 msgid "Your recalls history"
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:61
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:860
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:66
 #, c-format
-msgid "Recall date:"
-msgstr ""
-
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:68
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:73
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:867
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:872
-#, c-format
-msgid "Expiration:"
-msgstr ""
-
-#. SPAN
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:72
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:77
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:871
-msgid "0000-00-00"
-msgstr ""
-
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:73
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:872
-#, c-format
-msgid "Never expires "
+msgid "Never expires"
 msgstr ""
 
 #. For the first occurrence,
 #. %1$s:  RECALL.library.branchname | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:87
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:76
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:888
 #, c-format
 msgid "In transit to %s"
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:89
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:78
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:890
 #, c-format
 msgid "Ready for pickup"
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:91
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:80
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:886
 #, c-format
 msgid "Overdue to be returned"
 msgstr ""
 
 #. %1$s:  RECALL.expiration_date | $KohaDates 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:93
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:82
 #, c-format
 msgid "Expired on %s"
 msgstr ""
 
 #. %1$s:  RECALL.completed_date | $KohaDates 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:95
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:84
 #, c-format
 msgid "Cancelled on %s"
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:99
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:88
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:474
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:884
 #, c-format
@@ -9675,25 +9656,25 @@ msgid "Requested"
 msgstr ""
 
 #. %1$s:  RECALL.checkout.date_due | $KohaDates as_due_date => 1 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:105
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:93
 #, c-format
 msgid "Due to be returned by %s"
 msgstr ""
 
 #. %1$s:  RECALL.expiration_date | $KohaDates 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:107
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:95
 #, c-format
 msgid "Pick up by %s"
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:130
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:118
 #, c-format
 msgid "No recalls have been made."
 msgstr ""
 
 #. For the first occurrence,
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:144
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:132
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:1074
 msgid "Are you sure you want to remove this recall?"
 msgstr ""
@@ -13248,6 +13229,27 @@ msgstr ""
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:856
 #, c-format
 msgid "Item recalled: %s"
+msgstr ""
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:860
+#, c-format
+msgid "Recall date:"
+msgstr ""
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:867
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:872
+#, c-format
+msgid "Expiration:"
+msgstr ""
+
+#. SPAN
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:871
+msgid "0000-00-00"
+msgstr ""
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:872
+#, c-format
+msgid "Never expires "
 msgstr ""
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:915

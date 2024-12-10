@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Koha 23.11.10.001\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-11-16 04:04+0000\n"
+"POT-Creation-Date: 2024-12-10 05:08+0000\n"
 "PO-Revision-Date: 2024-09-24 03:08+0000\n"
 "Last-Translator: DagmarS <dagmar.sikova@seznam.cz>\n"
 "Language-Team: Koha Translation Team\n"
@@ -632,6 +632,7 @@ msgid "Suspend"
 msgstr "Pozastavit"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:32
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:43
 #, c-format
 msgid "Modify"
 msgstr "Upravit"
@@ -726,7 +727,7 @@ msgstr "Uložit"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:246
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-passwd.tt:94
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:163
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:119
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:107
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-review.tt:52
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-sendbasketform.tt:49
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-sendshelfform.tt:47
@@ -1657,7 +1658,6 @@ msgstr "Čárový kód"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/modals/checkout.inc:24
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:42
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:103
 #, c-format
 msgid "Due date"
 msgstr "Půjčeno do"
@@ -4949,6 +4949,12 @@ msgstr "Odhlásit se z odběru e-mailových upozornění"
 msgid "You have not subscribed to email alerts for any subscriptions."
 msgstr "Přihlásili jste se k odběru e-mailových upozornění na nová čísla periodik. "
 
+#. SCRIPT
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-alert-subscriptions.tt:100
+#, fuzzy
+msgid "Are you sure you want to unsubscribe %s from email alerts for %s?"
+msgstr "Určitě chcete zrušit všechny rezervace?"
+
 #. %1$s:  authtypetext | html 
 #. %2$s:  IF ( LibraryNameTitle ) 
 #. %3$s:  LibraryNameTitle | html 
@@ -7267,7 +7273,7 @@ msgid "Any item type"
 msgstr "Jakýkoli typ jednotky"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:148
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:97
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:86
 #, c-format
 msgid "Fulfilled"
 msgstr "Splněno"
@@ -7467,7 +7473,6 @@ msgid "Collection library:"
 msgstr "Vyzvednout v: "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:203
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:85
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:473
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:882
 #, c-format
@@ -9449,7 +9454,7 @@ msgid "Confirm recalls for: %s (%s)"
 msgstr "Potvrdit rezervaci pro:%s (%s)"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:37
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:133
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:121
 #, c-format
 msgid "Recalls have not been enabled. Please contact your library."
 msgstr "Přednostní rezervace nejsou aktivní. Prosíme, kontaktujte vaši knihovnu."
@@ -9504,7 +9509,6 @@ msgid "Place a recall on "
 msgstr "Rezervovat "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:70
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:81
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:253
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:878
 #, c-format
@@ -9637,67 +9641,45 @@ msgstr "Vaše historie rezervací &rsaquo; %s%s%sKoha online%s katalog"
 msgid "Your recalls history"
 msgstr "Vaše historie rezervací"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:61
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:860
-#, fuzzy, c-format
-msgid "Recall date:"
-msgstr "Datum prodloužení registrace:"
-
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:68
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:73
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:867
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:872
-#, c-format
-msgid "Expiration:"
-msgstr "Konec platnosti:"
-
-#. SPAN
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:72
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:77
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:871
-msgid "0000-00-00"
-msgstr "0000-00-00"
-
 # Neomezená platnost?
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:73
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:872
-#, c-format
-msgid "Never expires "
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:66
+#, fuzzy, c-format
+msgid "Never expires"
 msgstr "Neomezená platnost "
 
 #. For the first occurrence,
 #. %1$s:  RECALL.library.branchname | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:87
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:76
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:888
 #, fuzzy, c-format
 msgid "In transit to %s"
 msgstr "%s Jednotka je na cestě do "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:89
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:78
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:890
 #, c-format
 msgid "Ready for pickup"
 msgstr "Připraveno k vyzvednutí"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:91
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:80
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:886
 #, fuzzy, c-format
 msgid "Overdue to be returned"
 msgstr "Nenahradit"
 
 #. %1$s:  RECALL.expiration_date | $KohaDates 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:93
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:82
 #, c-format
 msgid "Expired on %s"
 msgstr "Vyprší %s"
 
 #. %1$s:  RECALL.completed_date | $KohaDates 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:95
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:84
 #, c-format
 msgid "Cancelled on %s"
 msgstr "Zrušeno %s"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:99
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:88
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:474
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:884
 #, c-format
@@ -9705,25 +9687,25 @@ msgid "Requested"
 msgstr "Vyžádáno"
 
 #. %1$s:  RECALL.checkout.date_due | $KohaDates as_due_date => 1 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:105
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:93
 #, c-format
 msgid "Due to be returned by %s"
 msgstr ""
 
 #. %1$s:  RECALL.expiration_date | $KohaDates 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:107
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:95
 #, c-format
 msgid "Pick up by %s"
 msgstr "Vyzvednout do %s"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:130
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:118
 #, fuzzy, c-format
 msgid "No recalls have been made."
 msgstr "Nebyla provedena žádná změna."
 
 #. For the first occurrence,
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:144
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:132
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:1074
 msgid "Are you sure you want to remove this recall?"
 msgstr "Opravdu chcete zrušit tuto přednostní rezervaci?"
@@ -13284,6 +13266,28 @@ msgstr "RecallItem "
 #, fuzzy, c-format
 msgid "Item recalled: %s"
 msgstr "Jednotkový záznam %s"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:860
+#, fuzzy, c-format
+msgid "Recall date:"
+msgstr "Datum prodloužení registrace:"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:867
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:872
+#, c-format
+msgid "Expiration:"
+msgstr "Konec platnosti:"
+
+#. SPAN
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:871
+msgid "0000-00-00"
+msgstr "0000-00-00"
+
+# Neomezená platnost?
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:872
+#, c-format
+msgid "Never expires "
+msgstr "Neomezená platnost "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:915
 #, c-format

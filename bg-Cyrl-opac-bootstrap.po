@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Koha 23.11.10.001\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-11-16 04:04+0000\n"
+"POT-Creation-Date: 2024-12-10 05:08+0000\n"
 "PO-Revision-Date: 2024-11-17 03:09+0000\n"
 "Last-Translator: Илиян Дамянов <aioiliyan@gmail.com>\n"
 "Language-Team: Koha Translation Team\n"
@@ -632,6 +632,7 @@ msgid "Suspend"
 msgstr "Изключване"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:32
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:43
 #, c-format
 msgid "Modify"
 msgstr "Промени"
@@ -725,7 +726,7 @@ msgstr "Запази"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:246
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-passwd.tt:94
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:163
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:119
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:107
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-review.tt:52
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-sendbasketform.tt:49
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-sendshelfform.tt:47
@@ -1655,7 +1656,6 @@ msgstr "Баркод"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/modals/checkout.inc:24
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:42
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:103
 #, c-format
 msgid "Due date"
 msgstr "Очаквана дата на връщане"
@@ -4943,6 +4943,12 @@ msgstr "Отпишете се от имейл за абонамент"
 msgid "You have not subscribed to email alerts for any subscriptions."
 msgstr "Не сте се абонирали за известия по имейл за пристигането на нови броеве на периодичните издания."
 
+#. SCRIPT
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-alert-subscriptions.tt:100
+#, fuzzy
+msgid "Are you sure you want to unsubscribe %s from email alerts for %s?"
+msgstr "Сигурни ли сте, че искате да спрете всички резервации?"
+
 #. %1$s:  authtypetext | html 
 #. %2$s:  IF ( LibraryNameTitle ) 
 #. %3$s:  LibraryNameTitle | html 
@@ -7248,7 +7254,7 @@ msgid "Any item type"
 msgstr "Всеки вид библиотечен документ"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:148
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:97
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:86
 #, c-format
 msgid "Fulfilled"
 msgstr "Изпълнено"
@@ -7448,7 +7454,6 @@ msgid "Collection library:"
 msgstr "Колекция на библиотеката:"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:203
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:85
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:473
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:882
 #, c-format
@@ -9417,7 +9422,7 @@ msgid "Confirm recalls for: %s (%s)"
 msgstr "Потвърдете recalls за:%s (%s)"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:37
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:133
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:121
 #, c-format
 msgid "Recalls have not been enabled. Please contact your library."
 msgstr "Отзивите не са включени. Моля, свържете се с библиотеката."
@@ -9472,7 +9477,6 @@ msgid "Place a recall on "
 msgstr "Заявете recall за "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:70
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:81
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:253
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:878
 #, c-format
@@ -9605,66 +9609,44 @@ msgstr "История на recalls &rsaquo; %s%s%sKoha online%s каталог"
 msgid "Your recalls history"
 msgstr "История на recalls"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:61
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:860
-#, c-format
-msgid "Recall date:"
-msgstr "Recall на дата:"
-
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:68
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:73
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:867
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:872
-#, c-format
-msgid "Expiration:"
-msgstr "Валиден до:"
-
-#. SPAN
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:72
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:77
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:871
-msgid "0000-00-00"
-msgstr "0000-00-00"
-
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:73
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:872
-#, c-format
-msgid "Never expires "
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:66
+#, fuzzy, c-format
+msgid "Never expires"
 msgstr "Изтича на "
 
 #. For the first occurrence,
 #. %1$s:  RECALL.library.branchname | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:87
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:76
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:888
 #, c-format
 msgid "In transit to %s"
 msgstr "В процес на прехвърляне до %s"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:89
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:78
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:890
 #, c-format
 msgid "Ready for pickup"
 msgstr "Готово за получаване"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:91
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:80
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:886
 #, c-format
 msgid "Overdue to be returned"
 msgstr "Просрочен за връщане"
 
 #. %1$s:  RECALL.expiration_date | $KohaDates 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:93
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:82
 #, c-format
 msgid "Expired on %s"
 msgstr "Изтича на %s"
 
 #. %1$s:  RECALL.completed_date | $KohaDates 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:95
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:84
 #, c-format
 msgid "Cancelled on %s"
 msgstr "Отменено %s"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:99
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:88
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:474
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:884
 #, c-format
@@ -9672,25 +9654,25 @@ msgid "Requested"
 msgstr "Заявено"
 
 #. %1$s:  RECALL.checkout.date_due | $KohaDates as_due_date => 1 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:105
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:93
 #, c-format
 msgid "Due to be returned by %s"
 msgstr "Подлежи на връщане от %s"
 
 #. %1$s:  RECALL.expiration_date | $KohaDates 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:107
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:95
 #, c-format
 msgid "Pick up by %s"
 msgstr "Вземете от %s"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:130
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:118
 #, c-format
 msgid "No recalls have been made."
 msgstr "Не са направени recalls."
 
 #. For the first occurrence,
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:144
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:132
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:1074
 msgid "Are you sure you want to remove this recall?"
 msgstr "Моля за потвърждение на действието?"
@@ -13245,6 +13227,27 @@ msgstr "Заявки "
 #, c-format
 msgid "Item recalled: %s"
 msgstr "Екземплярa recalled: %s"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:860
+#, c-format
+msgid "Recall date:"
+msgstr "Recall на дата:"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:867
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:872
+#, c-format
+msgid "Expiration:"
+msgstr "Валиден до:"
+
+#. SPAN
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:871
+msgid "0000-00-00"
+msgstr "0000-00-00"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:872
+#, c-format
+msgid "Never expires "
+msgstr "Изтича на "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:915
 #, c-format
