@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 24.05.05.007\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:28-0300\n"
-"PO-Revision-Date: 2024-11-29 03:09+0000\n"
+"PO-Revision-Date: 2024-12-12 03:11+0000\n"
 "Last-Translator: Urszula <matoga@biblos.pk.edu.pl>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: pl-PL\n"
@@ -1383,7 +1383,7 @@ msgstr "ikony typów dokumentów w interfejsie bibliotekarza."
 # Administration > Login options > timeout
 # Administration > Login options
 msgid "admin.pref#timeout# Adding d will specify it in days, e.g. 1d is timeout of one day."
-msgstr "Dodając d czas będzie określony w dniach, np. 1d to brak aktywności jeden dzień."
+msgstr "Dodając d, określisz czas w dniach, np. 1d to brak aktywności jeden dzień."
 
 # Administration > Login options > timeout
 # Administration > Login options
@@ -1909,7 +1909,7 @@ msgstr "Aby określić wiele pól/podpól MARC jako źródło dla powtarzanych z
 # Cataloging > Exporting > BibtexExportAdditionalFields
 # Cataloging > Exporting
 msgid "cataloguing.pref#BibtexExportAdditionalFields# Use '@' ( with quotes ) as the BT_TAG to replace the bibtex record type with a field value of your choosing."
-msgstr "Użyj '@' (z cudzysłowem) jako BT_TAG, żeby zastąpić typ rekordu BibTeX z wybraną wartością pola."
+msgstr "Użyj '@' (z cudzysłowem) jako BT_TAG, żeby zastąpić typ rekordu BibTeX wybraną wartością pola."
 
 # Cataloging > Exporting > BibtexExportAdditionalFields
 # Cataloging > Exporting
@@ -2132,7 +2132,7 @@ msgstr "Nie używaj"
 
 # Cataloging > Importing > MARCOverlayRules
 msgid "cataloguing.pref#MARCOverlayRules# MARC overlay rules for incoming records, to decide which action to take for each field."
-msgstr "reguły pomijania pól MARC dla przychodzących rekordów. Zdecyduj o działaniu dla wybranego pola/podpola."
+msgstr "reguł nadpisywania pól MARC dla przychodzących rekordów, aby decydować o działaniu dla każdego pola."
 
 # Cataloging > Importing > MARCOverlayRules
 # Cataloging > Display
@@ -2341,7 +2341,7 @@ msgstr "Aby określić wiele pól/podpól MARC jako źródło dla powtarzanych z
 # Cataloging > Exporting > RisExportAdditionalFields
 # Cataloging > Exporting
 msgid "cataloguing.pref#RisExportAdditionalFields# Use of TY ( record type ) as a key will <em>replace</em> the default TY with the field value of your choosing."
-msgstr "Użyj TY (typ rekordu), aby <em>zastąpić</em> domyślne TY z wybraną wartością pola."
+msgstr "Użyj TY (typ rekordu), aby <em>zastąpić</em> domyślne TY wybraną wartością pola."
 
 # Cataloging > Exporting > RisExportAdditionalFields
 # Cataloging > Exporting
@@ -4109,15 +4109,13 @@ msgstr "<br>OSTRZEŻENIE— To ustawienie będzie działać, tylko jeżeli Defau
 
 # Circulation > Checkout policy > DefaultLongOverdueLostValue
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverduePatronCategories# Set the default patron categories to <i>not</i> receive overdues to"
-msgstr "Domyślnie, ustaw wartość LOST w egzemplarzu na"
+msgstr "Ustaw domyślne kategorie użytkowników, które <i>nie</i> będą brane pod uwagę przy przetwarzaniu przetrzymywanych egzemplarzy"
 
 # Circulation > Checkout policy > DefaultLongOverdueLostValue
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverduePatronCategories# Set the default patron categories to receive overdues to"
-msgstr "Domyślnie, ustaw wartość LOST w egzemplarzu na"
+msgstr "Ustaw domyślne kategorie użytkowników, które będą brane pod uwagę przy przetwarzaniu przetrzymywanych egzemplarzy"
 
 # Circulation > Checkout policy > DefaultLongOverdueSkipLostStatuses
 # Circulation > Checkout policy
@@ -7591,7 +7589,6 @@ msgstr "Wyświetlaj informacje"
 
 # Enhanced content > Syndetics > SyndeticsSeries
 # Enhanced content > Syndetics
-#, fuzzy
 msgid "enhanced_content.pref#SyndeticsSeries# information on other titles in a series from Syndetics on the record detail pages on the OPAC."
 msgstr "z Syndetics o innych książkach z tej samej serii w widoku standardowym w OPAC."
 
@@ -8846,19 +8843,17 @@ msgstr "<strong>UWAGA:</strong>Obecnie można używać następujących kodów - 
 
 # OPAC > Features > OPACAuthorIdentifiers
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OPACAuthorIdentifiersAndInformation# Activity (372$a$s$t)"
-msgstr "Wyświetlaj identyfikatory"
+msgstr "Obszar działalności (372$a$s$t)"
 
 # OPAC > Features > OPACAuthorIdentifiers
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OPACAuthorIdentifiersAndInformation# Address (371$a$b$d$e)"
-msgstr "Nie wyświetlaj identyfikatorów"
+msgstr "Adres (371$a$b$d$e)"
 
 # OPAC > Features > OPACAuthorIdentifiersAndInformation
 msgid "opac.pref#OPACAuthorIdentifiersAndInformation# Associated group (373$a$s$t$u$v$0)"
-msgstr ""
+msgstr "Powiązana grupa (373$a$s$t$u$v$0)"
 
 # OPAC > Features > OPACAuthorIdentifiers
 # OPAC > Appearance
@@ -8867,39 +8862,33 @@ msgstr "Wyświetlaj te informacje o autorach i innych twórcach na stronach szcz
 
 # OPAC > Features > OPACAuthorIdentifiers
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OPACAuthorIdentifiersAndInformation# Electronic mail address (371$m)"
-msgstr "Nie wyświetlaj identyfikatorów"
+msgstr "Adres poczty elektronicznej (371$m)"
 
 # OPAC > Features > OPACAuthorIdentifiers
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OPACAuthorIdentifiersAndInformation# Identifiers (024$2$a)"
-msgstr "Wyświetlaj identyfikatory"
+msgstr "Identyfikatory (024$2$a)"
 
 # OPAC > Features > OPACAuthorIdentifiers
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OPACAuthorIdentifiersAndInformation# Occupation (374$a$s$t$u$v$0)"
-msgstr "Nie wyświetlaj identyfikatorów"
+msgstr "Zawód (374$a$s$t$u$v$0)"
 
 # OPAC > Features > OPACAuthorIdentifiers
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OPACAuthorIdentifiersAndInformation# Place of birth (370$a)"
-msgstr "Nie wyświetlaj identyfikatorów"
+msgstr "Miejsce urodzenia (370$a)"
 
 # OPAC > Features > OPACAuthorIdentifiers
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OPACAuthorIdentifiersAndInformation# Place of death (370$b)"
-msgstr "Nie wyświetlaj identyfikatorów"
+msgstr "Miejsce śmierci (370$b)"
 
 # OPAC > Features > OPACAuthorIdentifiers
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OPACAuthorIdentifiersAndInformation# URI (371$u)"
-msgstr "Wyświetlaj identyfikatory"
+msgstr "URI (371$u)"
 
 # OPAC > Appearance > OPACBaseURL
 # OPAC > Appearance
@@ -8993,7 +8982,6 @@ msgstr "jako motyw awaryjny w OPAC."
 
 # OPAC > Policy > OPACFineNoRenewals
 # OPAC > Policy
-#, fuzzy
 msgid "opac.pref#OPACFineNoRenewals# Only allow patrons to renew their own checkouts on the OPAC if they have less than"
 msgstr "Zezwalaj na prolongatę przez OPAC wyłącznie użytkownikom, którzy mają mniej niż"
 
@@ -12232,9 +12220,8 @@ msgstr "w polu numeru karty na ekranie dodawania nowego użytkownika, następny 
 
 # Patrons > Patron relationships > borrowerRelationship
 # Patrons > Patron relationships
-#, fuzzy
 msgid "patrons.pref#borrowerRelationship# (input multiple choices separated by |, leave a | at the end to allow for librarians to leave it blank)."
-msgstr "(oddziel wybory znakiem |). Pozostaw puste, jeśli chcesz wyłączyć opcję."
+msgstr "(oddziel wybory znakiem |, zostaw | na końcu, aby pozwolić bibliotekarzom na pozostawienie pustego pola)."
 
 # Patrons > Patron relationships > borrowerRelationship
 # Patrons > Patron relationships
@@ -12253,9 +12240,8 @@ msgstr "Nie zezwalaj"
 
 # Patrons > General > intranetreadinghistory
 # Patrons > General
-#, fuzzy
 msgid "patrons.pref#intranetreadinghistory# staff to access a patron's checkout history (checkout history is still stored, regardless of staff being allowed access or not)."
-msgstr "bibliotekarzowi na dostęp do historii wypożyczeń i zamówień użytkowników (historia jest przechowywana, niezależnie od zaznaczonej opcji)."
+msgstr "bibliotekarzowi na dostęp do historii wypożyczeń (historia jest przechowywana, niezależnie od zaznaczonej opcji)."
 
 # Patrons > Security > minPasswordLength
 # Patrons > Security
@@ -14305,21 +14291,18 @@ msgstr "Użyj"
 
 # OPAC > Policy > OpacRenewalBranch
 # OPAC > Policy
-#, fuzzy
 msgid "web_services.pref#RESTAPIRenewalBranch# as branchcode to store in the statistics table."
-msgstr "jako kod biblioteki/filii, który zostanie zapisany w statistics table."
+msgstr "jako kodu biblioteki/filii, który zostanie zapisany w tabeli statistics."
 
 # OPAC > Policy > OpacRenewalBranch
 # OPAC > Policy
-#, fuzzy
 msgid "web_services.pref#RESTAPIRenewalBranch# the item's home library"
 msgstr "biblioteki, z której pochodzi egzemplarz"
 
 # Web services > REST API > RESTPublicAPI
 # Web services > REST API
-#, fuzzy
 msgid "web_services.pref#RESTAPIRenewalBranch# the library of the API user"
-msgstr " /public namespace API."
+msgstr "biblioteki użytkownika API"
 
 # OPAC > Policy > OpacRenewalBranch
 # OPAC > Policy
