@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 23.11.10.003\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:13-0300\n"
-"PO-Revision-Date: 2024-12-15 03:12+0000\n"
+"PO-Revision-Date: 2024-12-17 03:59+0000\n"
 "Last-Translator: mathsaby <mathsabypro@gmail.com>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: fr-FR\n"
@@ -3933,7 +3933,7 @@ msgstr "Ne pas autoriser"
 # Circulation > Holds policy > AllowHoldItemTypeSelection
 # Circulation > Holds policy
 msgid "circulation.pref#AllowHoldItemTypeSelection# hold fulfillment to be limited by item type."
-msgstr "à limiter par type de document l'exécution des réservations."
+msgstr "à satisfaire les réservations selon le type de document."
 
 # Circulation > Holds policy > AllowHoldPolicyOverride
 # Circulation > Holds policy
@@ -3963,7 +3963,7 @@ msgstr "Interdire"
 # Circulation > Holds policy > AllowHoldsOnDamagedItems
 # Circulation > Holds policy
 msgid "circulation.pref#AllowHoldsOnDamagedItems# hold requests to be placed on and filled by damaged items."
-msgstr "les demandes de réservation sur les exemplaires endommagés."
+msgstr "les demandes et la satisfaction des réservations sur les exemplaires endommagés."
 
 # Circulation > Holds policy > AllowHoldsOnPatronsPossessions
 # Circulation > Holds policy
@@ -4063,7 +4063,7 @@ msgstr "Ne pas autoriser"
 # Circulation > Holds policy > AllowRenewalIfOtherItemsAvailable
 # Circulation > Holds policy
 msgid "circulation.pref#AllowRenewalIfOtherItemsAvailable# a patron to renew an item with unfilled holds if other available items can fill that hold."
-msgstr "un adhérent à renouveler un exemplaire ayant des réservations en attente si d'autres exemplaires disponibles peuvent satisfaire cette réservation."
+msgstr "un adhérent de renouveler un exemplaire ayant des réservations en attente si d'autres exemplaires disponibles peuvent satisfaire cette réservation."
 
 # Circulation > Checkout policy > AllowRenewalLimitOverride
 # Circulation > Checkout policy
@@ -4450,7 +4450,7 @@ msgstr "Ne pas permettre"
 # Circulation > Checkout policy > AutomaticItemReturn
 # Circulation > Checkout policy
 msgid "circulation.pref#AutomaticCheckinAutoFill# holds to be automatically filled after being automatically checked in."
-msgstr "aux réservations d'être automatiquement remplies lors d'un retour automatique."
+msgstr "aux réservations d'être automatiquement satisfaites lors d'un retour automatique."
 
 # Circulation > Checkin policy > AutomaticConfirmTransfer
 # Circulation > Checkout policy
@@ -5078,7 +5078,7 @@ msgstr "Ne pas permettre"
 # Circulation > Holds policy > ExpireReservesMaxPickUpDelay
 # Circulation > Holds policy
 msgid "circulation.pref#ExpireReservesMaxPickUpDelay# Send email notification of the new hold filled with a canceled item to"
-msgstr "Envoyer une notification par courriel pour la nouvelle réservation remplie avec un exemplaire annulé à"
+msgstr "Envoyer une notification par courriel pour indiquer qu'une nouvelle réservation a été satisfaite pour l'exemplaire dont la réservation a été annulé à"
 
 # Circulation > Holds policy > ExpireReservesMaxPickUpDelay
 # Circulation > Holds policy
@@ -5228,17 +5228,17 @@ msgstr "seulement si tous les exemplaires sont en prêt et que la notice a déj�
 # Circulation > Checkin policy > HoldsAutoFill
 # Circulation > Checkin policy
 msgid "circulation.pref#HoldsAutoFill# Do"
-msgstr "Remplir"
+msgstr "Satisfaire"
 
 # Circulation > Checkin policy > HoldsAutoFill
 # Circulation > Checkin policy
 msgid "circulation.pref#HoldsAutoFill# Don't"
-msgstr "Ne pas remplir"
+msgstr "Ne pas satisfaire"
 
 # Circulation > Checkin policy > HoldsAutoFill
 # Circulation > Checkin policy
 msgid "circulation.pref#HoldsAutoFill# automatically fill holds instead of asking the librarian."
-msgstr "automatiquement les réservations au lieu de demander au bibliothécaire."
+msgstr "automatiquement les réservations au lieu de demander au bibliothécaire de confirmer manuellement."
 
 # Circulation > Checkin policy > HoldsAutoFillPrintSlip
 # Circulation > Checkin policy
@@ -5253,7 +5253,7 @@ msgstr "Ne pas afficher"
 # Circulation > Checkin policy > HoldsAutoFillPrintSlip
 # Circulation > Checkin policy
 msgid "circulation.pref#HoldsAutoFillPrintSlip# automatically display the hold slip dialog for auto-filled holds."
-msgstr "automatiquement la boîte de dialogue des réservations pour les réservations remplies automatiquement."
+msgstr "automatiquement la boîte de dialogue d'impression du ticket de réservation pour les réservations satisfaites automatiquement."
 
 # Circulation > Checkin policy > HoldsNeedProcessingSIP
 # Circulation > Checkin policy
@@ -5272,7 +5272,7 @@ msgstr "automatiquement les réservations si l'exemplaire attendu est rendu par 
 
 # Circulation > Holds policy > HoldsQueuePrioritizeBranch
 msgid "circulation.pref#HoldsQueuePrioritizeBranch# The holds queue should prioritize filling a hold by matching the patron's home library with an item having a matching"
-msgstr "La file d'attente des réservations doit donner la priorité à l'attribution d'une réservation en faisant correspondre la bibliothèque de rattachement de l'adhérent avec un exemplaire ayant une correspondance"
+msgstr "La file d'attente des réservations doit satisfaire les réservations en priorisant la correspondance entre la bibliothèque de rattachement de l'adhérent et"
 
 # Circulation > Checkout policy > HomeOrHoldingBranch
 # Circulation > Checkout policy
@@ -5494,7 +5494,7 @@ msgstr "la bibliothèque de retrait"
 # Circulation > Holds policy > LocalHoldsPriority
 # Circulation > Holds policy
 msgid "circulation.pref#LocalHoldsPriority# priority for filling holds to patrons whose"
-msgstr "la priorité d'attribution des réservations aux adhérents dont la bibliothèque"
+msgstr "la priorité de satisfaction des réservations aux adhérents dont la bibliothèque"
 
 # Circulation > Checkout policy > MarkLostItemsAsReturned
 # Circulation > Checkout policy
@@ -5554,7 +5554,7 @@ msgstr "[% local_currency %] d'amendes."
 # Circulation > Checkout policy > NoIssuesChargeGuarantorsWithGuarantees
 # Circulation > Checkout policy
 msgid "circulation.pref#NoIssuesChargeGuarantorsWithGuarantees# Prevent a patron from checking out if the patron has guarantors and those guarantor's guarantees owing in total more than"
-msgstr "Empêcher un adhérent d'emprunter s'il a des garanties ou si ses garants ont des garanties devant un total de plus de"
+msgstr "Empêcher les utilisateurs d'emprunter si les autres personnes à charge de leur garant doivent collectivement plus de"
 
 # Circulation > Checkout policy > NoIssuesChargeGuarantorsWithGuarantees
 # Circulation > Checkout policy
@@ -6401,7 +6401,7 @@ msgstr "Ne jamais piéger les exemplaires avec une valeur autorisée <a href=\"/
 # Circulation > Checkin policy > SkipHoldTrapOnNotForLoanValue
 # Circulation > Checkin policy
 msgid "circulation.pref#SkipHoldTrapOnNotForLoanValue# to fill holds."
-msgstr "pour remplir les réservations."
+msgstr "pour la satisfaction des réservations."
 
 # Circulation > Interface > SpecifyDueDate
 # Circulation > Interface
@@ -6631,7 +6631,7 @@ msgstr "Retenir"
 # Circulation > Checkin policy > TrapHoldsOnOrder
 # Circulation > Checkin policy
 msgid "circulation.pref#TrapHoldsOnOrder# items that are not for loan but holdable ( notforloan < 0 ) to fill holds."
-msgstr "les exemplaires non empruntables mais réservables (statut < 0) pour remplir les réservations."
+msgstr "les exemplaires non empruntables mais réservables (statut < 0) pour satisfaire les réservations."
 
 # Circulation > Checkout policy > UnseenRenewals
 # Circulation > Holds policy
@@ -6974,7 +6974,7 @@ msgstr "Utiliser"
 # Circulation > Checkout policy > UseTransportCostMatrix
 # Circulation > Checkout policy
 msgid "circulation.pref#UseTransportCostMatrix# the transport cost matrix for calculating optimal holds filling between libraries."
-msgstr "la matrice de coût de transport pour optimiser le calcul des réservations entre sites."
+msgstr "la matrice des frais de transport pour le calcul de la satisfaction optimale des réservations entre les bibliothèques."
 
 # Circulation > Interface > WaitingNotifyAtCheckin
 # Circulation > Interface
@@ -12903,7 +12903,7 @@ msgstr "patrons.pref#borrowerRelationship# (saisir les différents choix sépar�
 # Patrons > Patron relationships > borrowerRelationship
 # Patrons > Patron relationships
 msgid "patrons.pref#borrowerRelationship# Guarantors can be the following of those they guarantee:"
-msgstr "Les garants peuvent avoir les liens (de parenté p. ex.) suivants avec leur garanti :"
+msgstr "Les garants peuvent avoir les liens (de parenté p. ex.) suivants avec leur personne à charge :"
 
 # Patrons > General > intranetreadinghistory
 # Patrons > General
