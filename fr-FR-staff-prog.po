@@ -4,8 +4,8 @@ msgstr ""
 "Project-Id-Version: Koha 23.11.10.005\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-12-19 03:34+0000\n"
-"PO-Revision-Date: 2024-12-25 03:13+0000\n"
-"Last-Translator: Marion_D <marion.durand@biblibre.com>\n"
+"PO-Revision-Date: 2024-12-31 10:59+0000\n"
+"Last-Translator: mathsaby <mathsabypro@gmail.com>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: fr-FR\n"
 "MIME-Version: 1.0\n"
@@ -4278,9 +4278,9 @@ msgid "The budget is locked, fund creation is not possible."
 msgstr "Le budget est verrouillé, la création d'une ligne budgétaire n'est pas possible."
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/blocking_errors.inc:25
-#, fuzzy, c-format
+#, c-format
 msgid "Necessary Elasticsearch packages are not installed on your server. Please contact your server admin if you wish to configure Elasticsearch."
-msgstr "Les paquets Elasticsearch nécessaires ne sont pas installés sur votre serveur. Veuillez contacter l'administrateur de votre serveur si vous souhaitez configurer Elasticsearch"
+msgstr "Des paquets nécessaires à Elasticsearch ne sont pas installés sur votre serveur. Veuillez contacter l'administrateur de votre serveur si vous souhaitez configurer Elasticsearch"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/blocking_errors.inc:27
 #, c-format
@@ -4290,7 +4290,7 @@ msgstr "Vous n'avez pas la permission suffisante pour continuer."
 #: koha-tmpl/intranet-tmpl/prog/en/includes/blocking_errors.inc:29
 #, c-format
 msgid "MARC field not added to MARC bibliographic framework. MARC tag already exists in framework."
-msgstr ""
+msgstr "Champ MARC non ajouté à la grille. Le champ existe déjà dans la grille."
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/branch-selector.inc:3
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers.inc:225
@@ -30222,9 +30222,9 @@ msgid "Initial float: "
 msgstr "Fonds de caisse initial : "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/cash_registers.tt:163
-#, fuzzy, c-format
+#, c-format
 msgid "Filter by library:"
-msgstr "Filtrer par site"
+msgstr "Filtrer par bibliothèque :"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/cash_registers.tt:175
 #: koha-tmpl/intranet-tmpl/prog/en/modules/auth.tt:178
@@ -45868,9 +45868,9 @@ msgstr "Réservation trouvée&nbsp;: "
 #. %1$s:  SWITCH patron.primary_contact_method 
 #. %2$s:  CASE 'phone' 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:846
-#, fuzzy, c-format
+#, c-format
 msgid "Main contact method: %s %s "
-msgstr "Méthode de contact principal : "
+msgstr "Méthode de contact principale : %s%s "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:849
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:824
@@ -49831,9 +49831,8 @@ msgstr "Cet adhérent n'est abonné aux alertes par courriel pour aucun abonneme
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/alert-subscriptions.tt:103
-#, fuzzy
 msgid "Are you sure you want to unsubscribe %s from email alerts for %s?"
-msgstr "Voulez-vous vraiment retirer ces exemplaires de tous les cours ?"
+msgstr "Voulez-vous vraiment vous désinscrire %s des alertes par courriel pour %s ?"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/apikeys.tt:28
 #, c-format
@@ -50232,9 +50231,9 @@ msgstr "Il n'y a pas de demandes de quitus en attente."
 #. %5$s:  IF errors.upload_failed 
 #. %6$s:  END 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/files.tt:47
-#, fuzzy, c-format
+#, c-format
 msgid "%sThe file you are attempting to upload has no contents.%s %sYou did not select a file to upload.%s %sThe upload failed. More information may be in the system logs.%s "
-msgstr "%sLe fichier que vous essayez de télécharger est vide.%s %sVous n'avez pas sélectionné de fichier à télécharger.%s %sParamètre de script invalide ou manquant.%s"
+msgstr "%sLe fichier que vous essayez de télécharger est vide.%s %sVous n'avez pas sélectionné de fichier à télécharger.%s %sL'import a échoué. Des informations complémentaires peuvent être présentes dans les logs du système.%s "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/files.tt:82
 #, c-format
@@ -50926,7 +50925,7 @@ msgstr "Impossible de supprimer le(s) garant(s). Un adhérent enfant a besoin d'
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:196
 #, c-format
 msgid "Guarantor relationship cannot be left blank according to configuration."
-msgstr ""
+msgstr "Selon la configuration la relation au garant ne peut pas rester vide."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:205
 #, c-format
@@ -58146,15 +58145,13 @@ msgstr "Il n'y a pas de réservation pour ce titre. "
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:1309
-#, fuzzy
 msgid "- Please select a pickup location for the item"
-msgstr "Sélectionner au moins un élément."
+msgstr "- Sélectionnez au moins un site de retrait pour l'exemplaire"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:1309
-#, fuzzy
 msgid "- Please select a pickup location for this hold"
-msgstr "- Sélectionner le document à réserver"
+msgstr "- Sélectionnez un site de retrait pour cette réservation"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:1309
@@ -67496,9 +67493,9 @@ msgstr "\", \"dt_sortby\": %s\""
 #. %49$s: ~ To.json(action_block) | $raw ~
 #. %50$s: ~ END ~
 #: koha-tmpl/intranet-tmpl/prog/en/modules/virtualshelves/tables/shelves_results.tt:23
-#, fuzzy, c-format
+#, c-format
 msgid "\"%s, \"dt_created_on\": \"%s\", \"dt_modification_time\": \"%s\", \"dt_action\": \"%s\" }%s,%s %s ] } %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s%s%s%s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s "
-msgstr "%s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s%s%s %s %s %s %s %s [%%- span_start = '"
+msgstr "\"%s, \"dt_created_on\": \"%s\", \"dt_modification_time\": \"%s\", \"dt_action\": \"%s\" }%s,%s %s ] } %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s%s%s%s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s "
 
 #: koha-tmpl/intranet-tmpl/prog/en/xslt/compact.xsl:15
 #, c-format
