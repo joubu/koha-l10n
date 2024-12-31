@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 24.12.00.002\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-12-24 03:02+0000\n"
-"PO-Revision-Date: 2024-12-31 15:07+0000\n"
+"PO-Revision-Date: 2025-01-01 03:00+0000\n"
 "Last-Translator: Aude Charillon <aude.charillon@ptfs-europe.com>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: en-GB\n"
@@ -673,7 +673,7 @@ msgstr "From a staged file"
 #: koha-tmpl/intranet-tmpl/prog/en/includes/acquisitions-add-to-basket.inc:20
 #, c-format
 msgid "From titles with highest hold ratios"
-msgstr "From titles with highest reserve ratios"
+msgstr "From titles with highest reservation ratios"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/acquisitions-add-to-basket.inc:24
 #, c-format
@@ -4568,7 +4568,7 @@ msgstr "At least one item is checked out on bibliographic record %s."
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/batch_biblio_record_deletion.inc:36
 #, c-format
 msgid "Bibliographic record %s was not deleted. A hold could not be canceled (reserve_id %s)."
-msgstr ""
+msgstr "Bibliographic record %s was not deleted. A reservation could not be cancelled (reserve_id %s)."
 
 #. %1$s:  m.biblionumber | html 
 #. %2$s:  m.itemnumber | html 
@@ -4619,9 +4619,9 @@ msgid "Bibliographic record %s has successfully been modified."
 msgstr "Bibliographic record %s has successfully been modified."
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/batch_hold_cancel.inc:6
-#, fuzzy, c-format
+#, c-format
 msgid "All holds have successfully been cancelled! "
-msgstr "The order has been successfully canceled."
+msgstr "All reservations have successfully been cancelled! "
 
 #. %1$s:  report.total_success | html 
 #. %2$s:  report.total_holds | html 
@@ -4631,9 +4631,9 @@ msgid "%s / %s holds have successfully been modified. Some errors occurred."
 msgstr "%s / %s reservations have successfully been modified. Some errors occurred."
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/batch_hold_cancel.inc:32
-#, fuzzy, c-format
+#, c-format
 msgid "Hold on "
-msgstr "Reservation found: "
+msgstr "Reservation on "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/batch_hold_cancel.inc:32
 #: koha-tmpl/intranet-tmpl/prog/en/modules/course_reserves/add_items-step2.tt:51
@@ -4778,9 +4778,9 @@ msgid "All eHolding titles have been created successfully! "
 msgstr "All eHolding titles have been created successfully! "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/create_eholdings_from_biblios.inc:9
-#, fuzzy, c-format
+#, c-format
 msgid "No eHolding titles have been created. An error occurred. "
-msgstr "Bibliographic information"
+msgstr "No eHolding titles have been created. An error occurred. "
 
 #. %1$s:  report.total_success | html 
 #. %2$s:  report.total_records | html 
@@ -4812,7 +4812,7 @@ msgstr "resource #%s"
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/create_eholdings_from_biblios.inc:36
 #, c-format
 msgid "eHolding title cannot be created from bibliographic record #%s, encountered the following error: %s."
-msgstr ""
+msgstr "eHolding title cannot be created from bibliographic record #%s, encountered the following error: %s."
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/erm_sushi_harvester.inc:11
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/erm_sushi_harvester.inc:56
@@ -5180,9 +5180,9 @@ msgid "Record IDs:"
 msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/update_holds_queue_for_biblios.inc:6
-#, fuzzy, c-format
+#, c-format
 msgid "Holds queue successfully updated. "
-msgstr "User image(s) successfully uploaded"
+msgstr "Reservations queue successfully updated. "
 
 #. %1$s:  report.total_success | html 
 #. %2$s:  report.total_biblios | html 
@@ -5192,9 +5192,9 @@ msgid "Holds queue for %s / %s has been successfully updated. Some errors occurr
 msgstr "Reservation queue for %s / %s has been successfully updated. Some errors occurred."
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/update_holds_queue_for_biblios.inc:32
-#, fuzzy, c-format
+#, c-format
 msgid "Holds queue for biblio "
-msgstr "Reservations queue "
+msgstr "Reservations queue for biblio "
 
 #. %1$s:  m.error | html 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/update_holds_queue_for_biblios.inc:34
@@ -7342,7 +7342,7 @@ msgstr "On reserve due date:"
 #: koha-tmpl/intranet-tmpl/prog/en/includes/checkouts-table-footer.inc:14
 #, c-format
 msgid "On hold due date:"
-msgstr "On reserve due date:"
+msgstr "Reserved due date:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/checkouts-table-footer.inc:15
 #, c-format
@@ -9714,9 +9714,9 @@ msgid "Toggle set to lowest priority"
 msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/holds_table.inc:27
-#, fuzzy, c-format
+#, c-format
 msgid "Print hold/transfer slip"
-msgstr "Revert reservation transfer status"
+msgstr "Print reservation/transfer slip"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/holds_table.inc:74
 #, c-format
@@ -11424,16 +11424,16 @@ msgid "Due: %s"
 msgstr "Due: %s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/item-status.inc:68
-#, fuzzy, c-format
+#, c-format
 msgid "Pending hold"
-msgstr "Pending reservations"
+msgstr "Pending reservation"
 
 #. %1$s:  hold.reservedate | $KohaDates 
 #. %2$s:  Branches.GetName(hold.get_column('branchcode')) | html 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/item-status.inc:77
-#, fuzzy, c-format
+#, c-format
 msgid "Item-level hold (placed %s) for delivery at %s."
-msgstr "Item level reservations forced from OPAC %s %s "
+msgstr "Item-level reservation (placed %s) for delivery at %s."
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/item-status.inc:94
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/neworderempty.tt:504
@@ -12459,15 +12459,15 @@ msgstr "Advanced constraints:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/messaging-preference-form.inc:25
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:710
-#, fuzzy, c-format
+#, c-format
 msgid "Hold filled"
-msgstr "Reservation filled for:"
+msgstr "Reservation filled"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/messaging-preference-form.inc:26
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:717
-#, fuzzy, c-format
+#, c-format
 msgid "Hold reminder"
-msgstr "Waiting reservation reminder"
+msgstr "Reservation reminder"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/messaging-preference-form.inc:27
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:711
@@ -14659,7 +14659,7 @@ msgstr "Refund payments to users "
 #: koha-tmpl/intranet-tmpl/prog/en/includes/permissions.inc:331
 #, c-format
 msgid "Modify holds priority "
-msgstr "Modify reserves priority "
+msgstr "Modify reservations priority "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/permissions.inc:336
 #, c-format
@@ -14897,9 +14897,9 @@ msgid "Edit quotes for quote-of-the-day feature "
 msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/permissions.inc:571
-#, fuzzy, c-format
+#, c-format
 msgid "Export bibliographic and holdings data "
-msgstr "Edit catalogue (Modify bibliographic/holdings data) "
+msgstr "Export bibliographic and holdings data "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/permissions.inc:576
 #, c-format
@@ -15617,9 +15617,9 @@ msgid "Scheduled for automatic renewal and cannot be renewed because the patron 
 msgstr "Scheduled for automatic renewal and cannot be renewed because the user has too many outstanding charges"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/renew_strings.inc:21
-#, fuzzy, c-format
+#, c-format
 msgid "On hold for another patron"
-msgstr "This item is reserved for another user."
+msgstr "Reserved for another user"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/renew_strings.inc:23
 #, fuzzy, c-format
@@ -19886,9 +19886,9 @@ msgid "Automatic return to home"
 msgstr "Automatic return: "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/transfer_reasons.inc:7
-#, fuzzy, c-format
+#, c-format
 msgid "Automatic return to holding"
-msgstr "Automatic return: "
+msgstr "Automatic return to holding"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/transfer_reasons.inc:8
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:135
@@ -19907,15 +19907,15 @@ msgid "Hold"
 msgstr "Reservation"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/transfer_reasons.inc:10
-#, fuzzy, c-format
+#, c-format
 msgid "Hold lost"
-msgstr "Reserve at"
+msgstr "Reservation lost"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/transfer_reasons.inc:11
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/branchtransfers.tt:179
-#, fuzzy, c-format
+#, c-format
 msgid "Hold cancelled"
-msgstr "Reservation has been cancelled"
+msgstr "Reservation cancelled"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/includes/validator-strings.inc:2
@@ -21135,9 +21135,9 @@ msgid "Mines Paristech (previously Ecole Nationale Supérieure des Mines de Pari
 msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:812
-#, fuzzy, c-format
+#, c-format
 msgid ", France (Koha 3.0 enhancements to patrons and holds modules) "
-msgstr ", France (Koha 3.0 enhancements to users and reservations modules)"
+msgstr ", France (Koha 3.0 enhancements to users and reservations modules) "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:812
 #, c-format
@@ -23118,9 +23118,9 @@ msgid "homebranch"
 msgstr "Home branch"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/addorderiso2709.tt:264
-#, fuzzy, c-format
+#, c-format
 msgid "holdingbranch"
-msgstr "Holding branch"
+msgstr "holdingbranch"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/addorderiso2709.tt:276
 #, fuzzy, c-format
@@ -26253,9 +26253,9 @@ msgstr "Items lost"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/statistics.tt:64
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/issues_stats.tt:284
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/reserves_stats.tt:234
-#, fuzzy, c-format
+#, c-format
 msgid "Holding library"
-msgstr "Holding branch"
+msgstr "Holding library"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/neworderempty.tt:511
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/orderreceive.tt:232
@@ -27189,7 +27189,7 @@ msgstr ""
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/parcel.tt:291
 #, c-format
 msgid "Cannot cancel receipt of this order line because at least one hold exists on the records."
-msgstr ""
+msgstr "Cannot cancel receipt of this order line because at least one reservation exists on the records."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/parcel.tt:294
 #, c-format
@@ -30768,7 +30768,7 @@ msgstr ""
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authorised_values.tt:501
 #, c-format
 msgid "General holdings: acquisition status designator :: This data element specifies acquisition status for the unit at the time of the holdings report."
-msgstr ""
+msgstr "General holdings: acquisition status designator :: This data element specifies acquisition status for the unit at the time of the holdings report."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authorised_values.tt:503
 #, c-format
@@ -30783,12 +30783,12 @@ msgstr "Physical form of publication"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authorised_values.tt:507
 #, c-format
 msgid "General holdings: retention designator :: This data element specifies the retention policy for the unit at the time of the holdings report."
-msgstr ""
+msgstr "General holdings: retention designator :: This data element specifies the retention policy for the unit at the time of the holdings report."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authorised_values.tt:509
-#, fuzzy, c-format
+#, c-format
 msgid "General holdings: type of unit designator"
-msgstr "General reservations: completeness designator"
+msgstr "General holdings: type of unit designator"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authorised_values.tt:511
 #, c-format
@@ -31209,9 +31209,8 @@ msgstr "Batch user modification"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/background_jobs.tt:159
-#, fuzzy
 msgid "Batch hold cancellation"
-msgstr "Batch item deletion"
+msgstr "Batch reservation cancellation"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/background_jobs.tt:159
@@ -31227,9 +31226,8 @@ msgstr "Batch item modification"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/background_jobs.tt:159
-#, fuzzy
 msgid "Create eHolding titles"
-msgstr "Create user list: "
+msgstr "Create eHolding titles"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/background_jobs.tt:159
@@ -31238,9 +31236,8 @@ msgstr ""
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/background_jobs.tt:159
-#, fuzzy
 msgid "Holds queue update"
-msgstr "Reservations queue "
+msgstr "Reservations queue update"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/background_jobs.tt:159
@@ -32407,9 +32404,9 @@ msgstr "Block expired users:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:390
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:392
-#, fuzzy, c-format
+#, c-format
 msgid "Placing a hold on an item "
-msgstr "Reserve this item?"
+msgstr "Placing a reservation on an item "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:395
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:397
@@ -33494,7 +33491,7 @@ msgstr "Koha to MARC mapping"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/columns_settings.tt:40
 #, c-format
 msgid "Please note that if a field is not used on the first page of items in the holdings table, it will be automatically hidden from display and can be made visible on demand. You can still use the column configuration to permanently hide columns from the holdings table."
-msgstr ""
+msgstr "Please note that if a field is not used on the first page of items in the holdings table, it will be automatically hidden from display and can be made visible on demand. You can still use the column configuration to permanently hide columns from the holdings table."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/columns_settings.tt:47
 #, fuzzy, c-format
@@ -33819,12 +33816,12 @@ msgstr "Enable users to schedule their own curbside pickups."
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/curbside_pickup.tt:124
 #, c-format
 msgid "Enable for waiting holds only: "
-msgstr ""
+msgstr "Enable for waiting reservations only: "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/curbside_pickup.tt:130
-#, fuzzy, c-format
+#, c-format
 msgid "Enable only if the patron has waiting holds."
-msgstr ": item has a waiting reservation."
+msgstr "Enable only if the user has reservations waiting."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/curbside_pickup.tt:136
 #, c-format
@@ -36742,9 +36739,9 @@ msgid "Matching rule code: "
 msgstr "Matching rule code missing"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/matching-rules.tt:138
-#, fuzzy, c-format
+#, c-format
 msgid "Match threshold: "
-msgstr "Search to reserve "
+msgstr "Match threshold: "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/matching-rules.tt:142
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/oai_servers.tt:107
@@ -38201,7 +38198,7 @@ msgstr ""
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/smart-rules.tt:73
 #, c-format
 msgid "and the HomeOrHoldingBranch system preference which is set to "
-msgstr ""
+msgstr "and the HomeOrHoldingBranch system preference which is set to "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/smart-rules.tt:78
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/cleanborrowers.tt:71
@@ -38396,9 +38393,9 @@ msgstr "OPAC item level reservations"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/smart-rules.tt:145
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/smart-rules.tt:601
-#, fuzzy, c-format
+#, c-format
 msgid "Holds pickup period (day)"
-msgstr "Reservation placed by : "
+msgstr "Reservations collection period (day)"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/smart-rules.tt:149
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/smart-rules.tt:605
@@ -38660,7 +38657,7 @@ msgstr "Default issue, reserve and return policy%s for %s%s"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/smart-rules.tt:623
 #, c-format
 msgid "You can set a default maximum number of checkouts, hold policy and return policy that will be used if none is defined below for a particular item type or category."
-msgstr "You can set a default maximum number of loans, reserve policy and return policy that will be used if none is defined below for a particular item type or category."
+msgstr "You can set a default maximum number of loans, reservation policy and return policy that will be used if none is defined below for a particular item type or category."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/smart-rules.tt:631
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/smart-rules.tt:836
@@ -38683,13 +38680,13 @@ msgstr "Maximum total reservations allowed (count)"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/smart-rules.tt:1318
 #, c-format
 msgid "Hold policy"
-msgstr "Reserve policy"
+msgstr "Reservation policy"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/smart-rules.tt:635
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/smart-rules.tt:1319
 #, c-format
 msgid "Hold pickup library match"
-msgstr "Reservation pickup library match"
+msgstr "Reservation collection library match"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/smart-rules.tt:636
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/smart-rules.tt:1320
@@ -38771,7 +38768,7 @@ msgstr "item's reservation group "
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/smart-rules.tt:1412
 #, c-format
 msgid "patron's hold group "
-msgstr "users reservation group "
+msgstr "user's reservation group "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/smart-rules.tt:746
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/smart-rules.tt:750
@@ -38783,9 +38780,9 @@ msgstr "Home library"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/smart-rules.tt:756
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/smart-rules.tt:760
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/smart-rules.tt:1420
-#, fuzzy, c-format
+#, c-format
 msgid "item's holding library "
-msgstr "item's reservation group "
+msgstr "item's reservation library "
 
 #. %1$s:  END 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/smart-rules.tt:782
@@ -38842,19 +38839,19 @@ msgstr "Total reservations allowed"
 
 #. %1$s:  Branches.GetName( humanbranch ) | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/smart-rules.tt:905
-#, fuzzy, c-format
+#, c-format
 msgid "Waiting hold cancellation policy for %s"
-msgstr "Batch item deletion"
+msgstr "Waiting reservation cancellation policy for %s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/smart-rules.tt:907
-#, fuzzy, c-format
+#, c-format
 msgid "Default waiting hold cancellation policy"
-msgstr "Batch item deletion"
+msgstr "Default waiting reservation cancellation policy"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/smart-rules.tt:909
 #, c-format
 msgid "Specify if waiting holds can be cancelled for a given patron category."
-msgstr "Specify if waiting holds can be cancelled for a given user category."
+msgstr "Specify if waiting reservations can be cancelled for a given user category."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/smart-rules.tt:918
 #, fuzzy, c-format
@@ -39094,9 +39091,9 @@ msgstr "No items found."
 #. %3$s:  ELSE 
 #. %4$s:  END 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/smart-rules.tt:1288
-#, fuzzy, c-format
+#, c-format
 msgid "%sHolds and bookings policies by item type for %s%sDefault holds and bookings policies by item type%s"
-msgstr "%sReserve policy by item type for %s%sDefault Reserve policy by item type%s"
+msgstr "%sReservations and bookings policies by item type for %s%sDefault reservations and bookings policies by item type%s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/smart-rules.tt:1289
 #, c-format
@@ -39104,9 +39101,9 @@ msgid "For this library, you can edit rules for given itemtypes, regardless of t
 msgstr "For this library, you can edit rules for given itemtypes, regardless of the users category. "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/smart-rules.tt:1292
-#, fuzzy, c-format
+#, c-format
 msgid "Currently, this means holds and bookings policies. The various policies have the following effects: "
-msgstr "Currently, this means reserve policies. The various policies have the following effects: "
+msgstr "Currently, this means reservations and bookings policies. The various policies have the following effects: "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/smart-rules.tt:1296
 #, c-format
@@ -39121,7 +39118,7 @@ msgstr "User library"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/smart-rules.tt:1296
 #, c-format
 msgid "Patrons from any library may put this item on hold. "
-msgstr "Users from any library may reserve this item.. "
+msgstr "Users from any library may reserve this item. "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/smart-rules.tt:1297
 #, c-format
@@ -39158,7 +39155,7 @@ msgstr "No user may reserve this book."
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/smart-rules.tt:1302
 #, c-format
 msgid "If the system preference 'AllowHoldPolicyOverride' is enabled, these policies can be overridden by your circulation staff."
-msgstr ""
+msgstr "If the system preference 'AllowHoldPolicyOverride' is enabled, these policies can be overridden by your circulation staff."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/smart-rules.tt:1303
 #, fuzzy, c-format
@@ -39168,7 +39165,7 @@ msgstr "Import"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/smart-rules.tt:1306
 #, c-format
 msgid "The hold policies are applied based on the ReservesControlBranch system preference which is set to "
-msgstr ""
+msgstr "The reservation policies are applied based on the ReservesControlBranch system preference which is set to "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/smart-rules.tt:1307
 #, c-format
@@ -39225,12 +39222,12 @@ msgstr "item's reservation group"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/smart-rules.tt:1358
 #, c-format
 msgid "patron's hold group"
-msgstr "users reservation group"
+msgstr "user's reservation group"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/smart-rules.tt:1360
-#, fuzzy, c-format
+#, c-format
 msgid "item's holding library"
-msgstr "item's reservation group"
+msgstr "item's reservation library"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/smart-rules.tt:1371
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/smart-rules.tt:1433
@@ -41659,21 +41656,21 @@ msgstr "Custom colour"
 #. %1$s:  Branches.GetLoggedInBranchname | html 
 #. %2$s:  items_to_display_count - ( other_holdings_count || 0 ) - ( hidden_count || 0 ) || 0 | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/detail.tt:309
-#, fuzzy, c-format
+#, c-format
 msgid "%s holdings (%s)"
-msgstr "%s Reservations (%s) "
+msgstr "%s holdings (%s)"
 
 #. %1$s:  other_holdings_count || 0 | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/detail.tt:314
-#, fuzzy, c-format
+#, c-format
 msgid "Other holdings (%s)"
-msgstr "Other holdings:"
+msgstr "Other holdings (%s)"
 
 #. %1$s:  items_to_display_count || 0 | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/detail.tt:319
-#, fuzzy, c-format
+#, c-format
 msgid "Holdings (%s)"
-msgstr "Reservations (%s)"
+msgstr "Holdings (%s)"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/detail.tt:324
 #, fuzzy, c-format
@@ -42423,7 +42420,7 @@ msgstr "The barcode %s was not found."
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/detail.tt:1668
 msgid "Ignore holds and add to bundle"
-msgstr ""
+msgstr "Ignore reservations and add to bundle"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/detail.tt:1668
@@ -43966,9 +43963,9 @@ msgstr "%s %s Not for loan (%s)%s %s Waiting on reservation (%s)%s "
 
 #. %1$s:  resultsloo.onholdcount | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/addbooks.tt:159
-#, fuzzy, c-format
+#, c-format
 msgid "Waiting on hold (%s)"
-msgstr "Existing reservations"
+msgstr "Waiting reserved (%s)"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/addbooks.tt:176
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/addbooks.tt:237
@@ -44024,9 +44021,9 @@ msgid "Add a new item"
 msgstr "Add to a new list:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/additem.tt:85
-#, fuzzy, c-format
+#, c-format
 msgid "go to the records holdings"
-msgstr "Other holdings:"
+msgstr "go to the records holdings"
 
 #. %1$s:  biblio.title | html 
 #. %2$s:  IF ( biblio.author ) 
@@ -45144,19 +45141,19 @@ msgid "Cancel notification"
 msgstr "Cancel notification"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/branchtransfers.tt:83
-#, fuzzy, c-format
+#, c-format
 msgid "Hold found:"
-msgstr "Reservation found: "
+msgstr "Reservation found:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/branchtransfers.tt:85
-#, fuzzy, c-format
+#, c-format
 msgid "Hold found (item is already waiting):"
-msgstr "Reservation found (item is already waiting): "
+msgstr "Reservation found (item is already waiting):"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/branchtransfers.tt:87
-#, fuzzy, c-format
+#, c-format
 msgid "Hold found (item is waiting and in transit):"
-msgstr "Reservation found (item is already waiting): "
+msgstr "Reservation found (item is waiting and in transit):"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/branchtransfers.tt:98
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:650
@@ -45194,9 +45191,9 @@ msgstr "Transfer to:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/branchtransfers.tt:137
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/branchtransfers.tt:157
-#, fuzzy, c-format
+#, c-format
 msgid "Cancel hold and attempt transfer"
-msgstr "Cancel reservation and then attempt transfer:"
+msgstr "Cancel reservation and attempt transfer:"
 
 #. %1$s:  Branches.GetName( hold.branchcode ) | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/branchtransfers.tt:141
@@ -45361,9 +45358,9 @@ msgid "Unable to change status of note."
 msgstr "Unable to delete staff user"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation-home.tt:81
-#, fuzzy, c-format
+#, c-format
 msgid "Holds and bookings"
-msgstr "Handbooks"
+msgstr "Reservations and bookings"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation-home.tt:102
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/pendingbookings.tt:30
@@ -45796,7 +45793,7 @@ msgstr "Yes, issue (Y)"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:439
 #, c-format
 msgid "Don't check out, confirm hold, and print slip (P)"
-msgstr "Don't issue and print slip (P)"
+msgstr "Don't issue, confirm reservation, and print slip (P)"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:445
 #, c-format
@@ -45836,9 +45833,9 @@ msgid "Item checked in from: "
 msgstr "Date received"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:492
-#, fuzzy, c-format
+#, c-format
 msgid "Item on hold, please checkin."
-msgstr "Item is lost, cannot be returned."
+msgstr "Item reserved, please return it."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:495
 #, fuzzy, c-format
@@ -46145,9 +46142,9 @@ msgid "You have already submitted a barcode, please wait for the checkout to pro
 msgstr "You have already submitted a barcode, please wait for the issue to process..."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:984
-#, fuzzy, c-format
+#, c-format
 msgid "This patron has waiting holds"
-msgstr "This user does not exist. "
+msgstr "This user has reservations waiting"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:988
 #, c-format
@@ -46446,9 +46443,9 @@ msgid "Cannot create a curbside pickup for this day, it is a holiday."
 msgstr "Generate an exception for this repeated holiday."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/curbside_pickups.tt:114
-#, fuzzy, c-format
+#, c-format
 msgid "This patron does not have waiting holds."
-msgstr "This user does not exist. "
+msgstr "This user does not have reservations waiting."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/curbside_pickups.tt:116
 #, fuzzy, c-format
@@ -46629,9 +46626,9 @@ msgid "Items ready for pickup: "
 msgstr "Reservation available for pickup"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/curbside_pickups.tt:474
-#, fuzzy, c-format
+#, c-format
 msgid "There are no waiting holds for this patron at this library."
-msgstr "There are no statistics for this user."
+msgstr "There are no reservations waiting for this user at this library."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/curbside_pickups.tt:481
 #, fuzzy, c-format
@@ -46639,9 +46636,9 @@ msgid "Pickup date: "
 msgstr "Pickup at:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/curbside_pickups.tt:499
-#, fuzzy, c-format
+#, c-format
 msgid "The patron does not have waitings holds."
-msgstr "The user does not have an email address defined."
+msgstr "The user does not have any reservations waiting."
 
 #. For the first occurrence,
 #. SCRIPT
@@ -46827,9 +46824,9 @@ msgid "Item home library:"
 msgstr "Home library"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/overdue.tt:266
-#, fuzzy, c-format
+#, c-format
 msgid "Item holding library:"
-msgstr "Item should now be waiting at library: %s"
+msgstr "Item holding library:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/overdue.tt:274
 #, c-format
@@ -46875,9 +46872,9 @@ msgstr "Refine results"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/pendingbookings.tt:60
 #: koha-tmpl/intranet-tmpl/prog/en/modules/course_reserves/add_items-step2.tt:191
 #: koha-tmpl/intranet-tmpl/prog/en/modules/course_reserves/batch_add_items.tt:108
-#, fuzzy, c-format
+#, c-format
 msgid "Holding library:"
-msgstr "Holding branch"
+msgstr "Holding library:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/pendingbookings.tt:76
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/request-article.tt:186
@@ -46920,17 +46917,17 @@ msgstr "The user does not have an email address defined."
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/pendingreserves.tt:50
 #, c-format
 msgid "There is no notice template with a code 'CANCEL_HOLD_ON_LOST' defined in your system."
-msgstr ""
+msgstr "There is no notice template with a code 'CANCEL_HOLD_ON_LOST' defined in your system."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/pendingreserves.tt:52
 #, c-format
 msgid "The hold has been correctly cancelled."
-msgstr "The reservation has been correctly canceled."
+msgstr "The reservation has been correctly cancelled."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/pendingreserves.tt:54
-#, fuzzy, c-format
+#, c-format
 msgid "The hold has been placed at the bibliographic record level. It is not possible to determine the item to mark as lost."
-msgstr "The reservation has been placed on biblio level. It is not possible to determine the item to mark as lost."
+msgstr "The reservation has been placed at the bibliographic record level. It is not possible to determine the item to mark as lost."
 
 #. %1$s:  from | $KohaDates 
 #. %2$s:  to | $KohaDates 
@@ -46959,7 +46956,7 @@ msgstr "No items available:"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/pendingreserves.tt:71
 #, c-format
 msgid "Patrons with holds"
-msgstr "Users with reserves"
+msgstr "Users with reservations"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/pendingreserves.tt:72
 #: koha-tmpl/intranet-tmpl/prog/en/modules/recalls/recalls_to_pull.tt:56
@@ -47013,9 +47010,9 @@ msgid "Earliest hold date"
 msgstr "Earliest reservation date"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/pendingreserves.tt:83
-#, fuzzy, c-format
+#, c-format
 msgid "Hold notes"
-msgstr "Reservation notes:"
+msgstr "Reservation notes"
 
 #. %1$s:  barcode | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/pendingreserves.tt:132
@@ -47366,7 +47363,7 @@ msgstr "Are you sure you want to issue this item?"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/reserveratios.tt:47
 #, c-format
 msgid "Hold ratios to calculate items needed"
-msgstr "Reserve ratios to calculate items needed"
+msgstr "Reservation ratios to calculate items needed"
 
 #. %1$s:  todaysdate | $KohaDates 
 #. %2$s:  from | $KohaDates 
@@ -47380,12 +47377,12 @@ msgstr "Calculated on %s. From %s to %s"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/reserveratios.tt:50
 #, c-format
 msgid "These items have a hold ratio &ge; %s."
-msgstr "These items have a reserve ratio &ge; %s."
+msgstr "These items have a reservation ratio &ge; %s."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/reserveratios.tt:60
 #, c-format
 msgid "Hold ratio"
-msgstr "Reserve ratio"
+msgstr "Reservation ratio"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/reserveratios.tt:65
 #, fuzzy, c-format
@@ -47513,21 +47510,21 @@ msgstr "Please return item to home library: %s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:134
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:1331
-#, fuzzy, c-format
+#, c-format
 msgid "Return to holding library"
-msgstr "Destination library:"
+msgstr "Return to holding library"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:137
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:1334
-#, fuzzy, c-format
+#, c-format
 msgid "Lost hold"
-msgstr "Lost ("
+msgstr "Lost reservation"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:138
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:1335
-#, fuzzy, c-format
+#, c-format
 msgid "Cancelled hold"
-msgstr "Cancel reservation"
+msgstr "Cancelled reservation"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:139
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:1336
@@ -47589,7 +47586,7 @@ msgstr "Returns"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:214
 #, c-format
 msgid "%s has %s hold(s) waiting for pickup."
-msgstr "%s has %s reservation(s) waiting for pickup."
+msgstr "%s has %s reservation(s) waiting for collection."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:215
 #, c-format
@@ -47954,9 +47951,9 @@ msgstr "Reservation found (item is already waiting): "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:708
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:923
-#, fuzzy, c-format
+#, c-format
 msgid "Confirm hold (Y) "
-msgstr "Confirm reservation  "
+msgstr "Confirm reservation (Y) "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:713
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:926
@@ -47974,9 +47971,9 @@ msgid "Ignore (I) "
 msgstr "Ignore"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:730
-#, fuzzy, c-format
+#, c-format
 msgid "Cancel hold (X) "
-msgstr "Cancel reservation "
+msgstr "Cancel reservation (X) "
 
 #. %1$s:  IF transferto 
 #. %2$s:  Branches.GetName( transferto ) | html 
@@ -48083,9 +48080,9 @@ msgid "Fax"
 msgstr "abx"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:916
-#, fuzzy, c-format
+#, c-format
 msgid "Confirm hold and transfer (Y) "
-msgstr "Confirm reservation and transfer "
+msgstr "Confirm reservation and transfer (Y) "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:919
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:1022
@@ -48488,9 +48485,9 @@ msgstr "All shelving locations"
 
 #. %1$s:  show_date | $KohaDates 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/waitingreserves.tt:48
-#, fuzzy, c-format
+#, c-format
 msgid "Holds awaiting pickup for your library on: %s"
-msgstr "Reservations awaiting pickup for your library on: %s %s "
+msgstr "Reservations awaiting collection for your library on: %s %s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/waitingreserves.tt:51
 #, fuzzy, c-format
@@ -48511,7 +48508,7 @@ msgstr "An unknown error occurred while trying to issue the item"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/waitingreserves.tt:68
 #, c-format
 msgid "This item is on hold for pick-up at %s"
-msgstr "This item is reserved for pick-up at %s"
+msgstr "This item is reserved for collection at %s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/waitingreserves.tt:69
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/waitingreserves.tt:80
@@ -48528,7 +48525,7 @@ msgstr "is reserved for "
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/waitingreserves.tt:79
 #, c-format
 msgid "This item is on hold for pick-up at your library"
-msgstr "This item is reserved for pick-up at your library"
+msgstr "This item is reserved for collection at your library"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/waitingreserves.tt:92
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:1244
@@ -48550,19 +48547,19 @@ msgid "View detail of the enqueued job"
 msgstr "View details for this title"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/waitingreserves.tt:100
-#, fuzzy, c-format
+#, c-format
 msgid "Holds waiting:"
-msgstr "Reservations waiting: %s"
+msgstr "Reservations waiting:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/waitingreserves.tt:103
-#, fuzzy, c-format
+#, c-format
 msgid "Holds waiting past their expiration date:"
-msgstr "Reservations waiting at other libraries (%s)"
+msgstr "Reservations waiting past their expiration date:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/waitingreserves.tt:106
-#, fuzzy, c-format
+#, c-format
 msgid "Holds with cancellation requests:"
-msgstr "User request"
+msgstr "Reservations with cancellation requests:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/waitingreserves.tt:118
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/waitingreserves.tt:145
@@ -48586,7 +48583,7 @@ msgstr "Cancel reservation"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/waitingreserves.tt:141
 #, c-format
 msgid "Only items that need not be transferred will be cancelled (TransferWhenCancelAllWaitingHolds syspref)"
-msgstr ""
+msgstr "Only items that need not be transferred will be cancelled (TransferWhenCancelAllWaitingHolds syspref)"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/waitingreserves.tt:187
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:1450
@@ -50708,9 +50705,9 @@ msgid "New curbside pickups"
 msgstr "New currency"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/intranet-main.tt:274
-#, fuzzy, c-format
+#, c-format
 msgid "Holds with cancellation requests"
-msgstr "User request"
+msgstr "Reservations with cancellation requests"
 
 #. %1$s:  Koha.Version.maintenance | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/intranet-main.tt:303
@@ -51218,7 +51215,7 @@ msgstr ""
 #: koha-tmpl/intranet-tmpl/prog/en/modules/labels/label-edit-layout.tt:148
 #, c-format
 msgid "Fields homebranch_description, holdingbranch_description, ccode_description, location_description and permanent_location_description show description instead of code."
-msgstr ""
+msgstr "Fields homebranch_description, holdingbranch_description, ccode_description, location_description and permanent_location_description show description instead of code."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/labels/label-edit-layout.tt:155
 #, c-format
@@ -52404,7 +52401,7 @@ msgstr "This user has no files attached."
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/holdshistory.tt:49
 #, c-format
 msgid "Staff members are not allowed to access patron's holds history"
-msgstr "Staff members are not allowed to access users reservation history"
+msgstr "Staff members are not allowed to access user's reservation history"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/holdshistory.tt:51
 #, c-format
@@ -53676,7 +53673,7 @@ msgstr "User account flags"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:1435
 #, c-format
 msgid "Setting a value here will prevent patron from circulating materials and placing holds on the OPAC"
-msgstr "Setting a value here will prevent user from circulating materials and placing holds on the OPAC"
+msgstr "Setting a value here will prevent user from circulating materials and placing reservations on the OPAC"
 
 #. %1$s:  END 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:1442
@@ -54122,9 +54119,9 @@ msgid "previous checkouts"
 msgstr "previous loans"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/merge-patrons.tt:74
-#, fuzzy, c-format
+#, c-format
 msgid "filled holds"
-msgstr "Place reservations"
+msgstr "filled reservations"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/merge-patrons.tt:75
 #, fuzzy, c-format
@@ -54132,9 +54129,9 @@ msgid "ratings"
 msgstr "Waiting"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/merge-patrons.tt:76
-#, fuzzy, c-format
+#, c-format
 msgid "current holds"
-msgstr "Count reservations:"
+msgstr "current reservations"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/merge-patrons.tt:77
 #, c-format
@@ -54514,9 +54511,9 @@ msgid "Pick up location"
 msgstr "pickup_location"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/moremember-print.tt:126
-#, fuzzy, c-format
+#, c-format
 msgid "Hold priority"
-msgstr "Reserve policy"
+msgstr "Reservation priority"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/moremember-print.tt:144
 #, fuzzy, c-format
@@ -55755,7 +55752,7 @@ msgstr "When adding to your institution's catalogue you will create an item of a
 #: koha-tmpl/intranet-tmpl/prog/en/modules/onboarding/onboardingstep4.tt:40
 #, c-format
 msgid "Important: Item types are what you apply circulation rules to. Circulation rules govern how your institution will lend its items: Checkout length, renewal policy, hold policy, etc. For example a circulation rule applied to the DVD item type may enforce a payment of $1.00 for checking out any DVD."
-msgstr "Important: Item types are what you apply circulation rules to. Circulation rules govern how your institution will lend its items: Loan length, renewal policy, reservation policy, etc. For example a circulation rule applied to the DVD item type may enforce a payment of £1.00 for borrowing any DVD."
+msgstr "Important: Item types are what you apply circulation rules to. Circulation rules govern how your institution will lend its items: loan length, renewal policy, reservation policy, etc. For example a circulation rule applied to the DVD item type may enforce a payment of £1.00 for borrowing any DVD."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/onboarding/onboardingstep4.tt:49
 #, fuzzy, c-format
@@ -59421,9 +59418,9 @@ msgstr "Home library"
 
 #. %1$s:  loopfilte.filter | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/issues_stats.tt:79
-#, fuzzy, c-format
+#, c-format
 msgid "Holding library = %s"
-msgstr "At library: %s"
+msgstr "Holding library = %s"
 
 #. %1$s:  loopfilte.filter | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/issues_stats.tt:80
@@ -59739,7 +59736,7 @@ msgstr "Reservations statistics"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/reserves_stats.tt:129
 #, c-format
 msgid "Hold status "
-msgstr "Reserve status "
+msgstr "Reservation status "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/reserves_stats.tt:133
 #, fuzzy, c-format
@@ -59818,9 +59815,9 @@ msgid "Include expired subscriptions: "
 msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:125
-#, fuzzy, c-format
+#, c-format
 msgid "Place a hold"
-msgstr "Place a reservation "
+msgstr "Place a reservation"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:130
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:233
@@ -59874,7 +59871,7 @@ msgstr "This user has no files attached."
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:180
 #, c-format
 msgid "One or more holds were not placed due to following errors:"
-msgstr ""
+msgstr "One or more reservations were not placed due to following errors:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:186
 #, fuzzy, c-format
@@ -59889,17 +59886,17 @@ msgstr ""
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:190
 #, c-format
 msgid "Patron exceeded the number of concurrent holds for this record"
-msgstr ""
+msgstr "Patron exceeded the number of concurrent reservations for this record"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:192
-#, fuzzy, c-format
+#, c-format
 msgid "Patron reached daily holds limit"
-msgstr "Users card is lost."
+msgstr "User reached daily reservations limit"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:194
-#, fuzzy, c-format
+#, c-format
 msgid "Too many holds already"
-msgstr "Too many reservations: "
+msgstr "Too many reservations already"
 
 #. For the first occurrence,
 #. SCRIPT
@@ -59916,9 +59913,9 @@ msgid "Patron from a different library"
 msgstr "User is from different library"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:200
-#, fuzzy, c-format
+#, c-format
 msgid "Holds are not allowed from patron's library"
-msgstr "Place reservations for users "
+msgstr "Reservations are not allowed from user's library"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:202
 #, fuzzy, c-format
@@ -59940,9 +59937,9 @@ msgid "The chosen pickup location is not allowed"
 msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:208
-#, fuzzy, c-format
+#, c-format
 msgid "No holds are allowed on failed item(s)"
-msgstr "Sorry, tags are not enabled on this system."
+msgstr "No reservations are allowed on failed item(s)"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:210
 #, c-format
@@ -59961,9 +59958,9 @@ msgid "There are items available in the library"
 msgstr "All item types"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:218
-#, fuzzy, c-format
+#, c-format
 msgid "Error when placing hold"
-msgstr "Error saving item"
+msgstr "Error when placing reservation"
 
 #. %1$s:  INCLUDE 'biblio-title.inc' link = 1 
 #. %2$s:  IF biblio.author 
@@ -60105,7 +60102,7 @@ msgstr "No items available:"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:1182
 #, c-format
 msgid "to be placed on hold"
-msgstr "to be placed on reserve"
+msgstr "to be reserved"
 
 #. For the first occurrence,
 #. SCRIPT
@@ -60117,37 +60114,37 @@ msgstr "Cannot place reservation"
 
 #. %1$s:  INCLUDE 'patron-title.inc' patron => patron no_title => 1 no_cardnumber => 1 hide_patron_infos_if_needed => 1 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:481
-#, fuzzy, c-format
+#, c-format
 msgid "%s cannot place a hold on any of these items."
-msgstr "cannot place a reservation on any of these items."
+msgstr "%s cannot place a reservation on any of these items."
 
 #. %1$s:  INCLUDE 'patron-title.inc' patron => patron no_title => 1 no_cardnumber => 1 hide_patron_infos_if_needed => 1 
 #. %2$s:  maxreserves | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:483
-#, fuzzy, c-format
+#, c-format
 msgid "%s can only place a maximum of %s total holds."
-msgstr "can only place a maximum of %s total reservations."
+msgstr "%s can only place a maximum of %s total reservations."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:483
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:495
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:505
-#, fuzzy, c-format
+#, c-format
 msgid "Too many holds:"
-msgstr "Too many reservations: "
+msgstr "Too many reservations:"
 
 #. For the first occurrence,
 #. %1$s:  INCLUDE 'patron-title.inc' patron => patron no_title => 1 no_cardnumber => 1 hide_patron_infos_if_needed => 1 
 #. %2$s:  max_holds_for_record | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:485
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:509
-#, fuzzy, c-format
+#, c-format
 msgid "%s can only place a maximum of %s hold(s) on this record."
-msgstr "can only place a maximum of %s reservation(s) on this record."
+msgstr "%s can only place a maximum of %s reservation(s) on this record."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:485
-#, fuzzy, c-format
+#, c-format
 msgid "Too many holds for this record:"
-msgstr "Too many reservations for this record: "
+msgstr "Too many reservations for this record:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:487
 #, fuzzy, c-format
@@ -60177,13 +60174,13 @@ msgstr "Item is restricted"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:493
 #, c-format
 msgid "to be placed on hold."
-msgstr "to be placed on reserve."
+msgstr "to be reserved."
 
 #. %1$s:  INCLUDE 'patron-title.inc' patron => patron no_title => 1 no_cardnumber => 1 hide_patron_infos_if_needed => 1 no_title => 1 no_cardnumber => 1 hide_patron_infos_if_needed => 1 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:495
-#, fuzzy, c-format
+#, c-format
 msgid "%s has too many holds."
-msgstr "has too many reservations."
+msgstr "%s has too many reservations."
 
 #. %1$s:  INCLUDE 'patron-title.inc' patron => patron no_title => 1 no_cardnumber => 1 hide_patron_infos_if_needed => 1 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:497
@@ -60203,18 +60200,18 @@ msgstr "Cannot place reservation on some items"
 
 #. %1$s:  INCLUDE 'patron-title.inc' patron => patron no_title => 1 no_cardnumber => 1 hide_patron_infos_if_needed => 1 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:503
-#, fuzzy, c-format
+#, c-format
 msgid "%s cannot place holds on some of these title's items."
-msgstr "cannot place reservations on some of these title's items."
+msgstr "%s cannot place reservations on some of these title's items."
 
 #. %1$s:  INCLUDE 'patron-title.inc' patron => patron no_title => 1 no_cardnumber => 1 hide_patron_infos_if_needed => 1 
 #. %2$s:  new_reserves_allowed | html 
 #. %3$s:  new_reserves_count | html 
 #. %4$s:  maxreserves | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:505
-#, fuzzy, c-format
+#, c-format
 msgid "%s can place %s of the requested %s holds for a maximum of %s total holds."
-msgstr "can place %s of the requested %s reservations for a maximum of %s total reservations."
+msgstr "%s can place %s of the requested %s reservations for a maximum of %s total reservations."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:509
 #, c-format
@@ -60323,15 +60320,15 @@ msgstr "Cannot be reserved"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:636
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:722
-#, fuzzy, c-format
+#, c-format
 msgid "Hold must be item level "
-msgstr "Reservation must be record level "
+msgstr "Reservation must be item level "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:641
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:866
-#, fuzzy, c-format
+#, c-format
 msgid "Hold must be item group level "
-msgstr "Reservation must be record level "
+msgstr "Reservation must be item group level "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:670
 #, c-format
@@ -60339,9 +60336,9 @@ msgid "Holds to place (count)"
 msgstr "Reservations to place (count)"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:709
-#, fuzzy, c-format
+#, c-format
 msgid "Hold next available item from an item group "
-msgstr "Reserve next available item "
+msgstr "Reserve next available item from an item group "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:717
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:861
@@ -60350,19 +60347,19 @@ msgid "Hold must be record level "
 msgstr "Reservation must be record level "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:742
-#, fuzzy, c-format
+#, c-format
 msgid "Holdable items"
-msgstr "Reserve next available item "
+msgstr "Reservable items"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:770
-#, fuzzy, c-format
+#, c-format
 msgid "No holdable items in this item group."
-msgstr "Sorry, tags are not enabled on this system."
+msgstr "No reservable items in this item group."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:806
-#, fuzzy, c-format
+#, c-format
 msgid "Hold a specific item "
-msgstr "Place a reservation on a specific item %s "
+msgstr "Reserve a specific item "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:832
 #, fuzzy, c-format
@@ -60382,7 +60379,7 @@ msgstr "Class no."
 #. I
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:873
 msgid "Requires override of hold policy"
-msgstr "Requires override of reserve policy"
+msgstr "Requires override of reservation policy"
 
 #. For the first occurrence,
 #. SCRIPT
@@ -60425,9 +60422,9 @@ msgid "Patron is from different library"
 msgstr "User is from different library"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:893
-#, fuzzy, c-format
+#, c-format
 msgid "Cannot place hold from patron's library"
-msgstr "Place reservations for users "
+msgstr "Cannot place reservation from user's library"
 
 #. For the first occurrence,
 #. SCRIPT
@@ -60443,12 +60440,12 @@ msgstr "User already has a reservation for this item"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:1495
 #, c-format
 msgid "Only pickup locations within the same hold group are allowed"
-msgstr "Only pickup locations within the same reservation group are allowed"
+msgstr "Only collection locations within the same reservation group are allowed"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:901
-#, fuzzy, c-format
+#, c-format
 msgid "No holds are allowed on this item"
-msgstr "Sorry, tags are not enabled on this system."
+msgstr "No reservations are allowed on this item"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:903
 #, fuzzy, c-format
@@ -60494,22 +60491,22 @@ msgstr "Waiting"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:989
 #, c-format
 msgid "On hold for %s expected at %s since"
-msgstr ""
+msgstr "Reserved for %s expected at %s since"
 
 #. For the first occurrence,
 #. %1$s:  Branches.GetName( itemloo.ExpectedAtLibrary ) | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:991
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:996
-#, fuzzy, c-format
+#, c-format
 msgid "On hold expected at %s"
-msgstr "%s %s %s %s ಇವರಿಂದ "
+msgstr "Reserved expected at %s"
 
 #. %1$s:  Branches.GetName( itemloo.ExpectedAtLibrary ) | html 
 #. %2$s:  itemloo.reservedate | $KohaDates 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:994
-#, fuzzy, c-format
+#, c-format
 msgid "On hold expected at %s since %s"
-msgstr "Waiting"
+msgstr "Reserved expected at %s since %s"
 
 #. %1$s:  END 
 #. %2$s:  END 
@@ -60518,9 +60515,9 @@ msgstr "Waiting"
 #. %5$s:  END # /IF itemloo.reservedate 
 #. %6$s:  IF itemloo.item_level_holds == "N" 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:996
-#, fuzzy, c-format
+#, c-format
 msgid "%s %s %s %s Not on hold %s %s "
-msgstr "%s %s Not reserved %s %s "
+msgstr "%s %s %s %s Not reserved %s %s "
 
 #. %1$s:  ELSIF itemloo.item_level_holds == "F" 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:1005
@@ -60533,7 +60530,7 @@ msgstr "Item level reservation not allowed from OPAC %s "
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:1007
 #, c-format
 msgid "Item level hold forced from OPAC %s %s "
-msgstr "Item level reservations forced from OPAC %s %s "
+msgstr "Item level reservation forced from OPAC %s %s "
 
 #. %1$s:  AuthorisedValues.GetDescriptionByKohaField( kohafield => 'items.notforloan', authorised_value => itemloo.notforloan ) | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:1023
@@ -60547,15 +60544,15 @@ msgid "Not for loan (Itemtype not for loan)"
 msgstr "item type not defined"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:1222
-#, fuzzy, c-format
+#, c-format
 msgid "Always show holds"
-msgstr "Always show loans immediately"
+msgstr "Always show reservations"
 
 #. %1$s:  hold_count | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:1226
-#, fuzzy, c-format
+#, c-format
 msgid "Show holds (%s)"
-msgstr "Reservations (%s)"
+msgstr "Show reservations (%s)"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:1249
 #, c-format
@@ -60565,15 +60562,15 @@ msgstr "Existing reservations"
 #. INPUT type=submit name=submit
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:1253
 msgid "Update hold(s)"
-msgstr "Update reserve(s)"
+msgstr "Update reservation(s)"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:1293
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:1323
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:1356
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:1407
-#, fuzzy, c-format
+#, c-format
 msgid "There are no holds on this title. "
-msgstr "There are no comments for this item."
+msgstr "There are no reservations on this title. "
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:1495
@@ -60583,15 +60580,13 @@ msgstr "Please select at least one item."
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:1495
-#, fuzzy
 msgid "- Please select a pickup location for this hold"
-msgstr "- Please select an item to place a reservation"
+msgstr "- Please select a collection location for this reservation"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:1495
-#, fuzzy
 msgid "- Please select an item group to place a hold"
-msgstr "- Please select an item to place a reservation"
+msgstr "- Please select an item group to place a reservation"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:1495
@@ -60634,7 +60629,7 @@ msgstr "Please select at least one item."
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:1495
 msgid "This action will cancel <span class='badge'>%s</span> hold(s)."
-msgstr ""
+msgstr "This action will cancel <span class='badge'>%s</span> reservation(s)."
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:1495
@@ -66197,7 +66192,7 @@ msgstr "Skip items on reservation awaiting pickup: "
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/inventory.tt:226
 #, c-format
 msgid "Skip items on hold awaiting pickup: "
-msgstr "Skip items on reservation awaiting pickup: "
+msgstr "Skip items reserved awaiting collection: "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/inventory.tt:251
 #, fuzzy, c-format
@@ -67713,9 +67708,9 @@ msgid "The item or the patron does not exist."
 msgstr "This user does not exist. "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/preview_letter.tt:26
-#, fuzzy, c-format
+#, c-format
 msgid "No hold is placed by this patron on this bibliographic record."
-msgstr ", reservations placed by users of this category will not be given priority"
+msgstr "No reservation is placed by this user on this bibliographic record."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/preview_letter.tt:34
 #, c-format
