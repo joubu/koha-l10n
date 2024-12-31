@@ -5,7 +5,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:09-0300\n"
 "PO-Revision-Date: 2024-12-31 15:07+0000\n"
-"Last-Translator: lvharvey <lucy.vaux-harvey@ptfs-europe.com>\n"
+"Last-Translator: Aude Charillon <aude.charillon@ptfs-europe.com>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: en-GB\n"
 "MIME-Version: 1.0\n"
@@ -125,11 +125,11 @@ msgstr "Renewal of rental item"
 
 #: installer/data/mysql/en/mandatory/account_debit_types.yml:account_debit_types:1:row:14
 msgid "Hold fee"
-msgstr "Hold fee"
+msgstr "Reservation fee"
 
 #: installer/data/mysql/en/mandatory/account_debit_types.yml:account_debit_types:1:row:15
 msgid "Hold waiting too long"
-msgstr "Hold waiting too long"
+msgstr "Reservation waiting too long"
 
 #: installer/data/mysql/en/mandatory/account_debit_types.yml:account_debit_types:1:row:16
 msgid "Credit has been voided"
@@ -4312,7 +4312,7 @@ msgstr "Item due reminder (digest)"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:29
 msgid "Hold slip"
-msgstr "Hold slip"
+msgstr "Reservation slip"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:30
 msgid "Issue quick slip"
@@ -4546,45 +4546,43 @@ msgstr "Receipt"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:72
 msgid "Hold has been cancelled"
-msgstr "Hold has been cancelled"
+msgstr "Reservation has been cancelled"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:73
 msgid "Hold available for pickup"
-msgstr "Hold available for pickup"
+msgstr "Reservation available for collection"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:73
 msgid "Hold available for pickup at <<branches.branchname>>"
-msgstr "Hold available for pickup at <<branches.branchname>>"
+msgstr "Reservation available for collection at <<branches.branchname>>"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:74
-#, fuzzy
 msgid "Hold(s) available for pickup"
-msgstr "Reservation available for pickup"
+msgstr "Reservation(s) available for collection"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:76
-#, fuzzy
 msgid "Hold available for pickup at [% branch.branchname %]"
-msgstr "Hold available for pickup at <<branches.branchname>>"
+msgstr "Reservation available for collection at [% branch.branchname %]"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:77
 msgid "Hold available for pickup (print notice)"
-msgstr "Hold available for pickup (print notice)"
+msgstr "Reservation available for collection (print notice)"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:78
 msgid "Hold placed on item"
-msgstr "Hold placed on item"
+msgstr "Reservation placed on item"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:79
 msgid "Canceled hold available for different patron"
-msgstr ""
+msgstr "Cancelled reservation available for different user"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:80
 msgid "Waiting hold reminder"
-msgstr "Waiting hold reminder"
+msgstr "Waiting reservation reminder"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:80
 msgid "You have waiting holds."
-msgstr "You have waiting holds."
+msgstr "You have reservations waiting."
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:81
 msgid "New curbside pickup"
@@ -4739,11 +4737,11 @@ msgstr "Transfer"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:106
 msgid "Hold is confirmed"
-msgstr ""
+msgstr "Reservation is confirmed"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:106
 msgid "Your hold on [% hold.biblio.title %] is confirmed"
-msgstr ""
+msgstr "Your reservation on [% hold.biblio.title %] is confirmed"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:107
 #, fuzzy
@@ -4911,9 +4909,8 @@ msgid "Hello %s %s (%s),"
 msgstr "Hello %s %s %s."
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:106:mul:2
-#, fuzzy
 msgid "Your hold on %s (%s) has been confirmed."
-msgstr " The order %s (%s) has been received."
+msgstr "Your reservation on %s (%s) has been confirmed."
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:106:mul:3
 msgid "You will be notified by the library when your item is available for pickup."
@@ -5236,7 +5233,7 @@ msgstr "%s Transfer to/Hold in %s%s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:29:mul:17
 msgid "%sITEM ON HOLD%s"
-msgstr "%sITEM ON HOLD%s"
+msgstr "%sITEM RESERVED%s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:29:mul:25
 msgid "%sNotes:"
@@ -5767,7 +5764,7 @@ msgstr "      %sChange given:%s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:72:mul:3
 msgid "We regret to inform you, that the following item can not be provided due to it being missing. Your hold was cancelled."
-msgstr "We regret to inform you, that the following item can not be provided due to it being missing. Your hold was cancelled."
+msgstr "We regret to inform you, that the following item can not be provided due to it being missing. Your reservation was cancelled."
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:72:mul:7
 msgid "Copy: %s"
@@ -5775,12 +5772,11 @@ msgstr "Copy: %s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:73:mul:3
 msgid "You have a hold available for pickup as of %s:"
-msgstr "You have a hold available for pickup as of %s:"
+msgstr "You have a reservation available for collection as of %s:"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:74:mul:1
-#, fuzzy
 msgid "You have one or more holds available for pickup:"
-msgstr "You have a reservation available for pickup as of %s:"
+msgstr "You have one or more reservations available for collection:"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:74:mul:6
 msgid "Waiting since: %s"
@@ -5793,7 +5789,7 @@ msgstr "Location: %s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:76:mul:3
 msgid "Your hold for %s is available for pickup."
-msgstr ""
+msgstr "Your reservation for %s is available for collection."
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:77:mul:6
 msgid "Change service requested"
@@ -5801,7 +5797,7 @@ msgstr "Change service requested"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:78:mul:1
 msgid "A hold has been placed on the following item : %s (%s) by the user %s %s (%s)."
-msgstr "A hold has been placed on the following item : %s (%s) by the user %s %s (%s)."
+msgstr "A reservation has been placed on the following item : %s (%s) by the user %s %s (%s)."
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:79:mul:1
 msgid "The patron picking up %s (%s) has changed to %s %s (%s)."
@@ -5809,7 +5805,7 @@ msgstr ""
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:79:mul:2
 msgid "Please update the hold information for this item."
-msgstr ""
+msgstr "Please update the reservation information for this item."
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:79:mul:5
 #, fuzzy
@@ -5841,7 +5837,7 @@ msgid ""
 msgstr ""
 "Dear %s %s,\n"
 "\n"
-"The following holds are waiting at %s:\n"
+"The following reservations are waiting at %s:\n"
 "\n"
 "%s\n"
 "    %s : waiting since %s\n"
@@ -5860,6 +5856,12 @@ msgid ""
 "%s\n"
 "%s"
 msgstr ""
+"Any reservations waiting for you at the collection time will be included in this collection. At this time, that list includes:\n"
+"%s\n"
+"%s\n"
+"* %s, %s (%s)\n"
+"%s\n"
+"%s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:81:mul:7
 msgid "Once you have arrived, please call your library or log into your account and click the \"Alert staff of your arrival\" button to let them know you are there."
@@ -6411,7 +6413,7 @@ msgstr "Item could not be located on shelves"
 
 #: installer/data/mysql/en/optional/auth_val.yml:authorised_values:5:row:24
 msgid "Item was found to be too damaged to fill hold"
-msgstr "Item was found to be too damaged to fill hold"
+msgstr "Item was found to be too damaged to fill the reservation"
 
 #: installer/data/mysql/en/optional/auth_val.yml:authorised_values:5:row:26
 msgid "Item was found to be too damaged to fill article request"
