@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 22.11.22.000\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2013-06-12 12:52+0000\n"
-"PO-Revision-Date: 2024-12-28 12:58+0000\n"
+"PO-Revision-Date: 2025-01-01 15:58+0000\n"
 "Last-Translator: Aude Charillon <aude.charillon@ptfs-europe.com>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: en-GB\n"
@@ -3871,7 +3871,7 @@ msgstr "Don't allow"
 msgid ""
 "circulation.pref#AllowHoldItemTypeSelection# hold fulfillment to be limited "
 "by item type."
-msgstr "reservation fulfillment to be limited by item type."
+msgstr "hold fulfillment to be limited by item type."
 
 # Circulation > Holds Policy
 msgid "circulation.pref#AllowHoldPolicyOverride# Allow"
@@ -3885,7 +3885,7 @@ msgstr "Don't allow"
 msgid ""
 "circulation.pref#AllowHoldPolicyOverride# staff to override hold policies "
 "when placing holds."
-msgstr "staff to override reservation policies when placing holds."
+msgstr "staff to override reservation policies when placing reservations."
 
 # Circulation > Holds Policy
 msgid "circulation.pref#AllowHoldsOnDamagedItems# Allow"
@@ -3931,10 +3931,7 @@ msgid ""
 "circulation.pref#AllowItemsOnHoldCheckoutSCO# checkouts of items reserved to "
 "someone else in the SCO module. If allowed do not generate RESERVE_WAITING "
 "and RESERVED warning. This allows self checkouts for those items."
-msgstr ""
-"checkouts of items reserved to someone else in the SCO module. If allowed do "
-"not generate RESERVE_WAITING and RESERVED warning. This allows self "
-"checkouts for those items."
+msgstr "loans of items reserved to someone else in the SCO module. If allowed do not generate RESERVE_WAITING and RESERVED warning. This allows self issues for those items."
 
 # Circulation > Checkout policy
 msgid "circulation.pref#AllowItemsOnHoldCheckoutSIP# Allow"
@@ -3955,16 +3952,13 @@ msgid ""
 "circulation.pref#AllowItemsOnHoldCheckoutSIP# This allows self checkouts for "
 "those items. If using the holds queue items with pending holds will be "
 "marked as \"unavailable\" if this set to \"Don't allow\"."
-msgstr ""
-"This allows self issues for those items. If using the reservations queue "
-"items with pending reservations will be marked as \"unavailable\" if this "
-"set to \"Don't allow\"."
+msgstr "This allows self issues for those items. If using the reservations queue items with pending reservations will be marked as \"unavailable\" if this is set to \"Don't allow\"."
 
 # Circulation > Checkout policy
 msgid ""
 "circulation.pref#AllowItemsOnHoldCheckoutSIP# checkouts of items reserved to "
 "someone else via SIP checkout messages."
-msgstr "checkouts of items reserved to someone else via SIP checkout messages."
+msgstr "issues of items reserved to someone else via SIP checkout messages."
 
 # Circulation > Checkout Policy
 msgid "circulation.pref#AllowMultipleIssuesOnABiblio# Allow"
@@ -4755,10 +4749,7 @@ msgid ""
 "that this number of days will be used too in calculating the default end "
 "date for the Holds to pull-report. But it does not interfere with issuing, "
 "renewing or transferring items."
-msgstr ""
-"days from now) at checkin time. Note that this number of days will be used "
-"too in calculating the default end date for the Reservations to pull-report. "
-"But it does not interfere with issuing, renewing or transferring items."
+msgstr "days from now) at return time. Note that this number of days will be used too in calculating the default end date for the Reservations to pull report. But it does not interfere with issuing, renewing or transferring items."
 
 # Circulation > Checkout policy
 msgid "circulation.pref#ConsiderOnSiteCheckoutsAsNormalCheckouts# Consider"
@@ -4835,11 +4826,11 @@ msgstr "days"
 msgid ""
 "circulation.pref#DefaultHoldExpirationdate# default expiration date for "
 "holds automatically."
-msgstr "default expiration date for reservations automatically."
+msgstr "default expiration date for holds automatically."
 
 # Circulation > Holds Policy
 msgid "circulation.pref#DefaultHoldExpirationdate# from reserve date."
-msgstr "from reserve date."
+msgstr "from reservation date."
 
 # Circulation > Holds Policy
 msgid "circulation.pref#DefaultHoldExpirationdate# months"
@@ -4857,9 +4848,7 @@ msgstr "."
 msgid ""
 "circulation.pref#DefaultHoldPickupLocation# When placing a hold via the "
 "staff interface default the pickup location to the"
-msgstr ""
-"When placing a reservation via the staff interface default the pickup "
-"location to the"
+msgstr "When placing a hold via the staff interface default the collection location to the"
 
 # Circulation > Fines Policy
 msgid "circulation.pref#DefaultHoldPickupLocation# item's holding library"
@@ -5105,8 +5094,7 @@ msgstr "Don't allow"
 msgid ""
 "circulation.pref#ExpireReservesMaxPickUpDelay# Send email notification of "
 "the new hold filled with a canceled item to"
-msgstr ""
-"Send email notification of the new reservation filled with a canceled item to"
+msgstr "Send email notification of the new reservation filled with a cancelled item to"
 
 # Circulation > Holds policy
 msgid ""
@@ -5121,11 +5109,7 @@ msgid ""
 "href=\"/cgi-bin/koha/admin/preferences.pl?"
 "op=search&searchfield=ReservesMaxPickUpDelay\">ReservesMaxPickUpDelay</a> "
 "system preference.</br>"
-msgstr ""
-"reservations to expire automatically if they have not been picked by within "
-"the time period specified in the <a href=\"/cgi-bin/koha/admin/preferences."
-"pl?op=search&searchfield=ReservesMaxPickUpDelay\">ReservesMaxPickUpDelay</a> "
-"system preference.</br>"
+msgstr "reservations to expire automatically if they have not been collected within the time period specified in the <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReservesMaxPickUpDelay\">ReservesMaxPickUpDelay</a> system preference.</br>"
 
 # Circulation > Holds policy
 msgid "circulation.pref#ExpireReservesMaxPickUpDelayCharge# ."
@@ -5166,9 +5150,7 @@ msgstr "don't allow"
 msgid ""
 "circulation.pref#ExpireReservesOnHolidays# expired holds to be canceled on "
 "days the library is closed per the calendar."
-msgstr ""
-"expired reservations to be canceled on days the library is closed per the "
-"calendar."
+msgstr "expired reservations to be cancelled on days the library is closed per the calendar."
 
 # Circulation > Interface
 msgid "circulation.pref#ExportCircHistory# Don't show"
@@ -5303,8 +5285,7 @@ msgstr "Don't"
 msgid ""
 "circulation.pref#HoldsAutoFillPrintSlip# automatically display the hold slip "
 "dialog for auto-filled holds."
-msgstr ""
-"automatically display the hold slip dialog for auto-filled reservations."
+msgstr "automatically display the reservation slip dialogue for auto-filled reservations."
 
 # Circulation > Fines Policy
 msgid "circulation.pref#HoldsInNoissuesCharge# Don't include"
@@ -5360,11 +5341,11 @@ msgstr "nothing"
 
 # Circulation > Holds policy
 msgid "circulation.pref#HoldsSplitQueue# pickup library"
-msgstr "pickup library"
+msgstr "collection library"
 
 # Circulation > Holds policy
 msgid "circulation.pref#HoldsSplitQueue# pickup library and item type"
-msgstr "pickup library and item type"
+msgstr "collection library and item type"
 
 # Circulation > Holds policy
 msgid ""
@@ -5535,7 +5516,7 @@ msgstr "matches the item's"
 
 # Circulation > Holds Policy
 msgid "circulation.pref#LocalHoldsPriority# pickup library"
-msgstr "pickup library"
+msgstr "collection library"
 
 # Circulation > Holds policy
 msgid ""
@@ -5709,9 +5690,7 @@ msgstr ""
 msgid ""
 "circulation.pref#OPACAllowUserToChangeBranch# Allow users to change the "
 "library to pick up a hold for these statuses:"
-msgstr ""
-"Allow users to change the library to pick up a reservation for these "
-"statuses:"
+msgstr "Allow users to change the library to collect a reservation for these statuses:"
 
 # Circulation > Holds policy
 msgid "circulation.pref#OPACAllowUserToChangeBranch# In transit"
@@ -5737,7 +5716,7 @@ msgstr "Don't allow"
 msgid ""
 "circulation.pref#OPACAllowUserToChooseBranch# a user to choose the library "
 "to pick up a hold from."
-msgstr "a user to choose the library to pick up a reservation from."
+msgstr "a user to choose the library to collect a reservation from."
 
 # Circulation > Checkout policy
 msgid ""
@@ -5773,8 +5752,7 @@ msgstr "Don't allow"
 msgid ""
 "circulation.pref#OPACHoldsIfAvailableAtPickup# patrons to place a hold at "
 "pickup locations (libraries) where the item is available."
-msgstr ""
-"patrons to pickup reservations at libraries where the item is available."
+msgstr "users to place a reservation at collection locations (libraries) where the item is available."
 
 # Circulation > Holds policy
 msgid ""
@@ -5812,7 +5790,7 @@ msgstr "When placing a reservation from the OPAC, make"
 
 # Circulation > Article requests
 msgid "circulation.pref#OPACMandatoryHoldDates# both hold dates"
-msgstr "both reservation dates"
+msgstr "both hold dates"
 
 # Circulation > Holds policy
 msgid "circulation.pref#OPACMandatoryHoldDates# hold end date"
