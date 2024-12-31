@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 24.11.00.002\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-12-13 03:07+0000\n"
-"PO-Revision-Date: 2024-12-31 10:59+0000\n"
+"PO-Revision-Date: 2024-12-31 15:19+0000\n"
 "Last-Translator: Aude Charillon <aude.charillon@ptfs-europe.com>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: en-GB\n"
@@ -418,12 +418,12 @@ msgstr "Renewal of daily rental item"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:629
 #, c-format
 msgid "Hold fee"
-msgstr "Hold fee"
+msgstr "Reservation fee"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/accounts.inc:25
 #, c-format
 msgid "Hold waiting too long"
-msgstr "Hold waiting too long"
+msgstr "Reservation waiting too long"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/accounts.inc:26
 #, c-format
@@ -847,7 +847,7 @@ msgstr "Order by date"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/reserveratios.tt:35
 #, c-format
 msgid "Hold ratios"
-msgstr "Reserve ratios"
+msgstr "Reservation ratios"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/acquisitions-menu.inc:28
 #: koha-tmpl/intranet-tmpl/prog/en/includes/cat-menu.inc:119
@@ -8117,7 +8117,7 @@ msgstr "Pending on-site loans"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/view_holdsqueue.tt:61
 #, c-format
 msgid "Holds queue"
-msgstr "Reserves queue"
+msgstr "Reservations queue"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/circ-nav.inc:55
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation-home.tt:88
@@ -8131,7 +8131,7 @@ msgstr "Reservations to pull"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/waitingreserves.tt:30
 #, c-format
 msgid "Holds awaiting pickup"
-msgstr "Reservations awaiting pickup"
+msgstr "Reservations awaiting collection"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/circ-nav.inc:62
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation-home.tt:95
@@ -9035,9 +9035,9 @@ msgstr "Home library"
 #: koha-tmpl/intranet-tmpl/prog/en/includes/facets.inc:69
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:523
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/reserveratios.tt:62
-#, fuzzy, c-format
+#, c-format
 msgid "Holding libraries"
-msgstr "All libraries"
+msgstr "Holding libraries"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/facets.inc:71
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:518
@@ -12432,15 +12432,15 @@ msgstr "Advanced constraints:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/messaging-preference-form.inc:25
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:710
-#, fuzzy, c-format
+#, c-format
 msgid "Hold filled"
-msgstr "Reservation filled for:"
+msgstr "Reservation filled"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/messaging-preference-form.inc:26
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:717
-#, fuzzy, c-format
+#, c-format
 msgid "Hold reminder"
-msgstr "Waiting reservation reminder"
+msgstr "Reservation reminder"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/messaging-preference-form.inc:27
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:711
@@ -25301,9 +25301,9 @@ msgstr ""
 
 #. %1$s:  invoiceclosedate | $KohaDates 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/invoice.tt:111
-#, fuzzy, c-format
+#, c-format
 msgid "Closed on %s "
-msgstr "Closed on:"
+msgstr "Closed on %s "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/invoice.tt:116
 #, fuzzy, c-format
@@ -25549,9 +25549,9 @@ msgstr ""
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/invoices.tt:90
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/invoices.tt:426
-#, fuzzy, c-format
+#, c-format
 msgid "Closed on %s"
-msgstr "Closed on:"
+msgstr "Closed on %s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/invoices.tt:127
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/invoices.tt:130
@@ -25595,14 +25595,14 @@ msgid "Merge invoices"
 msgstr "Merge reference"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/invoices.tt:181
-#, fuzzy, c-format
+#, c-format
 msgid "Shipment cost"
-msgstr "%s shipments"
+msgstr "Shipment cost"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/invoices.tt:209
-#, fuzzy, c-format
+#, c-format
 msgid "Shipment cost:"
-msgstr "%s shipments"
+msgstr "Shipment cost:"
 
 #. INPUT type=submit
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/invoices.tt:226
@@ -25619,29 +25619,29 @@ msgid "Sorry, but there are no results for your search."
 msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/invoices.tt:236
-#, fuzzy, c-format
+#, c-format
 msgid "Search was: "
-msgstr "Search %s"
+msgstr "Search was: "
 
 #. %1$s:  invoicenumber | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/invoices.tt:239
-#, fuzzy, c-format
+#, c-format
 msgid "Invoice number: %s"
-msgstr "Invoice number:"
+msgstr "Invoice number: %s"
 
 #. %1$s:  suppliername | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/invoices.tt:242
-#, fuzzy, c-format
+#, c-format
 msgid "Vendor: %s"
-msgstr "Vendor:"
+msgstr "Vendor: %s"
 
 #. For the first occurrence,
 #. %1$s:  shipmentdatefrom | $KohaDates 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/invoices.tt:248
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/invoices.tt:266
-#, fuzzy, c-format
+#, c-format
 msgid "From %s"
-msgstr "From"
+msgstr "From %s"
 
 #. For the first occurrence,
 #. %1$s:  shipmentdateto | $KohaDates 
@@ -25655,9 +25655,9 @@ msgstr "Issuing to %s"
 #. %1$s:  shipmentdatefrom | $KohaDates 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/invoices.tt:251
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/invoices.tt:269
-#, fuzzy, c-format
+#, c-format
 msgid "All since %s"
-msgstr "variable missing"
+msgstr "All since %s"
 
 #. %1$s:  shipmentdateto | $KohaDates 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/invoices.tt:256
@@ -25693,23 +25693,23 @@ msgstr "Author: %s"
 #. %1$s:  publisher | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/invoices.tt:290
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/transferorder.tt:65
-#, fuzzy, c-format
+#, c-format
 msgid "Publisher: %s"
-msgstr "Publisher:"
+msgstr "Publisher: %s"
 
 #. %1$s:  publicationyear | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/invoices.tt:293
-#, fuzzy, c-format
+#, c-format
 msgid "Publication year: %s"
-msgstr "Publication year:"
+msgstr "Publication year: %s"
 
 #. For the first occurrence,
 #. %1$s:  Branches.GetName( branch ) | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/invoices.tt:296
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/moremember-print.tt:35
-#, fuzzy, c-format
+#, c-format
 msgid "Library: %s"
-msgstr "Library:"
+msgstr "Library: %s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/invoices.tt:302
 #, c-format
@@ -25793,9 +25793,9 @@ msgstr "You must select two or more users to remove"
 #. %2$s:  bookseller_filter.name | html 
 #. %3$s:  END 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/lateorders.tt:40
-#, fuzzy, c-format
+#, c-format
 msgid "%s%s : %sLate orders"
-msgstr "Late orders"
+msgstr "%s%s : %sLate orders"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/lateorders.tt:45
 #, fuzzy, c-format
@@ -25918,9 +25918,9 @@ msgstr ""
 #. %4$s:  lateorder.quantity - lateorder.quantityreceived | html 
 #. %5$s:  subtotal | $Price 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/lateorders.tt:143
-#, fuzzy, c-format
+#, c-format
 msgid "%s %s %sx%s = %s "
-msgstr "%s %s %s %s ಇವರಿಂದ "
+msgstr "%s %s %sx%s = %s "
 
 #. A
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/lateorders.tt:150
@@ -26034,9 +26034,9 @@ msgstr "Acquisitions"
 #. %2$s:  basketno | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/moddeliverydate.tt:26
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/modordernotes.tt:28
-#, fuzzy, c-format
+#, c-format
 msgid "Basket %s (%s)"
-msgstr "Baskets"
+msgstr "Basket %s (%s)"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/moddeliverydate.tt:29
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/moddeliverydate.tt:39
@@ -26121,9 +26121,9 @@ msgstr ""
 
 #. %1$s:  ordernumber | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/neworderempty.tt:252
-#, fuzzy, c-format
+#, c-format
 msgid "Modify order details (line #%s)"
-msgstr "User restrictions"
+msgstr "Modify order details (line #%s)"
 
 #. %1$s:  IF ( ordernumber ) 
 #. %2$s:  ELSE 
@@ -26266,9 +26266,9 @@ msgstr ""
 #. %5$s:  ELSE 
 #. %6$s:  IF basket.is_standing 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/neworderempty.tt:565
-#, fuzzy, c-format
+#, c-format
 msgid "%s (suggested: %s) %s %s %s %s "
-msgstr "Results %s to %s of %s"
+msgstr "%s (suggested: %s) %s %s %s %s "
 
 #. %1$s:  IF quantitysugg 
 #. %2$s:  quantitysugg | html 
@@ -26276,9 +26276,9 @@ msgstr "Results %s to %s of %s"
 #. %4$s:  END 
 #. %5$s:  END 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/neworderempty.tt:574
-#, fuzzy, c-format
+#, c-format
 msgid "%s (suggested: %s) %s %s %s "
-msgstr "Suggested by"
+msgstr "%s (suggested: %s) %s %s %s "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/neworderempty.tt:587
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/housebound.tt:40
@@ -26297,15 +26297,15 @@ msgstr ""
 
 #. %1$s:  subscription.weeklength | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/neworderempty.tt:589
-#, fuzzy, c-format
+#, c-format
 msgid "Number of weeks: %s"
-msgstr "Number of weeks:"
+msgstr "Number of weeks: %s"
 
 #. %1$s:  subscription.monthlength | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/neworderempty.tt:590
-#, fuzzy, c-format
+#, c-format
 msgid "Number of months: %s"
-msgstr "Number of months:"
+msgstr "Number of months: %s"
 
 #. For the first occurrence,
 #. %1$s:  END 
@@ -26315,9 +26315,9 @@ msgstr "Number of months:"
 #. %5$s:  END 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/neworderempty.tt:622
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/orderreceive.tt:322
-#, fuzzy, c-format
+#, c-format
 msgid "%s %s%s%s (inactive)%s "
-msgstr "%s %s %s (All libraries) %s"
+msgstr "%s %s%s%s (inactive)%s "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/neworderempty.tt:645
 #, fuzzy, c-format
@@ -26446,9 +26446,9 @@ msgid "Field autofilled by plugin"
 msgstr "Hide all columns"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/neworderempty_duplicate.tt:40
-#, fuzzy, c-format
+#, c-format
 msgid "You selected a record from an external source that matches an existing record in your catalog: "
-msgstr "You selected a record from an external source that matches an existing record in your catalogue: %s"
+msgstr "You selected a record from an external source that matches an existing record in your catalogue: "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/neworderempty_duplicate.tt:47
 #, c-format
@@ -26524,9 +26524,9 @@ msgstr "subscription detail"
 #. %2$s:  END 
 #. %3$s:  IF not sub.aqbooksellerid || booksellerid == sub.aqbooksellerid 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/newordersubscription.tt:89
-#, fuzzy, c-format
+#, c-format
 msgid "%s Outstanding order %s %s "
-msgstr "User has outstanding charges of %s. %s "
+msgstr "%s Outstanding order %s %s "
 
 #. A
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/newordersubscription.tt:94
@@ -26597,24 +26597,24 @@ msgstr "Accepted by"
 #. %3$s:  END 
 #. %4$s:  IF ( suggestion.volumedesc ) 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/newordersuggestion.tt:72
-#, fuzzy, c-format
+#, c-format
 msgid "%s&copy; %s %s %svolume: "
-msgstr "%s (%s) %s %sclassnumber: %s%s"
+msgstr "%s&copy; %s %s %svolume: "
 
 #. %1$s:  END 
 #. %2$s:  IF ( suggestion.isbn ) 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/newordersuggestion.tt:74
-#, fuzzy, c-format
+#, c-format
 msgid "%s %sISBN: "
-msgstr "ISBN:"
+msgstr "%s %sISBN: "
 
 #. %1$s:  suggestion.publishercode | html 
 #. %2$s:  END 
 #. %3$s:  IF ( suggestion.publicationyear ) 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/newordersuggestion.tt:76
-#, fuzzy, c-format
+#, c-format
 msgid "published by: %s %s %s in "
-msgstr "Published on %s %s by "
+msgstr "published by: %s %s %s in "
 
 #. For the first occurrence,
 #. %1$s:  END 
@@ -26623,28 +26623,28 @@ msgstr "Published on %s %s by "
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/detail.tt:692
 #: koha-tmpl/intranet-tmpl/prog/en/modules/suggestion/suggestion.tt:781
 #: koha-tmpl/intranet-tmpl/prog/en/modules/suggestion/suggestion.tt:784
-#, fuzzy, c-format
+#, c-format
 msgid "%s %s in "
-msgstr "%s %s %s by "
+msgstr "%s %s in "
 
 #. %1$s:  ELSE 
 #. %2$s:  END 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/newordersuggestion.tt:112
-#, fuzzy, c-format
+#, c-format
 msgid "%s There are no outstanding (accepted) suggestions. %s "
-msgstr "There are no pending purchase suggestions."
+msgstr "%s There are no outstanding (accepted) suggestions. %s "
 
 #. %1$s:  fund_code | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/ordered.tt:28
-#, fuzzy, c-format
+#, c-format
 msgid "Ordered - %s"
-msgstr "Ordered"
+msgstr "Ordered - %s"
 
 #. %1$s:  fund_code | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/ordered.tt:39
-#, fuzzy, c-format
+#, c-format
 msgid "Ordered - Fund: %s"
-msgstr "Ordered"
+msgstr "Ordered - Fund: %s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/ordered.tt:45
 #, fuzzy, c-format
@@ -26696,16 +26696,16 @@ msgstr "Total"
 #. %2$s:  invoice | html 
 #. %3$s:  multiple_orders | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/orderreceive.tt:96
-#, fuzzy, c-format
+#, c-format
 msgid "Receive items from: %s [%s] (order #%s)"
-msgstr "Returned items for %s %s %s %s %s"
+msgstr "Receive items from: %s [%s] (order #%s)"
 
 #. %1$s:  name | html 
 #. %2$s:  multiple_orders | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/orderreceive.tt:98
-#, fuzzy, c-format
+#, c-format
 msgid "Receive items from: %s (order #%s)"
-msgstr "Returned items for %s %s %s %s %s"
+msgstr "Receive items from: %s (order #%s)"
 
 #. %1$s:  name | html 
 #. %2$s:  IF ( invoice ) 
@@ -26909,9 +26909,9 @@ msgstr "Accepted"
 #. %1$s:  ELSE 
 #. %2$s:  END 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/orderreceive.tt:444
-#, fuzzy, c-format
+#, c-format
 msgid "%s This ordernumber does not exist. %s "
-msgstr "This item does not exist."
+msgstr "%s This ordernumber does not exist. %s "
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/orderreceive.tt:467
@@ -26990,9 +26990,9 @@ msgstr "Subscription summary"
 #. %1$s:  name | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/parcel.tt:49
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/parcel.tt:75
-#, fuzzy, c-format
+#, c-format
 msgid "Receive orders from %s"
-msgstr "Received on"
+msgstr "Receive orders from %s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/parcel.tt:63
 #, c-format
@@ -27139,16 +27139,16 @@ msgstr "On order ("
 #. %1$s:  ELSE 
 #. %2$s:  END 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/parcel.tt:229
-#, fuzzy, c-format
+#, c-format
 msgid "%s 0 %s / "
-msgstr "%s %s %s by "
+msgstr "%s 0 %s / "
 
 #. %1$s:  ELSE 
 #. %2$s:  END 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/parcel.tt:234
-#, fuzzy, c-format
+#, c-format
 msgid "%s 0 %s "
-msgstr "%s %s %s by "
+msgstr "%s 0 %s "
 
 #. %1$s:  order.publishercode | html 
 #. %2$s: - IF    ( order.publicationyear > 0) -
@@ -27159,9 +27159,9 @@ msgstr "%s %s %s by "
 #. %7$s:  END 
 #. %8$s:  IF ( order.suggestionid ) 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/parcel.tt:244
-#, fuzzy, c-format
+#, c-format
 msgid "Publisher: %s %s, %s %s %s %s %s %s "
-msgstr "%s %s %s %sOPAC news%s %s %s %s %s "
+msgstr "Publisher: %s %s, %s %s %s %s %s %s "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/parcel.tt:256
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/parcel.tt:361
@@ -27193,9 +27193,9 @@ msgstr "Cancel"
 #. %1$s:  ELSE 
 #. %2$s:  END 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/parcel.tt:311
-#, fuzzy, c-format
+#, c-format
 msgid "%sThere are no received orders.%s "
-msgstr "There are no late orders."
+msgstr "%sThere are no received orders.%s "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/parcel.tt:320
 #, fuzzy, c-format
@@ -27257,9 +27257,9 @@ msgstr "%s reservation(s) left"
 
 #. %1$s:  name | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/parcels.tt:30
-#, fuzzy, c-format
+#, c-format
 msgid "Receive shipment from vendor %s"
-msgstr "Receive shipments"
+msgstr "Receive shipment from vendor %s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/parcels.tt:40
 #, fuzzy, c-format
@@ -27369,9 +27369,9 @@ msgstr "Remove selected users"
 
 #. %1$s:  END 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/parcels.tt:241
-#, fuzzy, c-format
+#, c-format
 msgid "%s Include closed invoices "
-msgstr "Remove selected users"
+msgstr "%s Include closed invoices "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/showorder.tt:13
 #, fuzzy, c-format
@@ -27396,9 +27396,9 @@ msgstr "Last issued date:"
 #. %1$s:  ELSE 
 #. %2$s:  END 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/showorder.tt:34
-#, fuzzy, c-format
+#, c-format
 msgid "%s No order found %s "
-msgstr "%s %s 0 to order %s "
+msgstr "%s No order found %s "
 
 #. %1$s:  fund_code | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/spent.tt:28
@@ -27563,9 +27563,9 @@ msgstr "Add vendor"
 
 #. %1$s:  name | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:203
-#, fuzzy, c-format
+#, c-format
 msgid "Modify vendor '%s'"
-msgstr "Modify authority #%s %s"
+msgstr "Modify vendor '%s'"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:227
 #, c-format
@@ -27722,9 +27722,9 @@ msgid "Vendor details"
 msgstr "More details"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:386
-#, fuzzy, c-format
+#, c-format
 msgid "Company name: "
-msgstr "Image name: %s"
+msgstr "Company name: "
 
 #. For the first occurrence,
 #. %1$s:  IF ( active ) 
@@ -27767,14 +27767,14 @@ msgid "%s days"
 msgstr "after %s days."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:441
-#, fuzzy, c-format
+#, c-format
 msgid "URI: "
-msgstr "File: %s"
+msgstr "URI: "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:445
-#, fuzzy, c-format
+#, c-format
 msgid "Login: "
-msgstr "Location: %s"
+msgstr "Login: "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:448
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/edi_accounts.tt:160
@@ -27935,9 +27935,9 @@ msgstr "There are no comments for this item."
 
 #. %1$s:  booksellerfromname | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/transferorder.tt:47
-#, fuzzy, c-format
+#, c-format
 msgid "Orders for %s"
-msgstr "Order cost"
+msgstr "Orders for %s"
 
 #. %1$s:  IF ( ordersloo.author ) 
 #. %2$s:  ordersloo.author | html 
@@ -27947,9 +27947,9 @@ msgstr "Order cost"
 #. %6$s:  END 
 #. %7$s:  IF ( ordersloo.publishercode ) 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/transferorder.tt:61
-#, fuzzy, c-format
+#, c-format
 msgid "%s by %s%s %s &ndash; %s%s %s "
-msgstr "%s %s %s %sOPAC news%s %s %s %s %s "
+msgstr "%s by %s%s %s &ndash; %s%s %s "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/transferorder.tt:79
 #, fuzzy, c-format
@@ -27999,9 +27999,9 @@ msgstr "Delete this basket"
 
 #. %1$s:  booksellername | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/uncertainprice.tt:35
-#, fuzzy, c-format
+#, c-format
 msgid "Uncertain prices for vendor %s"
-msgstr "Uncertain prices"
+msgstr "Uncertain prices for vendor %s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/uncertainprice.tt:57
 #, fuzzy, c-format
@@ -28179,9 +28179,9 @@ msgstr "No, do not cancel reservation"
 
 #. %1$s:  issue.issue_id | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/vendor_issues.tt:151
-#, fuzzy, c-format
+#, c-format
 msgid "Vendor issue %s"
-msgstr "Vendor is:"
+msgstr "Vendor issue %s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/vendor_issues.tt:185
 #, fuzzy, c-format
@@ -28539,9 +28539,9 @@ msgstr ""
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:351
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:354
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:357
-#, fuzzy, c-format
+#, c-format
 msgid "%sYes%sNo%s "
-msgstr "%s %s %s %s ಇವರಿಂದ "
+msgstr "%sYes%sNo%s "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:219
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/patron-attr-types.tt:226
@@ -28939,9 +28939,9 @@ msgid "Share content (subscriptions, reports) with the Koha community"
 msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/admin-home.tt:301
-#, fuzzy, c-format
+#, c-format
 msgid "Add additional fields to certain tables"
-msgstr "Additional fields for '%s'"
+msgstr "Add additional fields to certain tables"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/admin-home.tt:305
 #, c-format
@@ -29318,9 +29318,9 @@ msgstr "Inactive "
 
 #. %1$s:  END 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/aqbudgetperiods.tt:526
-#, fuzzy, c-format
+#, c-format
 msgid "Locked%s"
-msgstr "Locked"
+msgstr "Locked%s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/aqbudgetperiods.tt:536
 #, fuzzy, c-format
@@ -29509,15 +29509,15 @@ msgstr "Restricted:"
 
 #. %1$s:  END 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/aqbudgets.tt:400
-#, fuzzy, c-format
+#, c-format
 msgid "%s None "
-msgstr "None"
+msgstr "%s None "
 
 #. %1$s:  END 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/aqbudgets.tt:408
-#, fuzzy, c-format
+#, c-format
 msgid "%s Owner "
-msgstr "Owner"
+msgstr "%s Owner "
 
 #. %1$s:  END 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/aqbudgets.tt:416
@@ -29573,9 +29573,9 @@ msgstr "Add budget"
 
 #. %1$s:  END 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/aqbudgets.tt:528
-#, fuzzy, c-format
+#, c-format
 msgid "%s Show my funds only "
-msgstr "Show my funds only"
+msgstr "%s Show my funds only "
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/aqbudgets.tt:550
@@ -29605,20 +29605,20 @@ msgstr "This is a on-site loan, it cannot be renewed."
 
 #. %1$s:  contractname | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/aqcontract.tt:57
-#, fuzzy, c-format
+#, c-format
 msgid "Modify contract '%s'"
-msgstr "Modify contract %s for %s"
+msgstr "Modify contract '%s'"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/aqcontract.tt:61
-#, fuzzy, c-format
+#, c-format
 msgid "New contract"
-msgstr "New contract for %s"
+msgstr "New contract"
 
 #. %1$s:  contractnumber | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/aqcontract.tt:68
-#, fuzzy, c-format
+#, c-format
 msgid "Confirm deletion of contract %s"
-msgstr "Confirm deletion of user attribute type "
+msgstr "Confirm deletion of contract %s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/aqcontract.tt:83
 #, c-format
@@ -29699,9 +29699,9 @@ msgstr "Contract(s) of %s"
 
 #. %1$s:  IF active 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/aqcontract.tt:186
-#, fuzzy, c-format
+#, c-format
 msgid "There are no contracts with this vendor. %s "
-msgstr "There are no comments for this item."
+msgstr "There are no contracts with this vendor. %s "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/aqcontract.tt:189
 #, fuzzy, c-format
@@ -30044,9 +30044,9 @@ msgstr "Edit subfields"
 #. %7$s:  action | html 
 #. %8$s:  END 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_subfields_structure.tt:96
-#, fuzzy, c-format
+#, c-format
 msgid "%s %sEdit MARC subfields constraints for field %s authority %s%s %s%s%s"
-msgstr "Authority MARC subfield structure admin for %s (authority: %s)"
+msgstr "%s %sEdit MARC subfields constraints for field %s authority %s%s %s%s%s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_subfields_structure.tt:99
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marc_subfields_structure.tt:94
@@ -43530,7 +43530,7 @@ msgstr "not available"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/article-requests.tt:75
 #, c-format
 msgid "On hold"
-msgstr "On hold"
+msgstr "Reserved"
 
 #. %1$s:  items_loo.due_date | $KohaDates 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/results.tt:678
@@ -46450,9 +46450,9 @@ msgid "Cannot create a curbside pickup for this day, it is a holiday."
 msgstr "Generate an exception for this repeated holiday."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/curbside_pickups.tt:114
-#, fuzzy, c-format
+#, c-format
 msgid "This patron does not have waiting holds."
-msgstr "This user does not exist. "
+msgstr "This user does not have reservations waiting."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/curbside_pickups.tt:116
 #, fuzzy, c-format
@@ -59736,7 +59736,7 @@ msgstr "Place reservations"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/reserves_stats.tt:117
 #, c-format
 msgid "Holds statistics"
-msgstr "Reserves statistics"
+msgstr "Reservations statistics"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/reserves_stats.tt:128
 #, c-format
