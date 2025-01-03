@@ -49,7 +49,7 @@ msgid "accounting.pref#AccountAutoReconcile# reconcile patron balances automatic
 msgstr ""
 
 # Accounting > Features > AutoCreditNumber
-msgid "accounting.pref#AutoCreditNumber# Automatic generation also has to be enabled for each credit type (<a href=\"/cgi-bin/koha/admin/credit_types.pl\">Configure credit types</a>)"
+msgid "accounting.pref#AutoCreditNumber# Automatic generation also has to be enabled for each credit type (<a href=\"/cgi-bin/koha/admin/credit_types.pl\">Configure credit types</a>)."
 msgstr ""
 
 # Accounting > Features > AutoCreditNumber
@@ -74,9 +74,11 @@ msgstr " được tự sinh theo mẫu 1, 2, 3."
 msgid "accounting.pref#AutoCreditNumber# Do not automatically generate credit numbers"
 msgstr ""
 
-# Accounting > Features > EnablePointOfSale
-msgid "accounting.pref#EnablePointOfSale#  the point of sale feature to allow anonymous transactions with the accounting system. (Requires <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=UseCashRegisters\">UseCashRegisters</a>)"
-msgstr ""
+# Accounting > Features > RequireCashRegister
+# Circulation > Checkout Policy
+#, fuzzy
+msgid "accounting.pref#EnablePointOfSale#  the point of sale feature to allow anonymous transactions with the accounting system. (Requires <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=UseCashRegisters\">UseCashRegisters</a>.)"
+msgstr " phí mượn tài liệu vào số lượng tiền phạt của bạn đọc để so sánh với giới hạn tiền phạt của thư viện."
 
 # Accounting > Features > EnablePointOfSale
 # Enhanced Content > Coce Cover images cache
@@ -363,7 +365,7 @@ msgid "acquisitions.pref#CalculateFundValuesIncludingTax# Include"
 msgstr "Patron's Purchase Suggestions"
 
 # Acquisitions > Policy > CalculateFundValuesIncludingTax
-msgid "acquisitions.pref#CalculateFundValuesIncludingTax# tax in the calculated fund values (spent, ordered). Note this rule applies to all vendors regardless of their configuration"
+msgid "acquisitions.pref#CalculateFundValuesIncludingTax# tax in the calculated fund values (spent, ordered). Note this rule applies to all vendors regardless of their configuration."
 msgstr ""
 
 # Acquisitions > Policy > AcqViewBaskets
@@ -426,8 +428,10 @@ msgid "acquisitions.pref#EDIFACT# Disable"
 msgstr "bổ sung trao đổi"
 
 # Acquisitions > EDIFACT > EDIFACT
-msgid "acquisitions.pref#EDIFACT# EDIFACT message exchange for acquisitions"
-msgstr ""
+# Acquisitions
+#, fuzzy
+msgid "acquisitions.pref#EDIFACT# EDIFACT message exchange for acquisitions."
+msgstr "bổ sung trao đổi"
 
 # Acquisitions > EDIFACT > EDIFACT
 # Acquisitions
@@ -720,9 +724,11 @@ msgstr ""
 msgid "admin.pref#AddressForFailedOverdueNotices# Email address failed overdue notices are sent to: "
 msgstr ""
 
-# Administration > Interface options > AddressForFailedOverdueNotices
-msgid "admin.pref#AddressForFailedOverdueNotices# If left empty then it will fallback to the first defined address in the following list: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a> and <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>"
-msgstr ""
+# Authorities > Linker > AutoLinkBiblios
+# Authorities > General
+#, fuzzy
+msgid "admin.pref#AddressForFailedOverdueNotices# If left empty then it will fallback to the first defined address in the following list: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a> and <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
+msgstr " các biểu ghi nhất quán bị thiết (thông số BiblioAddsAuthorities phải được thiết lập là \"Cho phép\")."
 
 # Administration > SSL client certificate authentication > AllowPKIAuth
 msgid "admin.pref#AllowPKIAuth# Common Name"
@@ -902,17 +908,21 @@ msgstr " Không kích hoạt"
 msgid "admin.pref#ForceLibrarySelection# library selection when logging into the staff interface."
 msgstr " bạn đọc lựa chọn giới hạn tìm kiếm tài liệu theo thư viện trong công cụ tìm kiếm nhanh."
 
-# Administration > Google OpenID Connect > GoogleOAuth2ClientID
-msgid "admin.pref#GoogleOAuth2ClientID# Along with <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=GoogleOAuth2ClientSecret\">GoogleOAuth2ClientSecret</a>, enables <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=GoogleOpenIDConnect\">GoogleOpenIDConnect.</a>"
-msgstr ""
+# OPAC > Suggestions > suggestion
+# Enhanced Content > Library Thing
+#, fuzzy
+msgid "admin.pref#GoogleOAuth2ClientID# Along with <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=GoogleOAuth2ClientSecret\">GoogleOAuth2ClientSecret</a>, enables <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=GoogleOpenIDConnect\">GoogleOpenIDConnect</a>."
+msgstr "  dịch vụ ThingISBN để hiển thị các bản sao khác của một nhan đề tài liệu (khi FRBRizeEditions hoặc OPACFRBRizeEditions hoạt động). Điều này tách biệt từ Library Thing tới thư viện."
 
 # Administration > Google OpenID Connect > GoogleOAuth2ClientID
 msgid "admin.pref#GoogleOAuth2ClientID# Google OAuth2 Client ID: "
 msgstr ""
 
-# Administration > Google OpenID Connect > GoogleOAuth2ClientSecret
-msgid "admin.pref#GoogleOAuth2ClientSecret# Along with <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=GoogleOAuth2ClientID\">GoogleOAuth2ClientID</a>, enables <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=GoogleOpenIDConnect\">GoogleOpenIDConnect.</a>"
-msgstr ""
+# OPAC > Suggestions > suggestion
+# Enhanced Content > Library Thing
+#, fuzzy
+msgid "admin.pref#GoogleOAuth2ClientSecret# Along with <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=GoogleOAuth2ClientID\">GoogleOAuth2ClientID</a>, enables <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=GoogleOpenIDConnect\">GoogleOpenIDConnect</a>."
+msgstr "  dịch vụ ThingISBN để hiển thị các bản sao khác của một nhan đề tài liệu (khi FRBRizeEditions hoặc OPACFRBRizeEditions hoạt động). Điều này tách biệt từ Library Thing tới thư viện."
 
 # Administration > Google OpenID Connect > GoogleOAuth2ClientSecret
 msgid "admin.pref#GoogleOAuth2ClientSecret# Google OAuth2 Client Secret: "
@@ -1439,7 +1449,7 @@ msgid "authorities.pref Linker"
 msgstr " Liên kết"
 
 # Authorities > General > AdditionalFieldsInZ3950ResultAuthSearch
-msgid "authorities.pref#AdditionalFieldsInZ3950ResultAuthSearch#  in the 'Additional fields' column of Z39.50 search results (use comma as delimiter e.g.: \"<code>001, 035$a</code>\")"
+msgid "authorities.pref#AdditionalFieldsInZ3950ResultAuthSearch#  in the 'Additional fields' column of Z39.50 search results (use comma as delimiter e.g.: \"<code>001, 035$a</code>\")."
 msgstr ""
 
 # Cataloging > Importing > AdditionalFieldsInZ3950ResultSearch
@@ -1753,7 +1763,7 @@ msgid "authorities.pref#RequireChoosingExistingAuthority# When editing records,"
 msgstr " Khi chỉnh sửa biểu ghi,"
 
 # Authorities > General > RequireChoosingExistingAuthority
-msgid "authorities.pref#RequireChoosingExistingAuthority# catalogers to reference existing authorities. If set to don't, catalogers can manually enter uncontrolled terms into controlled fields"
+msgid "authorities.pref#RequireChoosingExistingAuthority# catalogers to reference existing authorities. If set to don't, catalogers can manually enter uncontrolled terms into controlled fields."
 msgstr ""
 
 # Authorities > General > RequireChoosingExistingAuthority
@@ -1845,7 +1855,7 @@ msgid "cataloguing.pref#AcquisitionDetails# acquisition details on the bibliogra
 msgstr " thông tin chi tiết của việc bổ sung tài liệu trên trang hiển thị chi tiết biểu ghi."
 
 # Cataloging > Importing > AdditionalFieldsInZ3950ResultSearch
-msgid "cataloguing.pref#AdditionalFieldsInZ3950ResultSearch#  in the 'Additional fields' column of Z39.50 search results (use comma as delimiter e.g.: \"<code>001, 082$ab, 090$ab</code>\")"
+msgid "cataloguing.pref#AdditionalFieldsInZ3950ResultSearch#  in the 'Additional fields' column of Z39.50 search results (use comma as delimiter e.g.: \"<code>001, 082$ab, 090$ab</code>\")."
 msgstr ""
 
 # Cataloging > Importing > AdditionalFieldsInZ3950ResultSearch
@@ -3352,31 +3362,37 @@ msgstr " cán bộ thư viện ghi đè lên chính sách và cho mượn các t
 # Circulation > Checkout policy > AllowReturnToBranch
 # Circulation > Checkout Policy
 #, fuzzy
+msgid "circulation.pref#AllowReturnToBranch# ."
+msgstr " thư viện bất kỳ."
+
+# Circulation > Checkout policy > AllowReturnToBranch
+# Circulation > Checkout Policy
+#, fuzzy
 msgid "circulation.pref#AllowReturnToBranch# Allow items to be checked in"
 msgstr " Cho phép các tài liệu được ghi trả tại"
 
 # Circulation > Checkout policy > AllowReturnToBranch
 # Circulation > Checkout Policy
 #, fuzzy
-msgid "circulation.pref#AllowReturnToBranch# at any library."
+msgid "circulation.pref#AllowReturnToBranch# at any library"
 msgstr " thư viện bất kỳ."
 
 # Circulation > Checkout policy > AllowReturnToBranch
 # Circulation > Checkout Policy
 #, fuzzy
-msgid "circulation.pref#AllowReturnToBranch# either at the library the item is from or the library it was checked out from."
+msgid "circulation.pref#AllowReturnToBranch# either at the library the item is from or the library it was checked out from"
 msgstr " thư viện quản lý tài liệu và thư viện ghi mượn tài liệu."
 
 # Circulation > Checkout policy > AllowReturnToBranch
 # Circulation > Checkout Policy
 #, fuzzy
-msgid "circulation.pref#AllowReturnToBranch# only at the library the item is from."
+msgid "circulation.pref#AllowReturnToBranch# only at the library the item is from"
 msgstr " thư viện quản lý tài liệu."
 
 # Circulation > Checkout policy > AllowReturnToBranch
 # Circulation > Checkout Policy
 #, fuzzy
-msgid "circulation.pref#AllowReturnToBranch# only at the library the item was checked out from."
+msgid "circulation.pref#AllowReturnToBranch# only at the library the item was checked out from"
 msgstr " thư viện ghi mượn tài liệu."
 
 # Circulation > Checkout policy > AllowSetAutomaticRenewal
@@ -3601,7 +3617,7 @@ msgid "circulation.pref#ArticleRequestsMandatoryFieldsRecordOnly# Volume"
 msgstr " Không thực hiện"
 
 # Circulation > Article requests > ArticleRequestsOpacHostRedirection
-msgid "circulation.pref#ArticleRequestsOpacHostRedirection#  redirection from child to host based on MARC21 773$w when the child has no items when requesting articles on the Opac."
+msgid "circulation.pref#ArticleRequestsOpacHostRedirection#  redirection from child to host based on MARC21 773$w when the child has no items when requesting articles on the OPAC."
 msgstr ""
 
 # Circulation > Article requests > ArticleRequestsOpacHostRedirection
@@ -3617,7 +3633,7 @@ msgid "circulation.pref#ArticleRequestsOpacHostRedirection# Enable"
 msgstr " Kích hoạt"
 
 # Circulation > Article requests > ArticleRequestsSupportedFormats
-msgid "circulation.pref#ArticleRequestsSupportedFormats# (Valid choices are currently: PHOTOCOPY and SCAN. Separate the supported formats by a vertical bar. The first listed format is selected by default when you request via the OPAC.)"
+msgid "circulation.pref#ArticleRequestsSupportedFormats# . Valid choices are currently: PHOTOCOPY and SCAN. Separate the supported formats by a vertical bar. The first listed format is selected by default when you request via the OPAC."
 msgstr ""
 
 # Circulation > Article requests > ArticleRequestsSupportedFormats
@@ -4006,6 +4022,12 @@ msgstr " Bắt buộc"
 msgid "circulation.pref#CircConfirmItemParts# staff to confirm that all parts of an item are present at checkin/checkout."
 msgstr " cán bộ thư viện xác định ngày hết hạn cho một lần ghi mượn tài liệu."
 
+# Circulation > Interface > CircAutoPrintQuickSlip
+# Circulation > Interface
+#, fuzzy
+msgid "circulation.pref#CircControl# ."
+msgstr " ."
+
 # Circulation > Checkout policy > CircControl
 # Circulation > Checkout Policy
 #, fuzzy
@@ -4014,18 +4036,27 @@ msgstr " Sử dụng chính sách lưu thông của"
 
 # Circulation > Checkout policy > CircControl
 # Circulation > Checkout policy
-msgid "circulation.pref#CircControl# the library the item is from."
+#, fuzzy
+msgid "circulation.pref#CircControl# the library the item is from"
 msgstr " thư viện quản lý tài liệu."
 
 # Circulation > Checkout policy > CircControl
 # Circulation > Checkout policy
-msgid "circulation.pref#CircControl# the library the patron is from."
+#, fuzzy
+msgid "circulation.pref#CircControl# the library the patron is from"
 msgstr " thư viện quản lý bạn đọc."
 
 # Circulation > Checkout policy > CircControl
 # Circulation > Checkout policy
-msgid "circulation.pref#CircControl# the library you are logged in at."
+#, fuzzy
+msgid "circulation.pref#CircControl# the library you are logged in at"
 msgstr " thư viện bạn đang đăng nhập."
+
+# Circulation > Checkout policy > CircControlReturnsBranch
+# Circulation > Checkout policy
+#, fuzzy
+msgid "circulation.pref#CircControlReturnsBranch# ."
+msgstr " thư viện quản lý tài liệu."
 
 # Circulation > Checkout policy > CircControlReturnsBranch
 # Circulation > Checkout Policy
@@ -4036,19 +4067,19 @@ msgstr " thư viện quản lý tài liệu và thư viện ghi mượn tài li�
 # Circulation > Checkout policy > CircControlReturnsBranch
 # Circulation > Checkout policy
 #, fuzzy
-msgid "circulation.pref#CircControlReturnsBranch# the library the item is checked in at."
+msgid "circulation.pref#CircControlReturnsBranch# the library the item is checked in at"
 msgstr " thư viện quản lý tài liệu."
 
 # Circulation > Checkout policy > CircControlReturnsBranch
 # Circulation > Checkout policy
 #, fuzzy
-msgid "circulation.pref#CircControlReturnsBranch# the library the item is currently held by."
+msgid "circulation.pref#CircControlReturnsBranch# the library the item is currently held by"
 msgstr " thư viện quản lý tài liệu."
 
 # Circulation > Checkout policy > CircControlReturnsBranch
 # Circulation > Checkout policy
 #, fuzzy
-msgid "circulation.pref#CircControlReturnsBranch# the library the item is owned by."
+msgid "circulation.pref#CircControlReturnsBranch# the library the item is owned by"
 msgstr " thư viện quản lý tài liệu."
 
 # Circulation > Interface > CircSidebar
@@ -4886,6 +4917,12 @@ msgstr " Thiết lập ngày bắt đầu khi chạy báo cáo về các đặt 
 msgid "circulation.pref#HoldsToPullStartDate# day(s) ago. Note that the default end date is controlled by the system preference <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ConfirmFutureHolds\">ConfirmFutureHolds</a>."
 msgstr "  ngày so với ngày hiện tại. Chú ý rằng ngày kết thúc của báo cáo được quy định trong thông số ConfirmFutureHolds."
 
+# Circulation > Holds policy > HoldsSplitQueue
+# Circulation > Holds Policy
+#, fuzzy
+msgid "circulation.pref#HomeOrHoldingBranch# ."
+msgstr " Chính sách đặt mượn"
+
 # Circulation > Checkout policy > HomeOrHoldingBranch
 # Circulation > Checkout policy
 #, fuzzy
@@ -4895,13 +4932,13 @@ msgstr " Sử dụng chính sách lưu thông của"
 # Circulation > Checkout policy > HomeOrHoldingBranch
 # Circulation > Checkout Policy
 #, fuzzy
-msgid "circulation.pref#HomeOrHoldingBranch# the item's holding library (holdingbranch)."
+msgid "circulation.pref#HomeOrHoldingBranch# the item's holding library (holdingbranch)"
 msgstr " thư viện quản lý tài liệu."
 
 # Circulation > Checkout policy > HomeOrHoldingBranch
 # Circulation > Checkout Policy
 #, fuzzy
-msgid "circulation.pref#HomeOrHoldingBranch# the item's home library (homebranch)."
+msgid "circulation.pref#HomeOrHoldingBranch# the item's home library (homebranch)"
 msgstr " thư viện quản lý tài liệu."
 
 # Circulation > Housebound module > HouseboundModule
@@ -5149,23 +5186,25 @@ msgstr " ngày kể từ thời điểm gửi tài liệu."
 # Circulation > Checkout policy > NoRenewalBeforePrecision
 # Circulation > Fines Policy
 #, fuzzy
+msgid "circulation.pref#NoRenewalBeforePrecision# . Only relevant for loans calculated in days, hourly loans are not affected."
+msgstr " Tính toán tiền phạt được dựa trên số ngày quá hạn"
+
+# Circulation > Checkout policy > NoRenewalBeforePrecision
+# Circulation > Fines Policy
+#, fuzzy
 msgid "circulation.pref#NoRenewalBeforePrecision# Calculate \"No renewal before\" based on"
 msgstr " Tính toán tiền phạt được dựa trên số ngày quá hạn"
 
 # Circulation > Checkout policy > NoRenewalBeforePrecision
-msgid "circulation.pref#NoRenewalBeforePrecision# Only relevant for loans calculated in days, hourly loans are not affected."
-msgstr ""
-
-# Circulation > Checkout policy > NoRenewalBeforePrecision
 # Circulation > Checkout policy
 #, fuzzy
-msgid "circulation.pref#NoRenewalBeforePrecision# date."
+msgid "circulation.pref#NoRenewalBeforePrecision# date"
 msgstr " ngày hiện tại."
 
 # Circulation > Checkout policy > NoRenewalBeforePrecision
 # Circulation > Checkout policy
 #, fuzzy
-msgid "circulation.pref#NoRenewalBeforePrecision# exact time."
+msgid "circulation.pref#NoRenewalBeforePrecision# exact time"
 msgstr " ngày hiện tại."
 
 # Circulation > Checkout policy > NoticeBcc
@@ -5182,7 +5221,7 @@ msgstr " Áp dụng các định dạng chữ tại"
 # Circulation > Interface > NoticeCSS
 # Circulation > Interface
 #, fuzzy
-msgid "circulation.pref#NoticeCSS# on notices. (This should be a complete URL, starting with <code>http://</code>)"
+msgid "circulation.pref#NoticeCSS# on notices (this should be a complete URL, starting with <code>http://</code>)."
 msgstr " cho thông báo của bạn. (Bạn nên nhập một địa chỉ URL, bắt đầu với <code>http://</code>)"
 
 # Circulation > Holds policy > OPACAllowHoldDateInFuture
@@ -5370,9 +5409,11 @@ msgstr " Đăng ký cá biệt"
 msgid "circulation.pref#OnSiteCheckoutsForce# Enable"
 msgstr " Kích hoạt"
 
-# Circulation > Checkout policy > OnSiteCheckoutsForce
-msgid "circulation.pref#OnSiteCheckoutsForce# the on-site checkout for all cases (even if a patron is debarred, etc.)."
-msgstr ""
+# Circulation > Checkout policy > OnSiteCheckouts
+# Circulation > Self check-out module
+#, fuzzy
+msgid "circulation.pref#OnSiteCheckoutsForce# the on-site checkout for all cases (even if a patron is debarred or under similar restrictions)."
+msgstr " giây không hoạt động."
 
 # Circulation > Checkout policy > OverdueNoticeCalendar
 # Circulation > Fines Policy
@@ -5678,17 +5719,25 @@ msgstr ""
 
 # Circulation > Checkout policy > RenewalPeriodBase
 # Circulation > Checkout policy
+#, fuzzy
+msgid "circulation.pref#RenewalPeriodBase# ."
+msgstr " ngày hiện tại."
+
+# Circulation > Checkout policy > RenewalPeriodBase
+# Circulation > Checkout policy
 msgid "circulation.pref#RenewalPeriodBase# When renewing checkouts, base the new due date on"
 msgstr " Khi gia hạn một tài liệu, ngày hết hạn mới được dựa trên"
 
 # Circulation > Checkout policy > RenewalPeriodBase
 # Circulation > Checkout policy
-msgid "circulation.pref#RenewalPeriodBase# the current date."
+#, fuzzy
+msgid "circulation.pref#RenewalPeriodBase# the current date"
 msgstr " ngày hiện tại."
 
 # Circulation > Checkout policy > RenewalPeriodBase
 # Circulation > Checkout policy
-msgid "circulation.pref#RenewalPeriodBase# the old due date of the checkout."
+#, fuzzy
+msgid "circulation.pref#RenewalPeriodBase# the old due date of the checkout"
 msgstr " ngày hết hạn cũ của tài liệu."
 
 # Circulation > Checkout policy > RenewalSendNotice
@@ -7396,6 +7445,12 @@ msgid "enhanced_content.pref#CoceHost# Coce server URL"
 msgstr " Ảnh bìa lưu trên máy chủ"
 
 # Enhanced content > Coce cover images cache > CoceProviders
+# Enhanced content > Google
+#, fuzzy
+msgid "enhanced_content.pref#CoceProviders# ."
+msgstr " Google"
+
+# Enhanced content > Coce cover images cache > CoceProviders
 # Enhanced Content > Coce Cover images cache
 #, fuzzy
 msgid "enhanced_content.pref#CoceProviders# Amazon Web Services"
@@ -7495,29 +7550,37 @@ msgstr " ảnh bìa từ Google books tới kết quả tìm kiếm và trang hi
 
 # Enhanced content > HTML5 media > HTML5MediaEnabled
 # Enhanced content > HTML5 media
+#, fuzzy
+msgid "enhanced_content.pref#HTML5MediaEnabled# ."
+msgstr " không hiển thị."
+
+# Enhanced content > HTML5 media > HTML5MediaEnabled
+# Enhanced content > HTML5 media
 msgid "enhanced_content.pref#HTML5MediaEnabled# Show a tab with a HTML5 media player for files catalogued in field 856"
 msgstr " Hiển thị một thẻ với chương trình chạy HTML5 cho các tệp tin được biên mục trong trường 856"
 
 # Enhanced content > HTML5 media > HTML5MediaEnabled
 # Enhanced Content > HTML5 Media
 #, fuzzy
-msgid "enhanced_content.pref#HTML5MediaEnabled# in OPAC and staff interface."
+msgid "enhanced_content.pref#HTML5MediaEnabled# in OPAC and staff interface"
 msgstr " trong OPAC và giao diện nhân viên."
 
 # Enhanced content > HTML5 media > HTML5MediaEnabled
 # Enhanced content > HTML5 media
-msgid "enhanced_content.pref#HTML5MediaEnabled# in the OPAC."
+#, fuzzy
+msgid "enhanced_content.pref#HTML5MediaEnabled# in the OPAC"
 msgstr " trong OPAC."
 
 # Enhanced content > HTML5 media > HTML5MediaEnabled
 # Enhanced Content > HTML5 Media
 #, fuzzy
-msgid "enhanced_content.pref#HTML5MediaEnabled# in the staff interface."
+msgid "enhanced_content.pref#HTML5MediaEnabled# in the staff interface"
 msgstr " trong giao diện nhân viên."
 
 # Enhanced content > HTML5 media > HTML5MediaEnabled
 # Enhanced content > HTML5 media
-msgid "enhanced_content.pref#HTML5MediaEnabled# not at all."
+#, fuzzy
+msgid "enhanced_content.pref#HTML5MediaEnabled# not at all"
 msgstr " không hiển thị."
 
 # Enhanced content > HTML5 media > HTML5MediaExtensions
@@ -8003,7 +8066,7 @@ msgstr " Không bắt buộc"
 # Enhanced content > OverDrive > OverDriveCirculation
 # Enhanced content > OverDrive
 #, fuzzy
-msgid "enhanced_content.pref#OverDriveCirculation# OverDrive for patron authentication against Koha"
+msgid "enhanced_content.pref#OverDriveCirculation# OverDrive for patron authentication against Koha."
 msgstr " Bao gồm các thông tin từ OverDrive với tài khoản"
 
 # Enhanced content > OverDrive > OverDriveCirculation
@@ -8389,7 +8452,7 @@ msgstr " Kích hoạt"
 # E-resource management > Interface > ERMModule
 # Circulation > Self check-out module
 #, fuzzy
-msgid "erm.pref#ERMModule# the e-resource management module"
+msgid "erm.pref#ERMModule# the e-resource management module."
 msgstr " Kích hoạt"
 
 # E-resource management > Interface > ERMProviderEbscoApiKey
@@ -8399,6 +8462,12 @@ msgstr ""
 # E-resource management > Interface > ERMProviderEbscoCustomerID
 msgid "erm.pref#ERMProviderEbscoCustomerID# Customer ID for EBSCO HoldingsIQ"
 msgstr ""
+
+# E-resource management > Interface > ERMModule
+# Circulation > Self check-out module
+#, fuzzy
+msgid "erm.pref#ERMProviders# ."
+msgstr " Kích hoạt"
 
 # E-resource management > Interface > ERMProviders
 msgid "erm.pref#ERMProviders# EBSCO"
@@ -8682,6 +8751,12 @@ msgstr " Không cho phép"
 # Interlibrary loans > Features > ILLCheckAvailability
 msgid "interlibrary_loans.pref#ILLCheckAvailability# external sources for availability during the request process."
 msgstr ""
+
+# Interlibrary loans > Features > ILLModule
+# Circulation > Self check-out module
+#, fuzzy
+msgid "interlibrary_loans.pref#ILLDefaultStaffEmail# ."
+msgstr " Kích hoạt"
 
 # Interlibrary loans > Notifications > ILLDefaultStaffEmail
 msgid "interlibrary_loans.pref#ILLDefaultStaffEmail# Fallback email address for staff ILL notices to be sent to in the absence of a library address:"
@@ -9254,7 +9329,7 @@ msgstr " Ghi lại"
 # OPAC > Suggestions > suggestion
 # OPAC > Features
 #, fuzzy
-msgid "logs.pref#SuggestionsLog# any changes to purchase suggestions (create, modify, delete )."
+msgid "logs.pref#SuggestionsLog# any changes to purchase suggestions (create, modify, delete)."
 msgstr " bạn đọc gửi đề xuất mua tới thư viện trên OPAC."
 
 # OPAC
@@ -9384,7 +9459,7 @@ msgstr " như là bạn đọc mặc định (cho các đề xuất mua vô danh
 # OPAC > Appearance > AuthorityXSLTOpacResultsDisplay
 # OPAC > Appearance
 #, fuzzy
-msgid "opac.pref#AuthorityXSLTOpacDetailsDisplay# <br />Options:<ul><li>Empty. No XSLT will be applied (<strong>default</strong>)</li><li>Enter a path to a custom XSLT file.</li><li>Enter a URL for an external stylesheet.</li></ul>If you have multiple stylesheets for: <ul><li>different languages: use the placeholder {langcode} - this will be replaced with the current interface language</li><li>authority types: use the placeholder {authtypecode} - this will be replaced with the authority type code"
+msgid "opac.pref#AuthorityXSLTOpacDetailsDisplay# <br />Options:<ul><li>Empty. No XSLT will be applied (<strong>default</strong>)</li><li>Enter a path to a custom XSLT file.</li><li>Enter a URL for an external stylesheet.</li></ul>If you have multiple stylesheets for: <ul><li>different languages: use the placeholder {langcode} - this will be replaced with the current interface language</li><li>authority types: use the placeholder {authtypecode} - this will be replaced with the authority type code."
 msgstr "opac.pref#OPACXSLTDetailsDisplay# <br />Các tùy chọn:<ul><li><a href=\"#\" class=\"set_syspref\" data-syspref=\"OPACXSLTDetailsDisplay\" data-value=\"\">Để rỗng</a> có nghĩa là \"không có xslt\"</li><li>Nhâp \"<a href=\"#\" class=\"set_syspref\" data-syspref=\"OPACXSLTDetailsDisplay\" data-value=\"default\">mặc định</a>\" để sử dụng thiết lập mặc định</li><li>đặt đường dẫn tới một tập tin xslt</li><li>đặt một URL cho một stylesheet bên ngoài.</li></ul>{langcode} sẽ được thay bằng ngôn ngữ giao diện hiện tại"
 
 # OPAC > Appearance > AuthorityXSLTOpacResultsDisplay
@@ -9396,7 +9471,7 @@ msgstr " Hiển thị kết quả tìm kiếm trong giao diện nhân viên theo
 # OPAC > Appearance > AuthorityXSLTOpacResultsDisplay
 # OPAC > Appearance
 #, fuzzy
-msgid "opac.pref#AuthorityXSLTOpacResultsDisplay# <br />Options:<ul><li>Empty. No XSLT will be applied (<strong>default</strong>)</li><li>Enter a path to a custom XSLT file.</li><li>Enter a URL for an external stylesheet.</li></ul>If you have multiple stylesheets for: <ul><li>different languages: use the placeholder {langcode} - this will be replaced with the current interface language</li><li>authority types: use the placeholder {authtypecode} - this will be replaced with the authority type code"
+msgid "opac.pref#AuthorityXSLTOpacResultsDisplay# <br />Options:<ul><li>Empty. No XSLT will be applied (<strong>default</strong>)</li><li>Enter a path to a custom XSLT file.</li><li>Enter a URL for an external stylesheet.</li></ul>If you have multiple stylesheets for: <ul><li>different languages: use the placeholder {langcode} - this will be replaced with the current interface language</li><li>authority types: use the placeholder {authtypecode} - this will be replaced with the authority type code."
 msgstr "opac.pref#OPACXSLTDetailsDisplay# <br />Các tùy chọn:<ul><li><a href=\"#\" class=\"set_syspref\" data-syspref=\"OPACXSLTDetailsDisplay\" data-value=\"\">Để rỗng</a> có nghĩa là \"không có xslt\"</li><li>Nhâp \"<a href=\"#\" class=\"set_syspref\" data-syspref=\"OPACXSLTDetailsDisplay\" data-value=\"default\">mặc định</a>\" để sử dụng thiết lập mặc định</li><li>đặt đường dẫn tới một tập tin xslt</li><li>đặt một URL cho một stylesheet bên ngoài.</li></ul>{langcode} sẽ được thay bằng ngôn ngữ giao diện hiện tại"
 
 # OPAC > Appearance > AuthorityXSLTOpacResultsDisplay
@@ -9408,22 +9483,31 @@ msgstr " Hiển thị kết quả tìm kiếm trong giao diện nhân viên theo
 # OPAC > Appearance > BiblioDefaultView
 # OPAC > Appearance
 #, fuzzy
+msgid "opac.pref#BiblioDefaultView# ."
+msgstr " trong mẫu đơn giản."
+
+# OPAC > Appearance > BiblioDefaultView
+# OPAC > Appearance
+#, fuzzy
 msgid "opac.pref#BiblioDefaultView# By default, show bibliographic records"
 msgstr " Theo mặc định, hiển thị biểu ghi thư mục"
 
 # OPAC > Appearance > BiblioDefaultView
 # OPAC > Appearance
-msgid "opac.pref#BiblioDefaultView# as specified in the ISBD template."
+#, fuzzy
+msgid "opac.pref#BiblioDefaultView# as specified in the ISBD template"
 msgstr " trong mẫu ISBD đã được thiết lập."
 
 # OPAC > Appearance > BiblioDefaultView
 # OPAC > Appearance
-msgid "opac.pref#BiblioDefaultView# in simple form."
+#, fuzzy
+msgid "opac.pref#BiblioDefaultView# in simple form"
 msgstr " trong mẫu đơn giản."
 
 # OPAC > Appearance > BiblioDefaultView
 # OPAC > Appearance
-msgid "opac.pref#BiblioDefaultView# in their MARC form."
+#, fuzzy
+msgid "opac.pref#BiblioDefaultView# in their MARC form"
 msgstr " trong mẫu MARC."
 
 # OPAC > Policy > BlockExpiredPatronOpacActions
@@ -9455,7 +9539,7 @@ msgid "opac.pref#BlockExpiredPatronOpacActions# Renewing an item"
 msgstr " Khóa"
 
 # OPAC > Appearance > COinSinOPACResults
-msgid "opac.pref#COinSinOPACResults# <br/><a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLResolverURL\">OpenURLResolverURL</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACShowOpenURL\">OPACShowOpenURL</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACOpenURLItemTypes\">OPACOpenURLItemTypes</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLText\">OpenURLText</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLImageLocation\">OpenURLImageLocation</a>"
+msgid "opac.pref#COinSinOPACResults# <br/><a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLResolverURL\">OpenURLResolverURL</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACShowOpenURL\">OPACShowOpenURL</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACOpenURLItemTypes\">OPACOpenURLItemTypes</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLText\">OpenURLText</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLImageLocation\">OpenURLImageLocation</a>."
 msgstr ""
 
 # OPAC > Appearance > COinSinOPACResults
@@ -10081,7 +10165,7 @@ msgid "opac.pref#OPACResultsLibrary# home library"
 msgstr " Thư viện quản lý"
 
 # OPAC > Appearance > OPACResultsMaxItems
-msgid "opac.pref#OPACResultsMaxItems# . (NOTE: For large consortia we recommend to group unavailable items by 'substatus only', listing item counts per substatus. Similarly the option 'library only' results in unavailable item counts per library.)"
+msgid "opac.pref#OPACResultsMaxItems# (NOTE: For large consortia we recommend to group unavailable items by 'substatus only', listing item counts per substatus. Similarly the option 'library only' results in unavailable item counts per library.)"
 msgstr ""
 
 # OPAC > Appearance > OPACResultsMaxItems
@@ -10324,9 +10408,11 @@ msgstr ""
 msgid "opac.pref#OPACSuggestionMandatoryFields# Fields that should be mandatory for patron purchase suggestions:"
 msgstr ""
 
-# OPAC > Suggestions > OPACSuggestionUnwantedFields
-msgid "opac.pref#OPACSuggestionUnwantedFields# <br />Note: Do not make <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACSuggestionMandatoryFields\">OPACSuggestionMandatoryFields</a> unwanted fields "
-msgstr ""
+# Acquisitions > Policy > EmailPurchaseSuggestions
+# Authorities > General
+#, fuzzy
+msgid "opac.pref#OPACSuggestionUnwantedFields# <br />Note: Do not make <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACSuggestionMandatoryFields\">OPACSuggestionMandatoryFields</a> unwanted fields."
+msgstr " các biểu ghi nhất quán bị thiết (thông số BiblioAddsAuthorities phải được thiết lập là \"Cho phép\")."
 
 # OPAC > Suggestions > OPACSuggestionUnwantedFields
 msgid "opac.pref#OPACSuggestionUnwantedFields# Fields that should be hidden for patron purchase suggestions:"
@@ -10578,6 +10664,12 @@ msgstr " để ghi đè lên các thiết lập được xác định từ kiể
 # OPAC > Advanced search options > OpacAdvSearchMoreOptions
 # OPAC > Appearance
 #, fuzzy
+msgid "opac.pref#OpacAdvSearchMoreOptions# ."
+msgstr " Hiển thị bình chọn trên"
+
+# OPAC > Advanced search options > OpacAdvSearchMoreOptions
+# OPAC > Appearance
+#, fuzzy
 msgid "opac.pref#OpacAdvSearchMoreOptions# Item types"
 msgstr " ."
 
@@ -10616,6 +10708,12 @@ msgstr " Hiển thị bình chọn trên"
 #, fuzzy
 msgid "opac.pref#OpacAdvSearchMoreOptions# Subtypes"
 msgstr " ."
+
+# OPAC > Advanced search options > OpacAdvSearchOptions
+# OPAC > Appearance
+#, fuzzy
+msgid "opac.pref#OpacAdvSearchOptions# ."
+msgstr " Không hiển thị"
 
 # OPAC > Advanced search options > OpacAdvSearchOptions
 # OPAC > Appearance
@@ -10870,7 +10968,8 @@ msgstr " Sử dụng hình ảnh tại"
 
 # OPAC > Appearance > OpacFavicon
 # OPAC > Appearance
-msgid "opac.pref#OpacFavicon# for the OPAC's favicon. (This should be a complete URL, starting with <code>http://</code>.)"
+#, fuzzy
+msgid "opac.pref#OpacFavicon# for the OPAC's favicon. (This should be a complete URL, starting with <code>https://</code>.)"
 msgstr " cho hình đại diện của OPAC. (Bạn cần nhập một URL hoàn chỉnh, bắt đầu với <code>http://</code>.)"
 
 # OPAC > Policy > OpacHiddenItems
@@ -12145,7 +12244,8 @@ msgstr ""
 
 # Patrons > Patron forms > BorrowersTitles
 # Patrons > Patron forms
-msgid "patrons.pref#BorrowersTitles# (separate multiple choices with |)"
+#, fuzzy
+msgid "patrons.pref#BorrowersTitles# (separate multiple choices with <code>|</code>)."
 msgstr " (các chức danh phân cách bằng ký tự |)"
 
 # Patrons > Patron forms > BorrowersTitles
@@ -12226,6 +12326,12 @@ msgstr " Không gửi"
 #, fuzzy
 msgid "patrons.pref#ChildNeedsGuarantor# must have"
 msgstr " (các cột phân cách bằng ký tự |)"
+
+# Patrons > Patron forms > CollapseFieldsPatronAddForm
+# Patrons > Notices and notifications
+#, fuzzy
+msgid "patrons.pref#CollapseFieldsPatronAddForm# ."
+msgstr " luân phiên"
 
 # Patrons > Patron forms > CollapseFieldsPatronAddForm
 #, fuzzy
@@ -12420,6 +12526,11 @@ msgstr ""
 # Patrons > Notices and notifications
 #, fuzzy
 msgid "patrons.pref#EmailFieldPrimary# selected addresses"
+msgstr " số thẻ là địa chỉ thư điện tử"
+
+# Patrons > Notices and notifications
+#, fuzzy
+msgid "patrons.pref#EmailFieldSelection# ."
 msgstr " số thẻ là địa chỉ thư điện tử"
 
 # Acquisitions > Policy > EmailPurchaseSuggestions
@@ -13276,7 +13387,7 @@ msgid "patrons.pref#SMSSendUsername# for emails sent using \"Email\" send driver
 msgstr ""
 
 # Patrons > General > StatisticsFields
-msgid "patrons.pref#StatisticsFields# If empty, defaults to: location|itype|ccode"
+msgid "patrons.pref#StatisticsFields# If empty, defaults to \"location|itype|ccode\"."
 msgstr ""
 
 # Patrons > General > StatisticsFields
@@ -13512,7 +13623,7 @@ msgstr " Kích hoạt"
 # Circulation > Housebound module > HouseboundModule
 # Circulation > Checkout policy
 #, fuzzy
-msgid "preservation.pref#PreservationModule# the preservation module"
+msgid "preservation.pref#PreservationModule# the preservation module."
 msgstr " ngày hiện tại."
 
 # Circulation > Item bundles > BundleNotLoanValue
@@ -13739,7 +13850,7 @@ msgid "searching.pref#ElasticsearchCrossFields# Enable"
 msgstr " Kích hoạt"
 
 # Searching > Features > ElasticsearchCrossFields
-msgid "searching.pref#ElasticsearchCrossFields# See documentation at https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-multi-match-query.html#type-cross-fields"
+msgid "searching.pref#ElasticsearchCrossFields# See the <a href=\"https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-multi-match-query.html#type-cross-fields\">Elasticsearch cross_fields documentation</a>."
 msgstr ""
 
 # Searching > Features > ElasticsearchCrossFields
@@ -13865,11 +13976,11 @@ msgid "searching.pref#IntranetNumbersPreferPhrase# use"
 msgstr " sử dụng"
 
 # Searching > Did you mean/spell checking > LibrisKey
-msgid "searching.pref#LibrisKey# Can be obtained at http://api.libris.kb.se/bibspell."
+msgid "searching.pref#LibrisKey# . Can be obtained <a href=\"http://api.libris.kb.se/bibspell\" target=\"_blank\">from LIBRIS</a>."
 msgstr ""
 
 # Searching > Did you mean/spell checking > LibrisKey
-msgid "searching.pref#LibrisKey# LIBRIS Spellchecking API key"
+msgid "searching.pref#LibrisKey# LIBRIS spellchecking API key"
 msgstr ""
 
 # Searching > Did you mean/spell checking > LibrisKey
@@ -13948,12 +14059,19 @@ msgstr " ,"
 
 # Searching > Results display > OPACdefaultSortField
 # Searching > Results display
+#, fuzzy
+msgid "searching.pref#OPACdefaultSortField# ."
+msgstr " ,"
+
+# Searching > Results display > OPACdefaultSortField
+# Searching > Results display
 msgid "searching.pref#OPACdefaultSortField# By default, sort search results in the OPAC by"
 msgstr " Theo mặc định, sắp xếp kết quả tìm kiếm trong giao diện OPAC theo"
 
 # Searching > Results display > OPACdefaultSortField
 # Searching > Results display
-msgid "searching.pref#OPACdefaultSortField# ascending."
+#, fuzzy
+msgid "searching.pref#OPACdefaultSortField# ascending"
 msgstr " Thứ tự tăng dần."
 
 # Searching > Results display > OPACdefaultSortField
@@ -13978,17 +14096,20 @@ msgstr " ngày xuất bản"
 
 # Searching > Results display > OPACdefaultSortField
 # Searching > Results display
-msgid "searching.pref#OPACdefaultSortField# descending."
+#, fuzzy
+msgid "searching.pref#OPACdefaultSortField# descending"
 msgstr " Thứ tự giảm dần."
 
 # Searching > Results display > OPACdefaultSortField
 # Searching > Results display
-msgid "searching.pref#OPACdefaultSortField# from A to Z."
+#, fuzzy
+msgid "searching.pref#OPACdefaultSortField# from A to Z"
 msgstr " Từ A đến Z."
 
 # Searching > Results display > OPACdefaultSortField
 # Searching > Results display
-msgid "searching.pref#OPACdefaultSortField# from Z to A."
+#, fuzzy
+msgid "searching.pref#OPACdefaultSortField# from Z to A"
 msgstr " Từ Z đến A."
 
 # Searching > Results display > OPACdefaultSortField
@@ -14091,7 +14212,7 @@ msgstr " Tìm kiếm"
 # Searching > Features > QueryFuzzy
 # Searching > Features
 #, fuzzy
-msgid "searching.pref#QueryFuzzy# to match similarly spelled words in a search (for example, a search for <cite>flang</cite> would also match <cite>flange</cite> and <cite>fang</cite>; Currently only affects Zebra searches. Any Elasticsearch term can be made fuzzy by adding a ~ directly after the term.)."
+msgid "searching.pref#QueryFuzzy# to match similarly spelled words in a search. (For example, a search for <cite>flang</cite> would also match <cite>flange</cite> and <cite>fang</cite>; Currently only affects Zebra searches. Any Elasticsearch term can be made fuzzy by adding a ~ directly after the term.)"
 msgstr " các tài liệu tương tự với từ khóa tìm kiếm (ví dụ khi tìm kiếm <cite>\"flang\"</cite> hệ thống cũng tìm các tài liệu <cite>\"flange\"</cite> và <cite>\"fang\"</cite>; YÊU CẦU ZEBRA)."
 
 # Searching > Features > QueryRegexEscapeOptions
@@ -14128,7 +14249,8 @@ msgstr " Tìm kiếm"
 
 # Searching > Features > QueryStemming
 # Searching > Features
-msgid "searching.pref#QueryStemming# to match words of the same base in a search (for example, a search for <cite>enabling</cite> would also match <cite>enable</cite> and <cite>enabled</cite>; REQUIRES ZEBRA)."
+#, fuzzy
+msgid "searching.pref#QueryStemming# to match words of the same base in a search. (For example, a search for <cite>enabling</cite> would also match <cite>enable</cite> and <cite>enabled</cite>; REQUIRES ZEBRA.)"
 msgstr "  tìm kiếm các tài liệu có cùng cơ sở với từ khóa tìm kiếm (ví dụ khi tìm kiếm <cite>\"enabling\"</cite> hệ thống cũng tìm các tài liệu <cite>\"enable\"</cite> và <cite>\"enabled\"</cite>; YÊU CẦU ZEBRA)."
 
 # Searching > Features > QueryWeightFields
@@ -14227,26 +14349,32 @@ msgid "searching.pref#SearchCancelledAndInvalidISBNandISSN# search for cancelled
 msgstr ""
 
 # Searching > Results display > SearchLimitLibrary
+# Searching > Results display
+#, fuzzy
+msgid "searching.pref#SearchLimitLibrary# ."
+msgstr " Thư viện quản lý"
+
+# Searching > Results display > SearchLimitLibrary
 msgid "searching.pref#SearchLimitLibrary# When limiting search results with a library or library group, limit by the item's"
 msgstr ""
 
 # Searching > Results display > SearchLimitLibrary
 # Searching > Results display
 #, fuzzy
-msgid "searching.pref#SearchLimitLibrary# holding library."
+msgid "searching.pref#SearchLimitLibrary# holding library"
 msgstr " Thư viện sở hữu"
 
 # Searching > Results display > SearchLimitLibrary
 # Searching > Results display
 #, fuzzy
-msgid "searching.pref#SearchLimitLibrary# home library and holding library."
-msgstr " Thư viện quản lý và thư viện sở hữu"
+msgid "searching.pref#SearchLimitLibrary# home library"
+msgstr " Thư viện quản lý"
 
 # Searching > Results display > SearchLimitLibrary
 # Searching > Results display
 #, fuzzy
-msgid "searching.pref#SearchLimitLibrary# home library."
-msgstr " Thư viện quản lý"
+msgid "searching.pref#SearchLimitLibrary# home library and holding library"
+msgstr " Thư viện quản lý và thư viện sở hữu"
 
 # Searching > Results display > SearchWithISBNVariations
 # Searching > Results display
@@ -14367,6 +14495,12 @@ msgid "searching.pref#defaultSortField# ,"
 msgstr " ,"
 
 # Searching > Results display > defaultSortField
+# Searching > Results display
+#, fuzzy
+msgid "searching.pref#defaultSortField# ."
+msgstr " ,"
+
+# Searching > Results display > defaultSortField
 # Searching > Results Display
 #, fuzzy
 msgid "searching.pref#defaultSortField# By default, sort search results in the staff interface by"
@@ -14374,7 +14508,8 @@ msgstr " Theo mặc định, sắp xếp kết quả tìm kiếm trong giao di�
 
 # Searching > Results display > defaultSortField
 # Searching > Results display
-msgid "searching.pref#defaultSortField# ascending."
+#, fuzzy
+msgid "searching.pref#defaultSortField# ascending"
 msgstr " Thứ tự tăng dần."
 
 # Searching > Results display > defaultSortField
@@ -14399,17 +14534,20 @@ msgstr " ngày xuất bản"
 
 # Searching > Results display > defaultSortField
 # Searching > Results display
-msgid "searching.pref#defaultSortField# descending."
+#, fuzzy
+msgid "searching.pref#defaultSortField# descending"
 msgstr " Thứ tự giảm dần."
 
 # Searching > Results display > defaultSortField
 # Searching > Results display
-msgid "searching.pref#defaultSortField# from A to Z."
+#, fuzzy
+msgid "searching.pref#defaultSortField# from A to Z"
 msgstr " Từ A đến Z."
 
 # Searching > Results display > defaultSortField
 # Searching > Results display
-msgid "searching.pref#defaultSortField# from Z to A."
+#, fuzzy
+msgid "searching.pref#defaultSortField# from Z to A"
 msgstr " Từ Z đến A."
 
 # Searching > Results display > defaultSortField
@@ -14804,7 +14942,7 @@ msgstr ""
 # OPAC > Appearance > AuthorityXSLTOpacResultsDisplay
 # OPAC > Appearance
 #, fuzzy
-msgid "staff_interface.pref#AuthorityXSLTDetailsDisplay# <br />Options:<ul><li>Put a path to define a XSLT file</li><li>Put an URL for an external specific stylesheet.</li></ul>{langcode} will be replaced with current interface language and {authtypecode} will be replaced by the authority type code"
+msgid "staff_interface.pref#AuthorityXSLTDetailsDisplay# <br />Options:<ul><li>Put a path to define a XSLT file</li><li>Put an URL for an external specific stylesheet.</li></ul>{langcode} will be replaced with current interface language and {authtypecode} will be replaced by the authority type code."
 msgstr "opac.pref#OPACXSLTDetailsDisplay# <br />Các tùy chọn:<ul><li><a href=\"#\" class=\"set_syspref\" data-syspref=\"OPACXSLTDetailsDisplay\" data-value=\"\">Để rỗng</a> có nghĩa là \"không có xslt\"</li><li>Nhâp \"<a href=\"#\" class=\"set_syspref\" data-syspref=\"OPACXSLTDetailsDisplay\" data-value=\"default\">mặc định</a>\" để sử dụng thiết lập mặc định</li><li>đặt đường dẫn tới một tập tin xslt</li><li>đặt một URL cho một stylesheet bên ngoài.</li></ul>{langcode} sẽ được thay bằng ngôn ngữ giao diện hiện tại"
 
 # Staff interface > Appearance > AuthorityXSLTResultsDisplay
@@ -14816,7 +14954,7 @@ msgstr " Hiển thị kết quả tìm kiếm trong giao diện nhân viên theo
 # OPAC > Appearance > AuthorityXSLTOpacResultsDisplay
 # OPAC > Appearance
 #, fuzzy
-msgid "staff_interface.pref#AuthorityXSLTResultsDisplay# <br />Options:<ul><li>Put a path to define a XSLT file</li><li>Put an URL for an external specific stylesheet.</li></ul>{langcode} will be replaced with current interface language and {authtypecode} will be replaced by the authority type code"
+msgid "staff_interface.pref#AuthorityXSLTResultsDisplay# <br />Options:<ul><li>Put a path to define a XSLT file</li><li>Put an URL for an external specific stylesheet.</li></ul>{langcode} will be replaced with current interface language and {authtypecode} will be replaced by the authority type code."
 msgstr "opac.pref#OPACXSLTDetailsDisplay# <br />Các tùy chọn:<ul><li><a href=\"#\" class=\"set_syspref\" data-syspref=\"OPACXSLTDetailsDisplay\" data-value=\"\">Để rỗng</a> có nghĩa là \"không có xslt\"</li><li>Nhâp \"<a href=\"#\" class=\"set_syspref\" data-syspref=\"OPACXSLTDetailsDisplay\" data-value=\"default\">mặc định</a>\" để sử dụng thiết lập mặc định</li><li>đặt đường dẫn tới một tập tin xslt</li><li>đặt một URL cho một stylesheet bên ngoài.</li></ul>{langcode} sẽ được thay bằng ngôn ngữ giao diện hiện tại"
 
 # Staff interface > Appearance > AuthorityXSLTResultsDisplay
@@ -15026,6 +15164,12 @@ msgstr " Đánh dấu"
 # Staff interface > Appearance > StaffHighlightedWords
 msgid "staff_interface.pref#StaffHighlightedWords# words searched for in the staff interface search results pages."
 msgstr ""
+
+# Staff interface > Appearance > StaffLangSelectorMode
+# Staff Client > Options
+#, fuzzy
+msgid "staff_interface.pref#StaffLangSelectorMode# ."
+msgstr " Cho phép"
 
 # Staff interface > Appearance > StaffLangSelectorMode
 msgid "staff_interface.pref#StaffLangSelectorMode# Display language selector on "
@@ -15499,9 +15643,11 @@ msgstr " Không kích hoạt"
 msgid "web_services.pref#ILS-DI# Enable"
 msgstr " Kích hoạt"
 
-# Web services > ILS-DI > ILS-DI
-msgid "web_services.pref#ILS-DI# ILS-DI services for OPAC users (available at: /cgi-bin/koha/ilsdi.pl)"
-msgstr ""
+# Web services > OAI-PMH > OAI-PMH
+# Web services > OAI-PMH
+#, fuzzy
+msgid "web_services.pref#ILS-DI# ILS-DI services for OPAC users (available at: /cgi-bin/koha/ilsdi.pl)."
+msgstr " <a href=\"http://www.openarchives.org/pmh/\">OAI-PMH</a> của Koha."
 
 # Web services > ILS-DI > ILS-DI:AuthorizedIPs
 # Web services > ILS-DI

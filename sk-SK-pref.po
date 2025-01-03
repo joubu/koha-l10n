@@ -48,7 +48,7 @@ msgid "accounting.pref#AccountAutoReconcile# reconcile patron balances automatic
 msgstr "automaticky zlúčiť zostatky čitateľov pri každej transakcii pridaním debetov alebo kreditov."
 
 # Accounting > Features > AutoCreditNumber
-msgid "accounting.pref#AutoCreditNumber# Automatic generation also has to be enabled for each credit type (<a href=\"/cgi-bin/koha/admin/credit_types.pl\">Configure credit types</a>)"
+msgid "accounting.pref#AutoCreditNumber# Automatic generation also has to be enabled for each credit type (<a href=\"/cgi-bin/koha/admin/credit_types.pl\">Configure credit types</a>)."
 msgstr ""
 
 # Accounting > Features > AutoCreditNumber
@@ -76,7 +76,7 @@ msgstr ""
 # Accounting > Features > EnablePointOfSale
 # Accounting > Features
 #, fuzzy
-msgid "accounting.pref#EnablePointOfSale#  the point of sale feature to allow anonymous transactions with the accounting system. (Requires <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=UseCashRegisters\">UseCashRegisters</a>)"
+msgid "accounting.pref#EnablePointOfSale#  the point of sale feature to allow anonymous transactions with the accounting system. (Requires <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=UseCashRegisters\">UseCashRegisters</a>.)"
 msgstr "Funkcia miesta predaja umožňuje anonymné transakcie s účtovným systémom. (Requires UseCashRegisters)"
 
 # Accounting > Features > EnablePointOfSale
@@ -361,7 +361,7 @@ msgid "acquisitions.pref#CalculateFundValuesIncludingTax# Include"
 msgstr "nikam"
 
 # Acquisitions > Policy > CalculateFundValuesIncludingTax
-msgid "acquisitions.pref#CalculateFundValuesIncludingTax# tax in the calculated fund values (spent, ordered). Note this rule applies to all vendors regardless of their configuration"
+msgid "acquisitions.pref#CalculateFundValuesIncludingTax# tax in the calculated fund values (spent, ordered). Note this rule applies to all vendors regardless of their configuration."
 msgstr ""
 
 # Acquisitions > Policy > AcqViewBaskets
@@ -422,8 +422,10 @@ msgid "acquisitions.pref#EDIFACT# Disable"
 msgstr "Akvizície"
 
 # Acquisitions > EDIFACT > EDIFACT
-msgid "acquisitions.pref#EDIFACT# EDIFACT message exchange for acquisitions"
-msgstr ""
+# Acquisitions
+#, fuzzy
+msgid "acquisitions.pref#EDIFACT# EDIFACT message exchange for acquisitions."
+msgstr "Akvizície"
 
 # Acquisitions > EDIFACT > EDIFACT
 # Acquisitions > Policy
@@ -724,9 +726,11 @@ msgstr "Zdieľať štatistiku o anonymnom používaní"
 msgid "admin.pref#AddressForFailedOverdueNotices# Email address failed overdue notices are sent to: "
 msgstr ""
 
-# Administration > Interface options > AddressForFailedOverdueNotices
-msgid "admin.pref#AddressForFailedOverdueNotices# If left empty then it will fallback to the first defined address in the following list: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a> and <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>"
-msgstr ""
+# Authorities > Linker > AutoLinkBiblios
+# Authorities > General
+#, fuzzy
+msgid "admin.pref#AddressForFailedOverdueNotices# If left empty then it will fallback to the first defined address in the following list: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a> and <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
+msgstr "záznamy chýbajúcich autorít (BiblioAddsAuthorities musí byť nastavené na \"povoliť\", aby sa to dialo)."
 
 # Administration > SSL client certificate authentication > AllowPKIAuth
 # Administration > SSL client certificate authentication
@@ -918,7 +922,7 @@ msgstr "zoznam výberu pobočiek pre novinky v OPACu."
 # Administration > Google OpenID Connect > GoogleOAuth2ClientID
 # Patrons > Patron forms
 #, fuzzy
-msgid "admin.pref#GoogleOAuth2ClientID# Along with <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=GoogleOAuth2ClientSecret\">GoogleOAuth2ClientSecret</a>, enables <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=GoogleOpenIDConnect\">GoogleOpenIDConnect.</a>"
+msgid "admin.pref#GoogleOAuth2ClientID# Along with <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=GoogleOAuth2ClientSecret\">GoogleOAuth2ClientSecret</a>, enables <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=GoogleOpenIDConnect\">GoogleOpenIDConnect</a>."
 msgstr "<strong>POZNÁMKA:</strong> Ak je autoMemberNum zapnuté, systémové nastavenie BorrowerMandatoryField nesmie obsahovať pole cardnumber."
 
 # Administration > Google OpenID Connect > GoogleOAuth2ClientID
@@ -929,7 +933,7 @@ msgstr "Google OAuth2 Client ID: "
 # Administration > Google OpenID Connect > GoogleOAuth2ClientSecret
 # Patrons > Patron forms
 #, fuzzy
-msgid "admin.pref#GoogleOAuth2ClientSecret# Along with <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=GoogleOAuth2ClientID\">GoogleOAuth2ClientID</a>, enables <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=GoogleOpenIDConnect\">GoogleOpenIDConnect.</a>"
+msgid "admin.pref#GoogleOAuth2ClientSecret# Along with <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=GoogleOAuth2ClientID\">GoogleOAuth2ClientID</a>, enables <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=GoogleOpenIDConnect\">GoogleOpenIDConnect</a>."
 msgstr "<strong>POZNÁMKA:</strong> Ak je autoMemberNum zapnuté, systémové nastavenie BorrowerMandatoryField nesmie obsahovať pole cardnumber."
 
 # Administration > Google OpenID Connect > GoogleOAuth2ClientSecret
@@ -1550,7 +1554,7 @@ msgstr "Prepájač"
 # Cataloging > Importing > AdditionalFieldsInZ3950ResultSearch
 # Cataloging > Importing
 #, fuzzy
-msgid "authorities.pref#AdditionalFieldsInZ3950ResultAuthSearch#  in the 'Additional fields' column of Z39.50 search results (use comma as delimiter e.g.: \"<code>001, 035$a</code>\")"
+msgid "authorities.pref#AdditionalFieldsInZ3950ResultAuthSearch#  in the 'Additional fields' column of Z39.50 search results (use comma as delimiter e.g.: \"<code>001, 035$a</code>\")."
 msgstr "v stĺpci 'Dodatočné polia' vo výsledkoch vyhľadávania Z39.50 (použiť čiarku ako oddeľovač, napr.: \"<code>001, 082$ab, 090$ab</code>\")"
 
 # Cataloging > Importing > AdditionalFieldsInZ3950ResultSearch
@@ -1874,7 +1878,7 @@ msgid "authorities.pref#RequireChoosingExistingAuthority# When editing records,"
 msgstr "Pri úprave záznamov,"
 
 # Authorities > General > RequireChoosingExistingAuthority
-msgid "authorities.pref#RequireChoosingExistingAuthority# catalogers to reference existing authorities. If set to don't, catalogers can manually enter uncontrolled terms into controlled fields"
+msgid "authorities.pref#RequireChoosingExistingAuthority# catalogers to reference existing authorities. If set to don't, catalogers can manually enter uncontrolled terms into controlled fields."
 msgstr ""
 
 # Authorities > General > RequireChoosingExistingAuthority
@@ -1962,7 +1966,8 @@ msgstr "podrobnosti o akvizícii na stránke detailu o knižničnom zázname."
 
 # Cataloging > Importing > AdditionalFieldsInZ3950ResultSearch
 # Cataloging > Importing
-msgid "cataloguing.pref#AdditionalFieldsInZ3950ResultSearch#  in the 'Additional fields' column of Z39.50 search results (use comma as delimiter e.g.: \"<code>001, 082$ab, 090$ab</code>\")"
+#, fuzzy
+msgid "cataloguing.pref#AdditionalFieldsInZ3950ResultSearch#  in the 'Additional fields' column of Z39.50 search results (use comma as delimiter e.g.: \"<code>001, 082$ab, 090$ab</code>\")."
 msgstr "v stĺpci 'Dodatočné polia' vo výsledkoch vyhľadávania Z39.50 (použiť čiarku ako oddeľovač, napr.: \"<code>001, 082$ab, 090$ab</code>\")"
 
 # Cataloging > Importing > AdditionalFieldsInZ3950ResultSearch
@@ -3474,31 +3479,37 @@ msgstr "aby knihovníci obišli a vypožičali exempláre označené ako nevypo�
 # Circulation > Checkout policy > AllowReturnToBranch
 # Circulation > Checkout Policy
 #, fuzzy
+msgid "circulation.pref#AllowReturnToBranch# ."
+msgstr "do ľubovoľnej knižnice."
+
+# Circulation > Checkout policy > AllowReturnToBranch
+# Circulation > Checkout Policy
+#, fuzzy
 msgid "circulation.pref#AllowReturnToBranch# Allow items to be checked in"
 msgstr "Povoliť, aby sa materiály vracali"
 
 # Circulation > Checkout policy > AllowReturnToBranch
 # Circulation > Checkout Policy
 #, fuzzy
-msgid "circulation.pref#AllowReturnToBranch# at any library."
+msgid "circulation.pref#AllowReturnToBranch# at any library"
 msgstr "do ľubovoľnej knižnice."
 
 # Circulation > Checkout policy > AllowReturnToBranch
 # Circulation > Checkout Policy
 #, fuzzy
-msgid "circulation.pref#AllowReturnToBranch# either at the library the item is from or the library it was checked out from."
+msgid "circulation.pref#AllowReturnToBranch# either at the library the item is from or the library it was checked out from"
 msgstr "do domovskej knižnice alebo do knižnice, z ktorej boli vypožičané."
 
 # Circulation > Checkout policy > AllowReturnToBranch
 # Circulation > Checkout Policy
 #, fuzzy
-msgid "circulation.pref#AllowReturnToBranch# only at the library the item is from."
+msgid "circulation.pref#AllowReturnToBranch# only at the library the item is from"
 msgstr "iba do domovskej knižnice."
 
 # Circulation > Checkout policy > AllowReturnToBranch
 # Circulation > Checkout Policy
 #, fuzzy
-msgid "circulation.pref#AllowReturnToBranch# only at the library the item was checked out from."
+msgid "circulation.pref#AllowReturnToBranch# only at the library the item was checked out from"
 msgstr "iba do knižnice, z ktorej boli vypožičané."
 
 # Circulation > Checkout policy > AllowSetAutomaticRenewal
@@ -3705,7 +3716,7 @@ msgid "circulation.pref#ArticleRequestsMandatoryFieldsRecordOnly# Volume"
 msgstr "Ročník"
 
 # Circulation > Article requests > ArticleRequestsOpacHostRedirection
-msgid "circulation.pref#ArticleRequestsOpacHostRedirection#  redirection from child to host based on MARC21 773$w when the child has no items when requesting articles on the Opac."
+msgid "circulation.pref#ArticleRequestsOpacHostRedirection#  redirection from child to host based on MARC21 773$w when the child has no items when requesting articles on the OPAC."
 msgstr ""
 
 # Circulation > Article requests > ArticleRequestsOpacHostRedirection
@@ -3721,7 +3732,7 @@ msgid "circulation.pref#ArticleRequestsOpacHostRedirection# Enable"
 msgstr "Umožniť"
 
 # Circulation > Article requests > ArticleRequestsSupportedFormats
-msgid "circulation.pref#ArticleRequestsSupportedFormats# (Valid choices are currently: PHOTOCOPY and SCAN. Separate the supported formats by a vertical bar. The first listed format is selected by default when you request via the OPAC.)"
+msgid "circulation.pref#ArticleRequestsSupportedFormats# . Valid choices are currently: PHOTOCOPY and SCAN. Separate the supported formats by a vertical bar. The first listed format is selected by default when you request via the OPAC."
 msgstr ""
 
 # Circulation > Article requests > ArticleRequestsSupportedFormats
@@ -4113,6 +4124,12 @@ msgstr "Vyžadovať"
 msgid "circulation.pref#CircConfirmItemParts# staff to confirm that all parts of an item are present at checkin/checkout."
 msgstr "knihovníkom, aby určovali termín vrátenia pre výpožičky."
 
+# Circulation > Interface > CircAutoPrintQuickSlip
+# Circulation > Interface
+#, fuzzy
+msgid "circulation.pref#CircControl# ."
+msgstr "."
+
 # Circulation > Checkout policy > CircControl
 # Circulation > Checkout Policy
 #, fuzzy
@@ -4121,18 +4138,27 @@ msgstr "Použiť pravidlá výpožičiek a pokút"
 
 # Circulation > Checkout policy > CircControl
 # Circulation > Checkout policy
-msgid "circulation.pref#CircControl# the library the item is from."
+#, fuzzy
+msgid "circulation.pref#CircControl# the library the item is from"
 msgstr "domovskej knižnice exemplára."
 
 # Circulation > Checkout policy > CircControl
 # Circulation > Checkout policy
-msgid "circulation.pref#CircControl# the library the patron is from."
+#, fuzzy
+msgid "circulation.pref#CircControl# the library the patron is from"
 msgstr "domovskej knižnice čitateľa."
 
 # Circulation > Checkout policy > CircControl
 # Circulation > Checkout policy
-msgid "circulation.pref#CircControl# the library you are logged in at."
+#, fuzzy
+msgid "circulation.pref#CircControl# the library you are logged in at"
 msgstr "knižnice, v ktorej ste prihlásený/á."
+
+# Circulation > Checkout policy > CircControlReturnsBranch
+# Circulation > Checkout policy
+#, fuzzy
+msgid "circulation.pref#CircControlReturnsBranch# ."
+msgstr "domovskej knižnice exemplára."
 
 # Circulation > Checkout policy > CircControlReturnsBranch
 # Circulation > Checkout Policy
@@ -4143,19 +4169,19 @@ msgstr "do domovskej knižnice alebo do knižnice, z ktorej boli vypožičané."
 # Circulation > Checkout policy > CircControlReturnsBranch
 # Circulation > Checkout policy
 #, fuzzy
-msgid "circulation.pref#CircControlReturnsBranch# the library the item is checked in at."
+msgid "circulation.pref#CircControlReturnsBranch# the library the item is checked in at"
 msgstr "domovskej knižnice exemplára."
 
 # Circulation > Checkout policy > CircControlReturnsBranch
 # Circulation > Checkout policy
 #, fuzzy
-msgid "circulation.pref#CircControlReturnsBranch# the library the item is currently held by."
+msgid "circulation.pref#CircControlReturnsBranch# the library the item is currently held by"
 msgstr "domovskej knižnice exemplára."
 
 # Circulation > Checkout policy > CircControlReturnsBranch
 # Circulation > Checkout policy
 #, fuzzy
-msgid "circulation.pref#CircControlReturnsBranch# the library the item is owned by."
+msgid "circulation.pref#CircControlReturnsBranch# the library the item is owned by"
 msgstr "domovskej knižnice exemplára."
 
 # Circulation > Interface > CircSidebar
@@ -5001,6 +5027,12 @@ msgstr "Nastavte predvolený počiatočný dátum pre zoznam nevybavených rezer
 msgid "circulation.pref#HoldsToPullStartDate# day(s) ago. Note that the default end date is controlled by the system preference <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ConfirmFutureHolds\">ConfirmFutureHolds</a>."
 msgstr "dňami. Všimnite si, že predvolený termín je ovládaný nastavením ConfirmFutureHolds."
 
+# Circulation > Holds policy > HoldsSplitQueue
+# Circulation > Holds policy
+#, fuzzy
+msgid "circulation.pref#HomeOrHoldingBranch# ."
+msgstr "ničoho"
+
 # Circulation > Checkout policy > HomeOrHoldingBranch
 # Circulation > Checkout policy
 #, fuzzy
@@ -5009,12 +5041,14 @@ msgstr "Použiť pravidlá výpožičiek a pokút"
 
 # Circulation > Checkout policy > HomeOrHoldingBranch
 # Circulation > Checkout policy
-msgid "circulation.pref#HomeOrHoldingBranch# the item's holding library (holdingbranch)."
+#, fuzzy
+msgid "circulation.pref#HomeOrHoldingBranch# the item's holding library (holdingbranch)"
 msgstr "holdingová knižnica exemplára (holdingbranch)."
 
 # Circulation > Checkout policy > HomeOrHoldingBranch
 # Circulation > Checkout policy
-msgid "circulation.pref#HomeOrHoldingBranch# the item's home library (homebranch)."
+#, fuzzy
+msgid "circulation.pref#HomeOrHoldingBranch# the item's home library (homebranch)"
 msgstr "domovská knižnica exemplára (homebranch)."
 
 # Circulation > Housebound module > HouseboundModule
@@ -5255,22 +5289,25 @@ msgstr "dní po ich odoslaní."
 
 # Circulation > Checkout policy > NoRenewalBeforePrecision
 # Circulation > Checkout policy
+#, fuzzy
+msgid "circulation.pref#NoRenewalBeforePrecision# . Only relevant for loans calculated in days, hourly loans are not affected."
+msgstr "Týka sa to len výpožičiek počítaných v dňoch, hodinové výpožičky sú nedotknuté."
+
+# Circulation > Checkout policy > NoRenewalBeforePrecision
+# Circulation > Checkout policy
 msgid "circulation.pref#NoRenewalBeforePrecision# Calculate \"No renewal before\" based on"
 msgstr "Vypočítať \"Nepredĺžiť pred\" na základe"
 
 # Circulation > Checkout policy > NoRenewalBeforePrecision
 # Circulation > Checkout policy
-msgid "circulation.pref#NoRenewalBeforePrecision# Only relevant for loans calculated in days, hourly loans are not affected."
-msgstr "Týka sa to len výpožičiek počítaných v dňoch, hodinové výpožičky sú nedotknuté."
-
-# Circulation > Checkout policy > NoRenewalBeforePrecision
-# Circulation > Checkout policy
-msgid "circulation.pref#NoRenewalBeforePrecision# date."
+#, fuzzy
+msgid "circulation.pref#NoRenewalBeforePrecision# date"
 msgstr "dátum."
 
 # Circulation > Checkout policy > NoRenewalBeforePrecision
 # Circulation > Checkout policy
-msgid "circulation.pref#NoRenewalBeforePrecision# exact time."
+#, fuzzy
+msgid "circulation.pref#NoRenewalBeforePrecision# exact time"
 msgstr "presný čas."
 
 # Circulation > Checkout policy > NoticeBcc
@@ -5287,7 +5324,7 @@ msgstr "Zahrnúť stylesheet v"
 # Circulation > Interface > NoticeCSS
 # Circulation > Interface
 #, fuzzy
-msgid "circulation.pref#NoticeCSS# on notices. (This should be a complete URL, starting with <code>http://</code>)"
+msgid "circulation.pref#NoticeCSS# on notices (this should be a complete URL, starting with <code>http://</code>)."
 msgstr "o Oznámeniach. (Toto by mala byť kompletná adresa URL, počnúc kódom <code>http://</code>)"
 
 # Circulation > Holds policy > OPACAllowHoldDateInFuture
@@ -5476,7 +5513,7 @@ msgstr "Zapnúť"
 # Circulation > Checkout policy > OnSiteCheckoutsForce
 # Circulation > Checkout Policy
 #, fuzzy
-msgid "circulation.pref#OnSiteCheckoutsForce# the on-site checkout for all cases (even if a patron is debarred, etc.)."
+msgid "circulation.pref#OnSiteCheckoutsForce# the on-site checkout for all cases (even if a patron is debarred or under similar restrictions)."
 msgstr "na mieste pre všetky prípady (Aj keď je užívateľ zablokovaný, atď.)."
 
 # Circulation > Checkout policy > OverdueNoticeCalendar
@@ -5789,17 +5826,25 @@ msgstr "exemplár automaticky. Ak je „RenewalPeriodBase“ nastavený na „na
 
 # Circulation > Checkout policy > RenewalPeriodBase
 # Circulation > Checkout policy
+#, fuzzy
+msgid "circulation.pref#RenewalPeriodBase# ."
+msgstr "dnešného dátumu."
+
+# Circulation > Checkout policy > RenewalPeriodBase
+# Circulation > Checkout policy
 msgid "circulation.pref#RenewalPeriodBase# When renewing checkouts, base the new due date on"
 msgstr "Pri predĺžení výpožičiek sa nový termín vrátenia počíta od"
 
 # Circulation > Checkout policy > RenewalPeriodBase
 # Circulation > Checkout policy
-msgid "circulation.pref#RenewalPeriodBase# the current date."
+#, fuzzy
+msgid "circulation.pref#RenewalPeriodBase# the current date"
 msgstr "dnešného dátumu."
 
 # Circulation > Checkout policy > RenewalPeriodBase
 # Circulation > Checkout policy
-msgid "circulation.pref#RenewalPeriodBase# the old due date of the checkout."
+#, fuzzy
+msgid "circulation.pref#RenewalPeriodBase# the old due date of the checkout"
 msgstr "pôvodného dátumu výpožičky."
 
 # Circulation > Checkout policy > RenewalSendNotice
@@ -7481,6 +7526,12 @@ msgid "enhanced_content.pref#CoceHost# Coce server URL"
 msgstr "Coce server URL"
 
 # Enhanced content > Coce cover images cache > CoceProviders
+# Enhanced content > Google
+#, fuzzy
+msgid "enhanced_content.pref#CoceProviders# ."
+msgstr "Google"
+
+# Enhanced content > Coce cover images cache > CoceProviders
 # Enhanced Content > Coce Cover images cache
 #, fuzzy
 msgid "enhanced_content.pref#CoceProviders# Amazon Web Services"
@@ -7581,29 +7632,37 @@ msgstr "obrázky obálok z Google Books do výsledkov hľadania a na stránky po
 
 # Enhanced content > HTML5 media > HTML5MediaEnabled
 # Enhanced content > HTML5 media
+#, fuzzy
+msgid "enhanced_content.pref#HTML5MediaEnabled# ."
+msgstr "vôbec."
+
+# Enhanced content > HTML5 media > HTML5MediaEnabled
+# Enhanced content > HTML5 media
 msgid "enhanced_content.pref#HTML5MediaEnabled# Show a tab with a HTML5 media player for files catalogued in field 856"
 msgstr "Zobraziť záložku s prehrávačom médií HTML5 pre súbory zapísané v poli 856"
 
 # Enhanced content > HTML5 media > HTML5MediaEnabled
 # Enhanced Content > HTML5 Media
 #, fuzzy
-msgid "enhanced_content.pref#HTML5MediaEnabled# in OPAC and staff interface."
+msgid "enhanced_content.pref#HTML5MediaEnabled# in OPAC and staff interface"
 msgstr "v OPACu a v intranete."
 
 # Enhanced content > HTML5 media > HTML5MediaEnabled
 # Enhanced content > HTML5 media
-msgid "enhanced_content.pref#HTML5MediaEnabled# in the OPAC."
+#, fuzzy
+msgid "enhanced_content.pref#HTML5MediaEnabled# in the OPAC"
 msgstr "v OPACu."
 
 # Enhanced content > HTML5 media > HTML5MediaEnabled
 # Enhanced Content > HTML5 Media
 #, fuzzy
-msgid "enhanced_content.pref#HTML5MediaEnabled# in the staff interface."
+msgid "enhanced_content.pref#HTML5MediaEnabled# in the staff interface"
 msgstr "v intranete."
 
 # Enhanced content > HTML5 media > HTML5MediaEnabled
 # Enhanced content > HTML5 media
-msgid "enhanced_content.pref#HTML5MediaEnabled# not at all."
+#, fuzzy
+msgid "enhanced_content.pref#HTML5MediaEnabled# not at all"
 msgstr "vôbec."
 
 # Enhanced content > HTML5 media > HTML5MediaExtensions
@@ -8058,7 +8117,8 @@ msgstr "nevyžaduje"
 
 # Enhanced content > OverDrive > OverDriveCirculation
 # Enhanced content > OverDrive
-msgid "enhanced_content.pref#OverDriveCirculation# OverDrive for patron authentication against Koha"
+#, fuzzy
+msgid "enhanced_content.pref#OverDriveCirculation# OverDrive for patron authentication against Koha."
 msgstr "OverDrive vzhľadom na prihlásenie čitateľa do Kohy"
 
 # Enhanced content > OverDrive > OverDriveCirculation
@@ -8438,7 +8498,7 @@ msgstr "Zapnúť"
 # E-resource management > Interface > ERMModule
 # Circulation > Interlibrary loans
 #, fuzzy
-msgid "erm.pref#ERMModule# the e-resource management module"
+msgid "erm.pref#ERMModule# the e-resource management module."
 msgstr "Zapnúť"
 
 # E-resource management > Interface > ERMProviderEbscoApiKey
@@ -8448,6 +8508,12 @@ msgstr ""
 # E-resource management > Interface > ERMProviderEbscoCustomerID
 msgid "erm.pref#ERMProviderEbscoCustomerID# Customer ID for EBSCO HoldingsIQ"
 msgstr ""
+
+# E-resource management > Interface > ERMModule
+# Circulation > Interlibrary loans
+#, fuzzy
+msgid "erm.pref#ERMProviders# ."
+msgstr "Zapnúť"
 
 # E-resource management > Interface > ERMProviders
 msgid "erm.pref#ERMProviders# EBSCO"
@@ -8732,6 +8798,12 @@ msgstr "Neoverovať"
 #, fuzzy
 msgid "interlibrary_loans.pref#ILLCheckAvailability# external sources for availability during the request process."
 msgstr "dostupnosť externých zdrojov počas procesu žiadosti"
+
+# Interlibrary loans > Features > ILLModule
+# Circulation > Interlibrary loans
+#, fuzzy
+msgid "interlibrary_loans.pref#ILLDefaultStaffEmail# ."
+msgstr "Zapnúť"
 
 # Interlibrary loans > Notifications > ILLDefaultStaffEmail
 msgid "interlibrary_loans.pref#ILLDefaultStaffEmail# Fallback email address for staff ILL notices to be sent to in the absence of a library address:"
@@ -9302,7 +9374,7 @@ msgstr "Zapisovať"
 # OPAC > Suggestions > suggestion
 # OPAC > Features
 #, fuzzy
-msgid "logs.pref#SuggestionsLog# any changes to purchase suggestions (create, modify, delete )."
+msgid "logs.pref#SuggestionsLog# any changes to purchase suggestions (create, modify, delete)."
 msgstr "čitateľom podávať návrhy na nákup v OPACu."
 
 # OPAC
@@ -9428,7 +9500,7 @@ msgstr "ako anonymného čitateľa (pre anonymné návrhy a čitateľský výpis
 # OPAC > Appearance > AuthorityXSLTOpacResultsDisplay
 # OPAC > Appearance
 #, fuzzy
-msgid "opac.pref#AuthorityXSLTOpacDetailsDisplay# <br />Options:<ul><li>Empty. No XSLT will be applied (<strong>default</strong>)</li><li>Enter a path to a custom XSLT file.</li><li>Enter a URL for an external stylesheet.</li></ul>If you have multiple stylesheets for: <ul><li>different languages: use the placeholder {langcode} - this will be replaced with the current interface language</li><li>authority types: use the placeholder {authtypecode} - this will be replaced with the authority type code"
+msgid "opac.pref#AuthorityXSLTOpacDetailsDisplay# <br />Options:<ul><li>Empty. No XSLT will be applied (<strong>default</strong>)</li><li>Enter a path to a custom XSLT file.</li><li>Enter a URL for an external stylesheet.</li></ul>If you have multiple stylesheets for: <ul><li>different languages: use the placeholder {langcode} - this will be replaced with the current interface language</li><li>authority types: use the placeholder {authtypecode} - this will be replaced with the authority type code."
 msgstr "<br />Možnosti:<ul><li><a href=\"#\" class=\"set_syspref\" data-syspref=\"OPACXSLTListsDisplay\" data-value=\"\">Nechajte prázdne</a> pre \"nie xslt\"</li><li>zadajte \"<a href=\"#\" class=\"set_syspref\" data-syspref=\"OPACXSLTListsDisplay\" data-value=\"default\">predvolené</a>\" pre predvolené</li><li> zadajte cestu pre definovanie súboru xslt</li><li>zadajte URL pre špecifický externý štýlový hárok.</li></ul>{langcode} bude nahradený súčasným jazykom rozhrania"
 
 # OPAC > Appearance > AuthorityXSLTOpacResultsDisplay
@@ -9440,7 +9512,7 @@ msgstr "Zobraziť podrobnosti v knihovníckom rozhraní pomocou štýlového há
 # OPAC > Appearance > AuthorityXSLTOpacResultsDisplay
 # OPAC > Appearance
 #, fuzzy
-msgid "opac.pref#AuthorityXSLTOpacResultsDisplay# <br />Options:<ul><li>Empty. No XSLT will be applied (<strong>default</strong>)</li><li>Enter a path to a custom XSLT file.</li><li>Enter a URL for an external stylesheet.</li></ul>If you have multiple stylesheets for: <ul><li>different languages: use the placeholder {langcode} - this will be replaced with the current interface language</li><li>authority types: use the placeholder {authtypecode} - this will be replaced with the authority type code"
+msgid "opac.pref#AuthorityXSLTOpacResultsDisplay# <br />Options:<ul><li>Empty. No XSLT will be applied (<strong>default</strong>)</li><li>Enter a path to a custom XSLT file.</li><li>Enter a URL for an external stylesheet.</li></ul>If you have multiple stylesheets for: <ul><li>different languages: use the placeholder {langcode} - this will be replaced with the current interface language</li><li>authority types: use the placeholder {authtypecode} - this will be replaced with the authority type code."
 msgstr "<br />Možnosti:<ul><li><a href=\"#\" class=\"set_syspref\" data-syspref=\"OPACXSLTListsDisplay\" data-value=\"\">Nechajte prázdne</a> pre \"nie xslt\"</li><li>zadajte \"<a href=\"#\" class=\"set_syspref\" data-syspref=\"OPACXSLTListsDisplay\" data-value=\"default\">predvolené</a>\" pre predvolené</li><li> zadajte cestu pre definovanie súboru xslt</li><li>zadajte URL pre špecifický externý štýlový hárok.</li></ul>{langcode} bude nahradený súčasným jazykom rozhrania"
 
 # OPAC > Appearance > AuthorityXSLTOpacResultsDisplay
@@ -9452,22 +9524,31 @@ msgstr "Zobraziť podrobnosti v knihovníckom rozhraní pomocou štýlového há
 # OPAC > Appearance > BiblioDefaultView
 # OPAC > Appearance
 #, fuzzy
+msgid "opac.pref#BiblioDefaultView# ."
+msgstr "v jednoduchom formáte."
+
+# OPAC > Appearance > BiblioDefaultView
+# OPAC > Appearance
+#, fuzzy
 msgid "opac.pref#BiblioDefaultView# By default, show bibliographic records"
 msgstr "Predvolene, zobraziť knižničné záznamy"
 
 # OPAC > Appearance > BiblioDefaultView
 # OPAC > Appearance
-msgid "opac.pref#BiblioDefaultView# as specified in the ISBD template."
+#, fuzzy
+msgid "opac.pref#BiblioDefaultView# as specified in the ISBD template"
 msgstr "ako je určené v šablóne ISBD."
 
 # OPAC > Appearance > BiblioDefaultView
 # OPAC > Appearance
-msgid "opac.pref#BiblioDefaultView# in simple form."
+#, fuzzy
+msgid "opac.pref#BiblioDefaultView# in simple form"
 msgstr "v jednoduchom formáte."
 
 # OPAC > Appearance > BiblioDefaultView
 # OPAC > Appearance
-msgid "opac.pref#BiblioDefaultView# in their MARC form."
+#, fuzzy
+msgid "opac.pref#BiblioDefaultView# in their MARC form"
 msgstr "vo formáte MARC."
 
 # OPAC > Policy > BlockExpiredPatronOpacActions
@@ -9499,7 +9580,7 @@ msgid "opac.pref#BlockExpiredPatronOpacActions# Renewing an item"
 msgstr "Blokovať"
 
 # OPAC > Appearance > COinSinOPACResults
-msgid "opac.pref#COinSinOPACResults# <br/><a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLResolverURL\">OpenURLResolverURL</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACShowOpenURL\">OPACShowOpenURL</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACOpenURLItemTypes\">OPACOpenURLItemTypes</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLText\">OpenURLText</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLImageLocation\">OpenURLImageLocation</a>"
+msgid "opac.pref#COinSinOPACResults# <br/><a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLResolverURL\">OpenURLResolverURL</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACShowOpenURL\">OPACShowOpenURL</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACOpenURLItemTypes\">OPACOpenURLItemTypes</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLText\">OpenURLText</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLImageLocation\">OpenURLImageLocation</a>."
 msgstr ""
 
 # OPAC > Appearance > COinSinOPACResults
@@ -10112,7 +10193,7 @@ msgid "opac.pref#OPACResultsLibrary# home library"
 msgstr "domovskú knižnicu"
 
 # OPAC > Appearance > OPACResultsMaxItems
-msgid "opac.pref#OPACResultsMaxItems# . (NOTE: For large consortia we recommend to group unavailable items by 'substatus only', listing item counts per substatus. Similarly the option 'library only' results in unavailable item counts per library.)"
+msgid "opac.pref#OPACResultsMaxItems# (NOTE: For large consortia we recommend to group unavailable items by 'substatus only', listing item counts per substatus. Similarly the option 'library only' results in unavailable item counts per library.)"
 msgstr ""
 
 # OPAC > Appearance > OPACResultsMaxItems
@@ -10353,9 +10434,11 @@ msgstr "<br />Poznámka: ak nie je zvolená žiadna z vyššie uvedených možno
 msgid "opac.pref#OPACSuggestionMandatoryFields# Fields that should be mandatory for patron purchase suggestions:"
 msgstr "Polia, ktoré by mali byť povinné pre čitateľské návrhy na nákup:"
 
-# OPAC > Suggestions > OPACSuggestionUnwantedFields
-msgid "opac.pref#OPACSuggestionUnwantedFields# <br />Note: Do not make <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACSuggestionMandatoryFields\">OPACSuggestionMandatoryFields</a> unwanted fields "
-msgstr ""
+# Acquisitions > Policy > EmailPurchaseSuggestions
+# Acquisitions > Policy
+#, fuzzy
+msgid "opac.pref#OPACSuggestionUnwantedFields# <br />Note: Do not make <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACSuggestionMandatoryFields\">OPACSuggestionMandatoryFields</a> unwanted fields."
+msgstr "Ak vyberiete možnosť EmailAddressForSuggestions, musíte zadať platnú e-mailovú adresu: "
 
 # OPAC > Suggestions > OPACSuggestionUnwantedFields
 # OPAC > Policy
@@ -10610,6 +10693,12 @@ msgstr "pre obídenie špecifických nastavení z predvoleného štýlového há
 
 # OPAC > Advanced search options > OpacAdvSearchMoreOptions
 # OPAC > Advanced search options
+#, fuzzy
+msgid "opac.pref#OpacAdvSearchMoreOptions# ."
+msgstr "Triedenie"
+
+# OPAC > Advanced search options > OpacAdvSearchMoreOptions
+# OPAC > Advanced search options
 msgid "opac.pref#OpacAdvSearchMoreOptions# Item types"
 msgstr "Typy exemplára"
 
@@ -10643,6 +10732,12 @@ msgstr "Triedenie"
 # OPAC > Advanced search options
 msgid "opac.pref#OpacAdvSearchMoreOptions# Subtypes"
 msgstr "Podtypy"
+
+# OPAC > Advanced search options > OpacAdvSearchOptions
+# OPAC > Advanced search options
+#, fuzzy
+msgid "opac.pref#OpacAdvSearchOptions# ."
+msgstr "Triedenie"
 
 # OPAC > Advanced search options > OpacAdvSearchOptions
 # OPAC > Advanced search options
@@ -10891,7 +10986,8 @@ msgstr "Použiť obrázok na"
 
 # OPAC > Appearance > OpacFavicon
 # OPAC > Appearance
-msgid "opac.pref#OpacFavicon# for the OPAC's favicon. (This should be a complete URL, starting with <code>http://</code>.)"
+#, fuzzy
+msgid "opac.pref#OpacFavicon# for the OPAC's favicon. (This should be a complete URL, starting with <code>https://</code>.)"
 msgstr "pre favicon OPACu. (Musí to byť kompletná URL, začínajúca s <code>http://</code>.)"
 
 # OPAC > Policy > OpacHiddenItems
@@ -12182,7 +12278,8 @@ msgstr "Nasledovné <a href='http://schema.koha-community.org/__VERSION__/tables
 
 # Patrons > Patron forms > BorrowersTitles
 # Patrons > Patron forms
-msgid "patrons.pref#BorrowersTitles# (separate multiple choices with |)"
+#, fuzzy
+msgid "patrons.pref#BorrowersTitles# (separate multiple choices with <code>|</code>)."
 msgstr "(oddeliť viaceré možnosti pomocou |)"
 
 # Patrons > Patron forms > BorrowersTitles
@@ -12270,6 +12367,12 @@ msgstr "Neposielať"
 #, fuzzy
 msgid "patrons.pref#ChildNeedsGuarantor# must have"
 msgstr "Kontakt - fax"
+
+# Patrons > Patron forms > CollapseFieldsPatronAddForm
+# Patrons > Patron forms
+#, fuzzy
+msgid "patrons.pref#CollapseFieldsPatronAddForm# ."
+msgstr "Hlavná adresa"
 
 # Patrons > Patron forms > CollapseFieldsPatronAddForm
 # Patrons > Patron forms
@@ -12474,6 +12577,11 @@ msgstr ""
 # Patrons > Notices and notifications
 #, fuzzy
 msgid "patrons.pref#EmailFieldPrimary# selected addresses"
+msgstr "preukaz čitateľa ako"
+
+# Patrons > Notices and notifications
+#, fuzzy
+msgid "patrons.pref#EmailFieldSelection# ."
 msgstr "preukaz čitateľa ako"
 
 # Acquisitions > Policy > EmailPurchaseSuggestions
@@ -13361,7 +13469,7 @@ msgstr "pre emaily pomocou ovládača poslania \"emailu\"."
 # Patrons > General > StatisticsFields
 # Patrons > General
 #, fuzzy
-msgid "patrons.pref#StatisticsFields# If empty, defaults to: location|itype|ccode"
+msgid "patrons.pref#StatisticsFields# If empty, defaults to \"location|itype|ccode\"."
 msgstr "(oddeliť polia pomocou |, bez koncovej |). Predvolene ak je prázdne: location|itype|ccode"
 
 # Patrons > General > StatisticsFields
@@ -13607,7 +13715,7 @@ msgstr "Zapnúť"
 # Circulation > Housebound module > HouseboundModule
 # Circulation > Housebound module
 #, fuzzy
-msgid "preservation.pref#PreservationModule# the preservation module"
+msgid "preservation.pref#PreservationModule# the preservation module."
 msgstr "modul viazanosti na domovskú pobočku"
 
 # Circulation > Item bundles > BundleNotLoanValue
@@ -13831,7 +13939,7 @@ msgid "searching.pref#ElasticsearchCrossFields# Enable"
 msgstr "Aktivovať"
 
 # Searching > Features > ElasticsearchCrossFields
-msgid "searching.pref#ElasticsearchCrossFields# See documentation at https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-multi-match-query.html#type-cross-fields"
+msgid "searching.pref#ElasticsearchCrossFields# See the <a href=\"https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-multi-match-query.html#type-cross-fields\">Elasticsearch cross_fields documentation</a>."
 msgstr ""
 
 # Searching > Features > ElasticsearchCrossFields
@@ -13956,12 +14064,14 @@ msgstr "používať"
 
 # Searching > Did you mean/spell checking > LibrisKey
 # Searching > Did you mean/spell checking
-msgid "searching.pref#LibrisKey# Can be obtained at http://api.libris.kb.se/bibspell."
+#, fuzzy
+msgid "searching.pref#LibrisKey# . Can be obtained <a href=\"http://api.libris.kb.se/bibspell\" target=\"_blank\">from LIBRIS</a>."
 msgstr "Dostupné na http://api.libris.kb.se/bibspell."
 
 # Searching > Did you mean/spell checking > LibrisKey
 # Searching > Did you mean/spell checking
-msgid "searching.pref#LibrisKey# LIBRIS Spellchecking API key"
+#, fuzzy
+msgid "searching.pref#LibrisKey# LIBRIS spellchecking API key"
 msgstr "Kľúč API LIBRIS kontroly pravopisu"
 
 # Searching > Did you mean/spell checking > LibrisKey
@@ -14045,12 +14155,19 @@ msgstr ","
 
 # Searching > Results display > OPACdefaultSortField
 # Searching > Results display
+#, fuzzy
+msgid "searching.pref#OPACdefaultSortField# ."
+msgstr ","
+
+# Searching > Results display > OPACdefaultSortField
+# Searching > Results display
 msgid "searching.pref#OPACdefaultSortField# By default, sort search results in the OPAC by"
 msgstr "Predvolene triediť výsledky hľadania v OPACu podľa"
 
 # Searching > Results display > OPACdefaultSortField
 # Searching > Results display
-msgid "searching.pref#OPACdefaultSortField# ascending."
+#, fuzzy
+msgid "searching.pref#OPACdefaultSortField# ascending"
 msgstr "vzostupne."
 
 # Searching > Results display > OPACdefaultSortField
@@ -14075,17 +14192,20 @@ msgstr "roku vydania"
 
 # Searching > Results display > OPACdefaultSortField
 # Searching > Results display
-msgid "searching.pref#OPACdefaultSortField# descending."
+#, fuzzy
+msgid "searching.pref#OPACdefaultSortField# descending"
 msgstr "zostupne."
 
 # Searching > Results display > OPACdefaultSortField
 # Searching > Results display
-msgid "searching.pref#OPACdefaultSortField# from A to Z."
+#, fuzzy
+msgid "searching.pref#OPACdefaultSortField# from A to Z"
 msgstr "od A po Z."
 
 # Searching > Results display > OPACdefaultSortField
 # Searching > Results display
-msgid "searching.pref#OPACdefaultSortField# from Z to A."
+#, fuzzy
+msgid "searching.pref#OPACdefaultSortField# from Z to A"
 msgstr "od Z po A."
 
 # Searching > Results display > OPACdefaultSortField
@@ -14185,7 +14305,7 @@ msgstr "Skús"
 # Searching > Features > QueryFuzzy
 # Searching > Features
 #, fuzzy
-msgid "searching.pref#QueryFuzzy# to match similarly spelled words in a search (for example, a search for <cite>flang</cite> would also match <cite>flange</cite> and <cite>fang</cite>; Currently only affects Zebra searches. Any Elasticsearch term can be made fuzzy by adding a ~ directly after the term.)."
+msgid "searching.pref#QueryFuzzy# to match similarly spelled words in a search. (For example, a search for <cite>flang</cite> would also match <cite>flange</cite> and <cite>fang</cite>; Currently only affects Zebra searches. Any Elasticsearch term can be made fuzzy by adding a ~ directly after the term.)"
 msgstr "nájsť zhodu u podobne znejúcich slov vo vyhľadávaní (napríklad hľadanie <cite>leto</cite> sa bude zhodovať aj s <cite>letiskom</cite> a <cite>letovačkou</cite>; VYŽADUJE ZEBRU)."
 
 # Searching > Features > QueryRegexEscapeOptions
@@ -14222,7 +14342,8 @@ msgstr "Skús"
 
 # Searching > Features > QueryStemming
 # Searching > Features
-msgid "searching.pref#QueryStemming# to match words of the same base in a search (for example, a search for <cite>enabling</cite> would also match <cite>enable</cite> and <cite>enabled</cite>; REQUIRES ZEBRA)."
+#, fuzzy
+msgid "searching.pref#QueryStemming# to match words of the same base in a search. (For example, a search for <cite>enabling</cite> would also match <cite>enable</cite> and <cite>enabled</cite>; REQUIRES ZEBRA.)"
 msgstr "nájsť zhodu u slov s rovnakým základom vo vyhľadávaní (napríklad hľadanie <cite>zem</cite> sa bude zhodovať aj s <cite>územím</cite> a <cite>zemepisom</cite>; VYŽADUJE ZEBRU)."
 
 # Searching > Features > QueryWeightFields
@@ -14321,26 +14442,32 @@ msgid "searching.pref#SearchCancelledAndInvalidISBNandISSN# search for cancelled
 msgstr ""
 
 # Searching > Results display > SearchLimitLibrary
+# Searching > Results display
+#, fuzzy
+msgid "searching.pref#SearchLimitLibrary# ."
+msgstr "domácu knižnicu"
+
+# Searching > Results display > SearchLimitLibrary
 msgid "searching.pref#SearchLimitLibrary# When limiting search results with a library or library group, limit by the item's"
 msgstr ""
 
 # Searching > Results display > SearchLimitLibrary
 # Searching > Results display
 #, fuzzy
-msgid "searching.pref#SearchLimitLibrary# holding library."
+msgid "searching.pref#SearchLimitLibrary# holding library"
 msgstr "holdingovú knižnicu"
 
 # Searching > Results display > SearchLimitLibrary
 # Searching > Results display
 #, fuzzy
-msgid "searching.pref#SearchLimitLibrary# home library and holding library."
-msgstr "domovskú aj holdingovú knižnicu"
+msgid "searching.pref#SearchLimitLibrary# home library"
+msgstr "domácu knižnicu"
 
 # Searching > Results display > SearchLimitLibrary
 # Searching > Results display
 #, fuzzy
-msgid "searching.pref#SearchLimitLibrary# home library."
-msgstr "domácu knižnicu"
+msgid "searching.pref#SearchLimitLibrary# home library and holding library"
+msgstr "domovskú aj holdingovú knižnicu"
 
 # Searching > Results display > SearchWithISBNVariations
 # Searching > Results display
@@ -14460,6 +14587,12 @@ msgid "searching.pref#defaultSortField# ,"
 msgstr ","
 
 # Searching > Results display > defaultSortField
+# Searching > Results display
+#, fuzzy
+msgid "searching.pref#defaultSortField# ."
+msgstr ","
+
+# Searching > Results display > defaultSortField
 # Searching > Results Display
 #, fuzzy
 msgid "searching.pref#defaultSortField# By default, sort search results in the staff interface by"
@@ -14467,7 +14600,8 @@ msgstr "Predvolene triediť výsledky hľadania v knihovníckom rozhraní podľa
 
 # Searching > Results display > defaultSortField
 # Searching > Results display
-msgid "searching.pref#defaultSortField# ascending."
+#, fuzzy
+msgid "searching.pref#defaultSortField# ascending"
 msgstr "vzostupne."
 
 # Searching > Results display > defaultSortField
@@ -14492,17 +14626,20 @@ msgstr "roku vydania"
 
 # Searching > Results display > defaultSortField
 # Searching > Results display
-msgid "searching.pref#defaultSortField# descending."
+#, fuzzy
+msgid "searching.pref#defaultSortField# descending"
 msgstr "zostupne."
 
 # Searching > Results display > defaultSortField
 # Searching > Results display
-msgid "searching.pref#defaultSortField# from A to Z."
+#, fuzzy
+msgid "searching.pref#defaultSortField# from A to Z"
 msgstr "od A po Z."
 
 # Searching > Results display > defaultSortField
 # Searching > Results display
-msgid "searching.pref#defaultSortField# from Z to A."
+#, fuzzy
+msgid "searching.pref#defaultSortField# from Z to A"
 msgstr "od Z po A."
 
 # Searching > Results display > defaultSortField
@@ -14896,7 +15033,7 @@ msgstr "zvukové upozornenia pri udalostiach definovaných v sekcii administrác
 # OPAC > Appearance > AuthorityXSLTOpacResultsDisplay
 # OPAC > Appearance
 #, fuzzy
-msgid "staff_interface.pref#AuthorityXSLTDetailsDisplay# <br />Options:<ul><li>Put a path to define a XSLT file</li><li>Put an URL for an external specific stylesheet.</li></ul>{langcode} will be replaced with current interface language and {authtypecode} will be replaced by the authority type code"
+msgid "staff_interface.pref#AuthorityXSLTDetailsDisplay# <br />Options:<ul><li>Put a path to define a XSLT file</li><li>Put an URL for an external specific stylesheet.</li></ul>{langcode} will be replaced with current interface language and {authtypecode} will be replaced by the authority type code."
 msgstr "<br />Možnosti:<ul><li><a href=\"#\" class=\"set_syspref\" data-syspref=\"OPACXSLTListsDisplay\" data-value=\"\">Nechajte prázdne</a> pre \"nie xslt\"</li><li>zadajte \"<a href=\"#\" class=\"set_syspref\" data-syspref=\"OPACXSLTListsDisplay\" data-value=\"default\">predvolené</a>\" pre predvolené</li><li> zadajte cestu pre definovanie súboru xslt</li><li>zadajte URL pre špecifický externý štýlový hárok.</li></ul>{langcode} bude nahradený súčasným jazykom rozhrania"
 
 # Staff interface > Appearance > AuthorityXSLTResultsDisplay
@@ -14908,7 +15045,7 @@ msgstr "Zobraziť podrobnosti v knihovníckom rozhraní pomocou štýlového há
 # OPAC > Appearance > AuthorityXSLTOpacResultsDisplay
 # OPAC > Appearance
 #, fuzzy
-msgid "staff_interface.pref#AuthorityXSLTResultsDisplay# <br />Options:<ul><li>Put a path to define a XSLT file</li><li>Put an URL for an external specific stylesheet.</li></ul>{langcode} will be replaced with current interface language and {authtypecode} will be replaced by the authority type code"
+msgid "staff_interface.pref#AuthorityXSLTResultsDisplay# <br />Options:<ul><li>Put a path to define a XSLT file</li><li>Put an URL for an external specific stylesheet.</li></ul>{langcode} will be replaced with current interface language and {authtypecode} will be replaced by the authority type code."
 msgstr "<br />Možnosti:<ul><li><a href=\"#\" class=\"set_syspref\" data-syspref=\"OPACXSLTListsDisplay\" data-value=\"\">Nechajte prázdne</a> pre \"nie xslt\"</li><li>zadajte \"<a href=\"#\" class=\"set_syspref\" data-syspref=\"OPACXSLTListsDisplay\" data-value=\"default\">predvolené</a>\" pre predvolené</li><li> zadajte cestu pre definovanie súboru xslt</li><li>zadajte URL pre špecifický externý štýlový hárok.</li></ul>{langcode} bude nahradený súčasným jazykom rozhrania"
 
 # Staff interface > Appearance > AuthorityXSLTResultsDisplay
@@ -15124,6 +15261,12 @@ msgstr "Zvýrazniť"
 # Staff interface > Appearance > StaffHighlightedWords
 msgid "staff_interface.pref#StaffHighlightedWords# words searched for in the staff interface search results pages."
 msgstr ""
+
+# Staff interface > Appearance > StaffLangSelectorMode
+# Staff Client > Appearance
+#, fuzzy
+msgid "staff_interface.pref#StaffLangSelectorMode# ."
+msgstr "v hlavičke"
 
 # Staff interface > Appearance > StaffLangSelectorMode
 # Staff Client > Appearance
@@ -15620,7 +15763,8 @@ msgstr "Aktivovať"
 
 # Web services > ILS-DI > ILS-DI
 # Web services > ILS-DI
-msgid "web_services.pref#ILS-DI# ILS-DI services for OPAC users (available at: /cgi-bin/koha/ilsdi.pl)"
+#, fuzzy
+msgid "web_services.pref#ILS-DI# ILS-DI services for OPAC users (available at: /cgi-bin/koha/ilsdi.pl)."
 msgstr "Služby ILS-DI pre užívateľov OPAC (dostupné na: /cgi-bin/koha/ilsdi.pl)"
 
 # Web services > ILS-DI > ILS-DI:AuthorizedIPs

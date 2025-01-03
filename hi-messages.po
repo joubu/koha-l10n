@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Koha 24.12.00.002\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-12-24 03:02+0000\n"
+"POT-Creation-Date: 2025-01-03 03:01+0000\n"
 "PO-Revision-Date: 2024-08-14 03:00+0000\n"
 "Last-Translator: Nikunj Tyagi <nikunj1@gmail.com>\n"
 "Language-Team: Koha Translation Team\n"
@@ -1547,6 +1547,34 @@ msgstr "पूर्ववर्ती कोड/विकल्प का स�
 msgid "used by the same player as the preceding code"
 msgstr "पिछले कोड के रूप में उसी खिलाड़ी द्वारा उपयोग किया जाता है"
 
+#: Koha/Database/Auditor.pm:82
+msgid ""
+"These commands are only suggestions. They are not a replacement for the database update scripts run during installations and updates.\n"
+"Review the database, the atomic update files and the table definitions in kohastructure.sql before running any of the commands below:"
+msgstr ""
+
+#: Koha/Database/Auditor.pm:84
+msgid "Warning!"
+msgstr ""
+
+#: Koha/Database/Auditor.pm:88
+msgid "The installed database schema is correct."
+msgstr ""
+
+#: Koha/Database/Auditor.pm:89
+msgid "All is well"
+msgstr ""
+
+#: Koha/Database/Auditor.pm:111
+#, perl-format
+msgid "Parsing schema for database %s\n"
+msgstr ""
+
+#: Koha/Database/Auditor.pm:151
+#, perl-format
+msgid "Parsing schema for file %s\n"
+msgstr ""
+
 #: Koha/Database/Columns.pm:64
 msgid "Basket ID (internal)"
 msgstr "बास्केट आईडी (आंतरिक)"
@@ -2874,6 +2902,20 @@ msgctxt "Budget planning"
 msgid "Planning for '{fund}' by {type}"
 msgstr "{प्रकार} द्वारा '{फंड}' की योजना बनाना"
 
+#: koha-tmpl/intranet-tmpl/prog/en/includes/cat-toolbar.inc:133
+#, perl-brace-format
+msgid "There is an item attached to this record. You must delete all items before deleting this record"
+msgid_plural "There are {count} items attached to this record. You must delete all items before deleting this record"
+msgstr[0] ""
+msgstr[1] ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/includes/cat-toolbar.inc:138
+#, perl-brace-format
+msgid "There is a subscription attached to this record. You must delete all subscriptions before deleting this record"
+msgid_plural "There are {subscriptions_count} subscriptions attached to this record. You must delete all subscriptions before deleting this record"
+msgstr[0] ""
+msgstr[1] ""
+
 #: koha-tmpl/intranet-tmpl/prog/en/includes/country-list.inc:2
 msgid "Afghanistan"
 msgstr "अफ़ग़ानिस्तान"
@@ -3957,7 +3999,7 @@ msgstr "रिपोर्टों"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/histsearch.tt:18
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/invoice-files.tt:12
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/invoice.tt:21
-#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/invoices.tt:13
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/invoices.tt:14
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/lateorders.tt:14
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/moddeliverydate.tt:10
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/modordernotes.tt:12
@@ -4705,7 +4747,7 @@ msgstr "कोहा के बारे में"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/histsearch.tt:17
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/invoice-files.tt:11
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/invoice.tt:20
-#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/invoices.tt:12
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/invoices.tt:13
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/lateorders.tt:13
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/moddeliverydate.tt:9
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/neworderempty.tt:19
@@ -4879,6 +4921,7 @@ msgid "Invoice"
 msgstr "चालान"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/invoice.tt:145
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/invoices.tt:116
 #, fuzzy
 msgid "Are you sure you want to delete this invoice?"
 msgstr "क्या आप सुनिश्चित हैं कि आप आइटम प्रकार को हटाना चाहते हैं '{item_type}'?"
@@ -4888,7 +4931,7 @@ msgstr "क्या आप सुनिश्चित हैं कि आप 
 msgid "Are you sure you want to delete this adjustment?"
 msgstr "क्या आप सुनिश्चित हैं कि आप आइटम प्रकार को हटाना चाहते हैं '{item_type}'?"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/invoices.tt:11
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/invoices.tt:12
 msgid "Invoices"
 msgstr "चालानों"
 
@@ -7688,6 +7731,11 @@ msgstr "नई संरक्षक सूची"
 msgid "Patron lists"
 msgstr "संरक्षक सूचियाँ"
 
+#: koha-tmpl/intranet-tmpl/prog/en/modules/patron_lists/list.tt:48
+#, fuzzy, perl-brace-format
+msgid "Add patrons to '{patron_list_name}'"
+msgstr "संरक्षक सूची को संशोधित करें '{list_name}'"
+
 #: koha-tmpl/intranet-tmpl/prog/en/modules/patroncards/edit-batch.tt:9
 msgid "Edit patron card batch"
 msgstr "संरक्षक कार्ड बैच संपादित करें"
@@ -7836,7 +7884,7 @@ msgstr "रिकॉल"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/picture-upload.tt:9
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/upload.tt:17
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/viewlog.tt:13
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-authoritiessearchresultlist.tt:44
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-authoritiessearchresultlist.tt:13
 msgid "Results"
 msgstr "परिणाम"
 
@@ -9068,7 +9116,7 @@ msgstr "मार्क आयात"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth-detail.tt:16
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-authorities-home.tt:10
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-authoritiessearchresultlist.tt:45
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-authoritiessearchresultlist.tt:14
 #, fuzzy
 msgid "Authority search"
 msgstr "प्राधिकारी खोज परिणाम"
@@ -9083,7 +9131,7 @@ msgstr "कोहा में लॉग इन करें"
 msgid "Catalog login disabled"
 msgstr "प्लगइन्स अक्षम"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-authoritiessearchresultlist.tt:124
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-authoritiessearchresultlist.tt:93
 msgid "record"
 msgid_plural "records"
 msgstr[0] "रिकार्ड"
@@ -9141,10 +9189,19 @@ msgid_plural "messages"
 msgstr[0] "संदेश"
 msgstr[1] "संदेशों"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:446
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:449
 msgctxt "gender"
 msgid "Other:"
 msgstr "अन्य:"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:465
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:483
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:491
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:499
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:801
+#, perl-brace-format
+msgid "{renewals_left} of {renewals_allowed} renewals remaining"
+msgstr ""
 
 #~ msgid "Biblioitem number"
 #~ msgstr "Biblio आइटम नंबर"

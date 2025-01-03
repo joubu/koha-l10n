@@ -49,7 +49,7 @@ msgid "accounting.pref#AccountAutoReconcile# reconcile patron balances automatic
 msgstr ""
 
 # Accounting > Features > AutoCreditNumber
-msgid "accounting.pref#AutoCreditNumber# Automatic generation also has to be enabled for each credit type (<a href=\"/cgi-bin/koha/admin/credit_types.pl\">Configure credit types</a>)"
+msgid "accounting.pref#AutoCreditNumber# Automatic generation also has to be enabled for each credit type (<a href=\"/cgi-bin/koha/admin/credit_types.pl\">Configure credit types</a>)."
 msgstr ""
 
 # Accounting > Features > AutoCreditNumber
@@ -74,9 +74,11 @@ msgstr "cataloguing.pref#autoBarcode# dihasilkan di dalam formulir 1, 2, 3."
 msgid "accounting.pref#AutoCreditNumber# Do not automatically generate credit numbers"
 msgstr ""
 
-# Accounting > Features > EnablePointOfSale
-msgid "accounting.pref#EnablePointOfSale#  the point of sale feature to allow anonymous transactions with the accounting system. (Requires <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=UseCashRegisters\">UseCashRegisters</a>)"
-msgstr ""
+# Circulation > Holds policy > OPACAllowHoldDateInFuture
+# Circulation > Holds policy
+#, fuzzy
+msgid "accounting.pref#EnablePointOfSale#  the point of sale feature to allow anonymous transactions with the accounting system. (Requires <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=UseCashRegisters\">UseCashRegisters</a>.)"
+msgstr "patrons untuk memesan yang tidak memasuki daftar tunggu sampai tanggal tertentu di masa depan. (AllowHoldDateInFuture juga harus diaktifkan)."
 
 # Accounting > Features > EnablePointOfSale
 # Enhanced Content > Coce Cover images cache
@@ -356,7 +358,7 @@ msgid "acquisitions.pref#CalculateFundValuesIncludingTax# Include"
 msgstr "Mengizinkan"
 
 # Acquisitions > Policy > CalculateFundValuesIncludingTax
-msgid "acquisitions.pref#CalculateFundValuesIncludingTax# tax in the calculated fund values (spent, ordered). Note this rule applies to all vendors regardless of their configuration"
+msgid "acquisitions.pref#CalculateFundValuesIncludingTax# tax in the calculated fund values (spent, ordered). Note this rule applies to all vendors regardless of their configuration."
 msgstr ""
 
 # Acquisitions > Policy > AcqViewBaskets
@@ -419,8 +421,10 @@ msgid "acquisitions.pref#EDIFACT# Disable"
 msgstr "acquisitions.pref"
 
 # Acquisitions > EDIFACT > EDIFACT
-msgid "acquisitions.pref#EDIFACT# EDIFACT message exchange for acquisitions"
-msgstr ""
+# Acquisitions
+#, fuzzy
+msgid "acquisitions.pref#EDIFACT# EDIFACT message exchange for acquisitions."
+msgstr "acquisitions.pref"
 
 # Acquisitions > EDIFACT > EDIFACT
 # Acquisitions
@@ -707,9 +711,11 @@ msgstr ""
 msgid "admin.pref#AddressForFailedOverdueNotices# Email address failed overdue notices are sent to: "
 msgstr ""
 
-# Administration > Interface options > AddressForFailedOverdueNotices
-msgid "admin.pref#AddressForFailedOverdueNotices# If left empty then it will fallback to the first defined address in the following list: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a> and <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>"
-msgstr ""
+# Authorities > Linker > AutoLinkBiblios
+# Authorities > General
+#, fuzzy
+msgid "admin.pref#AddressForFailedOverdueNotices# If left empty then it will fallback to the first defined address in the following list: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a> and <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
+msgstr "authorities.pref#AutoCreateAuthorities# otoritas catatan yang hilang (BiblioAddsAuthorities harus disetel ke \"mengizinkan\" agar menimbulkan perubahan)."
 
 # Administration > SSL client certificate authentication > AllowPKIAuth
 msgid "admin.pref#AllowPKIAuth# Common Name"
@@ -879,17 +885,21 @@ msgstr "Menonaktifkan"
 msgid "admin.pref#ForceLibrarySelection# library selection when logging into the staff interface."
 msgstr "sebuah perpustakaan pilih menu tarik-turun pada kepala OPAC."
 
-# Administration > Google OpenID Connect > GoogleOAuth2ClientID
-msgid "admin.pref#GoogleOAuth2ClientID# Along with <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=GoogleOAuth2ClientSecret\">GoogleOAuth2ClientSecret</a>, enables <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=GoogleOpenIDConnect\">GoogleOpenIDConnect.</a>"
-msgstr ""
+# OPAC > Suggestions > suggestion
+# Enhanced Content > Library Thing
+#, fuzzy
+msgid "admin.pref#GoogleOAuth2ClientID# Along with <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=GoogleOAuth2ClientSecret\">GoogleOAuth2ClientSecret</a>, enables <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=GoogleOpenIDConnect\">GoogleOpenIDConnect</a>."
+msgstr "layanan ThingISBN dalam memperlihatkan edisi lain judul (ketika FRBRizeEditions atau OPACFRBRizeEditions diaktifkan). Hal ini terpisah dari Library Thing untuk perpustakaan."
 
 # Administration > Google OpenID Connect > GoogleOAuth2ClientID
 msgid "admin.pref#GoogleOAuth2ClientID# Google OAuth2 Client ID: "
 msgstr ""
 
-# Administration > Google OpenID Connect > GoogleOAuth2ClientSecret
-msgid "admin.pref#GoogleOAuth2ClientSecret# Along with <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=GoogleOAuth2ClientID\">GoogleOAuth2ClientID</a>, enables <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=GoogleOpenIDConnect\">GoogleOpenIDConnect.</a>"
-msgstr ""
+# OPAC > Suggestions > suggestion
+# Enhanced Content > Library Thing
+#, fuzzy
+msgid "admin.pref#GoogleOAuth2ClientSecret# Along with <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=GoogleOAuth2ClientID\">GoogleOAuth2ClientID</a>, enables <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=GoogleOpenIDConnect\">GoogleOpenIDConnect</a>."
+msgstr "layanan ThingISBN dalam memperlihatkan edisi lain judul (ketika FRBRizeEditions atau OPACFRBRizeEditions diaktifkan). Hal ini terpisah dari Library Thing untuk perpustakaan."
 
 # Administration > Google OpenID Connect > GoogleOAuth2ClientSecret
 msgid "admin.pref#GoogleOAuth2ClientSecret# Google OAuth2 Client Secret: "
@@ -1416,7 +1426,7 @@ msgid "authorities.pref Linker"
 msgstr "authorities.pref Pembuat tautan"
 
 # Authorities > General > AdditionalFieldsInZ3950ResultAuthSearch
-msgid "authorities.pref#AdditionalFieldsInZ3950ResultAuthSearch#  in the 'Additional fields' column of Z39.50 search results (use comma as delimiter e.g.: \"<code>001, 035$a</code>\")"
+msgid "authorities.pref#AdditionalFieldsInZ3950ResultAuthSearch#  in the 'Additional fields' column of Z39.50 search results (use comma as delimiter e.g.: \"<code>001, 035$a</code>\")."
 msgstr ""
 
 # Cataloging > Importing > AdditionalFieldsInZ3950ResultSearch
@@ -1727,7 +1737,7 @@ msgid "authorities.pref#RequireChoosingExistingAuthority# When editing records,"
 msgstr "authorities.pref#AutoCreateAuthorities# Ketika menyunting catatan,"
 
 # Authorities > General > RequireChoosingExistingAuthority
-msgid "authorities.pref#RequireChoosingExistingAuthority# catalogers to reference existing authorities. If set to don't, catalogers can manually enter uncontrolled terms into controlled fields"
+msgid "authorities.pref#RequireChoosingExistingAuthority# catalogers to reference existing authorities. If set to don't, catalogers can manually enter uncontrolled terms into controlled fields."
 msgstr ""
 
 # Authorities > General > RequireChoosingExistingAuthority
@@ -1814,7 +1824,7 @@ msgid "cataloguing.pref#AcquisitionDetails# acquisition details on the bibliogra
 msgstr ""
 
 # Cataloging > Importing > AdditionalFieldsInZ3950ResultSearch
-msgid "cataloguing.pref#AdditionalFieldsInZ3950ResultSearch#  in the 'Additional fields' column of Z39.50 search results (use comma as delimiter e.g.: \"<code>001, 082$ab, 090$ab</code>\")"
+msgid "cataloguing.pref#AdditionalFieldsInZ3950ResultSearch#  in the 'Additional fields' column of Z39.50 search results (use comma as delimiter e.g.: \"<code>001, 082$ab, 090$ab</code>\")."
 msgstr ""
 
 # Cataloging > Importing > AdditionalFieldsInZ3950ResultSearch
@@ -3297,31 +3307,37 @@ msgstr "circulation.pref#AllowNotForLoanOverride# pegawai dalam mengganti dan me
 # Circulation > Checkout policy > AllowReturnToBranch
 # Circulation > Holds policy
 #, fuzzy
+msgid "circulation.pref#AllowReturnToBranch# ."
+msgstr "patron perpustakaan rumah"
+
+# Circulation > Checkout policy > AllowReturnToBranch
+# Circulation > Holds policy
+#, fuzzy
 msgid "circulation.pref#AllowReturnToBranch# Allow items to be checked in"
 msgstr "Mengizinkan"
 
 # Circulation > Checkout policy > AllowReturnToBranch
 # Circulation > Holds policy
 #, fuzzy
-msgid "circulation.pref#AllowReturnToBranch# at any library."
+msgid "circulation.pref#AllowReturnToBranch# at any library"
 msgstr "patron perpustakaan rumah"
 
 # Circulation > Checkout policy > AllowReturnToBranch
 # Circulation > Holds policy
 #, fuzzy
-msgid "circulation.pref#AllowReturnToBranch# either at the library the item is from or the library it was checked out from."
+msgid "circulation.pref#AllowReturnToBranch# either at the library the item is from or the library it was checked out from"
 msgstr "seorang pengguna untuk memilih perpustakaan untuk mengambil sebuah pesanan."
 
 # Circulation > Checkout policy > AllowReturnToBranch
 # Circulation > Checkout policy
 #, fuzzy
-msgid "circulation.pref#AllowReturnToBranch# only at the library the item is from."
+msgid "circulation.pref#AllowReturnToBranch# only at the library the item is from"
 msgstr "perpustakaan barang adalah formulir."
 
 # Circulation > Checkout policy > AllowReturnToBranch
 # OPAC > Policy
 #, fuzzy
-msgid "circulation.pref#AllowReturnToBranch# only at the library the item was checked out from."
+msgid "circulation.pref#AllowReturnToBranch# only at the library the item was checked out from"
 msgstr "perpustakaan tempat barang dipinjam"
 
 # Circulation > Checkout policy > AllowSetAutomaticRenewal
@@ -3549,7 +3565,7 @@ msgid "circulation.pref#ArticleRequestsMandatoryFieldsRecordOnly# Volume"
 msgstr "circulation.pref#AutomaticItemReturn# Tidak melakukan"
 
 # Circulation > Article requests > ArticleRequestsOpacHostRedirection
-msgid "circulation.pref#ArticleRequestsOpacHostRedirection#  redirection from child to host based on MARC21 773$w when the child has no items when requesting articles on the Opac."
+msgid "circulation.pref#ArticleRequestsOpacHostRedirection#  redirection from child to host based on MARC21 773$w when the child has no items when requesting articles on the OPAC."
 msgstr ""
 
 # Circulation > Article requests > ArticleRequestsOpacHostRedirection
@@ -3565,7 +3581,7 @@ msgid "circulation.pref#ArticleRequestsOpacHostRedirection# Enable"
 msgstr "Aktif"
 
 # Circulation > Article requests > ArticleRequestsSupportedFormats
-msgid "circulation.pref#ArticleRequestsSupportedFormats# (Valid choices are currently: PHOTOCOPY and SCAN. Separate the supported formats by a vertical bar. The first listed format is selected by default when you request via the OPAC.)"
+msgid "circulation.pref#ArticleRequestsSupportedFormats# . Valid choices are currently: PHOTOCOPY and SCAN. Separate the supported formats by a vertical bar. The first listed format is selected by default when you request via the OPAC."
 msgstr ""
 
 # Circulation > Article requests > ArticleRequestsSupportedFormats
@@ -3957,6 +3973,12 @@ msgstr "Membutuhkan"
 msgid "circulation.pref#CircConfirmItemParts# staff to confirm that all parts of an item are present at checkin/checkout."
 msgstr "pegawai untuk menentukan sebuah tanggal jatuh tempo untuk sebuah peminjaman."
 
+# Circulation > Interface > CircAutoPrintQuickSlip
+# Circulation > Interface
+#, fuzzy
+msgid "circulation.pref#CircControl# ."
+msgstr "circulation.pref#CircAutoPrintQuickSlip# ."
+
 # Circulation > Checkout policy > CircControl
 # Circulation > Checkout Policy
 #, fuzzy
@@ -3965,18 +3987,27 @@ msgstr "Menggunakan aturan peminjaman dan denda dari"
 
 # Circulation > Checkout policy > CircControl
 # Circulation > Checkout policy
-msgid "circulation.pref#CircControl# the library the item is from."
+#, fuzzy
+msgid "circulation.pref#CircControl# the library the item is from"
 msgstr "perpustakaan barang adalah formulir."
 
 # Circulation > Checkout policy > CircControl
 # Circulation > Checkout policy
-msgid "circulation.pref#CircControl# the library the patron is from."
+#, fuzzy
+msgid "circulation.pref#CircControl# the library the patron is from"
 msgstr "perpustakaan patron adalah dari."
 
 # Circulation > Checkout policy > CircControl
 # Circulation > Checkout policy
-msgid "circulation.pref#CircControl# the library you are logged in at."
+#, fuzzy
+msgid "circulation.pref#CircControl# the library you are logged in at"
 msgstr "perpustakaan yang anda lakukan log masuk."
+
+# Circulation > Checkout policy > CircControlReturnsBranch
+# Circulation > Checkout policy
+#, fuzzy
+msgid "circulation.pref#CircControlReturnsBranch# ."
+msgstr "perpustakaan barang adalah formulir."
 
 # Circulation > Checkout policy > CircControlReturnsBranch
 # Circulation > Holds policy
@@ -3987,19 +4018,19 @@ msgstr "seorang pengguna untuk memilih perpustakaan untuk mengambil sebuah pesan
 # Circulation > Checkout policy > CircControlReturnsBranch
 # Circulation > Checkout policy
 #, fuzzy
-msgid "circulation.pref#CircControlReturnsBranch# the library the item is checked in at."
+msgid "circulation.pref#CircControlReturnsBranch# the library the item is checked in at"
 msgstr "perpustakaan barang adalah formulir."
 
 # Circulation > Checkout policy > CircControlReturnsBranch
 # Circulation > Checkout policy
 #, fuzzy
-msgid "circulation.pref#CircControlReturnsBranch# the library the item is currently held by."
+msgid "circulation.pref#CircControlReturnsBranch# the library the item is currently held by"
 msgstr "perpustakaan barang adalah formulir."
 
 # Circulation > Checkout policy > CircControlReturnsBranch
 # Circulation > Checkout policy
 #, fuzzy
-msgid "circulation.pref#CircControlReturnsBranch# the library the item is owned by."
+msgid "circulation.pref#CircControlReturnsBranch# the library the item is owned by"
 msgstr "perpustakaan barang adalah formulir."
 
 # Circulation > Interface > CircSidebar
@@ -4820,6 +4851,12 @@ msgstr ""
 msgid "circulation.pref#HoldsToPullStartDate# day(s) ago. Note that the default end date is controlled by the system preference <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ConfirmFutureHolds\">ConfirmFutureHolds</a>."
 msgstr ""
 
+# Circulation > Holds policy > HoldsSplitQueue
+# Circulation > Holds Policy
+#, fuzzy
+msgid "circulation.pref#HomeOrHoldingBranch# ."
+msgstr "circulation.pref Kebijakan Pemesanan"
+
 # Circulation > Checkout policy > HomeOrHoldingBranch
 # Circulation > Checkout policy
 #, fuzzy
@@ -4829,13 +4866,13 @@ msgstr "Menggunakan aturan peminjaman dan denda dari"
 # Circulation > Checkout policy > HomeOrHoldingBranch
 # Circulation > Checkout policy
 #, fuzzy
-msgid "circulation.pref#HomeOrHoldingBranch# the item's holding library (holdingbranch)."
+msgid "circulation.pref#HomeOrHoldingBranch# the item's holding library (holdingbranch)"
 msgstr "Menggunakan aturan peminjaman dan denda dari"
 
 # Circulation > Checkout policy > HomeOrHoldingBranch
 # Circulation > Holds policy
 #, fuzzy
-msgid "circulation.pref#HomeOrHoldingBranch# the item's home library (homebranch)."
+msgid "circulation.pref#HomeOrHoldingBranch# the item's home library (homebranch)"
 msgstr "barang perpustakaan rumah"
 
 # Circulation > Housebound module > HouseboundModule
@@ -5078,23 +5115,25 @@ msgstr "hari setelah dikirim"
 # Circulation > Checkout policy > NoRenewalBeforePrecision
 # Circulation > Fines Policy
 #, fuzzy
+msgid "circulation.pref#NoRenewalBeforePrecision# . Only relevant for loans calculated in days, hourly loans are not affected."
+msgstr "Menghitung denda berdasarkan hari jatuh tempo"
+
+# Circulation > Checkout policy > NoRenewalBeforePrecision
+# Circulation > Fines Policy
+#, fuzzy
 msgid "circulation.pref#NoRenewalBeforePrecision# Calculate \"No renewal before\" based on"
 msgstr "Menghitung denda berdasarkan hari jatuh tempo"
 
 # Circulation > Checkout policy > NoRenewalBeforePrecision
-msgid "circulation.pref#NoRenewalBeforePrecision# Only relevant for loans calculated in days, hourly loans are not affected."
-msgstr ""
-
-# Circulation > Checkout policy > NoRenewalBeforePrecision
 # Circulation > Checkout policy
 #, fuzzy
-msgid "circulation.pref#NoRenewalBeforePrecision# date."
+msgid "circulation.pref#NoRenewalBeforePrecision# date"
 msgstr "tanggal saat ini."
 
 # Circulation > Checkout policy > NoRenewalBeforePrecision
 # Circulation > Checkout policy
 #, fuzzy
-msgid "circulation.pref#NoRenewalBeforePrecision# exact time."
+msgid "circulation.pref#NoRenewalBeforePrecision# exact time"
 msgstr "tanggal saat ini."
 
 # Circulation > Checkout policy > NoticeBcc
@@ -5109,7 +5148,7 @@ msgstr "Sertakan stylesheet di"
 # Circulation > Interface > NoticeCSS
 # Circulation > Interface
 #, fuzzy
-msgid "circulation.pref#NoticeCSS# on notices. (This should be a complete URL, starting with <code>http://</code>)"
+msgid "circulation.pref#NoticeCSS# on notices (this should be a complete URL, starting with <code>http://</code>)."
 msgstr "pada Pemberitahuan. (Berikut seharusnya merupakan URL yang lengkap, dimulai dari <code>http://</code>)"
 
 # Circulation > Holds policy > OPACAllowHoldDateInFuture
@@ -5297,9 +5336,11 @@ msgstr "detik."
 msgid "circulation.pref#OnSiteCheckoutsForce# Enable"
 msgstr "Mengaktifkan"
 
-# Circulation > Checkout policy > OnSiteCheckoutsForce
-msgid "circulation.pref#OnSiteCheckoutsForce# the on-site checkout for all cases (even if a patron is debarred, etc.)."
-msgstr ""
+# Circulation > Checkout policy > OnSiteCheckouts
+# Circulation > Self check-out module
+#, fuzzy
+msgid "circulation.pref#OnSiteCheckoutsForce# the on-site checkout for all cases (even if a patron is debarred or under similar restrictions)."
+msgstr "detik."
 
 # Circulation > Checkout policy > OverdueNoticeCalendar
 # Circulation > Fines Policy
@@ -5608,17 +5649,25 @@ msgstr ""
 
 # Circulation > Checkout policy > RenewalPeriodBase
 # Circulation > Checkout policy
+#, fuzzy
+msgid "circulation.pref#RenewalPeriodBase# ."
+msgstr "tanggal saat ini."
+
+# Circulation > Checkout policy > RenewalPeriodBase
+# Circulation > Checkout policy
 msgid "circulation.pref#RenewalPeriodBase# When renewing checkouts, base the new due date on"
 msgstr "Ketika pembaruan peminjaman, mendasarkan tanggal jatuh tempo baru"
 
 # Circulation > Checkout policy > RenewalPeriodBase
 # Circulation > Checkout policy
-msgid "circulation.pref#RenewalPeriodBase# the current date."
+#, fuzzy
+msgid "circulation.pref#RenewalPeriodBase# the current date"
 msgstr "tanggal saat ini."
 
 # Circulation > Checkout policy > RenewalPeriodBase
 # Circulation > Checkout policy
-msgid "circulation.pref#RenewalPeriodBase# the old due date of the checkout."
+#, fuzzy
+msgid "circulation.pref#RenewalPeriodBase# the old due date of the checkout"
 msgstr "tanggal jatuh tempo peminjaman."
 
 # Circulation > Checkout policy > RenewalSendNotice
@@ -7324,6 +7373,12 @@ msgid "enhanced_content.pref#CoceHost# Coce server URL"
 msgstr "Gambar Jilid Lokal"
 
 # Enhanced content > Coce cover images cache > CoceProviders
+# Enhanced content > Google
+#, fuzzy
+msgid "enhanced_content.pref#CoceProviders# ."
+msgstr "Google"
+
+# Enhanced content > Coce cover images cache > CoceProviders
 # Enhanced Content > Coce Cover images cache
 #, fuzzy
 msgid "enhanced_content.pref#CoceProviders# Amazon Web Services"
@@ -7422,31 +7477,37 @@ msgid "enhanced_content.pref#GoogleJackets# cover images from Google Books to se
 msgstr "gambar jilid dari Buku Google untuk hasil pencarian dan laman perincian barang pada OPAC."
 
 # Enhanced content > HTML5 media > HTML5MediaEnabled
+# Enhanced content > Tagging
+#, fuzzy
+msgid "enhanced_content.pref#HTML5MediaEnabled# ."
+msgstr "Tidak mengizinkan"
+
+# Enhanced content > HTML5 media > HTML5MediaEnabled
 msgid "enhanced_content.pref#HTML5MediaEnabled# Show a tab with a HTML5 media player for files catalogued in field 856"
 msgstr ""
 
 # Enhanced content > HTML5 media > HTML5MediaEnabled
 # Enhanced content > Tagging
 #, fuzzy
-msgid "enhanced_content.pref#HTML5MediaEnabled# in OPAC and staff interface."
+msgid "enhanced_content.pref#HTML5MediaEnabled# in OPAC and staff interface"
 msgstr "patron dan pegawai dalam menentukan tag pada barang."
 
 # Enhanced content > HTML5 media > HTML5MediaEnabled
 # Enhanced content > Tagging
 #, fuzzy
-msgid "enhanced_content.pref#HTML5MediaEnabled# in the OPAC."
+msgid "enhanced_content.pref#HTML5MediaEnabled# in the OPAC"
 msgstr "Mengizinkan"
 
 # Enhanced content > HTML5 media > HTML5MediaEnabled
 # Enhanced content > Tagging
 #, fuzzy
-msgid "enhanced_content.pref#HTML5MediaEnabled# in the staff interface."
+msgid "enhanced_content.pref#HTML5MediaEnabled# in the staff interface"
 msgstr "Tidak mengizinkan"
 
 # Enhanced content > HTML5 media > HTML5MediaEnabled
 # Enhanced content > Tagging
 #, fuzzy
-msgid "enhanced_content.pref#HTML5MediaEnabled# not at all."
+msgid "enhanced_content.pref#HTML5MediaEnabled# not at all"
 msgstr "Tidak mengizinkan"
 
 # Enhanced content > HTML5 media > HTML5MediaExtensions
@@ -7932,8 +7993,10 @@ msgid "enhanced_content.pref#OverDriveCirculation# Not required"
 msgstr "Tidak membutuhkan"
 
 # Enhanced content > OverDrive > OverDriveCirculation
-msgid "enhanced_content.pref#OverDriveCirculation# OverDrive for patron authentication against Koha"
-msgstr ""
+# Enhanced content > Syndetics
+#, fuzzy
+msgid "enhanced_content.pref#OverDriveCirculation# OverDrive for patron authentication against Koha."
+msgstr "Menggunakan kode klien"
 
 # Enhanced content > OverDrive > OverDriveCirculation
 # Enhanced content > Syndetics
@@ -8315,7 +8378,7 @@ msgstr "Mengaktifkan"
 # E-resource management > Interface > ERMModule
 # Circulation > Self check-out module
 #, fuzzy
-msgid "erm.pref#ERMModule# the e-resource management module"
+msgid "erm.pref#ERMModule# the e-resource management module."
 msgstr "Mengaktifkan"
 
 # E-resource management > Interface > ERMProviderEbscoApiKey
@@ -8325,6 +8388,12 @@ msgstr ""
 # E-resource management > Interface > ERMProviderEbscoCustomerID
 msgid "erm.pref#ERMProviderEbscoCustomerID# Customer ID for EBSCO HoldingsIQ"
 msgstr ""
+
+# E-resource management > Interface > ERMModule
+# Circulation > Self check-out module
+#, fuzzy
+msgid "erm.pref#ERMProviders# ."
+msgstr "Mengaktifkan"
 
 # E-resource management > Interface > ERMProviders
 msgid "erm.pref#ERMProviders# EBSCO"
@@ -8609,6 +8678,12 @@ msgstr "circulation.pref#AutoSelfCheckAllowed# Tidak mengizinkan"
 # Interlibrary loans > Features > ILLCheckAvailability
 msgid "interlibrary_loans.pref#ILLCheckAvailability# external sources for availability during the request process."
 msgstr ""
+
+# Interlibrary loans > Features > ILLModule
+# Circulation > Self check-out module
+#, fuzzy
+msgid "interlibrary_loans.pref#ILLDefaultStaffEmail# ."
+msgstr "Mengaktifkan"
 
 # Interlibrary loans > Notifications > ILLDefaultStaffEmail
 msgid "interlibrary_loans.pref#ILLDefaultStaffEmail# Fallback email address for staff ILL notices to be sent to in the absence of a library address:"
@@ -9178,7 +9253,7 @@ msgstr "Mencatat log"
 # OPAC > Suggestions > suggestion
 # OPAC > Features
 #, fuzzy
-msgid "logs.pref#SuggestionsLog# any changes to purchase suggestions (create, modify, delete )."
+msgid "logs.pref#SuggestionsLog# any changes to purchase suggestions (create, modify, delete)."
 msgstr "patron dalam membuat saran pembelian pada OPAC."
 
 # OPAC
@@ -9304,7 +9379,7 @@ msgid "opac.pref#AnonymousPatron# as the anonymous patron (for anonymous suggest
 msgstr "sebagai Patron Anonim (untuk saran anonim dan riwayat bacaan)"
 
 # OPAC > Appearance > AuthorityXSLTOpacDetailsDisplay
-msgid "opac.pref#AuthorityXSLTOpacDetailsDisplay# <br />Options:<ul><li>Empty. No XSLT will be applied (<strong>default</strong>)</li><li>Enter a path to a custom XSLT file.</li><li>Enter a URL for an external stylesheet.</li></ul>If you have multiple stylesheets for: <ul><li>different languages: use the placeholder {langcode} - this will be replaced with the current interface language</li><li>authority types: use the placeholder {authtypecode} - this will be replaced with the authority type code"
+msgid "opac.pref#AuthorityXSLTOpacDetailsDisplay# <br />Options:<ul><li>Empty. No XSLT will be applied (<strong>default</strong>)</li><li>Enter a path to a custom XSLT file.</li><li>Enter a URL for an external stylesheet.</li></ul>If you have multiple stylesheets for: <ul><li>different languages: use the placeholder {langcode} - this will be replaced with the current interface language</li><li>authority types: use the placeholder {authtypecode} - this will be replaced with the authority type code."
 msgstr ""
 
 # OPAC > Appearance > AuthorityXSLTOpacResultsDisplay
@@ -9314,7 +9389,7 @@ msgid "opac.pref#AuthorityXSLTOpacDetailsDisplay# Display authority details in t
 msgstr "Menampilkan hasil di klien pegawai dengan menggunakan stylesheet XSLT pada: "
 
 # OPAC > Appearance > AuthorityXSLTOpacResultsDisplay
-msgid "opac.pref#AuthorityXSLTOpacResultsDisplay# <br />Options:<ul><li>Empty. No XSLT will be applied (<strong>default</strong>)</li><li>Enter a path to a custom XSLT file.</li><li>Enter a URL for an external stylesheet.</li></ul>If you have multiple stylesheets for: <ul><li>different languages: use the placeholder {langcode} - this will be replaced with the current interface language</li><li>authority types: use the placeholder {authtypecode} - this will be replaced with the authority type code"
+msgid "opac.pref#AuthorityXSLTOpacResultsDisplay# <br />Options:<ul><li>Empty. No XSLT will be applied (<strong>default</strong>)</li><li>Enter a path to a custom XSLT file.</li><li>Enter a URL for an external stylesheet.</li></ul>If you have multiple stylesheets for: <ul><li>different languages: use the placeholder {langcode} - this will be replaced with the current interface language</li><li>authority types: use the placeholder {authtypecode} - this will be replaced with the authority type code."
 msgstr ""
 
 # OPAC > Appearance > AuthorityXSLTOpacResultsDisplay
@@ -9326,22 +9401,31 @@ msgstr "Menampilkan hasil di klien pegawai dengan menggunakan stylesheet XSLT pa
 # OPAC > Appearance > BiblioDefaultView
 # OPAC > Appearance
 #, fuzzy
+msgid "opac.pref#BiblioDefaultView# ."
+msgstr "di formulir sederhana."
+
+# OPAC > Appearance > BiblioDefaultView
+# OPAC > Appearance
+#, fuzzy
 msgid "opac.pref#BiblioDefaultView# By default, show bibliographic records"
 msgstr "Secara standar, memperlihatkan catatan bibliografi"
 
 # OPAC > Appearance > BiblioDefaultView
 # OPAC > Appearance
-msgid "opac.pref#BiblioDefaultView# as specified in the ISBD template."
+#, fuzzy
+msgid "opac.pref#BiblioDefaultView# as specified in the ISBD template"
 msgstr "sebagaimana ditentukan di templat ISBD"
 
 # OPAC > Appearance > BiblioDefaultView
 # OPAC > Appearance
-msgid "opac.pref#BiblioDefaultView# in simple form."
+#, fuzzy
+msgid "opac.pref#BiblioDefaultView# in simple form"
 msgstr "di formulir sederhana."
 
 # OPAC > Appearance > BiblioDefaultView
 # OPAC > Appearance
-msgid "opac.pref#BiblioDefaultView# in their MARC form."
+#, fuzzy
+msgid "opac.pref#BiblioDefaultView# in their MARC form"
 msgstr "di formulir MARC mereka."
 
 # OPAC > Policy > BlockExpiredPatronOpacActions
@@ -9371,7 +9455,7 @@ msgid "opac.pref#BlockExpiredPatronOpacActions# Renewing an item"
 msgstr "Tidak mengizinkan"
 
 # OPAC > Appearance > COinSinOPACResults
-msgid "opac.pref#COinSinOPACResults# <br/><a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLResolverURL\">OpenURLResolverURL</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACShowOpenURL\">OPACShowOpenURL</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACOpenURLItemTypes\">OPACOpenURLItemTypes</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLText\">OpenURLText</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLImageLocation\">OpenURLImageLocation</a>"
+msgid "opac.pref#COinSinOPACResults# <br/><a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLResolverURL\">OpenURLResolverURL</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACShowOpenURL\">OPACShowOpenURL</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACOpenURLItemTypes\">OPACOpenURLItemTypes</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLText\">OpenURLText</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLImageLocation\">OpenURLImageLocation</a>."
 msgstr ""
 
 # OPAC > Appearance > COinSinOPACResults
@@ -9991,7 +10075,7 @@ msgid "opac.pref#OPACResultsLibrary# home library"
 msgstr "home library barang"
 
 # OPAC > Appearance > OPACResultsMaxItems
-msgid "opac.pref#OPACResultsMaxItems# . (NOTE: For large consortia we recommend to group unavailable items by 'substatus only', listing item counts per substatus. Similarly the option 'library only' results in unavailable item counts per library.)"
+msgid "opac.pref#OPACResultsMaxItems# (NOTE: For large consortia we recommend to group unavailable items by 'substatus only', listing item counts per substatus. Similarly the option 'library only' results in unavailable item counts per library.)"
 msgstr ""
 
 # OPAC > Appearance > OPACResultsMaxItems
@@ -10241,9 +10325,11 @@ msgstr ""
 msgid "opac.pref#OPACSuggestionMandatoryFields# Fields that should be mandatory for patron purchase suggestions:"
 msgstr ""
 
-# OPAC > Suggestions > OPACSuggestionUnwantedFields
-msgid "opac.pref#OPACSuggestionUnwantedFields# <br />Note: Do not make <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACSuggestionMandatoryFields\">OPACSuggestionMandatoryFields</a> unwanted fields "
-msgstr ""
+# Acquisitions > Policy > EmailPurchaseSuggestions
+# Authorities > General
+#, fuzzy
+msgid "opac.pref#OPACSuggestionUnwantedFields# <br />Note: Do not make <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACSuggestionMandatoryFields\">OPACSuggestionMandatoryFields</a> unwanted fields."
+msgstr "authorities.pref#AutoCreateAuthorities# otoritas catatan yang hilang (BiblioAddsAuthorities harus disetel ke \"mengizinkan\" agar menimbulkan perubahan)."
 
 # OPAC > Suggestions > OPACSuggestionUnwantedFields
 msgid "opac.pref#OPACSuggestionUnwantedFields# Fields that should be hidden for patron purchase suggestions:"
@@ -10487,6 +10573,12 @@ msgstr ""
 # OPAC > Advanced search options > OpacAdvSearchMoreOptions
 # OPAC > Appearance
 #, fuzzy
+msgid "opac.pref#OpacAdvSearchMoreOptions# ."
+msgstr "Memperlihatkan peringkat-bintang pada"
+
+# OPAC > Advanced search options > OpacAdvSearchMoreOptions
+# OPAC > Appearance
+#, fuzzy
 msgid "opac.pref#OpacAdvSearchMoreOptions# Item types"
 msgstr "laman."
 
@@ -10525,6 +10617,12 @@ msgstr "Memperlihatkan peringkat-bintang pada"
 #, fuzzy
 msgid "opac.pref#OpacAdvSearchMoreOptions# Subtypes"
 msgstr "laman."
+
+# OPAC > Advanced search options > OpacAdvSearchOptions
+# OPAC > Appearance
+#, fuzzy
+msgid "opac.pref#OpacAdvSearchOptions# ."
+msgstr "no"
 
 # OPAC > Advanced search options > OpacAdvSearchOptions
 # OPAC > Appearance
@@ -10781,7 +10879,8 @@ msgstr "Menggunakan gambar pada"
 
 # OPAC > Appearance > OpacFavicon
 # OPAC > Appearance
-msgid "opac.pref#OpacFavicon# for the OPAC's favicon. (This should be a complete URL, starting with <code>http://</code>.)"
+#, fuzzy
+msgid "opac.pref#OpacFavicon# for the OPAC's favicon. (This should be a complete URL, starting with <code>https://</code>.)"
 msgstr "untuk favicon OPAC. (Harus dengan URL yang lengkap, dimulai dengan <code>http://</code>.)"
 
 # OPAC > Policy > OpacHiddenItems
@@ -12021,7 +12120,8 @@ msgstr ""
 
 # Patrons > Patron forms > BorrowersTitles
 # Patrons > Patron forms
-msgid "patrons.pref#BorrowersTitles# (separate multiple choices with |)"
+#, fuzzy
+msgid "patrons.pref#BorrowersTitles# (separate multiple choices with <code>|</code>)."
 msgstr "(memisahkan sejumlah pilihan dengan tanda |)"
 
 # Patrons > Patron forms > BorrowersTitles
@@ -12102,6 +12202,12 @@ msgstr "Tidak mengirimkan"
 #, fuzzy
 msgid "patrons.pref#ChildNeedsGuarantor# must have"
 msgstr "(memisahkan kolom dengan |)"
+
+# Patrons > Patron forms > CollapseFieldsPatronAddForm
+# Patrons > Notices and notifications
+#, fuzzy
+msgid "patrons.pref#CollapseFieldsPatronAddForm# ."
+msgstr "pengganti"
 
 # Patrons > Patron forms > CollapseFieldsPatronAddForm
 msgid "patrons.pref#CollapseFieldsPatronAddForm# Additional attributes and identifiers"
@@ -12295,6 +12401,11 @@ msgstr ""
 # Patrons > Notices and notifications
 #, fuzzy
 msgid "patrons.pref#EmailFieldPrimary# selected addresses"
+msgstr "nomorkartu sebagai"
+
+# Patrons > Notices and notifications
+#, fuzzy
+msgid "patrons.pref#EmailFieldSelection# ."
 msgstr "nomorkartu sebagai"
 
 # Acquisitions > Policy > EmailPurchaseSuggestions
@@ -13145,7 +13256,7 @@ msgid "patrons.pref#SMSSendUsername# for emails sent using \"Email\" send driver
 msgstr ""
 
 # Patrons > General > StatisticsFields
-msgid "patrons.pref#StatisticsFields# If empty, defaults to: location|itype|ccode"
+msgid "patrons.pref#StatisticsFields# If empty, defaults to \"location|itype|ccode\"."
 msgstr ""
 
 # Patrons > General > StatisticsFields
@@ -13377,7 +13488,7 @@ msgstr "Mengaktifkan"
 # Circulation > Housebound module > HouseboundModule
 # Circulation > Checkout policy
 #, fuzzy
-msgid "preservation.pref#PreservationModule# the preservation module"
+msgid "preservation.pref#PreservationModule# the preservation module."
 msgstr "tanggal saat ini."
 
 # Circulation > Item bundles > BundleNotLoanValue
@@ -13609,7 +13720,7 @@ msgid "searching.pref#ElasticsearchCrossFields# Enable"
 msgstr "Aktif"
 
 # Searching > Features > ElasticsearchCrossFields
-msgid "searching.pref#ElasticsearchCrossFields# See documentation at https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-multi-match-query.html#type-cross-fields"
+msgid "searching.pref#ElasticsearchCrossFields# See the <a href=\"https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-multi-match-query.html#type-cross-fields\">Elasticsearch cross_fields documentation</a>."
 msgstr ""
 
 # Searching > Features > ElasticsearchCrossFields
@@ -13736,11 +13847,11 @@ msgid "searching.pref#IntranetNumbersPreferPhrase# use"
 msgstr "Tidak menggunakan"
 
 # Searching > Did you mean/spell checking > LibrisKey
-msgid "searching.pref#LibrisKey# Can be obtained at http://api.libris.kb.se/bibspell."
+msgid "searching.pref#LibrisKey# . Can be obtained <a href=\"http://api.libris.kb.se/bibspell\" target=\"_blank\">from LIBRIS</a>."
 msgstr ""
 
 # Searching > Did you mean/spell checking > LibrisKey
-msgid "searching.pref#LibrisKey# LIBRIS Spellchecking API key"
+msgid "searching.pref#LibrisKey# LIBRIS spellchecking API key"
 msgstr ""
 
 # Searching > Did you mean/spell checking > LibrisKey
@@ -13818,12 +13929,19 @@ msgstr ","
 
 # Searching > Results display > OPACdefaultSortField
 # Searching > Results display
+#, fuzzy
+msgid "searching.pref#OPACdefaultSortField# ."
+msgstr ","
+
+# Searching > Results display > OPACdefaultSortField
+# Searching > Results display
 msgid "searching.pref#OPACdefaultSortField# By default, sort search results in the OPAC by"
 msgstr "Secara standar, menyortir hasil pencarian di OPAC oleh"
 
 # Searching > Results display > OPACdefaultSortField
 # Searching > Results display
-msgid "searching.pref#OPACdefaultSortField# ascending."
+#, fuzzy
+msgid "searching.pref#OPACdefaultSortField# ascending"
 msgstr "urutan naik."
 
 # Searching > Results display > OPACdefaultSortField
@@ -13848,17 +13966,20 @@ msgstr "tanggal publikasi"
 
 # Searching > Results display > OPACdefaultSortField
 # Searching > Results display
-msgid "searching.pref#OPACdefaultSortField# descending."
+#, fuzzy
+msgid "searching.pref#OPACdefaultSortField# descending"
 msgstr "urutan turun."
 
 # Searching > Results display > OPACdefaultSortField
 # Searching > Results display
-msgid "searching.pref#OPACdefaultSortField# from A to Z."
+#, fuzzy
+msgid "searching.pref#OPACdefaultSortField# from A to Z"
 msgstr "dari A ke Z."
 
 # Searching > Results display > OPACdefaultSortField
 # Searching > Results display
-msgid "searching.pref#OPACdefaultSortField# from Z to A."
+#, fuzzy
+msgid "searching.pref#OPACdefaultSortField# from Z to A"
 msgstr "dari Z ke A."
 
 # Searching > Results display > OPACdefaultSortField
@@ -13961,7 +14082,7 @@ msgstr "Mencoba"
 # Searching > Features > QueryFuzzy
 # Searching > Features
 #, fuzzy
-msgid "searching.pref#QueryFuzzy# to match similarly spelled words in a search (for example, a search for <cite>flang</cite> would also match <cite>flange</cite> and <cite>fang</cite>; Currently only affects Zebra searches. Any Elasticsearch term can be made fuzzy by adding a ~ directly after the term.)."
+msgid "searching.pref#QueryFuzzy# to match similarly spelled words in a search. (For example, a search for <cite>flang</cite> would also match <cite>flange</cite> and <cite>fang</cite>; Currently only affects Zebra searches. Any Elasticsearch term can be made fuzzy by adding a ~ directly after the term.)"
 msgstr "untuk menyocokkan kata yang dieja yang mirip di sebuah pencarian (sebagai contoh, sebuah pencarian untuk <cite>flang</cite> akan cocok juga dengan <cite>flange</cite> dan <cite>fang</cite>; MEMBUTUHKAN ZEBRA)."
 
 # Searching > Features > QueryRegexEscapeOptions
@@ -13998,7 +14119,8 @@ msgstr "Mencoba"
 
 # Searching > Features > QueryStemming
 # Searching > Features
-msgid "searching.pref#QueryStemming# to match words of the same base in a search (for example, a search for <cite>enabling</cite> would also match <cite>enable</cite> and <cite>enabled</cite>; REQUIRES ZEBRA)."
+#, fuzzy
+msgid "searching.pref#QueryStemming# to match words of the same base in a search. (For example, a search for <cite>enabling</cite> would also match <cite>enable</cite> and <cite>enabled</cite>; REQUIRES ZEBRA.)"
 msgstr "untuk menyocokkan kata yang berbasis sama di sebuah pencarian (sebagai contoh, sebuah pencarian untuk <cite>enabling</cite> akan cocok dengan<cite>enable</cite> dan <cite>enabled</cite>; MEMBUTUHKAN ZEBRA)."
 
 # Searching > Features > QueryWeightFields
@@ -14097,26 +14219,32 @@ msgid "searching.pref#SearchCancelledAndInvalidISBNandISSN# search for cancelled
 msgstr ""
 
 # Searching > Results display > SearchLimitLibrary
+# Searching > Results display
+#, fuzzy
+msgid "searching.pref#SearchLimitLibrary# ."
+msgstr "Memperlihatkan"
+
+# Searching > Results display > SearchLimitLibrary
 msgid "searching.pref#SearchLimitLibrary# When limiting search results with a library or library group, limit by the item's"
 msgstr ""
 
 # Searching > Results display > SearchLimitLibrary
 # Searching > Results display
 #, fuzzy
-msgid "searching.pref#SearchLimitLibrary# holding library."
+msgid "searching.pref#SearchLimitLibrary# holding library"
 msgstr "Tidak memperlihatkan"
 
 # Searching > Results display > SearchLimitLibrary
 # Searching > Results display
 #, fuzzy
-msgid "searching.pref#SearchLimitLibrary# home library and holding library."
-msgstr "Tidak memperlihatkan"
-
-# Searching > Results display > SearchLimitLibrary
-# Searching > Results display
-#, fuzzy
-msgid "searching.pref#SearchLimitLibrary# home library."
+msgid "searching.pref#SearchLimitLibrary# home library"
 msgstr "Memperlihatkan"
+
+# Searching > Results display > SearchLimitLibrary
+# Searching > Results display
+#, fuzzy
+msgid "searching.pref#SearchLimitLibrary# home library and holding library"
+msgstr "Tidak memperlihatkan"
 
 # Searching > Results display > SearchWithISBNVariations
 # Searching > Results display
@@ -14237,6 +14365,12 @@ msgid "searching.pref#defaultSortField# ,"
 msgstr ","
 
 # Searching > Results display > defaultSortField
+# Searching > Results display
+#, fuzzy
+msgid "searching.pref#defaultSortField# ."
+msgstr ","
+
+# Searching > Results display > defaultSortField
 # Searching > Results Display
 #, fuzzy
 msgid "searching.pref#defaultSortField# By default, sort search results in the staff interface by"
@@ -14244,7 +14378,8 @@ msgstr "Secara standar, penyortiran hasil pencarian di klien pegawai oleh"
 
 # Searching > Results display > defaultSortField
 # Searching > Results display
-msgid "searching.pref#defaultSortField# ascending."
+#, fuzzy
+msgid "searching.pref#defaultSortField# ascending"
 msgstr "urutan naik."
 
 # Searching > Results display > defaultSortField
@@ -14269,17 +14404,20 @@ msgstr "tanggal publikasi"
 
 # Searching > Results display > defaultSortField
 # Searching > Results display
-msgid "searching.pref#defaultSortField# descending."
+#, fuzzy
+msgid "searching.pref#defaultSortField# descending"
 msgstr "urutan turun."
 
 # Searching > Results display > defaultSortField
 # Searching > Results display
-msgid "searching.pref#defaultSortField# from A to Z."
+#, fuzzy
+msgid "searching.pref#defaultSortField# from A to Z"
 msgstr "dari A ke Z."
 
 # Searching > Results display > defaultSortField
 # Searching > Results display
-msgid "searching.pref#defaultSortField# from Z to A."
+#, fuzzy
+msgid "searching.pref#defaultSortField# from Z to A"
 msgstr "dari Z ke A."
 
 # Searching > Results display > defaultSortField
@@ -14670,7 +14808,7 @@ msgid "staff_interface.pref#AudioAlerts# audio alerts for events defined in the 
 msgstr ""
 
 # Staff interface > Appearance > AuthorityXSLTDetailsDisplay
-msgid "staff_interface.pref#AuthorityXSLTDetailsDisplay# <br />Options:<ul><li>Put a path to define a XSLT file</li><li>Put an URL for an external specific stylesheet.</li></ul>{langcode} will be replaced with current interface language and {authtypecode} will be replaced by the authority type code"
+msgid "staff_interface.pref#AuthorityXSLTDetailsDisplay# <br />Options:<ul><li>Put a path to define a XSLT file</li><li>Put an URL for an external specific stylesheet.</li></ul>{langcode} will be replaced with current interface language and {authtypecode} will be replaced by the authority type code."
 msgstr ""
 
 # Staff interface > Appearance > AuthorityXSLTResultsDisplay
@@ -14680,7 +14818,7 @@ msgid "staff_interface.pref#AuthorityXSLTDetailsDisplay# Display authority detai
 msgstr "Menampilkan hasil di klien pegawai dengan menggunakan stylesheet XSLT pada: "
 
 # Staff interface > Appearance > AuthorityXSLTResultsDisplay
-msgid "staff_interface.pref#AuthorityXSLTResultsDisplay# <br />Options:<ul><li>Put a path to define a XSLT file</li><li>Put an URL for an external specific stylesheet.</li></ul>{langcode} will be replaced with current interface language and {authtypecode} will be replaced by the authority type code"
+msgid "staff_interface.pref#AuthorityXSLTResultsDisplay# <br />Options:<ul><li>Put a path to define a XSLT file</li><li>Put an URL for an external specific stylesheet.</li></ul>{langcode} will be replaced with current interface language and {authtypecode} will be replaced by the authority type code."
 msgstr ""
 
 # Staff interface > Appearance > AuthorityXSLTResultsDisplay
@@ -14888,6 +15026,12 @@ msgstr "Menyoroti"
 # Staff interface > Appearance > StaffHighlightedWords
 msgid "staff_interface.pref#StaffHighlightedWords# words searched for in the staff interface search results pages."
 msgstr ""
+
+# OPAC > Appearance > OpacLangSelectorMode
+# OPAC > Appearance
+#, fuzzy
+msgid "staff_interface.pref#StaffLangSelectorMode# ."
+msgstr "Memperlihatkan"
 
 # Staff interface > Appearance > StaffLangSelectorMode
 msgid "staff_interface.pref#StaffLangSelectorMode# Display language selector on "
@@ -15333,7 +15477,7 @@ msgid "web_services.pref#ILS-DI# Enable"
 msgstr "Aktif"
 
 # Web services > ILS-DI > ILS-DI
-msgid "web_services.pref#ILS-DI# ILS-DI services for OPAC users (available at: /cgi-bin/koha/ilsdi.pl)"
+msgid "web_services.pref#ILS-DI# ILS-DI services for OPAC users (available at: /cgi-bin/koha/ilsdi.pl)."
 msgstr ""
 
 # Web services > ILS-DI > ILS-DI:AuthorizedIPs

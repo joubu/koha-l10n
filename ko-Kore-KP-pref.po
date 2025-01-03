@@ -48,7 +48,7 @@ msgid "accounting.pref#AccountAutoReconcile# reconcile patron balances automatic
 msgstr ""
 
 # Accounting > Features > AutoCreditNumber
-msgid "accounting.pref#AutoCreditNumber# Automatic generation also has to be enabled for each credit type (<a href=\"/cgi-bin/koha/admin/credit_types.pl\">Configure credit types</a>)"
+msgid "accounting.pref#AutoCreditNumber# Automatic generation also has to be enabled for each credit type (<a href=\"/cgi-bin/koha/admin/credit_types.pl\">Configure credit types</a>)."
 msgstr ""
 
 # Accounting > Features > AutoCreditNumber
@@ -73,9 +73,11 @@ msgstr "1, 2, 3 양식에서 만들어짐."
 msgid "accounting.pref#AutoCreditNumber# Do not automatically generate credit numbers"
 msgstr ""
 
-# Accounting > Features > EnablePointOfSale
-msgid "accounting.pref#EnablePointOfSale#  the point of sale feature to allow anonymous transactions with the accounting system. (Requires <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=UseCashRegisters\">UseCashRegisters</a>)"
-msgstr ""
+# Accounting > Features > RequireCashRegister
+# Circulation > Checkout Policy
+#, fuzzy
+msgid "accounting.pref#EnablePointOfSale#  the point of sale feature to allow anonymous transactions with the accounting system. (Requires <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=UseCashRegisters\">UseCashRegisters</a>.)"
+msgstr "lånergebyrer ved sammentælling af gebyrer til noissuescharge."
 
 # Accounting > Features > EnablePointOfSale
 # Acquisitions > Policy
@@ -358,7 +360,7 @@ msgid "acquisitions.pref#CalculateFundValuesIncludingTax# Include"
 msgstr "하지않다"
 
 # Acquisitions > Policy > CalculateFundValuesIncludingTax
-msgid "acquisitions.pref#CalculateFundValuesIncludingTax# tax in the calculated fund values (spent, ordered). Note this rule applies to all vendors regardless of their configuration"
+msgid "acquisitions.pref#CalculateFundValuesIncludingTax# tax in the calculated fund values (spent, ordered). Note this rule applies to all vendors regardless of their configuration."
 msgstr ""
 
 # Acquisitions > Policy > AcqViewBaskets
@@ -421,8 +423,10 @@ msgid "acquisitions.pref#EDIFACT# Disable"
 msgstr "하다"
 
 # Acquisitions > EDIFACT > EDIFACT
-msgid "acquisitions.pref#EDIFACT# EDIFACT message exchange for acquisitions"
-msgstr ""
+# Acquisitions > Policy
+#, fuzzy
+msgid "acquisitions.pref#EDIFACT# EDIFACT message exchange for acquisitions."
+msgstr "하다"
 
 # Acquisitions > EDIFACT > EDIFACT
 # Acquisitions > Policy
@@ -723,9 +727,11 @@ msgstr "익명의 사용량 통계 공유"
 msgid "admin.pref#AddressForFailedOverdueNotices# Email address failed overdue notices are sent to: "
 msgstr ""
 
-# Administration > Interface options > AddressForFailedOverdueNotices
-msgid "admin.pref#AddressForFailedOverdueNotices# If left empty then it will fallback to the first defined address in the following list: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a> and <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>"
-msgstr ""
+# Authorities > Linker > AutoLinkBiblios
+# Authorities > General
+#, fuzzy
+msgid "admin.pref#AddressForFailedOverdueNotices# If left empty then it will fallback to the first defined address in the following list: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a> and <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
+msgstr "autoritetsposter, som mangler (BiblioAddsAuthorities skal være sat til \"allow\" for at dette skal have nogen virkning)."
 
 # Administration > SSL client certificate authentication > AllowPKIAuth
 msgid "admin.pref#AllowPKIAuth# Common Name"
@@ -903,17 +909,21 @@ msgstr "사용하게 하지 않음"
 msgid "admin.pref#ForceLibrarySelection# library selection when logging into the staff interface."
 msgstr "OPAC에서 자신들이 소유한 책을 갱신하는 이용자."
 
-# Administration > Google OpenID Connect > GoogleOAuth2ClientID
-msgid "admin.pref#GoogleOAuth2ClientID# Along with <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=GoogleOAuth2ClientSecret\">GoogleOAuth2ClientSecret</a>, enables <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=GoogleOpenIDConnect\">GoogleOpenIDConnect.</a>"
-msgstr ""
+# OPAC > Suggestions > suggestion
+# OPAC > Privacy
+#, fuzzy
+msgid "admin.pref#GoogleOAuth2ClientID# Along with <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=GoogleOAuth2ClientSecret\">GoogleOAuth2ClientSecret</a>, enables <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=GoogleOpenIDConnect\">GoogleOpenIDConnect</a>."
+msgstr "이용자가 구매 제안을 할 때 로그인을 하지 않아도 됩니다. 제안은 AnonymousPatron 기본 설정과 연결되어 있습니다"
 
 # Administration > Google OpenID Connect > GoogleOAuth2ClientID
 msgid "admin.pref#GoogleOAuth2ClientID# Google OAuth2 Client ID: "
 msgstr ""
 
-# Administration > Google OpenID Connect > GoogleOAuth2ClientSecret
-msgid "admin.pref#GoogleOAuth2ClientSecret# Along with <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=GoogleOAuth2ClientID\">GoogleOAuth2ClientID</a>, enables <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=GoogleOpenIDConnect\">GoogleOpenIDConnect.</a>"
-msgstr ""
+# OPAC > Suggestions > suggestion
+# OPAC > Privacy
+#, fuzzy
+msgid "admin.pref#GoogleOAuth2ClientSecret# Along with <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=GoogleOAuth2ClientID\">GoogleOAuth2ClientID</a>, enables <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=GoogleOpenIDConnect\">GoogleOpenIDConnect</a>."
+msgstr "이용자가 구매 제안을 할 때 로그인을 하지 않아도 됩니다. 제안은 AnonymousPatron 기본 설정과 연결되어 있습니다"
 
 # Administration > Google OpenID Connect > GoogleOAuth2ClientSecret
 msgid "admin.pref#GoogleOAuth2ClientSecret# Google OAuth2 Client Secret: "
@@ -1477,7 +1487,7 @@ msgid "authorities.pref Linker"
 msgstr "authorities.pref Linker"
 
 # Authorities > General > AdditionalFieldsInZ3950ResultAuthSearch
-msgid "authorities.pref#AdditionalFieldsInZ3950ResultAuthSearch#  in the 'Additional fields' column of Z39.50 search results (use comma as delimiter e.g.: \"<code>001, 035$a</code>\")"
+msgid "authorities.pref#AdditionalFieldsInZ3950ResultAuthSearch#  in the 'Additional fields' column of Z39.50 search results (use comma as delimiter e.g.: \"<code>001, 035$a</code>\")."
 msgstr ""
 
 # Cataloging > Importing > AdditionalFieldsInZ3950ResultSearch
@@ -1791,7 +1801,7 @@ msgid "authorities.pref#RequireChoosingExistingAuthority# When editing records,"
 msgstr "Når poster redigeres,"
 
 # Authorities > General > RequireChoosingExistingAuthority
-msgid "authorities.pref#RequireChoosingExistingAuthority# catalogers to reference existing authorities. If set to don't, catalogers can manually enter uncontrolled terms into controlled fields"
+msgid "authorities.pref#RequireChoosingExistingAuthority# catalogers to reference existing authorities. If set to don't, catalogers can manually enter uncontrolled terms into controlled fields."
 msgstr ""
 
 # Authorities > General > RequireChoosingExistingAuthority
@@ -1883,7 +1893,7 @@ msgid "cataloguing.pref#AcquisitionDetails# acquisition details on the bibliogra
 msgstr "OPAC 세부사항 페이지의 수서 세부사항."
 
 # Cataloging > Importing > AdditionalFieldsInZ3950ResultSearch
-msgid "cataloguing.pref#AdditionalFieldsInZ3950ResultSearch#  in the 'Additional fields' column of Z39.50 search results (use comma as delimiter e.g.: \"<code>001, 082$ab, 090$ab</code>\")"
+msgid "cataloguing.pref#AdditionalFieldsInZ3950ResultSearch#  in the 'Additional fields' column of Z39.50 search results (use comma as delimiter e.g.: \"<code>001, 082$ab, 090$ab</code>\")."
 msgstr ""
 
 # Cataloging > Importing > AdditionalFieldsInZ3950ResultSearch
@@ -3387,31 +3397,37 @@ msgstr ""
 # Circulation > Checkout policy > AllowReturnToBranch
 # Circulation > Checkout Policy
 #, fuzzy
+msgid "circulation.pref#AllowReturnToBranch# ."
+msgstr "til ethvert biblitek."
+
+# Circulation > Checkout policy > AllowReturnToBranch
+# Circulation > Checkout Policy
+#, fuzzy
 msgid "circulation.pref#AllowReturnToBranch# Allow items to be checked in"
 msgstr "Tillad at materialer returneres til"
 
 # Circulation > Checkout policy > AllowReturnToBranch
 # Circulation > Checkout Policy
 #, fuzzy
-msgid "circulation.pref#AllowReturnToBranch# at any library."
+msgid "circulation.pref#AllowReturnToBranch# at any library"
 msgstr "til ethvert biblitek."
 
 # Circulation > Checkout policy > AllowReturnToBranch
 # Circulation > Checkout Policy
 #, fuzzy
-msgid "circulation.pref#AllowReturnToBranch# either at the library the item is from or the library it was checked out from."
+msgid "circulation.pref#AllowReturnToBranch# either at the library the item is from or the library it was checked out from"
 msgstr "enten det bibliotek, som eksemplaret kommer fra eller det bibliotek, hvorfra det er udlånt."
 
 # Circulation > Checkout policy > AllowReturnToBranch
 # Circulation > Checkout Policy
 #, fuzzy
-msgid "circulation.pref#AllowReturnToBranch# only at the library the item is from."
+msgid "circulation.pref#AllowReturnToBranch# only at the library the item is from"
 msgstr "kun det bibliotek, hvor eksemplaret kommer fra."
 
 # Circulation > Checkout policy > AllowReturnToBranch
 # Circulation > Checkout Policy
 #, fuzzy
-msgid "circulation.pref#AllowReturnToBranch# only at the library the item was checked out from."
+msgid "circulation.pref#AllowReturnToBranch# only at the library the item was checked out from"
 msgstr "kun det bibliotek, hvorfra eksemplaret er udlånt."
 
 # Circulation > Checkout policy > AllowSetAutomaticRenewal
@@ -3635,7 +3651,7 @@ msgid "circulation.pref#ArticleRequestsMandatoryFieldsRecordOnly# Volume"
 msgstr "Beregn og opdater ikke"
 
 # Circulation > Article requests > ArticleRequestsOpacHostRedirection
-msgid "circulation.pref#ArticleRequestsOpacHostRedirection#  redirection from child to host based on MARC21 773$w when the child has no items when requesting articles on the Opac."
+msgid "circulation.pref#ArticleRequestsOpacHostRedirection#  redirection from child to host based on MARC21 773$w when the child has no items when requesting articles on the OPAC."
 msgstr ""
 
 # Circulation > Article requests > ArticleRequestsOpacHostRedirection
@@ -3651,7 +3667,7 @@ msgid "circulation.pref#ArticleRequestsOpacHostRedirection# Enable"
 msgstr "사용하게 함"
 
 # Circulation > Article requests > ArticleRequestsSupportedFormats
-msgid "circulation.pref#ArticleRequestsSupportedFormats# (Valid choices are currently: PHOTOCOPY and SCAN. Separate the supported formats by a vertical bar. The first listed format is selected by default when you request via the OPAC.)"
+msgid "circulation.pref#ArticleRequestsSupportedFormats# . Valid choices are currently: PHOTOCOPY and SCAN. Separate the supported formats by a vertical bar. The first listed format is selected by default when you request via the OPAC."
 msgstr ""
 
 # Circulation > Article requests > ArticleRequestsSupportedFormats
@@ -4038,6 +4054,12 @@ msgstr "필요함"
 msgid "circulation.pref#CircConfirmItemParts# staff to confirm that all parts of an item are present at checkin/checkout."
 msgstr "대출의 반납일을 명기하는 직원."
 
+# Circulation > Interface > CircAutoPrintQuickSlip
+# Circulation > Interface
+#, fuzzy
+msgid "circulation.pref#CircControl# ."
+msgstr "."
+
 # Circulation > Checkout policy > CircControl
 # Circulation > Checkout Policy
 #, fuzzy
@@ -4046,18 +4068,27 @@ msgstr "대출과 벌금 규칙 사용"
 
 # Circulation > Checkout policy > CircControl
 # Circulation > Checkout policy
-msgid "circulation.pref#CircControl# the library the item is from."
+#, fuzzy
+msgid "circulation.pref#CircControl# the library the item is from"
 msgstr "도서관 항목은 으로부터."
 
 # Circulation > Checkout policy > CircControl
 # Circulation > Checkout policy
-msgid "circulation.pref#CircControl# the library the patron is from."
+#, fuzzy
+msgid "circulation.pref#CircControl# the library the patron is from"
 msgstr "도서관 이용자는 으로부터."
 
 # Circulation > Checkout policy > CircControl
 # Circulation > Checkout policy
-msgid "circulation.pref#CircControl# the library you are logged in at."
+#, fuzzy
+msgid "circulation.pref#CircControl# the library you are logged in at"
 msgstr "로그인한 도서관에서."
+
+# Circulation > Checkout policy > CircControlReturnsBranch
+# Circulation > Checkout policy
+#, fuzzy
+msgid "circulation.pref#CircControlReturnsBranch# ."
+msgstr "도서관 항목은 으로부터."
 
 # Circulation > Checkout policy > CircControlReturnsBranch
 # Circulation > Checkout Policy
@@ -4068,19 +4099,19 @@ msgstr "enten det bibliotek, som eksemplaret kommer fra eller det bibliotek, hvo
 # Circulation > Checkout policy > CircControlReturnsBranch
 # Circulation > Checkout policy
 #, fuzzy
-msgid "circulation.pref#CircControlReturnsBranch# the library the item is checked in at."
+msgid "circulation.pref#CircControlReturnsBranch# the library the item is checked in at"
 msgstr "도서관 항목은 으로부터."
 
 # Circulation > Checkout policy > CircControlReturnsBranch
 # Circulation > Checkout policy
 #, fuzzy
-msgid "circulation.pref#CircControlReturnsBranch# the library the item is currently held by."
+msgid "circulation.pref#CircControlReturnsBranch# the library the item is currently held by"
 msgstr "도서관 항목은 으로부터."
 
 # Circulation > Checkout policy > CircControlReturnsBranch
 # Circulation > Checkout policy
 #, fuzzy
-msgid "circulation.pref#CircControlReturnsBranch# the library the item is owned by."
+msgid "circulation.pref#CircControlReturnsBranch# the library the item is owned by"
 msgstr "도서관 항목은 으로부터."
 
 # Circulation > Interface > CircSidebar
@@ -4919,6 +4950,12 @@ msgstr "Sæt standard-startdato for listen med reserveringer til hentning til"
 msgid "circulation.pref#HoldsToPullStartDate# day(s) ago. Note that the default end date is controlled by the system preference <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ConfirmFutureHolds\">ConfirmFutureHolds</a>."
 msgstr ""
 
+# Circulation > Holds policy > HoldsSplitQueue
+# Circulation > Holds Policy
+#, fuzzy
+msgid "circulation.pref#HomeOrHoldingBranch# ."
+msgstr "예약 정책"
+
 # Circulation > Checkout policy > HomeOrHoldingBranch
 # Circulation > Checkout policy
 #, fuzzy
@@ -4928,13 +4965,13 @@ msgstr "대출과 벌금 규칙 사용"
 # Circulation > Checkout policy > HomeOrHoldingBranch
 # Circulation > Checkout policy
 #, fuzzy
-msgid "circulation.pref#HomeOrHoldingBranch# the item's holding library (holdingbranch)."
+msgid "circulation.pref#HomeOrHoldingBranch# the item's holding library (holdingbranch)"
 msgstr "대출과 벌금 규칙 사용"
 
 # Circulation > Checkout policy > HomeOrHoldingBranch
 # Circulation > Holds policy
 #, fuzzy
-msgid "circulation.pref#HomeOrHoldingBranch# the item's home library (homebranch)."
+msgid "circulation.pref#HomeOrHoldingBranch# the item's home library (homebranch)"
 msgstr "항목의 지정 도서관"
 
 # Circulation > Housebound module > HouseboundModule
@@ -5178,23 +5215,25 @@ msgstr "일 후에 보내집니다."
 # Circulation > Checkout policy > NoRenewalBeforePrecision
 # Circulation > Fines Policy
 #, fuzzy
+msgid "circulation.pref#NoRenewalBeforePrecision# . Only relevant for loans calculated in days, hourly loans are not affected."
+msgstr "연체일에 기반한 벌금 계산"
+
+# Circulation > Checkout policy > NoRenewalBeforePrecision
+# Circulation > Fines Policy
+#, fuzzy
 msgid "circulation.pref#NoRenewalBeforePrecision# Calculate \"No renewal before\" based on"
 msgstr "연체일에 기반한 벌금 계산"
 
 # Circulation > Checkout policy > NoRenewalBeforePrecision
-msgid "circulation.pref#NoRenewalBeforePrecision# Only relevant for loans calculated in days, hourly loans are not affected."
-msgstr ""
-
-# Circulation > Checkout policy > NoRenewalBeforePrecision
 # Circulation > Checkout policy
 #, fuzzy
-msgid "circulation.pref#NoRenewalBeforePrecision# date."
+msgid "circulation.pref#NoRenewalBeforePrecision# date"
 msgstr "현재 날짜."
 
 # Circulation > Checkout policy > NoRenewalBeforePrecision
 # Circulation > Checkout policy
 #, fuzzy
-msgid "circulation.pref#NoRenewalBeforePrecision# exact time."
+msgid "circulation.pref#NoRenewalBeforePrecision# exact time"
 msgstr "현재 날짜."
 
 # Circulation > Checkout policy > NoticeBcc
@@ -5209,7 +5248,7 @@ msgstr "Medtag stylesheetet på"
 # Circulation > Interface > NoticeCSS
 # Circulation > Interface
 #, fuzzy
-msgid "circulation.pref#NoticeCSS# on notices. (This should be a complete URL, starting with <code>http://</code>)"
+msgid "circulation.pref#NoticeCSS# on notices (this should be a complete URL, starting with <code>http://</code>)."
 msgstr "beskeder. (Dette skal være en komplet URL, som begynder med <code>http://</code>)"
 
 # Circulation > Holds policy > OPACAllowHoldDateInFuture
@@ -5395,7 +5434,7 @@ msgstr "사용하게 하다"
 # Circulation > Checkout policy > OnSiteCheckoutsForce
 # Circulation > Checkout policy
 #, fuzzy
-msgid "circulation.pref#OnSiteCheckoutsForce# the on-site checkout for all cases (even if a patron is debarred, etc.)."
+msgid "circulation.pref#OnSiteCheckoutsForce# the on-site checkout for all cases (even if a patron is debarred or under similar restrictions)."
 msgstr "현장 대출 기능."
 
 # Circulation > Checkout policy > OverdueNoticeCalendar
@@ -5699,17 +5738,25 @@ msgstr ""
 
 # Circulation > Checkout policy > RenewalPeriodBase
 # Circulation > Checkout policy
+#, fuzzy
+msgid "circulation.pref#RenewalPeriodBase# ."
+msgstr "현재 날짜."
+
+# Circulation > Checkout policy > RenewalPeriodBase
+# Circulation > Checkout policy
 msgid "circulation.pref#RenewalPeriodBase# When renewing checkouts, base the new due date on"
 msgstr "대출을 갱신했을 때, "
 
 # Circulation > Checkout policy > RenewalPeriodBase
 # Circulation > Checkout policy
-msgid "circulation.pref#RenewalPeriodBase# the current date."
+#, fuzzy
+msgid "circulation.pref#RenewalPeriodBase# the current date"
 msgstr "현재 날짜."
 
 # Circulation > Checkout policy > RenewalPeriodBase
 # Circulation > Checkout policy
-msgid "circulation.pref#RenewalPeriodBase# the old due date of the checkout."
+#, fuzzy
+msgid "circulation.pref#RenewalPeriodBase# the old due date of the checkout"
 msgstr "대출의 오래된 반납일."
 
 # Circulation > Checkout policy > RenewalSendNotice
@@ -7423,6 +7470,12 @@ msgid "enhanced_content.pref#CoceHost# Coce server URL"
 msgstr "Lokale titelbilleder"
 
 # Enhanced content > Coce cover images cache > CoceProviders
+# Enhanced content > Google
+#, fuzzy
+msgid "enhanced_content.pref#CoceProviders# ."
+msgstr "구글"
+
+# Enhanced content > Coce cover images cache > CoceProviders
 # Enhanced Content > Coce Cover images cache
 #, fuzzy
 msgid "enhanced_content.pref#CoceProviders# Amazon Web Services"
@@ -7523,29 +7576,37 @@ msgstr "검색 결과와 OPAC의 항목 세부사항 페이지의 구글 북스�
 
 # Enhanced content > HTML5 media > HTML5MediaEnabled
 # Enhanced content > HTML5 media
+#, fuzzy
+msgid "enhanced_content.pref#HTML5MediaEnabled# ."
+msgstr "slet ikke."
+
+# Enhanced content > HTML5 media > HTML5MediaEnabled
+# Enhanced content > HTML5 media
 msgid "enhanced_content.pref#HTML5MediaEnabled# Show a tab with a HTML5 media player for files catalogued in field 856"
 msgstr "Vis en fane med en HTML5 mediaplayer til filer katalogiseret i felt 856"
 
 # Enhanced content > HTML5 media > HTML5MediaEnabled
 # Enhanced Content > HTML5 Media
 #, fuzzy
-msgid "enhanced_content.pref#HTML5MediaEnabled# in OPAC and staff interface."
+msgid "enhanced_content.pref#HTML5MediaEnabled# in OPAC and staff interface"
 msgstr "i OPAC og intranet klient."
 
 # Enhanced content > HTML5 media > HTML5MediaEnabled
 # Enhanced content > HTML5 media
-msgid "enhanced_content.pref#HTML5MediaEnabled# in the OPAC."
+#, fuzzy
+msgid "enhanced_content.pref#HTML5MediaEnabled# in the OPAC"
 msgstr "i OPAC."
 
 # Enhanced content > HTML5 media > HTML5MediaEnabled
 # Enhanced Content > HTML5 Media
 #, fuzzy
-msgid "enhanced_content.pref#HTML5MediaEnabled# in the staff interface."
+msgid "enhanced_content.pref#HTML5MediaEnabled# in the staff interface"
 msgstr "i intranetklient."
 
 # Enhanced content > HTML5 media > HTML5MediaEnabled
 # Enhanced content > HTML5 media
-msgid "enhanced_content.pref#HTML5MediaEnabled# not at all."
+#, fuzzy
+msgid "enhanced_content.pref#HTML5MediaEnabled# not at all"
 msgstr "slet ikke."
 
 # Enhanced content > HTML5 media > HTML5MediaExtensions
@@ -8032,7 +8093,7 @@ msgstr "필요하지 않음"
 # Enhanced content > OverDrive > OverDriveCirculation
 # Enhanced content > OverDrive
 #, fuzzy
-msgid "enhanced_content.pref#OverDriveCirculation# OverDrive for patron authentication against Koha"
+msgid "enhanced_content.pref#OverDriveCirculation# OverDrive for patron authentication against Koha."
 msgstr "OverDrive 가능성 정보와 클라이언트 키 포함"
 
 # Enhanced content > OverDrive > OverDriveCirculation
@@ -8416,7 +8477,7 @@ msgstr "사용하게 함"
 # E-resource management > Interface > ERMModule
 # Circulation > Self check-out module
 #, fuzzy
-msgid "erm.pref#ERMModule# the e-resource management module"
+msgid "erm.pref#ERMModule# the e-resource management module."
 msgstr "사용하게 함"
 
 # E-resource management > Interface > ERMProviderEbscoApiKey
@@ -8426,6 +8487,12 @@ msgstr ""
 # E-resource management > Interface > ERMProviderEbscoCustomerID
 msgid "erm.pref#ERMProviderEbscoCustomerID# Customer ID for EBSCO HoldingsIQ"
 msgstr ""
+
+# E-resource management > Interface > ERMModule
+# Circulation > Self check-out module
+#, fuzzy
+msgid "erm.pref#ERMProviders# ."
+msgstr "사용하게 함"
 
 # E-resource management > Interface > ERMProviders
 msgid "erm.pref#ERMProviders# EBSCO"
@@ -8706,6 +8773,12 @@ msgstr "주지 않음"
 # Interlibrary loans > Features > ILLCheckAvailability
 msgid "interlibrary_loans.pref#ILLCheckAvailability# external sources for availability during the request process."
 msgstr ""
+
+# Interlibrary loans > Features > ILLModule
+# Circulation > Self check-out module
+#, fuzzy
+msgid "interlibrary_loans.pref#ILLDefaultStaffEmail# ."
+msgstr "사용하게 함"
 
 # Interlibrary loans > Notifications > ILLDefaultStaffEmail
 msgid "interlibrary_loans.pref#ILLDefaultStaffEmail# Fallback email address for staff ILL notices to be sent to in the absence of a library address:"
@@ -9280,7 +9353,7 @@ msgstr "로그에 기록함"
 # OPAC > Suggestions > suggestion
 # OPAC > Features
 #, fuzzy
-msgid "logs.pref#SuggestionsLog# any changes to purchase suggestions (create, modify, delete )."
+msgid "logs.pref#SuggestionsLog# any changes to purchase suggestions (create, modify, delete)."
 msgstr "OPAC에서 구매 제안을 만드는 이용자."
 
 # OPAC > Policy
@@ -9412,7 +9485,7 @@ msgstr "익명의 이용자 (익명의 제안과 읽은 이력)"
 # OPAC > Appearance > AuthorityXSLTOpacResultsDisplay
 # OPAC > Appearance
 #, fuzzy
-msgid "opac.pref#AuthorityXSLTOpacDetailsDisplay# <br />Options:<ul><li>Empty. No XSLT will be applied (<strong>default</strong>)</li><li>Enter a path to a custom XSLT file.</li><li>Enter a URL for an external stylesheet.</li></ul>If you have multiple stylesheets for: <ul><li>different languages: use the placeholder {langcode} - this will be replaced with the current interface language</li><li>authority types: use the placeholder {authtypecode} - this will be replaced with the authority type code"
+msgid "opac.pref#AuthorityXSLTOpacDetailsDisplay# <br />Options:<ul><li>Empty. No XSLT will be applied (<strong>default</strong>)</li><li>Enter a path to a custom XSLT file.</li><li>Enter a URL for an external stylesheet.</li></ul>If you have multiple stylesheets for: <ul><li>different languages: use the placeholder {langcode} - this will be replaced with the current interface language</li><li>authority types: use the placeholder {authtypecode} - this will be replaced with the authority type code."
 msgstr "<br />Optioner:<ul><li><a href=\"#\" class=\"set_syspref\" data-syspref=\"OPACXSLTResultsDisplay\" data-value=\"\">Lad være tom</a>for \"ingen xslt\"</li><li>indtast<a href=\"#\" class=\"set_syspref\" data-syspref=\"OPACXSLTResultsDisplay\" data-value=\"default\">default</a>\" for standarden</li><li>angiv stien for at definere en xslt-fil</li><li>sæt en URL til et eksternt  specifikt stylesheet.</li></ul>{langcode} erstattes med det aktuelle interfacesprog"
 
 # OPAC > Appearance > AuthorityXSLTOpacResultsDisplay
@@ -9424,7 +9497,7 @@ msgstr "Vis resultater i intranetklienten med XSLT stylesheet på: "
 # OPAC > Appearance > AuthorityXSLTOpacResultsDisplay
 # OPAC > Appearance
 #, fuzzy
-msgid "opac.pref#AuthorityXSLTOpacResultsDisplay# <br />Options:<ul><li>Empty. No XSLT will be applied (<strong>default</strong>)</li><li>Enter a path to a custom XSLT file.</li><li>Enter a URL for an external stylesheet.</li></ul>If you have multiple stylesheets for: <ul><li>different languages: use the placeholder {langcode} - this will be replaced with the current interface language</li><li>authority types: use the placeholder {authtypecode} - this will be replaced with the authority type code"
+msgid "opac.pref#AuthorityXSLTOpacResultsDisplay# <br />Options:<ul><li>Empty. No XSLT will be applied (<strong>default</strong>)</li><li>Enter a path to a custom XSLT file.</li><li>Enter a URL for an external stylesheet.</li></ul>If you have multiple stylesheets for: <ul><li>different languages: use the placeholder {langcode} - this will be replaced with the current interface language</li><li>authority types: use the placeholder {authtypecode} - this will be replaced with the authority type code."
 msgstr "<br />Optioner:<ul><li><a href=\"#\" class=\"set_syspref\" data-syspref=\"OPACXSLTResultsDisplay\" data-value=\"\">Lad være tom</a>for \"ingen xslt\"</li><li>indtast<a href=\"#\" class=\"set_syspref\" data-syspref=\"OPACXSLTResultsDisplay\" data-value=\"default\">default</a>\" for standarden</li><li>angiv stien for at definere en xslt-fil</li><li>sæt en URL til et eksternt  specifikt stylesheet.</li></ul>{langcode} erstattes med det aktuelle interfacesprog"
 
 # OPAC > Appearance > AuthorityXSLTOpacResultsDisplay
@@ -9436,22 +9509,31 @@ msgstr "Vis resultater i intranetklienten med XSLT stylesheet på: "
 # OPAC > Appearance > BiblioDefaultView
 # OPAC > Appearance
 #, fuzzy
+msgid "opac.pref#BiblioDefaultView# ."
+msgstr "간단한 양식."
+
+# OPAC > Appearance > BiblioDefaultView
+# OPAC > Appearance
+#, fuzzy
 msgid "opac.pref#BiblioDefaultView# By default, show bibliographic records"
 msgstr "기본값으로, 도서 레코드 보기"
 
 # OPAC > Appearance > BiblioDefaultView
 # OPAC > Appearance
-msgid "opac.pref#BiblioDefaultView# as specified in the ISBD template."
+#, fuzzy
+msgid "opac.pref#BiblioDefaultView# as specified in the ISBD template"
 msgstr "ISBD 템플릿에 명기됨."
 
 # OPAC > Appearance > BiblioDefaultView
 # OPAC > Appearance
-msgid "opac.pref#BiblioDefaultView# in simple form."
+#, fuzzy
+msgid "opac.pref#BiblioDefaultView# in simple form"
 msgstr "간단한 양식."
 
 # OPAC > Appearance > BiblioDefaultView
 # OPAC > Appearance
-msgid "opac.pref#BiblioDefaultView# in their MARC form."
+#, fuzzy
+msgid "opac.pref#BiblioDefaultView# in their MARC form"
 msgstr "그것들의 MARC 양식에서."
 
 # OPAC > Policy > BlockExpiredPatronOpacActions
@@ -9481,7 +9563,7 @@ msgid "opac.pref#BlockExpiredPatronOpacActions# Renewing an item"
 msgstr "막음"
 
 # OPAC > Appearance > COinSinOPACResults
-msgid "opac.pref#COinSinOPACResults# <br/><a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLResolverURL\">OpenURLResolverURL</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACShowOpenURL\">OPACShowOpenURL</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACOpenURLItemTypes\">OPACOpenURLItemTypes</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLText\">OpenURLText</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLImageLocation\">OpenURLImageLocation</a>"
+msgid "opac.pref#COinSinOPACResults# <br/><a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLResolverURL\">OpenURLResolverURL</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACShowOpenURL\">OPACShowOpenURL</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACOpenURLItemTypes\">OPACOpenURLItemTypes</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLText\">OpenURLText</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLImageLocation\">OpenURLImageLocation</a>."
 msgstr ""
 
 # OPAC > Appearance > COinSinOPACResults
@@ -10106,7 +10188,7 @@ msgid "opac.pref#OPACResultsLibrary# home library"
 msgstr "지정 도서관"
 
 # OPAC > Appearance > OPACResultsMaxItems
-msgid "opac.pref#OPACResultsMaxItems# . (NOTE: For large consortia we recommend to group unavailable items by 'substatus only', listing item counts per substatus. Similarly the option 'library only' results in unavailable item counts per library.)"
+msgid "opac.pref#OPACResultsMaxItems# (NOTE: For large consortia we recommend to group unavailable items by 'substatus only', listing item counts per substatus. Similarly the option 'library only' results in unavailable item counts per library.)"
 msgstr ""
 
 # OPAC > Appearance > OPACResultsMaxItems
@@ -10350,9 +10432,11 @@ msgstr ""
 msgid "opac.pref#OPACSuggestionMandatoryFields# Fields that should be mandatory for patron purchase suggestions:"
 msgstr ""
 
-# OPAC > Suggestions > OPACSuggestionUnwantedFields
-msgid "opac.pref#OPACSuggestionUnwantedFields# <br />Note: Do not make <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACSuggestionMandatoryFields\">OPACSuggestionMandatoryFields</a> unwanted fields "
-msgstr ""
+# Acquisitions > Policy > EmailPurchaseSuggestions
+# Authorities > General
+#, fuzzy
+msgid "opac.pref#OPACSuggestionUnwantedFields# <br />Note: Do not make <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACSuggestionMandatoryFields\">OPACSuggestionMandatoryFields</a> unwanted fields."
+msgstr "autoritetsposter, som mangler (BiblioAddsAuthorities skal være sat til \"allow\" for at dette skal have nogen virkning)."
 
 # OPAC > Suggestions > OPACSuggestionUnwantedFields
 msgid "opac.pref#OPACSuggestionUnwantedFields# Fields that should be hidden for patron purchase suggestions:"
@@ -10605,6 +10689,12 @@ msgstr "overskriver angivne indstillinger fra standard stylesheet (lad være tom
 # OPAC > Advanced search options > OpacAdvSearchMoreOptions
 # OPAC > Advanced Search Options
 #, fuzzy
+msgid "opac.pref#OpacAdvSearchMoreOptions# ."
+msgstr "검색 옵션 보기"
+
+# OPAC > Advanced search options > OpacAdvSearchMoreOptions
+# OPAC > Advanced Search Options
+#, fuzzy
 msgid "opac.pref#OpacAdvSearchMoreOptions# Item types"
 msgstr "검색 옵션 보기"
 
@@ -10642,6 +10732,12 @@ msgstr "검색 옵션 보기"
 # OPAC > Advanced Search Options
 #, fuzzy
 msgid "opac.pref#OpacAdvSearchMoreOptions# Subtypes"
+msgstr "검색 옵션 보기"
+
+# OPAC > Advanced search options > OpacAdvSearchOptions
+# OPAC > Advanced Search Options
+#, fuzzy
+msgid "opac.pref#OpacAdvSearchOptions# ."
 msgstr "검색 옵션 보기"
 
 # OPAC > Advanced search options > OpacAdvSearchOptions
@@ -10899,7 +10995,7 @@ msgstr "이미지를 사용"
 # OPAC > Appearance > OpacFavicon
 # Circulation > Interface
 #, fuzzy
-msgid "opac.pref#OpacFavicon# for the OPAC's favicon. (This should be a complete URL, starting with <code>http://</code>.)"
+msgid "opac.pref#OpacFavicon# for the OPAC's favicon. (This should be a complete URL, starting with <code>https://</code>.)"
 msgstr "beskeder. (Dette skal være en komplet URL, som begynder med <code>http://</code>)"
 
 # OPAC > Policy > OpacHiddenItems
@@ -12168,7 +12264,8 @@ msgstr ""
 
 # Patrons > Patron forms > BorrowersTitles
 # Patrons > Patron forms
-msgid "patrons.pref#BorrowersTitles# (separate multiple choices with |)"
+#, fuzzy
+msgid "patrons.pref#BorrowersTitles# (separate multiple choices with <code>|</code>)."
 msgstr "(여러개의 선택과 |로 구분)"
 
 # Patrons > Patron forms > BorrowersTitles
@@ -12248,6 +12345,12 @@ msgstr "보내지 않음"
 #, fuzzy
 msgid "patrons.pref#ChildNeedsGuarantor# must have"
 msgstr "(adskil spalter med |)"
+
+# Patrons > Patron forms > CollapseFieldsPatronAddForm
+# Patrons > Notices and notifications
+#, fuzzy
+msgid "patrons.pref#CollapseFieldsPatronAddForm# ."
+msgstr "alternativ"
 
 # Patrons > Patron forms > CollapseFieldsPatronAddForm
 msgid "patrons.pref#CollapseFieldsPatronAddForm# Additional attributes and identifiers"
@@ -12441,6 +12544,11 @@ msgstr ""
 # Patrons > Notices and notifications
 #, fuzzy
 msgid "patrons.pref#EmailFieldPrimary# selected addresses"
+msgstr "kortnummer som"
+
+# Patrons > Notices and notifications
+#, fuzzy
+msgid "patrons.pref#EmailFieldSelection# ."
 msgstr "kortnummer som"
 
 # Acquisitions > Policy > EmailPurchaseSuggestions
@@ -13295,7 +13403,7 @@ msgid "patrons.pref#SMSSendUsername# for emails sent using \"Email\" send driver
 msgstr ""
 
 # Patrons > General > StatisticsFields
-msgid "patrons.pref#StatisticsFields# If empty, defaults to: location|itype|ccode"
+msgid "patrons.pref#StatisticsFields# If empty, defaults to \"location|itype|ccode\"."
 msgstr ""
 
 # Patrons > General > StatisticsFields
@@ -13530,7 +13638,7 @@ msgstr "사용하게 함"
 # Circulation > Housebound module > HouseboundModule
 # Circulation > Checkout policy
 #, fuzzy
-msgid "preservation.pref#PreservationModule# the preservation module"
+msgid "preservation.pref#PreservationModule# the preservation module."
 msgstr "현재 날짜."
 
 # Circulation > Item bundles > BundleNotLoanValue
@@ -13758,7 +13866,7 @@ msgid "searching.pref#ElasticsearchCrossFields# Enable"
 msgstr "사용하게 함"
 
 # Searching > Features > ElasticsearchCrossFields
-msgid "searching.pref#ElasticsearchCrossFields# See documentation at https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-multi-match-query.html#type-cross-fields"
+msgid "searching.pref#ElasticsearchCrossFields# See the <a href=\"https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-multi-match-query.html#type-cross-fields\">Elasticsearch cross_fields documentation</a>."
 msgstr ""
 
 # Searching > Features > ElasticsearchCrossFields
@@ -13881,11 +13989,11 @@ msgid "searching.pref#IntranetNumbersPreferPhrase# use"
 msgstr "brug"
 
 # Searching > Did you mean/spell checking > LibrisKey
-msgid "searching.pref#LibrisKey# Can be obtained at http://api.libris.kb.se/bibspell."
+msgid "searching.pref#LibrisKey# . Can be obtained <a href=\"http://api.libris.kb.se/bibspell\" target=\"_blank\">from LIBRIS</a>."
 msgstr ""
 
 # Searching > Did you mean/spell checking > LibrisKey
-msgid "searching.pref#LibrisKey# LIBRIS Spellchecking API key"
+msgid "searching.pref#LibrisKey# LIBRIS spellchecking API key"
 msgstr ""
 
 # Searching > Did you mean/spell checking > LibrisKey
@@ -13962,12 +14070,19 @@ msgstr ","
 
 # Searching > Results display > OPACdefaultSortField
 # Searching > Results display
+#, fuzzy
+msgid "searching.pref#OPACdefaultSortField# ."
+msgstr ","
+
+# Searching > Results display > OPACdefaultSortField
+# Searching > Results display
 msgid "searching.pref#OPACdefaultSortField# By default, sort search results in the OPAC by"
 msgstr "기본값으로, OPAC에서의 검색 결과 정렬"
 
 # Searching > Results display > OPACdefaultSortField
 # Searching > Results display
-msgid "searching.pref#OPACdefaultSortField# ascending."
+#, fuzzy
+msgid "searching.pref#OPACdefaultSortField# ascending"
 msgstr "오름차순."
 
 # Searching > Results display > OPACdefaultSortField
@@ -13992,17 +14107,20 @@ msgstr "출판일"
 
 # Searching > Results display > OPACdefaultSortField
 # Searching > Results display
-msgid "searching.pref#OPACdefaultSortField# descending."
+#, fuzzy
+msgid "searching.pref#OPACdefaultSortField# descending"
 msgstr "내림차순."
 
 # Searching > Results display > OPACdefaultSortField
 # Searching > Results display
-msgid "searching.pref#OPACdefaultSortField# from A to Z."
+#, fuzzy
+msgid "searching.pref#OPACdefaultSortField# from A to Z"
 msgstr "A에서 Z까지."
 
 # Searching > Results display > OPACdefaultSortField
 # Searching > Results display
-msgid "searching.pref#OPACdefaultSortField# from Z to A."
+#, fuzzy
+msgid "searching.pref#OPACdefaultSortField# from Z to A"
 msgstr "Z에서 A까지."
 
 # Searching > Results display > OPACdefaultSortField
@@ -14105,7 +14223,7 @@ msgstr "시도"
 # Searching > Features > QueryFuzzy
 # Searching > Features
 #, fuzzy
-msgid "searching.pref#QueryFuzzy# to match similarly spelled words in a search (for example, a search for <cite>flang</cite> would also match <cite>flange</cite> and <cite>fang</cite>; Currently only affects Zebra searches. Any Elasticsearch term can be made fuzzy by adding a ~ directly after the term.)."
+msgid "searching.pref#QueryFuzzy# to match similarly spelled words in a search. (For example, a search for <cite>flang</cite> would also match <cite>flange</cite> and <cite>fang</cite>; Currently only affects Zebra searches. Any Elasticsearch term can be made fuzzy by adding a ~ directly after the term.)"
 msgstr "검색에서 비슷한 단어 철자 일치 (예를 들어, <cite>flang</cite>를 검색하면 <cite>flange</cite> 그리고 <cite>fang</cite>도 일치합니다; REQUIRES ZEBRA)."
 
 # Searching > Features > QueryRegexEscapeOptions
@@ -14142,7 +14260,8 @@ msgstr "시도"
 
 # Searching > Features > QueryStemming
 # Searching > Features
-msgid "searching.pref#QueryStemming# to match words of the same base in a search (for example, a search for <cite>enabling</cite> would also match <cite>enable</cite> and <cite>enabled</cite>; REQUIRES ZEBRA)."
+#, fuzzy
+msgid "searching.pref#QueryStemming# to match words of the same base in a search. (For example, a search for <cite>enabling</cite> would also match <cite>enable</cite> and <cite>enabled</cite>; REQUIRES ZEBRA.)"
 msgstr "같은 기반의 검색에서 단어 일치 (예를 들어, <cite>enabling</cite>를 검색하면 <cite>enable</cite> 그리고 <cite>enabled</cite>와 일치; REQUIRES ZEBRA)."
 
 # Searching > Features > QueryWeightFields
@@ -14241,26 +14360,32 @@ msgid "searching.pref#SearchCancelledAndInvalidISBNandISSN# search for cancelled
 msgstr ""
 
 # Searching > Results display > SearchLimitLibrary
+# Searching > Results display
+#, fuzzy
+msgid "searching.pref#SearchLimitLibrary# ."
+msgstr "지정 도서관"
+
+# Searching > Results display > SearchLimitLibrary
 msgid "searching.pref#SearchLimitLibrary# When limiting search results with a library or library group, limit by the item's"
 msgstr ""
 
 # Searching > Results display > SearchLimitLibrary
 # Searching > Results display
 #, fuzzy
-msgid "searching.pref#SearchLimitLibrary# holding library."
+msgid "searching.pref#SearchLimitLibrary# holding library"
 msgstr "소장 도서관"
 
 # Searching > Results display > SearchLimitLibrary
 # Searching > Results display
 #, fuzzy
-msgid "searching.pref#SearchLimitLibrary# home library and holding library."
-msgstr "지정 도서관과 소장 도서관"
+msgid "searching.pref#SearchLimitLibrary# home library"
+msgstr "지정 도서관"
 
 # Searching > Results display > SearchLimitLibrary
 # Searching > Results display
 #, fuzzy
-msgid "searching.pref#SearchLimitLibrary# home library."
-msgstr "지정 도서관"
+msgid "searching.pref#SearchLimitLibrary# home library and holding library"
+msgstr "지정 도서관과 소장 도서관"
 
 # Searching > Results display > SearchWithISBNVariations
 # Searching > Results display
@@ -14385,12 +14510,19 @@ msgstr ","
 # Searching > Results display > defaultSortField
 # Searching > Results display
 #, fuzzy
+msgid "searching.pref#defaultSortField# ."
+msgstr ","
+
+# Searching > Results display > defaultSortField
+# Searching > Results display
+#, fuzzy
 msgid "searching.pref#defaultSortField# By default, sort search results in the staff interface by"
 msgstr "기본값으로, OPAC에서의 검색 결과 정렬"
 
 # Searching > Results display > defaultSortField
 # Searching > Results display
-msgid "searching.pref#defaultSortField# ascending."
+#, fuzzy
+msgid "searching.pref#defaultSortField# ascending"
 msgstr "오름차순."
 
 # Searching > Results display > defaultSortField
@@ -14420,19 +14552,19 @@ msgstr "출판일"
 # Searching > Results display > defaultSortField
 # Searching > Results display
 #, fuzzy
-msgid "searching.pref#defaultSortField# descending."
+msgid "searching.pref#defaultSortField# descending"
 msgstr "오름차순."
 
 # Searching > Results display > defaultSortField
 # Searching > Results display
 #, fuzzy
-msgid "searching.pref#defaultSortField# from A to Z."
+msgid "searching.pref#defaultSortField# from A to Z"
 msgstr "A에서 Z까지."
 
 # Searching > Results display > defaultSortField
 # Searching > Results display
 #, fuzzy
-msgid "searching.pref#defaultSortField# from Z to A."
+msgid "searching.pref#defaultSortField# from Z to A"
 msgstr "Z에서 A까지."
 
 # Searching > Results display > defaultSortField
@@ -14826,7 +14958,7 @@ msgstr ""
 # OPAC > Appearance > AuthorityXSLTOpacResultsDisplay
 # OPAC > Appearance
 #, fuzzy
-msgid "staff_interface.pref#AuthorityXSLTDetailsDisplay# <br />Options:<ul><li>Put a path to define a XSLT file</li><li>Put an URL for an external specific stylesheet.</li></ul>{langcode} will be replaced with current interface language and {authtypecode} will be replaced by the authority type code"
+msgid "staff_interface.pref#AuthorityXSLTDetailsDisplay# <br />Options:<ul><li>Put a path to define a XSLT file</li><li>Put an URL for an external specific stylesheet.</li></ul>{langcode} will be replaced with current interface language and {authtypecode} will be replaced by the authority type code."
 msgstr "<br />Optioner:<ul><li><a href=\"#\" class=\"set_syspref\" data-syspref=\"OPACXSLTResultsDisplay\" data-value=\"\">Lad være tom</a>for \"ingen xslt\"</li><li>indtast<a href=\"#\" class=\"set_syspref\" data-syspref=\"OPACXSLTResultsDisplay\" data-value=\"default\">default</a>\" for standarden</li><li>angiv stien for at definere en xslt-fil</li><li>sæt en URL til et eksternt  specifikt stylesheet.</li></ul>{langcode} erstattes med det aktuelle interfacesprog"
 
 # Staff interface > Appearance > AuthorityXSLTResultsDisplay
@@ -14838,7 +14970,7 @@ msgstr "Vis resultater i intranetklienten med XSLT stylesheet på: "
 # OPAC > Appearance > AuthorityXSLTOpacResultsDisplay
 # OPAC > Appearance
 #, fuzzy
-msgid "staff_interface.pref#AuthorityXSLTResultsDisplay# <br />Options:<ul><li>Put a path to define a XSLT file</li><li>Put an URL for an external specific stylesheet.</li></ul>{langcode} will be replaced with current interface language and {authtypecode} will be replaced by the authority type code"
+msgid "staff_interface.pref#AuthorityXSLTResultsDisplay# <br />Options:<ul><li>Put a path to define a XSLT file</li><li>Put an URL for an external specific stylesheet.</li></ul>{langcode} will be replaced with current interface language and {authtypecode} will be replaced by the authority type code."
 msgstr "<br />Optioner:<ul><li><a href=\"#\" class=\"set_syspref\" data-syspref=\"OPACXSLTResultsDisplay\" data-value=\"\">Lad være tom</a>for \"ingen xslt\"</li><li>indtast<a href=\"#\" class=\"set_syspref\" data-syspref=\"OPACXSLTResultsDisplay\" data-value=\"default\">default</a>\" for standarden</li><li>angiv stien for at definere en xslt-fil</li><li>sæt en URL til et eksternt  specifikt stylesheet.</li></ul>{langcode} erstattes med det aktuelle interfacesprog"
 
 # Staff interface > Appearance > AuthorityXSLTResultsDisplay
@@ -15048,6 +15180,12 @@ msgstr "강조함"
 # Staff interface > Appearance > StaffHighlightedWords
 msgid "staff_interface.pref#StaffHighlightedWords# words searched for in the staff interface search results pages."
 msgstr ""
+
+# Staff interface > Appearance > StaffLangSelectorMode
+# Staff Client > Options
+#, fuzzy
+msgid "staff_interface.pref#StaffLangSelectorMode# ."
+msgstr "사용하게 함"
 
 # Staff interface > Appearance > StaffLangSelectorMode
 msgid "staff_interface.pref#StaffLangSelectorMode# Display language selector on "
@@ -15532,7 +15670,7 @@ msgid "web_services.pref#ILS-DI# Enable"
 msgstr "사용하게 함"
 
 # Web services > ILS-DI > ILS-DI
-msgid "web_services.pref#ILS-DI# ILS-DI services for OPAC users (available at: /cgi-bin/koha/ilsdi.pl)"
+msgid "web_services.pref#ILS-DI# ILS-DI services for OPAC users (available at: /cgi-bin/koha/ilsdi.pl)."
 msgstr ""
 
 # Web services > ILS-DI > ILS-DI:AuthorizedIPs
