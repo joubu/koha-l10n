@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 23.11.10.005\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-12-19 03:34+0000\n"
-"PO-Revision-Date: 2025-01-01 15:58+0000\n"
+"PO-Revision-Date: 2025-01-04 03:12+0000\n"
 "Last-Translator: Aude Charillon <aude.charillon@ptfs-europe.com>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: en-GB\n"
@@ -581,9 +581,9 @@ msgstr "Expires on"
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:19
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:40
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:845
-#, fuzzy, c-format
+#, c-format
 msgid "Pickup location"
-msgstr "pickup_location"
+msgstr "Collection location"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:22
 #, c-format
@@ -663,7 +663,7 @@ msgstr "Change "
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:96
 #, c-format
 msgid "Change pickup location for "
-msgstr "Change pickup location for "
+msgstr "Change collection location for "
 
 #. BUTTON
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:97
@@ -689,7 +689,7 @@ msgstr "Close"
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:103
 #, c-format
 msgid "New pickup location:"
-msgstr "New pickup location:"
+msgstr "New collection location:"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:111
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-addbybiblionumber.tt:53
@@ -2672,7 +2672,7 @@ msgstr "User request"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-curbside-pickups.tt:110
 #, c-format
 msgid "Curbside pickups"
-msgstr ""
+msgstr "Curbside pickups"
 
 #. %1$s:  logged_in_user.alert_subscriptions.count | html 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/usermenu.inc:167
@@ -3666,7 +3666,7 @@ msgstr "pickup_location"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/ilsdi.tt:834
 #, c-format
 msgid "an identifier indicating the location to which to deliver the item for pickup"
-msgstr "an identifier indicating the location to which to deliver the item for pickup"
+msgstr "an identifier indicating the location to which to deliver the item for collection"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/ilsdi.tt:801
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/ilsdi.tt:835
@@ -3699,9 +3699,9 @@ msgstr ""
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/ilsdi.tt:813
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/ilsdi.tt:847
-#, fuzzy, c-format
+#, c-format
 msgid "&lt;?xml version=\"1.0\" encoding=\"ISO-8859-1\" ?&gt; &lt;HoldTitle&gt; &lt;title&gt;(les) galères de l'Orfèvre&lt;/title&gt; &lt;date_available&gt;2009-05-11&lt;/date_available&gt; &lt;pickup_location&gt;Bibliothèque Jean-Prunier&lt;/pickup_location&gt; &lt;/HoldTitle&gt;"
-msgstr "&lt;?xml version=\"1.0\" encoding=\"ISO-8859-1\" ?&gt; &lt;GetServices&gt; &lt;AvailableFor&gt;title level reservation&lt;/AvailableFor&gt; &lt;AvailableFor&gt;item level reservation&lt;/AvailableFor&gt; &lt;/GetServices&gt;"
+msgstr "&lt;?xml version=\"1.0\" encoding=\"ISO-8859-1\" ?&gt; &lt;HoldTitle&gt; &lt;title&gt;(les) galères de l'Orfèvre&lt;/title&gt; &lt;date_available&gt;2009-05-11&lt;/date_available&gt; &lt;pickup_location&gt;Bibliothèque Jean-Prunier&lt;/pickup_location&gt; &lt;/HoldTitle&gt;"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/ilsdi.tt:823
 #, c-format
@@ -5874,14 +5874,14 @@ msgid "Your curbside pickups &rsaquo; %s%s%sKoha online%s catalog"
 msgstr "Your curbside pickups &rsaquo; %s%s%sKoha online%s catalogue"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-curbside-pickups.tt:120
-#, fuzzy, c-format
+#, c-format
 msgid "The curbside pickup feature is not enabled for this library."
-msgstr "The ISBD cloud is not enabled."
+msgstr "The curbside pickup feature is not enabled for this library."
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-curbside-pickups.tt:122
 #, c-format
 msgid "Cannot create a curbside pickup for this day, it is a holiday."
-msgstr ""
+msgstr "Cannot create a curbside pickup for this day, it is a holiday."
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-curbside-pickups.tt:124
 #, c-format
@@ -5891,7 +5891,7 @@ msgstr "This user does not have reservations waiting."
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-curbside-pickups.tt:126
 #, c-format
 msgid "You already have a scheduled pickup for this library."
-msgstr ""
+msgstr "You already have a scheduled collection for this library."
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-curbside-pickups.tt:128
 #, fuzzy, c-format
@@ -5901,7 +5901,7 @@ msgstr "Delete selected"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-curbside-pickups.tt:130
 #, c-format
 msgid "There are no more pickups available for this slot. Please choose another one."
-msgstr ""
+msgstr "There are no more pickups available for this slot. Please choose another one."
 
 #. %1$s:  INCLUDE 'patron-title.inc' patron=m.patron 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-curbside-pickups.tt:132
@@ -5916,21 +5916,21 @@ msgstr ""
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-curbside-pickups.tt:145
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-curbside-pickups.tt:147
-#, fuzzy, c-format
+#, c-format
 msgid "Your pickups"
-msgstr "More lists"
+msgstr "Your pickups"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-curbside-pickups.tt:154
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-curbside-pickups.tt:156
 #, c-format
 msgid "Schedule a pickup"
-msgstr ""
+msgstr "Schedule a pickup"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-curbside-pickups.tt:172
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:931
-#, fuzzy, c-format
+#, c-format
 msgid "Pickup library"
-msgstr "Reservation pickup library match"
+msgstr "Collection library"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-curbside-pickups.tt:173
 #, c-format
@@ -5945,18 +5945,18 @@ msgstr ""
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-curbside-pickups.tt:206
 #, c-format
 msgid "Cancel this pickup"
-msgstr ""
+msgstr "Cancel this pickup"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-curbside-pickups.tt:215
 #, c-format
 msgid "No curbside pickups."
-msgstr ""
+msgstr "No curbside pickups."
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-curbside-pickups.tt:229
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:166
-#, fuzzy, c-format
+#, c-format
 msgid "Pickup library:"
-msgstr "Pickup at:"
+msgstr "Collection library:"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-curbside-pickups.tt:231
 #, fuzzy, c-format
@@ -5966,7 +5966,7 @@ msgstr "Delete list"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-curbside-pickups.tt:237
 #, c-format
 msgid "You already have a pickup scheduled for this library."
-msgstr ""
+msgstr "You already have a pickup scheduled for this library."
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-curbside-pickups.tt:238
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-curbside-pickups.tt:243
@@ -6054,26 +6054,25 @@ msgid "Required"
 msgstr "Required"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-curbside-pickups.tt:241
-#, fuzzy, c-format
+#, c-format
 msgid "Pickup date:"
-msgstr "pickup_location"
+msgstr "Pickup date:"
 
 #. INPUT type=submit
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-curbside-pickups.tt:257
 msgid "Schedule pickup"
-msgstr ""
+msgstr "Schedule pickup"
 
 #. For the first occurrence,
 #. SCRIPT
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-curbside-pickups.tt:280
 msgid "No pickup time defined for this day."
-msgstr ""
+msgstr "No pickup time defined for this day."
 
 #. SCRIPT
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-curbside-pickups.tt:280
-#, fuzzy
 msgid "Please select a date and a pickup time"
-msgstr "Please select a user list."
+msgstr "Please select a date and a pickup time"
 
 #. SCRIPT
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-curbside-pickups.tt:280
@@ -9462,9 +9461,9 @@ msgstr "Place a reservation on "
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:70
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:253
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:878
-#, fuzzy, c-format
+#, c-format
 msgid "Pick up location:"
-msgstr "pickup_location"
+msgstr "Collection location:"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:83
 #, fuzzy, c-format
@@ -9610,7 +9609,7 @@ msgstr "In transit to %s"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:890
 #, c-format
 msgid "Ready for pickup"
-msgstr ""
+msgstr "Ready for collection"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:80
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:886
@@ -10091,7 +10090,7 @@ msgstr "Please select at least one item."
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:95
 #, c-format
 msgid "You must select a library for pickup. "
-msgstr ""
+msgstr "You must select a library for collection. "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:101
 #, c-format
@@ -10246,7 +10245,7 @@ msgstr ""
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:274
 #, c-format
 msgid "Note: Library policy does not allow hold/pickup of an item available locally. Please come to the library to retrieve these items"
-msgstr "Note: Library policy does not allow reservation of an item available locally. Please come to the library to retrieve these items"
+msgstr "Note: Library policy does not allow reservation/collection of an item available locally. Please come to the library to retrieve these items"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:282
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:502
@@ -12686,12 +12685,12 @@ msgstr "You already have a reservation for this item"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:89
 #, c-format
 msgid "Cannot be transferred to pickup library"
-msgstr ""
+msgstr "Cannot be transferred to collection library"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:91
-#, fuzzy, c-format
+#, c-format
 msgid "The chosen pickup location is not allowed"
-msgstr "pickup_location"
+msgstr "The chosen collection location is not allowed"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:93
 #, c-format
@@ -12704,9 +12703,9 @@ msgid "Library is not a valid pickup location"
 msgstr "Library is not a valid collection location"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:97
-#, fuzzy, c-format
+#, c-format
 msgid "No valid pickup location"
-msgstr "pickup_location"
+msgstr "No valid collection location"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:99
 #, c-format
