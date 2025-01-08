@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 24.12.00.002\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:13-0300\n"
-"PO-Revision-Date: 2024-11-14 03:00+0000\n"
+"PO-Revision-Date: 2025-01-09 03:01+0000\n"
 "Last-Translator: Caroline Cyr-La-Rose <caroline.cyr-la-rose@inlibro.com>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: fr-CA\n"
@@ -320,7 +320,7 @@ msgstr "comme adresse \"Répondre à\" lors de l'envoi de commandes ou de récla
 # Acquisitions > Policy > BasketConfirmations
 # Acquisitions > Policy
 msgid "acquisitions.pref#BasketConfirmations# When closing or reopening a basket,"
-msgstr "Au moment de la fermeture ou de la réouverture d'un panier, "
+msgstr "Au moment de la fermeture ou de la réouverture d'un panier,"
 
 # Acquisitions > Policy > BasketConfirmations
 # Acquisitions > Policy
@@ -6183,15 +6183,13 @@ msgstr "lorsque le solde est amnistié."
 
 # Circulation > Holds policy > UpdateItemWhenLostFromHoldList
 # Circulation > Holds policy
-#, fuzzy
 msgid "circulation.pref#UpdateItemWhenLostFromHoldList# A list of values to update an item's values with when it is marked as <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOST\">LOST</a> from the 'Holds to pull' page."
-msgstr " Il s'agit d'une liste de valeurs permettant de mettre à jour un exemplaire lorsqu'il est marqué perdu dans la page des réservations à traiter."
+msgstr "Une liste de valeurs pour de mettre à jour un exemplaire lorsqu'il est déclaré <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOST\">perdu</a> à partir de la page des réservations à traiter."
 
 # Circulation > Holds policy > UpdateItemWhenLostFromHoldList
 # Circulation > Holds policy
-#, fuzzy
 msgid "circulation.pref#UpdateItemWhenLostFromHoldList# Example: \"itemlost: 1\" to set items.itemlost to 1 when the item is marked as <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOST\">LOST</a>. (Requires <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=CanMarkHoldsToPullAsLost\">CanMarkHoldsToPullAsLost</a>)"
-msgstr " Par exemple, \"itemlost: 1\" change le statut perdu à 1 lorsque l'exemplaire est déclaré perdu. (La préférence <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=CanMarkHoldsToPullAsLost\">CanMarkHoldsToPullAsLost</a> est requise)"
+msgstr "Par exemple, \"itemlost: 1\" change le statut perdu à 1 lorsque l'exemplaire est déclaré <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOST\">LOST</a>. (La préférence <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=CanMarkHoldsToPullAsLost\">CanMarkHoldsToPullAsLost</a> est requise)"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
@@ -6322,9 +6320,8 @@ msgstr "Utiliser"
 
 # Circulation > Interface > UseCirculationDesks
 # Circulation > Interface
-#, fuzzy
 msgid "circulation.pref#UseCirculationDesks# circulation desks."
-msgstr "les comptoirs de circulation dans le module de circulation."
+msgstr "les comptoirs de circulation."
 
 # Circulation > Course reserves > UseCourseReserves
 # Circulation > Course reserves
@@ -6402,25 +6399,22 @@ msgstr "Avertir"
 # Circulation > Interface > WaitingNotifyAtCheckin
 # Circulation > Interface
 msgid "circulation.pref#WaitingNotifyAtCheckin# librarians of waiting holds for the patron whose items they are checking in."
-msgstr "les bibliothécaires qu'il y a des réservations en attente pour l'utilisateur au moment où celui-ci fait un retour."
+msgstr "le personnel de la bibliothèque qu'il y a des réservations en attente pour l'utilisateur au moment où celui-ci fait un retour."
 
 # Circulation > Interface > WaitingNotifyAtCheckin
 # Circulation > Interface
-#, fuzzy
 msgid "circulation.pref#WaitingNotifyAtCheckout# Don't notify"
 msgstr "Ne pas avertir"
 
 # Circulation > Interface > WaitingNotifyAtCheckin
 # Circulation > Interface
-#, fuzzy
 msgid "circulation.pref#WaitingNotifyAtCheckout# Notify"
 msgstr "Avertir"
 
 # Circulation > Interface > WaitingNotifyAtCheckin
 # Circulation > Interface
-#, fuzzy
 msgid "circulation.pref#WaitingNotifyAtCheckout# librarians of waiting holds for the patron whose items they are checking out."
-msgstr "les bibliothécaires qu'il y a des réservations en attente pour l'utilisateur au moment où celui-ci fait un retour."
+msgstr "le personnel de la bibliothèque qu'il y a des réservations en attente pour l'utilisateur au moment où celui-ci fait un prêt."
 
 # Circulation > Self check-out module > WebBasedSelfCheck
 # Circulation > Self check-out module
@@ -6549,24 +6543,22 @@ msgstr "la réduction de la durée du prêt à"
 # Circulation > Holds policy > emailLibrarianWhenHoldIsPlaced
 # Circulation > Holds policy
 msgid "circulation.pref#emailLibrarianWhenHoldIsPlaced# Don't enable"
-msgstr "Désactiver"
+msgstr "Ne pas envoyer"
 
 # Circulation > Holds policy > emailLibrarianWhenHoldIsPlaced
 # Circulation > Holds policy
 msgid "circulation.pref#emailLibrarianWhenHoldIsPlaced# Enable"
-msgstr "Activer"
+msgstr "Envoyer"
 
 # Administration > Interface options > AddressForFailedOverdueNotices
 # Administration > Interface options
-#, fuzzy
 msgid "circulation.pref#emailLibrarianWhenHoldIsPlaced# The first email address set from this list will be used: library reply-to, library email, <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault'>ReplytoDefault</a>, <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress'>KohaAdminEmailAddress</a>."
-msgstr "<br>Si cette préférence système est vide, l'adresse courriel utilisée sera la première adresse définie dans l'ordre : l'adresse Répondre à de la bibliothèque, l'adresse courriel de la bibliothèque, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
+msgstr "L'adresse courriel utilisée sera la première adresse définie dans l'ordre : l'adresse Répondre à de la bibliothèque, l'adresse courriel de la bibliothèque, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
 
 # Circulation > Holds policy > emailLibrarianWhenHoldIsPlaced
 # Circulation > Holds policy
-#, fuzzy
 msgid "circulation.pref#emailLibrarianWhenHoldIsPlaced# sending an email to the patron's library whenever a hold request is placed."
-msgstr "un courriel à l'administrateur de Koha lorsqu'une réservation est faite par un utilisateur."
+msgstr "un courriel à la bibliothèque de l'utilisateur lorsqu'une réservation est faite."
 
 # Circulation > Fines Policy > finesCalendar
 # Circulation > Fines Policy
@@ -7622,7 +7614,6 @@ msgstr " requis"
 
 # Enhanced content > OverDrive > OverDriveCirculation
 # Enhanced content > OverDrive
-#, fuzzy
 msgid "enhanced_content.pref#OverDriveCirculation# card number"
 msgstr "numéro de carte"
 
@@ -7818,9 +7809,8 @@ msgstr "Afficher"
 
 # Enhanced content > Syndetics > SyndeticsSeries
 # Enhanced content > Syndetics
-#, fuzzy
 msgid "enhanced_content.pref#SyndeticsSeries# information on other titles in a series from Syndetics on the record detail pages on the OPAC."
-msgstr "les informations sur les autres livres d'une collection."
+msgstr "les informations provenant de Syndetics à propos des autres livres d'une série sur la page de détail de la notice à l'OPAC."
 
 # Enhanced content > Syndetics > SyndeticsSummary
 # Enhanced content > Syndetics
@@ -8525,9 +8515,8 @@ msgstr "Journaliser"
 
 # Logging > Logging > BorrowersLog
 # Logging > Logging
-#, fuzzy
 msgid "logs.pref#BorrowersLog# changes to patron records and patron restrictions."
-msgstr "les modifications des utilisateurs."
+msgstr "les modifications aux dossiers et aux restrictions d'utilisateurs."
 
 # Logging > Logging > CataloguingLog
 # Logging > Logging
@@ -9136,19 +9125,17 @@ msgstr "<strong>NOTE :</strong> Les codes de sources valides pour les identifian
 
 # OPAC > Features > OPACAuthorIdentifiers
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OPACAuthorIdentifiersAndInformation# Activity (372$a$s$t)"
-msgstr "Afficher"
+msgstr "Domaine d'activité (372$a$s$t)"
 
 # OPAC > Features > OPACAuthorIdentifiers
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OPACAuthorIdentifiersAndInformation# Address (371$a$b$d$e)"
-msgstr "Ne pas afficher"
+msgstr "Adresse (371$a$b$d$e)"
 
 # OPAC > Features > OPACAuthorIdentifiersAndInformation
 msgid "opac.pref#OPACAuthorIdentifiersAndInformation# Associated group (373$a$s$t$u$v$0)"
-msgstr ""
+msgstr "Groupe associé (373$a$s$t$u$v$0)"
 
 # OPAC > Features > OPACAuthorIdentifiers
 # OPAC > Appearance
@@ -9157,39 +9144,33 @@ msgstr "Afficher ces informations à propos des auteurs et contributeurs dans l'
 
 # OPAC > Features > OPACAuthorIdentifiers
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OPACAuthorIdentifiersAndInformation# Electronic mail address (371$m)"
-msgstr "Ne pas afficher"
+msgstr "Adresse de courriel (371$m)"
 
 # OPAC > Features > OPACAuthorIdentifiers
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OPACAuthorIdentifiersAndInformation# Identifiers (024$2$a)"
-msgstr "Afficher"
+msgstr "Numéros ou codes normalisés (024$2$a)"
 
 # OPAC > Features > OPACAuthorIdentifiers
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OPACAuthorIdentifiersAndInformation# Occupation (374$a$s$t$u$v$0)"
-msgstr "Ne pas afficher"
+msgstr "Profession (374$a$s$t$u$v$0)"
 
 # OPAC > Features > OPACAuthorIdentifiers
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OPACAuthorIdentifiersAndInformation# Place of birth (370$a)"
-msgstr "Ne pas afficher"
+msgstr "Lieu de naissance (370$a)"
 
 # OPAC > Features > OPACAuthorIdentifiers
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OPACAuthorIdentifiersAndInformation# Place of death (370$b)"
-msgstr "Ne pas afficher"
+msgstr "Lieu de décès (370$b)"
 
 # OPAC > Features > OPACAuthorIdentifiers
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OPACAuthorIdentifiersAndInformation# URI (371$u)"
-msgstr "Afficher"
+msgstr "URI (371$u)"
 
 # OPAC > Appearance > OPACBaseURL
 # OPAC > Appearance
@@ -9283,7 +9264,6 @@ msgstr "comme thème de secours à l'OPAC."
 
 # OPAC > Policy > OPACFineNoRenewals
 # OPAC > Policy
-#, fuzzy
 msgid "opac.pref#OPACFineNoRenewals# Only allow patrons to renew their own checkouts on the OPAC if they have less than"
 msgstr "N'autoriser les utilisateurs à renouveler leurs prêts à l'OPAC que s'ils ont moins de"
 
@@ -9752,18 +9732,16 @@ msgid "opac.pref#OPACShowSavings# Calculate the amount a patron has 'saved' by u
 msgstr "Calculer le montant 'économisé' par un utilisateur de la bibliothèque, basé sur le prix de remplacement des exemplaires, et l'afficher :"
 
 # OPAC > Features > OPACShowSavings
-#, fuzzy
 msgid "opac.pref#OPACShowSavings# in user summary box on OPAC homepage (the system preference 'OPACUserSummary' must be enabled)"
-msgstr "dans la boîte de résumé de l'utilisateur sur la page principale de l'OPAC (la préférence système <em>OPACUserSummary</em> doit être activée)"
+msgstr "dans la boîte de résumé de l'utilisateur sur la page principale de l'OPAC (la préférence système OPACUserSummary doit être activée)"
 
 # OPAC > Features > OPACShowSavings
 msgid "opac.pref#OPACShowSavings# on patron's 'your summary' page"
 msgstr "dans la page 'votre compte' de l'utilisateur"
 
 # OPAC > Features > OPACShowSavings
-#, fuzzy
 msgid "opac.pref#OPACShowSavings# on patron's checkout history page (the system preference 'opacreadinghistory' must be enabled)"
-msgstr "dans la page de l'historique de prêt de l'utilisateur (la préférence système <em>opacreadinghistory</em> doit être activée)"
+msgstr "dans la page de l'historique de prêt de l'utilisateur (la préférence système opacreadinghistory doit être activée)"
 
 # OPAC > Appearance > OPACShowUnusedAuthorities
 # OPAC > Appearance
@@ -9838,9 +9816,8 @@ msgstr "le site web dans une nouvelle fenêtre."
 
 # Administration > Login options > AutoLocation
 # Administration > Login options
-#, fuzzy
 msgid "opac.pref#OPACUserCSS# <br><strong>NOTE:</strong> Library specific CSS can be defined in <a href='/cgi-bin/koha/admin/branches.pl'>library administration</a>."
-msgstr "<a href=\"/cgi-bin/koha/admin/branches.pl\">Lien vers l'administration des bibliothèques</a>"
+msgstr "<br><strong>NOTE :</strong> Il est possible de définir du CSS spécifique à chaque bibliothèque dans <a href='/cgi-bin/koha/admin/branches.pl'>l'administration des bibliothèques</a>."
 
 # OPAC > Appearance > OPACUserCSS
 # OPAC > Appearance
@@ -9849,9 +9826,8 @@ msgstr "Inclure le code CSS suivant à toutes les pages de l'OPAC :"
 
 # Administration > Login options > AutoLocation
 # Administration > Login options
-#, fuzzy
 msgid "opac.pref#OPACUserJS# <br><strong>NOTE:</strong> Library specific JS can be defined in <a href='/cgi-bin/koha/admin/branches.pl'>library administration</a>."
-msgstr "<a href=\"/cgi-bin/koha/admin/branches.pl\">Lien vers l'administration des bibliothèques</a>"
+msgstr "<br><strong>NOTE :</strong> Il est possible de définir du JS spécifique à chaque bibliothèque dans <a href='/cgi-bin/koha/admin/branches.pl'>l'administration des bibliothèques</a>."
 
 # OPAC > Appearance > OPACUserJS
 # OPAC > Appearance
@@ -10513,9 +10489,8 @@ msgstr "Afficher"
 
 # OPAC > Appearance > OpacMaintenance
 # OPAC > Appearance
-#, fuzzy
 msgid "opac.pref#OpacMaintenance# a warning that the OPAC is under maintenance, instead of the OPAC itself. Note: this shows the same warning as when the database needs to be upgraded, but unconditionally. A custom message can be shown on OPAC maintenance page by creating an <a href='/cgi-bin/koha/tools/additional-contents.pl?category=html_customizations'>HTML customization</a> in the OpacMaintenanceNotice region."
-msgstr "un avertissement à l'OPAC indiquant que le site est en maintenance. Notez que l'avertissement est identique à celui qui est affiché lorsque la base de données a besoin d'être mise à niveau."
+msgstr "un avertissement à l'OPAC indiquant que le site est en maintenance. Notez que l'avertissement est identique à celui qui est affiché lorsque la base de données a besoin d'être mise à niveau. Un message personnalisé peut être affiché sur la page de maintenance de l'OPAC en créant une <a href='/cgi-bin/koha/tools/additional-contents.pl?category=html_customizations'>personnalisation HTML</a> avec la localisation OpacMaintenanceNotice."
 
 # OPAC > Appearance > OpacMaxItemsToDisplay
 # OPAC > Appearance
@@ -10634,18 +10609,17 @@ msgstr "Note : Ceci n'affecte pas l'API publique, voir la préférence système 
 # OPAC > Policy > OpacRenewalAllowed
 # OPAC > Policy
 msgid "opac.pref#OpacRenewalAllowed# Allow"
-msgstr "Autoriser"
+msgstr "Permettre"
 
 # OPAC > Policy > OpacRenewalAllowed
 # OPAC > Policy
 msgid "opac.pref#OpacRenewalAllowed# Don't allow"
-msgstr "Ne pas autoriser"
+msgstr "Interdire"
 
 # OPAC > Policy > OpacRenewalAllowed
 # OPAC > Policy
-#, fuzzy
 msgid "opac.pref#OpacRenewalAllowed# patrons to renew their own checkouts on the OPAC."
-msgstr "les utilisateurs à renouveller eux-mêmes leurs emprunts à l'OPAC."
+msgstr "aux utilisateurs de renouveller eux-mêmes leurs emprunts à l'OPAC."
 
 # OPAC > Policy > OpacRenewalBranch
 # OPAC > Policy
@@ -10804,21 +10778,18 @@ msgstr "les utilisateurs à accéder à la liste des documents les plus emprunt�
 
 # OPAC > Features > OpacAuthorities
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OpacTrustedCheckout# Allow"
-msgstr "Autoriser"
+msgstr "Permettre"
 
 # OPAC > Features > OpacAuthorities
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OpacTrustedCheckout# Don't allow"
 msgstr "Interdire"
 
 # OPAC > Policy > OpacAllowPublicListCreation
 # OPAC > Policy
-#, fuzzy
 msgid "opac.pref#OpacTrustedCheckout# OPAC users to checkout to themselves."
-msgstr "aux utilisateurs de l'OPAC de créer des listes publiques."
+msgstr "aux utilisateurs de l'OPAC de faire eux-mêmes leurs prêts."
 
 # OPAC > OpenURL > OpenURLImageLocation
 # OPAC > OpenURL
@@ -11088,9 +11059,8 @@ msgid "opac.pref#Reference_NFL_Statuses# (Use | as delimiter.)"
 msgstr "(Utiliser | comme délimiteur.)"
 
 # OPAC > Appearance > Reference_NFL_Statuses
-#, fuzzy
 msgid "opac.pref#Reference_NFL_Statuses# List the following <a href='/cgi-bin/koha/admin/authorised_values.pl?searchfield=NOT_LOAN'>not for loan</a> statuses as available for reference in OPAC search results:"
-msgstr "Afficher les statuts de prêt suivants comme étant disponibles pour consultation sur place dans les résultats de recherche à l'OPAC :"
+msgstr "Afficher les <a href='/cgi-bin/koha/admin/authorised_values.pl?searchfield=NOT_LOAN'>statuts de prêt</a> suivants comme étant disponibles pour consultation sur place dans les résultats de recherche à l'OPAC :"
 
 # OPAC > Restricted page > RestrictedPageContent
 # OPAC > Restricted page
@@ -11335,11 +11305,10 @@ msgstr "Permettre"
 # OPAC > Privacy > opacreadinghistory
 # OPAC > Privacy
 msgid "opac.pref#opacreadinghistory# Don't allow"
-msgstr "Ne pas permettre"
+msgstr "Interdire"
 
 # OPAC > Privacy > opacreadinghistory
 # OPAC > Privacy
-#, fuzzy
 msgid "opac.pref#opacreadinghistory# patrons to see what items they have checked out in the past."
 msgstr "aux utilisateurs de voir l'historique de leurs prêts."
 
@@ -11700,9 +11669,8 @@ msgstr "Adresse principale"
 
 # Patrons > Patron forms > CollapseFieldsPatronAddForm
 # Patrons > Patron forms
-#, fuzzy
 msgid "patrons.pref#CollapseFieldsPatronAddForm# Non-patron guarantor"
-msgstr "Identité de l'utilisateur"
+msgstr "Garant (non abonné)"
 
 # Patrons > Patron forms > CollapseFieldsPatronAddForm
 # Patrons > Patron forms
@@ -11716,9 +11684,8 @@ msgstr "Indicateurs du compte de l'utilisateur (utilisateurs existants)"
 
 # Patrons > Patron forms > CollapseFieldsPatronAddForm
 # Patrons > Patron forms
-#, fuzzy
 msgid "patrons.pref#CollapseFieldsPatronAddForm# Patron guarantor"
-msgstr "Identité de l'utilisateur"
+msgstr "Garant (abonné)"
 
 # Patrons > Patron forms > CollapseFieldsPatronAddForm
 # Patrons > Patron forms
@@ -11775,9 +11742,8 @@ msgstr "Si cette préférence est vide, Koha utilisera les champs \"firstname,mi
 
 # Patrons > General > DefaultPatronSearchFields
 # Patrons > General
-#, fuzzy
 msgid "patrons.pref#DefaultPatronSearchFields# Pipe separated list defining the default fields to be used during a patron search using the \"standard\" option in the patrons or circulation module:"
-msgstr "Liste des champs, séparés par des virgules, à utiliser lors d'une recherche d'utilisateurs avec l'option \"standard\" :"
+msgstr "Liste des champs, séparés par des barres verticales, à utiliser lors d'une recherche d'utilisateurs avec l'option \"standard\" :"
 
 # Searching > Results display > RetainPatronsSearchTerms
 # Searching > Features
@@ -11785,9 +11751,8 @@ msgid "patrons.pref#DefaultPatronSearchMethod# Contains"
 msgstr "Contient"
 
 # Patrons > General > DefaultPatronSearchMethod
-#, fuzzy
 msgid "patrons.pref#DefaultPatronSearchMethod# Enable this search method to determine whether to use 'starts with' or 'contains' for all patron searches, including auto-complete."
-msgstr "Activer cette méthode de recherche pour déterminer si l'autocomplétion dans la recherche d'utilisateurs utilise Commence par ou Contient."
+msgstr "Activer cette méthode de recherche pour déterminer si la recherche d'utilisateurs, incluant l'auto-complétion, utilise 'Commence par' ou 'Contient'."
 
 # Patrons > General > DefaultPatronSearchMethod
 msgid "patrons.pref#DefaultPatronSearchMethod# Starts with"
@@ -12032,20 +11997,18 @@ msgstr "la possibilité pour les utilisateurs de réinitialiser directement leur
 
 # Patrons > General > intranetreadinghistory
 # Patrons > General
-#, fuzzy
 msgid "patrons.pref#IntranetReadingHistoryHolds# Allow"
-msgstr "Autoriser"
+msgstr "Permettre"
 
 # Patrons > General > intranetreadinghistory
 # Patrons > General
-#, fuzzy
 msgid "patrons.pref#IntranetReadingHistoryHolds# Don't allow"
-msgstr "Ne pas autoriser"
+msgstr "Interdire"
 
 # Patrons > General > intranetreadinghistory
 # Patrons > General
 msgid "patrons.pref#IntranetReadingHistoryHolds# staff to access a patron's hold history (hold history is still stored, regardless of staff being allowed access or not)."
-msgstr "le personnel d'accéder à l'historique de réservations d'un utilisateur (l'historique de réservations est tout de même enregistré, que le personnel soit autorisé à y accéder ou non)."
+msgstr "au personnel d'accéder à l'historique de réservations d'un utilisateur (l'historique de réservations est tout de même enregistré, que le personnel soit autorisé à y accéder ou non)."
 
 # Patrons > General > ListOwnershipUponPatronDeletion
 msgid "patrons.pref#ListOwnershipUponPatronDeletion# <br/>When changing owner at patron deletion, use borrowernumber "
@@ -12366,9 +12329,8 @@ msgstr "Nom de famille"
 
 # Patrons > Patron relationships > PrefillGuaranteeField
 # Patrons > Patron relationships
-#, fuzzy
 msgid "patrons.pref#PrefillGuaranteeField# When adding a guarantee to a guarantor, whether it's from the guarantor's form or the guarantee's form, fill the following fields in the guarantee's member entry form from the guarantors record:"
-msgstr "Lors de l'ajout d'une personne à charge à un garant, remplir les champs suivants de la personne à charge à partir des informations du garant :"
+msgstr "Lors de l'ajout d'une personne à charge à un garant, soit à partir du formulaire du garant ou du formulaire de la personne à charge, remplir les champs suivants de la personne à charge à partir des informations du garant :"
 
 # Patrons > Privacy > GDPR_Policy
 # Patrons > Privacy
@@ -12572,19 +12534,17 @@ msgstr "pseudonymisation pour se conformer aux politiques de confidentialité de
 
 # Patrons > Patron relationships > PrefillGuaranteeField
 # Patrons > Patron relationships
-#, fuzzy
 msgid "patrons.pref#RedirectGuaranteeEmail# Disable"
-msgstr "Nom de famille"
+msgstr "Ne pas envoyer"
 
 # Patrons > Patron relationships > PrefillGuaranteeField
 # Patrons > Patron relationships
-#, fuzzy
 msgid "patrons.pref#RedirectGuaranteeEmail# Enable"
-msgstr "Nom de famille"
+msgstr "Envoyer"
 
 # Patrons > Patron relationships > RedirectGuaranteeEmail
 msgid "patrons.pref#RedirectGuaranteeEmail# sending emails to both guarantees and their guarantor. This does not affect patrons without guarantors."
-msgstr ""
+msgstr "les courriels autant à la personne à charge qu'à son garant. Ceci n'affecte pas les utilisateurs sans garant."
 
 # Patrons > Security > RequireStrongPassword
 # Patrons > Security
@@ -12670,7 +12630,6 @@ msgid "patrons.pref#SMSSendUsername# Define a username/login"
 msgstr "Définir un nom d'usager/identifiant"
 
 # Patrons > Notices and notifications > SMSSendUsername
-#, fuzzy
 msgid "patrons.pref#SMSSendUsername# If the SMS::Send driver requires more options than just username/login and password, enter them here as YAML key/value pairs:"
 msgstr "Si le pilote SMS::Send requiert plus d'options que seulement l'identifiant et le mot de passe, entrer les ici sous forme de paires YAML clé/valeur :"
 
@@ -12817,9 +12776,8 @@ msgstr "automatiquement au champ numéro de carte le prochain numéro disponible
 
 # Patrons > Patron relationships > borrowerRelationship
 # Patrons > Patron relationships
-#, fuzzy
 msgid "patrons.pref#borrowerRelationship# (input multiple choices separated by |, leave a | at the end to allow for librarians to leave it blank)."
-msgstr "(saisir les différents choix séparés par |). Laissez vide pour désactiver."
+msgstr "(saisir les différents choix séparés par |, terminer avec une barre verticale (|) à la fin pour donner l'option au personnel de choisir une valeur vide)."
 
 # Patrons > Patron relationships > borrowerRelationship
 # Patrons > Patron relationships
@@ -12829,18 +12787,17 @@ msgstr "Les garants peuvent avoir les relations suivantes avec leurs personnes �
 # Patrons > General > intranetreadinghistory
 # Patrons > General
 msgid "patrons.pref#intranetreadinghistory# Allow"
-msgstr "Autoriser"
+msgstr "Permettre"
 
 # Patrons > General > intranetreadinghistory
 # Patrons > General
 msgid "patrons.pref#intranetreadinghistory# Don't allow"
-msgstr "Ne pas autoriser"
+msgstr "Interdire"
 
 # Patrons > General > intranetreadinghistory
 # Patrons > General
-#, fuzzy
 msgid "patrons.pref#intranetreadinghistory# staff to access a patron's checkout history (checkout history is still stored, regardless of staff being allowed access or not)."
-msgstr "le personnel d'accéder à l'historique de prêt d'un utilisateur (l'historique de prêt est tout de même enregistré, que le personnel soit autorisé à y accéder ou non)."
+msgstr "au personnel d'accéder à l'historique de prêt d'un utilisateur (l'historique de prêt est tout de même enregistré, que le personnel soit autorisé à y accéder ou non)."
 
 # Patrons > Security > minPasswordLength
 # Patrons > Security
@@ -12994,7 +12951,6 @@ msgstr "(valeurs séparées par |). Les onglets apparaissent dans l'ordre indiqu
 
 # Searching > Results display > defaultSortField
 # Searching > Results display
-#, fuzzy
 msgid "searching.pref#AuthorLinkSortBy# ,"
 msgstr ","
 
@@ -13083,9 +13039,8 @@ msgstr "la navigation dans les résultats de la recherche à partir de la page d
 
 # Searching > Results display > DisplayLibraryFacets
 # Searching > Results display
-#, fuzzy
 msgid "searching.pref#DisplayLibraryFacets# (Zebra only)."
-msgstr "la bibliothèque propriétaire"
+msgstr "(Zebra seulement)."
 
 # Searching > Results display > DisplayLibraryFacets
 # Searching > Results display
@@ -13446,7 +13401,7 @@ msgstr "<br />(le caractère * peut être utilisé: <cite>Har*</cite> or <cite>*
 
 # Searching > Features > QueryAutoTruncate
 msgid "searching.pref#QueryAutoTruncate# <strong>NOTE:</strong> Record identifiers (biblionumber, authid) will never be autotruncated."
-msgstr ""
+msgstr "<strong>NOTE :</strong> Les identifiants de notices (biblionumber, authid) ne seront jamais tronqués automatiquement."
 
 # Searching > Features > QueryAutoTruncate
 # Searching > Features
@@ -13918,7 +13873,6 @@ msgstr "Fonctionnalités"
 
 # Interlibrary loans
 # Patrons > Notices and notifications
-#, fuzzy
 msgid "serials.pref Notifications"
 msgstr "Notifications"
 
@@ -14014,18 +13968,15 @@ msgstr "pour l'envoi de réclamations de numéros manquants de périodiques."
 
 # Administration > Interface options > AddressForFailedOverdueNotices
 # Administration > Interface options
-#, fuzzy
 msgid "serials.pref#SerialsDefaultReplyTo# <br>If left empty, it will fall back to the first defined address in the following list: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
 msgstr "<br>Si cette préférence système est vide, l'adresse courriel utilisée sera la première adresse définie dans l'ordre : l'adresse Répondre à de la bibliothèque, l'adresse courriel de la bibliothèque, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
 
 # Acquisitions > Policy > SerialsDefaultReplyTo
-#, fuzzy
 msgid "serials.pref#SerialsDefaultReplyTo# Use the reply-to email address"
 msgstr "Utiliser l'adresse courriel"
 
 # Acquisitions > Policy > ClaimsBccCopy
 # Acquisitions > Policy
-#, fuzzy
 msgid "serials.pref#SerialsDefaultReplyTo# when sending serial claim notices."
 msgstr "comme adresse \"Répondre à\" lors de l'envoi de réclamations de numéros manquants de périodiques."
 
@@ -14494,24 +14445,22 @@ msgstr "sur toutes les pages à l'intranet, au lieu du CSS par défaut (laisser 
 # Staff interface > Options > showLastPatron
 # Staff interface > Options
 msgid "staff_interface.pref#showLastPatron# Don't show"
-msgstr "Ne pas montrer"
+msgstr "Ne pas afficher"
 
 # Staff interface > Options > showLastPatron
 # Staff interface > Options
 msgid "staff_interface.pref#showLastPatron# Show"
-msgstr "montrer"
+msgstr "Afficher"
 
 # Staff interface > Options > showLastPatron
 # Staff interface > Options
-#, fuzzy
 msgid "staff_interface.pref#showLastPatron# a link to the last"
-msgstr "Ne pas montrer"
+msgstr "un lien vers les"
 
 # Staff interface > Options > showLastPatron
 # Staff interface > Options
-#, fuzzy
 msgid "staff_interface.pref#showLastPatron# searched patrons in the staff interface."
-msgstr "un lien vers le dernier usager recherché dans l'interface bibliothécaire."
+msgstr "derniers utilisateurs recherchés dans l'interface professionnelle."
 
 # Staff interface > Appearance > staffClientBaseURL
 # Staff interface > Appearance
@@ -14996,49 +14945,41 @@ msgstr "Identifier les enregistrements de ce site avec le préfixe"
 
 # Web services > REST API > RESTBasicAuth
 # Web services > REST API
-#, fuzzy
 msgid "web_services.pref#RESTAPIRenewalBranch# 'APIRenew'"
-msgstr "Activer"
+msgstr "'APIRenew'"
 
 # Web services
 # Web services > REST API
-#, fuzzy
 msgid "web_services.pref#RESTAPIRenewalBranch# NULL"
-msgstr "REST API"
+msgstr "NULL"
 
 # Web services > REST API > RESTBasicAuth
 # Web services > REST API
-#, fuzzy
 msgid "web_services.pref#RESTAPIRenewalBranch# Use"
-msgstr "Désactiver"
+msgstr "Utiliser"
 
 # OPAC > Policy > OpacRenewalBranch
 # OPAC > Policy
-#, fuzzy
 msgid "web_services.pref#RESTAPIRenewalBranch# as branchcode to store in the statistics table."
-msgstr "dans la table de statistiques de la base de données."
+msgstr "comme branchcode dans la table de statistiques de la base de données."
 
 # OPAC > Policy > OpacRenewalBranch
 # OPAC > Policy
-#, fuzzy
 msgid "web_services.pref#RESTAPIRenewalBranch# the item's home library"
 msgstr "la bibliothèque propriétaire de l'exemplaire"
 
 # Web services > REST API > RESTPublicAPI
 # Web services > REST API
-#, fuzzy
 msgid "web_services.pref#RESTAPIRenewalBranch# the library of the API user"
-msgstr "l'espace /public de l'API."
+msgstr "la bibliothèque de l'utilisateur API"
 
 # OPAC > Policy > OpacRenewalBranch
 # OPAC > Policy
-#, fuzzy
 msgid "web_services.pref#RESTAPIRenewalBranch# the library the item was checked out from"
 msgstr "la bibliothèque où l'exemplaire a été emprunté"
 
 # OPAC > Policy > OpacRenewalBranch
 # OPAC > Policy
-#, fuzzy
 msgid "web_services.pref#RESTAPIRenewalBranch# the patron's home library"
 msgstr "la bibliothèque d'appartenance de l'utilisateur"
 
