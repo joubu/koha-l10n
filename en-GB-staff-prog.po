@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 23.05.16.000\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-10-09 03:55+0000\n"
-"PO-Revision-Date: 2025-01-09 03:23+0000\n"
+"PO-Revision-Date: 2025-01-10 03:19+0000\n"
 "Last-Translator: Aude Charillon <aude.charillon@ptfs-europe.com>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: en-GB\n"
@@ -8837,9 +8837,9 @@ msgstr "%s Reservation expected at "
 #. %3$s: - IF Koha.Preference('IndependentBranches') && Branches.all().size == 1 -
 #. %4$s:  Branches.GetName(hold.branchcode) | html 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/holds_table.inc:149
-#, fuzzy, c-format
+#, c-format
 msgid ", please checkin to verify status %s %s %s %s "
-msgstr "Cannot issue! %s %s %s %s "
+msgstr ", please return to verify status %s %s %s %s "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/holds_table.inc:173
 #: koha-tmpl/intranet-tmpl/prog/en/includes/holds_table.inc:185
@@ -8941,7 +8941,7 @@ msgstr "Return claims must be processed from the user details page"
 #. OPTION
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers.inc:121
 msgid "Bundle losses are set at checkin automatically"
-msgstr ""
+msgstr "Bundle losses are set at return automatically"
 
 #. For the first occurrence,
 #. %1$s: - mv.default | html -
@@ -45083,14 +45083,14 @@ msgid "Item on hold, please checkin."
 msgstr "Item reserved, please return it."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:433
-#, fuzzy, c-format
+#, c-format
 msgid "Item claimed returned, please checkin."
-msgstr "Item has been withdrawn"
+msgstr "Item claimed returned, please return it."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:436
 #, c-format
 msgid "Item can fill a recall, please checkin."
-msgstr ""
+msgstr "Item can fill a recall, please return it."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:440
 #, fuzzy, c-format
@@ -47180,12 +47180,12 @@ msgstr ""
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:508
 #, c-format
 msgid "Confirm checkin and mark missing items as lost"
-msgstr ""
+msgstr "Confirm return and mark missing items as lost"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:509
 #, c-format
 msgid "Confirm checkin without verifying bundle contents"
-msgstr ""
+msgstr "Confirm return without verifying bundle contents"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:511
 #, c-format
@@ -47455,9 +47455,9 @@ msgstr "%s Not issued %s "
 
 #. %1$s:  item.barcode | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:1346
-#, fuzzy, c-format
+#, c-format
 msgid "Items missing from bundle at checkin for %s"
-msgstr "Please confirm issue"
+msgstr "Items missing from bundle when returning for %s"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:1401
@@ -48291,9 +48291,9 @@ msgstr "Internal note:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/course_reserves/add_items-step2.tt:216
 #: koha-tmpl/intranet-tmpl/prog/en/modules/course_reserves/batch_add_items.tt:122
-#, fuzzy, c-format
+#, c-format
 msgid "Checking the box next to the field label will enable changes to that field. Leave boxes unchecked to make no change."
-msgstr "Checking the box right next to the label will disable the entry and delete the values of that field on all selected users"
+msgstr "Checking the box next to the field label will enable changes to that field. Leave boxes unchecked to make no change."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/course_reserves/add_items-step2.tt:217
 #: koha-tmpl/intranet-tmpl/prog/en/modules/course_reserves/batch_add_items.tt:123
@@ -57274,15 +57274,15 @@ msgstr "Loans for %s "
 
 #. %1$s:  loopfilte.filter | $KohaDates 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/bor_issues_top.tt:56
-#, fuzzy, c-format
+#, c-format
 msgid "Checked in after %s"
-msgstr "Returned item."
+msgstr "Returned after %s"
 
 #. %1$s:  loopfilte.filter | $KohaDates 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/bor_issues_top.tt:58
-#, fuzzy, c-format
+#, c-format
 msgid "Checked in before %s"
-msgstr "Returned "
+msgstr "Returned before %s"
 
 #. %1$s:  Branches.GetName( loopfilte.filter ) | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/bor_issues_top.tt:60
@@ -63990,9 +63990,9 @@ msgid "Too many items (%s): You are editing more than %s items in a batch, items
 msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/batchMod-edit.tt:172
-#, fuzzy, c-format
+#, c-format
 msgid "Checking the box right next to the subfield label will disable the entry and delete the subfield on all selected items. Leave fields blank to make no change."
-msgstr "Checking the box right next to the label will disable the entry and delete the values of that field on all selected users"
+msgstr "Checking the box right next to the subfield label will disable the entry and delete the subfield on all selected items. Leave fields blank to make no change."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/batchMod-edit.tt:179
 #, fuzzy, c-format
@@ -66092,12 +66092,12 @@ msgstr "Item has been withdrawn"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/inventory.tt:56
 #, c-format
 msgid "Item was on loan. It was checked in before being marked as seen."
-msgstr ""
+msgstr "Item was on loan. It was returned before being marked as seen."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/inventory.tt:57
-#, fuzzy, c-format
+#, c-format
 msgid "Item was on loan and could not be checked in."
-msgstr "Item is lost, cannot be returned."
+msgstr "Item was on loan and could not be returned."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/inventory.tt:64
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/stockrotation.tt:422
@@ -67668,9 +67668,9 @@ msgid "Preview is not available for letters '%s'."
 msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/preview_letter.tt:14
-#, fuzzy, c-format
+#, c-format
 msgid "Do not forget that the item has not been checked in yet."
-msgstr "Cannot edit return: the user has issued items."
+msgstr "Do not forget that the item has not been returned yet."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/preview_letter.tt:15
 #, fuzzy, c-format
