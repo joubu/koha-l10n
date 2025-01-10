@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 22.11.22.000\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: \n"
-"PO-Revision-Date: 2025-01-10 03:24+0000\n"
+"PO-Revision-Date: 2025-01-11 04:18+0000\n"
 "Last-Translator: Caroline Cyr-La-Rose <caroline.cyr-la-rose@inlibro.com>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: fr-CA\n"
@@ -115,26 +115,21 @@ msgid ""
 "accounting.pref#RequireCashRegister# . (Requires <a href=\"/cgi-bin/koha/"
 "admin/preferences.pl?op=search&searchfield=UseCashRegisters"
 "\">UseCashRegisters</a>)"
-msgstr ""
-" . la fonction de point de vente pour permettre des transactions financières "
-"anonymes. (L'utilisation de la préférence <a href=\"/cgi-bin/koha/admin/"
-"preferences.pl?op=search&searchfield=UseCashRegisters\"></a> est requise)"
+msgstr ". (L'utilisation de la préférence <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=UseCashRegisters\">UseCashRegisters</a> est aussi requise)"
 
 # Accounting > Features
 msgid "accounting.pref#RequireCashRegister# When collecting a payment, "
-msgstr "Ne pas utiliser"
+msgstr "Au moment de faire un paiement, "
 
 # Accounting > Features
 msgid "accounting.pref#RequireCashRegister# always require a cash register"
-msgstr "Ne pas utiliser"
+msgstr "toujours exiger une caisse"
 
 # Accounting > Features
 msgid ""
 "accounting.pref#RequireCashRegister# require a cash register only when the "
 "CASH payment type is selected"
-msgstr ""
-"exiger une caisse enregistreuse uniquement lorsque le type de paiement CASH "
-"est sélectionné"
+msgstr "exiger une caisse seulement si le paiement est fait en argent comptant"
 
 # Accounting > Policy
 msgid "accounting.pref#RequirePaymentType# Don't require"
@@ -173,18 +168,13 @@ msgid ""
 "accounting.pref#RoundFinesAtPayment# round fines to the nearest cent when "
 "collecting payments. Enabling this preference allows paying fines of partial "
 "cents which may not be visible in the interface."
-msgstr ""
-" les amendes à la cent la plus près lors du paiement. Cette préférence "
-"permet le paiement partiel de cents qui peuvent ne pas être visibles à "
-"l'interface."
+msgstr "les amendes à la cent la plus près lors du paiement. Cette préférence permet le paiement partiel de cents qui peuvent ne pas être visibles à l'interface."
 
 # Accounting > Features
 msgid ""
 "accounting.pref#UseCashRegisters#  cash registers with the accounting system "
 "to track payments."
-msgstr ""
-"  la fonctionnalité de caisses afin de retracer des paiements dans "
-"l'historique de transactions."
+msgstr "les caisses avec le système de paiement pour suivre les paiements."
 
 # Accounting > Features > UseCashRegisters
 msgid ""
@@ -193,12 +183,7 @@ msgid ""
 "all CASH type transactions; This includes SIP00 transactions, so please "
 "ensure your SIP configurations are updated to map a register to your SIP "
 "device.</p>"
-msgstr ""
-"<p class='text-danger'><strong>Attention : </strong>Activer ce paramètre "
-"rendra le champ caisse enregistreuse obligatoire pour TOUS les types de "
-"transaction ; Ceci inclut les transactions SIP00, assurez-vous donc que vos "
-"configurations SIP sont mises à jour pour associer une caisse à votre "
-"matériel SIP.</p>"
+msgstr "<p class='text-danger'><strong>Attention : </strong>Activer ce paramètre rendra le champ caisse enregistreuse obligatoire pour tous les types de transaction en ARGENT COMPTANT; incluant les transactions SIP00, assurez-vous donc que vos configurations SIP sont mises à jour pour associer une caisse à votre matériel SIP.</p>"
 
 # Accounting > Features
 msgid "accounting.pref#UseCashRegisters# Don't use"
@@ -374,9 +359,7 @@ msgstr "Activer"
 msgid ""
 "acquisitions.pref#EdifactInvoiceImport#  automatically import EDIFACT "
 "invoice message files when they are downloaded."
-msgstr ""
-"  automatiquement les fichiers de messages de facture EDIFACT lorsqu'ils "
-"sont téléchargés."
+msgstr "automatiquement les fichiers de messages de facture EDIFACT lorsqu'ils sont téléchargés."
 
 # Acquisitions > EDIFACT
 msgid "acquisitions.pref#EdifactInvoiceImport# Do"
@@ -388,7 +371,7 @@ msgstr "Ne pas importer"
 
 # Acquisitions > EDIFACT
 msgid "acquisitions.pref#EdifactLSQ#  in items."
-msgstr " de l'exemplaire."
+msgstr "de l'exemplaire."
 
 # Acquisitions > EDIFACT > EdifactLSQ
 msgid "acquisitions.pref#EdifactLSQ# Map sequence code (GIR:LSQ) field to "
@@ -450,9 +433,7 @@ msgstr ""
 msgid ""
 "acquisitions.pref#MarcFieldsToOrder# Set the mapping values for a new order "
 "line created from a MARC record in a staged file."
-msgstr ""
-" Fixer les valeurs d'une nouvelle ligne de commande créée à partir d'un "
-"fichier MARC téléchargé."
+msgstr "Définir les correspondances pour une nouvelle ligne de commande créée à partir d'une notice dans un fichier MARC importé."
 
 # Acquisitions > Policy
 msgid ""
@@ -557,25 +538,20 @@ msgstr ""
 msgid ""
 "acquisitions.pref#PurgeSuggestionsOlderThan# Keep accepted or rejected "
 "purchase suggestions for a period of"
-msgstr " Conserve les suggestions acceptées ou rejetées pendant une période de"
+msgstr "Garder les suggestions d'achat acceptées ou refusées pour une période de"
 
 # Acquisitions > Policy
 msgid ""
 "acquisitions.pref#PurgeSuggestionsOlderThan# days. Example: [30] Sets "
 "purgation of suggestions for those older than 30 days."
-msgstr ""
-" jours. Exemple: [30] Les suggestions acceptées ou rejetées vieilles de plus "
-"de 30 jours seront supprimées."
+msgstr "jours. Par exemple, avec une valeur de [30], les suggestions acceptées ou refusées qui ont été créées depuis plus de 30 jours seront supprimées."
 
 # Acquisitions > Policy
 msgid ""
 "acquisitions.pref#TaxRates# . Enter in numeric form, 0.12 for 12%. The first "
 "item in the list will be selected by default. For more than one value, "
 "separate with | (pipe)."
-msgstr ""
-" . Entrer un nombre sous la forme 0.12 pour 12%. La première valeur de la "
-"liste sera utilisée par défaut, Pour plusieurs valeurs, les séparer par un | "
-"(barre verticale)."
+msgstr ". Entrer un nombre décimal, par exemple 0.12 pour 12%. La première valeur de la liste sera utilisée par défaut. Pour plusieurs valeurs, les séparer par | (barre verticale)."
 
 # Acquisitions > Policy
 msgid ""
@@ -603,24 +579,21 @@ msgid ""
 "acquisitions.pref#UniqueItemFields# The following <a href='http://schema."
 "koha-community.org/__VERSION__/tables/items.html' target='blank'>database "
 "columns</a> should be unique in an item:"
-msgstr ""
-" Les <a href='http://schema.koha-community.org/__VERSION__/tables/items."
-"html' target='blank'>colonnes de base de données</a> suivantes devraient "
-"être uniques pour chaque exemplaire :"
+msgstr "Les <a href='http://schema.koha-community.org/__VERSION__/tables/items.html' target='blank'>colonnes de base de données</a> suivantes devraient être uniques pour chaque exemplaire :"
 
 # Acquisitions > Policy
 msgid ""
 "acquisitions.pref#UseACQFrameworkForBiblioRecords#  the framework 'ACQ' for "
 "bibliographic records fields."
-msgstr "  la grille 'ACQ' pour les champs de notices bibliographiques."
+msgstr "la grille 'ACQ' pour les champs de notices bibliographiques."
 
 # Acquisitions > Policy
 msgid "acquisitions.pref#UseACQFrameworkForBiblioRecords# Don't use"
-msgstr " Ne pas utiliser"
+msgstr "Ne pas utiliser"
 
 # Acquisitions > Policy
 msgid "acquisitions.pref#UseACQFrameworkForBiblioRecords# Use"
-msgstr " Utiliser"
+msgstr "Utiliser"
 
 # Administration
 msgid "admin.pref"
@@ -818,31 +791,26 @@ msgid ""
 "admin.pref#ElasticsearchMARCFormat# <br><strong>NOTE:</strong> Making the "
 "full record searchable may have a negative effect on relevance ranking of "
 "search results."
-msgstr ""
-" <br><strong>NOTE :</strong> Interroger la notice complète peut avoir un "
-"effet négatif sur le tri par pertinence des résultats."
+msgstr "<br><strong>NOTE :</strong> Interroger la notice complète peut avoir un effet négatif sur le tri par pertinence des résultats."
 
 # Administration > Search engine
 msgid ""
 "admin.pref#ElasticsearchMARCFormat# <br>ISO2709 format is recommended as it "
 "is faster and takes less space, whereas array format makes the full MARC "
 "record searchable."
-msgstr ""
-" <br>le format ISO2709 est recommandé puisqu'il est plus rapide et plus "
-"léger, alors que le format tableau rend la notice MARC complète "
-"interrogeable."
+msgstr "<br>le format ISO2709 est recommandé puisqu'il est plus rapide et plus léger, alors que le format tableau rend la notice MARC complète interrogeable."
 
 # Administration > Search engine
 msgid "admin.pref#ElasticsearchMARCFormat# Elasticsearch MARC format: "
-msgstr " Format MARC Elasticsearch : "
+msgstr "Format MARC de Elasticsearch : "
 
 # Administration > Search engine
 msgid "admin.pref#ElasticsearchMARCFormat# ISO2709 (exchange format)"
-msgstr " ISO2709 (format d'échange)"
+msgstr "ISO2709 (format d'échange)"
 
 # Administration > Search engine
 msgid "admin.pref#ElasticsearchMARCFormat# Searchable array"
-msgstr " Tableau interrogeable"
+msgstr "Tableau interrogeable"
 
 # Patrons > Notices and notifications
 msgid "admin.pref#EmailOverduesNoEmail# Don't send"
@@ -875,7 +843,7 @@ msgstr ""
 
 # Administration > Google OpenID Connect
 msgid "admin.pref#GoogleOAuth2ClientID# Google OAuth2 Client ID: "
-msgstr " Identifiant du client Google OAuth2: "
+msgstr "Identifiant du client Google OAuth2: "
 
 # Patrons > Patron forms
 msgid ""
@@ -918,24 +886,15 @@ msgid ""
 "href=\"/cgi-bin/koha/admin/preferences.pl?"
 "op=search&searchfield=GoogleOAuth2ClientSecret\">GoogleOAuth2ClientSecret</"
 "a> to be set."
-msgstr ""
-" Vous devrez sélectionner OAuth2 quand vous créerez une application dans la "
-"console infonuagique de google, et devrez paramétrer l'url_de_votre_opac "
-"comme l'origine du site web et l'url de redirection vers url_de_votre_opac/"
-"cgi-bin/koha/svc/auth/googleopenidconnect. Nécessite l'activation de <a href="
-"\"/cgi-bin/koha/admin/preferences.pl?"
-"op=search&searchfield=GoogleOAuth2ClientID\">GoogleOAuth2ClientID</a> et <a "
-"href=\"/cgi-bin/koha/admin/preferences.pl?"
-"op=search&searchfield=GoogleOAuth2ClientSecret\">GoogleOAuth2ClientSecret</"
-"a>."
+msgstr "Vous devrez sélectionner OAuth2 quand vous créerez une application dans l'interface de Google, et devrez paramétrer l'url de votre OPAC comme l'origine du site Web et l'url de redirection vers url_de_votre_opac/cgi-bin/koha/svc/auth/googleopenidconnect. Nécessite l'activation de <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=GoogleOAuth2ClientID\">GoogleOAuth2ClientID</a> et <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=GoogleOAuth2ClientSecret\">GoogleOAuth2ClientSecret</a>."
 
 # Administration > Google OpenID Connect
 msgid "admin.pref#GoogleOpenIDConnectAutoRegister# Allow"
-msgstr " Autoriser"
+msgstr "Permettre"
 
 # Administration > Google OpenID Connect
 msgid "admin.pref#GoogleOpenIDConnectAutoRegister# Don't allow"
-msgstr " Ne pas autoriser"
+msgstr "Interdire"
 
 # Administration > Google OpenID Connect
 msgid ""
@@ -943,11 +902,7 @@ msgid ""
 "Open ID to automatically register. Requires <a href=\"/cgi-bin/koha/admin/"
 "preferences.pl?op=search&searchfield=GoogleOpenIDConnect"
 "\">GoogleOpenIDConnect</a>."
-msgstr ""
-" les utilisateurs se connectant avec un Google Open ID à s'inscrire "
-"automatiquement. Nécessite l'activation de <a href=\"/cgi-bin/koha/admin/"
-"preferences.pl?op=search&searchfield=GoogleOpenIDConnect"
-"\">GoogleOpenIDConnect</a>."
+msgstr "aux utilisateurs se connectant avec un Google Open ID à s'inscrire automatiquement. Nécessite l'activation de <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=GoogleOpenIDConnect\">GoogleOpenIDConnect</a>."
 
 # OPAC > Appearance
 msgid ""
@@ -979,19 +934,14 @@ msgstr ""
 msgid ""
 "admin.pref#GoogleOpenIDConnectDefaultCategory# Use this category code when "
 "automatically registering a Google Open ID patron: "
-msgstr ""
-" Utiliser cette catégorie d'utilisateur lors de l'inscription automatique "
-"d'un utilisateur avec Google Open ID : "
+msgstr "Utiliser cette catégorie d'utilisateurs lors de l'inscription automatique d'un utilisateur avec Google Open ID : "
 
 # OPAC > OpenURL
 msgid ""
 "admin.pref#GoogleOpenIDConnectDomain# Leave blank for all Google domains. "
 "Requires <a href=\"/cgi-bin/koha/admin/preferences.pl?"
 "op=search&searchfield=GoogleOpenIDConnect\">GoogleOpenIDConnect</a>."
-msgstr ""
-" Laissez vide pour tous les domaines Google. Nécessite l'activation de <a "
-"href=\"/cgi-bin/koha/admin/preferences.pl?"
-"op=search&searchfield=GoogleOpenIDConnect\">GoogleOpenIDConnect</a>."
+msgstr "Laisser vide pour tous les domaines Google. Nécessite l'activation de <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=GoogleOpenIDConnect\">GoogleOpenIDConnect</a>."
 
 # Administration > Google OpenID Connect
 msgid ""
@@ -1169,7 +1119,7 @@ msgstr "des fichiers temporaires"
 
 # Administration > Share anonymous usage statistics
 msgid "admin.pref#UsageStats# ."
-msgstr " ."
+msgstr "."
 
 # Administration > Share anonymous usage statistics > UsageStats
 msgid ""
@@ -1177,11 +1127,7 @@ msgid ""
 "bin/koha/admin/preferences.pl?op=search&searchfield=UsageStats\">UsageStats</"
 "a> system preferences have no effect if this system preference is set to \"No"
 "\" (don't share)."
-msgstr ""
-" <br><strong>NOTE :</strong> Les autres préférences système <a href=\"/cgi-"
-"bin/koha/admin/preferences.pl?op=search&searchfield=UsageStats\">UsageStats</"
-"a> n'ont pas d'effet si cette préférence système est à \"Non\" (ne pas "
-"partager)."
+msgstr "<br><strong>NOTE :</strong> Les autres préférences système <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=UsageStats\">UsageStats</a> n'ont pas d'effet si cette préférence système est à \"Non\" (ne pas partager)."
 
 # Administration > Share anonymous usage statistics
 msgid ""
@@ -2688,16 +2634,13 @@ msgid ""
 "cataloguing.pref#AdditionalFieldsInZ3950ResultSearch#  in the 'Additional "
 "fields' column of Z39.50 search results (use comma as delimiter e.g.: "
 "\"<code>001, 082$ab, 090$ab</code>\")"
-msgstr ""
-"  dans la colonne 'Zones supplémentaires' dans le résultat de recherche "
-"Z39.50 (utiliser une virgule pour délimiter les valeurs e.x.: \"<code>001, "
-"082$ab, 090$ab</code>\")"
+msgstr "dans la colonne 'Zones supplémentaires' dans les résultats de recherche Z39.50 (utiliser une virgule pour délimiter les valeurs e.x.: \"<code>001, 082$ab, 090$ab</code>\")"
 
 # Cataloging > Importing
 msgid ""
 "cataloguing.pref#AdditionalFieldsInZ3950ResultSearch# Display the MARC field/"
 "subfields"
-msgstr " Afficher les zones et sous-zones MARC suivantes"
+msgstr "Afficher les zones et sous-zones MARC suivantes"
 
 # Cataloging > Importing
 msgid ""
@@ -2712,7 +2655,7 @@ msgid ""
 "cataloguing.pref#AggressiveMatchOnISBN# attempt to match aggressively by "
 "trying all variations of the ISBNs in the imported record as a phrase in the "
 "ISBN fields of already cataloged records."
-msgstr " toutes les combinaisons possibles d'ISBN de la notice entrante."
+msgstr "toutes les combinaisons possibles d'ISBN de la notice entrante comme expression dans les zones ISBN des notices déjà cataloguées."
 
 # Cataloging > Importing
 msgid "cataloguing.pref#AggressiveMatchOnISBN# do"
@@ -2874,9 +2817,7 @@ msgstr "comme source de classification par défaut."
 msgid ""
 "cataloguing.pref#DefaultCountryField008#  Empty defaults to ||| - No attempt "
 "to code."
-msgstr ""
-"  Si le champ est vide la valeur par défaut sera ||| - Aucune tentative de "
-"coder."
+msgstr "Si cette préférence système est vide, la valeur par défaut sera ||| - Aucune tentative de coder."
 
 # Cataloging > Record structure
 msgid ""
@@ -2884,15 +2825,11 @@ msgid ""
 "for field 008 Range 15-17 of MARC21 - Place of publication, production, or "
 "execution. (See <a href='http://www.loc.gov/marc/countries/countries_code."
 "html'>MARC Code List for Countries</a>):"
-msgstr ""
-" Utiliser le code de pays par défaut dans les positions 15 à 17 de la zone "
-"008 - Lieu de publication, production ou d'exécution du MARC21. (Voir la <a "
-"href=\"http://www.loc.gov/marc/countries/countries_code.html\">liste des "
-"codes de pays MARC</a>):"
+msgstr "Utiliser le code de pays par défaut dans les positions 15 à 17 de la zone 008 - Lieu de publication, production ou d'exécution du MARC21. (Voir la <a href=\"http://www.loc.gov/marc/countries/countries_code.html\">liste des codes de pays MARC</a>) :"
 
 # Cataloging > Record structure
 msgid "cataloguing.pref#DefaultLanguageField008#  Empty defaults to eng."
-msgstr " Si le champ est vide, la valeur par défaut sera eng."
+msgstr "Si cette préférence système est vide, la valeur par défaut sera eng."
 
 # Cataloging > Record structure
 msgid ""
@@ -2964,7 +2901,7 @@ msgstr "Activer"
 msgid ""
 "cataloguing.pref#EnableAdvancedCatalogingEditor# the advanced cataloging "
 "editor."
-msgstr " le module de catalogage avancé."
+msgstr "l'interface de catalogage avancé."
 
 # Cataloging > Display
 msgid ""
@@ -3022,9 +2959,7 @@ msgstr ""
 msgid ""
 "cataloguing.pref#MARCOrgCode# by default in new MARC21 records (leave blank "
 "to disable). This can be also set on libraries level."
-msgstr ""
-" par défaut dans les nouvelles notices MARC21 (laisser vide pour "
-"désactiver). Ceci peut être paramétré par bibliothèque."
+msgstr "par défaut dans les nouvelles notices MARC21 (laisser vide pour désactiver). Ceci peut être paramétré par bibliothèque."
 
 # Cataloging > Display
 msgid "cataloguing.pref#MARCOverlayRules# Don't use"
@@ -3046,17 +2981,13 @@ msgstr "Utiliser"
 msgid ""
 "cataloguing.pref#MarcFieldDocURL# For example <tt>http://fielddoc.example."
 "com/?marc={MARC}&field={FIELD}&language={LANG}</tt>"
-msgstr ""
-" Par exemple <tt>http://fielddoc.example.com/?marc={MARC}&field={FIELD}"
-"&language={LANG}</tt>"
+msgstr "Par exemple <tt>http://fielddoc.example.com/?marc={MARC}&field={FIELD}&language={LANG}</tt>"
 
 # Cataloging > Display
 msgid ""
 "cataloguing.pref#MarcFieldDocURL# If left empty, the format documentation on "
 "http://loc.gov (MARC21) or http://archive.ifla.org (UNIMARC) is used."
-msgstr ""
-" Si laissé vide, la documentation de format sur http://loc.gov (MARC21) or "
-"http://archive.ifla.org (UNIMARC) est utilisé."
+msgstr "Si cette préférence système est vide, la documentation de format sur http://loc.gov (MARC21) or http://archive.ifla.org (UNIMARC) sera utilisée."
 
 # Cataloging > Display
 msgid ""
@@ -3064,19 +2995,16 @@ msgid ""
 "(marc flavour, eg. \"MARC21\" or \"UNIMARC\"), <tt>{FIELD}</tt> (field "
 "number, eg. \"000\" or \"048\"), <tt>{LANG}</tt> (user language, eg. \"en\" "
 "or \"fi-FI\")."
-msgstr ""
-" Les substitutions possibles sont <tt>{MARC}</tt> (marc flavour, eg. "
-"\"MARC21\" or \"UNIMARC\"), <tt>{FIELD}</tt> (field number, eg. \"000\" or "
-"\"048\"), <tt>{LANG}</tt> (user language, eg. \"en\" or \"fi-FI\")."
+msgstr "Les substitutions possibles sont <tt>{MARC}</tt> (format MARC, par exemple \"MARC21\" ou \"UNIMARC\"), <tt>{FIELD}</tt> (numéro de zone, par exemple \"000\" or \"048\"), <tt>{LANG}</tt> langue de l'utilisateur, par exemple \"en\" or \"fi-FI\")."
 
 # Cataloging > Display
 msgid "cataloguing.pref#MarcFieldDocURL# Use"
-msgstr " Utiliser"
+msgstr "Utiliser"
 
 # Cataloging > Display
 msgid ""
 "cataloguing.pref#MarcFieldDocURL# as the URL for MARC field documentation."
-msgstr " comme URL pour la documentation du champ MARC."
+msgstr "comme URL pour la documentation sur les zones MARC."
 
 # Cataloging > Record structure
 msgid "cataloguing.pref#MarcFieldForCreatorId# ."
@@ -3086,9 +3014,7 @@ msgstr "."
 msgid ""
 "cataloguing.pref#MarcFieldForCreatorId# . <br/><strong>NOTE:</strong> Use a "
 "dollar sign between field and subfield like 123$a."
-msgstr ""
-" .<br/><strong>NOTE :</strong> Utilisez un signe de dollar entre la zone et "
-"la sous-zone, par exemple 123$a."
+msgstr ".<br/><strong>NOTE :</strong> Mettre un signe de dollar entre la zone et la sous-zone, par exemple 123$a."
 
 # Cataloging > Record structure
 msgid ""
@@ -3110,17 +3036,17 @@ msgstr ""
 msgid ""
 "cataloguing.pref#MarcFieldForCreatorId# and record's creator name in MARC "
 "subfield"
-msgstr " et le prénom du créateur de la notice dans la sous-zone MARC"
+msgstr "et le nom du créateur de la notice dans la sous-zone MARC"
 
 # Cataloging > Record structure
 msgid ""
 "cataloguing.pref#MarcFieldForCreatorId# and record's last modifier name in "
 "MARC subfield"
-msgstr " et le nom du créateur de la notice dans la sous-zone MARC"
+msgstr "et le nom du dernier modificateur de la notice dans la sous-zone MARC"
 
 # Cataloging > Display
 msgid "cataloguing.pref#MergeReportFields# .<br />For example: '001,245ab,600'"
-msgstr " .<br />Par exemple, '001,245ab,600'"
+msgstr ".<br />Par exemple, '001,245ab,600'"
 
 # Cataloging > Display
 msgid ""
@@ -3168,7 +3094,7 @@ msgstr ""
 
 # Cataloging > Display
 msgid "cataloguing.pref#NotesToHide# <br />"
-msgstr " <br />"
+msgstr "<br />"
 
 # Cataloging > Display
 msgid "cataloguing.pref#NotesToHide# Don't show"
@@ -3220,8 +3146,7 @@ msgstr ""
 msgid ""
 "cataloguing.pref#OpacSuppression# <br />Restrict the suppression to IP "
 "addresses outside of the IP range"
-msgstr ""
-" <br />Restreindre la suppression aux adresses IP en dehors de l'intervalle"
+msgstr "<br />Masquer les notices seulement si l'adresse IP est en dehors de l'intervalle"
 
 # Cataloging > Display
 msgid "cataloguing.pref#OpacSuppression# Don't hide"
@@ -3241,9 +3166,7 @@ msgstr "une page d'explication (Notice bloquée)."
 msgid ""
 "cataloguing.pref#OpacSuppression# bibliographic records marked as suppressed "
 "from OPAC search results."
-msgstr ""
-" les notices bibliographiques supprimées dans les résultats de recherche à "
-"l'OPAC."
+msgstr "les notices bibliographiques masquées dans les résultats de recherche à l'OPAC."
 
 # Cataloging > Display
 msgid "cataloguing.pref#OpacSuppression# the 404 error page ('Not found')."
@@ -3314,11 +3237,11 @@ msgstr ""
 
 # Cataloging > Display
 msgid "cataloguing.pref#SeparateHoldings# Don't separate"
-msgstr " Ne pas séparer"
+msgstr "Ne pas séparer"
 
 # Cataloging > Display
 msgid "cataloguing.pref#SeparateHoldings# Separate"
-msgstr " Séparer"
+msgstr "Séparer"
 
 # Cataloging > Display
 msgid "cataloguing.pref#SeparateHoldings# holding library"
@@ -3699,26 +3622,22 @@ msgstr "Afficher"
 
 # Cataloging > Record structure
 msgid "cataloguing.pref#item-level_itypes# Use the item type of the"
-msgstr "Utiliser le type d'exemplaire de niveau"
+msgstr "Utiliser le type de document au niveau de"
 
 # Cataloging > Record structure
-#, fuzzy
 msgid ""
 "cataloguing.pref#item-level_itypes# as the authoritative item type (for "
 "determining circulation and fine rules, for displaying an item type icon on "
 "either opac detail or results page, etc)."
-msgstr ""
-"type de document de référence (pour déterminer les règles de circulation et "
-"d'amendes, l'affichage à l'OPAC des icones de type de document soit à "
-"l'affichage détaillée, soit sur la page des résultats de recherche, etc.)."
+msgstr "comme type de document de référence (pour déterminer les règles de circulation et d'amendes, l'affichage à l'OPAC des icones de type de document dans la notice détaillée et dans la page des résultats de recherche, etc.)."
 
 # Cataloging > Record structure
 msgid "cataloguing.pref#item-level_itypes# bibliographic record"
-msgstr " Notice bibliographique"
+msgstr "la notice bibliographique"
 
 # Cataloging > Record structure
 msgid "cataloguing.pref#item-level_itypes# specific item"
-msgstr "exemplaire"
+msgstr "l'exemplaire"
 
 # Cataloging > Record structure
 msgid ""
@@ -3731,7 +3650,7 @@ msgstr ""
 
 # Cataloging > Record structure
 msgid "cataloguing.pref#itemcallnumber# Map the MARC subfields"
-msgstr "Recopier les sous-zones MARC"
+msgstr "Copier les sous-zones MARC"
 
 # Cataloging > Record structure
 msgid ""
@@ -3740,11 +3659,7 @@ msgid ""
 "multiple subfields. The order of the subfields in the record will be "
 "preserved. For example: '082ab,092ab' will look in the 082$a and 082$b, then "
 "the 092$a and 092$b."
-msgstr ""
-" vers la cote de l'exemplaire. Entrer les zones, séparées par des virgules, "
-"pour les vérifier séquentiellement. Chaque zone peut avoir plusieurs sous-"
-"zones. L'ordre des sous-zones sera conservée. Par exemple : '082ab,092ab' "
-"regardera d'abord dans les zones 082$a et 082$b, puis 092$a et 092$b."
+msgstr "dans la cote de l'exemplaire. Entrer les zones séparées par des virgules pour les vérifier séquentiellement. Chaque zone peut avoir plusieurs sous-zones. L'ordre des sous-zones sera conservée. Par exemple : '082ab,092ab' regardera d'abord dans les zones 082$a et 082$b, puis 092$a et 092$b."
 
 # Cataloging > Record structure
 msgid "cataloguing.pref#marcflavour# Interpret and store MARC records in the"
@@ -4075,7 +3990,7 @@ msgstr "Interdire"
 msgid ""
 "circulation.pref#AllowItemsOnHoldCheckoutSIP# If allowed do not generate "
 "RESERVED warning."
-msgstr " Si autorisé, ne pas générer d'avertissement RESERVED."
+msgstr "Si permis, ne pas générer d'avertissement RESERVED."
 
 # Circulation > Checkout policy
 msgid ""
@@ -4092,9 +4007,7 @@ msgstr ""
 msgid ""
 "circulation.pref#AllowItemsOnHoldCheckoutSIP# checkouts of items reserved to "
 "someone else via SIP checkout messages."
-msgstr ""
-" le prêt d'exemplaires réservés à quelqu'un d'autre via les messages de prêt "
-"SIP."
+msgstr "le prêt d'exemplaires réservés à quelqu'un d'autre via les messages de prêt SIP."
 
 # Circulation > Checkout policy
 msgid "circulation.pref#AllowMultipleIssuesOnABiblio# Allow"
@@ -4177,12 +4090,7 @@ msgid ""
 "renewal blocks and renew a checkout when it would go over the renewal limit "
 "or be premature for the \"No renewal before\" setting in the circulation "
 "policy or has been scheduled for automatic renewal."
-msgstr ""
-" au personnel d'outrepasser manuellement les blocages de renouvellement et "
-"de renouveler un prêt lorsqu'il dépasserait la limite de renouvellement ou "
-"serait prématuré selon le paramètre \"Aucun renouvellement avant\" dans la "
-"politique de circulation ou qui a été programmé pour un renouvellement "
-"automatique."
+msgstr "au personnel d'outrepasser manuellement les blocages de renouvellement et de renouveler un prêt lorsqu'il dépasserait la limite de renouvellement ou serait prématuré selon le paramètre \"Aucun renouvellement avant\" dans la politique de circulation ou qui a été programmé pour un renouvellement automatique."
 
 # Circulation > Checkout policy
 msgid "circulation.pref#AllowRenewalOnHoldOverride# Allow"
@@ -4804,11 +4712,11 @@ msgstr "la bibliothèque propriétaire."
 
 # Circulation > Interface
 msgid "circulation.pref#CircSidebar# Activate"
-msgstr " Activer"
+msgstr "Afficher"
 
 # Circulation > Interface
 msgid "circulation.pref#CircSidebar# Deactivate"
-msgstr " Désactiver"
+msgstr "Masquer"
 
 # Circulation > Interface
 msgid ""
