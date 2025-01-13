@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 24.12.00.003\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-01-03 03:01+0000\n"
-"PO-Revision-Date: 2025-01-10 03:00+0000\n"
+"PO-Revision-Date: 2025-01-14 03:00+0000\n"
 "Last-Translator: Aude Charillon <aude.charillon@ptfs-europe.com>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: en-GB\n"
@@ -1352,9 +1352,9 @@ msgstr "Self issue help"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:97
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/modals/checkout.inc:6
-#, fuzzy, c-format
+#, c-format
 msgid "Self checkout"
-msgstr "Self issue help"
+msgstr "Self issue"
 
 #. %1$s:  INCLUDE 'patron-title.inc' patron = logged_in_user no_html = 1 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:116
@@ -7478,28 +7478,28 @@ msgstr "Editing issue note for %s &rsaquo; %s%s%sKoha online%s catalogue"
 #. %1$s:  title | html 
 #. %2$s:  author | html 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-issue-note.tt:26
-#, fuzzy, c-format
+#, c-format
 msgid "Editing checkout note for '%s' %s"
-msgstr "Editing issue note for %s %s"
+msgstr "Editing issue note for '%s' %s"
 
 #. %1$s:  IF not(Koha.Preference("AllowCheckoutNotes")) 
 #. %2$s:  ELSE 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-issue-note.tt:40
-#, fuzzy, c-format
+#, c-format
 msgid "%s Checkout notes have not been enabled. Please contact the library. %s "
 msgstr "%s Issue notes have not been enabled. Please contact the library. %s "
 
 #. %1$s:  title | html 
 #. %2$s:  author | html 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-issue-note.tt:40
-#, fuzzy, c-format
+#, c-format
 msgid "Editing checkout note for %s %s"
 msgstr "Editing issue note for %s %s"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-issue-note.tt:46
-#, fuzzy, c-format
+#, c-format
 msgid "Edit checkout note"
-msgstr "Issue note"
+msgstr "Edit issue note"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-issue-note.tt:48
 #, fuzzy, c-format
@@ -9174,9 +9174,9 @@ msgid "Never"
 msgstr "Never"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-privacy.tt:99
-#, fuzzy, c-format
+#, c-format
 msgid "This option will delete all previous checkout history immediately."
-msgstr "Whatever your privacy rule you choose, you can delete all your borrowing history immediately by clicking here. "
+msgstr "This option will delete all previous borrowing history immediately."
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-privacy.tt:122
 #, fuzzy, c-format
@@ -9218,13 +9218,12 @@ msgstr "You can delete all your borrowing and reservation history immediately by
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-privacy.tt:176
 #, c-format
 msgid "Immediately delete my checkout history. This action cannot be undone."
-msgstr ""
+msgstr "Immediately delete my borrowing history. This action cannot be undone."
 
 #. INPUT type=submit
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-privacy.tt:179
-#, fuzzy
 msgid "Delete checkout history"
-msgstr "View item's loan history"
+msgstr "Delete borrowing history"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-privacy.tt:184
 #, c-format
@@ -9239,7 +9238,7 @@ msgstr "Delete reservation history"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-privacy.tt:192
 #, c-format
 msgid "Immediately delete my checkout history & my hold history. This action cannot be undone."
-msgstr "Immediately delete my borrowing history & my reservation history. This action cannot be undone."
+msgstr "Immediately delete my borrowing history and my reservation history. This action cannot be undone."
 
 #. INPUT type=submit
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-privacy.tt:195
@@ -12906,7 +12905,7 @@ msgstr "Fines"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:357
 #, c-format
 msgid "Checkout note"
-msgstr "Checkout note"
+msgstr "Issue note"
 
 #. TH
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:358
@@ -12928,7 +12927,7 @@ msgstr "Click to view in Google Books"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:410
 #, c-format
 msgid "(On-site checkout)"
-msgstr "(On-site issue)"
+msgstr "(On-site loan)"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:416
 #, fuzzy, c-format
@@ -13725,7 +13724,7 @@ msgstr "Sorry, this self-issue station has lost authentication. Please contact t
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:203
 #, c-format
 msgid "You are accessing self-checkout from a different IP address! please log in again."
-msgstr "You are accessing self-issue from a different IP address! please log in again."
+msgstr "You are accessing self-issue from a different IP address! Please log in again."
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:211
 #, c-format
@@ -13811,9 +13810,9 @@ msgid "enter a barcode list, one barcode per line)%s:"
 msgstr ""
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:277
-#, fuzzy, c-format
+#, c-format
 msgid "multiple checkouts only,"
-msgstr "View item's loan history"
+msgstr "multiple loans only,"
 
 #. %1$s:  issues_count | html 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:314
@@ -13898,9 +13897,9 @@ msgid "%sYes%sNo%s "
 msgstr "%sYes%sNo%s "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:440
-#, fuzzy, c-format
+#, c-format
 msgid "Show your checkouts"
-msgstr "No loans"
+msgstr "Show your loans"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:443
 #, c-format
