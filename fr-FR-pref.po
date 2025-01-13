@@ -4,8 +4,8 @@ msgstr ""
 "Project-Id-Version: Koha 24.05.05.009\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:13-0300\n"
-"PO-Revision-Date: 2025-01-08 03:50+0000\n"
-"Last-Translator: mathsaby <mathsabypro@gmail.com>\n"
+"PO-Revision-Date: 2025-01-14 03:40+0000\n"
+"Last-Translator: grenier <aurelie.grenier@orleans-metropole.fr>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: fr-FR\n"
 "MIME-Version: 1.0\n"
@@ -3374,27 +3374,23 @@ msgstr "Les formats suivants pour la demande d'article sont supportés :"
 
 # Circulation > Return claims > ClaimReturnedLostValue
 # Circulation > Return claims
-#, fuzzy
 msgid "circulation.pref#AutoClaimReturnStatusOnCheckin# Automatically resolve the claim and change the resolution to the <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=RETURN_CLAIM_RESOLUTION\">RETURN_CLAIM_RESOLUTION</a> authorized value"
-msgstr "Utiliser la valeur autorisée <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOST\">LOST</a>"
+msgstr "circulation.pref#AutoClaimReturnStatusOnCheckin# Résoudre automatiquement la réclamation et changer la solution dans la valeur autorisée <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=RETURN_CLAIM_RESOLUTION\">RETURN_CLAIM_RESOLUTION</a>"
 
 # Circulation > Return claims > ClaimReturnedChargeFee
 # Circulation > Return claims
-#, fuzzy
 msgid "circulation.pref#AutoClaimReturnStatusOnCheckin# upon check in."
-msgstr " ."
+msgstr "circulation.pref#AutoClaimReturnStatusOnCheckin# au moment du retour."
 
 # Circulation > Return claims > ClaimReturnedLostValue
 # Circulation > Return claims
-#, fuzzy
 msgid "circulation.pref#AutoClaimReturnStatusOnCheckout# Automatically resolve the claim and change the resolution to the <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=RETURN_CLAIM_RESOLUTION\">RETURN_CLAIM_RESOLUTION</a> authorized value"
-msgstr "Utiliser la valeur autorisée <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOST\">LOST</a>"
+msgstr "circulation.pref#AutoClaimReturnStatusOnCheckout# Résoudre automatiquement la réclamation et changer la solution dans la valeur autorisée <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=RETURN_CLAIM_RESOLUTION\">RETURN_CLAIM_RESOLUTION</a>"
 
 # Circulation > Checkout policy > RecordStaffUserOnCheckout
 # Circulation > Interface
-#, fuzzy
 msgid "circulation.pref#AutoClaimReturnStatusOnCheckout# upon check out."
-msgstr "ne pas enregistrer"
+msgstr "circulation.pref#AutoClaimReturnStatusOnCheckout# au moment du prêt."
 
 # Circulation > Patron restrictions > AutoRemoveOverduesRestrictions
 # Circulation > Checkout policy
@@ -3497,13 +3493,11 @@ msgstr "Activer"
 
 # Circulation > Interface > AutoSwitchPatron
 # Circulation > Interface
-#, fuzzy
 msgid "circulation.pref#AutoSwitchPatron# This should not be enabled if you have overlapping patron cardnumbers and item barcodes."
-msgstr "Cette préférence ne devrait pas être activée si vous avez des codes à barres d'adhérents et de documents qui se chevauchent."
+msgstr "circulation.pref#AutoSwitchPatron# N'activez pas cette préférence si vous avez des numéros de cartes d'adhérents et des codes à barres d'exemplaires qui se chevauchent."
 
 # Circulation > Interface > AutoSwitchPatron
 # Circulation > Interface
-#, fuzzy
 msgid "circulation.pref#AutoSwitchPatron# the automatic redirection to another patron when a patron cardnumber is scanned instead of an item barcode."
 msgstr "la redirection automatique vers un autre adhérent si un code à barres d'adhérent a été scanné au lieu d'un document."
 
@@ -3854,21 +3848,20 @@ msgstr "jours après la date courante) lors du retour. Notez que ce délai doit 
 
 # Circulation > Checkout policy > RentalFeesCheckoutConfirmation
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#ConsiderLibraryHoursInCirculation# When checking out an hourly loan that will be due after the library closes,"
-msgstr "Au moment de prêter un exemplaire qui a des frais d'emprunt, "
+msgstr "Au moment de réaliser un prêt en heures qui expirera après la fermeture de la bibliothèque,"
 
 # Circulation > Checkout policy > ConsiderLibraryHoursInCirculation
 msgid "circulation.pref#ConsiderLibraryHoursInCirculation# do not consider the library's opening hours."
-msgstr ""
+msgstr "ne pas prendre en compte les heures d'ouverture de la bibliothèque."
 
 # Circulation > Checkout policy > ConsiderLibraryHoursInCirculation
 msgid "circulation.pref#ConsiderLibraryHoursInCirculation# extend the loan period and set the checkout to be due at the library's open time."
-msgstr ""
+msgstr "étendre la période de prêt et paramétrer le retour pendant les heures d'ouverture de la bibliothèque."
 
 # Circulation > Checkout policy > ConsiderLibraryHoursInCirculation
 msgid "circulation.pref#ConsiderLibraryHoursInCirculation# shorten the loan period and set the checkout to be due at the library's close time."
-msgstr ""
+msgstr "raccourcir la période de prêt et paramétrer le retour au moment de la fermeture de la bibliothèque."
 
 # Circulation > Checkout policy > ConsiderOnSiteCheckoutsAsNormalCheckouts
 # Circulation > Checkout policy
@@ -4041,55 +4034,47 @@ msgstr "quand les exemplaires sont en retard depuis plus de"
 
 # Circulation > Checkout policy > DefaultLongOverdueSkipLostStatuses
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>"
-msgstr "."
+msgstr "circulation.pref#DefaultLongOverduePatronCategories# <br>"
 
 # Circulation > Checkout policy > DefaultLongOverdueChargeValue
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>(Used when the longoverdue.pl script is called without the --category parameter)"
-msgstr "<br>(Utilisé quand le script longoverdue.pl est appelé sans le paramètre --charge)"
+msgstr "<br>(Utilisé quand le script longoverdue.pl est appelé sans le paramètre --category)"
 
 # Circulation > Checkout policy > DefaultLongOverdueChargeValue
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>(Used when the longoverdue.pl script is called without the --skip-category parameter)"
-msgstr "<br>(Utilisé quand le script longoverdue.pl est appelé sans le paramètre --charge)"
+msgstr "<br>(Utilisé quand le script longoverdue.pl est appelé sans le paramètre --skip-category)"
 
 # Circulation > Checkout policy > DefaultLongOverdueChargeValue
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverduePatronCategories# <br><strong>NOTE:</strong> This system preference requires the <code>misc/cronjobs/longoverdue.pl</code> cronjob. Ask your system administrator to schedule it."
 msgstr "<br><strong>NOTE :</strong> Cette préférence système requiert le cronjob <code>misc/cronjobs/longoverdue.pl</code>. Demandez à votre administrateur système de le planifier."
 
 # Circulation > Checkout policy > DefaultLongOverdueChargeValue
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>Leave this field empty if you want to process overdues for all patron categories."
-msgstr "<br>Laisser vide si vous ne voulez pas faire payer les exemplaires perdus aux adhérents."
+msgstr "<br>Laisser vide si vous voulez gérer les retards pour toutes les catégories d'adhérents."
 
 # Circulation > Checkout policy > DefaultLongOverduePatronCategories
 msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>WARNING - This preference overrides the DefaultLongOverduePatronCategories preference, so the DefaultLongOverduePatronCategories filter will not take effect."
-msgstr ""
+msgstr "<br>ATTENTION - Cette préférence outrepasse la préférence DefaultLongOverduePatronCategories, par conséquent le filtre DefaultLongOverduePatronCategories n'aura pas d'effet."
 
 # Circulation > Checkout policy > DefaultLongOverdueLostValue
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>WARNING — This preference will be active only if DefaultLongOverdueSkipPatronCategories is empty."
-msgstr "<br>Attention : Ces préférences activent le processus de traitement automatique des pertes d'exemplaire. Laissez ces champs vides si vous ne voulez pas activer cette fonctionnalité."
+msgstr "<br>ATTENTION - Cette préférence ne sera active que si DefaultLongOverdueSkipPatronCategories est vide."
 
 # Circulation > Checkout policy > DefaultLongOverdueLostValue
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverduePatronCategories# Set the default patron categories to <i>not</i> receive overdues to"
-msgstr "Par défaut, fixer la valeur de LOST à"
+msgstr "Paramétrer les catégories d'adhérent par défaut pour <i>ne pas</i>recevoir de relances pour"
 
 # Circulation > Checkout policy > DefaultLongOverdueLostValue
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverduePatronCategories# Set the default patron categories to receive overdues to"
-msgstr "Par défaut, fixer la valeur de LOST à"
+msgstr "Paramétrer les catégories d'adhérent par défaut pour recevoir des relances pour"
 
 # Circulation > Checkout policy > DefaultLongOverdueSkipLostStatuses
 # Circulation > Checkout policy
@@ -4133,21 +4118,18 @@ msgstr "pour quitter le compte de l'adhérent courant sur l'écran de circulatio
 
 # Circulation > Holds policy > DisplayMultiPlaceHold
 # Circulation > Holds policy
-#, fuzzy
 msgid "circulation.pref#DisplayMultiItemHolds# Don't enable"
 msgstr "Ne pas activer"
 
 # Circulation > Holds policy > DisplayMultiPlaceHold
 # Circulation > Holds policy
-#, fuzzy
 msgid "circulation.pref#DisplayMultiItemHolds# Enable"
 msgstr "Activer"
 
 # Circulation > Holds policy > DisplayMultiPlaceHold
 # Circulation > Holds policy
-#, fuzzy
 msgid "circulation.pref#DisplayMultiItemHolds# the ability to place holds on different items at the same time in staff interface and OPAC."
-msgstr "la possibilité de placer des réservations sur plusieurs notices bibliographiques à partir des résultats de recherche"
+msgstr "la possibilité de faire des réservations sur plusieurs exemplaires à la fois dans l'interface professionnelle et à l'OPAC"
 
 # Circulation > Holds policy > DisplayMultiPlaceHold
 # Circulation > Holds policy
@@ -5345,9 +5327,8 @@ msgstr "le retour d'exemplaires par les adhérents via le système de prêt en l
 
 # Circulation > Batch checkout > BatchCheckoutsValidCategories
 # Circulation > Batch checkout
-#, fuzzy
 msgid "circulation.pref#SCOBatchCheckoutsValidCategories# Patron categories allowed to check out in a batch while logged into the self checkout system:"
-msgstr "Les catégories d'adhérents autorisées à faire des prêts par lot :"
+msgstr "Les catégories d'adhérents autorisées à faire des prêts par lot une fois connectées au système d'auto-prêt :"
 
 # Circulation > Interface > ShowAllCheckins
 # Circulation > Interface
@@ -5952,23 +5933,21 @@ msgstr "_BLANK_: FIC - un exemplaire sans localisation sera mis à jour avec la 
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateItemLostStatusWhenPaid# Update item status to"
-msgstr "Exemples :<br/>"
+msgstr "Mettre à jour le statut de l'exemplaire à"
 
 # Circulation > Checkout policy > MarkLostItemsAsReturned
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#UpdateItemLostStatusWhenPaid# when the outstanding balance is paid."
-msgstr "lors du catalogage d'un exemplaire"
+msgstr "quand le montant à recouvrer est payé."
 
 # Circulation > Checkout policy > UpdateItemLostStatusWhenWriteoff
 msgid "circulation.pref#UpdateItemLostStatusWhenWriteoff# Update item status to"
-msgstr ""
+msgstr "Mettre à jour le statut de l'exemplaire à"
 
 # Circulation > Checkout policy > UpdateItemLostStatusWhenWriteoff
 msgid "circulation.pref#UpdateItemLostStatusWhenWriteoff# when the outstanding balance is written off."
-msgstr ""
+msgstr "quand le montant à recouvrer est annulé."
 
 # Circulation > Holds policy > UpdateItemWhenLostFromHoldList
 # Circulation > Holds policy
@@ -6109,9 +6088,8 @@ msgstr "Utiliser"
 
 # Circulation > Interface > UseCirculationDesks
 # Circulation > Interface
-#, fuzzy
 msgid "circulation.pref#UseCirculationDesks# circulation desks."
-msgstr "les banques de prêt en Circulation."
+msgstr "circulation.pref#UseCirculationDesks# banques."
 
 # Circulation > Course reserves > UseCourseReserves
 # Circulation > Course reserves
@@ -6192,21 +6170,18 @@ msgstr "les bibliothécaires qu'il y a des réservations en attente pour l'adhé
 
 # Circulation > Interface > WaitingNotifyAtCheckin
 # Circulation > Interface
-#, fuzzy
 msgid "circulation.pref#WaitingNotifyAtCheckout# Don't notify"
 msgstr "Ne pas avertir"
 
 # Circulation > Interface > WaitingNotifyAtCheckin
 # Circulation > Interface
-#, fuzzy
 msgid "circulation.pref#WaitingNotifyAtCheckout# Notify"
 msgstr "Avertir"
 
 # Circulation > Interface > WaitingNotifyAtCheckin
 # Circulation > Interface
-#, fuzzy
 msgid "circulation.pref#WaitingNotifyAtCheckout# librarians of waiting holds for the patron whose items they are checking out."
-msgstr "les bibliothécaires qu'il y a des réservations en attente pour l'adhérent au moment ou celui-ci fait un retour."
+msgstr "les bibliothécaires qu'il y a des réservations en attente pour l'adhérent au moment où ils lui font un prêt."
 
 # Circulation > Self check-out module > WebBasedSelfCheck
 # Circulation > Self check-out module
@@ -7558,7 +7533,6 @@ msgstr "Montrer"
 
 # Enhanced content > Syndetics > SyndeticsSeries
 # Enhanced content > Syndetics
-#, fuzzy
 msgid "enhanced_content.pref#SyndeticsSeries# information on other titles in a series from Syndetics on the record detail pages on the OPAC."
 msgstr "les informations sur les autres livres d'une collection de Syndetics, sur les pages de détail à l'OPAC."
 
@@ -8249,9 +8223,8 @@ msgstr "Journaliser"
 
 # Logging > Logging > BorrowersLog
 # Logging > Logging
-#, fuzzy
 msgid "logs.pref#BorrowersLog# changes to patron records and patron restrictions."
-msgstr "les modifications des adhérents."
+msgstr "modifications au notices d'adhérents et aux suspensions."
 
 # Logging > Logging > CataloguingLog
 # Logging > Logging
@@ -8809,65 +8782,56 @@ msgstr "les informations relatives à l'acquisition des exemplaires sur la page 
 
 # OPAC > Features > OPACAuthorIdentifiersAndInformation
 msgid "opac.pref#OPACAuthorIdentifiersAndInformation# <strong>NOTE:</strong> Identifiers for authors and contributors - valid codes to use in the source subfield (024$2) are currently: orcid (ORCID), scopus (ScopusID), loop (Loop ID), rid (Publons ID), and viaf (VIAF ID)."
-msgstr ""
+msgstr "<strong>NOTE</strong>Identifiants pour les auteurs et les contributeurs - les codes valides à utiliser dans le sous-champ source (024$2) sont actuellement : orcid (ORCID), scopus (ScopusID), loop (Loop ID), rid (Publons ID), et viaf (VIAF ID)."
 
 # OPAC > Features > OPACAuthorIdentifiers
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OPACAuthorIdentifiersAndInformation# Activity (372$a$s$t)"
-msgstr "Afficher"
+msgstr "Activité (372$a$s$t)"
 
 # OPAC > Features > OPACAuthorIdentifiers
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OPACAuthorIdentifiersAndInformation# Address (371$a$b$d$e)"
-msgstr "Ne pas afficher"
+msgstr "Adresse (371$a$b$d$e)"
 
 # OPAC > Features > OPACAuthorIdentifiersAndInformation
 msgid "opac.pref#OPACAuthorIdentifiersAndInformation# Associated group (373$a$s$t$u$v$0)"
-msgstr ""
+msgstr "Groupe associé (373$a$s$t$u$v$0)"
 
 # OPAC > Features > OPACAuthorIdentifiers
 # OPAC > Appearance
-#, fuzzy
 msgid "opac.pref#OPACAuthorIdentifiersAndInformation# Display this information about authors and contributors on OPAC detail pages:"
-msgstr "les identifiants des auteurs et contributeurs dans les pages de détail à l'OPAC."
+msgstr "Afficher cette information à propos des auteurs et des contributeurs sur les pages de détails de l'OPAC :"
 
 # OPAC > Features > OPACAuthorIdentifiers
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OPACAuthorIdentifiersAndInformation# Electronic mail address (371$m)"
-msgstr "Ne pas afficher"
+msgstr "Adresse courriel (371$m)"
 
 # OPAC > Features > OPACAuthorIdentifiers
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OPACAuthorIdentifiersAndInformation# Identifiers (024$2$a)"
-msgstr "Afficher"
+msgstr "Identifiants (024$2$a)"
 
 # OPAC > Features > OPACAuthorIdentifiers
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OPACAuthorIdentifiersAndInformation# Occupation (374$a$s$t$u$v$0)"
-msgstr "Ne pas afficher"
+msgstr "Occupation (374$a$s$t$u$v$0)"
 
 # OPAC > Features > OPACAuthorIdentifiers
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OPACAuthorIdentifiersAndInformation# Place of birth (370$a)"
-msgstr "Ne pas afficher"
+msgstr "Lieu de naissance (370$a)"
 
 # OPAC > Features > OPACAuthorIdentifiers
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OPACAuthorIdentifiersAndInformation# Place of death (370$b)"
-msgstr "Ne pas afficher"
+msgstr "Lieu du décès (370$b)"
 
 # OPAC > Features > OPACAuthorIdentifiers
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OPACAuthorIdentifiersAndInformation# URI (371$u)"
-msgstr "Afficher"
+msgstr "URI (371$u)"
 
 # OPAC > Appearance > OPACBaseURL
 # OPAC > Appearance
@@ -8961,7 +8925,6 @@ msgstr "comme thème de secours à l'OPAC"
 
 # OPAC > Policy > OPACFineNoRenewals
 # OPAC > Policy
-#, fuzzy
 msgid "opac.pref#OPACFineNoRenewals# Only allow patrons to renew their own checkouts on the OPAC if they have less than"
 msgstr "N'autoriser les adhérents à renouveler leurs prêts à l'OPAC que s'ils ont moins de"
 
@@ -10111,7 +10074,6 @@ msgstr "Ne pas autoriser"
 
 # OPAC > Policy > OpacRenewalAllowed
 # OPAC > Policy
-#, fuzzy
 msgid "opac.pref#OpacRenewalAllowed# patrons to renew their own checkouts on the OPAC."
 msgstr "les adhérents à renouveler eux-mêmes leurs emprunts à l'OPAC."
 
@@ -10792,7 +10754,6 @@ msgstr "Ne pas permettre"
 
 # OPAC > Privacy > opacreadinghistory
 # OPAC > Privacy
-#, fuzzy
 msgid "opac.pref#opacreadinghistory# patrons to see what items they have checked out in the past."
 msgstr "aux adhérents de voir l'historique de leurs prêts."
 
@@ -12044,7 +12005,7 @@ msgstr "Définissez un nom d'utilisateur / identifiant"
 
 # Patrons > Notices and notifications > SMSSendUsername
 msgid "patrons.pref#SMSSendUsername# If the SMS::Send driver requires more options than just username/login and password, enter them here as YAML key/value pairs:"
-msgstr ""
+msgstr "Si le fournisseur de SMS demande plus d'options que juste un identifiant et un mot de passe, saisissez ces informations ici sous forme de paires de valeurs/clés YAML :"
 
 # Patrons > Notices and notifications > SMSSendUsername
 # Patrons > Notices and notifications
@@ -12182,9 +12143,8 @@ msgstr "automatiquement au champ numéro de carte le prochain plus grand numéro
 
 # Patrons > Patron relationships > borrowerRelationship
 # Patrons > Patron relationships
-#, fuzzy
 msgid "patrons.pref#borrowerRelationship# (input multiple choices separated by |, leave a | at the end to allow for librarians to leave it blank)."
-msgstr "patrons.pref#borrowerRelationship# (saisir les différents choix séparés par |)."
+msgstr "patrons.pref#borrowerRelationship# (saisissez des choix multiples séparés par |, laissez un | à la fin pour permettre aux bibliothécaires de le laisser vide)."
 
 # Patrons > Patron relationships > borrowerRelationship
 # Patrons > Patron relationships
@@ -12203,9 +12163,8 @@ msgstr "Ne pas autoriser"
 
 # Patrons > General > intranetreadinghistory
 # Patrons > General
-#, fuzzy
 msgid "patrons.pref#intranetreadinghistory# staff to access a patron's checkout history (checkout history is still stored, regardless of staff being allowed access or not)."
-msgstr "les bibliothécaires à accéder à l'historique de prêts et de réservations des adhérents (l'historique des prêts est toujours enregistré, que les bibliothécaires y aient accès ou pas)."
+msgstr "patrons.pref#intranetreadinghistory# au personnel d'accéder à l'historique de prêt de l'adhérent (l'historique de prêt est toujours conservé, que le personnel soit autorisé à y accéder ou non)."
 
 # Patrons > Security > minPasswordLength
 # Patrons > Security
@@ -12446,9 +12405,8 @@ msgstr "la navigation dans les résultats de recherche vers la notice détaillé
 
 # Searching > Results display > DisplayLibraryFacets
 # Searching > Results display
-#, fuzzy
 msgid "searching.pref#DisplayLibraryFacets# (Zebra only)."
-msgstr "de la bibliothèque de rattachement"
+msgstr "(uniquement pour Zebra)."
 
 # Searching > Results display > DisplayLibraryFacets
 # Searching > Results display
@@ -14226,49 +14184,41 @@ msgstr "Identifier les enregistrements de ce site avec le préfixe"
 
 # Web services > REST API > RESTBasicAuth
 # Web services > REST API
-#, fuzzy
 msgid "web_services.pref#RESTAPIRenewalBranch# 'APIRenew'"
-msgstr "Activer"
+msgstr "'APIRenew'"
 
 # Web services
 # Web services > REST API
-#, fuzzy
 msgid "web_services.pref#RESTAPIRenewalBranch# NULL"
-msgstr "REST API"
+msgstr "NULL"
 
 # Web services > REST API > RESTBasicAuth
 # Web services > REST API
-#, fuzzy
 msgid "web_services.pref#RESTAPIRenewalBranch# Use"
-msgstr "Désactiver"
+msgstr "Utiliser"
 
 # OPAC > Policy > OpacRenewalBranch
 # OPAC > Policy
-#, fuzzy
 msgid "web_services.pref#RESTAPIRenewalBranch# as branchcode to store in the statistics table."
 msgstr "comme code de site (branchcode) à stocker dans la table des statistiques (statistics)."
 
 # OPAC > Policy > OpacRenewalBranch
 # OPAC > Policy
-#, fuzzy
 msgid "web_services.pref#RESTAPIRenewalBranch# the item's home library"
 msgstr "le site de rattachement de l'exemplaire"
 
 # Web services > REST API > RESTPublicAPI
 # Web services > REST API
-#, fuzzy
 msgid "web_services.pref#RESTAPIRenewalBranch# the library of the API user"
-msgstr "l'espace de nom /public de l'API."
+msgstr "le site de l'utilisateur API"
 
 # OPAC > Policy > OpacRenewalBranch
 # OPAC > Policy
-#, fuzzy
 msgid "web_services.pref#RESTAPIRenewalBranch# the library the item was checked out from"
 msgstr "le site dans lequel l'exemplaire a été prêté"
 
 # OPAC > Policy > OpacRenewalBranch
 # OPAC > Policy
-#, fuzzy
 msgid "web_services.pref#RESTAPIRenewalBranch# the patron's home library"
 msgstr "le site de rattachement de l'adhérent"
 
