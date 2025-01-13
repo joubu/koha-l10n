@@ -4,8 +4,8 @@ msgstr ""
 "Project-Id-Version: Koha 24.12.00.003\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-01-11 03:02+0000\n"
-"PO-Revision-Date: 2024-12-20 03:00+0000\n"
-"Last-Translator: mathsaby <mathsabypro@gmail.com>\n"
+"PO-Revision-Date: 2025-01-14 03:00+0000\n"
+"Last-Translator: grenier <aurelie.grenier@orleans-metropole.fr>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: fr-FR\n"
 "MIME-Version: 1.0\n"
@@ -198,7 +198,7 @@ msgstr "gemshorn"
 
 #: Koha/CodeList/Unimarc/MediumOfPerformance.pm:84
 msgid "hornpipe"
-msgstr "hornpipe"
+msgstr "cor"
 
 #: Koha/CodeList/Unimarc/MediumOfPerformance.pm:85
 msgid "mouth organ"
@@ -1552,28 +1552,30 @@ msgid ""
 "These commands are only suggestions. They are not a replacement for the database update scripts run during installations and updates.\n"
 "Review the database, the atomic update files and the table definitions in kohastructure.sql before running any of the commands below:"
 msgstr ""
+"Ces commandes ne sont que des suggestions. Elles ne sont pas un remplacement pour les scripts de mise à jour de la base de données pendant les installations et les mises à jour. \n"
+"Revoyez la base de données, les fichiers de mise à jour du noyau et les définitions des tables dans kohastructure.sql avant de lancer l'une des commandes ci-dessous :"
 
 #: Koha/Database/Auditor.pm:84
 msgid "Warning!"
-msgstr ""
+msgstr "Attention !"
 
 #: Koha/Database/Auditor.pm:88
 msgid "The installed database schema is correct."
-msgstr ""
+msgstr "Le schéma de la base de données installée est correct."
 
 #: Koha/Database/Auditor.pm:89
 msgid "All is well"
-msgstr ""
+msgstr "Tout va bien"
 
 #: Koha/Database/Auditor.pm:111
 #, perl-format
 msgid "Parsing schema for database %s\n"
-msgstr ""
+msgstr "Schéma d'analyse syntaxique pour la base de données%s\n"
 
 #: Koha/Database/Auditor.pm:151
 #, perl-format
 msgid "Parsing schema for file %s\n"
-msgstr ""
+msgstr "Schéma d'analyse syntaxique pour le fichier%s\n"
 
 #: Koha/Database/Columns.pm:64
 msgid "Basket ID (internal)"
@@ -2889,15 +2891,15 @@ msgstr "Planification par {type} pour '{fund}'"
 #, perl-brace-format
 msgid "There is an item attached to this record. You must delete all items before deleting this record"
 msgid_plural "There are {count} items attached to this record. You must delete all items before deleting this record"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Il y a un exemplaire rattaché à cette notice. Vous devez supprimer tous les exemplaires avant de supprimer cette notice"
+msgstr[1] "Il y a {count} exemplaires rattachés à cette notice. Vous devez supprimer tous les exemplaires avant de supprimer cette notice"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/cat-toolbar.inc:138
 #, perl-brace-format
 msgid "There is a subscription attached to this record. You must delete all subscriptions before deleting this record"
 msgid_plural "There are {subscriptions_count} subscriptions attached to this record. You must delete all subscriptions before deleting this record"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Il y a un abonnement rattaché à cette notice. Vous devez supprimer tous les abonnements avant de supprimer cette notice"
+msgstr[1] "Il y a {subscriptions_count} abonnements rattachés à cette notice. Vous devez supprimer tous les abonnements avant de supprimer cette notice"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/country-list.inc:2
 msgid "Afghanistan"
@@ -4582,7 +4584,7 @@ msgstr "Suspension"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/restriction-types.inc:8
 msgid "Discharge"
-msgstr "Quitus"
+msgstr "Décharge"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/virtualshelves-toolbar.inc:20
 msgid "Are you sure you want to delete this list?"
@@ -7697,9 +7699,9 @@ msgid "Patron lists"
 msgstr "Listes d'adhérents"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/patron_lists/list.tt:48
-#, fuzzy, perl-brace-format
+#, perl-brace-format
 msgid "Add patrons to '{patron_list_name}'"
-msgstr "Modifier la liste d'adhérents '{list_name}'"
+msgstr "Ajouter des adhérents à '{patron_list_name}'"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/patroncards/edit-batch.tt:9
 msgid "Edit patron card batch"
@@ -7910,9 +7912,9 @@ msgid "Create from SQL"
 msgstr "Créer à partir de SQL"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/guided_reports_start.tt:31
-#, fuzzy, perl-brace-format
+#, perl-brace-format
 msgid "Show report {reportname} ({id})"
-msgstr "Rapport {reportname} ({id})"
+msgstr "Afficher le rapport {reportname} ({id})"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/guided_reports_start.tt:32
 msgid "SQL view"
@@ -7954,7 +7956,7 @@ msgstr "Construire un rapport, étape 6 sur 6 : Choisir le tri"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/guided_reports_start.tt:396
 msgid "Are you sure you want to delete this report?"
-msgstr "Voulez-vous vraiment supprimer ce rapport?"
+msgstr "Voulez-vous vraiment supprimer ce rapport ?"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/issues_avg_stats.tt:8
 msgid "Average loan time"
@@ -9115,7 +9117,7 @@ msgstr "Autre :"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:801
 #, perl-brace-format
 msgid "{renewals_left} of {renewals_allowed} renewals remaining"
-msgstr ""
+msgstr "{renewals_left} sur {renewals_allowed} renouvellements restants"
 
 #~ msgid "Biblioitem number"
 #~ msgstr "Biblionumber"
