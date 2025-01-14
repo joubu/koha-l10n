@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 24.11.01.000\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-12-13 03:07+0000\n"
-"PO-Revision-Date: 2025-01-14 03:06+0000\n"
+"PO-Revision-Date: 2025-01-15 03:07+0000\n"
 "Last-Translator: Aude Charillon <aude.charillon@ptfs-europe.com>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: en-GB\n"
@@ -4556,7 +4556,7 @@ msgstr "Image not imported because this user does not exist in the database. %s"
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/batch_biblio_record_deletion.inc:34
 #, c-format
 msgid "At least one item is checked out on bibliographic record %s."
-msgstr "At least one item is checked out on bibliographic record %s."
+msgstr "At least one item is issued on bibliographic record %s."
 
 #. %1$s:  m.biblionumber | html 
 #. %2$s:  m.reserve_id | html 
@@ -4710,7 +4710,7 @@ msgstr "No Item with barcode: %s"
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/batch_item_record_deletion.inc:46
 #, c-format
 msgid "Item is checked out"
-msgstr "Item is issued"
+msgstr "Item is on loan"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/batch_item_record_deletion.inc:47
 #, c-format
@@ -7759,7 +7759,7 @@ msgstr ""
 #: koha-tmpl/intranet-tmpl/prog/en/includes/checkouts-table.inc:103
 #, c-format
 msgid "Patron has nothing checked out."
-msgstr "User has nothing issued."
+msgstr "User has nothing on loan."
 
 #. I
 #: koha-tmpl/intranet-tmpl/prog/en/includes/circ-menu.inc:17
@@ -10560,7 +10560,7 @@ msgstr "Availability"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/moredetail.tt:185
 #, c-format
 msgid "Checked out to %s"
-msgstr "Checked out to %s"
+msgstr "On loan to %s"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:90
@@ -15548,9 +15548,9 @@ msgid "No matching item could be found"
 msgstr "Action if matching record found:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/renew_strings.inc:5
-#, fuzzy, c-format
+#, c-format
 msgid "Item is not checked out"
-msgstr "Item not issued."
+msgstr "Item is not on loan"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/renew_strings.inc:7
 #, fuzzy, c-format
@@ -15711,7 +15711,7 @@ msgstr "Inactive"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/reports-home.tt:89
 #, c-format
 msgid "Patrons who haven't checked out"
-msgstr "Users who haven't borrowed"
+msgstr "Users who haven't borrowed anything"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/reports-menu.inc:47
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/catalogue_out.tt:29
@@ -30067,9 +30067,9 @@ msgstr ""
 #. %16$s:  IF ( loo.new_subfield ) 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_subfields_structure.tt:105
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marc_subfields_structure.tt:100
-#, fuzzy, c-format
+#, c-format
 msgid "%s%s %s %s AT %s %% %s %s %s %s%s %s %s %s %s %s %s "
-msgstr "%s %s %s ಶೀರ್ಷಿಕೆ ಇಲ್ಲ %s %s%s,%s %s %s %s %s %s %s %s %s %s %s %s %s %s %s  "
+msgstr "%s%s %s %s AT %s %% %s %s %s %s%s %s %s %s %s %s %s "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_subfields_structure.tt:140
 #, fuzzy, c-format
@@ -30343,9 +30343,9 @@ msgstr "Modify a city"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/matching-rules.tt:508
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/matching-rules.tt:542
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/matching-rules.tt:567
-#, fuzzy, c-format
+#, c-format
 msgid "Tag: "
-msgstr "Tag: %s"
+msgstr "Tag: "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:167
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authorised_values.tt:170
@@ -30361,9 +30361,9 @@ msgstr "(if you select a value here, the indicators will be limited to the autho
 
 #. %1$s:  authtypecode | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:208
-#, fuzzy, c-format
+#, c-format
 msgid "Create authority framework for %s using "
-msgstr "Select an authority framework"
+msgstr "Create authority framework for %s using "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/auth_tag_structure.tt:228
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marctagstructure.tt:219
@@ -30596,9 +30596,9 @@ msgstr "Library transfer limits"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/debit_types.tt:207
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/itemtypes.tt:508
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/patron-attr-types.tt:346
-#, fuzzy, c-format
+#, c-format
 msgid "%s library limitations"
-msgstr "restored, imitation"
+msgstr "%s library limitations"
 
 #. For the first occurrence,
 #. %1$s:  loo.branches.size | html 
@@ -30607,17 +30607,17 @@ msgstr "restored, imitation"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/debit_types.tt:209
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/itemtypes.tt:510
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/patron-attr-types.tt:348
-#, fuzzy, c-format
+#, c-format
 msgid "%s library limitation"
-msgstr "restored, imitation"
+msgstr "%s library limitation"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authorised_values.tt:328
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:747
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/debit_types.tt:212
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/itemtypes.tt:514
-#, fuzzy, c-format
+#, c-format
 msgid "No limitation"
-msgstr "%s No title %s %s "
+msgstr "No limitation"
 
 #. %1$s:  category.category_name | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authorised_values.tt:347
@@ -30632,9 +30632,9 @@ msgstr "Add a new authorised value"
 
 #. %1$s:  category.category_name | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authorised_values.tt:358
-#, fuzzy, c-format
+#, c-format
 msgid "Delete category '%s' "
-msgstr "Delete user %s %s "
+msgstr "Delete category '%s' "
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authorised_values.tt:406
@@ -31056,9 +31056,9 @@ msgstr ""
 
 #. %1$s:  authority_type.authtypetext | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authtypes.tt:236
-#, fuzzy, c-format
+#, c-format
 msgid "Export %s authority type"
-msgstr "New authority type"
+msgstr "Export %s authority type"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authtypes.tt:244
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/biblio_framework.tt:212
@@ -31464,15 +31464,15 @@ msgstr "This record cannot be deleted, at least one item is currently issued."
 #. %1$s:  m.data.patrons_count | html 
 #. %2$s:  m.data.items_count | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/branches.tt:101
-#, fuzzy, c-format
+#, c-format
 msgid "(%s patrons and %s items)."
-msgstr "User has %s overdue item(s)."
+msgstr "(%s users and %s items)."
 
 #. %1$s:  m.data.patrons_count | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/branches.tt:103
-#, fuzzy, c-format
+#, c-format
 msgid "(%s patrons)."
-msgstr "Add user(s)"
+msgstr "(%s users)."
 
 #. %1$s:  m.data.items_count | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/branches.tt:105
@@ -31837,9 +31837,9 @@ msgstr "Saturday"
 #. %1$s:  library.branchname | html 
 #. %2$s:  library.branchcode | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/branches.tt:400
-#, fuzzy, c-format
+#, c-format
 msgid "Are you sure you want to delete %s (%s)?"
-msgstr "Are you sure you want to delete this list?"
+msgstr "Are you sure you want to delete %s (%s)?"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/branches.tt:422
 #, c-format
@@ -31925,9 +31925,9 @@ msgid "New cash register"
 msgstr "New printer"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/cash_registers.tt:76
-#, fuzzy, c-format
+#, c-format
 msgid "Cash register added successfully."
-msgstr "%s users have been successfully deleted"
+msgstr "Cash register added successfully."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/cash_registers.tt:78
 #, fuzzy, c-format
@@ -31997,9 +31997,9 @@ msgstr "Default"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/cash_registers.tt:207
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/restrictions.tt:232
-#, fuzzy, c-format
+#, c-format
 msgid "Make default"
-msgstr "%s (default)"
+msgstr "Make default"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/cash_registers.tt:214
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/credit_types.tt:209
@@ -32104,9 +32104,9 @@ msgstr "3 months"
 #. %1$s:  ELSE 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:154
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:156
-#, fuzzy, c-format
+#, c-format
 msgid "months %s "
-msgstr "3 months"
+msgstr "months %s "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:160
 #: koha-tmpl/intranet-tmpl/prog/en/modules/onboarding/onboardingstep2.tt:130
@@ -32295,9 +32295,9 @@ msgid "Follow system preference OpacPasswordChange (disabled)"
 msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:308
-#, fuzzy, c-format
+#, c-format
 msgid "Minimum password length:"
-msgstr "Minimum password length: %s"
+msgstr "Minimum password length:"
 
 #. %1$s:  Koha.Preference('minPasswordLength') | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:310
@@ -32605,9 +32605,9 @@ msgstr "This category is used %s times"
 #. %5$s:  END 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:534
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:666
-#, fuzzy, c-format
+#, c-format
 msgid "%s %s months %s until %s %s "
-msgstr "%s %s Not reserved %s %s "
+msgstr "%s %s months %s until %s %s "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:546
 #, fuzzy, c-format
@@ -32618,9 +32618,9 @@ msgstr "Forgive overdue charges"
 #. %2$s:  ELSE 
 #. %3$s:  END 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:547
-#, fuzzy, c-format
+#, c-format
 msgid "%sHidden by default%sShown%s"
-msgstr "Hidden by default"
+msgstr "%sHidden by default%sShown%s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:547
 #, c-format
@@ -32654,9 +32654,9 @@ msgstr "Delete this Tag"
 #. %1$s:  IF searchfield 
 #. %2$s:  searchfield | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:611
-#, fuzzy, c-format
+#, c-format
 msgid "%s You searched for %s"
-msgstr "Results of search for '%s'"
+msgstr "%s You searched for %s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:620
 #, c-format
@@ -32752,9 +32752,9 @@ msgstr ""
 #. %3$s:  END 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:763
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:765
-#, fuzzy, c-format
+#, c-format
 msgid "%s Yes %s No %s"
-msgstr "%s %s %s %s ಇವರಿಂದ "
+msgstr "%s Yes %s No %s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:807
 #, fuzzy, c-format
@@ -32783,9 +32783,9 @@ msgid "Configuration okay"
 msgstr "configuration file."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/checkmarc.tt:44
-#, fuzzy, c-format
+#, c-format
 msgid "You don't have errors in your MARC configuration "
-msgstr "You have %s error(s) in your MARC configuration. Please fix them before using Koha"
+msgstr "You don't have errors in your MARC configuration "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/checkmarc.tt:51
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/classsources.tt:319
@@ -33168,9 +33168,9 @@ msgstr "Country"
 #. %1$s:  city_name_filter | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/cities.tt:182
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/desks.tt:178
-#, fuzzy, c-format
+#, c-format
 msgid "Searching: %s"
-msgstr "Searching"
+msgstr "Searching: %s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/cities.tt:191
 #, c-format
@@ -33428,9 +33428,9 @@ msgstr "Circulation and fines rules"
 #. %6$s:  Branches.GetName( tobranch ) | html 
 #. %7$s:  END 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/clone-rules.tt:40
-#, fuzzy, c-format
+#, c-format
 msgid "Cloning circulation and fine rules %s from standard rules%s from \"%s\"%s %s to \"%s\"%s "
-msgstr "Circulation and fines rules"
+msgstr "Cloning circulation and fine rules %s from standard rules%s from \"%s\"%s %s to \"%s\"%s "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/clone-rules.tt:46
 #, fuzzy, c-format
@@ -33726,9 +33726,9 @@ msgstr "These are enabled."
 #. %1$s:  IF credit_type.can_be_added_manually 
 #. %2$s:  END 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/credit_types.tt:181
-#, fuzzy, c-format
+#, c-format
 msgid "%sManual credit%s"
-msgstr "Create manual credit"
+msgstr "%sManual credit%s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/credit_types.tt:227
 #, fuzzy, c-format
@@ -33949,9 +33949,9 @@ msgstr "Active"
 
 #. %1$s:  currency.currency | $HtmlTags tag='span' attributes=>'class="ex"' 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/currency.tt:182
-#, fuzzy, c-format
+#, c-format
 msgid "Cannot delete currency %s"
-msgstr "Cannot delete budget"
+msgstr "Cannot delete currency %s"
 
 #. %1$s:  nb_of_orders | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/currency.tt:185
@@ -33985,9 +33985,9 @@ msgstr "Delete this subfield"
 #. %2$s:  IF searchfield 
 #. %3$s:  searchfield | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/currency.tt:224
-#, fuzzy, c-format
+#, c-format
 msgid "%s %s You searched for %s"
-msgstr "Results of search for '%s'"
+msgstr "%s %s You searched for %s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/currency.tt:224
 #, c-format
@@ -34024,9 +34024,9 @@ msgstr ""
 #. %2$s:  END 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/currency.tt:254
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/request-article.tt:306
-#, fuzzy, c-format
+#, c-format
 msgid "%sYes%s"
-msgstr "%s %sReservations%s "
+msgstr "%sYes%s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/currency.tt:266
 #, c-format
@@ -34504,9 +34504,9 @@ msgid "Responses"
 msgstr "Example Response"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/edi_accounts.tt:331
-#, fuzzy, c-format
+#, c-format
 msgid "Auto ordering"
-msgstr "%s to order"
+msgstr "Auto ordering"
 
 #. %1$s:  IF account.standard == 'BIC' 
 #. %2$s:  ELSE 
@@ -35089,17 +35089,17 @@ msgstr ""
 #. %1$s: - identity_provider.protocol | html -
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/identity_providers.tt:296
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/identity_providers.tt:404
-#, fuzzy, c-format
+#, c-format
 msgid "Add default %s configuration"
-msgstr "Tape configuration:"
+msgstr "Add default %s configuration"
 
 #. For the first occurrence,
 #. %1$s: - identity_provider.protocol | html -
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/identity_providers.tt:312
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/identity_providers.tt:404
-#, fuzzy, c-format
+#, c-format
 msgid "Add default %s mapping"
-msgstr "Add a mapping"
+msgstr "Add default %s mapping"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/identity_providers.tt:324
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/identity_providers.tt:326
@@ -35157,9 +35157,9 @@ msgstr "You are not authorised to delete users"
 #. %4$s:  END 
 #. %5$s:  END 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/ill_batch_statuses.tt:7
-#, fuzzy, c-format
+#, c-format
 msgid "%s %s Modify batch status %s New batch status %s &rsaquo; %s Interlibrary loan batch statuses &rsaquo; Administration &rsaquo; Koha "
-msgstr "%s Modify user list %s New user list %s &rsaquo; User lists &rsaquo; Tools &rsaquo; Koha "
+msgstr "%s %s Modify batch status %s New batch status %s &rsaquo; %s Interlibrary loan batch statuses &rsaquo; Administration &rsaquo; Koha "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/ill_batch_statuses.tt:34
 #, fuzzy, c-format
@@ -35175,9 +35175,9 @@ msgstr "Modify printer"
 #. %7$s:  END #/ WRAPPER breadcrumbs 
 #. %8$s:  END #/ WRAPPER sub-header.inc 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/ill_batch_statuses.tt:36
-#, fuzzy, c-format
+#, c-format
 msgid "%s %s %s %s Interlibrary loan batch statuses %s %s %s %s "
-msgstr "%s %sat%sexpected at%s %s since %s %s %s %s %s %s %s. "
+msgstr "%s %s %s %s Interlibrary loan batch statuses %s %s %s %s "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/ill_batch_statuses.tt:36
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/ill_batch_statuses.tt:73
@@ -35335,9 +35335,9 @@ msgid "Check logs for more details."
 msgstr "Issue details"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/items_search_fields.tt:51
-#, fuzzy, c-format
+#, c-format
 msgid "Field successfully deleted. "
-msgstr "%s users have been successfully deleted"
+msgstr "Field successfully deleted. "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/items_search_fields.tt:56
 #, fuzzy, c-format
@@ -35350,9 +35350,9 @@ msgid "Field successfully updated "
 msgstr "User image(s) successfully uploaded"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/items_search_fields.tt:65
-#, fuzzy, c-format
+#, c-format
 msgid "Failed to update field."
-msgstr "%s failed to unpack."
+msgstr "Failed to update field."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/items_search_fields.tt:77
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/restrictions.tt:197
@@ -35433,9 +35433,9 @@ msgid "Cannot delete this item type. "
 msgstr "Cannot delete budget"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/itemtypes.tt:138
-#, fuzzy, c-format
+#, c-format
 msgid "This record is in use"
-msgstr "This record is used %s times"
+msgstr "This record is in use"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/itemtypes.tt:160
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/itemtypes.tt:165
@@ -35473,9 +35473,9 @@ msgid "Defining a parent type will apply checkout limits for all children as des
 msgstr "Defining a parent type will apply issue limits for all children as described on the circulation rules page."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/itemtypes.tt:195
-#, fuzzy, c-format
+#, c-format
 msgid "Translate into other languages"
-msgstr "Translate item type %s"
+msgstr "Translate into other languages"
 
 #. A
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/itemtypes.tt:195
@@ -35493,14 +35493,14 @@ msgid "ITEMTYPECAT"
 msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/itemtypes.tt:216
-#, fuzzy, c-format
+#, c-format
 msgid "Options are defined by the authorized value "
-msgstr "%s Options are defined by the authorised value "
+msgstr "Options are defined by the authorised value "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/itemtypes.tt:218
-#, fuzzy, c-format
+#, c-format
 msgid "Options are defined by the authorized value ITEMTYPECAT."
-msgstr "%s Options are defined by the authorised value ITEMTYPECAT. %s "
+msgstr "Options are defined by the authorised value ITEMTYPECAT."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/itemtypes.tt:224
 #: koha-tmpl/intranet-tmpl/prog/en/modules/patroncards/edit-layout.tt:391
@@ -35745,9 +35745,9 @@ msgstr "Automatic return"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/itemtypes.tt:431
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/itemtypes.tt:437
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/itemtypes.tt:451
-#, fuzzy, c-format
+#, c-format
 msgid "(default)"
-msgstr "%s (default)"
+msgstr "(default)"
 
 #. For the first occurrence,
 #. %1$s:  IF ( itemtype.notforloan ) 
@@ -35833,15 +35833,15 @@ msgstr ""
 
 #. %1$s:  deleted.title | html | $KohaSpan class = 'name' 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/library_groups.tt:59
-#, fuzzy, c-format
+#, c-format
 msgid "Group %s has been deleted."
-msgstr "Your borrowing history has been deleted."
+msgstr "Group %s has been deleted."
 
 #. %1$s:  deleted.library | html | $KohaSpan class = 'name' 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/library_groups.tt:61
-#, fuzzy, c-format
+#, c-format
 msgid "%s has been removed from group."
-msgstr "The item has been removed from your folder"
+msgstr "%s has been removed from group."
 
 #. %1$s:  error_duplicate_title | html | $KohaSpan class = 'name' 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/library_groups.tt:65
@@ -35890,15 +35890,15 @@ msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/library_groups.tt:147
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/library_groups.tt:225
-#, fuzzy, c-format
+#, c-format
 msgid "Use for OPAC search groups "
-msgstr "%s No basket group %s "
+msgstr "Use for OPAC search groups "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/library_groups.tt:153
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/library_groups.tt:231
-#, fuzzy, c-format
+#, c-format
 msgid "Use for staff search groups "
-msgstr "%s No basket group %s "
+msgstr "Use for staff search groups "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/library_groups.tt:159
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/library_groups.tt:237
@@ -35956,14 +35956,14 @@ msgid "Limit item editing to items owned inside of this group."
 msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/library_groups.tt:449
-#, fuzzy, c-format
+#, c-format
 msgid "Use for OPAC search groups"
-msgstr "%s No basket group %s "
+msgstr "Use for OPAC search groups"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/library_groups.tt:452
-#, fuzzy, c-format
+#, c-format
 msgid "Use for staff search groups"
-msgstr "%s No basket group %s "
+msgstr "Use for staff search groups"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/library_groups.tt:455
 #, c-format
@@ -35986,9 +35986,9 @@ msgid "Add sub-group "
 msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/library_groups.tt:491
-#, fuzzy, c-format
+#, c-format
 msgid "Add library "
-msgstr "At library: %s"
+msgstr "Add library "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/localization.tt:18
 #, fuzzy, c-format
@@ -36054,9 +36054,9 @@ msgstr "%s users have been successfully deleted"
 
 #. %1$s:  m.tag | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marc-overlay-rules.tt:55
-#, fuzzy, c-format
+#, c-format
 msgid "Invalid regular expression \"%s\"."
-msgstr "Regular print"
+msgstr "Invalid regular expression \"%s\"."
 
 #. %1$s:  m.tag | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marc-overlay-rules.tt:57
@@ -36419,9 +36419,9 @@ msgstr "%s (default)"
 
 #. %1$s:  END 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marc_order_accounts.tt:174
-#, fuzzy, c-format
+#, c-format
 msgid "%s MARC 8"
-msgstr "MARC-8"
+msgstr "%s MARC 8"
 
 #. %1$s:  END 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marc_order_accounts.tt:180
@@ -36443,9 +36443,9 @@ msgstr ""
 
 #. %1$s:  END 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marc_order_accounts.tt:198
-#, fuzzy, c-format
+#, c-format
 msgid "%s EUC-KR"
-msgstr "EUC-KR"
+msgstr "%s EUC-KR"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marc_order_accounts.tt:206
 #, fuzzy, c-format
@@ -36674,9 +36674,9 @@ msgstr "Index indicator"
 
 #. %1$s:  subfield.tab | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marctagstructure.tt:267
-#, fuzzy, c-format
+#, c-format
 msgid "Tab:%s"
-msgstr "Tab:"
+msgstr "Tab:%s"
 
 #. %1$s:  subfield.seealso | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marctagstructure.tt:268
@@ -36700,9 +36700,9 @@ msgid "View subfields"
 msgstr "Edit subfields"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/matching-rules.tt:26
-#, fuzzy, c-format
+#, c-format
 msgid "Remove spaces"
-msgstr "Remove facet %s"
+msgstr "Remove spaces"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/matching-rules.tt:27
 #, c-format
@@ -42379,9 +42379,8 @@ msgstr "Basket not found."
 #. For the first occurrence,
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/detail.tt:1668
-#, fuzzy
 msgid "Failure: Bundle is currently checked out"
-msgstr "They have items currently issued."
+msgstr "Failure: Bundle is currently on loan"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/detail.tt:1668
@@ -42437,9 +42436,8 @@ msgstr ""
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/detail.tt:1668
-#, fuzzy
 msgid "This bundle is checked out, it cannot be modified"
-msgstr "This is a on-site loan, it cannot be renewed."
+msgstr "This bundle is on loan, it cannot be modified"
 
 #. For the first occurrence,
 #. SCRIPT
@@ -42656,9 +42654,9 @@ msgstr "Issued"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/itemsearch.tt:256
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/moredetail.tt:192
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:1294
-#, fuzzy, c-format
+#, c-format
 msgid "Not checked out"
-msgstr "Not issued."
+msgstr "Not issued"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/itemsearch.tt:267
 #, c-format
@@ -43936,9 +43934,9 @@ msgstr "(modified on %s)"
 
 #. %1$s:  resultsloo.onloancount | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/addbooks.tt:155
-#, fuzzy, c-format
+#, c-format
 msgid "Checked out (%s)"
-msgstr "%s Issued (%s),"
+msgstr "Issued (%s)"
 
 #. %1$s:  resultsloo.withdrawncount | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/addbooks.tt:156
@@ -44062,7 +44060,7 @@ msgstr "Error saving items"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/additem.tt:84
 #, c-format
 msgid ": item is checked out."
-msgstr ": item is issued."
+msgstr ": item is on loan."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/additem.tt:85
 #, c-format
@@ -45518,7 +45516,7 @@ msgstr "Search for this title in:"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:148
 #, c-format
 msgid "(%s) is currently checked out to this patron. Renew?"
-msgstr "(%s) is currently issued to this user. Renew?"
+msgstr "(%s) is currently on loan to this user. Renew?"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:148
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:152
@@ -45588,7 +45586,7 @@ msgstr "(%s) has been reserved for "
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:168
 #, c-format
 msgid "(%s) is checked out to "
-msgstr "(%s) is issued to "
+msgstr "(%s) is on loan to "
 
 #. %1$s:  issued_cardnumber | html 
 #. %2$s:  IF CAN_user_circulate_force_checkout 
@@ -45621,7 +45619,7 @@ msgstr "Maximum loans calculated from the circulation rule for %s "
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:184
 #, c-format
 msgid "Too many on-site checked out. %s on-site checked out, only %s are allowed."
-msgstr "Too many on-site issues. %s on-site issued, only %s are allowed."
+msgstr "Too many on-site loans. %s on-site issued, only %s are allowed."
 
 #. %1$s:  Branches.GetName( BORRNOTSAMEBRANCH ) | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:192
@@ -45652,9 +45650,9 @@ msgid "Item is normally not for loan"
 msgstr "%s Item type not for loan. %s %s Item not for loan%s (%s)%s. %s "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:212
-#, fuzzy, c-format
+#, c-format
 msgid "Check out anyway?"
-msgstr ". Issue anyway?"
+msgstr "Issue anyway?"
 
 #. %1$s:  USERBLOCKEDOVERDUE 
 #. %2$s:  IF CAN_user_circulate_force_checkout 
@@ -45703,7 +45701,7 @@ msgstr "User has previously borrowed this title: "
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:242
 #, c-format
 msgid "Patron has already checked out another item from this record. %s Check out anyway? %s "
-msgstr "User has already borrowed an item from this record. %s Issue anyway? %s "
+msgstr "User has already borrowed another item from this record. %s Issue anyway? %s "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:252
 #, fuzzy, c-format
@@ -46179,9 +46177,9 @@ msgstr "Library use"
 
 #. %1$s:  INCLUDE 'patron-title.inc' 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation_batch_checkouts.tt:36
-#, fuzzy, c-format
+#, c-format
 msgid "Check out to %s"
-msgstr "Issued to:"
+msgstr "Issue to %s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation_batch_checkouts.tt:61
 #, c-format
@@ -46236,7 +46234,7 @@ msgstr "%s%s, by %s%s "
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation_batch_checkouts.tt:175
 #, c-format
 msgid "This item is currently checked out to this patron. Renew?"
-msgstr "This item is currently issued to this user. Renew?"
+msgstr "This item is currently on loan to this user. Renew?"
 
 #. %1$s:   checkout_info.ADDITIONAL_MATERIALS | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation_batch_checkouts.tt:178
@@ -46264,7 +46262,7 @@ msgstr "This item is reserved and being processed for another user."
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation_batch_checkouts.tt:190
 #, c-format
 msgid "This item is checked out to another patron. %s Check in and check out? %s"
-msgstr "This item is issued to another user. %s Return and issue? %s"
+msgstr "This item is on loan to another user. %s Return and issue? %s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation_batch_checkouts.tt:196
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation_batch_checkouts.tt:302
@@ -46781,9 +46779,9 @@ msgstr "Date due:"
 
 #. %1$s:  END 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/overdue.tt:179
-#, fuzzy, c-format
+#, c-format
 msgid "%s Show any items currently checked out "
-msgstr "Show any items currently on loan:"
+msgstr "%s Show any items currently on loan "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/overdue.tt:196
 #, fuzzy, c-format
@@ -48233,9 +48231,9 @@ msgstr "Loans:"
 #. %2$s:  ELSE 
 #. %3$s:  END 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:1371
-#, fuzzy, c-format
+#, c-format
 msgid "%s %s Not checked out %s "
-msgstr "%s Not issued %s "
+msgstr "%s %s Not issued %s "
 
 #. %1$s:  item.barcode | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:1423
@@ -49543,9 +49541,9 @@ msgid "Issue requested item to %s"
 msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/ill/ill-requests.tt:170
-#, fuzzy, c-format
+#, c-format
 msgid "This item cannot be checked out as it has no bibliographic record associated with it"
-msgstr "Subscriptions must be associated with a bibliographic record"
+msgstr "This item cannot be issued as it has no bibliographic record associated with it"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/ill/ill-requests.tt:173
 #, fuzzy, c-format
@@ -52283,7 +52281,7 @@ msgstr "Cannot delete user"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/deletemem.tt:46
 #, c-format
 msgid "Patron has %s item(s) checked out."
-msgstr "User has %s item(s) issued."
+msgstr "User has %s item(s) on loan."
 
 #. %1$s:  debits | $Price 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/deletemem.tt:49
@@ -52336,7 +52334,7 @@ msgstr "Sorry, this self-return station has lost authentication. Please contact 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/discharge.tt:55
 #, c-format
 msgid "Cannot edit discharge: the patron has checked out items."
-msgstr "Cannot edit return: the user has issued items."
+msgstr "Cannot edit discharge: the user has items on loan."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/discharge.tt:58
 #, c-format
@@ -57595,15 +57593,15 @@ msgstr "Into an application"
 
 #. %1$s:  loopfilte.filter | $KohaDates 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/bor_issues_top.tt:58
-#, fuzzy, c-format
+#, c-format
 msgid "Checked out after %s"
-msgstr "Issued until %s"
+msgstr "Issued after %s"
 
 #. %1$s:  loopfilte.filter | $KohaDates 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/bor_issues_top.tt:60
-#, fuzzy, c-format
+#, c-format
 msgid "Checked out before %s"
-msgstr "Loans for %s "
+msgstr "Issued before %s"
 
 #. %1$s:  loopfilte.filter | $KohaDates 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/bor_issues_top.tt:62
@@ -64313,7 +64311,7 @@ msgstr "No records have been staged."
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/batch_delete_records.tt:262
 msgid "This record cannot be deleted, at least one item is currently checked out."
-msgstr "This record cannot be deleted, at least one item is currently issued."
+msgstr "This record cannot be deleted, at least one item is currently on loan."
 
 #. For the first occurrence,
 #. %1$s:  message.error | html 
@@ -64535,7 +64533,7 @@ msgstr "This tool allows you to delete users and anonymise borrowing history. Fo
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/cleanborrowers.tt:95
 #, c-format
 msgid "They have items currently checked out."
-msgstr "They have items currently issued."
+msgstr "They have items currently on loan."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/cleanborrowers.tt:96
 #, c-format
@@ -66220,9 +66218,9 @@ msgid "Missing (not scanned)"
 msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/inventory.tt:367
-#, fuzzy, c-format
+#, c-format
 msgid "Still checked out"
-msgstr "%s Still issued"
+msgstr "Still on loan"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/inventory.tt:371
 #, fuzzy, c-format
@@ -67671,14 +67669,14 @@ msgid "Do not forget that the item has not been checked in yet."
 msgstr "Do not forget that the item has not been returned yet."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/preview_letter.tt:23
-#, fuzzy, c-format
+#, c-format
 msgid "Do not forget that the item has not been checked out yet."
-msgstr "Cannot edit return: the user has issued items."
+msgstr "Do not forget that the item has not been issued yet."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/preview_letter.tt:24
-#, fuzzy, c-format
+#, c-format
 msgid "This item is not checked out."
-msgstr "This item is issued"
+msgstr "This item is not issued."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/preview_letter.tt:25
 #, fuzzy, c-format
