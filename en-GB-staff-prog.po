@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Koha 22.11.23.000\n"
 "POT-Creation-Date: 2024-10-08 03:17+0000\n"
-"PO-Revision-Date: 2025-01-14 04:57+0000\n"
+"PO-Revision-Date: 2025-01-15 03:24+0000\n"
 "Last-Translator: Aude Charillon <aude.charillon@ptfs-europe.com>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: en-GB\n"
@@ -3260,7 +3260,7 @@ msgstr "The biblionumber %s does not exist in the database."
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/batch_biblio_record_deletion.inc:34
 #, c-format
 msgid "At least one item is checked out on bibliographic record %s."
-msgstr "At least one item is checked out on bibliographic record %s."
+msgstr "At least one item is issued on bibliographic record %s."
 
 #. %1$s:  m.biblionumber | html 
 #. %2$s:  m.reserve_id | html 
@@ -13693,7 +13693,7 @@ msgstr "No matching item could be found"
 #: koha-tmpl/intranet-tmpl/prog/en/includes/renew_strings.inc:5
 #, c-format
 msgid "Item is not checked out"
-msgstr "Item is not issued"
+msgstr "Item is not on loan"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/renew_strings.inc:7
 #, c-format
@@ -13849,7 +13849,7 @@ msgstr "Inactive"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/reports-home.tt:82
 #, c-format
 msgid "Patrons who haven't checked out"
-msgstr "Users who haven't borrowed"
+msgstr "Users who haven't borrowed anything"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/reports-menu.inc:47
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/catalogue_out.tt:24
@@ -33508,12 +33508,12 @@ msgstr "ITEMTYPECAT"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/itemtypes.tt:208
 #, c-format
 msgid "Options are defined by the authorized value "
-msgstr "Options are defined by the authorized value "
+msgstr "Options are defined by the authorised value "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/itemtypes.tt:210
 #, c-format
 msgid "Options are defined by the authorized value ITEMTYPECAT."
-msgstr "Options are defined by the authorized value ITEMTYPECAT."
+msgstr "Options are defined by the authorised value ITEMTYPECAT."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/itemtypes.tt:216
 #: koha-tmpl/intranet-tmpl/prog/en/modules/patroncards/edit-layout.tt:376
@@ -41314,7 +41314,7 @@ msgstr "Loan status:"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/moredetail.tt:172
 #, c-format
 msgid "Checked out to %s"
-msgstr "Checked out to %s"
+msgstr "On loan to %s"
 
 #. %1$s:  checkout.lastreneweddate | $KohaDates 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/moredetail.tt:174
@@ -43947,7 +43947,7 @@ msgstr "Too many loans. %s loans, only %s are allowed."
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:169
 #, c-format
 msgid "Too many on-site checked out. %s on-site checked out, only %s are allowed."
-msgstr "Too many on-site issues. %s on-site issues, only %s are allowed."
+msgstr "Too many on-site loans. %s on-site issued, only %s are allowed."
 
 #. %1$s:  Branches.GetName( BORRNOTSAMEBRANCH ) | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:173
@@ -44029,7 +44029,7 @@ msgstr "User has previously borrowed this title: "
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:223
 #, c-format
 msgid "Patron has already checked out another item from this record. %s Check out anyway? %s "
-msgstr "User already has another item on loan from this record. %s Issue anyway? %s "
+msgstr "User has already borrowed another item from this record. %s Issue anyway? %s "
 
 #. %1$s:  ADDITIONAL_MATERIALS | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:232
@@ -44401,7 +44401,7 @@ msgstr "%s (%s). %s %s %s. %s Due on %s "
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:782
 #, c-format
 msgid "Checked out: "
-msgstr "On loan: "
+msgstr "Issued: "
 
 #. %1$s:  IF ( Koha.Preference('OnSiteCheckouts') && Koha.Preference('OnSiteCheckoutsForce') ) 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:816
@@ -63538,7 +63538,7 @@ msgstr "No records have been selected."
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/batch_delete_records.tt:222
 msgid "This record cannot be deleted, at least one item is currently checked out."
-msgstr "This record cannot be deleted, at least one item is currently out on loan."
+msgstr "This record cannot be deleted, at least one item is currently on loan."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/batch_extend_due_dates.tt:11
 #, c-format
@@ -63767,7 +63767,7 @@ msgstr "This tool allows you to delete users and anonymize issue history. For de
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/cleanborrowers.tt:89
 #, c-format
 msgid "They have items currently checked out."
-msgstr "They currently have items on loan."
+msgstr "They have items currently on loan."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/cleanborrowers.tt:90
 #, c-format
