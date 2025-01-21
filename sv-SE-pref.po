@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 24.11.01.000\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:32-0300\n"
-"PO-Revision-Date: 2025-01-18 03:06+0000\n"
+"PO-Revision-Date: 2025-01-22 03:05+0000\n"
 "Last-Translator: plumflower <jeff_lindqvist@hotmail.com>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: sv-SE\n"
@@ -3263,7 +3263,6 @@ msgstr "personal att åsidosätta och låna ut exemplar när låntagaren har nå
 
 # Circulation > Batch checkout > BatchCheckouts
 # Circulation > Batch checkout
-#, fuzzy
 msgid "circulation.pref#AlwaysLoadCheckoutsTable# Do"
 msgstr "Visa"
 
@@ -3274,9 +3273,8 @@ msgid "circulation.pref#AlwaysLoadCheckoutsTable# Don't"
 msgstr "Visa inte"
 
 # Circulation > Checkout policy > LoadCheckoutsTableDelay
-#, fuzzy
 msgid "circulation.pref#AlwaysLoadCheckoutsTable# always load the checkouts table immediately on opening the patron account in the staff interface."
-msgstr "Läs in utlåningstabellen på utlåningssidan med en fördröjning på"
+msgstr "tabellen med utlån när låntagarsidan öppnas i personalklienten."
 
 # Circulation > Article requests > ArticleRequests
 # Circulation > Article requests
@@ -3887,7 +3885,7 @@ msgstr "ta inte ut en avgift för förkommet material"
 
 # Circulation > Return claims > ClaimReturnedLostValue
 msgid "circulation.pref#ClaimReturnedLostValue# <span class=\"hint\">This will not update the lost status of the item if there is already an existing lost status set.</span>"
-msgstr ""
+msgstr "Detta uppdaterar inte objektets förlorad-status om det redan finns en befintlig förlorad-status angiven.</span>"
 
 # Circulation > Return claims > ClaimReturnedLostValue
 # Circulation > Return claims
@@ -4144,19 +4142,16 @@ msgid "circulation.pref#DefaultLongOverduePatronCategories# <br><strong>NOTE:</s
 msgstr "<br><strong>OBS:</strong> Denna systeminställning kräver cronjobbet <code>misc/cronjobs/longoverdue.pl</code>. Be din systemadministratör att schemalägga det."
 
 # Circulation > Checkout policy > DefaultLongOverduePatronCategories
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverduePatronCategories# <br><strong>WARNING:</strong> This preference overrides the DefaultLongOverduePatronCategories preference, so the DefaultLongOverduePatronCategories filter will not take effect."
-msgstr "<br>VARNING - Den här inställningen skriver över inställningen DefaultLongOverduePatronCategories preference, så filtret DefaultLongOverduePatronCategories kommer inte att ha någon effekt."
+msgstr "<br><strong>VARNING:</strong> Denna inställning åsidosätter inställningen DefaultLongOverduePatronCategories, så filtret DefaultLongOverduePatronCategories kommer inte att träda i kraft."
 
 # Circulation > Checkout policy > DefaultLongOverdueLostValue
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverduePatronCategories# <br><strong>WARNING:</strong> This preference will be active only if DefaultLongOverdueSkipPatronCategories is empty."
-msgstr "<br>VARNING — Denna inställning är endast aktiv om DefaultLongOverdueSkipPatronCategories är tom."
+msgstr "<br><strong>VARNING:</strong> Denna inställning kommer endast att vara aktiv om DefaultLongOverdueSkipPatronCategories är tom."
 
 # Circulation > Checkout policy > DefaultLongOverdueChargeValue
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>Leave this field empty if you want to process long overdues for all patron categories."
 msgstr "<br>Lämna det här fältet tomt om du vill hantera förseningar för samtliga låntagarkategorier."
 
@@ -4168,15 +4163,13 @@ msgstr "Ställ in standard låntagarkategorier för att <i>inte</i> ta emot för
 
 # Circulation > Checkout policy > DefaultLongOverdueLostValue
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverduePatronCategories# The long overdue process affects patrons in the"
-msgstr "Ange de låntagarkategorier som ska övertidsavgifter enligt följande"
+msgstr "Processen påverkar låntagare i"
 
 # Circulation > Checkout policy > DefaultLongOverdueSkipLostStatuses
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverduePatronCategories# categories."
-msgstr "<br>"
+msgstr "kategorier."
 
 # Circulation > Checkout policy > DefaultLongOverdueSkipLostStatuses
 # Circulation > Checkout policy
@@ -4719,9 +4712,8 @@ msgid "circulation.pref#LoadCheckoutsTableDelay# Delay the automatic loading of 
 msgstr "Läs in utlåningstabellen på utlåningssidan med en fördröjning på"
 
 # Circulation > Checkout policy > LoadCheckoutsTableDelay
-#, fuzzy
 msgid "circulation.pref#LoadCheckoutsTableDelay# seconds when \"Always show checkouts automatically\" or <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=AlwaysLoadCheckoutsTable\">AlwaysLoadCheckoutsTable</a> are enabled."
-msgstr "sekunder när \"Visa alltid utlån automatiskt\" är aktiverad."
+msgstr "sekunder när \"Visa alltid lån automatiskt\" eller <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=AlwaysLoadCheckoutsTable\">AlwaysLoadCheckoutsTable</a> är aktiverade."
 
 # Circulation > Holds policy > LocalHoldsPriority
 # Circulation > Holds policy
@@ -4825,13 +4817,11 @@ msgstr "[% local_currency %] i avgifter."
 
 # Circulation > Fines Policy > NoRefundOnLostReturnedItemsAge
 # Circulation > Fines Policy
-#, fuzzy
 msgid "circulation.pref#NoRefundOnLostFinesPaidAge# Don't refund lost fees if the fee was paid in full or if the balance of the fee was paid more than"
-msgstr "Återbetala inte förkommet material-avgifter om ett förkommet material återlämnas mer än"
+msgstr "Återbetala inte avgift för förlorat exemplar om avgiften betalades i sin helhet eller om återstoden av avgiften betalades mer än"
 
 # Circulation > Fines Policy > NoRefundOnLostReturnedItemsAge
 # Circulation > Fines Policy
-#, fuzzy
 msgid "circulation.pref#NoRefundOnLostFinesPaidAge# days ago."
 msgstr "dagar efter att det markerades som förkommet."
 
