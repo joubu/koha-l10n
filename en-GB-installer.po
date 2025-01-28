@@ -3,8 +3,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Koha 22.11.23.000\n"
 "POT-Creation-Date: \n"
-"PO-Revision-Date: 2025-01-15 03:24+0000\n"
-"Last-Translator: Aude Charillon <aude.charillon@ptfs-europe.com>\n"
+"PO-Revision-Date: 2025-01-29 03:21+0000\n"
+"Last-Translator: lvharvey <lucy.vaux-harvey@ptfs-europe.com>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: en-GB\n"
 "MIME-Version: 1.0\n"
@@ -4390,7 +4390,7 @@ msgstr "Recalled item awaiting collection"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:76
 msgid "Details of patron who recalled item"
-msgstr "Details of patron who recalled item"
+msgstr "Details of user who recalled item"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:77
 msgid "Confirmation of disabling two factor authentication"
@@ -4686,11 +4686,11 @@ msgstr "      %sAccount balance as on date:%s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:30:mul:1
 msgid "The patron for interlibrary loans request %s, with the following details, has requested cancellation of this ILL request:"
-msgstr "The patron for interlibrary loans request %s, with the following details, has requested cancellation of this ILL request:"
+msgstr "The user for interlibrary loans request %s, with the following details, has requested cancellation of this ILL request:"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:31:mul:1
 msgid "The patron for interlibrary loans request %s, with the following details, has modified this ILL request:"
-msgstr "The patron for interlibrary loans request %s, with the following details, has modified this ILL request:"
+msgstr "The user for interlibrary loans request %s, with the following details, has modified this ILL request:"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:32:mul:1
 msgid "Dear Sir/Madam,"
@@ -4826,7 +4826,7 @@ msgstr "%sThis link will be valid for 5 days from this email's reception, then y
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:46:mul:1
 msgid "Dear patron,"
-msgstr "Dear patron,"
+msgstr "Dear user,"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:46:mul:3
 msgid "We want to inform you that %s %s accepted your invitation to share your list %s in our library catalog."
@@ -4842,7 +4842,7 @@ msgstr "To access this shared list, please click on the following URL or copy-an
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:47:mul:9
 msgid "In case you are not a patron in our library or do not want to accept this invitation, please ignore this mail. Note also that this invitation expires within two weeks."
-msgstr "In case you are not a patron in our library or do not want to accept this invitation, please ignore this mail. Note also that this invitation expires within two weeks."
+msgstr "In case you are not a user in our library or do not want to accept this invitation, please ignore this mail. Note also that this invitation expires within two weeks."
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:48:mul:2
 msgid "Hello %s %s %s.%s"
@@ -5720,7 +5720,7 @@ msgstr "Restocking"
 
 #: installer/data/mysql/en/optional/auth_val.yml:authorised_values:5:row:21
 msgid "Returned by patron"
-msgstr "Returned by patron"
+msgstr "Returned by user"
 
 #: installer/data/mysql/en/optional/auth_val.yml:authorised_values:5:row:22
 msgid "Found in library"
@@ -6744,11 +6744,11 @@ msgstr "Show barcode on the summary screen items listings"
 
 #: installer/data/mysql/en/optional/patron_atributes.yml:description:1
 msgid "Useful patron attribute types:"
-msgstr "Useful patron attribute types:"
+msgstr "Useful user attribute types:"
 
 #: installer/data/mysql/en/optional/patron_atributes.yml:description:2
 msgid "* SHOW_BCODE - Show barcode on the patron summary screen items listings"
-msgstr "* SHOW_BCODE - Show barcode on the patron summary screen items listings"
+msgstr "* SHOW_BCODE - Show barcode on the user summary screen items listings"
 
 #: installer/data/mysql/en/optional/patron_categories.yml:categories:1:row:2
 msgid "Student"
@@ -6792,15 +6792,15 @@ msgstr "Staff"
 
 #: installer/data/mysql/en/optional/patron_categories.yml:description:1
 msgid "Sample patron types and categories. Types are currently hardcoded but you can manage categories after installation from the administration module."
-msgstr "Sample patron types and categories. Types are currently hardcoded but you can manage categories after installation from the administration module."
+msgstr "Sample user types and categories. Types are currently hardcoded but you can manage categories after installation from the administration module."
 
 #: installer/data/mysql/en/optional/patron_categories.yml:description:3
 msgid "Adult patron - default patron type"
-msgstr "Adult patron - default patron type"
+msgstr "Adult user - default user type"
 
 #: installer/data/mysql/en/optional/patron_categories.yml:description:4
 msgid "                PT  - Patron"
-msgstr "                PT  - Patron"
+msgstr "                PT  - User"
 
 #: installer/data/mysql/en/optional/patron_categories.yml:description:5
 msgid "                ST  - Student"
@@ -6812,7 +6812,7 @@ msgstr "                BH  - Homebound"
 
 #: installer/data/mysql/en/optional/patron_categories.yml:description:8
 msgid "Child - patron with a guarantor"
-msgstr "Child - patron with a guarantor"
+msgstr "Child - user with a guarantor"
 
 #: installer/data/mysql/en/optional/patron_categories.yml:description:9
 msgid "                K   - Kid"
@@ -6828,7 +6828,7 @@ msgstr "                YA  - Young Adult"
 
 #: installer/data/mysql/en/optional/patron_categories.yml:description:13
 msgid "Organization - patron is an institution, not a person"
-msgstr "Organization - patron is an institution, not a person"
+msgstr "Organisation - user is an institution, not a person"
 
 #: installer/data/mysql/en/optional/patron_categories.yml:description:14
 msgid "                ILL - Inter-library Loan"
@@ -6900,11 +6900,11 @@ msgstr "Default description"
 
 #: installer/data/mysql/en/optional/sample_creator_data.yml:creator_templates:2:row:5
 msgid "A template for home brewed patron card forms"
-msgstr "A template for home brewed patron card forms"
+msgstr "A template for home brewed user card forms"
 
 #: installer/data/mysql/en/optional/sample_creator_data.yml:description:1
 msgid "Sample label and patron card data"
-msgstr "Sample label and patron card data"
+msgstr "Sample label and user card data"
 
 #: installer/data/mysql/en/optional/sample_creator_data.yml:printers_profile:3:row:1
 msgid "Library Laser"
