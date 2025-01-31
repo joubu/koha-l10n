@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 24.11.01.000\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:37-0300\n"
-"PO-Revision-Date: 2025-01-31 04:08+0000\n"
+"PO-Revision-Date: 2025-02-01 03:56+0000\n"
 "Last-Translator: Saralin <c108126114@nkust.edu.tw>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: zh-Hant-TW\n"
@@ -313,9 +313,8 @@ msgstr "acquisitions.pref#AcquisitionsDefaultReplyTo# 使用回覆電子郵件�
 
 # Acquisitions > Policy > ClaimsBccCopy
 # Acquisitions > Policy
-#, fuzzy
 msgid "acquisitions.pref#AcquisitionsDefaultReplyTo# when sending acquisitions order and claim notices."
-msgstr "送出期刊或採訪通知時，以密件收件人 (BCC) 登入使用者。"
+msgstr "發送採訪訂單和索賠通知時."
 
 # Acquisitions > Policy > BasketConfirmations
 # Acquisitions > Policy
@@ -334,35 +333,31 @@ msgstr "不要求確認。"
 
 # Circulation > Checkin policy > CalculateFinesOnBackdate
 # Circulation > Checkin policy
-#, fuzzy
 msgid "acquisitions.pref#CalculateFundValuesIncludingTax# Exclude"
-msgstr "執行"
+msgstr "排除"
 
 # Acquisitions > Policy > EmailPurchaseSuggestions
 # Acquisitions > Policy
-#, fuzzy
 msgid "acquisitions.pref#CalculateFundValuesIncludingTax# Include"
-msgstr "acquisitions.pref#EmailPurchaseSuggestions# 無"
+msgstr "包括"
 
 # Acquisitions > Policy > CalculateFundValuesIncludingTax
 msgid "acquisitions.pref#CalculateFundValuesIncludingTax# tax in the calculated fund values (spent, ordered). Note this rule applies to all vendors regardless of their configuration"
-msgstr ""
+msgstr "計算基金價值 (已花費, 已訂購) 中的稅金. 請注意此規則適用於所有供應商，無論其設定為何"
 
 # Acquisitions > Policy > AcqViewBaskets
 # Acquisitions > Policy
-#, fuzzy
 msgid "acquisitions.pref#CancelOrdersInClosedBaskets# Allow"
-msgstr "顯示借閱籃"
+msgstr "允許"
 
 # Acquisitions > Policy > AcqEnableFiles
 # Acquisitions > Policy
-#, fuzzy
 msgid "acquisitions.pref#CancelOrdersInClosedBaskets# Don't allow"
-msgstr "不執行"
+msgstr "不允許"
 
 # Acquisitions > Policy > CancelOrdersInClosedBaskets
 msgid "acquisitions.pref#CancelOrdersInClosedBaskets# cancelling order lines in closed baskets."
-msgstr ""
+msgstr "取消已關閉採購籃內的訂單行."
 
 # Acquisitions > Policy > ClaimsBccCopy
 # Acquisitions > Policy
@@ -3486,43 +3481,37 @@ msgstr "辦理還入時."
 
 # Circulation > Return claims > ClaimReturnedLostValue
 # Circulation > Return claims
-#, fuzzy
 msgid "circulation.pref#AutoClaimReturnStatusOnCheckout# Automatically resolve the claim and change the resolution to the <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=RETURN_CLAIM_RESOLUTION\">RETURN_CLAIM_RESOLUTION</a> authorized value"
-msgstr "使用<a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOST\"> LOST</a> 容許值"
+msgstr "自動解決索賠並將解決方案更改為 <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=RETURN_CLAIM_RESOLUTION\">RETURN_CLAIM_RESOLUTION</a> 容許值"
 
 # Circulation > Checkout policy > RecordStaffUserOnCheckout
 # Circulation > Interface
-#, fuzzy
 msgid "circulation.pref#AutoClaimReturnStatusOnCheckout# upon check out."
-msgstr "不要記錄"
+msgstr "借出時."
 
 # Circulation > Patron restrictions > AutoRemoveOverduesRestrictions
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#AutoRemoveOverduesRestrictions# When returning items"
-msgstr "circulation.pref#AutoRemoveOverduesRestrictions# 不可"
+msgstr "還入時"
 
 # Circulation > Patron restrictions > AutoRemoveOverduesRestrictions
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#AutoRemoveOverduesRestrictions# don't"
-msgstr "circulation.pref#AutoRemoveOverduesRestrictions# 不可"
+msgstr "不"
 
 # Circulation > Patron restrictions > AutoRemoveOverduesRestrictions
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#AutoRemoveOverduesRestrictions# if patron has no remaining items that is cause for debarment"
-msgstr "circulation.pref#AutoRemoveOverduesRestrictions# 不可"
+msgstr "如果讀者沒有剩餘館藏，則會導致取消資格"
 
 # Circulation > Patron restrictions > AutoRemoveOverduesRestrictions
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#AutoRemoveOverduesRestrictions# if patron has no remaining overdue items"
-msgstr "circulation.pref#AutoRemoveOverduesRestrictions# 不可"
+msgstr "如果讀者沒有剩餘的逾期館藏"
 
 # Circulation > Patron restrictions > AutoRemoveOverduesRestrictions
 msgid "circulation.pref#AutoRemoveOverduesRestrictions# remove OVERDUES restriction triggered by sent notices. The difference between removing restriction when no remaining overdue items exists and doing so only when any of the items would result in debarment is that the latter option will respect possible grace periods of overdue rules also on returns and not only when generating overdue notices."
-msgstr ""
+msgstr "刪除因發送通知而觸發的逾期限制. 當沒有逾期館藏時解除限制，與僅在任何館藏會導致停權時才解除限制的區別在於，後者選項將同樣適用逾期規則的寬限期，不僅在產生逾期通知時適用，還包括在還入時適用."
 
 # Circulation > Holds policy > AutoResumeSuspendedHolds
 # Circulation > Holds policy
@@ -3601,39 +3590,33 @@ msgstr "啟用"
 
 # Circulation > Interface > AutoSwitchPatron
 # Circulation > Interface
-#, fuzzy
 msgid "circulation.pref#AutoSwitchPatron# This should not be enabled if you have overlapping patron cardnumbers and item barcodes."
-msgstr "若已重複讀者及圖書條碼就不能啟用。"
+msgstr "如果讀者證和館藏條碼重疊，則不應啟用此功能."
 
 # Circulation > Interface > AutoSwitchPatron
 # Circulation > Interface
-#, fuzzy
 msgid "circulation.pref#AutoSwitchPatron# the automatic redirection to another patron when a patron cardnumber is scanned instead of an item barcode."
-msgstr "掃瞄讀者條碼而不是圖書條碼时，自動轉向至另個讀者。"
+msgstr "當掃描讀者證而不是館藏條碼時，自動重定向到另一位讀者."
 
 # Circulation > Holds policy > AutoResumeSuspendedHolds
 # Circulation > Holds policy
-#, fuzzy
 msgid "circulation.pref#AutomaticCheckinAutoFill# <br><strong>NOTE:</strong> This system preference requires the <code>misc/cronjobs/automatic_checkin.pl</code> cronjob. Ask your system administrator to schedule it."
-msgstr "<br><strong>說明：</strong> 此系統偏好需啟用 <code>misc/cronjobs/holds/auto_unsuspend_holds.pl</code> 工作排程。請洽您的系統管理員。"
+msgstr "<br><strong>說明:</strong>此系統偏好設定需要 <code>misc/cronjobs/automatic_checkin.pl</code> 工作排程. 請您的系統管理員安排它."
 
 # Circulation > Batch checkout > BatchCheckouts
 # Circulation > Batch checkout
-#, fuzzy
 msgid "circulation.pref#AutomaticCheckinAutoFill# Allow"
 msgstr "允許"
 
 # Circulation > Batch checkout > BatchCheckouts
 # Circulation > Batch checkout
-#, fuzzy
 msgid "circulation.pref#AutomaticCheckinAutoFill# Don't allow"
 msgstr "不允許"
 
 # Circulation > Checkout policy > AutomaticItemReturn
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#AutomaticCheckinAutoFill# holds to be automatically filled after being automatically checked in."
-msgstr "circulation.pref#AutomaticItemReturn# 自動轉移館藏至所屬圖書館當他被還入時."
+msgstr "自動還入後將自動填入."
 
 # Circulation > Checkin policy > AutomaticConfirmTransfer
 # Circulation > Checkout policy
@@ -3812,9 +3795,8 @@ msgstr "清空螢幕"
 
 # Circulation > Interface > CircAutoPrintQuickSlip
 # Circulation > Interface
-#, fuzzy
 msgid "circulation.pref#CircAutoPrintQuickSlip# do nothing"
-msgstr "."
+msgstr "不做任何事"
 
 # Circulation > Interface > CircAutoPrintQuickSlip
 # Circulation > Interface
@@ -3923,7 +3905,7 @@ msgstr "不收取遺失費用"
 
 # Circulation > Return claims > ClaimReturnedLostValue
 msgid "circulation.pref#ClaimReturnedLostValue# <span class=\"hint\">This will not update the lost status of the item if there is already an existing lost status set.</span>"
-msgstr ""
+msgstr "<span class=\"hint\">如果已經有遺失狀態設定，則不會更新館藏的遺失狀態.</span>"
 
 # Circulation > Return claims > ClaimReturnedLostValue
 # Circulation > Return claims
@@ -3971,21 +3953,20 @@ msgstr "天前) 在借出時。注意，此天數將用於計算預約終止日�
 
 # Circulation > Checkout policy > RentalFeesCheckoutConfirmation
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#ConsiderLibraryHoursInCirculation# When checking out an hourly loan that will be due after the library closes,"
-msgstr "借出有租金要求的館藏， "
+msgstr "在借出圖書館關閉後到期的小時借閱時,"
 
 # Circulation > Checkout policy > ConsiderLibraryHoursInCirculation
 msgid "circulation.pref#ConsiderLibraryHoursInCirculation# do not consider the library's opening hours."
-msgstr ""
+msgstr "不要考慮圖書館的開放時間."
 
 # Circulation > Checkout policy > ConsiderLibraryHoursInCirculation
 msgid "circulation.pref#ConsiderLibraryHoursInCirculation# extend the loan period and set the checkout to be due at the library's open time."
-msgstr ""
+msgstr "延長借閱期限並將借閱期限設定為圖書館開放時間."
 
 # Circulation > Checkout policy > ConsiderLibraryHoursInCirculation
 msgid "circulation.pref#ConsiderLibraryHoursInCirculation# shorten the loan period and set the checkout to be due at the library's close time."
-msgstr ""
+msgstr "縮短借出期限，並將借出期限設定在圖書館關閉時."
 
 # Circulation > Checkout policy > ConsiderOnSiteCheckoutsAsNormalCheckouts
 # Circulation > Checkout policy
@@ -4123,9 +4104,8 @@ msgstr "circulation.pref#DefaultLongOverdueChargeValue# <br>如果您不想向�
 
 # Circulation > Checkout policy > DefaultLongOverdueChargeValue
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverdueChargeValue# Charge a lost item to the patron's account when the <a href='/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOST'>LOST</a> value of the item changes to:"
-msgstr "circulation.pref#DefaultLongOverdueChargeValue# 向讀者帳戶收館藏遺失費用, 當遺失數值改變至:"
+msgstr "當館藏的 <a href='/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOST'>LOST</a> 價值更改為以下值時，將從讀者的帳戶中扣除遺失館藏的費用:"
 
 # Circulation > Checkout policy > DefaultLongOverdueLostValue
 # Circulation > Checkout policy
@@ -4139,9 +4119,8 @@ msgstr "<br><strong>說明：</strong> 此系統偏好需啟用 <code>misc/cronj
 
 # Circulation > Checkout policy > DefaultLongOverdueLostValue
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverdueLostValue# <br>Example: [1] [30] Sets an item to the <a href='/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOST'>LOST</a> value 1 when it has been overdue for more than 30 days."
-msgstr "<br>範例：館藏的 LOST 值為 [1] [30] 表示逾期超過 30 天視為遺失。"
+msgstr "<br>範例: [1] [30] 逾期超過 30 天時，將館藏設定為 <a href='/cgi-bin/koha/admin/authorised_values.pl？searchfield=LOST'>LOST</a> 值 1."
 
 # Circulation > Checkout policy > DefaultLongOverdueLostValue
 # Circulation > Checkout policy
@@ -4150,9 +4129,8 @@ msgstr "<br>警示 — 這些偏好將啟動館藏自動列入遺失的程序。
 
 # Circulation > Item bundles > BundleLostValue
 # Circulation > Return claims
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverdueLostValue# By default, set the <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOST\">LOST</a> value of an item to"
-msgstr "使用<a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOST\">遺失</a>容許值"
+msgstr "預設情況下, 將館藏的 <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOST\">遺失</a> 值設為"
 
 # Circulation > Checkout policy > DefaultLongOverdueLostValue
 # Circulation > Checkout policy
@@ -4166,63 +4144,53 @@ msgstr "當館藏逾期超過"
 
 # Circulation > Checkout policy > DefaultLongOverdueSkipLostStatuses
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>"
-msgstr " ."
+msgstr "<br>"
 
 # Circulation > Checkout policy > DefaultLongOverdueChargeValue
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>(Used when the longoverdue.pl script is called without the --category parameter)"
-msgstr "<br>(呼叫沒有 --charge 參數的 longoverdue.pl 程式)"
+msgstr "<br>(在呼叫 longoverdue.pl 腳本時不帶 --類別參數時使用)"
 
 # Circulation > Checkout policy > DefaultLongOverdueChargeValue
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>(Used when the longoverdue.pl script is called without the --skip-category parameter)"
-msgstr "<br>(呼叫沒有 --charge 參數的 longoverdue.pl 程式)"
+msgstr "<br>(在呼叫 longoverdue.pl 腳本時不帶 --跳過-類別參數時使用)"
 
 # Circulation > Checkout policy > DefaultLongOverdueChargeValue
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverduePatronCategories# <br><strong>NOTE:</strong> This system preference requires the <code>misc/cronjobs/longoverdue.pl</code> cronjob. Ask your system administrator to schedule it."
-msgstr "<br><strong>說明：</strong> 此系統偏好需啟用 <code>misc/cronjobs/longoverdue.pl</code> 工作排程。請洽您的系統管理員。"
+msgstr "<br><strong>說明:</strong>此系統偏好設定需要 <code>misc/cronjobs/longoverdue.pl</code> 工作排程. 請您的系統管理員安排它."
 
 # Circulation > Checkout policy > DefaultLongOverdueLostValue
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverduePatronCategories# <br><strong>WARNING:</strong> This preference overrides the DefaultLongOverduePatronCategories preference, so the DefaultLongOverduePatronCategories filter will not take effect."
-msgstr "<br>警示 — 這些偏好將啟動館藏自動列入遺失的程序。這些欄位空白則不會啟動該程序。"
+msgstr "<br><strong>警告:</strong>此偏好設定將覆蓋 DefaultLongOverduePatronCategories 偏好設定，因此 DefaultLongOverduePatronCategories 過濾器將不會生效."
 
 # Circulation > Checkout policy > DefaultLongOverdueLostValue
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverduePatronCategories# <br><strong>WARNING:</strong> This preference will be active only if DefaultLongOverdueSkipPatronCategories is empty."
-msgstr "<br>警示 — 這些偏好將啟動館藏自動列入遺失的程序。這些欄位空白則不會啟動該程序。"
+msgstr "<br><strong>警告:</strong>僅當 DefaultLongOverdueSkipPatronCategories 為空時，此偏好設定才會生效."
 
 # Circulation > Checkout policy > DefaultLongOverdueChargeValue
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverduePatronCategories# <br>Leave this field empty if you want to process long overdues for all patron categories."
-msgstr "circulation.pref#DefaultLongOverdueChargeValue# <br>如果您不想向讀者收遺失館藏的費用, 請留此欄空白"
+msgstr "<br>如果您想處理所有讀者類別的長期逾期款項，請將此段留空."
 
 # Circulation > Checkout policy > DefaultLongOverdueLostValue
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverduePatronCategories# The long overdue process <i>does not</i> affect patrons in the"
-msgstr "預設時，館藏的 LOST 值設定為"
+msgstr "長時間逾期的流程<i>不會影響讀者在</i>"
 
 # Circulation > Checkout policy > DefaultLongOverdueLostValue
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverduePatronCategories# The long overdue process affects patrons in the"
-msgstr "預設時，館藏的 LOST 值設定為"
+msgstr "長時間逾期處理會影響讀者在"
 
 # Circulation > Checkout policy > DefaultLongOverdueSkipLostStatuses
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverduePatronCategories# categories."
-msgstr " ."
+msgstr "類別 ."
 
 # Circulation > Checkout policy > DefaultLongOverdueSkipLostStatuses
 # Circulation > Checkout policy
@@ -4231,9 +4199,8 @@ msgstr " ."
 
 # Circulation > Checkout policy > DefaultLongOverdueSkipLostStatuses
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverdueSkipLostStatuses# <br>Leave this field empty if you don't want to skip any <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOST\">LOST</a> statuses."
-msgstr "<br>如果您不想跳過任何遺失狀態, 請留此段空著。"
+msgstr "<br>如果您不想跳過任何<a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOST\">遺失</a>狀態，請將此段留空."
 
 # Circulation > Checkout policy > DefaultLongOverdueSkipLostStatuses
 # Circulation > Checkout policy
@@ -4242,9 +4209,8 @@ msgstr "<br>設定清單用逗號分隔的數值, 比方說<em>5,6,7</em>."
 
 # Circulation > Checkout policy > DefaultLongOverdueSkipLostStatuses
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverdueSkipLostStatuses# When using the automatic item loss process, skip items with <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOST\">LOST</a> values matching any of"
-msgstr "當使用自動館藏遺失程序, 跳過館藏及遺失值比對任何"
+msgstr "使用自動館藏遺失流程時，跳過與下列任一值相符的 <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOST\">遺失</a> 館藏"
 
 # Circulation > Interface > DisplayClearScreenButton
 # Circulation > Interface
@@ -4268,21 +4234,18 @@ msgstr "從流通螢幕上清除當前讀者。"
 
 # Circulation > Holds policy > DisplayMultiPlaceHold
 # Circulation > Holds policy
-#, fuzzy
 msgid "circulation.pref#DisplayMultiItemHolds# Don't enable"
-msgstr "不要啟用"
+msgstr "不啟用"
 
 # Circulation > Holds policy > DisplayMultiPlaceHold
 # Circulation > Holds policy
-#, fuzzy
 msgid "circulation.pref#DisplayMultiItemHolds# Enable"
 msgstr "啟用"
 
 # Circulation > Holds policy > DisplayMultiPlaceHold
 # Circulation > Holds policy
-#, fuzzy
 msgid "circulation.pref#DisplayMultiItemHolds# the ability to place holds on different items at the same time in staff interface and OPAC."
-msgstr "從搜尋結果預約多筆書目紀錄的功能"
+msgstr "能夠在館員介面和 OPAC 中同時預約不同的館藏."
 
 # Circulation > Holds policy > DisplayMultiPlaceHold
 # Circulation > Holds policy
@@ -4301,21 +4264,18 @@ msgstr "從搜尋結果預約多筆書目紀錄的功能"
 
 # Circulation > Holds policy > emailLibrarianWhenHoldIsPlaced
 # Circulation > Holds policy
-#, fuzzy
 msgid "circulation.pref#EmailPatronWhenHoldIsPlaced# Don't email"
-msgstr "停用"
+msgstr "不要發送電子郵件"
 
 # Circulation > Holds policy > emailLibrarianWhenHoldIsPlaced
 # Circulation > Holds policy
-#, fuzzy
 msgid "circulation.pref#EmailPatronWhenHoldIsPlaced# Email"
-msgstr "啟用"
+msgstr "電子郵件"
 
 # Circulation > Holds policy > emailLibrarianWhenHoldIsPlaced
 # Circulation > Holds policy
-#, fuzzy
 msgid "circulation.pref#EmailPatronWhenHoldIsPlaced# a patron when they have placed a hold."
-msgstr "停用"
+msgstr "當讀者預約時."
 
 # Circulation > Holds policy > EnableItemGroupHolds
 # Circulation > Holds policy
@@ -4329,9 +4289,8 @@ msgstr "啟用"
 
 # Circulation > Checkin policy > CalculateFinesOnReturn
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#EnableItemGroupHolds# the ability to place holds on item groups. <br><strong>NOTE:</strong> This system preference requires that <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=EnableItemGroups'>EnableItemGroups</a> to be set to 'Enable'."
-msgstr "circulation.pref#CalculateFinesOnReturn# <br /><strong>注意：</strong>此系統偏好需要 <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=FinesMode\">FinesMode< /a> 設定成\"計算並收費\"。"
+msgstr "對館藏群組進行預約的能力. <br><strong>注意:</strong>此系統偏好設定要求設定<a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=EnableItemGroups'>EnableItemGroups</a>設定為'啟用'."
 
 # Circulation > Holds policy > ExcludeHolidaysFromMaxPickUpDelay
 # Circulation > Holds policy
@@ -4434,9 +4393,8 @@ msgstr "顯示"
 
 # Circulation > Interface > ExportCircHistory
 # Circulation > Interface
-#, fuzzy
 msgid "circulation.pref#ExportCircHistory# the option to export patron checkouts."
-msgstr "匯出讀者借出記錄選項。"
+msgstr "匯出讀者借出的選項."
 
 # Circulation > Interface > ExportRemoveFields
 # Circulation > Interface
@@ -4445,9 +4403,8 @@ msgstr "(以空格區隔欄位，如 100a 200b 300c)。"
 
 # Circulation > Interface > ExportRemoveFields
 # Circulation > Interface
-#, fuzzy
 msgid "circulation.pref#ExportRemoveFields# The following fields should be excluded from the patron checkout CSV or MARC (ISO 2709) export:"
-msgstr "應排除以下欄位出現在讀者的借出紀錄 CSV 或匯出的 MARC (ISO 2709)檔中："
+msgstr "以下段應從讀者借出 CSV 或 MARC (ISO 2709) 匯出中排除:"
 
 # Circulation > Interface > FilterBeforeOverdueReport
 # Circulation > Interface
@@ -4531,15 +4488,13 @@ msgstr "除非所有館藏都被借出且至少被預約一次。"
 
 # Circulation > Holds policy > HoldsSplitQueue
 # Circulation > Holds policy
-#, fuzzy
 msgid "circulation.pref#HoldRatioDefault# ."
-msgstr "。"
+msgstr "."
 
 # Circulation > Interface > HoldsToPullStartDate
 # Circulation > Interface
-#, fuzzy
 msgid "circulation.pref#HoldRatioDefault# Default the holds ratio report to"
-msgstr "設定預約的預設開始日期，以產生下拉選單至"
+msgstr "預設預約比率報告為"
 
 # Circulation > Checkin policy > HoldsAutoFill
 # Circulation > Checkin policy
@@ -4588,13 +4543,12 @@ msgstr "如果對映館藏經由 SIP 通訊協定還入，則自動預約。"
 
 # Circulation > Holds policy > RealTimeHoldsQueue
 # Circulation > Holds policy
-#, fuzzy
 msgid "circulation.pref#HoldsQueueParallelLoopsCount# When building the holds queue, calculate hold matches using"
-msgstr "實時更新預約佇列。"
+msgstr "在建構預約佇列時，使用以下方法計算預約匹配"
 
 # Circulation > Interface > HoldsQueueParallelLoopsCount
 msgid "circulation.pref#HoldsQueueParallelLoopsCount# parallel loop(s). The more loops used, the faster it will calculate and the more computing resources it will use."
-msgstr ""
+msgstr "並行循環. 使用的循環越多，計算速度越快，使用的運算資源也越多."
 
 # Circulation > Holds policy > HoldsQueuePrioritizeBranch
 msgid "circulation.pref#HoldsQueuePrioritizeBranch# The holds queue should prioritize filling a hold by matching the patron's home library with an item having a matching"
@@ -4742,13 +4696,12 @@ msgstr "讀者借出館藏，當租金超過限額時。"
 
 # Circulation > Checkout policy > ItemsDeniedRenewal
 msgid "circulation.pref#ItemsDeniedRenewal# <br /><strong>Configuration:</strong> <a href='/cgi-bin/koha/admin/authorised_values.pl?searchfield=CCODE'>Collections (CCODE)</a> | <a href='/cgi-bin/koha/admin/itemtypes.pl'>Item types</a>"
-msgstr ""
+msgstr "<br /><strong>設定:</strong> <a href='/cgi-bin/koha/admin/authorised_values.pl?searchfield=CCODE'>館藏 (CCODE)</a> | <a href='/cgi-bin/koha/admin/itemtypes.pl'>館藏類型</a>"
 
 # Circulation > Checkout policy > ItemsDeniedRenewal
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#ItemsDeniedRenewal# <br /><strong>NOTE:</strong> The word 'NULL' can be used to block renewal on undefined fields, while an empty string \"\" will block on an empty (but defined) field."
-msgstr "<br /> <strong>注意：</strong> 單字“null”可用於阻止未定義欄位的續借，而空字符串 \"\" 將阻止空（但已定義的）欄位。"
+msgstr "注意:</strong>單字 'NULL' 可用於封鎖未定義段的更新，而空字串 \"\" 將阻止空的 (但已定義) 段."
 
 # Circulation > Checkout policy > ItemsDeniedRenewal
 # Circulation > Checkout policy
@@ -4757,9 +4710,8 @@ msgstr "<br />以冒號及空白在館藏表單命名任何欄位"
 
 # Circulation > Checkout policy > ItemsDeniedRenewal
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#ItemsDeniedRenewal# <br />ccode: [NEWFIC,NULL,DVD]"
-msgstr "<br />ccode: [NEWFIC,null,DVD]"
+msgstr "<br />ccode: [NEWFIC,NULL,DVD]"
 
 # Circulation > Checkout policy > ItemsDeniedRenewal
 # Circulation > Checkout policy
@@ -4783,13 +4735,12 @@ msgstr "以逗點區隔括號清單內的值。"
 
 # Circulation > Checkout policy > LoadCheckoutsTableDelay
 msgid "circulation.pref#LoadCheckoutsTableDelay# Delay the automatic loading of the checkouts table on the checkouts page by"
-msgstr ""
+msgstr "延遲自動載入借出頁面上的借出表"
 
 # Circulation > Holds policy > OPACAllowHoldDateInFuture
 # Circulation > Holds policy
-#, fuzzy
 msgid "circulation.pref#LoadCheckoutsTableDelay# seconds when \"Always show checkouts automatically\" or <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=AlwaysLoadCheckoutsTable\">AlwaysLoadCheckoutsTable</a> are enabled."
-msgstr "circulation.pref#OPACAllowHoldDateInFuture# 讀者把預約置於將來的某一天。(必須先啟用 (<a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=AllowHoldDateInFuture\">AllowHoldDateInFuture</a>)。"
+msgstr "當啟用 \"始終自動顯示借出\" 或<a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=AlwaysLoadCheckoutsTable\">AlwaysLoadCheckoutsTable</a>時，需要花費數秒時間."
 
 # Circulation > Holds policy > LocalHoldsPriority
 # Circulation > Holds policy
@@ -4893,15 +4844,13 @@ msgstr "[% local_currency %] 的罰款。"
 
 # Circulation > Fines Policy > NoRefundOnLostReturnedItemsAge
 # Circulation > Fines Policy
-#, fuzzy
 msgid "circulation.pref#NoRefundOnLostFinesPaidAge# Don't refund lost fees if the fee was paid in full or if the balance of the fee was paid more than"
-msgstr "以下情況不退還遺失的罰款：還入遺失的館藏數量超過"
+msgstr "如果費用已全額支付或費用餘額已支付超過"
 
 # Circulation > Fines Policy > NoRefundOnLostReturnedItemsAge
 # Circulation > Fines Policy
-#, fuzzy
 msgid "circulation.pref#NoRefundOnLostFinesPaidAge# days ago."
-msgstr "標記為遺失後的幾天。"
+msgstr "幾天前."
 
 # Circulation > Fines Policy > NoRefundOnLostReturnedItemsAge
 # Circulation > Fines Policy
@@ -5160,7 +5109,6 @@ msgstr "館藏所屬圖書館"
 
 # Circulation > Checkout policy > OverdueNoticeFrom
 # Circulation > Holds policy
-#, fuzzy
 msgid "circulation.pref#OverdueNoticeFrom# patron home library"
 msgstr "館藏所屬圖書館"
 
@@ -5241,21 +5189,18 @@ msgstr "手動應用時指定的讀者限制類型。"
 
 # Acquisitions > Policy > EmailPurchaseSuggestions
 # Acquisitions > Policy
-#, fuzzy
 msgid "circulation.pref#PlaceHoldsOnOrdersFromSuggestions# Do"
-msgstr "acquisitions.pref#EmailPurchaseSuggestions# 無"
+msgstr "做"
 
 # Acquisitions > Policy > EmailPurchaseSuggestions
 # Acquisitions > Policy
-#, fuzzy
 msgid "circulation.pref#PlaceHoldsOnOrdersFromSuggestions# Don't"
-msgstr "acquisitions.pref#EmailPurchaseSuggestions# 無"
+msgstr "不"
 
 # Acquisitions > Policy > EmailPurchaseSuggestions
 # Acquisitions > Policy
-#, fuzzy
 msgid "circulation.pref#PlaceHoldsOnOrdersFromSuggestions# place a hold when ordering from a suggestion."
-msgstr "acquisitions.pref#EmailPurchaseSuggestions# 無"
+msgstr "在根據建議下訂單時進行預約."
 
 # Circulation > Checkout policy > PrintNoticesMaxLines
 # Circulation > Checkout policy
@@ -5539,27 +5484,23 @@ msgstr "讀者經由自助借還功能還入館藏"
 
 # Circulation > Batch checkout > BatchCheckoutsValidCategories
 # Circulation > Batch checkout
-#, fuzzy
 msgid "circulation.pref#SCOBatchCheckoutsValidCategories# Patron categories allowed to check out in a batch while logged into the self checkout system:"
-msgstr "circulation.pref#BatchCheckoutsValidCategories# 允許以批次借出的讀者類型:"
+msgstr "登入自助借出系統後，允許大量借出的讀者類別:"
 
 # Circulation > Interface > ShowAllCheckins
 # Circulation > Interface
-#, fuzzy
 msgid "circulation.pref#SCOLoadCheckoutsByDefault# Don't show"
 msgstr "不顯示"
 
 # Circulation > Batch checkout > BatchCheckouts
 # Circulation > Batch checkout
-#, fuzzy
 msgid "circulation.pref#SCOLoadCheckoutsByDefault# Show"
-msgstr "允許"
+msgstr "顯示"
 
 # Circulation > Self check-out module > ShowPatronImageInWebBasedSelfCheck
 # Circulation > Self check-out module
-#, fuzzy
 msgid "circulation.pref#SCOLoadCheckoutsByDefault# the patron's list of current checkouts by default when they log in to the self checkout module."
-msgstr "使用自助借出系統時顯示 (已匯入) 讀者照片。"
+msgstr "當讀者登入自助借出模組時，預設顯示目前借出清單."
 
 # Circulation > Self check-out module > SCOUserCSS
 # Circulation > Self check-out module
@@ -5573,21 +5514,18 @@ msgstr "自助借出的所有網頁，包括以下的JavaScript："
 
 # Circulation > Interface > AllowAllMessageDeletion
 # Circulation > Interface
-#, fuzzy
 msgid "circulation.pref#SIP2AddOpacMessagesToScreenMessage# Don't send"
-msgstr "不允許"
+msgstr "不發送"
 
 # Circulation > Interface > AllowAllMessageDeletion
 # Circulation > Interface
-#, fuzzy
 msgid "circulation.pref#SIP2AddOpacMessagesToScreenMessage# OPAC patron messages in the SIP2 screen message field."
-msgstr "不允許"
+msgstr "SIP2 螢幕訊息段中的 OPAC 讀者訊息."
 
 # Circulation > Course reserves > UseCourseReserves
 # Circulation > Course reserves
-#, fuzzy
 msgid "circulation.pref#SIP2AddOpacMessagesToScreenMessage# Send"
-msgstr "使用"
+msgstr "傳送"
 
 # Circulation > SIP2 > SIP2SortBinMapping
 msgid "circulation.pref#SIP2SortBinMapping# - 'branchcode' is the location where the checkin is being performed (i.e. branch assigned to SIP user)<br/>"
@@ -5610,12 +5548,10 @@ msgid "circulation.pref#SIP2SortBinMapping# - 'sort bin number' is the expected 
 msgstr "- 'sort bin number' 是匹配規則的館藏的 SIP 響應的 CL 字段中的預期還入值<br/><br/>"
 
 # Circulation > SIP2 > SIP2SortBinMapping
-#, fuzzy
 msgid "circulation.pref#SIP2SortBinMapping# CPL:homebranch:ne:\\$holdingbranch:X - Will return sort bin 'X' for an item returned to CPL where the holdingbranch is not equal to the homebranch (i.e. any item belonging to a different branch than CPL).<br/>"
-msgstr "CPL:homebranch:ne:\\$holdingbranch:X -對於退還到 CPL 的館藏，如果其預約分館不等於所屬圖書館（即屬於與 CPL 不同的分館的任何館藏），則將退還排序 bin 'X'。<br/><br/>"
+msgstr "CPL:homebranch:ne:\\$holdingbranch:X - 對於返回 CPL 的館藏，將返回排序箱 'X'，其中 holdingbranch 不等於 homebranch (即任何屬於與 CPL 不同的分館的館藏).<br/>"
 
 # Circulation > SIP2 > SIP2SortBinMapping
-#, fuzzy
 msgid "circulation.pref#SIP2SortBinMapping# CPL:itemcallnumber:<:339.6:3 - Will return sort bin 3 for an item with a callnumber less than 339.6 returned to CPL.<br/>"
 msgstr "CPL:itemcallnumber:<:339.6:3 - 將為返還給 CPL 的索書號小於 339.6 的館藏返還分類箱3 .<br/>"
 
@@ -5624,9 +5560,8 @@ msgid "circulation.pref#SIP2SortBinMapping# CPL:itype:eq:BOOK:1 - Will return so
 msgstr "CPL:itype:eq:BOOK:1 - 將為返還給 CPL 的 館藏類型 'BOOK' 的項目返回分類箱 1<br/>"
 
 # Circulation > SIP2 > SIP2SortBinMapping
-#, fuzzy
 msgid "circulation.pref#SIP2SortBinMapping# CPL:itype:eq:BOOK:ccode:eq:TEEN:5 - Will return sort bin 5 for an item of itemtype 'BOOK' and a ccode 'TEEN' returned to CPL.<br/><br/>"
-msgstr "CPL:itype:eq:BOOK:1 - 將為返還給 CPL 的 館藏類型 'BOOK' 的項目返回分類箱 1<br/>"
+msgstr "CPL:itype:eq:BOOK:ccode:eq:TEEN:5 — 將返還館藏類型為 'BOOK' 館藏的排序箱 5 和返還給 CPL 的 ccode 'TEEN' .<br/><br/>"
 
 # Circulation > SIP2 > SIP2SortBinMapping
 # Circulation > Checkin policy
@@ -5638,9 +5573,8 @@ msgid "circulation.pref#SIP2SortBinMapping# NOTE: Specifying 'item_field_value' 
 msgstr "NOTE: 使用前置 '\\$' 和館藏字段名稱指定 'item_field_value' 將使用館藏中該字段的值進行比較:<br/>"
 
 # Circulation > SIP2 > SIP2SortBinMapping
-#, fuzzy
 msgid "circulation.pref#SIP2SortBinMapping# The field comparison triplet, 'item field:comparator:item field value', is repeatable within a single line to allow for more complex cases"
-msgstr "對映的格式應為“branchcode:item field:comparator:item field value:sort bin number”，每行一個對映<br/>"
+msgstr "段比較三元組 '館藏段:比較器:館藏段值' 可在單行內重複，以適應更複雜的情況"
 
 # Circulation > SIP2 > SIP2SortBinMapping
 msgid "circulation.pref#SIP2SortBinMapping# The mapping should be of the form 'branchcode:item field:comparator:item field value:sort bin number', with one mapping per line.<br/>"
@@ -5775,15 +5709,13 @@ msgstr "使用自助借出系統時顯示 (已匯入) 讀者照片。"
 
 # Circulation > Item bundles > BundleNotLoanValue
 # Circulation > Return claims
-#, fuzzy
 msgid "circulation.pref#SkipHoldTrapOnNotForLoanValue# (list of <a href='/cgi-bin/koha/admin/authorised_values.pl?searchfield=NOT_LOAN'>not for loan</a> authorized values separated with a pipe '|')"
-msgstr "使用 <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=NOT_LOAN\">不_外借</a>容許值"
+msgstr "(<a href='/cgi-bin/koha/admin/authorised_values.pl?searchfield=NOT_LOAN'>不適用於借閱</a> 容許值列表，以垂直線 '|'分隔)"
 
 # Circulation > Item bundles > BundleNotLoanValue
 # Circulation > Return claims
-#, fuzzy
 msgid "circulation.pref#SkipHoldTrapOnNotForLoanValue# Never trap items with <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=NOT_LOAN\">'not for loan'</a> authorized values of"
-msgstr "使用 <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=NOT_LOAN\">不_外借</a>容許值"
+msgstr "切勿使用<a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=NOT_LOAN\">'不可借閱'</a>容許值擷取館藏"
 
 # Circulation > Checkin policy > SkipHoldTrapOnNotForLoanValue
 # Circulation > Checkin policy
@@ -6061,15 +5993,13 @@ msgstr "說明：PROC 和 CART 是特別的值，location 不同於 permanent_lo
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateItemLocationOnCheckin# PROC: FIC - causes an item in the Processing center location to be updated into the Fiction location on check in.<br/>"
-msgstr "PROC: FIC - 原來在處理中心的館藏，還入時將被更新至小說位置。<br/>"
+msgstr "PROC: FIC - 原來在處理中心的館藏在還入時將被更新至小說位置.<br/>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateItemLocationOnCheckin# PROC: _PERM_ - causes an item that is in the Processing center to be updated to it's permanent location.<br/><br/>"
-msgstr "PROC: _PERM_ - 把處理中心的館藏更新至其永久位置。<br/><br/>"
+msgstr "PROC: _PERM_ - 導致處理中心的館藏更新到其永久位置.<br/><br/>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
@@ -6083,15 +6013,13 @@ msgstr "術語 _BLANK_ 可置於前方或後面，用以更新或移除沒有指
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateItemLocationOnCheckin# This is a list of value pairs. The first value is followed immediately by colon space then the second value."
-msgstr "這是值的清單。兩個值以冒號分隔。<br/><br/>"
+msgstr "這是一個值對的列表. 第一個值後面緊接著冒號空格，然後是第二個值."
 
 # Circulation > Item bundles > BundleLostValue
 # Circulation > Return claims
-#, fuzzy
 msgid "circulation.pref#UpdateItemLocationOnCheckin# Valid values are <a href='/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOC'>LOC</a> authorised values, _BLANK_, _PERM_, and _ALL_.<br><br>"
-msgstr "使用<a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOST\">遺失</a>容許值"
+msgstr "有效值為<a href='/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOC'>LOC</a> 容許值, _BLANK_, _PERM_, 和 _ALL_.<br><br>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
@@ -6105,175 +6033,149 @@ msgstr "_BLANK_: FIC - 還入時，將未指定位置的館藏更新至小說位
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateItemLocationOnCheckout# Examples:<br/>"
-msgstr "範例：<br/>"
+msgstr "範例:<br/>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateItemLocationOnCheckout# FIC: GEN - causes an item in the Fiction location to be updated into the General stacks location on check out.<br/>"
-msgstr "FIC: GEN - 還入時，將屬於小說 Fiction 位置的館藏移至一般 General 位置。<br/>"
+msgstr "FIC: GEN – 導致小說位置中的館藏在借出時更新到一般書庫位置.<br/>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateItemLocationOnCheckout# FIC: _BLANK_ - causes an item in location FIC to be updated to a blank location on check out.<br/>"
-msgstr "FIC: _BLANK_ - 還入時，將屬於小說 FIC 位置的館藏移至空白位置。<br/>"
+msgstr "FIC:_BLANK_-導致位置 FIC 中的館藏在借出時更新為空白位置.<br/>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateItemLocationOnCheckout# General rule: if the location value on the left of the colon (:) matches the item's current location, it will be updated to match the location value on the right of the colon (:).<br/>"
-msgstr "通則：若在冒號 (:) 左邊的位置值就是館藏現在的位置，就會在冒號 (:) 右邊更新位置的值。<br/>"
+msgstr "一般規則: 如果冒號 (:) 左側的位置值與館藏的當前位置匹配，則它將更新以匹配冒號 (:) 右側的位置值.<br/>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateItemLocationOnCheckout# Note: PROC and CART are special values, for these locations the location and permanent_location can differ, in all other cases an update will affect both. Items in the CART location will be returned to their permanent location on checkout.<br/>"
-msgstr "說明：PROC 和 CART 是特別的值，location 不同於 permanent_location，更新的時候，兩者都受影響。借出後，在 CART 位置的館藏將被標記送回永久典藏地。<br/>"
+msgstr "說明: PROC 和 CART 是特殊值，位置不同於永久_位置，更新的時候，兩者都受影響. 購物車位置中的館藏將在借出時返還其永久位置.<br/>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateItemLocationOnCheckout# PROC: FIC - causes an item in the Processing Center location to be updated into the Fiction location on check out.<br/>"
-msgstr "PROC: FIC - 原來在處理中心的館藏，還入時將被更新至小說位置。<br/>"
+msgstr "PROC: FIC – 導致處理中心位置中的館藏在借出時更新到小說位置.<br/>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateItemLocationOnCheckout# PROC: _PERM_ - causes an item that is in the Processing Center to be updated to it's permanent location.<br/><br/>"
-msgstr "PROC: _PERM_ - 把處理中心的館藏更新至其永久位置。<br/><br/>"
+msgstr "PROC:_PERM_ – 導致處理中心中的館藏更新到其永久位置.<br/><br/>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateItemLocationOnCheckout# The special term _ALL_ is used on the left side of the colon (:) to affect all items, <strong>and overrides all other rules.</strong>"
-msgstr "此特別術語 _ALL_ 使用於冒號 (:) 的左方，影響所有的館藏，<strong>並且取代其他規則。</strong>"
+msgstr "特殊術語 _ALL_ 使用於冒號 (:) 的左側，以影響所有館藏，<strong>並覆蓋所有其他規則.</strong>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateItemLocationOnCheckout# The special term _BLANK_ may be used on either side of a value pair to update or remove the location from items with no location assigned.<br/>"
-msgstr "術語 _BLANK_ 可置於前方或後面，用以更新或移除沒有指定位置的館藏。<br/>"
+msgstr "特殊術語 _BLANK_ 可用於值對的任一側，以更新或刪除未指定位置的館藏.<br/>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateItemLocationOnCheckout# This is a list of value pairs. The first value is followed immediately by colon space then the second value.<br/><br/>"
-msgstr "這是值的清單。兩個值以冒號分隔。<br/><br/>"
+msgstr "這是一個值對的列表. 第一個值後面緊接著冒號空格，然後是第二個值.<br/><br/>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateItemLocationOnCheckout# _ALL_: FIC - causes all items to be updated into the Fiction location on check out.<br/>"
-msgstr "_ALL_: FIC - 將還入的館藏更新至小說位置。<br/>"
+msgstr "_ALL_:FIC – 導致所有館藏在借出時更新到小說位置.<br/>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateItemLocationOnCheckout# _BLANK_: FIC - causes an item that has no location to be updated into the Fiction location on check out.<br/>"
-msgstr "_BLANK_: FIC - 還入時，將未指定位置的館藏更新至小說位置。<br/>"
+msgstr "_BLANK_:FIC - 導致沒有位置的館藏在借出時更新到小說位置.<br/>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateItemLostStatusWhenPaid# Update item status to"
-msgstr "範例：<br/>"
+msgstr "更新館藏狀態為"
 
 # Circulation > Checkout policy > MarkLostItemsAsReturned
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#UpdateItemLostStatusWhenPaid# when the outstanding balance is paid."
-msgstr "編目館藏時"
+msgstr "支付未償餘額時."
 
 # Circulation > Checkout policy > UpdateItemLostStatusWhenWriteoff
 msgid "circulation.pref#UpdateItemLostStatusWhenWriteoff# Update item status to"
-msgstr ""
+msgstr "更新館藏狀態為"
 
 # Circulation > Checkout policy > UpdateItemLostStatusWhenWriteoff
 msgid "circulation.pref#UpdateItemLostStatusWhenWriteoff# when the outstanding balance is written off."
-msgstr ""
+msgstr "當未償餘額被註銷時."
 
 # Circulation > Holds policy > UpdateItemWhenLostFromHoldList
 # Circulation > Holds policy
-#, fuzzy
 msgid "circulation.pref#UpdateItemWhenLostFromHoldList# A list of values to update an item's values with when it is marked as <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOST\">LOST</a> from the 'Holds to pull' page."
-msgstr "在 '預約到館待提取' 畫面中將館藏標註為遺失時用於更新館藏值的列表。"
+msgstr "當館藏在 '在館預約待取得' 中被標記為<a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOST\">遺失</a>時，用於更新館藏價值的值列表頁."
 
 # Circulation > Holds policy > UpdateItemWhenLostFromHoldList
 # Circulation > Holds policy
-#, fuzzy
 msgid "circulation.pref#UpdateItemWhenLostFromHoldList# Example: \"itemlost: 1\" to set items.itemlost to 1 when the item is marked as <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOST\">LOST</a>. (Requires <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=CanMarkHoldsToPullAsLost\">CanMarkHoldsToPullAsLost</a>)"
-msgstr "circulation.pref#UpdateItemWhenLostFromHoldList# 範例: 「館藏遺失: 1」來設定 items.itemlost 為1, 當館藏被標記為遺失. (需要 <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=CanMarkHoldsToPullAsLost\">CanMarkHoldsToPullAsLost</a>)"
+msgstr "例如: \"itemlost: 1\" 表示當館藏被標記為 <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOST\">遺失</a>時，將 items.itemlost 設為1 . (需 <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=CanMarkHoldsToPullAsLost\">CanMarkHoldsToPullAsLost</a>)"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateNotForLoanStatusOnCheckin# &nbsp-1: 0<br/><br/>"
-msgstr "範例：<br/>"
+msgstr "&nbsp-1: 0<br/><br/>"
 
 # Circulation > Checkin policy > UpdateNotForLoanStatusOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateNotForLoanStatusOnCheckin# &nbsp-1: ONLYMESSAGE<br/><br/>"
-msgstr "可用於只顯示非外借說明. 例如: ONLYMESSAGE'."
+msgstr "&nbsp-1: ONLYMESSAGE<br/><br/>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateNotForLoanStatusOnCheckin# &nbsp1: 0<br/><br/>"
-msgstr "範例：<br/>"
+msgstr "&nbsp1: 0<br/><br/>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateNotForLoanStatusOnCheckin# <strong>Examples:</strong><br/>"
-msgstr "範例：<br/>"
+msgstr "<strong>範例:</strong><br/>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateNotForLoanStatusOnCheckin# BK:<br/>"
-msgstr "範例：<br/>"
+msgstr "BK:<br/>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateNotForLoanStatusOnCheckin# CR:<br/>"
-msgstr "範例：<br/>"
+msgstr "CR:<br/>"
 
 # Circulation > Checkin policy > UpdateNotForLoanStatusOnCheckin
 msgid "circulation.pref#UpdateNotForLoanStatusOnCheckin# Each item type needs to be defined on a separate line on the left side of the colon (:).<br/>Each pair of not for loan values, for that item type, should be listed on separate lines below the item type, each indented by a leading space<br/><br/>"
-msgstr ""
+msgstr "每個館藏類型都需要在冒號 (:) 左側的單獨行上定義. <br/>對於該館藏類型，每組不可借閱值應列在館藏類型下方的單獨行中，每對都由前導空格<br/><br/>縮進"
 
 # Circulation > Checkin policy > UpdateNotForLoanStatusOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateNotForLoanStatusOnCheckin# ONLYMESSAGE can be used for showing only the not for loan description. E.g. '-1: ONLYMESSAGE'<br/><br/>"
-msgstr "可用於只顯示非外借說明. 例如: ONLYMESSAGE'."
+msgstr "ONLYMESSAGE 可用於僅顯示不可借閱說明. 例如 '-1：ONLYMESSAGE'<br/><br/>"
 
 # Circulation > Checkin policy > UpdateNotForLoanStatusOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateNotForLoanStatusOnCheckin# This is a list of item types and value pairs.<br/><br/>"
-msgstr "每組值應分在不同的列。"
+msgstr "這是館藏類型和值對的清單.<br/><br/>"
 
 # Circulation > Item bundles > BundleNotLoanValue
 # Circulation > Return claims
-#, fuzzy
 msgid "circulation.pref#UpdateNotForLoanStatusOnCheckin# Valid values are <a href='/cgi-bin/koha/admin/authorised_values.pl?searchfield=NOT_LOAN'>NOT_LOAN</a> authorized values and ONLYMESSAGE.<br/><br/>"
-msgstr "使用 <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=NOT_LOAN\">不_外借</a>容許值"
+msgstr "有效值為 <a href='/cgi-bin/koha/admin/authorised_values.pl?searchfield=NOT_LOAN'>NOT_LOAN</a> 容許值及ONLYMESSAGE.<br/><br/>"
 
 # Circulation > Checkin policy > UpdateNotForLoanStatusOnCheckin
 msgid "circulation.pref#UpdateNotForLoanStatusOnCheckin# When an item is checked in, if it's item type matches CR then when the value on the left (1) matches the items' not for loan value it will be updated to the value on the right.<br/><br/>The special term _ALL_ is used on the left side of the colon (:) to affect all item types, <strong>this does not override all other rules</strong><br/><br/>"
-msgstr ""
+msgstr "當一件館藏被還入時，如果其館藏類型與CR 匹配，那麼當左側的值(1) 與館藏的非借閱價值匹配時，它將更新為右側的值. <br/>冒號 (:) 左側使用特殊術語 _ALL_ 來影響所有館藏類型，<strong>這不會覆蓋所有其他規則</strong><br/><br/>"
 
 # Circulation > Checkin policy > UpdateItemLocationOnCheckin
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#UpdateNotForLoanStatusOnCheckin# _ALL_:<br/>"
-msgstr "範例：<br/>"
+msgstr "_全部_:<br/>"
 
 # Circulation > Checkout policy > UpdateNotForLoanStatusOnCheckout
 # Circulation > Checkin policy
@@ -6347,9 +6249,8 @@ msgstr "使用"
 
 # Circulation > Interface > UseCirculationDesks
 # Circulation > Interface
-#, fuzzy
 msgid "circulation.pref#UseCirculationDesks# circulation desks."
-msgstr "流通櫃檯"
+msgstr "流通櫃檯."
 
 # Circulation > Course reserves > UseCourseReserves
 # Circulation > Course reserves
@@ -6431,21 +6332,18 @@ msgstr "還書時，圖書館員提醒讀者領取預約到館之書。"
 
 # Circulation > Interface > WaitingNotifyAtCheckin
 # Circulation > Interface
-#, fuzzy
 msgid "circulation.pref#WaitingNotifyAtCheckout# Don't notify"
 msgstr "不通知"
 
 # Circulation > Interface > WaitingNotifyAtCheckin
 # Circulation > Interface
-#, fuzzy
 msgid "circulation.pref#WaitingNotifyAtCheckout# Notify"
 msgstr "通知"
 
 # Circulation > Interface > WaitingNotifyAtCheckin
 # Circulation > Interface
-#, fuzzy
 msgid "circulation.pref#WaitingNotifyAtCheckout# librarians of waiting holds for the patron whose items they are checking out."
-msgstr "還書時，圖書館員提醒讀者領取預約到館之書。"
+msgstr "圖書管理員正在預約那些借出給讀者的館藏."
 
 # Circulation > Self check-out module > WebBasedSelfCheck
 # Circulation > Self check-out module
@@ -6583,15 +6481,13 @@ msgstr "啟用"
 
 # Administration > Interface options > AddressForFailedOverdueNotices
 # Administration > Interface options
-#, fuzzy
 msgid "circulation.pref#emailLibrarianWhenHoldIsPlaced# The first email address set from this list will be used: library reply-to, library email, <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault'>ReplytoDefault</a>, <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress'>KohaAdminEmailAddress</a>."
-msgstr "admin.pref#AddressForFailedOverdueNotices# 如果留空, 它會使用在下列清單中第一個定義的地址: 圖書館回信至, 圖書館電子信箱, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">回信至預設</a>以及 <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">Koha管理者電子信箱</a>"
+msgstr "將使用此清單中設定的第一個電子郵件地址: 圖書館回覆, 圖書館電子郵件, <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault'>ReplytoDefault< /a> , <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress'>KohaAdminEmailAddress</a>."
 
 # Circulation > Holds policy > emailLibrarianWhenHoldIsPlaced
 # Circulation > Holds policy
-#, fuzzy
 msgid "circulation.pref#emailLibrarianWhenHoldIsPlaced# sending an email to the patron's library whenever a hold request is placed."
-msgstr "送出電子郵件，告知 Koha 管理者，有人預約館藏。"
+msgstr "每當提出預約請求時，都會向讀者的圖書館發送電子郵件."
 
 # Circulation > Fines Policy > finesCalendar
 # Circulation > Fines Policy
@@ -7516,21 +7412,18 @@ msgstr "供 OPAC 及詳情頁面使用的在地封面。"
 
 # Enhanced content > OverDrive > OverDriveCirculation
 # Enhanced content > OverDrive
-#, fuzzy
 msgid "enhanced_content.pref#OPACOverDrive# Don't enable"
-msgstr "停用"
+msgstr "不啟用"
 
 # Enhanced content > OverDrive > OverDriveCirculation
 # Enhanced content > OverDrive
-#, fuzzy
 msgid "enhanced_content.pref#OPACOverDrive# Enable"
 msgstr "啟用"
 
 # Enhanced content > OverDrive > OverDriveCirculation
 # Enhanced content > OverDrive
-#, fuzzy
 msgid "enhanced_content.pref#OPACOverDrive# OverDrive integration in the OPAC."
-msgstr "OverDrive 讀者認證供 Koha 使用"
+msgstr "OPAC 中的 OverDrive 整合."
 
 # Enhanced content > Coce cover images cache > OpacCoce
 # Enhanced content > Coce cover images cache
@@ -7619,9 +7512,8 @@ msgstr "OverDrive 讀者認證供 Koha 使用"
 
 # Enhanced content > OverDrive > OverDriveCirculation
 # Enhanced content > OverDrive
-#, fuzzy
 msgid "enhanced_content.pref#OverDriveCirculation# OverDrive uses the patron's"
-msgstr "Overdrive 使用讀者的"
+msgstr "OverDrive 使用讀者的"
 
 # Enhanced content > OverDrive > OverDriveCirculation
 # Enhanced content > OverDrive
@@ -7630,9 +7522,8 @@ msgstr "必備"
 
 # Enhanced content > OverDrive > OverDriveCirculation
 # Enhanced content > OverDrive
-#, fuzzy
 msgid "enhanced_content.pref#OverDriveCirculation# card number"
-msgstr "cardnumber"
+msgstr "讀者證號"
 
 # Enhanced content > OverDrive > OverDriveCirculation
 # Enhanced content > OverDrive
@@ -7826,9 +7717,8 @@ msgstr "顯示"
 
 # Enhanced content > Syndetics > SyndeticsSeries
 # Enhanced content > Syndetics
-#, fuzzy
 msgid "enhanced_content.pref#SyndeticsSeries# information on other titles in a series from Syndetics on the record detail pages on the OPAC."
-msgstr "得自 Syndetics 書目中心的集叢其他題目資訊置於 OPAC 的詳情頁面。"
+msgstr "OPAC 記錄詳細資訊頁面上有關 Syndetics 系列中其他標題的資訊."
 
 # Enhanced content > Syndetics > SyndeticsSummary
 # Enhanced content > Syndetics
@@ -8099,15 +7989,13 @@ msgstr "此清單可以修改介面的語文順序。"
 
 # I18N/L10N > Global > language
 # I18N/L10N
-#, fuzzy
 msgid "i18n_l10n.pref#StaffInterfaceLanguages# Enable the following languages on the staff interface:"
-msgstr "館員介面使用以下語文："
+msgstr "在館員介面上啟用以下語言:"
 
 # I18N/L10N > Global > language
 # I18N/L10N
-#, fuzzy
 msgid "i18n_l10n.pref#StaffInterfaceLanguages# This list can be sorted to modify the order of the languages on the interface."
-msgstr "此清單可以修改介面的語文順序。"
+msgstr "此清單可以進行排序，以修改介面上的語言順序."
 
 # I18N/L10N > Global > TimeFormat
 # I18N/L10N
@@ -8229,9 +8117,8 @@ msgid "interlibrary_loans.pref OPAC"
 msgstr "interlibrary_loans.pref OPAC"
 
 # Serials
-#, fuzzy
 msgid "interlibrary_loans.pref Workflow"
-msgstr "館際互借"
+msgstr "工作流程"
 
 # Interlibrary loans > Features > CirculateILL
 # Circulation > Interlibrary loans
@@ -8295,81 +8182,74 @@ msgstr "館際互借模組(主切換)."
 
 # Interlibrary loans > Workflow > ILLModuleDisclaimerByType
 msgid "interlibrary_loans.pref#ILLModuleDisclaimerByType# &nbsp;&nbsp;&lt;h2&gt;HTML title&lt;/h2&gt;<br>"
-msgstr ""
+msgstr "&nbsp;&nbsp;&lt;h2&gt;HTML title&lt;/h2&gt;<br>"
 
 # Interlibrary loans > Workflow > ILLModuleDisclaimerByType
 msgid "interlibrary_loans.pref#ILLModuleDisclaimerByType# &nbsp;&nbsp;&lt;p&gt;This is an HTML paragraph&lt;/p&gt;<br>"
-msgstr ""
+msgstr "&nbsp;&nbsp;&lt;p&gt;This is an HTML paragraph&lt;/p&gt;<br>"
 
 # Interlibrary loans > Workflow > ILLModuleDisclaimerByType
 msgid "interlibrary_loans.pref#ILLModuleDisclaimerByType# &nbsp;&nbsp;&lt;p&gt;This is another HTML paragraph&lt;/p&gt;<br>"
-msgstr ""
+msgstr "&nbsp;&nbsp;&lt;p&gt;This is another HTML paragraph&lt;/p&gt;<br>"
 
 # Interlibrary loans > Features > ILLModuleUnmediated
 # Circulation > Interlibrary loans
-#, fuzzy
 msgid "interlibrary_loans.pref#ILLModuleDisclaimerByType# &nbsp;av_category_code: YES_NO<br>"
-msgstr "啟用"
+msgstr "&nbsp;av_category_code: YES_NO<br>"
 
 # Interlibrary loans > Features > ILLModule
 # Circulation > Interlibrary loans
-#, fuzzy
 msgid "interlibrary_loans.pref#ILLModuleDisclaimerByType# &nbsp;bypass: 1<br>"
-msgstr "啟用"
+msgstr "&nbsp;bypass: 1<br>"
 
 # Interlibrary loans > Workflow > ILLModuleDisclaimerByType
 msgid "interlibrary_loans.pref#ILLModuleDisclaimerByType# &nbsp;text: copyright text for all article type requests<br>"
-msgstr ""
+msgstr "&nbsp;text: 所有文章類型請求的版權文字<br>"
 
 # Interlibrary loans > Features > ILLModule
 # Circulation > Interlibrary loans
-#, fuzzy
 msgid "interlibrary_loans.pref#ILLModuleDisclaimerByType# &nbsp;text: |<br>"
-msgstr "停用"
+msgstr "&nbsp;text: |<br>"
 
 # Interlibrary loans > Features > ILLModule
 # Circulation > Interlibrary loans
-#, fuzzy
 msgid "interlibrary_loans.pref#ILLModuleDisclaimerByType# </code>"
-msgstr "停用"
+msgstr "</code>"
 
 # Interlibrary loans > Features > ILLModule
 # Circulation > Interlibrary loans
-#, fuzzy
 msgid "interlibrary_loans.pref#ILLModuleDisclaimerByType# <code>all:<br>"
-msgstr "停用"
+msgstr "<code>all:<br>"
 
 # Interlibrary loans > Workflow > ILLModuleDisclaimerByType
 msgid "interlibrary_loans.pref#ILLModuleDisclaimerByType# <li><code>av_category_code</code> is the authorised values category that will be used for the options being presented at the disclaimer stage.</li>"
-msgstr ""
+msgstr "<li><code>av_category_code</code> 是容許值類別，將用於免責聲明階段顯示的選項.</li>"
 
 # Interlibrary loans > Workflow > ILLModuleDisclaimerByType
 msgid "interlibrary_loans.pref#ILLModuleDisclaimerByType# <li><code>bypass</code> allows for a specific request type to skip the disclaimer stage.</li></ul>"
-msgstr ""
+msgstr "<li><code>bypass</code> 允許特定請求類型跳過免責聲明階段.</li></ul>"
 
 # Interlibrary loans > Workflow > ILLModuleDisclaimerByType
 msgid "interlibrary_loans.pref#ILLModuleDisclaimerByType# <li><code>text</code> is the HTML that will be visible for the specified request type.</li>"
-msgstr ""
+msgstr "<li><code>text</code> 是針對指定請求類型可見的 HTML.</li>"
 
 # Interlibrary loans > Features > ILLModule
 # Circulation > Interlibrary loans
-#, fuzzy
 msgid "interlibrary_loans.pref#ILLModuleDisclaimerByType# Example (paste the code in the input box): <br>"
-msgstr "館際互借模組(主切換)."
+msgstr "範例 (將程式碼貼到輸入框中): <br>"
 
 # Interlibrary loans > Workflow > ILLModuleDisclaimerByType
 msgid "interlibrary_loans.pref#ILLModuleDisclaimerByType# For each request type, you can have 3 configuration options: <code>text</code>, <code>av_category_code</code> and <code>bypass</code><ul>"
-msgstr ""
+msgstr "對於每種請求類型，您可以有 3 個設定選項:<code>text</code>, <code>av_category_code</code> 和 <code>bypass</code><ul>"
 
 # Interlibrary loans > Workflow > ILLModuleDisclaimerByType
 msgid "interlibrary_loans.pref#ILLModuleDisclaimerByType# If the ILL backend supports it, adding YAML will enable the request type disclaimer stage in request creation, prompting the user with a request type specific disclaimer as defined (staff interface and OPAC)."
-msgstr ""
+msgstr "如果 ILL 後端支持，新增 YAML 將在請求建立中啟用請求類型免責聲明階段，並按照定義向使用者提示請求類型特定的免責聲明 (館員介面和 OPAC)."
 
 # Interlibrary loans > Features > ILLModule
 # Circulation > Interlibrary loans
-#, fuzzy
 msgid "interlibrary_loans.pref#ILLModuleDisclaimerByType# article:<br>"
-msgstr "停用"
+msgstr "文章:<br>"
 
 # Interlibrary loans > Features > ILLModuleUnmediated
 # Circulation > Interlibrary loans
@@ -8398,15 +8278,13 @@ msgstr "為 OPAC 發起的請求啟用 ILL 後端:"
 
 # Interlibrary loans > Features > ILLModule
 # Circulation > Interlibrary loans
-#, fuzzy
 msgid "interlibrary_loans.pref#ILLPartnerCode# Use patrons from category"
-msgstr "啟用"
+msgstr "使用以下類別的讀者"
 
 # Interlibrary loans > Features > CirculateILL
 # Circulation > Interlibrary loans
-#, fuzzy
 msgid "interlibrary_loans.pref#ILLPartnerCode# as partners to place ILL requests with."
-msgstr "館際互借流通要求的館藏."
+msgstr "作為合作夥伴提出 ILL 請求."
 
 # Interlibrary loans > Notifications > ILLSendStaffNotices
 # Circulation > Interlibrary loans
@@ -8526,9 +8404,8 @@ msgstr "記錄"
 
 # Logging > Logging > BorrowersLog
 # Logging > Logging
-#, fuzzy
 msgid "logs.pref#BorrowersLog# changes to patron records and patron restrictions."
-msgstr "改變讀者記錄。"
+msgstr "改變讀者記錄和讀者限制."
 
 # Logging > Logging > CataloguingLog
 # Logging > Logging
@@ -8787,21 +8664,18 @@ msgstr "當新增、刪除或修改期刊。"
 
 # Logging > Logging > SubscriptionLog
 # Logging > Logging
-#, fuzzy
 msgid "logs.pref#SuggestionsLog# Don't log"
 msgstr "不記錄"
 
 # Logging > Logging > SubscriptionLog
 # Logging > Logging
-#, fuzzy
 msgid "logs.pref#SuggestionsLog# Log"
 msgstr "記錄"
 
 # OPAC > Suggestions > suggestion
 # OPAC > Features
-#, fuzzy
 msgid "logs.pref#SuggestionsLog# any changes to purchase suggestions (create, modify, delete )."
-msgstr "OPAC 中的採購建議.<br>"
+msgstr "採訪建議的任何變更 (建立、修改、刪除)."
 
 # OPAC
 msgid "opac.pref"
@@ -8959,31 +8833,27 @@ msgstr "於他們的 MARC 表單。"
 
 # OPAC > Policy > BlockExpiredPatronOpacActions
 # OPAC > Policy
-#, fuzzy
 msgid "opac.pref#BlockExpiredPatronOpacActions# <p><strong>NOTE:</strong> OPAC actions blocked using the patron category setting take priority over this system preference.</p>"
-msgstr "到期讀者在 OPAC 辦理預約或續借作業。注意，讀者類型設定的權限優於此系統偏好。"
+msgstr "<p><strong>注意:</strong>使用讀者類別設定阻止 OPAC 操作優先於此系統偏好設定.</p>"
 
 # OPAC > Policy > BlockExpiredPatronOpacActions
 msgid "opac.pref#BlockExpiredPatronOpacActions# Expired patrons are blocked from performing the following actions in the OPAC:"
-msgstr ""
+msgstr "已過期的讀者將無法在 OPAC 中執行以下操作:"
 
 # OPAC > Policy > BlockExpiredPatronOpacActions
 # OPAC > Policy
-#, fuzzy
 msgid "opac.pref#BlockExpiredPatronOpacActions# Placing a hold on an item"
-msgstr "封鎖"
+msgstr "預約館藏"
 
 # OPAC > Policy > BlockExpiredPatronOpacActions
 # OPAC > Policy
-#, fuzzy
 msgid "opac.pref#BlockExpiredPatronOpacActions# Placing an ILL request"
-msgstr "封鎖"
+msgstr "提出 ILL 請求"
 
 # OPAC > Policy > BlockExpiredPatronOpacActions
 # OPAC > Policy
-#, fuzzy
 msgid "opac.pref#BlockExpiredPatronOpacActions# Renewing an item"
-msgstr "封鎖"
+msgstr "續借館藏"
 
 # OPAC > Appearance > COinSinOPACResults
 msgid "opac.pref#COinSinOPACResults# <br/><a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLResolverURL\">OpenURLResolverURL</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACShowOpenURL\">OPACShowOpenURL</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACOpenURLItemTypes\">OPACOpenURLItemTypes</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLText\">OpenURLText</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OpenURLImageLocation\">OpenURLImageLocation</a>"
@@ -9121,65 +8991,56 @@ msgstr "OPAC 詳情頁面的採訪詳情。"
 
 # OPAC > Features > OPACAuthorIdentifiersAndInformation
 msgid "opac.pref#OPACAuthorIdentifiersAndInformation# <strong>NOTE:</strong> Identifiers for authors and contributors - valid codes to use in the source subfield (024$2) are currently: orcid (ORCID), scopus (ScopusID), loop (Loop ID), rid (Publons ID), and viaf (VIAF ID)."
-msgstr ""
+msgstr "<strong>注意:</strong>作者與貢獻者的識別碼- 來源分欄(024$2) 中使用的有效程式碼目前為: orcid (ORCID), scopus (ScopusID), loop (Loop ID), rid ( Publons ID ) 和 viaf (VIAF ID)."
 
 # OPAC > Features > OPACAuthorIdentifiers
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OPACAuthorIdentifiersAndInformation# Activity (372$a$s$t)"
-msgstr "顯示"
+msgstr "活動 (372$a$s$t)"
 
 # OPAC > Features > OPACAuthorIdentifiers
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OPACAuthorIdentifiersAndInformation# Address (371$a$b$d$e)"
-msgstr "不顯示"
+msgstr "地址 (371$a$b$d$e)"
 
 # OPAC > Features > OPACAuthorIdentifiersAndInformation
 msgid "opac.pref#OPACAuthorIdentifiersAndInformation# Associated group (373$a$s$t$u$v$0)"
-msgstr ""
+msgstr "相關群組 (373$a$s$t$u$v$0)"
 
 # OPAC > Features > OPACAuthorIdentifiers
 # OPAC > Appearance
-#, fuzzy
 msgid "opac.pref#OPACAuthorIdentifiersAndInformation# Display this information about authors and contributors on OPAC detail pages:"
-msgstr "OPAC 詳細資訊頁面的作者和貢獻者的識別碼。"
+msgstr "在 OPAC 詳細資訊頁面上顯示有關作者和貢獻者的訊息:"
 
 # OPAC > Features > OPACAuthorIdentifiers
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OPACAuthorIdentifiersAndInformation# Electronic mail address (371$m)"
-msgstr "不顯示"
+msgstr "電子郵件地址 (371$m)"
 
 # OPAC > Features > OPACAuthorIdentifiers
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OPACAuthorIdentifiersAndInformation# Identifiers (024$2$a)"
-msgstr "顯示"
+msgstr "識別碼 (024$2$a)"
 
 # OPAC > Features > OPACAuthorIdentifiers
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OPACAuthorIdentifiersAndInformation# Occupation (374$a$s$t$u$v$0)"
-msgstr "不顯示"
+msgstr "職業 (374$a$s$t$u$v$0)"
 
 # OPAC > Features > OPACAuthorIdentifiers
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OPACAuthorIdentifiersAndInformation# Place of birth (370$a)"
-msgstr "不顯示"
+msgstr "出生地 (370$a)"
 
 # OPAC > Features > OPACAuthorIdentifiers
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OPACAuthorIdentifiersAndInformation# Place of death (370$b)"
-msgstr "不顯示"
+msgstr "死亡地點 (370$b)"
 
 # OPAC > Features > OPACAuthorIdentifiers
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OPACAuthorIdentifiersAndInformation# URI (371$u)"
-msgstr "顯示"
+msgstr "URI (371$u)"
 
 # OPAC > Appearance > OPACBaseURL
 # OPAC > Appearance
@@ -9273,9 +9134,8 @@ msgstr "佈景主題做為 OPAC 的原生佈景。"
 
 # OPAC > Policy > OPACFineNoRenewals
 # OPAC > Policy
-#, fuzzy
 msgid "opac.pref#OPACFineNoRenewals# Only allow patrons to renew their own checkouts on the OPAC if they have less than"
-msgstr "讀者可從 OPAC 續借，如果罰款少於"
+msgstr "僅當讀者在 OPAC 上的借出數量少於某個限制時，才允許其續借自己的借出"
 
 # OPAC > Policy > OPACFineNoRenewals
 # OPAC > Policy
@@ -9369,63 +9229,54 @@ msgstr "OPAC ISBD 採用以下的模版："
 
 # OPAC > Features > OpacItemLocation
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OPACItemLocation# Show"
 msgstr "顯示"
 
 # OPAC > Features > OpacItemLocation
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OPACItemLocation# for items on the OPAC search results."
-msgstr "供OPAC搜尋結果館藏之用。"
+msgstr "OPAC 搜尋結果中的館藏."
 
 # OPAC > Features > OpacItemLocation
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OPACItemLocation# library and call number"
 msgstr "圖書館及索書號"
 
 # OPAC > Features > OpacItemLocation
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OPACItemLocation# library, collection code, and call number"
-msgstr "圖書館, 收藏代碼以及索書號"
+msgstr "圖書館,館藏代碼以及索書號"
 
 # OPAC > Features > OpacItemLocation
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OPACItemLocation# library, location, and call number"
-msgstr "圖書館, 位置以及索書號"
+msgstr "圖書館, 位置, 和索書號"
 
 # OPAC > Features > OpacItemLocation
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OPACItemLocation# only library"
-msgstr "唯一的圖書館"
+msgstr "只有圖書館"
 
 # OPAC > Features > OPACDetailQRCode
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OPACLoginLabelTextContent# Use"
-msgstr "不啟用"
+msgstr "使用"
 
 # OPAC > Appearance > OPACLoginLabelTextContent
 msgid "opac.pref#OPACLoginLabelTextContent# as the label of the userid input field on the OPAC login form."
-msgstr ""
+msgstr "作為 OPAC 登入表單上使用者 ID 輸入段的標籤."
 
 # OPAC > Features > OpacItemLocation
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OPACLoginLabelTextContent# card number"
-msgstr "圖書館及索書號"
+msgstr "讀者證號"
 
 # OPAC > Appearance > OPACLoginLabelTextContent
 msgid "opac.pref#OPACLoginLabelTextContent# card number or username"
-msgstr ""
+msgstr "讀者證號和使用者名稱"
 
 # OPAC > Features > ShowReviewer
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OPACLoginLabelTextContent# username"
 msgstr "使用者名稱"
 
@@ -9546,9 +9397,8 @@ msgstr "讀者將 OPAC 的頁面問題報告提交給圖書館或 Koha 管理員
 
 # OPAC > Appearance > OPACResultsLibrary
 # OPAC > Appearance
-#, fuzzy
 msgid "opac.pref#OPACResultsLibrary# ."
-msgstr "所屬圖書館"
+msgstr "."
 
 # OPAC > Appearance > OPACResultsLibrary
 # OPAC > Appearance
@@ -9688,21 +9538,18 @@ msgstr "OPAC 的讀者。"
 
 # OPAC > Appearance > OPACShowMusicalInscripts
 # OPAC > Appearance
-#, fuzzy
 msgid "opac.pref#OPACShowLibraries# Don't show"
 msgstr "不顯示"
 
 # OPAC > Appearance > OPACShowMusicalInscripts
 # OPAC > Appearance
-#, fuzzy
 msgid "opac.pref#OPACShowLibraries# Show"
 msgstr "顯示"
 
 # OPAC > Features > OPACpatronimages
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OPACShowLibraries# a link to a page in the OPAC showing information about each library."
-msgstr "在 OPAC 顯示讀者的照片。"
+msgstr "指向 OPAC 中顯示每個圖書館資訊頁面的連結."
 
 # OPAC > Appearance > OPACShowMusicalInscripts
 # OPAC > Appearance
@@ -9743,18 +9590,16 @@ msgid "opac.pref#OPACShowSavings# Calculate the amount a patron has 'saved' by u
 msgstr "根據重置價格計算讀者使用圖書館“節省”的金額，並顯示："
 
 # OPAC > Features > OPACShowSavings
-#, fuzzy
 msgid "opac.pref#OPACShowSavings# in user summary box on OPAC homepage (the system preference 'OPACUserSummary' must be enabled)"
-msgstr "OPAC 主頁的使用者摘要框中（必須啟用系統偏好)<em>OPACUserSummary</em>"
+msgstr "在 OPAC 主頁上的使用者摘要框中 (必須啟用系統偏好 'OPACUserSummary')"
 
 # OPAC > Features > OPACShowSavings
 msgid "opac.pref#OPACShowSavings# on patron's 'your summary' page"
 msgstr "在讀者的“您的摘要”頁面上"
 
 # OPAC > Features > OPACShowSavings
-#, fuzzy
 msgid "opac.pref#OPACShowSavings# on patron's checkout history page (the system preference 'opacreadinghistory' must be enabled)"
-msgstr "讀者的借出歷史頁面<em>opacreadinghistory</em>（必須啟用系統偏好）"
+msgstr "在讀者的借出歷史記錄頁面上 (必須啟用系統偏好 'opacreadinghistory')"
 
 # OPAC > Appearance > OPACShowUnusedAuthorities
 # OPAC > Appearance
@@ -9828,9 +9673,8 @@ msgstr "在新視窗開啟此網頁。"
 
 # Administration > Login options > AutoLocation
 # Administration > Login options
-#, fuzzy
 msgid "opac.pref#OPACUserCSS# <br><strong>NOTE:</strong> Library specific CSS can be defined in <a href='/cgi-bin/koha/admin/branches.pl'>library administration</a>."
-msgstr "<a href=\"/cgi-bin/koha/admin/branches.pl\">連結至圖書館管理</a>"
+msgstr "<br><strong>注意:</strong>可以在<a href='/cgi-bin/koha/admin/branches.pl'>圖書館管理</a>中定義圖書館特定的 CSS."
 
 # OPAC > Appearance > OPACUserCSS
 # OPAC > Appearance
@@ -9839,9 +9683,8 @@ msgstr "在 OPAC 使用下列的 CSS："
 
 # Administration > Login options > AutoLocation
 # Administration > Login options
-#, fuzzy
 msgid "opac.pref#OPACUserJS# <br><strong>NOTE:</strong> Library specific JS can be defined in <a href='/cgi-bin/koha/admin/branches.pl'>library administration</a>."
-msgstr "<a href=\"/cgi-bin/koha/admin/branches.pl\">連結至圖書館管理</a>"
+msgstr "<br><strong>注意:</strong>可以在<a href='/cgi-bin/koha/admin/branches.pl'>圖書館管理</a>中定義特定於圖書館的 JS."
 
 # OPAC > Appearance > OPACUserJS
 # OPAC > Appearance
@@ -9880,101 +9723,86 @@ msgstr "OPAC 其他讀者的採購建議。"
 
 # OPAC > Suggestions > OPACVirtualCard
 msgid "opac.pref#OPACVirtualCard#  barcode in the patron's virtual card."
-msgstr ""
+msgstr "讀者虛擬卡中的條碼."
 
 # OPAC > Privacy > OPACPrivacy
 # OPAC > Privacy
-#, fuzzy
 msgid "opac.pref#OPACVirtualCard# Allow"
 msgstr "允許"
 
 # OPAC > Features > OPACDetailQRCode
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OPACVirtualCard# CODE128"
-msgstr "啟用"
+msgstr "CODE128"
 
 # OPAC > Features > OPACDetailQRCode
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OPACVirtualCard# CODE39"
-msgstr "啟用"
+msgstr "CODE39"
 
 # OPAC > Appearance > OPACUserSummary
 # OPAC > Appearance
-#, fuzzy
 msgid "opac.pref#OPACVirtualCard# COOP 2 of 5"
-msgstr "顯示"
+msgstr "COOP 2 之 5"
 
 # OPAC > Privacy > OPACPrivacy
 # OPAC > Privacy
-#, fuzzy
 msgid "opac.pref#OPACVirtualCard# Don't allow"
 msgstr "不允許"
 
 # OPAC > Features > OPACDetailQRCode
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OPACVirtualCard# EAN-13"
-msgstr "啟用"
+msgstr "EAN-13"
 
 # OPAC > Features > OPACDetailQRCode
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OPACVirtualCard# EAN-8"
-msgstr "啟用"
+msgstr "EAN-8"
 
 # OPAC > Self registration and modification > OPACPatronDetails
 # OPAC > Self registration and modification
-#, fuzzy
 msgid "opac.pref#OPACVirtualCard# IATA 2 of 5"
-msgstr "允許"
+msgstr "IATA 2 之 5"
 
 # OPAC > Features > OPACDetailQRCode
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OPACVirtualCard# ITF-14"
-msgstr "啟用"
+msgstr "ITF-14"
 
 # OPAC > Suggestions > OPACVirtualCard
 msgid "opac.pref#OPACVirtualCard# If set to allow, show a "
-msgstr ""
+msgstr "如果設定為允許，則顯示 "
 
 # OPAC > Features > OPACDetailQRCode
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OPACVirtualCard# Industrial 2 of 5"
-msgstr "啟用"
+msgstr "工業 2之5"
 
 # OPAC > Appearance > OPACFallback
 # OPAC > Appearance
-#, fuzzy
 msgid "opac.pref#OPACVirtualCard# Matrix 2 of 5"
-msgstr "prog"
+msgstr "矩陣 2之5"
 
 # OPAC > Features > OPACDetailQRCode
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OPACVirtualCard# QR Code"
-msgstr "啟用"
+msgstr "QR 圖碼"
 
 # OPAC > Features > OPACDetailQRCode
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OPACVirtualCard# UPC-A"
-msgstr "啟用"
+msgstr "UPC-A"
 
 # OPAC > Features > OPACDetailQRCode
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OPACVirtualCard# UPC-E"
-msgstr "啟用"
+msgstr "UPC-E"
 
 # OPAC > Features > OPACFinesTab
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OPACVirtualCard# patrons to access the 'My virtual card' tab on their account page on the OPAC."
-msgstr "讀者可以存取 OPAC 帳號頁面上的費用分頁。"
+msgstr "讀者可以透過 OPAC 上的帳戶頁面存取 '我的虛擬卡' 頁籤."
 
 # OPAC > Appearance > OPACXSLTDetailsDisplay
 # Staff Client > Appearance
@@ -10493,9 +10321,8 @@ msgstr "顯示"
 
 # OPAC > Appearance > OpacMaintenance
 # OPAC > Appearance
-#, fuzzy
 msgid "opac.pref#OpacMaintenance# a warning that the OPAC is under maintenance, instead of the OPAC itself. Note: this shows the same warning as when the database needs to be upgraded, but unconditionally. A custom message can be shown on OPAC maintenance page by creating an <a href='/cgi-bin/koha/tools/additional-contents.pl?category=html_customizations'>HTML customization</a> in the OpacMaintenanceNotice region."
-msgstr "警語， OPAC 維修時。注意：資料庫昇級時，也使用同樣的警語。"
+msgstr "警告OPAC 正在維護，而不是 OPAC 本身.注意: 這顯示的警告與資料庫需要升級時相同，但是無條件的. 透過在 OpacMaintenanceNotice 區域建立 <a href='/cgi-bin/koha/tools/additional-contents.pl?category=html_customizations'>HTML 自訂</a>，可以在 OPAC 維護頁面上顯示自訂訊息."
 
 # OPAC > Appearance > OpacMaxItemsToDisplay
 # OPAC > Appearance
@@ -10514,37 +10341,34 @@ msgstr "此說明將顯示在搜尋引擎結果中（160個字元）。"
 
 # OPAC > Appearance > OpacMetaRobots
 msgid "opac.pref#OpacMetaRobots# <br/><strong>noindex:</strong> This option instructs search engines not to index the OPAC at all. This means the OPAC won't appear in search results. This might be useful for internal library catalogs that are not intended for public search."
-msgstr ""
+msgstr "<br/><strong>noindex:</strong>此選項指示搜尋引擎根本不對 OPAC 進行索引. 這意味著 OPAC 不會出現在搜尋結果中. 對於不用於公眾搜尋的內部圖書館目錄來說，這可能很有用."
 
 # OPAC > Appearance > OpacMetaRobots
 msgid "opac.pref#OpacMetaRobots# <br><strong>both:</strong> Search engines won't follow any links on the OPAC and won't index the OPAC itself."
-msgstr ""
+msgstr "<br><strong>兩者</strong>:搜尋引擎不會追蹤 OPAC 上的任何連結，也不會對 OPAC 本身進行索引."
 
 # OPAC > Appearance > OpacMetaRobots
 msgid "opac.pref#OpacMetaRobots# <br><strong>nofollow:</strong> This option tells search engines not to follow any links on the OPAC. If you don't specify this rule, search engines may use links on the page to discover those linked pages."
-msgstr ""
+msgstr "<br><strong>nofollow:</strong>此選項告訴搜尋引擎不要追蹤 OPAC 上的任何連結. 如果不指定此規則，搜尋引擎可能會使用頁面上的連結來發現那些連結的頁面."
 
 # OPAC > Appearance > OpacMetaRobots
 msgid "opac.pref#OpacMetaRobots# Control how search engines index the OPAC by adding a robots meta tag with"
-msgstr ""
+msgstr "透過新增機器人元標記來控制搜尋引擎如何索引 OPAC"
 
 # OPAC > Features > OpacHoldNotes
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OpacMetaRobots# nofollow"
-msgstr "允許"
+msgstr "nofollow"
 
 # OPAC > Appearance > OpacStarRatings
 # OPAC > Appearance
-#, fuzzy
 msgid "opac.pref#OpacMetaRobots# noindex"
-msgstr "無"
+msgstr "noindex"
 
 # OPAC > Appearance > OpacStarRatings
 # OPAC > Appearance
-#, fuzzy
 msgid "opac.pref#OpacMetaRobots# options.<br>"
-msgstr "頁面。"
+msgstr "選項.<br>"
 
 # OPAC > Features > OpacNewsLibrarySelect
 # OPAC > Features
@@ -10623,9 +10447,8 @@ msgstr "不允許"
 
 # OPAC > Policy > OpacRenewalAllowed
 # OPAC > Policy
-#, fuzzy
 msgid "opac.pref#OpacRenewalAllowed# patrons to renew their own checkouts on the OPAC."
-msgstr "讀者從 OPAC 續借。"
+msgstr "讀者可以在 OPAC 自行續借圖書."
 
 # OPAC > Policy > OpacRenewalBranch
 # OPAC > Policy
@@ -10784,21 +10607,18 @@ msgstr "讀者從 OPAC 近用至借出最多的館藏。此功能還在實驗中
 
 # OPAC > Features > OpacAuthorities
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OpacTrustedCheckout# Allow"
 msgstr "允許"
 
 # OPAC > Features > OpacAuthorities
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OpacTrustedCheckout# Don't allow"
 msgstr "不允許"
 
 # OPAC > Policy > OpacAllowPublicListCreation
 # OPAC > Policy
-#, fuzzy
 msgid "opac.pref#OpacTrustedCheckout# OPAC users to checkout to themselves."
-msgstr "OPAC 使用者新增公共虛擬書架"
+msgstr "OPAC 用戶可自行借出."
 
 # OPAC > OpenURL > OpenURLImageLocation
 # OPAC > OpenURL
@@ -10842,7 +10662,7 @@ msgstr "OpenURL 連結的文字 (若已在 <a href=\"/cgi-bin/koha/admin/prefere
 
 # OPAC > Self registration and modification > PatronSelfModificationBorrowerUnwantedField
 msgid "opac.pref#PatronSelfModificationBorrowerUnwantedField# <br /> NOTE: preferred_name will be set to firstname if not included in the form. It should also be selected in <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=BorrowerUnwantedField\">BorrowerUnwantedField</a> if selected here."
-msgstr ""
+msgstr "<br /> 注意: 如果表單中未包含，偏好_名稱將設定為名. 如果在這裡選擇，也應該在<a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=BorrowerUnwantedField\">BorrowerUnwantedField</a>中選擇它."
 
 # OPAC > Self registration and modification > PatronSelfModificationBorrowerUnwantedField
 # OPAC > Self registration and modification
@@ -10881,7 +10701,7 @@ msgstr "以下 <a href='http://schema.koha-community.org/__VERSION__/tables/borr
 
 # OPAC > Self registration and modification > PatronSelfRegistrationBorrowerUnwantedField
 msgid "opac.pref#PatronSelfRegistrationBorrowerUnwantedField# <br /> NOTE: preferred_name will be set to firstname if not included in the form."
-msgstr ""
+msgstr "<br /> 注意: 如果表單中未包含，偏好_姓名 將設定為名."
 
 # OPAC > Self registration and modification > PatronSelfRegistrationBorrowerUnwantedField
 # OPAC > Self registration and modification
@@ -11004,45 +10824,44 @@ msgstr "自助登錄讀者經由電子郵件確認。"
 
 # OPAC > Policy > PurgeListShareInvitesOlderThan
 msgid "opac.pref#PurgeListShareInvitesOlderThan# </ul>"
-msgstr ""
+msgstr "</ul>"
 
 # OPAC > Policy > PurgeListShareInvitesOlderThan
 msgid "opac.pref#PurgeListShareInvitesOlderThan# <li>First priority: Use the --list-invites parameter when the cleanup_database.pl cronjob is run with a --list-invites parameter defining a number of days.</li>"
-msgstr ""
+msgstr "<li>第一個優先權: 當 cleanup_database.pl 工作排程執行時，使用 --list-invites 參數定義天數.</li>"
 
 # OPAC > Policy > PurgeListShareInvitesOlderThan
 msgid "opac.pref#PurgeListShareInvitesOlderThan# <li>Second priority: Use the PurgeListShareInvitesOlderThan system preference when it contains a value.</li>"
-msgstr ""
+msgstr "<li>第二優先: 當 PurgeListShareInvitesOlderThan 系統偏好設定包含值時，請使用它.</li>"
 
 # OPAC > Policy > PurgeListShareInvitesOlderThan
 msgid "opac.pref#PurgeListShareInvitesOlderThan# <li>Third priority: Use a default of 14 days when the cleanup_database.pl cronjob is run with a --list-invites parameter, but no value AND the PurgeListShareInvitesOlderThan system preference is empty.</li>"
-msgstr ""
+msgstr "<li>第三優先: 當 cleanup_database.pl 工作排程使用 --list-invites 參數運行時，使用預設值 14 天，但沒有值，且 PurgeListShareInvitesOlderThan 系統偏好設定為空.</li>"
 
 # OPAC > Policy > PurgeListShareInvitesOlderThan
 msgid "opac.pref#PurgeListShareInvitesOlderThan# <p><strong>WARNING</strong>: Unaccepted private list shares are deleted using these priorities:"
-msgstr ""
+msgstr "<p><strong>警告</strong>: 不被接受的私人清單共享將按照以下優先順序刪除:"
 
 # OPAC > Policy > PurgeListShareInvitesOlderThan
 msgid "opac.pref#PurgeListShareInvitesOlderThan# <p>Example: [14] Deletes unaccepted private list share invites older than 14 days.</p>"
-msgstr ""
+msgstr "<p>範例: [14] 刪除超過 14 天未接受的私人清單共用邀請.</p>"
 
 # OPAC > Self registration and modification > PatronSelfRegistrationVerifyByEmail
 # OPAC > Self registration and modification
-#, fuzzy
 msgid "opac.pref#PurgeListShareInvitesOlderThan# <strong>NOTE:</strong> This system preference requires the <code>misc/cronjobs/cleanup_database.pl</code> cronjob. Ask your system administrator to schedule it."
-msgstr "<br><strong>說明：</strong> 此系統偏好需要啟用 <code>misc/cronjobs/cleanup_database.pl</code> 工作排程。請洽您的系統管理者。"
+msgstr "<strong>注意:</strong>此系統偏好設定需要 <code>misc/cronjobs/cleanup_database.pl</code> 工作排程. 請您的系統管理員安排它."
 
 # OPAC > Policy > PurgeListShareInvitesOlderThan
 msgid "opac.pref#PurgeListShareInvitesOlderThan# <ul>"
-msgstr ""
+msgstr "<ul>"
 
 # OPAC > Policy > PurgeListShareInvitesOlderThan
 msgid "opac.pref#PurgeListShareInvitesOlderThan# The cleanup_database.pl cronjob automatically deletes unaccepted private list share invites after"
-msgstr ""
+msgstr "cleanup_database.pl 工作排程會在下列情況下自動刪除未接受的私人清單共用邀請"
 
 # OPAC > Policy > PurgeListShareInvitesOlderThan
 msgid "opac.pref#PurgeListShareInvitesOlderThan# days."
-msgstr ""
+msgstr "天."
 
 # OPAC > Features > QuoteOfTheDay
 # OPAC > Features
@@ -11069,9 +10888,8 @@ msgid "opac.pref#Reference_NFL_Statuses# (Use | as delimiter.)"
 msgstr "（使用 | 作為分隔符號。）"
 
 # OPAC > Appearance > Reference_NFL_Statuses
-#, fuzzy
 msgid "opac.pref#Reference_NFL_Statuses# List the following <a href='/cgi-bin/koha/admin/authorised_values.pl?searchfield=NOT_LOAN'>not for loan</a> statuses as available for reference in OPAC search results:"
-msgstr "在 OPAC 搜尋結果中列出可供館內參考用的不外借狀態館藏："
+msgstr "列出以下<a href='/cgi-bin/koha/admin/authorised_values.pl?searchfield=NOT_LOAN'>不予借出</a>狀態，以供 OPAC 搜尋結果參考:"
 
 # OPAC > Restricted page > RestrictedPageContent
 # OPAC > Restricted page
@@ -11320,9 +11138,8 @@ msgstr "不允許"
 
 # OPAC > Privacy > opacreadinghistory
 # OPAC > Privacy
-#, fuzzy
 msgid "opac.pref#opacreadinghistory# patrons to see what items they have checked out in the past."
-msgstr "讀者檢視自己的借出記錄。"
+msgstr "讀者可以查看他們過去借過哪些館藏."
 
 # OPAC > Appearance > opacthemes
 # OPAC > Appearance
@@ -11543,7 +11360,7 @@ msgstr "晚於現在及到期日。"
 
 # Patrons > Patron forms > BorrowerUnwantedField
 msgid "patrons.pref#BorrowerUnwantedField# <br /> NOTE: preferred_name will be set to firstname if not included in the form. It should also be selected in <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=PatronSelfModificationBorrowerUnwantedField\">PatronSelfModificationBorrowerUnwantedField</a> if selected here."
-msgstr ""
+msgstr "<br /> 注意: 如果表單中未包含，偏好_名字將設定為名. 如果在這裡選擇，也應該在<a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=PatronSelfModificationBorrowerUnwantedField\">PatronSelfModificationBorrowerUnwantedField</a>中選擇它."
 
 # Patrons > Patron forms > BorrowerUnwantedField
 # Patrons > Patron forms
@@ -11616,27 +11433,23 @@ msgid "patrons.pref#CheckPrevCheckoutDelay# days ago."
 msgstr "日前。"
 
 # Patrons > Notices and notifications > EmailFieldPrimary
-#, fuzzy
 msgid "patrons.pref#ChildNeedsGuarantor# A child patron"
-msgstr "使用讀者的"
+msgstr "兒童讀者"
 
 # Patrons > Patron forms > CollapseFieldsPatronAddForm
 # Patrons > Patron forms
-#, fuzzy
 msgid "patrons.pref#ChildNeedsGuarantor# a guarantor when adding the patron."
-msgstr "保證人資訊"
+msgstr "新增保證人時需要有保證人."
 
 # Patrons > Notices and notifications > AutoEmailNewUser
 # Patrons > Notices and notifications
-#, fuzzy
 msgid "patrons.pref#ChildNeedsGuarantor# doesn't need"
-msgstr "不送出 "
+msgstr "不需要"
 
 # Patrons > Patron relationships > PrefillGuaranteeField
 # Patrons > Patron relationships
-#, fuzzy
 msgid "patrons.pref#ChildNeedsGuarantor# must have"
-msgstr "姓"
+msgstr "必須有"
 
 # Patrons > Patron forms > CollapseFieldsPatronAddForm
 # Patrons > Patron forms
@@ -11680,9 +11493,8 @@ msgstr "主要的地址"
 
 # Patrons > Patron forms > CollapseFieldsPatronAddForm
 # Patrons > Patron forms
-#, fuzzy
 msgid "patrons.pref#CollapseFieldsPatronAddForm# Non-patron guarantor"
-msgstr "讀者身份"
+msgstr "非讀者保證人"
 
 # Patrons > Patron forms > CollapseFieldsPatronAddForm
 # Patrons > Patron forms
@@ -11696,9 +11508,8 @@ msgstr "讀者帳戶標示 (現有讀者)"
 
 # Patrons > Patron forms > CollapseFieldsPatronAddForm
 # Patrons > Patron forms
-#, fuzzy
 msgid "patrons.pref#CollapseFieldsPatronAddForm# Patron guarantor"
-msgstr "讀者身份"
+msgstr "讀者保證人"
 
 # Patrons > Patron forms > CollapseFieldsPatronAddForm
 # Patrons > Patron forms
@@ -11722,45 +11533,40 @@ msgstr "新增讀者或編輯現有讀者時，請從完整表單中隱藏以下
 
 # Patrons > Privacy > CookieConsent
 msgid "patrons.pref#CookieConsent# <br><strong>NOTE:</strong> The cookie banner can be customised using the <a href=\"/cgi-bin/koha/tools/additional-contents.pl?category=html_customizations\" target=\"_blank\">CookieConsentBar</a> html customisation."
-msgstr ""
+msgstr "<br><strong>注意:</strong>可以使用<a href=\"/cgi-bin/koha/tools/additional-contents.pl?category=html_customizations\" target=\"_blank\">自訂 cookie 橫幅CookieConsentBar< /a> html 自訂."
 
 # Patrons > Security > RequireStrongPassword
 # Patrons > Security
-#, fuzzy
 msgid "patrons.pref#CookieConsent# Don't require"
 msgstr "不需要"
 
 # Patrons > Privacy > GDPR_Policy
 # Patrons > Privacy
-#, fuzzy
 msgid "patrons.pref#CookieConsent# Require"
-msgstr "強制"
+msgstr "需要"
 
 # Patrons > General > PatronsPerPage
 # Patrons > General
-#, fuzzy
 msgid "patrons.pref#CookieConsent# cookie consent to be displayed in the OPAC and staff interface."
-msgstr "館員介面中每頁的結果。"
+msgstr "同意在 OPAC 和館員介面中顯示 cookie."
 
 # Patrons > Privacy > CookieConsentedJS
 msgid "patrons.pref#CookieConsentedJS# <br><strong>NOTE:</strong> The cookie consent modal can be customised using the <a href=\"/cgi-bin/koha/tools/additional-contents.pl?category=html_customizations\" target=\"_blank\">CookieConsentPopup</a> html customisation."
-msgstr ""
+msgstr "<br><strong>注意:</strong>可以使用<a href=\"/cgi-bin/koha/tools/additional-contents.pl?category=html_customizations\" target=\"_blank\" 自訂 cookie 同意模式>CookieConsentPopup </a> html 客製化."
 
 # Patrons > Privacy > CookieConsentedJS
 msgid "patrons.pref#CookieConsentedJS# Run the following JavaScript if cookie consent is provided (e.g. tracking code)."
-msgstr ""
+msgstr "如果提供了 cookie 同意 (例如追蹤程式碼)，則執行以下 JavaScript."
 
 # Patrons > General > DefaultPatronSearchFields
 # Patrons > General
-#, fuzzy
 msgid "patrons.pref#DefaultPatronSearchFields# If empty Koha will default to \"firstname|preferred_name|middle_name|surname|othernames|cardnumber|userid\". Additional fields added to this preference will be added as search options in the dropdown menu on the patron search page."
-msgstr "若是空值， Koha 將預設為 \"firstname,middle_name,surname,othernames,cardnumber,userid\".其他欄位加入至此偏好會被作為搜尋選項在讀者搜尋頁的下拉選單中."
+msgstr "如果為空，Koha 將預設為 \"firstname|preferred_name|middle_name|surname|othernames|cardnumber|userid\". 新增至此偏好設定的附加段將作為搜尋選項新增至讀者搜尋頁面的下拉式選單中."
 
 # Patrons > General > DefaultPatronSearchFields
 # Patrons > General
-#, fuzzy
 msgid "patrons.pref#DefaultPatronSearchFields# Pipe separated list defining the default fields to be used during a patron search using the \"standard\" option in the patrons or circulation module:"
-msgstr "以逗點區隔使用 \"標準\" 選項在讀者或流通模組進行讀者清單搜尋時要使用的預設欄位:"
+msgstr "管道區隔清單定義了使用讀者或流通模組中的 \"標準\" 選項進行讀者搜尋時要使用的預設段:"
 
 # Searching > Results display > RetainPatronsSearchTerms
 # Searching > Features
@@ -11768,9 +11574,8 @@ msgid "patrons.pref#DefaultPatronSearchMethod# Contains"
 msgstr "包含"
 
 # Patrons > General > DefaultPatronSearchMethod
-#, fuzzy
 msgid "patrons.pref#DefaultPatronSearchMethod# Enable this search method to determine whether to use 'starts with' or 'contains' for all patron searches, including auto-complete."
-msgstr "啟用此搜尋方法以確定是否使用從…開始或包含來自動完成讀者搜尋."
+msgstr "啟用此搜尋方法可以確定是否對所有讀者搜尋 (包括自動完成) 使用 '以...開頭' 或 '包含'."
 
 # Patrons > General > DefaultPatronSearchMethod
 msgid "patrons.pref#DefaultPatronSearchMethod# Starts with"
@@ -11801,9 +11606,8 @@ msgstr "<br><strong>注意:</strong>如果設置為\"第一有效\",則檢查電
 
 # Patrons > Notices and notifications > EnhancedMessagingPreferences
 # Patrons > Notices and notifications
-#, fuzzy
 msgid "patrons.pref#EmailFieldPrimary# <br><strong>NOTE:</strong> If set to \"selected addresses\", the selection refers to the email address fields set in <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=EmailFieldSelection\">EmailFieldSelection</a>."
-msgstr "<br><strong>注意:</strong>如果設置為\"第一有效\",則檢查電子郵件地址的順序將在 <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=EmailFieldPrecedence\">EmailFieldPrecedence</a>."
+msgstr "<br><strong>注意:</strong>如果設定為 \"選定的地址\"，則選擇指的是在<a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield =EmailFieldSelection\">EmailFieldSelection</a>."
 
 # Patrons > Notices and notifications > EmailFieldPrimary
 msgid "patrons.pref#EmailFieldPrimary# Use the patron's"
@@ -11814,9 +11618,8 @@ msgid "patrons.pref#EmailFieldPrimary# alternate email"
 msgstr "備用電子郵件"
 
 # Patrons > Notices and notifications > EmailFieldPrimary
-#, fuzzy
 msgid "patrons.pref#EmailFieldPrimary# card number"
-msgstr "卡號"
+msgstr "讀者證號"
 
 # Patrons > Notices and notifications > EmailFieldPrimary
 msgid "patrons.pref#EmailFieldPrimary# first valid email address"
@@ -11835,28 +11638,23 @@ msgid "patrons.pref#EmailFieldPrimary# secondary email"
 msgstr "備用電子郵件"
 
 # Patrons > Notices and notifications > EmailFieldPrimary
-#, fuzzy
 msgid "patrons.pref#EmailFieldPrimary# selected addresses"
-msgstr "使用讀者的"
+msgstr "選定地址"
 
 # Acquisitions > Policy > EmailPurchaseSuggestions
 # Acquisitions > Policy
-#, fuzzy
 msgid "patrons.pref#EmailFieldSelection# When <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=EmailFieldPrimary'>EmailFieldPrimary</a> is set to '<strong>selected addresses</strong>', send email to all valid email addresses in the selected fields:"
-msgstr "當 <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=EmailFieldPrimary'>EmailFieldPrimary</a> 被設定為 '<strong>第一有效</strong>', 按以下順序檢查讀者電子郵件地址欄位並使用找到的第一個有效電子郵件地址:"
+msgstr "當 <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=EmailFieldPrimary'>EmailFieldPrimary</a> 設定為 '<strong>選定的地址</strong>' 時，將電子郵件傳送到選定段位中的所有有效電子郵件地址:"
 
 # Patrons > Notices and notifications > EmailFieldPrimary
-#, fuzzy
 msgid "patrons.pref#EmailFieldSelection# alternate email"
 msgstr "備用電子郵件"
 
 # Patrons > Notices and notifications > EmailFieldPrimary
-#, fuzzy
 msgid "patrons.pref#EmailFieldSelection# primary email"
 msgstr "主要電子郵件"
 
 # Patrons > Notices and notifications > EmailFieldPrimary
-#, fuzzy
 msgid "patrons.pref#EmailFieldSelection# secondary email"
 msgstr "備用電子郵件"
 
@@ -12000,38 +11798,32 @@ msgstr "讀者變更至需要註冊費的類型時向其收費。"
 
 # Patrons > Security > EnableExpiredPasswordReset
 # Patrons > General
-#, fuzzy
 msgid "patrons.pref#ForcePasswordResetWhenSetByStaff# Don't force"
-msgstr "停用"
+msgstr "不要強迫"
 
 # Patrons > Security > EnableExpiredPasswordReset
 # Patrons > General
-#, fuzzy
 msgid "patrons.pref#ForcePasswordResetWhenSetByStaff# Force"
-msgstr "啟用"
+msgstr "強迫"
 
 # Patrons > Security > EnableExpiredPasswordReset
-#, fuzzy
 msgid "patrons.pref#ForcePasswordResetWhenSetByStaff# a staff created patron account to reset its password after its first OPAC login."
-msgstr "當密碼到期時，讀者有能力直接重設密碼。"
+msgstr "館員建立讀者帳戶，並在首次登入 OPAC 後重設了密碼."
 
 # Patrons > General > intranetreadinghistory
 # Patrons > General
-#, fuzzy
 msgid "patrons.pref#IntranetReadingHistoryHolds# Allow"
 msgstr "允許"
 
 # Patrons > General > intranetreadinghistory
 # Patrons > General
-#, fuzzy
 msgid "patrons.pref#IntranetReadingHistoryHolds# Don't allow"
 msgstr "不允許"
 
 # Patrons > General > intranetreadinghistory
 # Patrons > General
-#, fuzzy
 msgid "patrons.pref#IntranetReadingHistoryHolds# staff to access a patron's hold history (hold history is still stored, regardless of staff being allowed access or not)."
-msgstr "館員近用讀者的借出與預約記錄 (不論是否允許館員近用，仍儲存閱讀記錄)。"
+msgstr "館員可以存取讀者的預約歷史記錄 (無論館員是否被允許訪問，預約歷史記錄仍然會儲存)."
 
 # Patrons > General > ListOwnershipUponPatronDeletion
 msgid "patrons.pref#ListOwnershipUponPatronDeletion# <br/>When changing owner at patron deletion, use borrowernumber "
@@ -12352,9 +12144,8 @@ msgstr "姓"
 
 # Patrons > Patron relationships > PrefillGuaranteeField
 # Patrons > Patron relationships
-#, fuzzy
 msgid "patrons.pref#PrefillGuaranteeField# When adding a guarantee to a guarantor, whether it's from the guarantor's form or the guarantee's form, fill the following fields in the guarantee's member entry form from the guarantors record:"
-msgstr "當加入一位擔保者的擔保品, 從擔保者記錄, 讀者需填以下欄位在擔保品項目: "
+msgstr "向保證人新增保證時，無論是從保證人表格或保證表格，都應從保證人記錄中的保證成員輸入表中填寫以下段:"
 
 # Patrons > Privacy > GDPR_Policy
 # Patrons > Privacy
@@ -12558,19 +12349,17 @@ msgstr "匿名以遵守資料隱私政策和法規（例如 GDPR）來管理個�
 
 # Patrons > Patron relationships > PrefillGuaranteeField
 # Patrons > Patron relationships
-#, fuzzy
 msgid "patrons.pref#RedirectGuaranteeEmail# Disable"
-msgstr "姓"
+msgstr "停用"
 
 # Patrons > Patron relationships > PrefillGuaranteeField
 # Patrons > Patron relationships
-#, fuzzy
 msgid "patrons.pref#RedirectGuaranteeEmail# Enable"
-msgstr "姓"
+msgstr "啟用"
 
 # Patrons > Patron relationships > RedirectGuaranteeEmail
 msgid "patrons.pref#RedirectGuaranteeEmail# sending emails to both guarantees and their guarantor. This does not affect patrons without guarantors."
-msgstr ""
+msgstr "向保證人及其被保證人發送電子郵件. 這不會影響沒有保證人的讀者."
 
 # Patrons > Security > RequireStrongPassword
 # Patrons > Security
@@ -12594,25 +12383,22 @@ msgstr "館員及讀者的強固密碼"
 
 # Patrons > Membership expiry > MembershipExpiryDaysNotice
 # Patrons > Membership expiry
-#, fuzzy
 msgid "patrons.pref#RestrictPatronsWithFailedNotices# <br><strong>NOTE:</strong> This system preference requires the <code>misc/cronjobs/restrict_patrons_with_failed_notices.pl</code> cronjob. Ask your system administrator to schedule it."
-msgstr "<br><strong>說明：</strong> 此系統偏好應搭配 <code>misc/cronjobs/membership_expiry.pl</code> 工作排程。請洽您的系統管理者。"
+msgstr "<br><strong>說明:</strong>此系統偏好設定需要 <code>misc/cronjobs/restrict_patrons_with_failed_notices.pl</code> cronjob. 請您的系統管理員安排它."
 
 # Patrons > General > patronimages
 # Patrons > General
-#, fuzzy
 msgid "patrons.pref#RestrictPatronsWithFailedNotices# Apply"
-msgstr "允許"
+msgstr "申請"
 
 # Patrons > General > patronimages
 # Patrons > General
-#, fuzzy
 msgid "patrons.pref#RestrictPatronsWithFailedNotices# Don't apply"
-msgstr "不允許"
+msgstr "不申請"
 
 # Patrons > Patron relationships > RestrictPatronsWithFailedNotices
 msgid "patrons.pref#RestrictPatronsWithFailedNotices# a restriction to a patron when their email and SMS messages fail to send at the Koha level."
-msgstr ""
+msgstr "當讀者的電子郵件和簡訊無法在 Koha 層級發送時對讀者的限制。."
 
 # Patrons > Notices and notifications > SMSSendDriver
 msgid "patrons.pref#SMSSendDriver# <br><strong>NOTE:</strong> Many mobile providers have deprecated support for this feature and it is not recommended for use unless you have a dedicated SMS to Email gateway."
@@ -12625,9 +12411,8 @@ msgstr "<br>設定 SMSSendDriver 為：Email，就能以電子郵件發送 SMS"
 
 # Patrons > Notices and notifications > SMSSendDriver
 # Patrons > Notices and notifications
-#, fuzzy
 msgid "patrons.pref#SMSSendDriver# <br>Limit messages to"
-msgstr "發送簡訊的驅動程式。"
+msgstr "<br>限制訊息至"
 
 # Patrons > Notices and notifications > SMSSendDriver
 # Patrons > Notices and notifications
@@ -12636,9 +12421,8 @@ msgstr "使用 SMS::Send::"
 
 # Patrons > Notices and notifications > SMSSendDriver
 # Patrons > Notices and notifications
-#, fuzzy
 msgid "patrons.pref#SMSSendDriver# characters (no limitation if empty)."
-msgstr "發送簡訊的驅動程式。"
+msgstr "字符 (如果為空則不受限制)."
 
 # Patrons > Notices and notifications > SMSSendDriver
 # Patrons > Notices and notifications
@@ -12657,7 +12441,7 @@ msgstr "設定使用者名稱/登入"
 
 # Patrons > Notices and notifications > SMSSendUsername
 msgid "patrons.pref#SMSSendUsername# If the SMS::Send driver requires more options than just username/login and password, enter them here as YAML key/value pairs:"
-msgstr ""
+msgstr "如果 SMS::Send 驅動程式需要的選項不僅僅是使用者名稱/登入名稱和密碼，請在此處將它們作為 YAML 鍵/值對輸入:"
 
 # Patrons > Notices and notifications > SMSSendUsername
 # Patrons > Notices and notifications
@@ -12700,57 +12484,48 @@ msgstr "以 Talking Tech i-tiva (支持逾期、產生與預約通知)電話通�
 
 # Patrons > General > TrackLastPatronActivity
 # Patrons > General
-#, fuzzy
 msgid "patrons.pref#TrackLastPatronActivityTriggers# Checking in an item"
-msgstr "不做"
+msgstr "還入館藏"
 
 # Patrons > General > TrackLastPatronActivity
 # Patrons > General
-#, fuzzy
 msgid "patrons.pref#TrackLastPatronActivityTriggers# Checking out an item"
-msgstr "不做"
+msgstr "借出館藏"
 
 # Patrons > General > TrackLastPatronActivity
 # Patrons > General
-#, fuzzy
 msgid "patrons.pref#TrackLastPatronActivityTriggers# Connecting to Koha via SIP or ILSDI"
-msgstr "不做"
+msgstr "透過 SIP 或 ILSDI 連接到 Koha"
 
 # Patrons > General > TrackLastPatronActivity
 # Patrons > General
-#, fuzzy
 msgid "patrons.pref#TrackLastPatronActivityTriggers# Creating a patron"
-msgstr "不做"
+msgstr "建立讀者"
 
 # Patrons > General > TrackLastPatronActivity
 # Patrons > General
-#, fuzzy
 msgid "patrons.pref#TrackLastPatronActivityTriggers# Logging in"
-msgstr "做"
+msgstr "登入"
 
 # Patrons > General > TrackLastPatronActivity
 # Patrons > General
-#, fuzzy
 msgid "patrons.pref#TrackLastPatronActivityTriggers# Placing a hold on an item"
-msgstr "追蹤讀者最新的活動。"
+msgstr "預約館藏"
 
 # Patrons > General > TrackLastPatronActivity
 # Patrons > General
-#, fuzzy
 msgid "patrons.pref#TrackLastPatronActivityTriggers# Placing an article request"
-msgstr "追蹤讀者最新的活動。"
+msgstr "提交文章請求"
 
 # Patrons > General > TrackLastPatronActivity
 # Patrons > General
-#, fuzzy
 msgid "patrons.pref#TrackLastPatronActivityTriggers# Renewing an item"
-msgstr "不做"
+msgstr "續借館藏"
 
 # Patrons > General > TrackLastPatronActivity
 # Patrons > General
-#, fuzzy
 msgid "patrons.pref#TrackLastPatronActivityTriggers# Select which patron activities should be tracked to signify patron activity. Each time that one of these activities occurs, borrowers.lastseen will update with the current date and time."
-msgstr "讀者登入 OPAC 的第一時間，透過 SIP 或 ILS-DI連結 Koha ，或外借館藏給借閱人。 borrowers.lastseen 須更新至目前的日期和時間。"
+msgstr "選擇應追蹤哪些讀者活動來表示讀者活動. 每次發生這些活動時，borrowers.lastseen 都會更新當前日期和時間."
 
 # Patrons > Privacy > UnsubscribeReflectionDelay
 # Patrons > Privacy
@@ -12809,9 +12584,8 @@ msgstr "預設的讀者證號碼，新增至下個可用的號碼(如：最新�
 
 # Patrons > Patron relationships > borrowerRelationship
 # Patrons > Patron relationships
-#, fuzzy
 msgid "patrons.pref#borrowerRelationship# (input multiple choices separated by |, leave a | at the end to allow for librarians to leave it blank)."
-msgstr "(輸入多個選擇，以 | 區隔)。空白則停用"
+msgstr "(輸入多個選項時，以 | 分隔，在末尾留一個 |，以便圖書館員將其留空)."
 
 # Patrons > Patron relationships > borrowerRelationship
 # Patrons > Patron relationships
@@ -12830,9 +12604,8 @@ msgstr "不允許"
 
 # Patrons > General > intranetreadinghistory
 # Patrons > General
-#, fuzzy
 msgid "patrons.pref#intranetreadinghistory# staff to access a patron's checkout history (checkout history is still stored, regardless of staff being allowed access or not)."
-msgstr "館員近用讀者的借出與預約記錄 (不論是否允許館員近用，仍儲存閱讀記錄)。"
+msgstr "館員可以存取讀者的借出歷史記錄 (無論館員是否被允許訪問，借出歷史記錄仍然會儲存)."
 
 # Patrons > Security > minPasswordLength
 # Patrons > Security
@@ -12890,53 +12663,46 @@ msgid "patrons.pref#useDischarge# librarians to discharge borrowers and borrower
 msgstr "圖書館員離館除籍借閱者與借閱者主動要求離館除籍。"
 
 # Patrons
-#, fuzzy
 msgid "preservation.pref"
-msgstr "讀者"
+msgstr "儲存"
 
 # Circulation
 # Circulation > Interface
-#, fuzzy
 msgid "preservation.pref Interface"
 msgstr "介面"
 
 # Circulation > Housebound module > HouseboundModule
 # Circulation > Housebound module
-#, fuzzy
 msgid "preservation.pref#PreservationModule# Disable"
 msgstr "停用"
 
 # Circulation > Housebound module > HouseboundModule
 # Circulation > Housebound module
-#, fuzzy
 msgid "preservation.pref#PreservationModule# Enable"
 msgstr "啟用"
 
 # Circulation > Housebound module > HouseboundModule
 # Circulation > Housebound module
-#, fuzzy
 msgid "preservation.pref#PreservationModule# the preservation module"
-msgstr "居家模組"
+msgstr "儲存模組"
 
 # Circulation > Item bundles > BundleNotLoanValue
 # Circulation > Return claims
-#, fuzzy
 msgid "preservation.pref#PreservationNotForLoanDefaultTrainIn# Use the <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=NOT_LOAN\">NOT_LOAN</a> authorized value"
-msgstr "使用 <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=NOT_LOAN\">不_外借</a>容許值"
+msgstr "使用<a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=NOT_LOAN\">不_借閱</a>容許值"
 
 # Preservation > Interface > PreservationNotForLoanDefaultTrainIn
 msgid "preservation.pref#PreservationNotForLoanDefaultTrainIn# to apply to items added to a train."
-msgstr ""
+msgstr "適用於新增到火車館藏."
 
 # Circulation > Item bundles > BundleNotLoanValue
 # Circulation > Return claims
-#, fuzzy
 msgid "preservation.pref#PreservationNotForLoanWaitingListIn# Use the <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=NOT_LOAN\">NOT_LOAN</a> authorized value"
-msgstr "使用 <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=NOT_LOAN\">不_外借</a>容許值"
+msgstr "使用<a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=NOT_LOAN\">不_借閱</a>容許值"
 
 # Preservation > Interface > PreservationNotForLoanWaitingListIn
 msgid "preservation.pref#PreservationNotForLoanWaitingListIn# to apply to items added to the waiting list."
-msgstr ""
+msgstr "適用於新增至候補名單中的館藏."
 
 # Searching
 msgid "searching.pref"
@@ -12994,71 +12760,60 @@ msgstr "欄位 (以 | 區隔其值)。依序顯示標籤。<br/>"
 
 # Searching > Results display > defaultSortField
 # Searching > Results display
-#, fuzzy
 msgid "searching.pref#AuthorLinkSortBy# ,"
 msgstr ","
 
 # Searching > Results display > defaultSortField
 # Searching > Results display
-#, fuzzy
 msgid "searching.pref#AuthorLinkSortBy# ."
-msgstr ","
+msgstr "."
 
 # Searching > Results display > defaultSortField
 # Searching > Results display
-#, fuzzy
 msgid "searching.pref#AuthorLinkSortBy# By default, sort search results from author links in MARC21 detail pages and result lists by"
-msgstr "在預設狀態下，館員介面中的檢索結果排序為"
+msgstr "預設情況下, 按以下方式對 MARC21 詳細資訊頁面和結果清單中的作者連結搜尋結果進行排序"
 
 # Searching > Results display > defaultSortField
 # Searching > Results display
-#, fuzzy
 msgid "searching.pref#AuthorLinkSortBy# ascending"
-msgstr "升冪."
+msgstr "上升"
 
 # Searching > Results display > defaultSortField
 # Searching > Results display
-#, fuzzy
 msgid "searching.pref#AuthorLinkSortBy# call number"
-msgstr "searching.pref#defaultSortField# 索書號"
+msgstr "索書號"
 
 # Searching > Results display > defaultSortField
 # Searching > Results display
-#, fuzzy
 msgid "searching.pref#AuthorLinkSortBy# date added"
-msgstr "入館日期"
+msgstr "新增日期"
 
 # Searching > Results display > defaultSortField
 # Searching > Results display
-#, fuzzy
 msgid "searching.pref#AuthorLinkSortBy# date of publication"
 msgstr "出版日期"
 
 # Searching > Results display > AuthorLinkSortBy
 msgid "searching.pref#AuthorLinkSortBy# default sort field and order specified in defaultSortField or OPACdefaultSortField"
-msgstr ""
+msgstr "defaultSortField 或 OPACdefaultSortField 中指定的預設排序段和順序"
 
 # Searching > Results display > defaultSortField
 # Searching > Results display
-#, fuzzy
 msgid "searching.pref#AuthorLinkSortBy# descending"
-msgstr "降冪."
+msgstr "下降"
 
 # Searching > Results display > defaultSortField
 # Searching > Results display
-#, fuzzy
 msgid "searching.pref#AuthorLinkSortBy# from A to Z"
 msgstr "從 A 至 Z。"
 
 # Searching > Results display > defaultSortField
 # Searching > Results display
-#, fuzzy
 msgid "searching.pref#AuthorLinkSortBy# from Z to A"
-msgstr "從 Z 至 A。"
+msgstr "從 Z 至 A"
 
 # Searching > Results display > defaultSortField
 # Searching > Results display
-#, fuzzy
 msgid "searching.pref#AuthorLinkSortBy# title"
 msgstr "題名"
 
@@ -13094,9 +12849,8 @@ msgstr "從館員介面的書目紀錄詳情頁面瀏覽搜尋結果。"
 
 # Searching > Results display > DisplayLibraryFacets
 # Searching > Results display
-#, fuzzy
 msgid "searching.pref#DisplayLibraryFacets# (Zebra only)."
-msgstr "所屬圖書館"
+msgstr "(僅限 Zebra)."
 
 # Searching > Results display > DisplayLibraryFacets
 # Searching > Results display
@@ -13120,7 +12874,7 @@ msgstr "所屬圖書館"
 
 # Searching > Features > ESPreventAutoTruncate
 msgid "searching.pref#ESPreventAutoTruncate# List of search fields (separated by | or ,) that should not be autotruncated by Elasticsearch even if <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=QueryAutoTruncate'>QueryAutoTruncate</a> is set to 'Yes':"
-msgstr ""
+msgstr "搜尋段清單 (以 | 分隔 或 ,)，即使 <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=QueryAutoTruncate'>QueryAutoTruncate</a> 也不應該被 Elasticsearch 自動截斷設定為'是':"
 
 # Searching > Features > ElasticsearchCrossFields
 # Searching > Features
@@ -13197,27 +12951,23 @@ msgstr "為每個類型。"
 
 # Searching > Features > IncludeSeeFromInSearches
 # Searching > Features
-#, fuzzy
 msgid "searching.pref#IncludeSeeAlsoFromInSearches# <em>see also from</em> headings in bibliographic searches. Please note: you will need to reindex your bibliographic database when changing this preference."
-msgstr "<em>參見</em> (無偏好格式)標題在書目搜尋裡。請注意：改變此設定後，需要重新索引您的書目資料庫。"
+msgstr "在書目搜尋中<em>另見</em>標題. 請注意: 更改此偏好設定時，您將需要重新索引您的書目資料庫."
 
 # Searching > Features > IncludeSeeFromInSearches
 # Searching > Features
-#, fuzzy
 msgid "searching.pref#IncludeSeeAlsoFromInSearches# Don't include"
 msgstr "不包括"
 
 # Searching > Features > IncludeSeeFromInSearches
 # Searching > Features
-#, fuzzy
 msgid "searching.pref#IncludeSeeAlsoFromInSearches# Include"
 msgstr "包括"
 
 # Searching > Features > IncludeSeeFromInSearches
 # Searching > Features
-#, fuzzy
 msgid "searching.pref#IncludeSeeFromInSearches# <em>see from</em> (non-preferred form) headings in bibliographic searches. Please note: you will need to reindex your bibliographic database when changing this system preference."
-msgstr "<em>參見</em> (無偏好格式)標題在書目搜尋裡。請注意：改變此設定後，需要重新索引您的書目資料庫。"
+msgstr "在書目搜尋中<em>查看</em> (非偏好形式) 標題. 請注意：更改此系統偏好時，您將需要重新索引您的書目資料庫."
 
 # Searching > Features > IncludeSeeFromInSearches
 # Searching > Features
@@ -13444,7 +13194,7 @@ msgstr "<br />(星號 * 可以用在前或後：<cite>Har*</cite> 或 <cite>*log
 
 # Searching > Features > QueryAutoTruncate
 msgid "searching.pref#QueryAutoTruncate# <strong>NOTE:</strong> Record identifiers (biblionumber, authid) will never be autotruncated."
-msgstr ""
+msgstr "<strong>注意:</strong>記錄標識符 (書目編號、授權id) 永遠不會自動截斷."
 
 # Searching > Features > QueryAutoTruncate
 # Searching > Features
@@ -13528,21 +13278,18 @@ msgstr "依相關性排序檢索結果(需啟動 ZEBRA)。"
 
 # Searching > Results display > RetainCatalogSearchTerms
 # Searching > Features
-#, fuzzy
 msgid "searching.pref#RedirectToSoleResult# Don't redirect"
-msgstr "不保留"
+msgstr "不要重定向"
 
 # Searching > Results display > RetainCatalogSearchTerms
 # Searching > Features
-#, fuzzy
 msgid "searching.pref#RedirectToSoleResult# Redirect"
-msgstr "保留"
+msgstr "重定向"
 
 # Searching > Results display > numSearchResults
 # Searching > Results display
-#, fuzzy
 msgid "searching.pref#RedirectToSoleResult# to the result if a catalog search via the OPAC or staff interface returns only one record."
-msgstr "館員介面中每頁的結果。"
+msgstr "如果透過 OPAC 或館員介面進行目錄搜尋僅傳回一筆記錄，則會將該記錄加入結果."
 
 # Searching > Results display > RetainCatalogSearchTerms
 # Searching > Features
@@ -13588,17 +13335,16 @@ msgstr "館員有權建立/編輯搜尋篩選方式的選項."
 
 # Searching > Features > SearchCancelledAndInvalidISBNandISSN
 msgid "searching.pref#SearchCancelledAndInvalidISBNandISSN# Do"
-msgstr ""
+msgstr "做"
 
 # Searching > Results display > SearchWithISBNVariations
 # Searching > Results display
-#, fuzzy
 msgid "searching.pref#SearchCancelledAndInvalidISBNandISSN# Don't"
-msgstr "不搜尋"
+msgstr "不"
 
 # Searching > Features > SearchCancelledAndInvalidISBNandISSN
 msgid "searching.pref#SearchCancelledAndInvalidISBNandISSN# search for cancelled or invalid forms of ISBN/ISSN when performing ISBN/ISSN search (when using Elasticsearch)."
-msgstr ""
+msgstr "執行 ISBN/ISSN 搜尋時搜尋已取消或無效的 ISBN/ISSN 形式 (使用 Elasticsearch 時)."
 
 # Searching > Results display > SearchLimitLibrary
 msgid "searching.pref#SearchLimitLibrary# When limiting search results with a library or library group, limit by the item's"
@@ -13869,23 +13615,23 @@ msgstr "在館員介面上的每頁搜尋結果下拉選單。"
 
 # Searching > Features > z3950Status
 msgid "searching.pref#z3950Status# <pre>ccode: [REF,ARC]</pre><br/>  - would mark all REF and ARC collections (Reference and Archives) items as unavailable in Z3950 results.<br/><br/>"
-msgstr ""
+msgstr "<pre>ccode: [REF,ARC]</pre><br/> - 會將所有 REF 和 ARC 集合 (參考和檔案) 館藏標記為 Z3950 結果中不可用的.<br/><br/>"
 
 # Searching > Features > z3950Status
 msgid "searching.pref#z3950Status# <pre>itype: [REF]<br/>holdingbranch: [REPAIR]</pre><br/>  - would mark all reference items AND items at the REPAIR branch as unavailable."
-msgstr ""
+msgstr "<pre>itype: [REF]<br/>holdingbranch: [REPAIR]</pre><br/> - 會將所有參考館藏和 REPAIR 分館中的館藏標記為不可用."
 
 # Searching > Features > z3950Status
 msgid "searching.pref#z3950Status# Define custom rules to show specific items as not available in Z3950. Rules are defined with item database fields as keys and an array of values.<br/>"
-msgstr ""
+msgstr "定義自訂規則以顯示 Z3950 中不可用的特定館藏. 規則以館藏資料庫段作為鍵和值數組來定義.<br/>"
 
 # Searching > Features > z3950Status
 msgid "searching.pref#z3950Status# Examples:<br/><br/>"
-msgstr ""
+msgstr "範例:<br/><br/>"
 
 # Searching > Features > z3950Status
 msgid "searching.pref#z3950Status# You can define multiple keys and values, items meeting ANY of the criteria will be marked unavailable:<br/><br/>"
-msgstr ""
+msgstr "您可以定義多個鍵和值，滿足任何條件的館藏都會被標記為不可用:<br/><br/>"
 
 # Serials
 msgid "serials.pref"
@@ -13898,7 +13644,6 @@ msgstr "特色"
 
 # Interlibrary loans
 # Patrons > Notices and notifications
-#, fuzzy
 msgid "serials.pref Notifications"
 msgstr "通知"
 
@@ -13979,49 +13724,42 @@ msgstr "期刊模組內的傳閱清單功能。"
 
 # Administration > Interface options > AddressForFailedOverdueNotices
 # Administration > Interface options
-#, fuzzy
 msgid "serials.pref#SerialsDefaultEmailAddress# <br>If left empty, it will fall back to the first defined address in the following list: library email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
-msgstr "admin.pref#AddressForFailedOverdueNotices# 如果留空, 它會使用在下列清單中第一個定義的地址: 圖書館回信至, 圖書館電子信箱, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">回信至預設</a>以及 <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">Koha管理者電子信箱</a>"
+msgstr "<br>如果留空，它將返回到以下列表中第一個定義的地址: 圖書館電子郵件, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\" >KohaAdminEmailAddress </a>."
 
 # Administration > Interface options > ReplytoDefault
 # Administration > Interface options
-#, fuzzy
 msgid "serials.pref#SerialsDefaultEmailAddress# Use the from email address"
-msgstr "設定回信的電子郵件信箱："
+msgstr "使用寄件者電子郵件地址"
 
 # Acquisitions > Policy > ClaimsBccCopy
 # Acquisitions > Policy
-#, fuzzy
 msgid "serials.pref#SerialsDefaultEmailAddress# when sending serial claim notices."
-msgstr "送出期刊或採訪通知時，以密件收件人 (BCC) 登入使用者。"
+msgstr "發送期刊索賠通知時."
 
 # Administration > Interface options > AddressForFailedOverdueNotices
 # Administration > Interface options
-#, fuzzy
 msgid "serials.pref#SerialsDefaultReplyTo# <br>If left empty, it will fall back to the first defined address in the following list: Library ReplyTo, Library Email, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">ReplytoDefault</a>, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
-msgstr "admin.pref#AddressForFailedOverdueNotices# 如果留空, 它會使用在下列清單中第一個定義的地址: 圖書館回信至, 圖書館電子信箱, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=ReplytoDefault\">回信至預設</a>以及 <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">Koha管理者電子信箱</a>"
+msgstr "<br>如果留空，它將回到以下清單中第一個定義的地址: 圖書館ReplyTo, 圖書館電子郵件, <a href=\"/cgi-bin/koha/admin/preferences.pl?op= search&searchfield=ReplytoDefault \">ReplytoDefault</a>，<a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=KohaAdminEmailAddress\">KohaAdminEmailAddress</a>."
 
 # Administration > Interface options > ReplytoDefault
 # Administration > Interface options
-#, fuzzy
 msgid "serials.pref#SerialsDefaultReplyTo# Use the reply-to email address"
-msgstr "設定回信的電子郵件信箱："
+msgstr "使用回覆電子郵件地址"
 
 # Acquisitions > Policy > ClaimsBccCopy
 # Acquisitions > Policy
-#, fuzzy
 msgid "serials.pref#SerialsDefaultReplyTo# when sending serial claim notices."
-msgstr "送出期刊或採訪通知時，以密件收件人 (BCC) 登入使用者。"
+msgstr "發送期刊索賠通知時."
 
 # Serials > Features > OPACSerialIssueDisplayCount
 # Serials
-#, fuzzy
 msgid "serials.pref#SerialsSearchResultsLimit# Show only the"
-msgstr "顯示"
+msgstr "僅顯示"
 
 # Serials > Features > SerialsSearchResultsLimit
 msgid "serials.pref#SerialsSearchResultsLimit# first serials when performing an advanced serials search."
-msgstr ""
+msgstr "執行進階期刊出版物搜尋時的第一個期刊出版物."
 
 # Serials > Features > StaffSerialIssueDisplayCount
 # Serials
@@ -14100,9 +13838,8 @@ msgstr "訂閱分頁"
 
 # Serials > Features > opacSerialDefaultTab
 # Serials
-#, fuzzy
 msgid "serials.pref#opacSerialDefaultTab# title notes tab"
-msgstr "預約分頁"
+msgstr "標題說明頁籤"
 
 # Staff interface
 msgid "staff_interface.pref"
@@ -14140,19 +13877,16 @@ msgstr "音效提示在管理功能項的 <a href=\"/cgi-bin/koha/admin/audio_al
 
 # Staff interface > Appearance > AuthorityXSLTResultsDisplay
 # Staff interface > Appearance
-#, fuzzy
 msgid "staff_interface.pref#AuthorityXSLTDetailsDisplay# <br />Options:<ul><li>Put a path to define a XSLT file</li><li>Put an URL for an external specific stylesheet.</li></ul>{langcode} will be replaced with current interface language and {authtypecode} will be replaced by the authority type code"
 msgstr "<br />選項:<ul><li>放一路徑並定義一個xslt檔案</li><li>放置一個URL針對外部指定樣式表.</li></ul>{langcode} 將會取代現有的語文介面, 同時 {authtypecode} 將藉由權威類型碼取代"
 
 # Staff interface > Appearance > AuthorityXSLTResultsDisplay
 # Staff interface > Appearance
-#, fuzzy
 msgid "staff_interface.pref#AuthorityXSLTDetailsDisplay# Display authority details in the staff interface using XSLT stylesheet at: "
-msgstr "使用 XSLT 樣式表在館員介面中顯示權威結果： "
+msgstr "使用 XSLT 樣式表在館員介面中顯示權限詳細資訊: "
 
 # Staff interface > Appearance > AuthorityXSLTResultsDisplay
 # Staff interface > Appearance
-#, fuzzy
 msgid "staff_interface.pref#AuthorityXSLTResultsDisplay# <br />Options:<ul><li>Put a path to define a XSLT file</li><li>Put an URL for an external specific stylesheet.</li></ul>{langcode} will be replaced with current interface language and {authtypecode} will be replaced by the authority type code"
 msgstr "<br />選項:<ul><li>放一路徑並定義一個xslt檔案</li><li>放置一個URL針對外部指定樣式表.</li></ul>{langcode} 將會取代現有的語文介面, 同時 {authtypecode} 將藉由權威類型碼取代"
 
@@ -14292,27 +14026,25 @@ msgid "staff_interface.pref#IntranetUserJS# Include the following JavaScript on 
 msgstr "在館員介面的所有頁面加入以下的 JavaScript："
 
 # Staff interface > Authentication > staffShibOnly
-#, fuzzy
 msgid "staff_interface.pref#ReportsExportFormatODS# Allow"
 msgstr "允許"
 
 # Staff interface > Authentication > staffShibOnly
 # OPAC > Features
-#, fuzzy
 msgid "staff_interface.pref#ReportsExportFormatODS# Do not allow"
 msgstr "不允許"
 
 # Staff interface > Appearance > ReportsExportFormatODS
 msgid "staff_interface.pref#ReportsExportFormatODS# Open Document Spreadsheet (ODS) as download format in reports."
-msgstr ""
+msgstr "以報告中的下載格式開啟文件電子表格 (ODS)."
 
 # Staff interface > Options > ReportsExportLimit
 msgid "staff_interface.pref#ReportsExportLimit# Download a maximum of"
-msgstr ""
+msgstr "最多下載"
 
 # Staff interface > Options > ReportsExportLimit
 msgid "staff_interface.pref#ReportsExportLimit# records when downloading from the reports module.<br>NOTE: Only a positive value will enforce a limit. A specific limit in the report overrides this setting."
-msgstr ""
+msgstr "從報告模組下載時的記錄. 報告中的特定限制將覆蓋此設定."
 
 # Staff interface > Appearance > SlipCSS
 # Staff interface > Appearance
@@ -14486,15 +14218,13 @@ msgstr "顯示"
 
 # Staff interface > Options > showLastPatron
 # Staff interface > Options
-#, fuzzy
 msgid "staff_interface.pref#showLastPatron# a link to the last"
-msgstr "不顯示"
+msgstr "最後一個連結"
 
 # Staff interface > Options > showLastPatron
 # Staff interface > Options
-#, fuzzy
 msgid "staff_interface.pref#showLastPatron# searched patrons in the staff interface."
-msgstr "在館員介面連結至最後搜尋的讀者。"
+msgstr "在館員介面搜尋讀者."
 
 # Staff interface > Appearance > staffClientBaseURL
 # Staff interface > Appearance
@@ -14939,13 +14669,12 @@ msgstr "從不會有任何資料在內(無)"
 
 # Web services > OAI-PMH > OAI-PMH:DeletedRecord
 # Web services > OAI-PMH
-#, fuzzy
 msgid "web_services.pref#OAI-PMH:HarvestEmailReport# ."
 msgstr "."
 
 # Web services > OAI-PMH > OAI-PMH:HarvestEmailReport
 msgid "web_services.pref#OAI-PMH:HarvestEmailReport# After an OAI-PMH harvest, send a report email to the email address"
-msgstr ""
+msgstr "OAI-PMH 收穫後，向電子郵件地址發送報告電子郵件"
 
 # Web services > OAI-PMH > OAI-PMH:MaxCount
 # Web services > OAI-PMH
@@ -14979,49 +14708,41 @@ msgstr "這個網站用字首為識別記錄"
 
 # Web services > REST API > RESTBasicAuth
 # Web services > REST API
-#, fuzzy
 msgid "web_services.pref#RESTAPIRenewalBranch# 'APIRenew'"
-msgstr "啟用"
+msgstr "'APIRenew'"
 
 # Web services
 # Web services > REST API
-#, fuzzy
 msgid "web_services.pref#RESTAPIRenewalBranch# NULL"
-msgstr "停用 API"
+msgstr "無效的"
 
 # Web services > REST API > RESTBasicAuth
 # Web services > REST API
-#, fuzzy
 msgid "web_services.pref#RESTAPIRenewalBranch# Use"
-msgstr "停用"
+msgstr "使用"
 
 # OPAC > Policy > OpacRenewalBranch
 # OPAC > Policy
-#, fuzzy
 msgid "web_services.pref#RESTAPIRenewalBranch# as branchcode to store in the statistics table."
-msgstr "把條碼儲存在統計表裡。"
+msgstr "作為分館代碼儲存在統計表中."
 
 # OPAC > Policy > OpacRenewalBranch
 # OPAC > Policy
-#, fuzzy
 msgid "web_services.pref#RESTAPIRenewalBranch# the item's home library"
 msgstr "館藏所屬圖書館"
 
 # Web services > REST API > RESTPublicAPI
 # Web services > REST API
-#, fuzzy
 msgid "web_services.pref#RESTAPIRenewalBranch# the library of the API user"
-msgstr "此 API 的 /public namespace。"
+msgstr "API 使用者的圖書館"
 
 # OPAC > Policy > OpacRenewalBranch
 # OPAC > Policy
-#, fuzzy
 msgid "web_services.pref#RESTAPIRenewalBranch# the library the item was checked out from"
-msgstr "借出館藏的圖書館"
+msgstr "借出該館藏的圖書館"
 
 # OPAC > Policy > OpacRenewalBranch
 # OPAC > Policy
-#, fuzzy
 msgid "web_services.pref#RESTAPIRenewalBranch# the patron's home library"
 msgstr "讀者所屬的圖書館"
 
