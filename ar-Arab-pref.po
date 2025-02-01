@@ -8897,7 +8897,8 @@ msgstr "صفحة مقيدة"
 
 # OPAC
 # OPAC > Self registration and modification
-msgid "opac.pref Self registration and modification"
+#, fuzzy
+msgid "opac.pref Self-registration and modification"
 msgstr "التعديل والتسجيل الذاتي"
 
 # OPAC
@@ -10974,11 +10975,13 @@ msgstr "المستفيدين بتأكيد عنوان بريدهم الإلكتر
 
 # OPAC > Self registration and modification > PatronSelfRegistrationDefaultCategory
 # OPAC > Self registration and modification
-msgid "opac.pref#PatronSelfRegistrationDefaultCategory# <br><strong>WARNING: Do not use a regular patron category for self registration.</strong>"
+#, fuzzy
+msgid "opac.pref#PatronSelfRegistrationDefaultCategory# <br><strong>WARNING: Do not use a regular patron category for self-registration.</strong>"
 msgstr "<br><strong> تحذير: لا تستخدم فئة مستفيد عادية للتسجيل الذاتي.</strong>"
 
 # OPAC > Self registration and modification > PatronSelfRegistrationDefaultCategory
-msgid "opac.pref#PatronSelfRegistrationDefaultCategory# <br>If the <code>misc/cronjobs/cleanup_database.pl</code> cronjob is setup to delete unverified and unfinished OPAC self registrations, it will permanently and unrecoverably delete all patrons that have registered more than <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=PatronSelfRegistrationExpireTemporaryAccountsDelay'>PatronSelfRegistrationExpireTemporaryAccountsDelay</a> days ago (unless that delay is empty or zero)."
+#, fuzzy
+msgid "opac.pref#PatronSelfRegistrationDefaultCategory# <br>If the <code>misc/cronjobs/cleanup_database.pl</code> cronjob is setup to delete unverified and unfinished OPAC self-registrations, it will permanently and unrecoverably delete all patrons that have registered more than <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=PatronSelfRegistrationExpireTemporaryAccountsDelay'>PatronSelfRegistrationExpireTemporaryAccountsDelay</a> days ago (unless that delay is empty or zero)."
 msgstr "إذا تم تنصيب الكرون <code>misc/cronjobs/cleanup_database.pl</code> لحذف التسجيلات الذاتية في الأوباك التي لم يتم التحقق منها وغير المكتملة، سيتم حذف جميع المستفيدين الذين سجلوا منذ أكثر من <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=PatronSelfRegistrationExpireTemporaryAccountsDelay'>PatronSelfRegistrationExpireTemporaryAccountsDelay</a> يوماً بشكل دائم وبلا رجعة (إلا إذا كان التأخير فارغاً أو صفر)."
 
 # OPAC > Self registration and modification > PatronSelfRegistrationDefaultCategory
@@ -11003,7 +11006,8 @@ msgstr "لا تضع في الاعتبار"
 
 # OPAC > Self registration and modification > PatronSelfRegistrationEmailMustBeUnique
 # OPAC > Self registration and modification
-msgid "opac.pref#PatronSelfRegistrationEmailMustBeUnique# patron's email (borrowers.email) as unique on self registering. An email won't be accepted if it already exists in the database."
+#, fuzzy
+msgid "opac.pref#PatronSelfRegistrationEmailMustBeUnique# patron's email (borrowers.email) as unique on self-registering. An email won't be accepted if it already exists in the database."
 msgstr "البريد الالكتروني للمستفيد (borrowers.email) فريد عند التسجيل الذاتي. لن يتم قبول البريد الالكتروني إذا كان موجودا بالفعل في قاعدة البيانات."
 
 # OPAC > Self registration and modification > PatronSelfRegistrationExpireTemporaryAccountsDelay
@@ -11028,13 +11032,15 @@ msgstr "(افصل رمز الفرع بواسطة |)."
 
 # OPAC > Self registration and modification > PatronSelfRegistrationLibraryList
 # OPAC > Self registration and modification
-msgid "opac.pref#PatronSelfRegistrationLibraryList# Enable the self registration for the following libraries:"
+#, fuzzy
+msgid "opac.pref#PatronSelfRegistrationLibraryList# Enable self-registration for these libraries:"
 msgstr "نفعيل التسجيل الذاتي للمكتبات التالية:"
 
 # OPAC > Self registration and modification > PatronSelfRegistrationLibraryList
 # OPAC > Self registration and modification
-msgid "opac.pref#PatronSelfRegistrationLibraryList# If empty, all libraries will be listed."
-msgstr "اذا تُرك فارغ، سوف يتم سرد كل المكتبات."
+#, fuzzy
+msgid "opac.pref#PatronSelfRegistrationLibraryList# If empty, self-registration is enabled for all libraries."
+msgstr "نفعيل التسجيل الذاتي للمكتبات التالية:"
 
 # OPAC > Self registration and modification > PatronSelfRegistrationPrefillForm
 # OPAC > Self registration and modification
@@ -11048,7 +11054,8 @@ msgstr "عرض وتعبئة مسبقة"
 
 # OPAC > Self registration and modification > PatronSelfRegistrationPrefillForm
 # OPAC > Self registration and modification
-msgid "opac.pref#PatronSelfRegistrationPrefillForm# password and login form after a patron has self registered."
+#, fuzzy
+msgid "opac.pref#PatronSelfRegistrationPrefillForm# password and login form after a patron has self-registered."
 msgstr "نموذج كلمة المرور وتسجيل الدخول بعد قيام المستفيد بالتسجيل الذاتي."
 
 # OPAC > Self registration and modification > PatronSelfRegistrationVerifyByEmail
@@ -16395,6 +16402,11 @@ msgstr "صفوف التقارير قد طلبت عبر خدمة تقارير و�
 # OPAC > Self registration and modification
 #~ msgid "opac.pref#PatronSelfRegistrationAdditionalInstructions# Display the following additional instructions for patrons who self register via the OPAC ( HTML is allowed ):"
 #~ msgstr "عرض التعليمات الإضافية التالية للمستفيدين الذين قاموا بالتسجيل الذاتي عبر الأوباك ( HTML مسموح ):"
+
+# OPAC > Self registration and modification > PatronSelfRegistrationLibraryList
+# OPAC > Self registration and modification
+#~ msgid "opac.pref#PatronSelfRegistrationLibraryList# If empty, all libraries will be listed."
+#~ msgstr "اذا تُرك فارغ، سوف يتم سرد كل المكتبات."
 
 # OPAC > Features
 #~ msgid "opac.pref#ShowReviewerPhoto# Hide"
