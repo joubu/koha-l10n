@@ -1,7 +1,7 @@
 # Compendium of de_CH.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.12.00.006\n"
+"Project-Id-Version: Koha 24.12.00.008\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:08-0300\n"
 "PO-Revision-Date: 2022-05-01 08:48-0300\n"
@@ -11646,6 +11646,24 @@ msgstr "Erlaube nicht,"
 msgid "opac.pref#PatronSelfRegistration# library patrons to register for an account via the OPAC."
 msgstr "(mehrere Bibliothekskürzel mit | trennen)."
 
+# OPAC > Self registration and modification > PatronSelfRegistration
+# OPAC > Self registration and modification
+#, fuzzy
+msgid "opac.pref#PatronSelfRegistrationAlert# Don't show"
+msgstr "Erlaube nicht,"
+
+# OPAC > Self registration and modification > PatronSelfRegistration
+# OPAC > Self registration and modification
+#, fuzzy
+msgid "opac.pref#PatronSelfRegistrationAlert# Show"
+msgstr "Erlaube,"
+
+# OPAC > Self registration and modification > EmailPatronRegistrations
+# Authorities > General
+#, fuzzy
+msgid "opac.pref#PatronSelfRegistrationAlert# an alert on staff interface home page when there are patrons in the category defined by <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=PatronSelfRegistrationDefaultCategory\">PatronSelfRegistrationDefaultCategory</a>."
+msgstr "werden (BiblioAddsAuthorities muss hierzu aktiviert sein)."
+
 # OPAC > Self registration and modification > PatronSelfRegistrationBorrowerMandatoryField
 # OPAC > Self registration and modification
 msgid "opac.pref#PatronSelfRegistrationBorrowerMandatoryField# The following <a href='http://schema.koha-community.org/__VERSION__/tables/borrowers.html' target='blank'>database columns</a> must be filled in on the patron entry screen:"
@@ -12912,6 +12930,10 @@ msgstr "Die Mahngebühren für alle Ausleihen werden nur bis zu einem Höchstbet
 # Patrons > General
 msgid "patrons.pref#MaxFine# [% local_currency %]."
 msgstr "[% local_currency %] berechnet."
+
+# Patrons > Membership expiry > MembershipExpiryDaysNotice
+msgid "patrons.pref#MembershipExpiryDaysNotice# <br><strong>NOTE:</strong> The parameters you use to select patrons when running the cronjob will supersede a user's messaging preferences. For example, a user may have opted to receive the expiry notice but if they are not included in the search parameters on the cronjob then they will not receive the notice."
+msgstr ""
 
 # Patrons > Membership expiry > MembershipExpiryDaysNotice
 msgid "patrons.pref#MembershipExpiryDaysNotice# <br><strong>NOTE:</strong> This system preference requires the <code>misc/cronjobs/membership_expiry.pl</code> cronjob. Ask your system administrator to schedule it."
