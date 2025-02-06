@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 24.12.00.008\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-02-04 03:02+0000\n"
-"PO-Revision-Date: 2025-02-06 03:00+0000\n"
+"PO-Revision-Date: 2025-02-07 03:00+0000\n"
 "Last-Translator: Onur Erdem <onurerdem@sdu.edu.tr>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: tr-TR\n"
@@ -12436,9 +12436,9 @@ msgstr "Kütüphaneler arası ödünç isteği mevcut değil"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/messaging-preference-form.inc:38
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:719
-#, fuzzy, c-format
+#, c-format
 msgid "Interlibrary loan updated"
-msgstr "Kütüphanelerarası ödünç talebi"
+msgstr "Kütüphanelerarası ödünç verme güncellendi"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/messaging-preference-form.inc:39
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:720
@@ -12447,14 +12447,14 @@ msgid "Auto renewal"
 msgstr "Otomatik süre uzatma"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/messaging-preference-form.inc:40
-#, fuzzy, c-format
+#, c-format
 msgid "Recall awaiting pickup"
-msgstr "Alınmayı bekleyen geri çağırılanlar"
+msgstr "Geri çağrılan materyal, teslim alınmayı bekliyor"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/messaging-preference-form.inc:41
-#, fuzzy, c-format
+#, c-format
 msgid "Return recalled item"
-msgstr "İade talepleri"
+msgstr "Geri çağrılan materyali iade et"
 
 #. INPUT type=checkbox name=digest
 #: koha-tmpl/intranet-tmpl/prog/en/includes/messaging-preference-form.inc:199
@@ -15365,7 +15365,7 @@ msgstr "Barkod: %s"
 #: koha-tmpl/intranet-tmpl/prog/en/includes/recalls.inc:54
 #, c-format
 msgid "Never expires"
-msgstr "Süre kısıtlaması yok"
+msgstr "Hiçbir zaman süresi dolmaz"
 
 #. %1$s:  recall.library.branchname | html 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/recalls.inc:66
@@ -37557,7 +37557,7 @@ msgstr "Eşleme"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:399
 #, c-format
 msgid "No %s "
-msgstr "No %s"
+msgstr "No %s "
 
 #. %1$s:  END 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:348
@@ -45657,14 +45657,14 @@ msgstr "Yerinde ödünç alma"
 #. %6$s:  END 
 #. %7$s:  issue.date_due | $KohaDates as_due_date => 1 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:882
-#, fuzzy, c-format
+#, c-format
 msgid "%s (%s). %s %s %s. %s Due on %s "
-msgstr "%s %s %s %s %s %s %s Buraya geç: %s"
+msgstr "%s (%s). %s %s %s. %s İade tarihi %s "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:882
 #, c-format
 msgid "Checked out: "
-msgstr "Ödünç verildi:"
+msgstr "Ödünç verildi: "
 
 #. %1$s:  IF ( Koha.Preference('OnSiteCheckouts') && Koha.Preference('OnSiteCheckoutsForce') ) 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:916
@@ -59356,14 +59356,14 @@ msgid "One or more holds were not placed due to following errors:"
 msgstr "Bir veya daha fazla ayırtma işlemi aşağıdaki hatalar nedeniyle yapılamadı:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:186
-#, fuzzy, c-format
+#, c-format
 msgid "Item is damaged"
 msgstr "Materyal hasarlı"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:188
 #, c-format
 msgid "The record and its items are age restricted"
-msgstr ""
+msgstr "Kayıt ve içerikleri yaş sınırlaması altındadır"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:190
 #, c-format
@@ -59411,12 +59411,12 @@ msgstr "Kullanıcı bu materyali zaten ayırtmış"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:1499
 #, c-format
 msgid "Cannot be transferred to pickup library"
-msgstr "Alıcı kütüphaneye aktarılamıyor"
+msgstr "Teslim alma kütüphanesine transfer edilemez"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:206
 #, c-format
 msgid "The chosen pickup location is not allowed"
-msgstr ""
+msgstr "Seçilen teslim alma konumuna izin verilmiyor"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:208
 #, fuzzy, c-format
@@ -59424,15 +59424,15 @@ msgid "No holds are allowed on failed item(s)"
 msgstr "Rezerv işlemine izin verilmiyor"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:210
-#, fuzzy, c-format
+#, c-format
 msgid "Library is not a valid pickup location"
-msgstr "İzin verilen teslim alma konumları"
+msgstr "Kütüphane geçerli bir teslim alma konumu değil"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:212
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:906
-#, fuzzy, c-format
+#, c-format
 msgid "No valid pickup location"
-msgstr "İzin verilen teslim alma konumları"
+msgstr "Geçerli bir teslim alma konumu yok"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:216
 #, fuzzy, c-format
@@ -59925,9 +59925,9 @@ msgid "Only pickup locations within the same hold group are allowed"
 msgstr "Yalnızca aynı bekleme grubu içindeki teslim alma konumlarına izin verilir"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:902
-#, fuzzy, c-format
+#, c-format
 msgid "No holds are allowed on this item"
-msgstr "Rezerv işlemine izin verilmiyor"
+msgstr "Bu materyal için ayırtma yapılmasına izin verilmiyor"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:904
 #, fuzzy, c-format
