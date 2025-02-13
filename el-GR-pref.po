@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 23.11.11.000\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:09-0300\n"
-"PO-Revision-Date: 2025-02-11 01:41+0000\n"
+"PO-Revision-Date: 2025-02-14 04:59+0000\n"
 "Last-Translator: Eugenios Papadopoulos <eugenios.papadopoulos@gmail.com>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: el-GR\n"
@@ -2399,7 +2399,7 @@ msgstr "Εδώ το auth1 και auth2 αναφέρεται στους δείκ�
 
 # Authorities > General > AuthorityControlledIndicators
 msgid "authorities.pref#AuthorityControlledIndicators# Lines starting with a comment symbol (#) are skipped. Each line should be of the form: (marc21|unimarc), tag, ind1:(auth1|auth2|some_value), ind2:(auth1|auth2|thesaurus|some_value).<br>"
-msgstr ""
+msgstr "Γραμμές που αρχίζουν με το σύμβολο σχολιασμού (#) παραβλέπονται. Κάθε γραμμή θα πρέπει να είναι της μορφής: (marc21|unimarc), tag, ind1:(auth1|auth2|some_value), ind2:(auth1|auth2|thesaurus|some_value).<br>"
 
 # Authorities > General > AuthorityControlledIndicators
 msgid "authorities.pref#AuthorityControlledIndicators# The MARC21 option thesaurus refers to indicators controlled by authority field 008/11 and 040$f."
@@ -4951,14 +4951,13 @@ msgstr "Αν είναι απενεργοποιημένο, και οι δυο τ�
 
 # Circulation > Checkout policy > ConsiderOnSiteCheckoutsAsNormalCheckouts
 # Circulation > Checkout Policy
-#, fuzzy
 msgid "circulation.pref#ConsiderOnSiteCheckoutsAsNormalCheckouts# If enabled, on-site checkouts will count toward the checkout limit for regular checkouts. The on-site limit will still apply for on-site checkouts."
-msgstr "Αν είναι ενεργοποιημένο, ο αριθμός των επιτρεπόμενων δανεισμών θα είναι οι κανονικοί δανεισμοί + κατ' εξαίρεση δανεισμοί."
+msgstr "Εάν ενεργοποιηθεί, οι εσωτερικοί δανεισμοί θα υπολογίζονται στο όριο δανεισμών των κανονικών δανεισμών. Το όριο για τους εσωτερικούς δανεισμούς θα εξακολουθεί να ισχύει."
 
 # Circulation > Checkout policy > ConsiderOnSiteCheckoutsAsNormalCheckouts
 # Circulation > Checkout policy
 msgid "circulation.pref#ConsiderOnSiteCheckoutsAsNormalCheckouts# on-site checkouts as normal checkouts."
-msgstr "κατ' εξαίρεση δανεισμοί ως κανονικοί δανεισμοί."
+msgstr "εσωτερικοί δανεισμοί ως κανονικοί δανεισμοί."
 
 # Circulation > Patron restrictions > CumulativeRestrictionPeriods
 # Circulation > Checkin policy
@@ -5941,7 +5940,7 @@ msgstr "Ενεργοποίησε"
 # Circulation > Checkout policy > OnSiteCheckoutAutoCheck
 # Circulation > Checkout Policy
 msgid "circulation.pref#OnSiteCheckoutAutoCheck# on-site checkout by default if last checkout was an on-site one."
-msgstr "τον on-site δανεισμό ως προεπιλογή αν ο προηγούμενος δανεισμός ήταν on-site δανεισμός."
+msgstr "τον εσωτερικό δανεισμό ως προεπιλογή αν ο προηγούμενος δανεισμός ήταν και αυτός εσωτερικός."
 
 # Circulation > Checkout policy > OnSiteCheckouts
 # Circulation > Checkout policy
@@ -5956,7 +5955,7 @@ msgstr "Ενεργοποίηση"
 # Circulation > Checkout policy > OnSiteCheckouts
 # Circulation > Checkout Policy
 msgid "circulation.pref#OnSiteCheckouts# the on-site checkouts feature."
-msgstr "τη λειτουργία του on-site δανεισμού."
+msgstr "τη λειτουργία του εσωτερικού δανεισμού."
 
 # Circulation > Checkout policy > OnSiteCheckoutsForce
 # Circulation > Checkout policy
@@ -5971,7 +5970,7 @@ msgstr "Ενεργοποίηση"
 # Circulation > Checkout policy > OnSiteCheckoutsForce
 # Circulation > Checkout Policy
 msgid "circulation.pref#OnSiteCheckoutsForce# the on-site checkout for all cases (even if a patron is debarred, etc.)."
-msgstr "τον on-site δανεισμό για όλες τις περιπτώσεις (ακόμη και αν ο χρήστης είναι αποκλεισμένος, κλπ)."
+msgstr "τον εσωτερικό δανεισμό για όλες τις περιπτώσεις (ακόμη και αν ο χρήστης είναι αποκλεισμένος, κλπ)."
 
 # Circulation > Checkout policy > OverdueNoticeCalendar
 # Circulation > Checkout Policy
@@ -6782,15 +6781,13 @@ msgstr "η αναστολή των κρατήσεων από τον OPAC."
 
 # Circulation > Fines Policy > SuspensionsCalendar
 # Circulation > Checkout Policy
-#, fuzzy
 msgid "circulation.pref#SuspensionsCalendar# Ignore the calendar"
-msgstr "Να αγνοείται το Ημερολόγιο"
+msgstr "Αγνόηση του ημερολογίου"
 
 # Circulation > Fines Policy > SuspensionsCalendar
 # Circulation > Checkout Policy
-#, fuzzy
 msgid "circulation.pref#SuspensionsCalendar# Use the calendar"
-msgstr "Να μην αγνοείται το Ημερολόγιο"
+msgstr "Χρήση του ημερολογίου"
 
 # Circulation > Fines Policy > SuspensionsCalendar
 # Circulation > Checkout Policy
@@ -6799,21 +6796,18 @@ msgstr "όταν γίνεται υπολογισμός της περιόδου �
 
 # Circulation > Checkout policy > SwitchOnSiteCheckouts
 # Circulation > Batch checkout
-#, fuzzy
 msgid "circulation.pref#SwitchOnSiteCheckouts# Don't switch"
-msgstr "Να μην επιτρέπεται"
+msgstr "Χωρίς μετατροπή"
 
 # Circulation > Checkout policy > SwitchOnSiteCheckouts
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#SwitchOnSiteCheckouts# Switch"
-msgstr "Απενεργοποίηση"
+msgstr "Μετατροπή"
 
 # Circulation > Checkout policy > SwitchOnSiteCheckouts
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#SwitchOnSiteCheckouts# on-site checkouts to normal checkouts when checked out."
-msgstr "κατ' εξαίρεση δανεισμοί ως κανονικοί δανεισμοί."
+msgstr "των εσωτερικών δανεισμών σε κανονικούς δανεισμούς όταν γίνει ο δανεισμός."
 
 # Circulation > Holds policy > TransferWhenCancelAllWaitingHolds
 # Circulation > Holds policy
@@ -6833,23 +6827,22 @@ msgstr "τα αντίτυπα όταν ακυρώνονται όλες οι κρ
 # Circulation > Checkin policy > TransfersBlockCirc
 # Circulation > Checkin Policy
 msgid "circulation.pref#TransfersBlockCirc# Block"
-msgstr "Διέκοψε"
+msgstr "Εμπόδισε"
 
 # Circulation > Checkin policy > TransfersBlockCirc
 # Circulation > Checkin Policy
 msgid "circulation.pref#TransfersBlockCirc# Don't block"
-msgstr "Μην διακόπτεις"
+msgstr "Άφησε"
 
 # Circulation > Checkin policy > TransfersBlockCirc
 # Circulation > Checkin Policy
 msgid "circulation.pref#TransfersBlockCirc# staff from continuing to checkin items when a transfer is triggered."
-msgstr "το προσωπικό κατά την διάρκεια του δανεισμού όταν ενεργοποιείται μια μεταφορά."
+msgstr "το προσωπικό να συνεχίζει να ξεχρεώνει αντίτυπα όταν ενεργοποιείται μια μεταφορά."
 
 # Circulation > Checkout policy > TransfersMaxDaysWarning
 # Circulation > Checkout Policy
-#, fuzzy
 msgid "circulation.pref#TransfersMaxDaysWarning# Show a warning on the \"Transfers to receive\" screen if the transfer has not been received"
-msgstr "Να εμφανίζεται μία προειδοποίηση στην οθόνη \"Μεταφορές προς Παραλαβή\" αν η μεταφορά δεν έχει παραληφθεί"
+msgstr "Να εμφανίζεται μία προειδοποίηση στην οθόνη \"Μεταφορές προς παραλαβή\" αν η μεταφορά δεν έχει παραληφθεί"
 
 # Circulation > Checkout policy > TransfersMaxDaysWarning
 # Circulation > Checkout policy
