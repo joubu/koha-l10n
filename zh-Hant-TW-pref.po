@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 23.05.16.000\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:37-0300\n"
-"PO-Revision-Date: 2025-02-01 04:13+0000\n"
+"PO-Revision-Date: 2025-02-17 03:18+0000\n"
 "Last-Translator: Saralin <c108126114@nkust.edu.tw>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: zh-Hant-TW\n"
@@ -424,9 +424,8 @@ msgstr "設定來自待匯入檔案MARC記錄新訂單的匹配值。"
 
 # Acquisitions > Policy > MarcItemFieldsToOrder
 # Acquisitions > Policy
-#, fuzzy
 msgid "acquisitions.pref#MarcItemFieldsToOrder# <p>For example:<br/>holdingbranch: 975$b<br/>itype: 975$9|975$z</p>"
-msgstr "<br/>例如：<br/>holdingbranch: 975$b<br/>itype: 975$9|975$z"
+msgstr "<p>例如:<br/>holdingbranch: 975$b<br/>i型: 975$9|975$z</p>"
 
 # Acquisitions > Policy > MarcItemFieldsToOrder
 msgid "acquisitions.pref#MarcItemFieldsToOrder# <p>If a field is missing or not mapped, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=MarcFieldsToOrder\">MarcFieldsToOrder</a> will be checked and used for that field (except quantity).</p>"
@@ -434,9 +433,8 @@ msgstr "acquisitions.pref#MarcItemFieldsToOrder# <p>如果某個段遺失或未�
 
 # Acquisitions > Policy > MarcItemFieldsToOrder
 # Acquisitions > Policy
-#, fuzzy
 msgid "acquisitions.pref#MarcItemFieldsToOrder# <p>You can use the following fields: homebranch, holdingbranch, itype, nonpublic_note, public_note, loc, ccode, notforloan, uri, copyno, price, replacementprice and itemcallnumber. Special fields: quantity and budget_code</p>"
-msgstr "您可使用以下的欄位：homebranch, holdingbranch, itype, nonpublic_note, public_note, loc, ccode, notforloan, uri, copyno, price, replacementprice 與 itemcallnumber。及特別欄位：quantity 與 budget_code"
+msgstr "<p>您可以使用以下欄位: homebranch, holdingbranch, itype, nonpublic_note, public_note, loc, ccode, notforloan, uri, copyno, price, replacementprice 和 itemcallnumber. 特殊段: 數量和預算_代碼</p>"
 
 # Acquisitions > Policy > MarcItemFieldsToOrder
 # Acquisitions > Policy
@@ -633,7 +631,7 @@ msgstr "<a href=\"/cgi-bin/koha/admin/branches.pl\">連結至圖書館管理</a>
 
 # Administration > Login options > AutoLocation
 msgid "admin.pref#AutoLocation# Limit the libraries staff can select at login to those where their computer's IP address is within the library's specified range or to libraries without an IP restriction: "
-msgstr ""
+msgstr "限制圖書館館員登入時可選擇的圖書館為其電腦的 IP 位址在圖書館指定範圍內的圖書館或沒有 IP 限制的圖書館: "
 
 # Administration > Login options > AutoLocation
 # Administration > Login options
@@ -642,7 +640,7 @@ msgstr "不"
 
 # Administration > Login options > AutoLocation
 msgid "admin.pref#AutoLocation# Staff can only choose their library at login if they have the \"loggedinlibrary\" permission. This setting will override the <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=StaffLoginBranchBasedOnIP\">StaffLoginBranchBasedOnIP</a> system preference. In the event of multiple libraries with matching IPs, branchcode (alphabetically) will be the tie breaker."
-msgstr ""
+msgstr "只有當館員擁有 \"loggedinlibrary\" 權限時，他們才可以在登入時選擇自己的圖書館. 此設定將覆蓋<a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=StaffLoginBranchBasedOnIP\">StaffLoginBranchBasedOnIP</a>系統偏好設定. 如果有多個圖書館具有匹配的 IP，則分館代碼 (按字母順序) 將成為決勝因素."
 
 # Administration > Login options > AutoLocation
 # Administration > Login options
@@ -1019,27 +1017,25 @@ msgstr "暫存檔"
 
 # Administration > Login options > AutoLocation
 # Administration > Login options
-#, fuzzy
 msgid "admin.pref#StaffLoginBranchBasedOnIP# No"
 msgstr "不"
 
 # Administration > Login options > StaffLoginBranchBasedOnIP
 msgid "admin.pref#StaffLoginBranchBasedOnIP# Note: If IPs overlap, the first found match will be used."
-msgstr ""
+msgstr "注意: 如果 IP 重疊, 則將使用第一個找到的匹配項."
 
 # Administration > Login options > StaffLoginBranchBasedOnIP
 msgid "admin.pref#StaffLoginBranchBasedOnIP# Set logged in library for staff by matching their current IP to the library configuration: "
-msgstr ""
+msgstr "透過將館員目前 IP 與圖書館設定進行配對來設定館員登入的圖書館: "
 
 # Administration > Login options > StaffLoginBranchBasedOnIP
 msgid "admin.pref#StaffLoginBranchBasedOnIP# This setting will be overridden by <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=AutoLocation\">AutoLocation</a> system preference. In the event of multiple branches with matching IPs, branchcode (alphabetically) will be the tie breaker."
-msgstr ""
+msgstr "此設定將會被<a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=AutoLocation\">AutoLocation</a>系統偏好設定覆蓋. 如果有多個分館具有匹配的 IP，則分館代碼 (按字母順序) 將成為決定因素."
 
 # Administration > Login options > AutoLocation
 # Administration > Login options
-#, fuzzy
 msgid "admin.pref#StaffLoginBranchBasedOnIP# Yes"
-msgstr "是的"
+msgstr "是"
 
 # Administration > Share anonymous usage statistics > UsageStats
 # Administration > Share anonymous usage statistics
@@ -12433,9 +12429,8 @@ msgstr "預設的讀者證號碼，新增至下個可用的號碼(如：最新�
 
 # Patrons > Patron relationships > borrowerRelationship
 # Patrons > Patron relationships
-#, fuzzy
 msgid "patrons.pref#borrowerRelationship# (input multiple choices separated by |)."
-msgstr "(輸入多個選擇，以 | 區隔)。空白則停用"
+msgstr "(輸入多個選擇，以 | 區隔)."
 
 # Patrons > Patron relationships > borrowerRelationship
 # Patrons > Patron relationships
