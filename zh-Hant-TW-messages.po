@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 24.12.00.010\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-02-21 03:02+0000\n"
-"PO-Revision-Date: 2025-02-17 03:00+0000\n"
+"PO-Revision-Date: 2025-02-22 03:01+0000\n"
 "Last-Translator: Saralin <c108126114@nkust.edu.tw>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: zh-Hant-TW\n"
@@ -1552,28 +1552,30 @@ msgid ""
 "These commands are only suggestions. They are not a replacement for the database update scripts run during installations and updates.\n"
 "Review the database, the atomic update files and the table definitions in kohastructure.sql before running any of the commands below:"
 msgstr ""
+"這些指令只是建議. 它們不能取代在安裝和更新過程中執行的資料庫更新腳本.\n"
+"在執行下列任何指令之前，請檢查資料庫、原子更新檔案以及 kohastructure.sql 中的資料表定義:"
 
 #: Koha/Database/Auditor.pm:84
 msgid "Warning!"
-msgstr ""
+msgstr "警告!"
 
 #: Koha/Database/Auditor.pm:88
 msgid "The installed database schema is correct."
-msgstr ""
+msgstr "安裝的資料庫模式正確."
 
 #: Koha/Database/Auditor.pm:89
 msgid "All is well"
-msgstr ""
+msgstr "一切都很好"
 
 #: Koha/Database/Auditor.pm:111
 #, perl-format
 msgid "Parsing schema for database %s\n"
-msgstr ""
+msgstr "正在解析資料庫 %s 的架構\n"
 
 #: Koha/Database/Auditor.pm:151
 #, perl-format
 msgid "Parsing schema for file %s\n"
-msgstr ""
+msgstr "正在解析檔案 %s 的架構\n"
 
 #: Koha/Database/Columns.pm:64
 msgid "Basket ID (internal)"
@@ -2890,12 +2892,16 @@ msgstr "{type} 為'{fund}' 做規劃"
 msgid "There is an item attached to this record. You must delete all items before deleting this record"
 msgid_plural "There are {count} items attached to this record. You must delete all items before deleting this record"
 msgstr[0] ""
+"此記錄附有一個館藏. 刪除此記錄前必須先刪除所有館藏\n"
+"此記錄附加有 {count} 個館藏. 刪除此記錄前必須先刪除所有館藏"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/cat-toolbar.inc:144
 #, perl-brace-format
 msgid "There is a subscription attached to this record. You must delete all subscriptions before deleting this record"
 msgid_plural "There are {subscriptions_count} subscriptions attached to this record. You must delete all subscriptions before deleting this record"
 msgstr[0] ""
+"此記錄附有訂閱. 刪除此記錄前必須刪除所有訂閱\n"
+"此記錄附加有 {subscriptions_count} 個訂閱. 刪除此記錄前必須刪除所有訂閱"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/country-list.inc:3
 msgid "Afghanistan"
@@ -3934,22 +3940,21 @@ msgstr "原因不詳"
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers.inc:386
 #, perl-brace-format
 msgid "Holds on this item: {item_holds} / Total holds on this record: {total_holds}"
-msgstr ""
+msgstr "此館藏的預約數: {item_holds} / 此記錄的總預約數: {total_holds}"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers.inc:388
 #, perl-brace-format
 msgid "No holds on this item / Total holds on this record: {total_holds}"
-msgstr ""
+msgstr "此館藏無預約 /此記錄的總預約量: {total_holds}"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers.inc:392
 #, perl-brace-format
 msgid "Holds on this record: {total_holds}"
-msgstr ""
+msgstr "此記錄的預約數: {total_holds}"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers.inc:394
-#, fuzzy
 msgid "No holds on this record"
-msgstr "連結到主機記錄"
+msgstr "此記錄無預約"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/mana/mana-report-search-result.inc:11
 msgid "Mana Knowledge Base reports search"
@@ -4402,9 +4407,8 @@ msgid_plural "({age} years)"
 msgstr[0] "Plural form 0 ({age} year) Plural form 1 ({age} years)"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patron-search.inc:150
-#, fuzzy
 msgid "Patrons found for: %s"
-msgstr "讀者詳情"
+msgstr "找到以下讀者: %s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:5
 msgid "Standard"
@@ -4737,23 +4741,20 @@ msgid "About Koha"
 msgstr "關於 Koha"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:282
-#, fuzzy
 msgid "Module current"
-msgstr "新貨幣"
+msgstr "現行模組"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:285
 msgid "Module upgrade needed"
-msgstr ""
+msgstr "需要升級模組"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:289
-#, fuzzy
 msgid "Required module missing"
-msgstr "Perl 模組遺失"
+msgstr "缺少必需的模組"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:292
-#, fuzzy
 msgid "Optional module missing"
-msgstr "Perl 模組遺失"
+msgstr "缺少可選模組"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/acqui-home.tt:13
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/addorderiso2709.tt:16
@@ -5012,9 +5013,8 @@ msgid "Receipt summary for {vendor}"
 msgstr "{vendor} 的收據摘要"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/orderreceive.tt:293
-#, fuzzy
 msgid "{budget_description} (Inactive)"
-msgstr "預算 '{budget_period_description}' 已關閉"
+msgstr "{budget_description} (非現行)"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/parcel.tt:19
 #, perl-brace-format
@@ -7613,32 +7613,28 @@ msgid "Unknown"
 msgstr "未知的"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:923
-#, fuzzy
 msgid "Child"
-msgstr "智利"
+msgstr "孩童"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:925
 msgid "Adult"
-msgstr ""
+msgstr "成人"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:927
 msgid "Staff"
-msgstr ""
+msgstr "館員"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:929
-#, fuzzy
 msgid "Organization"
-msgstr "在地化"
+msgstr "組織"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:931
-#, fuzzy
 msgid "Professional"
-msgstr "撞擊"
+msgstr "專業的"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:933
-#, fuzzy
 msgid "Statistical"
-msgstr "統計1"
+msgstr "統計"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:1375
 msgctxt "patron restriction created on"
@@ -7770,9 +7766,9 @@ msgid "Patron lists"
 msgstr "讀者清單"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/patron_lists/list.tt:48
-#, fuzzy, perl-brace-format
+#, perl-brace-format
 msgid "Add patrons to '{patron_list_name}'"
-msgstr "修改城市'{城市}'"
+msgstr "將讀者加入到 '{patron_list_name}'"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/patroncards/edit-batch.tt:10
 msgid "Edit patron card batch"
@@ -7985,7 +7981,7 @@ msgstr "從 SQL 建立"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/guided_reports_start.tt:41
 #, perl-brace-format
 msgid "Show report {reportname} ({id})"
-msgstr ""
+msgstr "顯示報告 {reportname} ({id})"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/guided_reports_start.tt:42
 msgid "SQL view"
@@ -9086,9 +9082,8 @@ msgid "MARC view for: {title}"
 msgstr "MARC 視圖: {title}"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-account-pay-error.tt:8
-#, fuzzy
 msgid "Your payment"
-msgstr "您的書目清單"
+msgstr "您的付款"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-account.tt:17
 msgid "Your charges"
@@ -9187,7 +9182,7 @@ msgstr "其他:"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:816
 #, perl-brace-format
 msgid "{renewals_left} of {renewals_allowed} renewals remaining"
-msgstr ""
+msgstr "{renewals_left} 剩餘的 {renewals_allowed} 續借次數"
 
 #~ msgid "Biblioitem number"
 #~ msgstr "書目館藏號"
