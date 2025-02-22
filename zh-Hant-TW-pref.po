@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 24.11.01.000\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:37-0300\n"
-"PO-Revision-Date: 2025-02-01 03:56+0000\n"
+"PO-Revision-Date: 2025-02-23 03:05+0000\n"
 "Last-Translator: Saralin <c108126114@nkust.edu.tw>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: zh-Hant-TW\n"
@@ -475,12 +475,12 @@ msgstr "acquisitions.pref#EmailPurchaseSuggestions# 無"
 # Acquisitions > Policy > MarcFieldsToOrder
 # Acquisitions > Policy
 msgid "acquisitions.pref#MarcFieldsToOrder# <p>For example:<br/>price: 947$a|947$c<br/>quantity: 969$h<br/>budget_code: 922$a</p>"
-msgstr "acquisitions.pref#MarcFieldsToOrder# <p>例如:<br/>價格：947$a|947$c<br/>數量:969$h<br/>budget_code:922$a</p>"
+msgstr "<p>例如:<br/>價格: 947$a|947$c<br/>數量: 969$h<br/>預算_碼: 922$a</p>"
 
 # Acquisitions > Policy > MarcFieldsToOrder
 # Acquisitions > Policy
 msgid "acquisitions.pref#MarcFieldsToOrder# <p>You can use the following fields: price, replacementprice, quantity, budget_code, discount, sort1, sort2</p>"
-msgstr "acquisitions.pref#MarcFieldsToOrder# <p>您可以使用下列段: price, replacementprice, quantity, budget_code, discount, sort1, sort2</p>"
+msgstr "<p>您可以使用下列段: 價格, 替代價格, 數量, 預算代碼, 折扣, 排序1, 排序2</p>"
 
 # Acquisitions > Policy > MarcFieldsToOrder
 # Acquisitions > Policy
@@ -490,11 +490,11 @@ msgstr "設定來自待匯入檔案MARC記錄新訂單的匹配值。"
 # Acquisitions > Policy > MarcItemFieldsToOrder
 # Acquisitions > Policy
 msgid "acquisitions.pref#MarcItemFieldsToOrder# <br/>For example:<br/>holdingbranch: 975$b<br/>itype: 975$9|975$z"
-msgstr "acquisitions.pref#MarcItemFieldsToOrder# <br/>例如:<br/>holdingbranch: 975$b<br/>itype: 975$9|975$z"
+msgstr "<br/>例如:<br/>holdingbranch: 975$b<br/>i 型: 975$9|975$z"
 
 # Acquisitions > Policy > MarcItemFieldsToOrder
 msgid "acquisitions.pref#MarcItemFieldsToOrder# <p>If a field is missing or not mapped, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=MarcFieldsToOrder\">MarcFieldsToOrder</a> will be checked and used for that field (except quantity).</p>"
-msgstr "acquisitions.pref#MarcItemFieldsToOrder# <p>如果某個段遺失或未映射，<a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=MarcFieldsToOrder\">MarcFieldsToOrder</a> 將被檢查並用於該段 (數量除外).</p>"
+msgstr "<p> 如果段遺漏或未對應, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=MarcFieldsToOrder\">MarcFieldsToOrder</a>將會檢查並使用該段 (數量除外).</p>"
 
 # Acquisitions > Policy > MarcItemFieldsToOrder
 # Acquisitions > Policy
@@ -504,7 +504,7 @@ msgstr "從暫存檔案的MARC記錄中新增對映至新館藏記錄的值。"
 # Acquisitions > Policy > MarcItemFieldsToOrder
 # Acquisitions > Policy
 msgid "acquisitions.pref#MarcItemFieldsToOrder# You can use the following fields: homebranch, holdingbranch, itype, nonpublic_note, public_note, loc, ccode, notforloan, uri, copyno, price, replacementprice, itemcallnumber, coded_location_qualifier, barcode, and enumchron. Special fields: quantity and budget_code"
-msgstr "acquisitions.pref#MarcItemFieldsToOrder# 您可以使用以下段: homebranch, holdingbranch, itype, nonpublic_note, public_note, loc, ccode, notforloan, uri, copyno, price, replacementprice, itemcallnumber, coded_loan, uri, copyno, price, replacementprice, itemcallnumber, coded_loan, uri, fier, bar特殊段: 數量和 預算_代碼"
+msgstr "您可使用以下的段:homebranch, holdingbranch, i 型, 非公開_註明, 公開_註明, loc, ccode, notforloan, uri, copyno, 價格, replacementprice 與 itemcallnumber. 特別段: 數量 與 預算_代碼"
 
 # Acquisitions > Printing > OrderPdfFormat
 # Acquisitions > Printing
@@ -514,7 +514,7 @@ msgstr "停用"
 # Acquisitions > Printing > OrderPdfFormat
 # Acquisitions > Printing
 msgid "acquisitions.pref#MarcOrderingAutomation# Enable"
-msgstr "使能夠"
+msgstr "啟用"
 
 # Acquisitions > Policy > MarcFieldsToOrder
 # Acquisitions > Policy
@@ -999,7 +999,7 @@ msgstr "是的"
 # Administration > Login options > AutoLocation
 # Administration > Login options
 msgid "admin.pref#JobsNotificationMethod# STOMP"
-msgstr "踐踏"
+msgstr "踩踏"
 
 # Administration > Login options > AutoLocation
 # Administration > Login options
@@ -1008,7 +1008,7 @@ msgstr "使用 "
 
 # Administration > Jobs > JobsNotificationMethod
 msgid "admin.pref#JobsNotificationMethod# as the preferred job worker notification method. STOMP (default) requires RabbitMQ running. Polling will be used as a fallback if RabbitMQ is not accessible."
-msgstr "作為偏好的工作者通知方法. STOMP (預設) 需要執行 RabbitMQ. 如果 RabbitMQ 無法訪問，則將使用輪詢作為後備."
+msgstr "作為偏好的工作者通知方法. STOMP (預設) 需要執行 RabbitMQ. 如果無法存取 RabbitMQ，則會使用輪詢作為後備."
 
 # Administration > Login options > AutoLocation
 # Administration > Login options
@@ -1117,7 +1117,7 @@ msgstr "不"
 
 # Administration > Login options > StaffLoginLibraryBasedOnIP
 msgid "admin.pref#StaffLoginLibraryBasedOnIP# Note: If IPs overlap, the first found match will be used."
-msgstr "注意: 如果 IP 重疊, 則將使用第一個找到的匹配項."
+msgstr "注意: 如果 IP 重疊，則將使用第一個找到的匹配項."
 
 # Administration > Login options > StaffLoginLibraryBasedOnIP
 msgid "admin.pref#StaffLoginLibraryBasedOnIP# Set logged in library for staff by matching their current IP to the library configuration: "
@@ -1126,7 +1126,7 @@ msgstr "透過將館員目前 IP 與圖書館設定進行配對來設定館員�
 # OPAC > Suggestions > AnonSuggestions
 # OPAC > Privacy
 msgid "admin.pref#StaffLoginLibraryBasedOnIP# This setting will be overridden by <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=StaffLoginRestrictLibraryByIP\">StaffLoginRestrictLibraryByIP</a> system preference. In the event of multiple libraries with matching IPs, branchcode (alphabetically) will be the tie breaker."
-msgstr "此設定將被<a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=StaffLoginRestrictLibraryByIP\">StaffLoginRestrictLibraryByIP</a>系統偏好設定覆蓋. 如果有多個圖書館具有匹配的 IP，則分館代碼 (按字母順序) 將成為決勝因素."
+msgstr "此設定將被<a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=StaffLoginRestrictLibraryByIP\">StaffLoginRestrictLibraryByIP</a> 系統偏好設定覆蓋. 如果有多個圖書館具有匹配的 IP，則分館代碼 (按字母順序) 將成為決勝因素."
 
 # Administration > Login options > AutoLocation
 # Administration > Login options
@@ -1140,7 +1140,7 @@ msgstr "<a href=\"/cgi-bin/koha/admin/branches.pl\">連結至圖書館管理</a>
 
 # Administration > Login options > StaffLoginRestrictLibraryByIP
 msgid "admin.pref#StaffLoginRestrictLibraryByIP# Limit the libraries staff can select at login to those where their computer's IP address is within the library's specified range or to libraries without an IP restriction: "
-msgstr "將圖書館館員登入時可選擇的權限限制為電腦 IP 位址在圖書館指定範圍內的圖書館或沒有 IP 限制的圖書館: "
+msgstr "將館員登入時可選擇的圖書館限制為電腦 IP 位址在圖書館指定範圍內的圖書館，或是沒有 IP 限制的圖書館: "
 
 # Administration > Login options > SessionRestrictionByIP
 # Administration > Login options
@@ -1418,7 +1418,7 @@ msgstr "閒置秒數到後，將會自動登出使用者："
 # Administration > Interface options > virtualshelves
 # Administration > Interface options
 msgid "admin.pref#virtualshelves# Allow staff and patrons to create and view saved lists of bibliographic records: "
-msgstr "允許館員和讀者建立和查看已儲存的書目記錄清單: "
+msgstr "允許館員與讀者建立和查看已儲存的書目記錄清單: "
 
 # Administration > Interface options > virtualshelves
 # Administration > Interface options
@@ -2253,7 +2253,7 @@ msgstr "顯示："
 # Cataloging > Record structure > NewItemsDefaultLocation
 # Cataloging > Record structure
 msgid "cataloguing.pref#NewItemsDefaultLocation# (should be a <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOC\">location code</a>, or blank to disable)."
-msgstr "(應為 <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOC\">位置代碼</a>，或留空以停用)."
+msgstr "(應為 <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOC\">位置代碼</a>, 或留空以停用)."
 
 # Cataloging > Record structure > NewItemsDefaultLocation
 # Cataloging > Record structure
@@ -2287,7 +2287,7 @@ msgstr "(不用時保持空白。設定範圍如 <code>192.168.</code>。)"
 
 # Cataloging > Display > OpacSuppression
 msgid "cataloguing.pref#OpacSuppression# <br /> A custom message can be shown on the redirect page for suppressed bibliographic records by creating an <a href='/cgi-bin/koha/tools/additional-contents.pl?category=html_customizations'>HTML customization</a> in the OpacSuppressionMessage region."
-msgstr "<br /> 透過建立<a href='/cgi-bin/koha/tools/additional-contents.pl?category=html_customizations'>HTML 自訂</a>，可以在被屏蔽的書目記錄的重定向頁面上顯示自訂訊息</a> 在 OpacSuppressionMessage 區域."
+msgstr "<br /> 透過在 OpacSuppressionMessage 區域中建立 <a href='/cgi-bin/koha/tools/additional-contents.pl?category=html_customizations'>HTML 自訂</a>，可以在抑制書目記錄的重定向頁面上顯示自訂訊息."
 
 # Cataloging > Display > OpacSuppression
 # Cataloging > Display
@@ -3150,7 +3150,7 @@ msgstr "這允許對這些館藏進行自助借出."
 # Circulation > Checkout policy > AllowItemsOnHoldCheckoutSIP
 # Circulation > Checkout policy
 msgid "circulation.pref#AllowItemsOnLoanCheckoutSIP# checkouts of items already checked out to someone else via SIP checkout messages."
-msgstr "透過 SIP 借出訊息將借出已借給其他人的館藏."
+msgstr "透過 SIP 借出訊息借出已經借給其他人的館藏."
 
 # Circulation > Checkout policy > AllowMultipleIssuesOnABiblio
 # Circulation > Checkout policy
@@ -3294,7 +3294,7 @@ msgstr "不"
 
 # Circulation > Checkout policy > AlwaysLoadCheckoutsTable
 msgid "circulation.pref#AlwaysLoadCheckoutsTable# always load the checkouts table immediately on opening the patron account in the staff interface."
-msgstr "在館員介面開啟讀者帳戶時始終立即載入借出表."
+msgstr "在館員介面開啟讀者帳戶時總是立即載入借出表."
 
 # Circulation > Article requests > ArticleRequests
 # Circulation > Article requests
@@ -3472,7 +3472,7 @@ msgstr "支援以下文章請求格式:"
 # Circulation > Return claims > ClaimReturnedLostValue
 # Circulation > Return claims
 msgid "circulation.pref#AutoClaimReturnStatusOnCheckin# Automatically resolve the claim and change the resolution to the <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=RETURN_CLAIM_RESOLUTION\">RETURN_CLAIM_RESOLUTION</a> authorized value"
-msgstr "自動解決索賠並將解決方案更改為 <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=RETURN_CLAIM_RESOLUTION\">RETURN_CLAIM_RESOLUTION</a> 容許值"
+msgstr "自動解決索賠並將解決方案更改為<a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=RETURN_CLAIM_RESOLUTION\">返還_索賠_解決</a>容許值"
 
 # Circulation > Return claims > ClaimReturnedChargeFee
 # Circulation > Return claims
