@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 24.05.06.000\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-12-19 03:09+0000\n"
-"PO-Revision-Date: 2025-02-23 03:09+0000\n"
+"PO-Revision-Date: 2025-02-25 04:10+0000\n"
 "Last-Translator: Jan Mark Koopmans <j.m.koopmans@saxion.nl>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: nl-NL\n"
@@ -2574,7 +2574,7 @@ msgstr "Sluit venster"
 #: koha-tmpl/intranet-tmpl/prog/en/includes/auth-two-factor.inc:4
 #, c-format
 msgid "We recommend cloud-based mobile authenticator apps such as Authy, Duo Mobile, and LastPass. They can restore access if you lose your hardware device."
-msgstr "We raden cloudgebaseerde mobiele authenticator-apps aan, zoals Authy, Duo Mobile en LastPass. Ze kunnen de toegang herstellen als je je hardware-apparaat kwijtraakt."
+msgstr "We raden cloudgebaseerde mobiele authenticator-apps aan, zoals Authy, Duo Mobile en LastPass, Google Authenticator. Ze kunnen de toegang herstellen als je je hardware-apparaat kwijtraakt."
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/auth-two-factor.inc:5
 #, c-format
@@ -3920,9 +3920,9 @@ msgid "Titles imported"
 msgstr "Exemplaren toegevoegd"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/import_from_kbart_file.inc:23
-#, fuzzy, c-format
+#, c-format
 msgid "Duplicates found"
-msgstr "Dupliceer "
+msgstr "Duplicaten gevonden"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/import_from_kbart_file.inc:27
 #, fuzzy, c-format
@@ -3935,9 +3935,9 @@ msgid "Package"
 msgstr "Zoek pakket"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/import_from_kbart_file.inc:59
-#, fuzzy, c-format
+#, c-format
 msgid "already exists and was not created."
-msgstr "Bibliotheek bestaat al en kan niet gewijzigd worden!"
+msgstr "bestaat al en is niet aangemaakt."
 
 #. For the first occurrence,
 #. %1$s:  m.title_id | html 
@@ -3954,9 +3954,9 @@ msgstr ""
 
 #. %1$s:  m.error_message | html 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/import_from_kbart_file.inc:63
-#, fuzzy, c-format
+#, c-format
 msgid "failed to import with the following error: %s"
-msgstr "Samenvoeging mislukt! De volgende fout werd gemeld: %s."
+msgstr "het importeren is mislukt! De volgende fout werd gemeld: %s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/import_from_kbart_file.inc:65
 #, c-format
@@ -4433,9 +4433,9 @@ msgid "The budget is locked, fund creation is not possible."
 msgstr "Budget is vergrendeld, fonds aanmaken niet mogelijk."
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/blocking_errors.inc:25
-#, fuzzy, c-format
+#, c-format
 msgid "Necessary Elasticsearch packages are not installed on your server. Please contact your server admin if you wish to configure Elasticsearch."
-msgstr "Noodzakelijke Elasticsearch onderdelen zijn niet geïnstalleerd op de server. Neem contact op met de serverbeheerder voor configuratie van Elasticsearch"
+msgstr "Noodzakelijke Elasticsearch onderdelen zijn niet geïnstalleerd op de server. Neem contact op met de serverbeheerder voor configuratie van Elasticsearch."
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/blocking_errors.inc:27
 #, c-format
@@ -5090,9 +5090,8 @@ msgstr "Nieuw catalogusprobleem"
 
 #. A
 #: koha-tmpl/intranet-tmpl/prog/en/includes/cat-toolbar.inc:46
-#, fuzzy
 msgid "This record is locked"
-msgstr "Dit record is in gebruik "
+msgstr "Dit record is vergrendeld"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/cat-toolbar.inc:57
 #, c-format
@@ -5431,7 +5430,7 @@ msgstr "Zoek in index"
 #: koha-tmpl/intranet-tmpl/prog/en/includes/catalogue/itemsearch_item.csv.inc:1
 #, fuzzy, c-format
 msgid "%s %s %s %s %s %s %s %s %s \"%s %sby %s%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s%s%s\" "
-msgstr "%s %s %s %s %s %s %s %s %s \"%s %sby %s%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s%s%s\" "
+msgstr "%s %s %s %s %s %s %s %s %s \"%s %sby %s%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s%s%s\" "
 
 #. %1$s:  IF ( Koha.Preference( 'marcflavour' ) == 'UNIMARC' && biblio.author ) 
 #. %2$s:  END 
@@ -6830,15 +6829,15 @@ msgstr "Categorie: "
 
 #. %1$s:  Branches.GetName( patron.branchcode ) | html 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/circ-menu.inc:144
-#, fuzzy, c-format
+#, c-format
 msgid "Home library: %s "
-msgstr "Thuisbibliotheek: %s"
+msgstr "Thuisbibliotheek: %s "
 
 #. %1$s:  patron.borrowernumber | html 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/circ-menu.inc:147
-#, fuzzy, c-format
+#, c-format
 msgid "Borrowernumber: %s "
-msgstr "Lenernummer: %s"
+msgstr "Lenernummer: %s "
 
 #. %1$s:  patron.updated_on | $KohaDates with_hours => 1 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/circ-menu.inc:151
@@ -9858,9 +9857,9 @@ msgstr "Maak analytics"
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:78
 #: koha-tmpl/intranet-tmpl/prog/en/includes/item-status.inc:22
-#, fuzzy, c-format
+#, c-format
 msgid "Currently in local use by %s"
-msgstr "Momenteel lokaal in gebruik %s "
+msgstr "Momenteel lokaal in gebruik door %s"
 
 #. For the first occurrence,
 #. SCRIPT
@@ -9877,9 +9876,9 @@ msgstr "Beschadigd"
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:78
 #: koha-tmpl/intranet-tmpl/prog/en/includes/item-status.inc:80
-#, fuzzy, c-format
+#, c-format
 msgid "Hold for: %s"
-msgstr "Aanvraag voor:"
+msgstr "Aanvraag voor:%s"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:78
@@ -10664,9 +10663,9 @@ msgstr "Zoek"
 
 #. %1$s:  checkout.date_due | $KohaDates 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/item-status.inc:26
-#, fuzzy, c-format
+#, c-format
 msgid "Due: %s"
-msgstr "Dewey: %s "
+msgstr "Verwacht: %s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/item-status.inc:68
 #, fuzzy, c-format
@@ -10676,16 +10675,16 @@ msgstr "Wachtende aanvragen"
 #. %1$s:  Branches.GetName(hold.get_column('branchcode')) | html 
 #. %2$s:  hold.waitingdate | $KohaDates 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/item-status.inc:75
-#, fuzzy, c-format
+#, c-format
 msgid "Waiting at %s since %s."
-msgstr "Staat klaar bij %s per %s"
+msgstr "Staat klaar bij %s sinds %s."
 
 #. %1$s:  hold.reservedate | $KohaDates 
 #. %2$s:  Branches.GetName(hold.get_column('branchcode')) | html 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/item-status.inc:77
-#, fuzzy, c-format
+#, c-format
 msgid "Item-level hold (placed %s) for delivery at %s."
-msgstr "Item reservering geforceerd vanuit OPAC %s %s "
+msgstr "Reservering exemplaar (geplaatst %s) voor levering naar %s."
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/item-status.inc:94
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/neworderempty.tt:503
@@ -11195,9 +11194,9 @@ msgid "Mana search fails with the code: %s "
 msgstr "Mana zoekactie fout met code: %s "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/member-alt-address-style.inc:6
-#, fuzzy, c-format
+#, c-format
 msgid "Alternate address "
-msgstr "Alternatief adres"
+msgstr "Alternatief adres "
 
 #. For the first occurrence,
 #. %1$s:  END 
@@ -11297,9 +11296,9 @@ msgid "%s Contact note: "
 msgstr "%s Notitie bij contactpersoon: "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/member-alt-contact-style.inc:5
-#, fuzzy, c-format
+#, c-format
 msgid "Alternate contact "
-msgstr "Alternatief contactpersoon"
+msgstr "Alternatief contactpersoon "
 
 #. For the first occurrence,
 #. %1$s:  END 
@@ -11318,9 +11317,9 @@ msgid "%s First name: "
 msgstr "%s Voornaam: "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/member-main-address-style.inc:6
-#, fuzzy, c-format
+#, c-format
 msgid "Main address "
-msgstr "Huisadres"
+msgstr "Huisadres "
 
 #. INPUT type=text name=searchmember
 #: koha-tmpl/intranet-tmpl/prog/en/includes/member-search-box.inc:18
@@ -11598,9 +11597,9 @@ msgid "Patron notice: "
 msgstr "Lenerbericht gestuurd: "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/members-toolbar.inc:169
-#, fuzzy, c-format
+#, c-format
 msgid "Select notice"
-msgstr "Kies bericht:"
+msgstr "Kies bericht"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/members-toolbar.inc:178
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/editor.tt:193
@@ -11609,9 +11608,9 @@ msgid "Subject:"
 msgstr "Onderwerp:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/members-toolbar.inc:182
-#, fuzzy, c-format
+#, c-format
 msgid "Body:"
-msgstr "Inhoud"
+msgstr "Inhoud:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/members-toolbar.inc:192
 #: koha-tmpl/intranet-tmpl/prog/en/includes/modals/cataloguing_create_av.inc:37
@@ -12505,9 +12504,9 @@ msgstr "Kosten geborgden (%s)"
 
 #. %1$s:  bookings_count || 0 | html 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patron-detail-tabs.inc:34
-#, fuzzy, c-format
+#, c-format
 msgid "Bookings (%s)"
-msgstr "Boekingen ("
+msgstr "Boekingen (%s)"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patron-detail-tabs.inc:53
 #: koha-tmpl/intranet-tmpl/prog/en/includes/serials-menu.inc:19
@@ -13207,9 +13206,9 @@ msgid "Patron has ITEMS OVERDUE "
 msgstr "Lener heeft TE LATE UITLENINGEN "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patron_messages.inc:104
-#, fuzzy, c-format
+#, c-format
 msgid "See highlighted items below "
-msgstr "Zie gemarkeerde exemplaren hieronder"
+msgstr "Zie gemarkeerde exemplaren hieronder "
 
 #. %1$s:  return_claims.count | html 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patron_messages.inc:110
@@ -14042,9 +14041,9 @@ msgid "Edit catalog (Modify bibliographic/holdings data) "
 msgstr "Bewerk catalogus (Wijzig bibliografische of bezitsgegevens) "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/permissions.inc:351
-#, fuzzy, c-format
+#, c-format
 msgid "Edit locked records "
-msgstr "Bewerk record"
+msgstr "Bewerk vergrendelde records "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/permissions.inc:356
 #, fuzzy, c-format
@@ -19097,7 +19096,7 @@ msgstr "Aanvraag geannuleerd"
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/includes/validator-strings.inc:2
 msgid "Please add amount in valid format: 0.00"
-msgstr "Voer bedrag in in geldig format: 0.00"
+msgstr "Voeg bedrag toe in geldig format: 0.00"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/includes/validator-strings.inc:2
@@ -27841,9 +27840,9 @@ msgid "Manage rules for automatically matching MARC records during record import
 msgstr "Beheer regels voor automatisch matchen van MARC records bij het importeren"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/admin-home.tt:203
-#, fuzzy, c-format
+#, c-format
 msgid "Define record sources to import from"
-msgstr "Selecteer te exporteren records "
+msgstr "Definieer de bronnen voor het importeren van records"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/admin-home.tt:207
 #, c-format
@@ -29460,9 +29459,9 @@ msgstr "Nieuwe categorie"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authorised_values.tt:121
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authorised_values.tt:220
-#, fuzzy, c-format
+#, c-format
 msgid "Edit category"
-msgstr "met categorie "
+msgstr "Bewerk categorie"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authorised_values.tt:126
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authorised_values.tt:234
@@ -29481,9 +29480,9 @@ msgstr "OPMERKING:"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authorised_values.tt:142
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authorised_values.tt:153
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authorised_values.tt:155
-#, fuzzy, c-format
+#, c-format
 msgid "Restrict value to numbers only"
-msgstr "Beperk toegang tot: "
+msgstr "Beperk de waarde tot alleen getallen"
 
 #. INPUT type=text name=authorised_value
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authorised_values.tt:175
@@ -29666,9 +29665,8 @@ msgstr "Deze geautoriseerde waarde verwijderen?"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authorised_values.tt:406
-#, fuzzy
 msgid "Authorised value should be numeric."
-msgstr "Geautoriseerde waardencategorie"
+msgstr "Geautoriseerde waarden moeten numeriek zijn."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authorised_values.tt:451
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authorised_values.tt:453
@@ -30982,9 +30980,9 @@ msgid "Initial float: "
 msgstr "Starthoeveelheid kassa: "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/cash_registers.tt:164
-#, fuzzy, c-format
+#, c-format
 msgid "Filter by library:"
-msgstr "Filter op bibliotheek"
+msgstr "Filter op bibliotheek:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/cash_registers.tt:176
 #: koha-tmpl/intranet-tmpl/prog/en/modules/auth.tt:184
@@ -36356,9 +36354,9 @@ msgstr "Zoeken verhoogt weging van veld(en)relevantie"
 #. %8$s:  CASE 'biblios' 
 #. %9$s:  WRAPPER tab_item tabname= "mapping_biblios" 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:119
-#, fuzzy, c-format
+#, c-format
 msgid "%s %s %s %s Search fields %s %s %s %s %s "
-msgstr "%s %s %s Zoekvelden %s %s %s %s %s "
+msgstr "%s %s %s %s Zoekvelden %s %s %s %s %s "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:142
 #, c-format
@@ -36468,9 +36466,9 @@ msgid "Facet order"
 msgstr "Facetvolgorde"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:496
-#, fuzzy, c-format
+#, c-format
 msgid "Drag and drop rows to change the order"
-msgstr "Je kunt de subvelden slepen en neerzetten om de volgorde te wijzigen."
+msgstr "Je kunt de rijen slepen en neerzetten om de volgorde te wijzigen"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/searchengine/elasticsearch/mappings.tt:588
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/viewlog.tt:154
@@ -40314,9 +40312,9 @@ msgstr "Uitgegeven op (tekst)"
 
 #. %1$s:  PROCESS acq_status myvar=acq_status 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/detail.tt:496
-#, fuzzy, c-format
+#, c-format
 msgid "This bibliographic record has acquisition status: %s "
-msgstr "Voeg nieuwe bibliografische records toe aan dit framework: "
+msgstr "Dit bibliografische record heeft bestelstatus: %s "
 
 #. TH
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/detail.tt:511
@@ -40635,9 +40633,8 @@ msgstr "Verwijder uit bundel"
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/detail.tt:1039
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/concerns.tt:82
-#, fuzzy
 msgid "Assigned to: "
-msgstr "Assistent:"
+msgstr "Toegewezen aan: "
 
 #. For the first occurrence,
 #. SCRIPT
@@ -42652,9 +42649,9 @@ msgstr "Inclusief bestelde"
 
 #. %1$s:  st.lib | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/concerns.tt:48
-#, fuzzy, c-format
+#, c-format
 msgid "Filter %s"
-msgstr "Filters"
+msgstr "Filter %s"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/concerns.tt:82
@@ -42664,9 +42661,8 @@ msgstr "Filter: "
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/concerns.tt:82
-#, fuzzy
 msgid "Filter resolved"
-msgstr "Filter resultaten:"
+msgstr "Filter afgehandelde"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/concerns.tt:82
@@ -43046,14 +43042,14 @@ msgid "Attach an item %s to %s%s"
 msgstr "Koppel exemplaar %s aan %s%s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/moveitem.tt:50
-#, fuzzy, c-format
+#, c-format
 msgid "ERROR: Unable to create the new item."
-msgstr "%sFOUT: Kan het nieuwe item niet maken."
+msgstr "FOUT: Kan het nieuwe exemplaar niet maken."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/moveitem.tt:52
-#, fuzzy, c-format
+#, c-format
 msgid "ERROR: Unable to get the item."
-msgstr "%s %sFOUT: Kan het exemplaar niet ophalen."
+msgstr "FOUT: Kan het exemplaar niet ophalen."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/moveitem.tt:57
 #, c-format
@@ -43495,19 +43491,19 @@ msgid "Cancel notification"
 msgstr "Annuleer notificatie"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/branchtransfers.tt:83
-#, fuzzy, c-format
+#, c-format
 msgid "Hold found:"
-msgstr "Aanvraag gevonden: "
+msgstr "Aanvraag gevonden:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/branchtransfers.tt:85
-#, fuzzy, c-format
+#, c-format
 msgid "Hold found (item is already waiting):"
-msgstr "Aanvraag gevonden (exemplaar wacht reeds): "
+msgstr "Aanvraag gevonden (exemplaar wacht reeds):"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/branchtransfers.tt:87
-#, fuzzy, c-format
+#, c-format
 msgid "Hold found (item is waiting and in transit):"
-msgstr "Aanvraag gevonden (exemplaar wacht reeds): "
+msgstr "Aanvraag gevonden (exemplaar wacht reeds en onderweg):"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/branchtransfers.tt:98
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:648
@@ -43539,21 +43535,21 @@ msgstr "Leneradres is twijfelachtig"
 
 #. %1$s:  Branches.GetName( hold.branchcode ) | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/branchtransfers.tt:121
-#, fuzzy, c-format
+#, c-format
 msgid "Transfer to: %s"
-msgstr "Versturen naar: "
+msgstr "Versturen naar: %s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/branchtransfers.tt:137
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/branchtransfers.tt:157
-#, fuzzy, c-format
+#, c-format
 msgid "Cancel hold and attempt transfer"
-msgstr "Annuleer aanvraag en probeer te versturen:"
+msgstr "Annuleer aanvraag en probeer te versturen"
 
 #. %1$s:  Branches.GetName( hold.branchcode ) | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/branchtransfers.tt:141
-#, fuzzy, c-format
+#, c-format
 msgid "Transfer to %s"
-msgstr "Versturen naar: "
+msgstr "Versturen naar: %s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/branchtransfers.tt:167
 #, fuzzy, c-format
@@ -44477,9 +44473,9 @@ msgid "This patron has waiting holds"
 msgstr "Deze lener bestaat niet. "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:977
-#, fuzzy, c-format
+#, c-format
 msgid "This patron has waiting holds that are available for checkout "
-msgstr "Lener heeft dit item geboekt voor uitlening op %s "
+msgstr "Deze lener heeft aanvragen klaarstaan voor uitlening "
 
 #. %1$s:  IF rule.itemtype 
 #. %2$s:  ItemTypes.GetDescription( rule.itemtype ) | html 
@@ -46303,9 +46299,9 @@ msgstr "Aanvraag gevonden: "
 #. %1$s:  SWITCH patron.primary_contact_method 
 #. %2$s:  CASE 'phone' 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:856
-#, fuzzy, c-format
+#, c-format
 msgid "Main contact method: %s %s "
-msgstr "Belangrijkste manier voor contact: "
+msgstr "Belangrijkste contactmogelijkheid: %s %s "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:859
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:861
@@ -47792,9 +47788,9 @@ msgid "The patron ID you entered is invalid."
 msgstr "Het primaire e-mailadres is ongeldig."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/ill/ill-requests.tt:143
-#, fuzzy, c-format
+#, c-format
 msgid "The bibliographic record ID you entered is invalid."
-msgstr "Batch aanpassing bibliografische records"
+msgstr "ID van het bibliografische record is ongeldig."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/ill/ill-requests.tt:155
 #, c-format
@@ -48087,9 +48083,9 @@ msgstr "Het gevraagde bericht is NIET in de wachtrij voor verzending gezet door 
 
 #. %1$s:  request.id_prefix _ request.illrequest_id | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/ill/ill-requests.tt:565
-#, fuzzy, c-format
+#, c-format
 msgid "Manage ILL request %s"
-msgstr "Beheer ILL aanvraag"
+msgstr "Beheer ILL aanvraag %s"
 
 #. A
 #: koha-tmpl/intranet-tmpl/prog/en/modules/ill/ill-requests.tt:567
@@ -48864,9 +48860,9 @@ msgstr "Update fouten :"
 #. %1$s:  e.error | $raw 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/installer/step3.tt:428
 #: koha-tmpl/intranet-tmpl/prog/en/modules/installer/step3.tt:447
-#, fuzzy, c-format
+#, c-format
 msgid "ERROR: %s "
-msgstr "FOUT: %s %s %s"
+msgstr "FOUT: %s "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/installer/step3.tt:437
 #, c-format
@@ -52231,9 +52227,9 @@ msgstr "Lenerrecords bijwerken"
 #. %15$s:  END 
 #. %16$s:  WRAPPER accordion_panel panel_id="panel-${pm.borrowernumber}" 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/members-update.tt:117
-#, fuzzy, c-format
+#, c-format
 msgid "%s %s %s %s %s %s %s%s, %s%s - %s (%s) (%s) - Requested on %s %s %s "
-msgstr "%s%s, %s%s - %s (%s) (%s) - Aangevraagd op %s"
+msgstr "%s %s %s %s %s %s %s%s, %s%s - %s (%s) (%s) - Aangevraagd op %s %s %s "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/members-update.tt:130
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reviews/reviewswaiting.tt:112
@@ -57290,9 +57286,9 @@ msgid "Select which authorized value category the user will choose from."
 msgstr "Selecteer uit welke categorie met geautoriseerde waarden de gebruiker mag kiezen."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/guided_reports_start.tt:1522
-#, fuzzy, c-format
+#, c-format
 msgid "Parameter options:"
-msgstr "Runtime parameter opties"
+msgstr "Parameter opties:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/guided_reports_start.tt:1525
 #, fuzzy, c-format
@@ -57305,9 +57301,9 @@ msgid "- Query expression should use ="
 msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/guided_reports_start.tt:1531
-#, fuzzy, c-format
+#, c-format
 msgid "Include option for all"
-msgstr "wiens verloopdatum valt voor:"
+msgstr "Optie voor iedereen opnemen"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/guided_reports_start.tt:1532
 #, c-format
@@ -58088,9 +58084,9 @@ msgid "Patron exceeded the number of concurrent holds for this record"
 msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:192
-#, fuzzy, c-format
+#, c-format
 msgid "Patron reached daily holds limit"
-msgstr "Lenerpas is zoek."
+msgstr "Lener heeft dagelijks limiet voor aanvragen bereikt"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:194
 #, fuzzy, c-format
@@ -58157,9 +58153,9 @@ msgid "There are items available in the library"
 msgstr "Beschikbaar in de bibliotheek"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:218
-#, fuzzy, c-format
+#, c-format
 msgid "Error when placing hold"
-msgstr "Fout bij het parsen van de invoer."
+msgstr "Fout bij het aanvragen"
 
 #. %1$s:  INCLUDE 'biblio-title.inc' link = 1 
 #. %2$s:  IF biblio.author 
@@ -58315,7 +58311,7 @@ msgstr "Kan aanvraag niet plaatsen"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:480
 #, c-format
 msgid "%s cannot place a hold on any of these items."
-msgstr "%s kan geen aanvraag plaatsen op deze exemplaren."
+msgstr "%s kan geen aanvraag plaatsen voor deze exemplaren."
 
 #. %1$s:  INCLUDE 'patron-title.inc' patron => patron no_title => 1 no_cardnumber => 1 hide_patron_infos_if_needed => 1 
 #. %2$s:  maxreserves | html 
@@ -58395,13 +58391,13 @@ msgstr "heeft al een terugroeping geplaatst"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:500
 #, c-format
 msgid "Cannot place hold on some items"
-msgstr "Kan op sommige exemplaren geen aanvraag plaatsen"
+msgstr "Kan voor sommige exemplaren geen aanvraag plaatsen"
 
 #. %1$s:  INCLUDE 'patron-title.inc' patron => patron no_title => 1 no_cardnumber => 1 hide_patron_infos_if_needed => 1 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:502
 #, c-format
 msgid "%s cannot place holds on some of these title's items."
-msgstr "%s kan geen aanvraag plaatsen op enkele exemplaren van deze titel."
+msgstr "%s kan geen aanvraag plaatsen voor enkele exemplaren van deze titel."
 
 #. %1$s:  INCLUDE 'patron-title.inc' patron => patron no_title => 1 no_cardnumber => 1 hide_patron_infos_if_needed => 1 
 #. %2$s:  new_reserves_allowed | html 
@@ -58535,9 +58531,9 @@ msgid "Holds to place (count)"
 msgstr "Te plaatsen aanvragen (telling)"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:708
-#, fuzzy, c-format
+#, c-format
 msgid "Hold next available item from an item group "
-msgstr "Vraag eerst beschikbare exemplaar aan uit exemplaargroep %s "
+msgstr "Vraag eerst beschikbare exemplaar aan uit exemplaargroep "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:716
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:860
@@ -58556,9 +58552,9 @@ msgid "No holdable items in this item group."
 msgstr "Er zijn geen exemplaren in deze groep die aangevraagd kunnen worden."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:805
-#, fuzzy, c-format
+#, c-format
 msgid "Hold a specific item "
-msgstr "Plaats aanvraag op specifiek exemplaar %s "
+msgstr "Plaats aanvraag voor een specifiek exemplaar "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:831
 #, c-format
@@ -58766,9 +58762,8 @@ msgstr "Er zijn geen aanvragen voor deze titel. "
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:1494
-#, fuzzy
 msgid "- Please select a pickup location for the item"
-msgstr "Selecteer tenminste één exemplaar."
+msgstr "- Selecteer een afhaallocatie voor dit exemplaar"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:1494
@@ -58800,7 +58795,7 @@ msgstr "Deze exemplaren kunnen normaliter niet door deze lener aangevraagd worde
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:1494
 msgid "Place hold on this item?"
-msgstr "Plaats aanvraag op dit exemplaar?"
+msgstr "Plaats aanvraag voor dit exemplaar?"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:1494
@@ -59124,9 +59119,9 @@ msgstr "Zoekopdracht leverde geen resultaten op."
 
 #. %1$s:  count | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/serials/acqui-search-result.tt:22
-#, fuzzy, c-format
+#, c-format
 msgid "%s result(s) found"
-msgstr "%s resultaten gevonden %svoor "
+msgstr "%s resultaten gevonden"
 
 #. %1$s:  count | html 
 #. %2$s:  supplier | html 
@@ -59660,9 +59655,9 @@ msgid "Number of copies to be made of this item "
 msgstr "Aantal van dit exemplaar te maken kopieën "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-edit.tt:350
-#, fuzzy, c-format
+#, c-format
 msgid "Skip issues:"
-msgstr "Sla afleveringnummer over"
+msgstr "Afleveringen overslaan:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-edit.tt:359
 #, c-format
@@ -60816,9 +60811,9 @@ msgid "Subscription history"
 msgstr "Abonnementsgeschiedenis"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-history.tt:40
-#, fuzzy, c-format
+#, c-format
 msgid "Subscription history for "
-msgstr "Abonnementsgeschiedenis voor %s"
+msgstr "Abonnementsgeschiedenis voor "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-history.tt:47
 #, c-format
@@ -61019,9 +61014,9 @@ msgid "Subscriptions renewed."
 msgstr "Abonnementen verlengd."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-renew.tt:45
-#, fuzzy, c-format
+#, c-format
 msgid "Subscription renewal for: "
-msgstr "Abonnementsverlenging voor %s"
+msgstr "Abonnementsverlenging voor: "
 
 #. %1$s:  subscription.bibliotitle | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-renew.tt:64
@@ -64644,9 +64639,9 @@ msgstr "Titel (elke): "
 #. %1$s:  IF Koha.Preference('TranslateNotices') 
 #. %2$s:  END 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/letter.tt:733
-#, fuzzy, c-format
+#, c-format
 msgid "Apply format settings to all notices%s for this language%s:"
-msgstr "Er bestaat al een vertaling voor deze taal."
+msgstr "Pas opmaakinstellingen toe op alle mededelingen%s voor deze taal%s:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/letter.tt:735
 #, c-format
@@ -65364,9 +65359,9 @@ msgid "Address 2:"
 msgstr "Adres 2:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/modborrowers.tt:356
-#, fuzzy, c-format
+#, c-format
 msgid "Fax:"
-msgstr "Fax: "
+msgstr "Fax:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/modborrowers.tt:360
 #, c-format
@@ -67258,9 +67253,9 @@ msgid "Create restriction"
 msgstr "Nieuwe blokkering"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/viewlog.tt:149
-#, fuzzy, c-format
+#, c-format
 msgid "Modify restriction"
-msgstr "Leeftijdsbeperking %s."
+msgstr "Beperkingen aanpassen"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/viewlog.tt:150
 #, fuzzy, c-format
@@ -68034,9 +68029,9 @@ msgstr "\", \"dt_sortby\": %s\""
 #. %49$s: ~ To.json(action_block) | $raw ~
 #. %50$s: ~ END ~
 #: koha-tmpl/intranet-tmpl/prog/en/modules/virtualshelves/tables/shelves_results.tt:23
-#, fuzzy, c-format
+#, c-format
 msgid "\"%s, \"dt_created_on\": \"%s\", \"dt_modification_time\": \"%s\", \"dt_action\": \"%s\" }%s,%s %s ] } %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s%s%s%s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s "
-msgstr "%s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s%s%s %s %s %s %s %s [%%- span_start = '"
+msgstr "\"%s, \"dt_created_on\": \"%s\", \"dt_modification_time\": \"%s\", \"dt_action\": \"%s\" }%s,%s %s ] } %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s%s%s%s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s %s "
 
 #: koha-tmpl/intranet-tmpl/prog/en/xslt/compact.xsl:15
 #, c-format
