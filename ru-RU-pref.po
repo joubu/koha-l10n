@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 24.05.06.000\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:30-0300\n"
-"PO-Revision-Date: 2025-01-16 03:09+0000\n"
+"PO-Revision-Date: 2025-02-26 03:10+0000\n"
 "Last-Translator: \"Igor A. Sychev\" <Igor.A.Sychev@mail.ru>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: ru-RU\n"
@@ -482,15 +482,13 @@ msgstr "ничего"
 
 # Acquisitions > Policy > MarcFieldsToOrder
 # Acquisitions > Policy
-#, fuzzy
 msgid "acquisitions.pref#MarcFieldsToOrder# <p>For example:<br/>price: 947$a|947$c<br/>quantity: 969$h<br/>budget_code: 922$a</p>"
-msgstr "<br/>Например:<br/>цена: 947$a|947$c<br/>количество: 969$h<br/>код счета: 922$a"
+msgstr "<p>Например:<br/>цена: 947$a|947$c<br/>количество: 969$h<br/>код счета: 922$a</p>"
 
 # Acquisitions > Policy > MarcFieldsToOrder
 # Acquisitions > Policy
-#, fuzzy
 msgid "acquisitions.pref#MarcFieldsToOrder# <p>You can use the following fields: price, replacementprice, quantity, budget_code, discount, sort1, sort2</p>"
-msgstr "Вы можете использовать следующие поля: price, quantity, budget_code, discount, sort1, sort2"
+msgstr "<p>Вы можете использовать следующие поля: price, quantity, budget_code, discount, sort1, sort2</p>"
 
 # Acquisitions > Policy > MarcFieldsToOrder
 # Acquisitions > Policy
@@ -1115,7 +1113,7 @@ msgstr ""
 
 # Administration > Login options > StaffLoginLibraryBasedOnIP
 msgid "admin.pref#StaffLoginLibraryBasedOnIP# Set logged in library for staff by matching their current IP to the library configuration: "
-msgstr ""
+msgstr "Установите для сотрудников доступ к библиотеке, сопоставив их текущий IP-адрес с конфигурацией библиотеки: "
 
 # OPAC > Suggestions > AnonSuggestions
 # OPAC > Privacy
@@ -4090,9 +4088,8 @@ msgstr "<br>Оставьте это поле пустым, если вы не х
 
 # Circulation > Checkout policy > DefaultLongOverdueChargeValue
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverdueChargeValue# Charge a lost item to the patron's account when the <a href='/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOST'>LOST</a> value of the item changes to:"
-msgstr "Взимать плату за утерянный экземпляр со счета читателя, когда значение экземпляра УТЕРЯН экземпляра изменится на:"
+msgstr "Взимать плату за утерянный экземпляр со счета читателя, когда значение экземпляра <a href='/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOST'>УТЕРЯН</a> изменится на:"
 
 # Circulation > Checkout policy > DefaultLongOverdueLostValue
 # Circulation > Checkout policy
@@ -4199,9 +4196,8 @@ msgstr "<br>Установить список значений, разделен
 
 # Circulation > Checkout policy > DefaultLongOverdueSkipLostStatuses
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#DefaultLongOverdueSkipLostStatuses# When using the automatic item loss process, skip items with <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOST\">LOST</a> values matching any of"
-msgstr "При использовании процесса автоматической утери экземпляров пропустите экземпляры с утерянными значениями, соответствующими любому из"
+msgstr "При использовании процесса автоматической утери экземпляров пропустите экземпляры с <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOST\">утерянными значениями</a>, соответствующими любому из"
 
 # Circulation > Interface > DisplayClearScreenButton
 # Circulation > Interface
@@ -5522,9 +5518,8 @@ msgid "circulation.pref#SIP2SortBinMapping# - 'sort bin number' is the expected 
 msgstr "'sort bin number' - ожидаемое возвращаемое значение в поле CL ответа SIP для элемента, соответствующего правилу<br/><br/>"
 
 # Circulation > SIP2 > SIP2SortBinMapping
-#, fuzzy
 msgid "circulation.pref#SIP2SortBinMapping# CPL:homebranch:ne:\\$holdingbranch:X - Will return sort bin 'X' for an item returned to CPL where the holdingbranch is not equal to the homebranch (i.e. any item belonging to a different branch than CPL).<br/>"
-msgstr "CPL:homebranch:ne:\\$holdingbranch:X - вернет корзину сортировки 'X' для элемента, возвращенного в CPL, где удерживающая ветвь не равна домашней ветке (т. е. любой элемент, принадлежащий другой ветви, отличной от CPL).<br/><br/>"
+msgstr "CPL:homebranch:ne:\\$holdingbranch:X - вернет корзину сортировки 'X' для элемента, возвращенного в CPL, где удерживающая ветвь не равна домашней ветке (т. е. любой элемент, принадлежащий другой ветви, отличной от CPL).<br/>"
 
 # Circulation > SIP2 > SIP2SortBinMapping
 #, fuzzy
@@ -5536,9 +5531,8 @@ msgid "circulation.pref#SIP2SortBinMapping# CPL:itype:eq:BOOK:1 - Will return so
 msgstr "CPL:itype:eq:BOOK:1 - Возвращает корзину сортировки 1 для элемента типа 'КНИГА', возвращенного в CPL.<br/>"
 
 # Circulation > SIP2 > SIP2SortBinMapping
-#, fuzzy
 msgid "circulation.pref#SIP2SortBinMapping# CPL:itype:eq:BOOK:ccode:eq:TEEN:5 - Will return sort bin 5 for an item of itemtype 'BOOK' and a ccode 'TEEN' returned to CPL.<br/><br/>"
-msgstr "CPL:itype:eq:BOOK:1 - Возвращает корзину сортировки 1 для элемента типа 'КНИГА', возвращенного в CPL.<br/>"
+msgstr "CPL:itype:eq:BOOK:ccode:eq:TEEN:5 - Возвращает корзину сортировки 5 для элемента itemtype 'BOOK' и ccode 'TEEN', возвращенного в CPL.<br/><br/>"
 
 # Circulation > SIP2 > SIP2SortBinMapping
 # Circulation > Checkin policy
@@ -10693,9 +10687,8 @@ msgstr ""
 
 # OPAC > Self registration and modification > PatronSelfRegistrationVerifyByEmail
 # OPAC > Self registration and modification
-#, fuzzy
 msgid "opac.pref#PurgeListShareInvitesOlderThan# <strong>NOTE:</strong> This system preference requires the <code>misc/cronjobs/cleanup_database.pl</code> cronjob. Ask your system administrator to schedule it."
-msgstr "<br><strong>Примечание:</strong> Эта системная настройка требует <code>misc/cronjobs/cleanup_database.pl</code> cron задачи. Обратитесь к вашему системному администратору, чтобы установить эту задачу в расписание."
+msgstr "<strong>Примечание:</strong> Эта системная настройка требует <code>misc/cronjobs/cleanup_database.pl</code> cron задачи. Обратитесь к вашему системному администратору, чтобы установить эту задачу в расписание."
 
 # OPAC > Policy > PurgeListShareInvitesOlderThan
 msgid "opac.pref#PurgeListShareInvitesOlderThan# <ul>"
