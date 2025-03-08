@@ -1,9 +1,9 @@
 # Compendium of te.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.12.00.015\n"
+"Project-Id-Version: Koha 24.12.00.017\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-03-07 03:03+0000\n"
+"POT-Creation-Date: 2025-03-08 03:03+0000\n"
 "PO-Revision-Date: 2024-08-03 03:00+0000\n"
 "Last-Translator: Katrin Fischer <katrin.fischer@bsz-bw.de>\n"
 "Language-Team: Koha Translation Team\n"
@@ -1467,9 +1467,9 @@ msgstr "అన్ని గ్రంథాలయాలు"
 #. OPTGROUP
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:310
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:432
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-library.tt:65
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-library.tt:72
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-library.tt:106
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-library.tt:70
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-library.tt:80
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-library.tt:114
 #, c-format
 msgid "Libraries"
 msgstr "గ్రంధాలయాలు"
@@ -1573,14 +1573,10 @@ msgid "Purchase suggestions"
 msgstr "సలహాలను కొనండి"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:430
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-alert-subscriptions.tt:47
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:558
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-full-serial-issues.tt:131
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:96
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:232
-#, c-format
-msgid "Library"
-msgstr "గ్రంధాలయం"
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-library.tt:72
+#, fuzzy, c-format
+msgid "Contact"
+msgstr "విషయము"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:460
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth.tt:198
@@ -4948,6 +4944,15 @@ msgstr "చందా కోసం ఇష్యూ"
 msgid "Alert subscriptions"
 msgstr "సబ్‌స్క్రిప్షన్స్"
 
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-alert-subscriptions.tt:47
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:558
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-full-serial-issues.tt:131
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:96
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:232
+#, c-format
+msgid "Library"
+msgstr "గ్రంధాలయం"
+
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-alert-subscriptions.tt:48
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:69
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-full-serial-issues.tt:132
@@ -7439,21 +7444,24 @@ msgstr "గమనిక సమర్పించండి"
 #. %1$s:  IF ( library ) 
 #. %2$s:  library.branchname | html 
 #. %3$s:  END 
-#. %4$s:  IF ( LibraryNameTitle ) 
-#. %5$s:  LibraryNameTitle | html 
-#. %6$s:  ELSE 
-#. %7$s:  END 
+#. %4$s:  IF public_count > 1 
+#. %5$s:  ELSE 
+#. %6$s:  END 
+#. %7$s:  IF ( LibraryNameTitle ) 
+#. %8$s:  LibraryNameTitle | html 
+#. %9$s:  ELSE 
+#. %10$s:  END 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-library.tt:10
-#, c-format
-msgid "%s %s &rsaquo; %s Libraries &rsaquo; %s %s %s Koha online %s catalog "
+#, fuzzy, c-format
+msgid "%s %s &rsaquo; %s %s Libraries &rsaquo; %s Contact &rsaquo; %s %s %s %s Koha online %s catalog "
 msgstr "%s %s &rsaquo; %s గ్రంథాలయాలు &rsaquo; %s %s %s కోహా ఆన్‌లైన్ %s కేటలాగ్ "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-library.tt:47
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-library.tt:51
 #, c-format
 msgid "Phone: "
 msgstr "ఫోన్: "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-library.tt:50
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-library.tt:54
 #, c-format
 msgid "Fax: "
 msgstr "ఫ్యాక్స్: "
