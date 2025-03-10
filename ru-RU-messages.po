@@ -4,8 +4,8 @@ msgstr ""
 "Project-Id-Version: Koha 24.11.02.000\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-02-14 04:08+0000\n"
-"PO-Revision-Date: 2025-02-26 09:23+0000\n"
-"Last-Translator: \"Igor A. Sychev\" <Igor.A.Sychev@mail.ru>\n"
+"PO-Revision-Date: 2025-03-11 04:01+0000\n"
+"Last-Translator: bibliochip <t.goverdovski@bibliotheca.ru>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: ru-RU\n"
 "MIME-Version: 1.0\n"
@@ -61,7 +61,7 @@ msgstr "В пути"
 
 #: C4/ILSDI/Services.pm:987
 msgid "On hold"
-msgstr "Зарезервировано"
+msgstr "В заказе"
 
 #: C4/ILSDI/Services.pm:989
 msgid "available"
@@ -2269,7 +2269,7 @@ msgstr "Новый статус"
 #: Koha/Database/Columns.pm:235
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Due date"
-msgstr "Ожидается на дату"
+msgstr "Срок возврата"
 
 #: Koha/Database/Columns.pm:236
 msgid "Permanent shelving location"
@@ -2342,7 +2342,7 @@ msgstr "Код структуры"
 
 #: Koha/Database/Columns.pm:257
 msgid "Medium"
-msgstr "Средний"
+msgstr "Документ"
 
 #: Koha/Database/Columns.pm:258 Koha/Database/Columns.pm:288
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
@@ -3795,12 +3795,12 @@ msgstr "ПРИМЕЧАНИЕ ПОСТАВЩИКА"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Checkouts"
-msgstr "Выдачи"
+msgstr "Выдано"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
 msgid "Item type"
-msgstr "Тип экземпляра"
+msgstr "Тип документа"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Last checkout date"
@@ -4567,15 +4567,15 @@ msgstr "Руководство"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/restriction-types.inc:6
 msgid "Overdues"
-msgstr "Просрочки"
+msgstr "%sПросроченные%s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/restriction-types.inc:7
 msgid "Suspension"
-msgstr "Приостановка"
+msgstr "Блокировка"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/restriction-types.inc:8
 msgid "Discharge"
-msgstr "Уволить"
+msgstr "Увольнение"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/virtualshelves-toolbar.inc:20
 #, fuzzy
@@ -6326,7 +6326,7 @@ msgstr "Объединение записей"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/authorities/searchresultlist.tt:9
 msgid "Authority search results"
-msgstr "Результаты поиска авторитетного источника"
+msgstr "Результаты поиска по справочнику"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/basket/basket.tt:32
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-basket.tt:14
@@ -8076,9 +8076,8 @@ msgid "Confirm holds"
 msgstr "Подтвердить зарезервированное"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:32
-#, fuzzy
 msgid "Holds"
-msgstr "Резерв"
+msgstr "Заказы"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:1280
 msgid "Hold"
@@ -8911,9 +8910,8 @@ msgid "Edit"
 msgstr "Редактировать"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/virtualshelves/tables/shelves_results.tt:57
-#, fuzzy
 msgid "Delete"
-msgstr "Удалено на"
+msgstr "Удалить"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/virtualshelves/tables/shelves_results.tt:67
 #, fuzzy
@@ -8947,7 +8945,7 @@ msgstr "Шифр хранения"
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:201
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:203
 msgid "Search the catalog by keyword"
-msgstr ""
+msgstr "Поиск по ключевым словам"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:206
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:208
@@ -9213,9 +9211,8 @@ msgid "Log in to your account"
 msgstr ""
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth.tt:14
-#, fuzzy
 msgid "Catalog login disabled"
-msgstr "Плагины"
+msgstr "Вход в каталог заблокирован"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-authoritiessearchresultlist.tt:124
 msgid "record"
@@ -9225,14 +9222,12 @@ msgstr[1] "записи"
 msgstr[2] "записей"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-blocked.tt:8
-#, fuzzy
 msgid "Record blocked"
-msgstr "Источники записей"
+msgstr "Заблокированная запись"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-browse.tt:11
-#, fuzzy
 msgid "Browse search"
-msgstr "Поиск заказа"
+msgstr "Просмотр результата поиска"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-browser.tt:10
 msgid "Browse our catalog"
