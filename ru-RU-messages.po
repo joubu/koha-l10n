@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 22.11.24.000\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-02-04 05:17+0000\n"
-"PO-Revision-Date: 2025-03-11 04:20+0000\n"
+"PO-Revision-Date: 2025-03-12 03:23+0000\n"
 "Last-Translator: bibliochip <t.goverdovski@bibliotheca.ru>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: ru-RU\n"
@@ -19,7 +19,7 @@ msgstr ""
 
 #: C4/ILSDI/Services.pm:947
 msgid "Error: could not retrieve availability for this ID"
-msgstr "Ошибка: не удалось получить информацию о доступности этого идентификатора (ID)"
+msgstr "Ошибка: не удалось получить информацию о доступности этого идентификатора"
 
 # 115^b - неизвестно
 # 115^a - неизвестно ...
@@ -1563,7 +1563,7 @@ msgstr "Библ. номер (внутренний)"
 # (длинное - разлазиться таблица)
 #: Koha/Database/Columns.pm:66
 msgid "Fund ID (internal)"
-msgstr "Номер денежного фонда (внутренний)"
+msgstr "Номер счета (внутренний)"
 
 #: Koha/Database/Columns.pm:67 Koha/Database/Columns.pm:79
 #: Koha/Database/Columns.pm:88
@@ -1576,7 +1576,7 @@ msgstr "Причина отмены"
 
 #: Koha/Database/Columns.pm:69
 msgid "Borrower number of creator"
-msgstr "Номер читателя"
+msgstr "Номер чит. билета автора"
 
 #: Koha/Database/Columns.pm:70
 msgid "Currency"
@@ -1845,7 +1845,7 @@ msgstr "Дополнительный адрес: Почтовый индекс"
 
 #: Koha/Database/Columns.pm:140
 msgid "Circulation note"
-msgstr "Примечание для книговыдачи"
+msgstr "Примечание для выдачи"
 
 #: Koha/Database/Columns.pm:141 Koha/Database/Columns.pm:254
 #: Koha/Database/Columns.pm:303
@@ -1943,7 +1943,7 @@ msgstr "Предпочтительный язык для уведомлений"
 
 #: Koha/Database/Columns.pm:166
 msgid "Last activity date"
-msgstr "Последняя дата активности"
+msgstr "Дата последней активности"
 
 #: Koha/Database/Columns.pm:167
 msgid "Number of failed login attempts"
@@ -1995,7 +1995,7 @@ msgstr "Основной способ связи"
 
 #: Koha/Database/Columns.pm:179
 msgid "Show checkouts to guarantor"
-msgstr "Показывать книговыдачи поручителю"
+msgstr "Показывать выдачи поручителю"
 
 #: Koha/Database/Columns.pm:180
 msgid "Show fines to guarantor"
@@ -2059,7 +2059,7 @@ msgstr "Приветствие"
 
 #: Koha/Database/Columns.pm:195
 msgid "Last update date"
-msgstr "Последняя дата обновления"
+msgstr "Дата последнего обновления"
 
 #: Koha/Database/Columns.pm:196
 msgid "Username"
@@ -2083,7 +2083,7 @@ msgstr "Дата приобретения"
 
 #: Koha/Database/Columns.pm:203
 msgid "Source of acquisition"
-msgstr "Источник комплектования"
+msgstr "Поставщик"
 
 #: Koha/Database/Columns.pm:204
 msgid "Permanent library"
@@ -2099,11 +2099,11 @@ msgstr "Цена действует от"
 
 #: Koha/Database/Columns.pm:208
 msgid "Date last checked out"
-msgstr "Дата последней книговыдачи"
+msgstr "Дата последней выдачи"
 
 #: Koha/Database/Columns.pm:209
 msgid "Date last seen"
-msgstr "Дата когда последний раз просмотренно"
+msgstr "Дата последнего просмотра"
 
 #: Koha/Database/Columns.pm:210
 msgid "Shelving control number"
@@ -2115,7 +2115,7 @@ msgstr "Статус повреждения"
 
 #: Koha/Database/Columns.pm:213
 msgid "Damaged on"
-msgstr "Поврежден на"
+msgstr "Дата повреждения"
 
 #: Koha/Database/Columns.pm:214
 msgid "Lost status"
@@ -2169,11 +2169,11 @@ msgstr "Текущая библиотека"
 
 #: Koha/Database/Columns.pm:228
 msgid "Deleted on"
-msgstr "Удалено на"
+msgstr "Дата удаления"
 
 #: Koha/Database/Columns.pm:229 Koha/Database/Columns.pm:253
 msgid "Shelving location"
-msgstr "Общее расположение полки"
+msgstr "Место хранения"
 
 #: Koha/Database/Columns.pm:230
 msgid "Permanent shelving location"
@@ -2214,7 +2214,7 @@ msgstr "Дополнительные подполя (XML)"
 
 #: Koha/Database/Columns.pm:239
 msgid "Serial enumeraton/chronology"
-msgstr "Нумерация сериальных изданий / хронология"
+msgstr "Номер/том"
 
 #: Koha/Database/Columns.pm:240
 msgid "Copy number"
@@ -2230,7 +2230,7 @@ msgstr "Новый статус"
 
 #: Koha/Database/Columns.pm:243
 msgid "Exclude from local holds priority"
-msgstr "Исключить из приоритета локальных резервирований"
+msgstr "Исключить из приоритета локальных заказов"
 
 #: Koha/Database/Columns.pm:246 Koha/Database/Columns.pm:305
 msgid "Statistics date and time"
@@ -2444,7 +2444,7 @@ msgstr "Заметка"
 
 #: Koha/Database/Columns.pm:328
 msgid "Patron reason"
-msgstr "Причина"
+msgstr "Обоснование предложения"
 
 #: Koha/SuggestionEngine/Plugin/ExplodedTerms.pm:77
 msgid "Search also for narrower subjects"
@@ -3069,7 +3069,7 @@ msgstr "партия"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/labels/label-manage.tt:14
 #: koha-tmpl/intranet-tmpl/prog/en/modules/patroncards/manage.tt:13
 msgid "Batches"
-msgstr "Пакеты"
+msgstr "Партии"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:1405
 msgctxt "patron restriction created on"
@@ -3083,9 +3083,9 @@ msgstr "Действия"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:1094
 msgid "Hold"
 msgid_plural "Holds"
-msgstr[0] "Резерв"
-msgstr[1] "Резерва"
-msgstr[2] "Резервов"
+msgstr[0] "Заказ"
+msgstr[1] "Заказа"
+msgstr[2] "Заказов"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/suggestion/suggestion.tt:236
 #: koha-tmpl/intranet-tmpl/prog/en/modules/suggestion/suggestion.tt:499
