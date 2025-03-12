@@ -4,8 +4,8 @@ msgstr ""
 "Project-Id-Version: Koha 24.05.07.000\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:13-0300\n"
-"PO-Revision-Date: 2025-03-07 03:51+0000\n"
-"Last-Translator: Marion_D <marion.durand@biblibre.com>\n"
+"PO-Revision-Date: 2025-03-13 03:09+0000\n"
+"Last-Translator: Emmanuel Bétemps <e.betemps@gmail.com>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: fr-FR\n"
 "MIME-Version: 1.0\n"
@@ -489,7 +489,7 @@ msgstr "Fixer les valeurs d'une nouvelle ligne de commande créée à partir d'u
 # Acquisitions > Policy > MarcItemFieldsToOrder
 # Acquisitions > Policy
 msgid "acquisitions.pref#MarcItemFieldsToOrder# <br/>For example:<br/>holdingbranch: 975$b<br/>itype: 975$9|975$z"
-msgstr "<br/>Par exemple :<br/>holdingbranch: 975$b<br/>itype: 975$9|975$z"
+msgstr "<br/>Par exemple :<br/>holdingbranch : 975$b<br/>itype : 975$9|975$z"
 
 # Acquisitions > Policy > MarcItemFieldsToOrder
 msgid "acquisitions.pref#MarcItemFieldsToOrder# <p>If a field is missing or not mapped, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=MarcFieldsToOrder\">MarcFieldsToOrder</a> will be checked and used for that field (except quantity).</p>"
@@ -1446,7 +1446,7 @@ msgstr "Ici auth1 et auth2 réfèrent aux indicateurs de la notice d'autorité, 
 # Authorities > General > AuthorityControlledIndicators
 # Authorities > General
 msgid "authorities.pref#AuthorityControlledIndicators# Lines starting with a comment symbol (#) are skipped. Each line should be of the form: (marc21|unimarc), tag, ind1:(auth1|auth2|some_value), ind2:(auth1|auth2|thesaurus|some_value).<br>"
-msgstr "Les lignes commençant avec un croisillon (#) sont sautées. Chaque ligne devrait avoir la forme : (marc21|unimarc), tag, ind1:(auth1|auth2|some_value), ind2:(auth1|auth2|thesaurus|some_value).<br>"
+msgstr "Les lignes commençant avec un croisillon (#) sont ignorées. Chaque ligne devrait avoir la forme : (marc21|unimarc), tag, ind1:(auth1|auth2|some_value), ind2:(auth1|auth2|thesaurus|some_value).<br>"
 
 # Authorities > General > AuthorityControlledIndicators
 # Authorities > General
@@ -1896,7 +1896,7 @@ msgstr "Inclure les champs suivants lors de l'export BibTeX&nbsp;:"
 # Cataloging > Exporting > BibtexExportAdditionalFields
 # Cataloging > Exporting
 msgid "cataloguing.pref#BibtexExportAdditionalFields# To specify multiple marc tags/subfields as targets for a repeating BibTex tag, use the following format: BT_TAG: [TAG2$SUBFIELD1, TAG2$SUBFIELD2] ( e.g. notes: [501$a, 505$g] )."
-msgstr "Pour spécifier des champs/sous-champs marc multiples comme cibles d'un champ BibTex répétable, utiliser le format suivant : BT_TAG: [TAG2$SUBFIELD1, TAG2$SUBFIELD2] (ex : notes : [501$a, 505$g])."
+msgstr "Pour spécifier des champs/sous-champs marc multiples comme cibles d'un champ BibTex répétable, utiliser le format suivant : BT_TAG: [TAG2$SUBFIELD1, TAG2$SUBFIELD2] (ex : notes: [501$a, 505$g])."
 
 # Cataloging > Exporting > BibtexExportAdditionalFields
 # Cataloging > Exporting
@@ -3365,20 +3365,17 @@ msgstr "Activer"
 
 # Circulation > Article requests > ArticleRequestsMandatoryFields
 # Circulation > Article requests
-#, fuzzy
 msgid "circulation.pref#ArticleRequestsSupportedFormats# Photocopy"
-msgstr "Auteur"
+msgstr "Photocopie"
 
 # Circulation > Article requests > ArticleRequestsMandatoryFields
 # Circulation > Article requests
-#, fuzzy
 msgid "circulation.pref#ArticleRequestsSupportedFormats# Scan"
-msgstr "Date"
+msgstr "Scan"
 
 # Circulation > Article requests > ArticleRequestsSupportedFormats
-#, fuzzy
 msgid "circulation.pref#ArticleRequestsSupportedFormats# The first listed format is selected by default when you request via the OPAC."
-msgstr "(Les choix valides sont couramment : PHOTOCOPIE et SCAN. Séparer les formats supportés par une barre verticale. Le premier format listé est sélectionné par défaut à l'OPAC.)"
+msgstr "Le premier format listé est sélectionné par défaut lors d'une demande d'article par l'OPAC."
 
 # Circulation > Article requests > ArticleRequestsSupportedFormats
 # Circulation > Article requests
