@@ -4,8 +4,8 @@ msgstr ""
 "Project-Id-Version: Koha 24.12.00.018\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:13-0300\n"
-"PO-Revision-Date: 2025-03-07 03:01+0000\n"
-"Last-Translator: Marion_D <marion.durand@biblibre.com>\n"
+"PO-Revision-Date: 2025-03-13 03:01+0000\n"
+"Last-Translator: Emmanuel Bétemps <e.betemps@gmail.com>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: fr-FR\n"
 "MIME-Version: 1.0\n"
@@ -473,9 +473,8 @@ msgstr "aucune"
 
 # Acquisitions > Policy > MarcFieldsToOrder
 # Acquisitions > Policy
-#, fuzzy
 msgid "acquisitions.pref#MarcFieldsToOrder# <br><p>When there is no mapping for price, Koha will use 345$c and 020$c for MARC21 records and 345$c and 010$c for UNIMARC records.</p>"
-msgstr "Fixer les valeurs d'une nouvelle ligne de commande créée à partir d'un fichier téléchargé."
+msgstr "<br><p>S'il n'y a pas de correspondance pour le prix, Koha utilisera les 345$c et 020$c pour les notices MARC21 et 345$c et 010$c pour les notices UNIMARC.</p>"
 
 # Acquisitions > Policy > MarcFieldsToOrder
 # Acquisitions > Policy
@@ -495,7 +494,7 @@ msgstr "Fixer les valeurs d'une nouvelle ligne de commande créée à partir d'u
 # Acquisitions > Policy > MarcItemFieldsToOrder
 # Acquisitions > Policy
 msgid "acquisitions.pref#MarcItemFieldsToOrder# <br/>For example:<br/>holdingbranch: 975$b<br/>itype: 975$9|975$z"
-msgstr "<br/>Par exemple :<br/>holdingbranch: 975$b<br/>itype: 975$9|975$z"
+msgstr "<br/>Par exemple :<br/>holdingbranch : 975$b<br/>itype : 975$9|975$z"
 
 # Acquisitions > Policy > MarcItemFieldsToOrder
 msgid "acquisitions.pref#MarcItemFieldsToOrder# <p>If a field is missing or not mapped, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=MarcFieldsToOrder\">MarcFieldsToOrder</a> will be checked and used for that field (except quantity).</p>"
@@ -1476,7 +1475,7 @@ msgstr "Ici auth1 et auth2 réfèrent aux indicateurs de la notice d'autorité, 
 # Authorities > General > AuthorityControlledIndicators
 # Authorities > General
 msgid "authorities.pref#AuthorityControlledIndicators# Lines starting with a comment symbol (#) are skipped. Each line should be of the form: (marc21|unimarc), tag, ind1:(auth1|auth2|some_value), ind2:(auth1|auth2|thesaurus|some_value).<br>"
-msgstr "Les lignes commençant avec un croisillon (#) sont sautées. Chaque ligne devrait avoir la forme : (marc21|unimarc), tag, ind1:(auth1|auth2|some_value), ind2:(auth1|auth2|thesaurus|some_value).<br>"
+msgstr "Les lignes commençant avec un croisillon (#) sont ignorées. Chaque ligne devrait avoir la forme : (marc21|unimarc), tag, ind1:(auth1|auth2|some_value), ind2:(auth1|auth2|thesaurus|some_value).<br>"
 
 # Authorities > General > AuthorityControlledIndicators
 # Authorities > General
@@ -1879,19 +1878,17 @@ msgstr "en tant qu'informations de localisation pour les notices qui n'ont pas d
 
 # Cataloging > Record structure > AlternateHoldingsField
 # Cataloging > Record structure
-#, fuzzy
 msgid "cataloguing.pref#AlwaysShowHoldingsTableFilters# Do"
-msgstr "."
+msgstr "Oui,"
 
 # Cataloging > Record structure > AlternateHoldingsField
 # Cataloging > Record structure
-#, fuzzy
 msgid "cataloguing.pref#AlwaysShowHoldingsTableFilters# Don't"
-msgstr "."
+msgstr "Non, ne pas"
 
 # Cataloging > Display > AlwaysShowHoldingsTableFilters
 msgid "cataloguing.pref#AlwaysShowHoldingsTableFilters# always show filters by default on the holdings table in the record details page in the staff interface."
-msgstr ""
+msgstr "toujours afficher les filtres par défaut du tableau des réservations dans les pages de détails dans l'interfce professionnelle."
 
 # Cataloging > Record structure > ApplyFrameworkDefaults
 msgid "cataloguing.pref#ApplyFrameworkDefaults# Apply framework default values"
@@ -1942,7 +1939,7 @@ msgstr "Inclure les champs suivants lors de l'export BibTeX&nbsp;:"
 # Cataloging > Exporting > BibtexExportAdditionalFields
 # Cataloging > Exporting
 msgid "cataloguing.pref#BibtexExportAdditionalFields# To specify multiple marc tags/subfields as targets for a repeating BibTex tag, use the following format: BT_TAG: [TAG2$SUBFIELD1, TAG2$SUBFIELD2] ( e.g. notes: [501$a, 505$g] )."
-msgstr "Pour spécifier des champs/sous-champs marc multiples comme cibles d'un champ BibTex répétable, utiliser le format suivant : BT_TAG: [TAG2$SUBFIELD1, TAG2$SUBFIELD2] (ex : notes : [501$a, 505$g])."
+msgstr "Pour spécifier des champs/sous-champs marc multiples comme cibles d'un champ BibTex répétable, utiliser le format suivant : BT_TAG: [TAG2$SUBFIELD1, TAG2$SUBFIELD2] (ex : notes: [501$a, 505$g])."
 
 # Cataloging > Exporting > BibtexExportAdditionalFields
 # Cataloging > Exporting
@@ -3460,20 +3457,17 @@ msgstr "Activer"
 
 # Circulation > Article requests > ArticleRequestsMandatoryFields
 # Circulation > Article requests
-#, fuzzy
 msgid "circulation.pref#ArticleRequestsSupportedFormats# Photocopy"
-msgstr "Auteur"
+msgstr "Photocopie"
 
 # Circulation > Article requests > ArticleRequestsMandatoryFields
 # Circulation > Article requests
-#, fuzzy
 msgid "circulation.pref#ArticleRequestsSupportedFormats# Scan"
-msgstr "Date"
+msgstr "Scan"
 
 # Circulation > Article requests > ArticleRequestsSupportedFormats
-#, fuzzy
 msgid "circulation.pref#ArticleRequestsSupportedFormats# The first listed format is selected by default when you request via the OPAC."
-msgstr "Les choix valides sont couramment : PHOTOCOPIE et SCAN. Séparer les formats supportés par une barre verticale. Le premier format listé est sélectionné par défaut à l'OPAC."
+msgstr "Le premier format listé est sélectionné par défaut lors d'une demande d'article par l'OPAC."
 
 # Circulation > Article requests > ArticleRequestsSupportedFormats
 # Circulation > Article requests
