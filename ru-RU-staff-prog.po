@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Koha 24.12.00.019\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-03-18 03:02+0000\n"
+"POT-Creation-Date: 2025-03-20 03:03+0000\n"
 "PO-Revision-Date: 2025-03-19 03:00+0000\n"
 "Last-Translator: bibliochip <t.goverdovski@bibliotheca.ru>\n"
 "Language-Team: Koha Translation Team\n"
@@ -16435,7 +16435,7 @@ msgstr "Кому:"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:578
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/waitingreserves.tt:60
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/waitingreserves.tt:69
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:226
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:228
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/modborrowers.tt:161
 #, c-format
 msgid "OK"
@@ -25620,7 +25620,7 @@ msgstr "Претензия с использованием уведомлени�
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/lateorders.tt:76
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/transfer_limits.tt:79
 #: koha-tmpl/intranet-tmpl/prog/en/modules/offline_circ/list.tt:39
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:235
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:237
 #: koha-tmpl/intranet-tmpl/prog/en/modules/suggestion/suggestion.tt:780
 #, c-format
 msgid "Check all"
@@ -25811,7 +25811,7 @@ msgstr "%s (номер заказа %s)"
 #. For the first occurrence,
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/lateorders.tt:377
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:235
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:237
 msgid "Please select at least one item to export."
 msgstr "Пожалуйста, выберите хотя бы один элемент для экспорта."
 
@@ -32062,7 +32062,7 @@ msgstr "Не блокировать"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:376
 #, fuzzy, c-format
-msgid "Choose whether staff created patrons of this category be forced into resetting their password after their first OPAC login. "
+msgid "Choose whether staff-created patrons of this category are forced to change their password after their first OPAC login. "
 msgstr "Выберите, будут ли читатели этого типа получать напоминания по умолчанию, если они попытаются взять экземпляр, который они брали ранее. "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:379
@@ -60381,115 +60381,120 @@ msgstr "С"
 msgid "Claim date"
 msgstr "Дата создания претензии"
 
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:103
+#, fuzzy, c-format
+msgid "Serial notes"
+msgstr "Таблицы сериальных изданий"
+
 #. INPUT type=text
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:137
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:139
 msgid "Search vendor"
 msgstr "Поиск поставщика"
 
 #. INPUT type=text
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:138
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:140
 #: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:209
 msgid "Search library"
 msgstr "Поиск библиотеки"
 
 #. INPUT type=text
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:139
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:141
 #: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:207
 msgid "Search title"
 msgstr "Поиск заглавия"
 
 #. INPUT type=text
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:140
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:142
 #: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:206
 msgid "Search ISSN"
 msgstr "Поиск ISSN"
 
 #. INPUT type=text
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:141
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:143
 msgid "Search issue number"
 msgstr "Поиск номера выпуска"
 
 #. INPUT type=text
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:142
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:144
 msgid "Search status"
 msgstr "Статус поиска"
 
 #. INPUT type=text
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:143
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:145
 msgid "Search since"
 msgstr "Поиск с"
 
 #. INPUT type=text
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:144
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:146
 msgid "Search publication date"
 msgstr "Поиск по дате публикации"
 
 #. INPUT type=text
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:145
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:147
 msgid "Search claim count"
 msgstr "Поиск количества претензий"
 
 #. INPUT type=text
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:146
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:148
 msgid "Search claim date"
 msgstr "Поиск даты претензии"
 
 # Search — ../../koha-tmpl/opac-tmpl/prog/en/modules/ilsdi.tmpl (название функции в ILS-DI)
 #. INPUT type=text
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:148
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:150
 #: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:218
 msgid "Search %s"
 msgstr "Поиск %s"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:164
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:172
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:166
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:174
 #, c-format
 msgid "Download selected claims"
 msgstr "Загрузить выбранные претензии"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:165
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:167
 #, c-format
 msgid "Select CSV profile:"
 msgstr "Выбрать профиль CSV:"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:183
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:185
 #, fuzzy, c-format
 msgid "Send claim notification"
 msgstr "Отправить уведомление"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:184
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:186
 #, c-format
 msgid "Select notice:"
 msgstr "Выбор оповещения:"
 
 #. INPUT type=submit name=submit
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:193
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:195
 msgid "Send notification"
 msgstr "Отправить уведомление"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:213
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:215
 #, fuzzy, c-format
 msgid "Choose vendor"
 msgstr "Выбрать "
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:214
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:216
 #, fuzzy, c-format
 msgid "Choose vendor: "
 msgstr "Кто выбирает:"
 
 #. SCRIPT
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:235
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:237
 msgid "Please select at least one issue."
 msgstr "Выберите хотя бы один выпуск."
 
 #. SCRIPT
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:235
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:237
 msgid "The beginning date is missing or invalid."
 msgstr "Дата начала отсутствует или недействительна."
 
 # --Дата возвращения (конфликт с Return Date)
 #. SCRIPT
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:235
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:237
 msgid "The ending date is missing or invalid."
 msgstr "Дата окончания отсутствует или недействительна."
 

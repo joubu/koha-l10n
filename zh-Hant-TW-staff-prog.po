@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Koha 24.12.00.019\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-03-18 03:02+0000\n"
+"POT-Creation-Date: 2025-03-20 03:03+0000\n"
 "PO-Revision-Date: 2025-03-12 03:01+0000\n"
 "Last-Translator: Saralin <c108126114@nkust.edu.tw>\n"
 "Language-Team: Koha Translation Team\n"
@@ -16390,7 +16390,7 @@ msgstr "至："
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:578
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/waitingreserves.tt:60
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/waitingreserves.tt:69
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:226
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:228
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/modborrowers.tt:161
 #, c-format
 msgid "OK"
@@ -25535,7 +25535,7 @@ msgstr "催缺使用的通知："
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/lateorders.tt:76
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/transfer_limits.tt:79
 #: koha-tmpl/intranet-tmpl/prog/en/modules/offline_circ/list.tt:39
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:235
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:237
 #: koha-tmpl/intranet-tmpl/prog/en/modules/suggestion/suggestion.tt:780
 #, c-format
 msgid "Check all"
@@ -25725,7 +25725,7 @@ msgstr "%s (訂購號 %s)"
 #. For the first occurrence,
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/lateorders.tt:377
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:235
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:237
 msgid "Please select at least one item to export."
 msgstr "至少請選擇一個館藏匯出。"
 
@@ -31955,8 +31955,8 @@ msgid "Don't force"
 msgstr "不強迫"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:376
-#, c-format
-msgid "Choose whether staff created patrons of this category be forced into resetting their password after their first OPAC login. "
+#, fuzzy, c-format
+msgid "Choose whether staff-created patrons of this category are forced to change their password after their first OPAC login. "
 msgstr "選擇館員是否強制此類別的讀者在首次登入 OPAC 後重設密碼. "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:379
@@ -60154,113 +60154,118 @@ msgstr "自從"
 msgid "Claim date"
 msgstr "催缺日期"
 
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:103
+#, fuzzy, c-format
+msgid "Serial notes"
+msgstr "期刊表單"
+
 #. INPUT type=text
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:137
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:139
 msgid "Search vendor"
 msgstr "搜尋代理商"
 
 #. INPUT type=text
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:138
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:140
 #: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:209
 msgid "Search library"
 msgstr "搜尋圖書館"
 
 #. INPUT type=text
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:139
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:141
 #: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:207
 msgid "Search title"
 msgstr "搜尋題名"
 
 #. INPUT type=text
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:140
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:142
 #: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:206
 msgid "Search ISSN"
 msgstr "搜尋 ISSN"
 
 #. INPUT type=text
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:141
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:143
 msgid "Search issue number"
 msgstr "搜尋版本號"
 
 #. INPUT type=text
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:142
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:144
 msgid "Search status"
 msgstr "搜尋狀態"
 
 #. INPUT type=text
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:143
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:145
 msgid "Search since"
 msgstr "搜尋始於"
 
 #. INPUT type=text
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:144
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:146
 msgid "Search publication date"
 msgstr "搜尋出版日期"
 
 #. INPUT type=text
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:145
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:147
 msgid "Search claim count"
 msgstr "搜尋要求次數"
 
 #. INPUT type=text
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:146
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:148
 msgid "Search claim date"
 msgstr "搜尋要求日期"
 
 #. INPUT type=text
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:148
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:150
 #: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:218
 msgid "Search %s"
 msgstr "搜尋 %s"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:164
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:172
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:166
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:174
 #, c-format
 msgid "Download selected claims"
 msgstr "刪除選定的要求"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:165
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:167
 #, c-format
 msgid "Select CSV profile:"
 msgstr "選擇 CSV 設定檔："
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:183
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:185
 #, c-format
 msgid "Send claim notification"
 msgstr "發送索賠通知"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:184
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:186
 #, c-format
 msgid "Select notice:"
 msgstr "選定通知："
 
 #. INPUT type=submit name=submit
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:193
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:195
 msgid "Send notification"
 msgstr "送出通知"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:213
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:215
 #, c-format
 msgid "Choose vendor"
 msgstr "選擇供應商"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:214
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:216
 #, c-format
 msgid "Choose vendor: "
 msgstr "選擇供應商: "
 
 #. SCRIPT
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:235
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:237
 msgid "Please select at least one issue."
 msgstr "至少請選擇一期。"
 
 #. SCRIPT
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:235
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:237
 msgid "The beginning date is missing or invalid."
 msgstr "開始日期遺失或不合法。"
 
 #. SCRIPT
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:235
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:237
 msgid "The ending date is missing or invalid."
 msgstr "終止日遺失况不合法。"
 

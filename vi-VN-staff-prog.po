@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Koha 24.12.00.019\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-03-18 03:02+0000\n"
+"POT-Creation-Date: 2025-03-20 03:03+0000\n"
 "PO-Revision-Date: 2022-05-01 12:47-0300\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Koha Translation Team\n"
@@ -16547,7 +16547,7 @@ msgstr "Đến ngày:"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:578
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/waitingreserves.tt:60
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/waitingreserves.tt:69
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:226
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:228
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/modborrowers.tt:161
 #, c-format
 msgid "OK"
@@ -25991,7 +25991,7 @@ msgstr "Thông báo khiếu nại: "
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/lateorders.tt:76
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/transfer_limits.tt:79
 #: koha-tmpl/intranet-tmpl/prog/en/modules/offline_circ/list.tt:39
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:235
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:237
 #: koha-tmpl/intranet-tmpl/prog/en/modules/suggestion/suggestion.tt:780
 #, c-format
 msgid "Check all"
@@ -26182,7 +26182,7 @@ msgstr "%s Số thẻ: "
 #. For the first occurrence,
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/lateorders.tt:377
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:235
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:237
 msgid "Please select at least one item to export."
 msgstr "Bạn phải chọn ít nhất một tài liệu."
 
@@ -32481,7 +32481,7 @@ msgstr "Không khóa "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:376
 #, c-format
-msgid "Choose whether staff created patrons of this category be forced into resetting their password after their first OPAC login. "
+msgid "Choose whether staff-created patrons of this category are forced to change their password after their first OPAC login. "
 msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:379
@@ -60957,121 +60957,126 @@ msgstr "Ngày bắt đầu"
 msgid "Claim date"
 msgstr "Ngày gửi khiếu nại"
 
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:103
+#, fuzzy, c-format
+msgid "Serial notes"
+msgstr "Phân loại kiểu Ấn Phẩm"
+
 #. INPUT type=text
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:137
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:139
 #, fuzzy
 msgid "Search vendor"
 msgstr "Tìm nhà cung cấp:"
 
 #. INPUT type=text
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:138
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:140
 #: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:209
 msgid "Search library"
 msgstr "Tìm theo thư viện"
 
 #. INPUT type=text
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:139
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:141
 #: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:207
 msgid "Search title"
 msgstr "Tìm theo nhan đề"
 
 #. INPUT type=text
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:140
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:142
 #: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:206
 msgid "Search ISSN"
 msgstr "Tìm theo số ISSN"
 
 #. INPUT type=text
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:141
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:143
 #, fuzzy
 msgid "Search issue number"
 msgstr "Kỳ ấn phẩm đang có"
 
 #. INPUT type=text
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:142
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:144
 #, fuzzy
 msgid "Search status"
 msgstr "Tìm hợp đồng"
 
 #. INPUT type=text
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:143
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:145
 #, fuzzy
 msgid "Search since"
 msgstr "Chỉ mục tìm kiếm: "
 
 #. INPUT type=text
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:144
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:146
 #, fuzzy
 msgid "Search publication date"
 msgstr "Tìm theo ngày hết hạn"
 
 #. INPUT type=text
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:145
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:147
 #, fuzzy
 msgid "Search claim count"
 msgstr "Tìm kiếm kho tài liệu"
 
 #. INPUT type=text
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:146
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:148
 #, fuzzy
 msgid "Search claim date"
 msgstr "Tìm địa chỉ bạn đọc"
 
 #. INPUT type=text
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:148
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:150
 #: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:218
 msgid "Search %s"
 msgstr "Tìm kiếm %s"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:164
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:172
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:166
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:174
 #, c-format
 msgid "Download selected claims"
 msgstr "Tải về các khiếu nại được chọn"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:165
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:167
 #, c-format
 msgid "Select CSV profile:"
 msgstr "Chọn mẫu CSV:"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:183
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:185
 #, fuzzy, c-format
 msgid "Send claim notification"
 msgstr "Gửi thông báo"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:184
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:186
 #, c-format
 msgid "Select notice:"
 msgstr "Chọn thông báo:"
 
 #. INPUT type=submit name=submit
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:193
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:195
 msgid "Send notification"
 msgstr "Gửi thông báo"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:213
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:215
 #, fuzzy, c-format
 msgid "Choose vendor"
 msgstr "Chọn: "
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:214
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:216
 #, fuzzy, c-format
 msgid "Choose vendor: "
 msgstr "Chọn: "
 
 #. SCRIPT
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:235
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:237
 #, fuzzy
 msgid "Please select at least one issue."
 msgstr "Bạn phải chọn ít nhất một tài liệu."
 
 #. SCRIPT
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:235
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:237
 msgid "The beginning date is missing or invalid."
 msgstr "Ngày bắt đầu bị thiếu hoặc không hợp lệ."
 
 #. SCRIPT
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:235
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:237
 msgid "The ending date is missing or invalid."
 msgstr "Ngày kết thúc bị thiếu hoặc không hợp lệ."
 
