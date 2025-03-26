@@ -1,9 +1,9 @@
 # Compendium of hi.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.11.02.000\n"
+"Project-Id-Version: Koha 24.11.03.000\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-02-14 04:08+0000\n"
+"POT-Creation-Date: 2025-03-26 03:07+0000\n"
 "PO-Revision-Date: 2025-03-07 03:45+0000\n"
 "Last-Translator: Nikunj Tyagi <nikunj1@gmail.com>\n"
 "Language-Team: Koha Translation Team\n"
@@ -25,7 +25,7 @@ msgstr "त्रुटि: इस आईडी के लिए उपलब्
 msgid "unknown"
 msgstr "अज्ञात"
 
-#: C4/ILSDI/Services.pm:975 Koha/Database/Columns.pm:234
+#: C4/ILSDI/Services.pm:975 Koha/Database/Columns.pm:243
 msgid "Not for loan"
 msgstr "नहीं ऋण के लिए"
 
@@ -1547,806 +1547,834 @@ msgstr "पूर्ववर्ती कोड/विकल्प का स�
 msgid "used by the same player as the preceding code"
 msgstr "पिछले कोड के रूप में उसी खिलाड़ी द्वारा उपयोग किया जाता है"
 
-#: Koha/Database/Columns.pm:64
+#: Koha/Database/Auditor.pm:82
+msgid ""
+"These commands are only suggestions. They are not a replacement for the database update scripts run during installations and updates.\n"
+"Review the database, the atomic update files and the table definitions in kohastructure.sql before running any of the commands below:"
+msgstr ""
+
+#: Koha/Database/Auditor.pm:84
+msgid "Warning!"
+msgstr ""
+
+#: Koha/Database/Auditor.pm:88
+msgid "The installed database schema is correct."
+msgstr ""
+
+#: Koha/Database/Auditor.pm:89
+msgid "All is well"
+msgstr ""
+
+#: Koha/Database/Auditor.pm:111
+#, perl-format
+msgid "Parsing schema for database %s\n"
+msgstr ""
+
+#: Koha/Database/Auditor.pm:151
+#, perl-format
+msgid "Parsing schema for file %s\n"
+msgstr ""
+
+#: Koha/Database/Columns.pm:73
 msgid "Basket ID (internal)"
 msgstr "बास्केट आईडी (आंतरिक)"
 
-#: Koha/Database/Columns.pm:65 Koha/Database/Columns.pm:203
-#: Koha/Database/Columns.pm:253 Koha/Database/Columns.pm:271
+#: Koha/Database/Columns.pm:74 Koha/Database/Columns.pm:212
+#: Koha/Database/Columns.pm:262 Koha/Database/Columns.pm:280
 msgid "Biblio number (internal)"
 msgstr "Biblio संख्या (आंतरिक)"
 
-#: Koha/Database/Columns.pm:66
+#: Koha/Database/Columns.pm:75
 msgid "Fund ID (internal)"
 msgstr "कोष आईडी (आंतरिक)"
 
-#: Koha/Database/Columns.pm:67 Koha/Database/Columns.pm:79
+#: Koha/Database/Columns.pm:76 Koha/Database/Columns.pm:88
 msgid "Not used (deprecated)"
 msgstr "उपयोग नहीं किया (पदावनत)"
 
-#: Koha/Database/Columns.pm:68
+#: Koha/Database/Columns.pm:77
 msgid "Cancellation reason"
 msgstr "रद्द करने का कारण"
 
-#: Koha/Database/Columns.pm:69
+#: Koha/Database/Columns.pm:78
 msgid "Borrower number of creator"
 msgstr "उधारकर्ता निर्माता की संख्या"
 
-#: Koha/Database/Columns.pm:70
+#: Koha/Database/Columns.pm:79
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
 msgid "Currency"
 msgstr "मुद्रा"
 
-#: Koha/Database/Columns.pm:71
+#: Koha/Database/Columns.pm:80
 msgid "Cancellation date"
 msgstr "रद्द करने की तारीख"
 
-#: Koha/Database/Columns.pm:72
+#: Koha/Database/Columns.pm:81
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
 msgid "Date received"
 msgstr "प्राप्ति दिनांक"
 
-#: Koha/Database/Columns.pm:73
+#: Koha/Database/Columns.pm:82
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 msgid "Discount"
 msgstr "छूट"
 
-#: Koha/Database/Columns.pm:74
+#: Koha/Database/Columns.pm:83
 msgid "Budgeted cost, tax excl."
 msgstr "बजट लागत, कर अति."
 
-#: Koha/Database/Columns.pm:75
+#: Koha/Database/Columns.pm:84
 msgid "Budgeted cost, tax incl."
 msgstr "बजट लागत, कर सहित"
 
-#: Koha/Database/Columns.pm:76
+#: Koha/Database/Columns.pm:85
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
 msgid "Budgeted cost"
 msgstr "बजट लागत"
 
-#: Koha/Database/Columns.pm:77 Koha/Database/Columns.pm:255
+#: Koha/Database/Columns.pm:86 Koha/Database/Columns.pm:264
 msgid "Creation date"
 msgstr "निर्माण दिनांक"
 
-#: Koha/Database/Columns.pm:78
+#: Koha/Database/Columns.pm:87
 msgid "Estimated delivery date"
 msgstr "अनुमानित डिलीवरी तिथि"
 
-#: Koha/Database/Columns.pm:80
+#: Koha/Database/Columns.pm:89
 msgid "Invoice ID (internal)"
 msgstr "चालान नंबर (आंतरिक)"
 
-#: Koha/Database/Columns.pm:81
+#: Koha/Database/Columns.pm:90
 msgid "Line item ID (EDIFACT)"
 msgstr "लाइन आइटम आईडी (EDIFACT)"
 
-#: Koha/Database/Columns.pm:82
+#: Koha/Database/Columns.pm:91
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
 msgid "Vendor price"
 msgstr "विक्रेता मूल्य"
 
-#: Koha/Database/Columns.pm:83 Koha/Database/Columns.pm:226
+#: Koha/Database/Columns.pm:92 Koha/Database/Columns.pm:235
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
 msgid "Internal note"
 msgstr "आंतरिक नोट"
 
-#: Koha/Database/Columns.pm:84
+#: Koha/Database/Columns.pm:93
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
 msgid "Vendor note"
 msgstr "विक्रेता टिप्पणी"
 
-#: Koha/Database/Columns.pm:85
+#: Koha/Database/Columns.pm:94
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 msgid "Order number"
 msgstr "आदेश संख्या"
 
-#: Koha/Database/Columns.pm:86
+#: Koha/Database/Columns.pm:95
 msgid "Order status"
 msgstr "आदेश स्थिति"
 
-#: Koha/Database/Columns.pm:87
+#: Koha/Database/Columns.pm:96
 msgid "Parent order number (internal)"
 msgstr "मूल आदेश संख्या (आंतरिक)"
 
-#: Koha/Database/Columns.pm:88 Koha/Database/Columns.pm:335
+#: Koha/Database/Columns.pm:97 Koha/Database/Columns.pm:344
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
 msgid "Quantity"
 msgstr "मात्रा"
 
-#: Koha/Database/Columns.pm:89
+#: Koha/Database/Columns.pm:98
 msgid "Quantity received"
 msgstr "मात्रा प्राप्त"
 
-#: Koha/Database/Columns.pm:90 Koha/Database/Columns.pm:239
+#: Koha/Database/Columns.pm:99 Koha/Database/Columns.pm:248
 msgid "Replacement price"
 msgstr "प्रतिस्थापन मूल्य"
 
-#: Koha/Database/Columns.pm:91
+#: Koha/Database/Columns.pm:100
 msgid "Retail price, tax excl."
 msgstr "खुदरा मूल्य, कर अतिरिक्त"
 
-#: Koha/Database/Columns.pm:92
+#: Koha/Database/Columns.pm:101
 msgid "Retail price, tax incl."
 msgstr "खुदरा मूल्य, कर सहित"
 
-#: Koha/Database/Columns.pm:93
+#: Koha/Database/Columns.pm:102
 msgid "Retail price"
 msgstr "खुदरा मूल्य"
 
-#: Koha/Database/Columns.pm:94 Koha/Database/Columns.pm:96
+#: Koha/Database/Columns.pm:103 Koha/Database/Columns.pm:105
 msgid "Not used"
 msgstr "उपयोग नहीं किया"
 
-#: Koha/Database/Columns.pm:95
+#: Koha/Database/Columns.pm:104
 msgid "Statistic 1"
 msgstr "सांख्यिकी 1"
 
-#: Koha/Database/Columns.pm:97
+#: Koha/Database/Columns.pm:106
 msgid "Statistic 2"
 msgstr "सांख्यिकी 2"
 
-#: Koha/Database/Columns.pm:98
+#: Koha/Database/Columns.pm:107
 msgid "Subscription ID (internal)"
 msgstr "बिब्लियो आईडी (आंतरिक)"
 
-#: Koha/Database/Columns.pm:99
+#: Koha/Database/Columns.pm:108
 msgid "Vendor reference number (EDIFACT)"
 msgstr "विक्रेता संदर्भ संख्या (EDIFACT)"
 
-#: Koha/Database/Columns.pm:100
+#: Koha/Database/Columns.pm:109
 msgid "Vendor reference qualifier (EDIFACT)"
 msgstr "विक्रेता संदर्भ क्वालीफायर (EDIFACT)"
 
-#: Koha/Database/Columns.pm:101
+#: Koha/Database/Columns.pm:110
 msgid "Vendor report (EDIFACT)"
 msgstr "विक्रेता रिपोर्ट (EDIFACT)"
 
-#: Koha/Database/Columns.pm:102
+#: Koha/Database/Columns.pm:111
 msgid "Tax rate backup (deprecated)"
 msgstr "कर दर बैकअप (पदावनत)"
 
-#: Koha/Database/Columns.pm:103
+#: Koha/Database/Columns.pm:112
 msgid "Tax rate on order"
 msgstr "आदेश पर कर दर"
 
-#: Koha/Database/Columns.pm:104
+#: Koha/Database/Columns.pm:113
 msgid "Tax rate on receive"
 msgstr "प्राप्ति पर कर दर"
 
-#: Koha/Database/Columns.pm:105
+#: Koha/Database/Columns.pm:114
 msgid "Tax value backup (deprecated)"
 msgstr "कर मूल्य बैकअप (पदावनत)"
 
-#: Koha/Database/Columns.pm:106
+#: Koha/Database/Columns.pm:115
 msgid "Tax amount on order"
 msgstr "आदेश पर कर राशि"
 
-#: Koha/Database/Columns.pm:107
+#: Koha/Database/Columns.pm:116
 msgid "Tax amount on receive"
 msgstr "प्राप्ति पर कर राशि"
 
-#: Koha/Database/Columns.pm:108
+#: Koha/Database/Columns.pm:117
 msgid "Timestamp"
 msgstr "टाइमस्टैंप"
 
-#: Koha/Database/Columns.pm:109
+#: Koha/Database/Columns.pm:118
 msgid "Uncertain price"
 msgstr "अनिश्चित मूल्य"
 
-#: Koha/Database/Columns.pm:110
+#: Koha/Database/Columns.pm:119
 msgid "Actual cost, tax excl."
 msgstr "वास्तविक भुगतान टैक्स अति."
 
-#: Koha/Database/Columns.pm:111
+#: Koha/Database/Columns.pm:120
 msgid "Actual cost, tax incl."
 msgstr "वास्तविक लागत टैक्स सहित"
 
-#: Koha/Database/Columns.pm:112
+#: Koha/Database/Columns.pm:121
 msgid "Actual cost"
 msgstr "वास्तविक लागत"
 
-#: Koha/Database/Columns.pm:115
+#: Koha/Database/Columns.pm:124
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:19
 msgid "Address"
 msgstr "पता"
 
-#: Koha/Database/Columns.pm:116
+#: Koha/Database/Columns.pm:125
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:20
 msgid "Address 2"
 msgstr "पता 2"
 
-#: Koha/Database/Columns.pm:117
+#: Koha/Database/Columns.pm:126
 msgid "Alternate contact: Address"
 msgstr "वैकल्पिक संपर्क पता"
 
-#: Koha/Database/Columns.pm:118
+#: Koha/Database/Columns.pm:127
 msgid "Alternate contact: Address 2"
 msgstr "वैकल्पिक संपर्क पता 2"
 
-#: Koha/Database/Columns.pm:119
+#: Koha/Database/Columns.pm:128
 msgid "Alternate contact: City"
 msgstr "वैकल्पिक संपर्कः नगर"
 
-#: Koha/Database/Columns.pm:120
+#: Koha/Database/Columns.pm:129
 msgid "Alternate contact: Country"
 msgstr "वैकल्पिक संपर्कः देश"
 
-#: Koha/Database/Columns.pm:121 Koha/Database/Columns.pm:146
+#: Koha/Database/Columns.pm:130 Koha/Database/Columns.pm:155
 msgid "Alternate contact: First name"
 msgstr "वैकल्पिक संपर्कछ प्रथम नाम"
 
-#: Koha/Database/Columns.pm:122
+#: Koha/Database/Columns.pm:131
 msgid "Alternate contact: Phone"
 msgstr "वैकल्पिक संपर्कः फोन"
 
-#: Koha/Database/Columns.pm:123
+#: Koha/Database/Columns.pm:132
 msgid "Alternate contact: State"
 msgstr "वैकल्पिक संपर्कः राज्य"
 
-#: Koha/Database/Columns.pm:124 Koha/Database/Columns.pm:147
+#: Koha/Database/Columns.pm:133 Koha/Database/Columns.pm:156
 msgid "Alternate contact: Surname"
 msgstr "वैकल्पिक संपर्कः कुलनाम"
 
-#: Koha/Database/Columns.pm:125
+#: Koha/Database/Columns.pm:134
 msgid "Alternate contact: ZIP/Postal code"
 msgstr "वैकल्पिक संपर्कः ZIP/पोस्टल कोड "
 
-#: Koha/Database/Columns.pm:126
+#: Koha/Database/Columns.pm:135
 msgid "Data anonymization flag"
 msgstr "आंकड़ा अनामीकरण ध्वज"
 
-#: Koha/Database/Columns.pm:127
+#: Koha/Database/Columns.pm:136
 msgid "Authentication method"
 msgstr "प्रमाणन विधि"
 
-#: Koha/Database/Columns.pm:128
+#: Koha/Database/Columns.pm:137
 msgid "Allow auto-renewals"
 msgstr "ऑटो नवीनीकरण की अनुमति दें"
 
-#: Koha/Database/Columns.pm:129
+#: Koha/Database/Columns.pm:138
 msgid "Alternate address: Address"
 msgstr "वैकल्पिक पता: पता"
 
-#: Koha/Database/Columns.pm:130
+#: Koha/Database/Columns.pm:139
 msgid "Alternate address: Address 2"
 msgstr "वैकल्पिक पताः पता 2"
 
-#: Koha/Database/Columns.pm:131
+#: Koha/Database/Columns.pm:140
 msgid "Alternate address: City"
 msgstr "वैकल्पिक पताः नगर"
 
-#: Koha/Database/Columns.pm:132
+#: Koha/Database/Columns.pm:141
 msgid "Alternate address: Country"
 msgstr "वैकल्पिक पताः देश"
 
-#: Koha/Database/Columns.pm:133
+#: Koha/Database/Columns.pm:142
 msgid "Alternate address: Email"
 msgstr "वैकल्पिक पताः ईमेल"
 
-#: Koha/Database/Columns.pm:134
+#: Koha/Database/Columns.pm:143
 msgid "Alternate address: Phone"
 msgstr "वैकल्पिक पताः फोन"
 
-#: Koha/Database/Columns.pm:135
+#: Koha/Database/Columns.pm:144
 msgid "Alternate address: State"
 msgstr "वैकल्पिक पताः राज्य"
 
-#: Koha/Database/Columns.pm:136
+#: Koha/Database/Columns.pm:145
 msgid "Alternate address: Street number"
 msgstr "वैकल्पिक पताः गली नंबर"
 
-#: Koha/Database/Columns.pm:137
+#: Koha/Database/Columns.pm:146
 msgid "Alternate address: Street type"
 msgstr "वैकल्पिक पताः गली प्रकार"
 
-#: Koha/Database/Columns.pm:138
+#: Koha/Database/Columns.pm:147
 msgid "Alternate address: ZIP/Postal code"
 msgstr "वैकल्पिक पताः ZIP/पोस्टल कोड"
 
-#: Koha/Database/Columns.pm:139
+#: Koha/Database/Columns.pm:148
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:54
 msgid "Circulation note"
 msgstr "परिसंचालन ध्यान दें: "
 
-#: Koha/Database/Columns.pm:140 Koha/Database/Columns.pm:303
+#: Koha/Database/Columns.pm:149 Koha/Database/Columns.pm:312
 msgid "Borrower number"
 msgstr "उधारकर्ता संख्या"
 
-#: Koha/Database/Columns.pm:141
+#: Koha/Database/Columns.pm:150
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Home library"
 msgstr "होम लाइब्रेरी"
 
-#: Koha/Database/Columns.pm:142
+#: Koha/Database/Columns.pm:151
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:8
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/html_helpers.inc:183
 msgid "Card number"
 msgstr "कार्ड संख्या"
 
-#: Koha/Database/Columns.pm:143 Koha/Database/Columns.pm:305
+#: Koha/Database/Columns.pm:152 Koha/Database/Columns.pm:314
 msgid "Patron category"
 msgstr "संरक्षक वर्ग"
 
-#: Koha/Database/Columns.pm:144
+#: Koha/Database/Columns.pm:153
 msgid "Check for previous checkouts"
 msgstr "पिछला चैकआउट के लिए जाँच"
 
-#: Koha/Database/Columns.pm:145
+#: Koha/Database/Columns.pm:154
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:21
 msgid "City"
 msgstr "नगर"
 
-#: Koha/Database/Columns.pm:148
+#: Koha/Database/Columns.pm:157
 msgid "Alternate contact: Note"
 msgstr "वैकल्पिक संपर्कः टिप्पणी"
 
-#: Koha/Database/Columns.pm:149
+#: Koha/Database/Columns.pm:158
 msgid "Alternate contact: Title"
 msgstr "वैकल्पिक संपर्कः शीर्षक"
 
-#: Koha/Database/Columns.pm:150
+#: Koha/Database/Columns.pm:159
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:24
 msgid "Country"
 msgstr "देश"
 
-#: Koha/Database/Columns.pm:151
+#: Koha/Database/Columns.pm:160
 msgid "Account renewal date"
 msgstr "खाता नवीकरण तिथि"
 
-#: Koha/Database/Columns.pm:152
+#: Koha/Database/Columns.pm:161
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:44
 msgid "Registration date"
 msgstr "पंजीकरण तिथि"
 
-#: Koha/Database/Columns.pm:153
+#: Koha/Database/Columns.pm:162
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:45
 msgid "Expiry date"
 msgstr "समाप्ति तिथि"
 
-#: Koha/Database/Columns.pm:154
+#: Koha/Database/Columns.pm:163
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:41
 msgid "Date of birth"
 msgstr "जन्म तिथि"
 
-#: Koha/Database/Columns.pm:155
+#: Koha/Database/Columns.pm:164
 msgid "Restricted [until] flag"
 msgstr "प्रतिबंधित [जब तक] झंडा"
 
-#: Koha/Database/Columns.pm:156
+#: Koha/Database/Columns.pm:165
 msgid "Comment"
 msgstr "टिप्पणी "
 
-#: Koha/Database/Columns.pm:157
+#: Koha/Database/Columns.pm:166
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:25
 msgid "Primary email"
 msgstr "प्राथमिक ईमेल"
 
-#: Koha/Database/Columns.pm:158
+#: Koha/Database/Columns.pm:167
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:29
 msgid "Secondary email"
 msgstr "माध्यमिक ईमेल"
 
-#: Koha/Database/Columns.pm:159
+#: Koha/Database/Columns.pm:168
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:28
 msgid "Fax"
 msgstr "फैक्स"
 
-#: Koha/Database/Columns.pm:160
+#: Koha/Database/Columns.pm:169
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:10
 msgid "First name"
 msgstr "प्रथम नाम"
 
-#: Koha/Database/Columns.pm:161
+#: Koha/Database/Columns.pm:170
 msgid "System permissions"
 msgstr "सिस्टम अनुमतियाँ"
 
-#: Koha/Database/Columns.pm:162
+#: Koha/Database/Columns.pm:171
 msgid "Gone no address flag"
 msgstr "गया हुआ नहीं पता झंडा"
 
-#: Koha/Database/Columns.pm:163
+#: Koha/Database/Columns.pm:172
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:15
 msgid "Initials"
 msgstr "आद्याक्षरः"
 
-#: Koha/Database/Columns.pm:164
+#: Koha/Database/Columns.pm:173
 msgid "Preferred language for notices"
 msgstr "नोटिस के लिए पसंदीदा भाषा"
 
-#: Koha/Database/Columns.pm:165
+#: Koha/Database/Columns.pm:174
 msgid "Last activity date"
 msgstr "अंतिम गतिविधि तिथि"
 
-#: Koha/Database/Columns.pm:166
+#: Koha/Database/Columns.pm:175
 msgid "Number of failed login attempts"
 msgstr "विफल लॉगिन प्रयासों की संख्या"
 
-#: Koha/Database/Columns.pm:167
+#: Koha/Database/Columns.pm:176
 msgid "Lost card flag"
 msgstr "खोया कार्ड झंडा"
 
-#: Koha/Database/Columns.pm:168
+#: Koha/Database/Columns.pm:177
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:12
 msgid "Middle name"
 msgstr "मध्य नाम"
 
-#: Koha/Database/Columns.pm:169
+#: Koha/Database/Columns.pm:178
 msgid "Other phone"
 msgstr "अन्य फोन"
 
-#: Koha/Database/Columns.pm:170
+#: Koha/Database/Columns.pm:179
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:59
 msgid "OPAC note"
 msgstr "OPAC ध्यान दें"
 
-#: Koha/Database/Columns.pm:171
+#: Koha/Database/Columns.pm:180
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:14
 msgid "Other name"
 msgstr "अन्य नाम"
 
-#: Koha/Database/Columns.pm:172
+#: Koha/Database/Columns.pm:181
 msgid "Overdrive auth token"
 msgstr "ओवरड्राइव प्रामाणिक टोकन"
 
-#: Koha/Database/Columns.pm:173
+#: Koha/Database/Columns.pm:182
 msgid "Password expiration date"
 msgstr "पासवर्ड समाप्ति तिथि"
 
-#: Koha/Database/Columns.pm:174
+#: Koha/Database/Columns.pm:183
 msgid "Password"
 msgstr "पासवर्ड"
 
-#: Koha/Database/Columns.pm:175
+#: Koha/Database/Columns.pm:184
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:26
 msgid "Primary phone"
 msgstr "प्राथमिक फ़ोन"
 
-#: Koha/Database/Columns.pm:176
+#: Koha/Database/Columns.pm:185
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:30
 msgid "Secondary phone"
 msgstr "माध्यमिक फोन"
 
-#: Koha/Database/Columns.pm:177
+#: Koha/Database/Columns.pm:186
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:11
 msgid "Preferred name"
 msgstr "पसंदीदा नाम"
 
-#: Koha/Database/Columns.pm:178
+#: Koha/Database/Columns.pm:187
 msgid "Primary contact method"
 msgstr "प्राथमिक संपर्क विधि"
 
-#: Koha/Database/Columns.pm:179
+#: Koha/Database/Columns.pm:188
 msgid "Show checkouts to guarantor"
 msgstr "गारंटर को चेकआउट दिखाएं"
 
-#: Koha/Database/Columns.pm:180
+#: Koha/Database/Columns.pm:189
 msgid "Show fines to guarantor"
 msgstr "गारंटर को जुर्माना दिखाएं"
 
-#: Koha/Database/Columns.pm:181
+#: Koha/Database/Columns.pm:190
 msgid "Privacy settings"
 msgstr "गोपनीयता सेटिंग"
 
-#: Koha/Database/Columns.pm:182
+#: Koha/Database/Columns.pm:191
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:16
 msgid "Pronouns"
 msgstr "सर्वनाम"
 
-#: Koha/Database/Columns.pm:183
+#: Koha/Database/Columns.pm:192
 msgid "Protected"
 msgstr "संरक्षित"
 
-#: Koha/Database/Columns.pm:184
+#: Koha/Database/Columns.pm:193
 msgid "Relationship"
 msgstr "संबन्ध"
 
-#: Koha/Database/Columns.pm:185
+#: Koha/Database/Columns.pm:194
 msgid "Secret (2FA)"
 msgstr "गुप्त (2FA)"
 
-#: Koha/Database/Columns.pm:186
+#: Koha/Database/Columns.pm:195
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:56
 msgid "Gender"
 msgstr "लिंग"
 
-#: Koha/Database/Columns.pm:187
+#: Koha/Database/Columns.pm:196
 msgid "SMS provider ID (internal)"
 msgstr "एसएमएस प्रदाता आईडी (आंतरिक)"
 
-#: Koha/Database/Columns.pm:188
+#: Koha/Database/Columns.pm:197
 msgid "Mobile phone number"
 msgstr "मोबाइल फोन नंबर"
 
-#: Koha/Database/Columns.pm:189
+#: Koha/Database/Columns.pm:198
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:61
 msgid "Sort 1"
 msgstr "छटाई 1"
 
-#: Koha/Database/Columns.pm:190
+#: Koha/Database/Columns.pm:199
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:62
 msgid "Sort 2"
 msgstr "छटाई 2"
 
-#: Koha/Database/Columns.pm:191
+#: Koha/Database/Columns.pm:200
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:22
 msgid "State"
 msgstr "राज्य"
 
-#: Koha/Database/Columns.pm:192
+#: Koha/Database/Columns.pm:201
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:17
 msgid "Street number"
 msgstr "गली नंबर"
 
-#: Koha/Database/Columns.pm:193
+#: Koha/Database/Columns.pm:202
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:18
 msgid "Street type"
 msgstr "गली प्रकार"
 
-#: Koha/Database/Columns.pm:194
+#: Koha/Database/Columns.pm:203
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:9
 msgid "Surname"
 msgstr "उपनाम"
 
-#: Koha/Database/Columns.pm:195
+#: Koha/Database/Columns.pm:204
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:13
 msgid "Salutation"
 msgstr "संबोधन"
 
-#: Koha/Database/Columns.pm:196
+#: Koha/Database/Columns.pm:205
 msgid "Last update date"
 msgstr "अंतिम अद्यतन तिथि"
 
-#: Koha/Database/Columns.pm:197
+#: Koha/Database/Columns.pm:206
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:58
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/html_helpers.inc:185
 msgid "Username"
 msgstr "प्रयोक्ता नाम:"
 
-#: Koha/Database/Columns.pm:198
+#: Koha/Database/Columns.pm:207
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:23
 msgid "ZIP/Postal code"
 msgstr "जिप/डाक कोड"
 
-#: Koha/Database/Columns.pm:201
+#: Koha/Database/Columns.pm:210
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
 msgid "Barcode"
 msgstr "बारकोड"
 
-#: Koha/Database/Columns.pm:202 Koha/Database/Columns.pm:270
+#: Koha/Database/Columns.pm:211 Koha/Database/Columns.pm:279
 msgid "Biblio item number (internal)"
 msgstr "बिब्लियो आइटम नंबर (आंतरिक)"
 
-#: Koha/Database/Columns.pm:204
+#: Koha/Database/Columns.pm:213
 msgid "Bookable"
 msgstr "बुक करने योग्य"
 
-#: Koha/Database/Columns.pm:205
+#: Koha/Database/Columns.pm:214
 msgid "Source of acquisition"
 msgstr "अधिग्रहण के स्रोत"
 
-#: Koha/Database/Columns.pm:206 Koha/Database/Columns.pm:306
+#: Koha/Database/Columns.pm:215 Koha/Database/Columns.pm:315
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Collection"
 msgstr "संग्रह"
 
-#: Koha/Database/Columns.pm:207 Koha/Database/Columns.pm:274
+#: Koha/Database/Columns.pm:216 Koha/Database/Columns.pm:283
 msgid "Koha normalized classification for sorting"
 msgstr "कोहा छँटाई के लिए सामान्यीकृत वर्गीकरण"
 
-#: Koha/Database/Columns.pm:208 Koha/Database/Columns.pm:275
+#: Koha/Database/Columns.pm:217 Koha/Database/Columns.pm:284
 msgid "Source of classification or shelving scheme"
 msgstr "वर्गीकरण का स्त्रोत या शेल्विग योजना"
 
-#: Koha/Database/Columns.pm:209
+#: Koha/Database/Columns.pm:218
 msgid "Coded location qualifier"
 msgstr "कोडित स्थान क्वालीफायर"
 
-#: Koha/Database/Columns.pm:210
+#: Koha/Database/Columns.pm:219
 msgid "Copy number"
 msgstr "कापी नंबर"
 
-#: Koha/Database/Columns.pm:211
+#: Koha/Database/Columns.pm:220
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Damaged status"
 msgstr "क्षतिग्रस्त स्तर"
 
-#: Koha/Database/Columns.pm:212
+#: Koha/Database/Columns.pm:221
 msgid "Damaged on"
 msgstr "पर क्षतिग्रस्त"
 
-#: Koha/Database/Columns.pm:213
+#: Koha/Database/Columns.pm:222
 msgid "Date acquired"
 msgstr "दिनांक को प्राप्त"
 
-#: Koha/Database/Columns.pm:214
+#: Koha/Database/Columns.pm:223
 msgid "Date last checked out"
 msgstr "आइटम  अंतिम चेक आउट"
 
-#: Koha/Database/Columns.pm:215
+#: Koha/Database/Columns.pm:224
 msgid "Date last seen"
 msgstr "पिछले देखा दिनांक"
 
-#: Koha/Database/Columns.pm:216
+#: Koha/Database/Columns.pm:225
 msgid "Deleted on"
 msgstr "पर हटा दिया गया"
 
-#: Koha/Database/Columns.pm:217
+#: Koha/Database/Columns.pm:226
 msgid "Serial enumeraton/chronology"
 msgstr "सीरियल गणन/कालक्रम"
 
-#: Koha/Database/Columns.pm:218
+#: Koha/Database/Columns.pm:227
 msgid "Exclude from local holds priority"
 msgstr "स्थानीय होल्ड प्राथमिकता को छोड़कर "
 
-#: Koha/Database/Columns.pm:219
+#: Koha/Database/Columns.pm:228
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Current library"
 msgstr "वर्तमान लाइब्रेरी"
 
-#: Koha/Database/Columns.pm:220
+#: Koha/Database/Columns.pm:229
 msgid "Permanent library"
 msgstr "स्थाई लाइब्रेरी"
 
-#: Koha/Database/Columns.pm:221
+#: Koha/Database/Columns.pm:230
 msgid "Total checkouts"
 msgstr "कुल चैकआउट:"
 
-#: Koha/Database/Columns.pm:222 Koha/Database/Columns.pm:318
+#: Koha/Database/Columns.pm:231 Koha/Database/Columns.pm:327
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Call number"
 msgstr "कॉल नंबर"
 
-#: Koha/Database/Columns.pm:223
+#: Koha/Database/Columns.pm:232
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Lost status"
 msgstr "स्तर खोया"
 
-#: Koha/Database/Columns.pm:224
+#: Koha/Database/Columns.pm:233
 msgid "Lost on"
 msgstr "पर खोया"
 
-#: Koha/Database/Columns.pm:225
+#: Koha/Database/Columns.pm:234
 msgid "Public note"
 msgstr "सार्वजनिक टिप्पणी:"
 
-#: Koha/Database/Columns.pm:227
+#: Koha/Database/Columns.pm:236
 msgid "Koha item number (autogenerated)"
 msgstr "कोहा आइटम नंबर (स्वतः निर्मित)"
 
-#: Koha/Database/Columns.pm:228 Koha/Database/Columns.pm:310
-#: Koha/Database/Columns.pm:330
+#: Koha/Database/Columns.pm:237 Koha/Database/Columns.pm:319
+#: Koha/Database/Columns.pm:339
 msgid "Koha item type"
 msgstr "कोहा आइटम प्रकार"
 
-#: Koha/Database/Columns.pm:229
+#: Koha/Database/Columns.pm:238
 msgid "Total local uses"
 msgstr "कुल स्थानीय उपयोग"
 
-#: Koha/Database/Columns.pm:230 Koha/Database/Columns.pm:311
+#: Koha/Database/Columns.pm:239 Koha/Database/Columns.pm:320
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Shelving location"
 msgstr "शैल्विग स्थान"
 
-#: Koha/Database/Columns.pm:231
+#: Koha/Database/Columns.pm:240
 msgid "Materials specified"
 msgstr "सामग्री निर्दिष्ट"
 
-#: Koha/Database/Columns.pm:232
+#: Koha/Database/Columns.pm:241
 msgid "Additional subfields (XML)"
 msgstr "अतिरिक्त उपक्षेत्रों  (XML)"
 
-#: Koha/Database/Columns.pm:233
+#: Koha/Database/Columns.pm:242
 msgid "New status"
 msgstr "नई स्थिति"
 
-#: Koha/Database/Columns.pm:235
+#: Koha/Database/Columns.pm:244
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Due date"
 msgstr "नियत तारीख"
 
-#: Koha/Database/Columns.pm:236
+#: Koha/Database/Columns.pm:245
 msgid "Permanent shelving location"
 msgstr "स्थाई शेल्विग स्थान"
 
-#: Koha/Database/Columns.pm:237
+#: Koha/Database/Columns.pm:246
 msgid "Price"
 msgstr "मूल्य"
 
-#: Koha/Database/Columns.pm:238
+#: Koha/Database/Columns.pm:247
 msgid "Total renewals"
 msgstr "कुल नवीनीकरण"
 
-#: Koha/Database/Columns.pm:240
+#: Koha/Database/Columns.pm:249
 msgid "Price effective from"
 msgstr "मूल्य से प्रभावी"
 
-#: Koha/Database/Columns.pm:241
+#: Koha/Database/Columns.pm:250
 msgid "Total holds"
 msgstr "कुल होल्ड"
 
-#: Koha/Database/Columns.pm:242
+#: Koha/Database/Columns.pm:251
 msgid "Use restrictions"
 msgstr "उपयोग प्रतिबंध"
 
-#: Koha/Database/Columns.pm:243
+#: Koha/Database/Columns.pm:252
 msgid "Shelving control number"
 msgstr "शैल्विग नियंत्रण संख्या"
 
-#: Koha/Database/Columns.pm:244
+#: Koha/Database/Columns.pm:253
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Inventory number"
 msgstr "इन्वेंटरी संख्या"
 
-#: Koha/Database/Columns.pm:245 Koha/Database/Columns.pm:264
-#: Koha/Database/Columns.pm:295
+#: Koha/Database/Columns.pm:254 Koha/Database/Columns.pm:273
+#: Koha/Database/Columns.pm:304
 msgid "Modification date"
 msgstr "परिवर्धन की तारीख़"
 
-#: Koha/Database/Columns.pm:246
+#: Koha/Database/Columns.pm:255
 msgid "Uniform Resource Identifier"
 msgstr "यूनिफॉर्म रिसोर्स पहचानकर्ता"
 
-#: Koha/Database/Columns.pm:247
+#: Koha/Database/Columns.pm:256
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Withdrawn status"
 msgstr "वापस ले लिया स्थिति"
 
-#: Koha/Database/Columns.pm:248
+#: Koha/Database/Columns.pm:257
 msgid "Withdrawn on"
 msgstr "को वापस ले लिया"
 
-#: Koha/Database/Columns.pm:251
+#: Koha/Database/Columns.pm:260
 msgid "Abstract"
 msgstr "सार"
 
-#: Koha/Database/Columns.pm:252 Koha/Database/Columns.pm:325
+#: Koha/Database/Columns.pm:261 Koha/Database/Columns.pm:334
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 msgid "Author"
 msgstr "लेखक"
 
-#: Koha/Database/Columns.pm:254 Koha/Database/Columns.pm:328
+#: Koha/Database/Columns.pm:263 Koha/Database/Columns.pm:337
 msgid "Copyright date"
 msgstr "कॉपीराइट तिथि"
 
-#: Koha/Database/Columns.pm:256
+#: Koha/Database/Columns.pm:265
 msgid "Framework code"
 msgstr "फ्रेमवर्क कोड"
 
-#: Koha/Database/Columns.pm:257
+#: Koha/Database/Columns.pm:266
 msgid "Medium"
 msgstr "माध्यम"
 
-#: Koha/Database/Columns.pm:258 Koha/Database/Columns.pm:288
+#: Koha/Database/Columns.pm:267 Koha/Database/Columns.pm:297
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
 msgid "Notes"
 msgstr "नोट्स"
 
-#: Koha/Database/Columns.pm:259
+#: Koha/Database/Columns.pm:268
 msgid "Name of part/section of a work"
 msgstr "किसी कार्य के भाग/खंड का नाम"
 
-#: Koha/Database/Columns.pm:260
+#: Koha/Database/Columns.pm:269
 msgid "Number of part/section of a work"
 msgstr "किसी कार्य के भाग/खंड का नाम"
 
-#: Koha/Database/Columns.pm:261
+#: Koha/Database/Columns.pm:270
 msgid "Is a serial?"
 msgstr "एक सीरियल है?"
 
-#: Koha/Database/Columns.pm:262
+#: Koha/Database/Columns.pm:271
 msgid "Series title"
 msgstr "श्रृंखला शीर्षक"
 
-#: Koha/Database/Columns.pm:263
+#: Koha/Database/Columns.pm:272
 msgid "Remainder of title"
 msgstr "शीर्षक का अनुस्मारक"
 
-#: Koha/Database/Columns.pm:265 Koha/Database/Columns.pm:336
+#: Koha/Database/Columns.pm:274 Koha/Database/Columns.pm:345
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
@@ -2355,181 +2383,181 @@ msgstr "शीर्षक का अनुस्मारक"
 msgid "Title"
 msgstr "शीर्षक"
 
-#: Koha/Database/Columns.pm:266
+#: Koha/Database/Columns.pm:275
 msgid "Uniform title"
 msgstr "यूनिफॉर्म शीर्षक"
 
-#: Koha/Database/Columns.pm:269
+#: Koha/Database/Columns.pm:278
 msgid "Age restriction"
 msgstr "उम्र प्रतिबन्ध"
 
-#: Koha/Database/Columns.pm:272
+#: Koha/Database/Columns.pm:281
 msgid "Classification part"
 msgstr "वर्गीकरण भाग"
 
-#: Koha/Database/Columns.pm:273
+#: Koha/Database/Columns.pm:282
 msgid "Item part"
 msgstr "आइटम भाग"
 
-#: Koha/Database/Columns.pm:276
+#: Koha/Database/Columns.pm:285
 msgid "Call number suffix"
 msgstr "कॉल नंबर प्रत्यय"
 
-#: Koha/Database/Columns.pm:277
+#: Koha/Database/Columns.pm:286
 msgid "Series statement"
 msgstr "श्रृंखला विवरण"
 
-#: Koha/Database/Columns.pm:278
+#: Koha/Database/Columns.pm:287
 msgid "Series ISSN"
 msgstr "श्रृंखला ISSN"
 
-#: Koha/Database/Columns.pm:279
+#: Koha/Database/Columns.pm:288
 msgid "Series volume"
 msgstr "श्रृंखला खंड"
 
-#: Koha/Database/Columns.pm:280
+#: Koha/Database/Columns.pm:289
 msgid "EAN"
 msgstr "ईएएन"
 
-#: Koha/Database/Columns.pm:281
+#: Koha/Database/Columns.pm:290
 msgid "Edition responsibility"
 msgstr "संस्करण उत्तरदायित्व"
 
-#: Koha/Database/Columns.pm:282
+#: Koha/Database/Columns.pm:291
 msgid "Edition statement"
 msgstr "संस्करण विवरण"
 
-#: Koha/Database/Columns.pm:283
+#: Koha/Database/Columns.pm:292
 msgid "Other physical details"
 msgstr "अन्य भौतिक विवरण"
 
-#: Koha/Database/Columns.pm:284 Koha/Database/Columns.pm:329
+#: Koha/Database/Columns.pm:293 Koha/Database/Columns.pm:338
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/lateorders.tt:6
 msgid "ISBN"
 msgstr "आईऍसबीऍन"
 
-#: Koha/Database/Columns.pm:285
+#: Koha/Database/Columns.pm:294
 msgid "ISSN"
 msgstr "आईएसएसएन"
 
-#: Koha/Database/Columns.pm:286
+#: Koha/Database/Columns.pm:295
 msgid "Biblio-level item type"
 msgstr "Biblio स्तर के आइटम प्रकार"
 
-#: Koha/Database/Columns.pm:287
+#: Koha/Database/Columns.pm:296
 msgid "LCCN"
 msgstr "LCCN"
 
-#: Koha/Database/Columns.pm:289
+#: Koha/Database/Columns.pm:298
 msgid "Number"
 msgstr "संख्या"
 
-#: Koha/Database/Columns.pm:290
+#: Koha/Database/Columns.pm:299
 msgid "Number of pages"
 msgstr "पृष्ठों की संख्या"
 
-#: Koha/Database/Columns.pm:291 Koha/Database/Columns.pm:333
+#: Koha/Database/Columns.pm:300 Koha/Database/Columns.pm:342
 msgid "Place of publication"
 msgstr "प्रकाशन का स्थान"
 
-#: Koha/Database/Columns.pm:292
+#: Koha/Database/Columns.pm:301
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Publication date"
 msgstr "प्रकाशन तिथि"
 
-#: Koha/Database/Columns.pm:293 Koha/Database/Columns.pm:334
+#: Koha/Database/Columns.pm:302 Koha/Database/Columns.pm:343
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Publisher"
 msgstr "प्रकाशक"
 
-#: Koha/Database/Columns.pm:294
+#: Koha/Database/Columns.pm:303
 msgid "Size"
 msgstr "आकार"
 
-#: Koha/Database/Columns.pm:296
+#: Koha/Database/Columns.pm:305
 #, fuzzy
 msgid "Total checkouts, all items"
 msgstr "कुल चैकआउट:"
 
-#: Koha/Database/Columns.pm:297
+#: Koha/Database/Columns.pm:306
 msgid "URL"
 msgstr "यूआरएल"
 
-#: Koha/Database/Columns.pm:298
+#: Koha/Database/Columns.pm:307
 msgid "Volume number"
 msgstr "खंड संख्या"
 
-#: Koha/Database/Columns.pm:299
+#: Koha/Database/Columns.pm:308
 msgid "Volume date"
 msgstr "खंड तिथि"
 
-#: Koha/Database/Columns.pm:300
+#: Koha/Database/Columns.pm:309
 msgid "Volume information"
 msgstr "खंड जानकारी"
 
-#: Koha/Database/Columns.pm:304 Koha/Database/Columns.pm:317
-#: Koha/Database/Columns.pm:326
+#: Koha/Database/Columns.pm:313 Koha/Database/Columns.pm:326
+#: Koha/Database/Columns.pm:335
 msgid "Library"
 msgstr "लाइब्रेरी"
 
-#: Koha/Database/Columns.pm:307
+#: Koha/Database/Columns.pm:316
 msgid "Statistics date and time"
 msgstr "सांख्यिकी की तारीख और समय"
 
-#: Koha/Database/Columns.pm:308
+#: Koha/Database/Columns.pm:317
 #, fuzzy
 msgid "Interface"
 msgstr "आंतरिक नोट"
 
-#: Koha/Database/Columns.pm:309
+#: Koha/Database/Columns.pm:318
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 msgid "Item number"
 msgstr "आइटम नंबर"
 
-#: Koha/Database/Columns.pm:312
+#: Koha/Database/Columns.pm:321
 msgid "SIP mode"
 msgstr "एसआईपी मोड"
 
-#: Koha/Database/Columns.pm:313
+#: Koha/Database/Columns.pm:322
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
 msgid "Transaction type"
 msgstr "लेनदेन प्रकार"
 
-#: Koha/Database/Columns.pm:314
+#: Koha/Database/Columns.pm:323
 msgid "Value"
 msgstr "मूल्य"
 
-#: Koha/Database/Columns.pm:319
+#: Koha/Database/Columns.pm:328
 msgid "End date"
 msgstr "अंतिम तिथि"
 
-#: Koha/Database/Columns.pm:320
+#: Koha/Database/Columns.pm:329
 msgid "Location"
 msgstr "स्थान"
 
-#: Koha/Database/Columns.pm:321
+#: Koha/Database/Columns.pm:330
 msgid "Periodicity"
 msgstr "आवधिकता"
 
-#: Koha/Database/Columns.pm:322
+#: Koha/Database/Columns.pm:331
 msgid "Start date"
 msgstr "आरम्भ तिथि"
 
-#: Koha/Database/Columns.pm:327
+#: Koha/Database/Columns.pm:336
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 msgid "Collection title"
 msgstr "संग्रह शीर्षक"
 
-#: Koha/Database/Columns.pm:331
+#: Koha/Database/Columns.pm:340
 msgid "Note"
 msgstr "नोट"
 
-#: Koha/Database/Columns.pm:332
+#: Koha/Database/Columns.pm:341
 msgid "Patron reason"
 msgstr "संरक्षक कारण"
 
@@ -2610,7 +2638,7 @@ msgid "Delete request"
 msgstr "अनुच्छेद अनुरोध"
 
 #: Koha/ILL/Request.pm:659
-#: koha-tmpl/intranet-tmpl/prog/en/includes/patron-search.inc:496
+#: koha-tmpl/intranet-tmpl/prog/en/includes/patron-search.inc:497
 msgid "Check out"
 msgstr "चेकआउट"
 
@@ -2872,6 +2900,20 @@ msgstr "पुस्तकालय द्वारा '{निधि}' की �
 msgctxt "Budget planning"
 msgid "Planning for '{fund}' by {type}"
 msgstr "{प्रकार} द्वारा '{फंड}' की योजना बनाना"
+
+#: koha-tmpl/intranet-tmpl/prog/en/includes/cat-toolbar.inc:133
+#, perl-brace-format
+msgid "There is an item attached to this record. You must delete all items before deleting this record"
+msgid_plural "There are {count} items attached to this record. You must delete all items before deleting this record"
+msgstr[0] ""
+msgstr[1] ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/includes/cat-toolbar.inc:138
+#, perl-brace-format
+msgid "There is a subscription attached to this record. You must delete all subscriptions before deleting this record"
+msgid_plural "There are {subscriptions_count} subscriptions attached to this record. You must delete all subscriptions before deleting this record"
+msgstr[0] ""
+msgstr[1] ""
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/country-list.inc:2
 msgid "Afghanistan"
@@ -3888,27 +3930,27 @@ msgstr "नया नकदी रजिस्टर"
 msgid "Set desk"
 msgstr "नई डेस्क"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers.inc:300
+#: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers.inc:304
 msgid "Item is checked out"
 msgstr "आइटम चैक आउट है"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers.inc:301
+#: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers.inc:305
 msgid "Item does not belong to your library"
 msgstr "आइटम आपके पुस्तकालय से संबंधित नहीं है"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers.inc:302
+#: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers.inc:306
 msgid "Item has a waiting hold"
 msgstr "आइटम का वेटिंग होल्ड है"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers.inc:303
+#: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers.inc:307
 msgid "Item has linked analytics"
 msgstr "आइटम ने एनालिटिक्स को जोड़ा है"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers.inc:304
+#: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers.inc:308
 msgid "Last item for bibliographic record with biblio-level hold on it"
 msgstr "इस पर ब्बिलियो-स्तर के होल्ड के साथ ग्रंथ सूची के लिए अंतिम आइटम"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers.inc:305
+#: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers.inc:309
 msgid "Unknown reason"
 msgstr "अज्ञात कारण"
 
@@ -4177,8 +4219,8 @@ msgstr "रिपोर्टों"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/course_reserves/add_items-step2.tt:16
 #: koha-tmpl/intranet-tmpl/prog/en/modules/course_reserves/batch_add_items.tt:14
 #: koha-tmpl/intranet-tmpl/prog/en/modules/course_reserves/batch_rm_items.tt:10
-#: koha-tmpl/intranet-tmpl/prog/en/modules/course_reserves/course-details.tt:15
-#: koha-tmpl/intranet-tmpl/prog/en/modules/course_reserves/course-reserves.tt:11
+#: koha-tmpl/intranet-tmpl/prog/en/modules/course_reserves/course-details.tt:16
+#: koha-tmpl/intranet-tmpl/prog/en/modules/course_reserves/course-reserves.tt:12
 #: koha-tmpl/intranet-tmpl/prog/en/modules/course_reserves/course.tt:14
 #: koha-tmpl/intranet-tmpl/prog/en/modules/course_reserves/invalid-course.tt:8
 #: koha-tmpl/intranet-tmpl/prog/en/modules/erm/erm.tt:12
@@ -4878,6 +4920,7 @@ msgid "Invoice"
 msgstr "चालान"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/invoice.tt:145
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/invoices.tt:115
 #, fuzzy
 msgid "Are you sure you want to delete this invoice?"
 msgstr "क्या आप सुनिश्चित हैं कि आप आइटम प्रकार को हटाना चाहते हैं '{item_type}'?"
@@ -5061,17 +5104,17 @@ msgstr "तालिका '{table_name}'"
 msgid "Additional fields"
 msgstr "अतिरिक्त क्षेत्र"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:194
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:205
 #, fuzzy
 msgid "Are you sure you want to delete this field?"
 msgstr "क्या आप सुनिश्चित हैं कि आप आइटम प्रकार को हटाना चाहते हैं '{item_type}'?"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:206
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:217
 #, perl-brace-format
 msgid "Modify field '{field_name}' for table '{table_name}'"
 msgstr "फ़ील्ड को संशोधित करें '{field_name}' तालिका के लिए '{table_name}'"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:208
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:219
 #, perl-brace-format
 msgid "New field for table '{table_name}'"
 msgstr "तालिका के लिए नया क्षेत्र '{table_name}'"
@@ -6525,23 +6568,23 @@ msgstr "{title} द्वारा {author}"
 msgid "(Record #{biblionumber})"
 msgstr "(रिकार्ड #{biblionumber})"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/additem.tt:57
+#: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/additem.tt:66
 #, perl-brace-format
 msgid "Edit {title} by {author}"
 msgstr "संपादित {title} द्वारा {author}"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/additem.tt:57
-#: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/additem.tt:59
+#: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/additem.tt:66
+#: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/additem.tt:68
 msgctxt "Bibliographic record number"
 msgid "Record #"
 msgstr "रिकार्ड #"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/additem.tt:59
+#: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/additem.tt:68
 #, perl-brace-format
 msgid "Edit {title}"
 msgstr "संपादित {title}"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/additem.tt:64
+#: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/additem.tt:73
 msgctxt "Items attached to a bibliographic record"
 msgid "Items"
 msgstr "आइटम"
@@ -7163,11 +7206,11 @@ msgstr "भंडार जोड़ें"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/course_reserves/add_items-step2.tt:15
 #: koha-tmpl/intranet-tmpl/prog/en/modules/course_reserves/batch_add_items.tt:13
 #: koha-tmpl/intranet-tmpl/prog/en/modules/course_reserves/batch_rm_items.tt:9
-#: koha-tmpl/intranet-tmpl/prog/en/modules/course_reserves/course-details.tt:14
-#: koha-tmpl/intranet-tmpl/prog/en/modules/course_reserves/course-reserves.tt:10
+#: koha-tmpl/intranet-tmpl/prog/en/modules/course_reserves/course-details.tt:15
+#: koha-tmpl/intranet-tmpl/prog/en/modules/course_reserves/course-reserves.tt:11
 #: koha-tmpl/intranet-tmpl/prog/en/modules/course_reserves/course.tt:13
 #: koha-tmpl/intranet-tmpl/prog/en/modules/course_reserves/invalid-course.tt:7
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-reserves.tt:10
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-reserves.tt:11
 msgid "Course reserves"
 msgstr "कोर्स रिजर्व"
 
@@ -7196,14 +7239,14 @@ msgid_plural "{title} ({barcode}) was removed from {count} courses."
 msgstr[0] "{title} ({barcode}) से हटा दिया गया था {count} course."
 msgstr[1] "{title} ({barcode}) से हटा दिया गया था {count} courses."
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/course_reserves/course-details.tt:13
+#: koha-tmpl/intranet-tmpl/prog/en/modules/course_reserves/course-details.tt:14
 #, perl-brace-format
 msgid "Course details for {course_name}"
 msgstr "के लिए पाठ्यक्रम विवरण {course_name}"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/course_reserves/course-details.tt:90
-#: koha-tmpl/intranet-tmpl/prog/en/modules/course_reserves/course-reserves.tt:56
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-reserves.tt:41
+#: koha-tmpl/intranet-tmpl/prog/en/modules/course_reserves/course-details.tt:91
+#: koha-tmpl/intranet-tmpl/prog/en/modules/course_reserves/course-reserves.tt:57
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-reserves.tt:42
 msgctxt "Semester"
 msgid "Term"
 msgstr "शर्ते"
@@ -7219,7 +7262,7 @@ msgstr "नया पाठ्यक्रम"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/course_reserves/course.tt:108
 #: koha-tmpl/intranet-tmpl/prog/en/modules/course_reserves/course.tt:121
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:41
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:42
 msgctxt "Semester"
 msgid "Term:"
 msgstr "शर्ते:"
@@ -7835,7 +7878,7 @@ msgstr "रिकॉल"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/picture-upload.tt:9
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/upload.tt:17
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/viewlog.tt:13
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-authoritiessearchresultlist.tt:44
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-authoritiessearchresultlist.tt:13
 msgid "Results"
 msgstr "परिणाम"
 
@@ -8255,12 +8298,12 @@ msgctxt "purchase suggestion created by"
 msgid "Created by:"
 msgstr "द्वारा बनाया गया:"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/suggestion/suggestion.tt:1541
+#: koha-tmpl/intranet-tmpl/prog/en/modules/suggestion/suggestion.tt:1540
 msgid "Select suggester"
 msgstr "चयनकर्ता"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/suggestion/suggestion.tt:1544
-#: koha-tmpl/intranet-tmpl/prog/en/modules/suggestion/suggestion.tt:1549
+#: koha-tmpl/intranet-tmpl/prog/en/modules/suggestion/suggestion.tt:1543
+#: koha-tmpl/intranet-tmpl/prog/en/modules/suggestion/suggestion.tt:1548
 msgid "Select manager"
 msgstr "प्रबंधक चुनें"
 
@@ -9066,7 +9109,7 @@ msgstr "मार्क आयात"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth-detail.tt:16
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-authorities-home.tt:10
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-authoritiessearchresultlist.tt:45
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-authoritiessearchresultlist.tt:14
 #, fuzzy
 msgid "Authority search"
 msgstr "प्राधिकारी खोज परिणाम"
@@ -9081,7 +9124,7 @@ msgstr "कोहा में लॉग इन करें"
 msgid "Catalog login disabled"
 msgstr "प्लगइन्स अक्षम"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-authoritiessearchresultlist.tt:124
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-authoritiessearchresultlist.tt:93
 msgid "record"
 msgid_plural "records"
 msgstr[0] "रिकार्ड"
@@ -9101,9 +9144,9 @@ msgstr "आदेश खोज"
 msgid "Browse our catalog"
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:13
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:29
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:38
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:14
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:30
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:39
 #, fuzzy, perl-brace-format
 msgid "Course reserves for '{course_name}'"
 msgstr "के लिए पाठ्यक्रम विवरण {course_name}"
