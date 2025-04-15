@@ -1,7 +1,7 @@
 # Compendium of zh_CN.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.12.00.020\n"
+"Project-Id-Version: Koha 24.12.00.024\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:37-0300\n"
 "PO-Revision-Date: 2025-04-14 03:56+0000\n"
@@ -1618,6 +1618,23 @@ msgstr "用以下的文字来做为MARC21权威纪录在667$a 字段a的默认�
 # Authorities > General
 msgid "authorities.pref#GenerateAuthorityField670# Use the following text as default value for the 670$a field of MARC21 authority records (must not require <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=RequireChoosingExistingAuthority'>RequireChoosingExistingAuthority</a> and must allow <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=AutoCreateAuthorities'>AutoCreateAuthorities</a>):"
 msgstr "使用以下文字作为 MARC21 670$a 权威记录的默认值，并且不得要求 <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=RequireChoosingExistingAuthority'>RequireChoosingExistingAuthority</a> 以及必须允许 <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=AutoCreateAuthorities'>AutoCreateAuthorities</a>):"
+
+# Authorities > Linker > LinkerKeepStale
+# Authorities > Linker
+#, fuzzy
+msgid "authorities.pref#LinkerConsiderDiacritics# Do"
+msgstr "做"
+
+# Authorities > Linker > LinkerKeepStale
+# Authorities > Linker
+#, fuzzy
+msgid "authorities.pref#LinkerConsiderDiacritics# Don't"
+msgstr "不"
+
+# Authorities > Linker > LinkerConsiderThesaurus
+#, fuzzy
+msgid "authorities.pref#LinkerConsiderDiacritics# consider diacritics when linking, i.e. distinguish between 'A', 'Å', 'Ä', etc. Enabling this preference may generate new authority records if AutoCreateAuthorities is enabled."
+msgstr "连结时将 6XX 标题的来源与权威记录的同义词库来源进行比较。启用此篇好可能需要重新索引，并且如果启用了 AutoCreateAuthorities，则可能会产生新的权威记录。"
 
 # Authorities > Linker > LinkerKeepStale
 # Authorities > Linker
@@ -8221,6 +8238,14 @@ msgstr "interlibrary_loans.pref OPAC"
 #, fuzzy
 msgid "interlibrary_loans.pref Workflow"
 msgstr "期刊"
+
+# Interlibrary loans > Workflow > AutoILLBackendPriority
+msgid "interlibrary_loans.pref#AutoILLBackendPriority# If no backend is selected, automatic backend selection will not take place."
+msgstr ""
+
+# Interlibrary loans > Workflow > AutoILLBackendPriority
+msgid "interlibrary_loans.pref#AutoILLBackendPriority# Select which backends will be queried for availability and in what order of priority. The first available backend will be suggested to place the request with.<br>"
+msgstr ""
 
 # Interlibrary loans > Features > CirculateILL
 # Circulation > Checkout policy
