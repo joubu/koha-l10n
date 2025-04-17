@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Koha 24.05.08.000\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-03-26 04:13+0000\n"
+"POT-Creation-Date: 2025-04-17 03:12+0000\n"
 "PO-Revision-Date: 2022-10-26 15:40+0000\n"
 "Last-Translator: Hamar Zoltán <zhamarusa@gmail.com>\n"
 "Language-Team: Koha Translation Team\n"
@@ -10031,6 +10031,12 @@ msgstr "Nem kölcsönözhető"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:78
+#, fuzzy
+msgid "Recalled by %s on %s"
+msgstr "Fogadás dátuma"
+
+#. SCRIPT
+#: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:78
 msgid "There is an item level hold on this item (priority = %s)."
 msgstr ""
 
@@ -10048,12 +10054,10 @@ msgstr "Átszállítás alatt %s és %s között %s"
 msgid "Unavailable (lost or missing"
 msgstr "Nem elérhető (elveszett vagy eltűnt)"
 
-#. For the first occurrence,
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:78
-#: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:983
-#, fuzzy, c-format
-msgid "Waiting at %s since %s"
+#, fuzzy
+msgid "Waiting recall at %s since %s"
 msgstr "%s %s Várakozás %s %s amíg %s %s "
 
 #. For the first occurrence,
@@ -10072,12 +10076,6 @@ msgstr "Bevonva"
 #, fuzzy
 msgid "due %s"
 msgstr "Határidő: %s"
-
-#. SCRIPT
-#: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:78
-#, fuzzy
-msgid "recalled by %s on %s"
-msgstr "Fogadás dátuma"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/includes/ill-batch-modal-strings.inc:2
@@ -59508,6 +59506,13 @@ msgstr ""
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:981
 #, fuzzy, c-format
 msgid "Waiting for %s at %s since %s"
+msgstr "%s %s Várakozás %s %s amíg %s %s "
+
+#. %1$s:  Branches.GetName( itemloo.ExpectedAtLibrary ) | html 
+#. %2$s:  itemloo.waitingdate | $KohaDates 
+#: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:983
+#, fuzzy, c-format
+msgid "Waiting at %s since %s"
 msgstr "%s %s Várakozás %s %s amíg %s %s "
 
 #. %1$s:  INCLUDE 'patron-title.inc' patron=itemloo.ReservedFor 

@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Koha 24.05.08.000\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-03-26 04:13+0000\n"
+"POT-Creation-Date: 2025-04-17 03:12+0000\n"
 "PO-Revision-Date: 2025-03-21 09:58+0000\n"
 "Last-Translator: kaz <karenmyers1@hotmail.com>\n"
 "Language-Team: Koha Translation Team\n"
@@ -9934,6 +9934,12 @@ msgstr "Labele empresta"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:78
+#, fuzzy
+msgid "Recalled by %s on %s"
+msgstr "Bolu fila ona %s husi %s"
+
+#. SCRIPT
+#: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:78
 msgid "There is an item level hold on this item (priority = %s)."
 msgstr ""
 
@@ -9950,12 +9956,10 @@ msgstr "Transitu pendente husi %s ba %s dezde %s"
 msgid "Unavailable (lost or missing"
 msgstr "La disponivel (lakon ka falta"
 
-#. For the first occurrence,
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:78
-#: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:983
-#, c-format
-msgid "Waiting at %s since %s"
+#, fuzzy
+msgid "Waiting recall at %s since %s"
 msgstr "Hein hela iha %s dezde %s"
 
 #. For the first occurrence,
@@ -9973,11 +9977,6 @@ msgstr "Hasai ona"
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:78
 msgid "due %s"
 msgstr "fó fila %s"
-
-#. SCRIPT
-#: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:78
-msgid "recalled by %s on %s"
-msgstr "Bolu fila ona %s husi %s"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/includes/ill-batch-modal-strings.inc:2
@@ -58648,6 +58647,13 @@ msgstr ""
 #, c-format
 msgid "Waiting for %s at %s since %s"
 msgstr "Hein hela ba %s iha %s dezde %s"
+
+#. %1$s:  Branches.GetName( itemloo.ExpectedAtLibrary ) | html 
+#. %2$s:  itemloo.waitingdate | $KohaDates 
+#: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:983
+#, c-format
+msgid "Waiting at %s since %s"
+msgstr "Hein hela iha %s dezde %s"
 
 #. %1$s:  INCLUDE 'patron-title.inc' patron=itemloo.ReservedFor 
 #. %2$s:  Branches.GetName( itemloo.ExpectedAtLibrary ) | html 

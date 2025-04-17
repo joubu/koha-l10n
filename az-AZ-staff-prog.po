@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Koha 24.05.08.000\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-03-26 04:13+0000\n"
+"POT-Creation-Date: 2025-04-17 03:12+0000\n"
 "PO-Revision-Date: 2022-05-01 08:16-0300\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Koha Translation Team\n"
@@ -10040,6 +10040,12 @@ msgstr "Ödünç verilmez"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:78
+#, fuzzy
+msgid "Recalled by %s on %s"
+msgstr "Gəlmə tarixi"
+
+#. SCRIPT
+#: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:78
 msgid "There is an item level hold on this item (priority = %s)."
 msgstr ""
 
@@ -10057,12 +10063,10 @@ msgstr "Sonuçlar %s - %s arası (Toplamı %s)"
 msgid "Unavailable (lost or missing"
 msgstr "Rafta yok (Kayıp veya yerinde bulunamıyor)"
 
-#. For the first occurrence,
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:78
-#: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:983
-#, fuzzy, c-format
-msgid "Waiting at %s since %s"
+#, fuzzy
+msgid "Waiting recall at %s since %s"
 msgstr "Beklemede "
 
 #. For the first occurrence,
@@ -10081,12 +10085,6 @@ msgstr "Kayıttan düşülmüş"
 #, fuzzy
 msgid "due %s"
 msgstr "İade %s"
-
-#. SCRIPT
-#: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:78
-#, fuzzy
-msgid "recalled by %s on %s"
-msgstr "Gəlmə tarixi"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/includes/ill-batch-modal-strings.inc:2
@@ -59543,6 +59541,13 @@ msgstr ""
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:981
 #, fuzzy, c-format
 msgid "Waiting for %s at %s since %s"
+msgstr "Beklemede "
+
+#. %1$s:  Branches.GetName( itemloo.ExpectedAtLibrary ) | html 
+#. %2$s:  itemloo.waitingdate | $KohaDates 
+#: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:983
+#, fuzzy, c-format
+msgid "Waiting at %s since %s"
 msgstr "Beklemede "
 
 #. %1$s:  INCLUDE 'patron-title.inc' patron=itemloo.ReservedFor 

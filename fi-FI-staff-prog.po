@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Koha 24.05.08.000\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-03-26 04:13+0000\n"
+"POT-Creation-Date: 2025-04-17 03:12+0000\n"
 "PO-Revision-Date: 2025-04-17 03:10+0000\n"
 "Last-Translator: Katariina Hanhisalo <katariina.hanhisalo@xamk.fi>\n"
 "Language-Team: Koha Translation Team\n"
@@ -9945,6 +9945,12 @@ msgstr "Ei lainattavissa"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:78
+#, fuzzy
+msgid "Recalled by %s on %s"
+msgstr "palautuspyyntö asiakkaalle %s, luotu %s"
+
+#. SCRIPT
+#: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:78
 msgid "There is an item level hold on this item (priority = %s)."
 msgstr "Niteeseen on varaus (prioriteetti = %s)."
 
@@ -9961,12 +9967,10 @@ msgstr "Kuljetettavana kirjastosta %s kirjastoon %s %s lähtien"
 msgid "Unavailable (lost or missing"
 msgstr "Ei saatavilla (kadonnut tai puuttuu"
 
-#. For the first occurrence,
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:78
-#: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:983
-#, c-format
-msgid "Waiting at %s since %s"
+#, fuzzy
+msgid "Waiting recall at %s since %s"
 msgstr "Odottaa kirjastossa %s lähtien %s"
 
 #. For the first occurrence,
@@ -9984,11 +9988,6 @@ msgstr "Pois kierrosta"
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:78
 msgid "due %s"
 msgstr "eräpäivä %s"
-
-#. SCRIPT
-#: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:78
-msgid "recalled by %s on %s"
-msgstr "palautuspyyntö asiakkaalle %s, luotu %s"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/includes/ill-batch-modal-strings.inc:2
@@ -58721,6 +58720,13 @@ msgstr "Varausta ei voi peruuttaa kuljetuksen aikana"
 #, c-format
 msgid "Waiting for %s at %s since %s"
 msgstr "Odottaa asiakasta %s kirjastossa %s lähtien %s"
+
+#. %1$s:  Branches.GetName( itemloo.ExpectedAtLibrary ) | html 
+#. %2$s:  itemloo.waitingdate | $KohaDates 
+#: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:983
+#, c-format
+msgid "Waiting at %s since %s"
+msgstr "Odottaa kirjastossa %s lähtien %s"
 
 #. %1$s:  INCLUDE 'patron-title.inc' patron=itemloo.ReservedFor 
 #. %2$s:  Branches.GetName( itemloo.ExpectedAtLibrary ) | html 

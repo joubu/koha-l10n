@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Koha 24.05.08.000\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-03-26 04:13+0000\n"
+"POT-Creation-Date: 2025-04-17 03:12+0000\n"
 "PO-Revision-Date: 2022-05-01 10:25-0300\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Koha Translation Team\n"
@@ -10161,6 +10161,12 @@ msgstr "%s %s 禁帯出 %s"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:78
+#, fuzzy
+msgid "Recalled by %s on %s"
+msgstr "期日まで受け取る"
+
+#. SCRIPT
+#: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:78
 msgid "There is an item level hold on this item (priority = %s)."
 msgstr ""
 
@@ -10178,12 +10184,10 @@ msgstr "従 %1$s 郵送する %2$s"
 msgid "Unavailable (lost or missing"
 msgstr "館内にある"
 
-#. For the first occurrence,
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:78
-#: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:983
-#, fuzzy, c-format
-msgid "Waiting at %s since %s"
+#, fuzzy
+msgid "Waiting recall at %s since %s"
 msgstr "待つことの中 "
 
 #. For the first occurrence,
@@ -10202,12 +10206,6 @@ msgstr "画"
 #, fuzzy
 msgid "due %s"
 msgstr "号を分類する：%s"
-
-#. SCRIPT
-#: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:78
-#, fuzzy
-msgid "recalled by %s on %s"
-msgstr "期日まで受け取る"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/includes/ill-batch-modal-strings.inc:2
@@ -60148,6 +60146,13 @@ msgstr ""
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:981
 #, fuzzy, c-format
 msgid "Waiting for %s at %s since %s"
+msgstr "待つことの中 "
+
+#. %1$s:  Branches.GetName( itemloo.ExpectedAtLibrary ) | html 
+#. %2$s:  itemloo.waitingdate | $KohaDates 
+#: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:983
+#, fuzzy, c-format
+msgid "Waiting at %s since %s"
 msgstr "待つことの中 "
 
 #. %1$s:  INCLUDE 'patron-title.inc' patron=itemloo.ReservedFor 

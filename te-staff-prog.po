@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Koha 24.05.08.000\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-03-26 04:13+0000\n"
+"POT-Creation-Date: 2025-04-17 03:12+0000\n"
 "PO-Revision-Date: 2024-08-05 16:30+0000\n"
 "Last-Translator: Katrin Fischer <katrin.fischer@bsz-bw.de>\n"
 "Language-Team: Koha Translation Team\n"
@@ -9958,6 +9958,12 @@ msgstr "రుణం కోసం కాదు"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:78
+#, fuzzy
+msgid "Recalled by %s on %s"
+msgstr "అంశం నుండి స్వీకరించబడిన %s"
+
+#. SCRIPT
+#: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:78
 msgid "There is an item level hold on this item (priority = %s)."
 msgstr "ఈ అంశంపై అంశం స్థాయి పట్టు ఉంది (ప్రాధాన్యత =%s)."
 
@@ -9975,12 +9981,10 @@ msgstr "రవాణాలో నుండి %s కు %s నుండి %s"
 msgid "Unavailable (lost or missing"
 msgstr "అందుబాటులో లేదు (కోల్పోయింది లేదా లేదు)"
 
-#. For the first occurrence,
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:78
-#: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:983
-#, fuzzy, c-format
-msgid "Waiting at %s since %s"
+#, fuzzy
+msgid "Waiting recall at %s since %s"
 msgstr "వద్ద వేచి ఉంది %s%s, %s%s నుండి %s."
 
 #. For the first occurrence,
@@ -9999,12 +10003,6 @@ msgstr "వెనక్కి"
 #, fuzzy
 msgid "due %s"
 msgstr "కారణంగా %s"
-
-#. SCRIPT
-#: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:78
-#, fuzzy
-msgid "recalled by %s on %s"
-msgstr "అంశం నుండి స్వీకరించబడిన %s"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/includes/ill-batch-modal-strings.inc:2
@@ -58957,6 +58955,13 @@ msgstr ""
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:981
 #, fuzzy, c-format
 msgid "Waiting for %s at %s since %s"
+msgstr "వద్ద వేచి ఉంది %s%s, %s%s నుండి %s."
+
+#. %1$s:  Branches.GetName( itemloo.ExpectedAtLibrary ) | html 
+#. %2$s:  itemloo.waitingdate | $KohaDates 
+#: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:983
+#, fuzzy, c-format
+msgid "Waiting at %s since %s"
 msgstr "వద్ద వేచి ఉంది %s%s, %s%s నుండి %s."
 
 #. %1$s:  INCLUDE 'patron-title.inc' patron=itemloo.ReservedFor 

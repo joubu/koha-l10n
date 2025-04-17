@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Koha 24.05.08.000\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-03-26 04:13+0000\n"
+"POT-Creation-Date: 2025-04-17 03:12+0000\n"
 "PO-Revision-Date: 2022-05-01 11:13-0300\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Koha Translation Team\n"
@@ -10026,6 +10026,12 @@ msgstr "Exclús del prèst "
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:78
+#, fuzzy
+msgid "Recalled by %s on %s"
+msgstr "Ai recebut aquò de vòstra part :"
+
+#. SCRIPT
+#: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:78
 msgid "There is an item level hold on this item (priority = %s)."
 msgstr ""
 
@@ -10043,12 +10049,10 @@ msgstr "En transferiment de %s a %s dempuèi lo %s"
 msgid "Unavailable (lost or missing"
 msgstr "Indisponible (mancant o perdut)"
 
-#. For the first occurrence,
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:78
-#: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:983
-#, fuzzy, c-format
-msgid "Waiting at %s since %s"
+#, fuzzy
+msgid "Waiting recall at %s since %s"
 msgstr "Data: %s De %s A %s %s All since %s %s "
 
 #. For the first occurrence,
@@ -10067,12 +10071,6 @@ msgstr "Levat de las colleccions"
 #, fuzzy
 msgid "due %s"
 msgstr "Degut %s"
-
-#. SCRIPT
-#: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:78
-#, fuzzy
-msgid "recalled by %s on %s"
-msgstr "Ai recebut aquò de vòstra part :"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/includes/ill-batch-modal-strings.inc:2
@@ -59457,6 +59455,13 @@ msgstr ""
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:981
 #, fuzzy, c-format
 msgid "Waiting for %s at %s since %s"
+msgstr "Data: %s De %s A %s %s All since %s %s "
+
+#. %1$s:  Branches.GetName( itemloo.ExpectedAtLibrary ) | html 
+#. %2$s:  itemloo.waitingdate | $KohaDates 
+#: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:983
+#, fuzzy, c-format
+msgid "Waiting at %s since %s"
 msgstr "Data: %s De %s A %s %s All since %s %s "
 
 #. %1$s:  INCLUDE 'patron-title.inc' patron=itemloo.ReservedFor 
