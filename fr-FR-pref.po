@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 24.12.00.024\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:13-0300\n"
-"PO-Revision-Date: 2025-04-18 14:49+0000\n"
+"PO-Revision-Date: 2025-04-22 03:00+0000\n"
 "Last-Translator: Emmanuel Bétemps <e.betemps@gmail.com>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: fr-FR\n"
@@ -2054,17 +2054,17 @@ msgstr "Si ce champ est vierge, le code par défaut sera ||| - Aucune tentative 
 # Cataloging > Record structure > DefaultCountryField008
 # Cataloging > Record structure
 msgid "cataloguing.pref#DefaultCountryField008# Fill in the default country code for field 008 Range 15-17 of MARC21 - Place of publication, production, or execution. (See <a href='http://www.loc.gov/marc/countries/countries_code.html'>MARC Code List for Countries</a>):"
-msgstr "Définir le code de pays par défaut dans les positions 15 à 17 du champ 008 en MARC21 - Lieu de publication, de production ou d'exécution. (Voir la <a href=\"http://www.loc.gov/marc/countries/countries_code.html\">liste des codes de pays MARC</a>) :"
+msgstr "Renseigner le code de pays par défaut dans les positions 15 à 17 du champ 008 en MARC21 - Lieu de publication, de production ou d'exécution. (Voir la <a href=\"http://www.loc.gov/marc/countries/countries_code.html\">liste des codes MARC des pays</a>) :"
 
 # Cataloging > Record structure > DefaultLanguageField008
 # Cataloging > Record structure
 msgid "cataloguing.pref#DefaultLanguageField008#  Empty defaults to eng."
-msgstr "Si vide, la langue par défaut est eng."
+msgstr "Si laissée vide, la valeur par défaut est eng (anglais)."
 
 # Cataloging > Record structure > DefaultLanguageField008
 # Cataloging > Record structure
 msgid "cataloguing.pref#DefaultLanguageField008# Fill in the default language for field 008 Range 35-37 of MARC21 records (e.g. eng, nor, ger, see <a href='http://www.loc.gov/marc/languages/language_code.html'>MARC Code List for Languages</a>):"
-msgstr "Renseigner la langue par défaut du champ 008 Position 35-37 des notices MARC21 (eng, nor, ger, voir<a href=\"http://www.loc.gov/marc/languages/language_code.html\">MARC Code List for Languages</a>)&nbsp;:"
+msgstr "Renseigner la langue par défaut du champ 008 Position 35-37 des notices MARC21 (par exemple : eng, nor, ger; voir<a href=\"http://www.loc.gov/marc/languages/language_code.html\">Liste des codes MARC de langues</a>) :"
 
 # Cataloging > Interface > DefaultSaveRecordFileID
 msgid "cataloguing.pref#DefaultSaveRecordFileID# When saving in a MARC/MARCXML file in the advanced cataloging editor or exporting from the detail page in the staff interface, use the"
@@ -2273,12 +2273,12 @@ msgstr "<br/><strong>NOTE :</strong> Utiliser le caractère Dollar entre le cham
 # Cataloging > Record structure > MarcFieldForCreatorId
 # Cataloging > Record structure
 msgid "cataloguing.pref#MarcFieldForCreatorId# Store record's creator borrowernumber in MARC subfield"
-msgstr "Stocker le numéro de notice (borrowernumber) du créateur de la notice dans le sous-champ MARC"
+msgstr "Enregistrer le numéro de notice (borrowernumber) du créateur de la notice dans le sous-champ MARC"
 
 # Cataloging > Record structure > MarcFieldForCreatorId
 # Cataloging > Record structure
 msgid "cataloguing.pref#MarcFieldForCreatorId# Store record's last modifier borrowernumber in MARC subfield"
-msgstr "Stocker le numéro de notice (borrowernumber) du dernier modificateur de la notice dans le sous-champ MARC"
+msgstr "Enregistrer le numéro de notice (borrowernumber) du dernier modificateur de la notice dans le sous-champ MARC"
 
 # Cataloging > Record structure > MarcFieldForCreatorId
 # Cataloging > Record structure
@@ -2328,7 +2328,7 @@ msgstr "affiche :"
 # Cataloging > Record structure > NewItemsDefaultLocation
 # Cataloging > Record structure
 msgid "cataloguing.pref#NewItemsDefaultLocation# (should be a <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOC\">location code</a>, or blank to disable)."
-msgstr "(doit être un <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOC\">code de localisation</a>, ou bien laissé vide pour désactiver cette fonctionnalité)."
+msgstr "(doit être un <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=LOC\">code de localisation</a>, ou bien laissée vide pour désactiver cette fonctionnalité)."
 
 # Cataloging > Record structure > NewItemsDefaultLocation
 # Cataloging > Record structure
@@ -2632,7 +2632,7 @@ msgstr "Si la préférence système est laissée vide, aucune restriction n'est 
 # Cataloging > Record structure > SubfieldsToAllowForRestrictedBatchmod
 # Cataloging > Record structure
 msgid "cataloguing.pref#SubfieldsToAllowForRestrictedBatchmod# List of subfields for which editing is authorized when the items_batchmod_restricted permission is enabled, separated by spaces:"
-msgstr "Liste des sous-champs qui sont modifiables quand la permission items_batchmod_restricted est activée (sous-champs à séparer par des espaces) :"
+msgstr "Liste les sous-champs qui sont modifiables quand la permission items\\_batchmod\\_restricted est activée, séparés par des espaces :"
 
 # Cataloging > Record structure > SubfieldsToAllowForRestrictedBatchmod
 # Cataloging > Record structure
@@ -2642,7 +2642,7 @@ msgstr "MARC21: \"952$a 952$b 952$c\""
 # Cataloging > Record structure > SubfieldsToAllowForRestrictedBatchmod
 # Cataloging > Record structure
 msgid "cataloguing.pref#SubfieldsToAllowForRestrictedBatchmod# Note that the FA framework is excluded from the permission."
-msgstr "Notez que la grille FA n'est pas contrôlée par la permission."
+msgstr "Notez que la grille de catalogage FA n'est pas affectée par la permission."
 
 # Cataloging > Record structure > SubfieldsToAllowForRestrictedBatchmod
 # Cataloging > Record structure
@@ -2652,7 +2652,7 @@ msgstr "UNIMARC : \"995$f 995$h 995$j\""
 # Cataloging > Record structure > SubfieldsToAllowForRestrictedEditing
 # Cataloging > Record structure
 msgid "cataloguing.pref#SubfieldsToAllowForRestrictedEditing# Examples:"
-msgstr "Exemples&nbsp;:"
+msgstr "Exemples :"
 
 # Cataloging > Record structure > SubfieldsToAllowForRestrictedEditing
 # Cataloging > Record structure
@@ -2662,7 +2662,7 @@ msgstr "Si la préférence système est laissée vide, aucune restriction n'est 
 # Cataloging > Record structure > SubfieldsToAllowForRestrictedEditing
 # Cataloging > Record structure
 msgid "cataloguing.pref#SubfieldsToAllowForRestrictedEditing# List of subfields for which editing is authorized when the edit_items_restricted permission is enabled, separated by spaces:"
-msgstr "Liste de sous-champs qui sont modifiables quand la permission edit_items_restricted est activée (sous-champs à séparers par des espaces) :"
+msgstr "Liste les sous-champs qui sont modifiables quand la permission edit\\_items\\_restricted est activée, séparés par des espaces :"
 
 # Cataloging > Record structure > SubfieldsToAllowForRestrictedEditing
 # Cataloging > Record structure
@@ -2672,7 +2672,7 @@ msgstr "MARC21: \"952$a 952$b 952$c\""
 # Cataloging > Record structure > SubfieldsToAllowForRestrictedEditing
 # Cataloging > Record structure
 msgid "cataloguing.pref#SubfieldsToAllowForRestrictedEditing# Note that the FA framework is excluded from the permission."
-msgstr "Notez que la grille FA n'est pas contrôlée par la permission."
+msgstr "Notez que la grille de catalogage FA n'est pas affectée par la permission."
 
 # Cataloging > Record structure > SubfieldsToAllowForRestrictedEditing
 # Cataloging > Record structure
@@ -2811,22 +2811,22 @@ msgstr "Afficher"
 # Cataloging > Record structure > item-level_itypes
 # Cataloging > Record structure
 msgid "cataloguing.pref#item-level_itypes# Use the item type of the"
-msgstr "Utiliser le type de document de niveau"
+msgstr "Utiliser le type de document de"
 
 # Cataloging > Record structure > item-level_itypes
 # Cataloging > Record structure
 msgid "cataloguing.pref#item-level_itypes# as the authoritative item type (for determining circulation and fine rules, for displaying an item type icon on either opac detail or results page, etc)."
-msgstr "pour définir les règles de circulation et d'amendes, choisir l'icône à afficher à l'OPAC et à l'interface pro, etc."
+msgstr "comme type de document de référence (pour définir les règles de circulation et d'amendes, choisir l'icône à afficher dans les pages de résultats ou de détails de l'OPAC , etc)."
 
 # Cataloging > Record structure > item-level_itypes
 # Cataloging > Record structure
 msgid "cataloguing.pref#item-level_itypes# bibliographic record"
-msgstr "notice bibliographique"
+msgstr "la notice bibliographique"
 
 # Cataloging > Record structure > item-level_itypes
 # Cataloging > Record structure
 msgid "cataloguing.pref#item-level_itypes# specific item"
-msgstr "exemplaire spécifique"
+msgstr "l'exemplaire"
 
 # Cataloging > Record structure > itemcallnumber
 # Cataloging > Record structure
@@ -2836,7 +2836,7 @@ msgstr "Exemples en MARC21 : Dewey: 082ab,092ab; LOC: 050ab,090ab; de la notice 
 # Cataloging > Record structure > itemcallnumber
 # Cataloging > Record structure
 msgid "cataloguing.pref#itemcallnumber# Map the MARC subfields"
-msgstr "Copier les sous-champs MARC"
+msgstr "Recopier les sous-champs MARC"
 
 # Cataloging > Record structure > itemcallnumber
 # Cataloging > Record structure
