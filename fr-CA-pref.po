@@ -1,7 +1,7 @@
 # Compendium of fr_CA.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.12.00.028\n"
+"Project-Id-Version: Koha 24.12.00.034\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:13-0300\n"
 "PO-Revision-Date: 2025-04-17 03:00+0000\n"
@@ -1675,6 +1675,10 @@ msgstr "Utiliser le texte ci-dessous comme valeur par défaut pour la zone 667$a
 # OPAC > Privacy > OPACPrivacy
 msgid "authorities.pref#GenerateAuthorityField670# Use the following text as default value for the 670$a field of MARC21 authority records (must not require <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=RequireChoosingExistingAuthority'>RequireChoosingExistingAuthority</a> and must allow <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=AutoCreateAuthorities'>AutoCreateAuthorities</a>):"
 msgstr "Utiliser le texte ci-dessous comme valeur par défaut pour la zone 670$a des notices d'autorité MARC21 (la préférence système <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=RequireChoosingExistingAuthority'>RequireChoosingExistingAuthority</a> doit être à \"ne pas demander\" et la préférence système <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=AutoCreateAuthorities'>AutoCreateAuthorities</a> doit être à \"générer\") :"
+
+# Authorities > General > LanguageToReportOnMerge
+msgid "authorities.pref#LanguageToReportOnMerge# If set, the authority field having the given language code in its $7 subfield will be reported to the bibliographic record if it exists, rather than the first field. The code can be in a short, 2 characters long form (example: ba for latin) or in a long, 8 characters long form, with the short form in position 5 and 6 starting from 1 (example: ba0yba0y for latin). A list of available codes can be found here: https://documentation.abes.fr/sudoc/formats/unmb/DonneesCodees/CodesZone104.htm#$d"
+msgstr ""
 
 # Authorities > Linker > LinkerKeepStale
 # Authorities > Linker
@@ -8509,6 +8513,24 @@ msgstr "Activer"
 msgid "interlibrary_loans.pref#ILLModuleUnmediated# unmediated interlibrary loan requests. If enabled and the ILL backend supports it, the newly created requests are immediately requested by backend."
 msgstr "les demandes de prêt entre bibliothèques sans intermédiaire. Si activé et que le service de PEB le supporte, les demandes créées sont immédiatement envoyées au service."
 
+# Interlibrary loans > Features > ILLModuleUnmediated
+# Circulation > Interlibrary loans
+#, fuzzy
+msgid "interlibrary_loans.pref#ILLOpacUnauthenticatedRequest# Allow"
+msgstr "Activer"
+
+# Interlibrary loans > Features > ILLModuleUnmediated
+# Circulation > Interlibrary loans
+#, fuzzy
+msgid "interlibrary_loans.pref#ILLOpacUnauthenticatedRequest# Don't allow"
+msgstr "Activer"
+
+# Interlibrary loans > Features > CirculateILL
+# Circulation > Interlibrary loans
+#, fuzzy
+msgid "interlibrary_loans.pref#ILLOpacUnauthenticatedRequest# OPAC users to place ILL requests without having to be logged in."
+msgstr "comme partenaires chez qui demander les prêts entre bibliothèques."
+
 # Interlibrary loans > OPAC > ILLOpacbackends
 # Circulation > Interlibrary loans
 msgid "interlibrary_loans.pref#ILLOpacbackends# (separated with |). If left empty, all installed backends will be enabled."
@@ -8919,6 +8941,24 @@ msgstr "Journaliser"
 # OPAC > Features
 msgid "logs.pref#SuggestionsLog# any changes to purchase suggestions (create, modify, delete)."
 msgstr "les changements dans les suggestions d'achat (création, modification, suppression)."
+
+# Logging > Logging > FinesLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#TransfersLog# Don't log"
+msgstr "Ne pas journaliser"
+
+# Logging > Logging > FinesLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#TransfersLog# Log"
+msgstr "Journaliser"
+
+# Logging > Logging > RenewalLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#TransfersLog# item transfers."
+msgstr "les renouvellements des exemplaires."
 
 # OPAC
 msgid "opac.pref"
@@ -11670,6 +11710,24 @@ msgstr "selon les préférences de notification de l'utilisateur"
 msgid "patrons.pref#AutoRenewalNotices# never"
 msgstr "jamais"
 
+# Patrons > Notices and notifications > UseEmailReceipts
+# Patrons > Notices and notifications
+#, fuzzy
+msgid "patrons.pref#AutomaticEmailReceipts# Don't send"
+msgstr "Ne pas envoyer"
+
+# Patrons > Notices and notifications > UseEmailReceipts
+# Patrons > Notices and notifications
+#, fuzzy
+msgid "patrons.pref#AutomaticEmailReceipts# Send"
+msgstr "Envoyer"
+
+# Patrons > Notices and notifications > UseEmailReceipts
+# Patrons > Notices and notifications
+#, fuzzy
+msgid "patrons.pref#AutomaticEmailReceipts# email receipts to patrons for payments and writeoffs."
+msgstr "envoyer un reçu par courriel aux usagers pour les paiements et les amnisties."
+
 # Patrons > Patron forms > BorrowerMandatoryField
 # Patrons > Patron forms
 msgid "patrons.pref#BorrowerMandatoryField# <strong>NOTE:</strong> If <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=autoMemberNum\">autoMemberNum</a> is enabled, the system preference <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=BorrowerMandatoryField\">BorrowerMandatoryField</a> must not contain the field <code>cardnumber</code>."
@@ -12915,21 +12973,6 @@ msgstr "jours, anonymiser les comptes verrouillés / expirés après"
 msgid "patrons.pref#UnsubscribeReflectionDelay# days.<br>IMPORTANT: No action is performed when these delays are empty (no text). But a zero value ('0') is interpreted as no delay (do it now)! The actions are performed by the cleanup database cron job."
 msgstr "jours. <br> IMPORTANT: Aucune action n'est effectuée lorsque ces délais sont vides (pas de texte). Mais une valeur nulle ('0') est interprétée comme un délai nul (faites-le maintenant)! Les actions sont effectuées par le cron job de la base de données de nettoyage."
 
-# Patrons > Notices and notifications > UseEmailReceipts
-# Patrons > Notices and notifications
-msgid "patrons.pref#UseEmailReceipts# Don't send"
-msgstr "Ne pas envoyer"
-
-# Patrons > Notices and notifications > UseEmailReceipts
-# Patrons > Notices and notifications
-msgid "patrons.pref#UseEmailReceipts# Send"
-msgstr "Envoyer"
-
-# Patrons > Notices and notifications > UseEmailReceipts
-# Patrons > Notices and notifications
-msgid "patrons.pref#UseEmailReceipts# email receipts to patrons for payments and writeoffs."
-msgstr "envoyer un reçu par courriel aux usagers pour les paiements et les amnisties."
-
 # Patrons > Patron forms > autoMemberNum
 # Patrons > Patron forms
 msgid "patrons.pref#autoMemberNum# <strong>NOTE:</strong> If <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=autoMemberNum\">autoMemberNum</a> is enabled, the system preference <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=BorrowerMandatoryField\">BorrowerMandatoryField</a> must not contain the field <code>cardnumber</code>."
@@ -13241,6 +13284,27 @@ msgstr "la bibliothèque propriétaire"
 # Searching > Features > ESPreventAutoTruncate
 msgid "searching.pref#ESPreventAutoTruncate# List of search fields (separated by | or ,) that should not be autotruncated by Elasticsearch even if <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=QueryAutoTruncate'>QueryAutoTruncate</a> is set to 'Yes':"
 msgstr "Liste de champs de recherche (séparés par | ou , ) qui ne devraient pas être tronqué par Elasticsearch même si la préférence système <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=QueryAutoTruncate'>QueryAutoTruncate</a> est à 'automatiquement' :"
+
+# Searching > Features > ElasticsearchCrossFields
+# Searching > Features
+#, fuzzy
+msgid "searching.pref#ElasticsearchBoostFieldMatch# Disable"
+msgstr "Désactiver"
+
+# Searching > Features > ElasticsearchCrossFields
+# Searching > Features
+#, fuzzy
+msgid "searching.pref#ElasticsearchBoostFieldMatch# Enable"
+msgstr "Activer"
+
+# Searching > Features > ElasticsearchCrossFields
+#, fuzzy
+msgid "searching.pref#ElasticsearchBoostFieldMatch# This will not boost CCL style searches, only standard or advanced searches."
+msgstr "l'option cross_fields pour les recherches avec Elasticsearch; cette option est supportée par les version 6.X et plus d'Elasticsearch."
+
+# Searching > Features > ElasticsearchBoostFieldMatch
+msgid "searching.pref#ElasticsearchBoostFieldMatch# adding a second 'match' field search to the ES query to boost relevancy. Keyword and title fields will be boosted with title-cover, other fields will boost directly."
+msgstr ""
 
 # Searching > Features > ElasticsearchCrossFields
 # Searching > Features

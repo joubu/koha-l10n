@@ -1,7 +1,7 @@
 # Compendium of zh_TW.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.12.00.028\n"
+"Project-Id-Version: Koha 24.12.00.034\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:37-0300\n"
 "PO-Revision-Date: 2025-04-14 03:56+0000\n"
@@ -1667,6 +1667,10 @@ msgstr "用以下的文字來做為MARC21權威紀錄在667$a 欄位a的預設�
 # OPAC > Privacy
 msgid "authorities.pref#GenerateAuthorityField670# Use the following text as default value for the 670$a field of MARC21 authority records (must not require <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=RequireChoosingExistingAuthority'>RequireChoosingExistingAuthority</a> and must allow <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=AutoCreateAuthorities'>AutoCreateAuthorities</a>):"
 msgstr "使用以下文字作為 MARC21 670$a 權威記錄的預設值，並且不得要求 <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=RequireChoosingExistingAuthority'>RequireChoosingExistingAuthority</a> 以及必須允許 <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=AutoCreateAuthorities'>AutoCreateAuthorities</a>):"
+
+# Authorities > General > LanguageToReportOnMerge
+msgid "authorities.pref#LanguageToReportOnMerge# If set, the authority field having the given language code in its $7 subfield will be reported to the bibliographic record if it exists, rather than the first field. The code can be in a short, 2 characters long form (example: ba for latin) or in a long, 8 characters long form, with the short form in position 5 and 6 starting from 1 (example: ba0yba0y for latin). A list of available codes can be found here: https://documentation.abes.fr/sudoc/formats/unmb/DonneesCodees/CodesZone104.htm#$d"
+msgstr ""
 
 # Authorities > Linker > LinkerKeepStale
 # Authorities > Linker
@@ -8435,6 +8439,24 @@ msgstr "啟用"
 msgid "interlibrary_loans.pref#ILLModuleUnmediated# unmediated interlibrary loan requests. If enabled and the ILL backend supports it, the newly created requests are immediately requested by backend."
 msgstr "無中介的館際互借請求. 如果啟用並且 ILL 後端支持, 則後端會立即請求新建立的請求."
 
+# Interlibrary loans > Features > ILLModuleUnmediated
+# Circulation > Interlibrary loans
+#, fuzzy
+msgid "interlibrary_loans.pref#ILLOpacUnauthenticatedRequest# Allow"
+msgstr "啟用"
+
+# Interlibrary loans > Features > ILLModuleUnmediated
+# Circulation > Interlibrary loans
+#, fuzzy
+msgid "interlibrary_loans.pref#ILLOpacUnauthenticatedRequest# Don't allow"
+msgstr "啟用"
+
+# Interlibrary loans > Features > CirculateILL
+# Circulation > Interlibrary loans
+#, fuzzy
+msgid "interlibrary_loans.pref#ILLOpacUnauthenticatedRequest# OPAC users to place ILL requests without having to be logged in."
+msgstr "作為合作夥伴提出 ILL 請求."
+
 # Interlibrary loans > OPAC > ILLOpacbackends
 # Circulation > Interlibrary loans
 msgid "interlibrary_loans.pref#ILLOpacbackends# (separated with |). If left empty, all installed backends will be enabled."
@@ -8845,6 +8867,24 @@ msgstr "記錄"
 # OPAC > Features
 msgid "logs.pref#SuggestionsLog# any changes to purchase suggestions (create, modify, delete)."
 msgstr "購買建議的任何變更 (建立, 修改, 刪除)."
+
+# Logging > Logging > FinesLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#TransfersLog# Don't log"
+msgstr "不登入"
+
+# Logging > Logging > FinesLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#TransfersLog# Log"
+msgstr "記錄"
+
+# Logging > Logging > RenewalLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#TransfersLog# item transfers."
+msgstr "續借館藏時。"
 
 # OPAC
 msgid "opac.pref"
@@ -11543,6 +11583,24 @@ msgstr "patrons.pref#AutoRenewalNotices# 根據讀者訊息偏好"
 msgid "patrons.pref#AutoRenewalNotices# never"
 msgstr "絕不"
 
+# Patrons > Notices and notifications > UseEmailReceipts
+# Patrons > Notices and notifications
+#, fuzzy
+msgid "patrons.pref#AutomaticEmailReceipts# Don't send"
+msgstr "不送出"
+
+# Patrons > Notices and notifications > UseEmailReceipts
+# Patrons > Notices and notifications
+#, fuzzy
+msgid "patrons.pref#AutomaticEmailReceipts# Send"
+msgstr "送出"
+
+# Patrons > Notices and notifications > UseEmailReceipts
+# Patrons > Notices and notifications
+#, fuzzy
+msgid "patrons.pref#AutomaticEmailReceipts# email receipts to patrons for payments and writeoffs."
+msgstr "以電子郵件送出收款及豁免收條。"
+
 # Patrons > Patron forms > BorrowerMandatoryField
 # Patrons > Patron forms
 msgid "patrons.pref#BorrowerMandatoryField# <strong>NOTE:</strong> If <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=autoMemberNum\">autoMemberNum</a> is enabled, the system preference <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=BorrowerMandatoryField\">BorrowerMandatoryField</a> must not contain the field <code>cardnumber</code>."
@@ -12775,21 +12833,6 @@ msgstr "天數、匿名鎖定/失效帳號"
 msgid "patrons.pref#UnsubscribeReflectionDelay# days.<br>IMPORTANT: No action is performed when these delays are empty (no text). But a zero value ('0') is interpreted as no delay (do it now)! The actions are performed by the cleanup database cron job."
 msgstr "日數。<br>重要：若空白 (沒有文字) 則沒有回應。若插入的值為零 ('0') 則無延遲！此工作係清除資料庫的工作排程。"
 
-# Patrons > Notices and notifications > UseEmailReceipts
-# Patrons > Notices and notifications
-msgid "patrons.pref#UseEmailReceipts# Don't send"
-msgstr "不送出"
-
-# Patrons > Notices and notifications > UseEmailReceipts
-# Patrons > Notices and notifications
-msgid "patrons.pref#UseEmailReceipts# Send"
-msgstr "送出"
-
-# Patrons > Notices and notifications > UseEmailReceipts
-# Patrons > Notices and notifications
-msgid "patrons.pref#UseEmailReceipts# email receipts to patrons for payments and writeoffs."
-msgstr "以電子郵件送出收款及豁免收條。"
-
 # Patrons > Patron forms > autoMemberNum
 # Patrons > Patron forms
 msgid "patrons.pref#autoMemberNum# <strong>NOTE:</strong> If <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=autoMemberNum\">autoMemberNum</a> is enabled, the system preference <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=BorrowerMandatoryField\">BorrowerMandatoryField</a> must not contain the field <code>cardnumber</code>."
@@ -13103,6 +13146,27 @@ msgstr "所屬圖書館"
 # Searching > Features > ESPreventAutoTruncate
 msgid "searching.pref#ESPreventAutoTruncate# List of search fields (separated by | or ,) that should not be autotruncated by Elasticsearch even if <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=QueryAutoTruncate'>QueryAutoTruncate</a> is set to 'Yes':"
 msgstr "搜尋段清單 (以 | 分隔 或 ,)，即使 <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=QueryAutoTruncate'>QueryAutoTruncate</a> 也不應該被 Elasticsearch 自動截斷設定為'是':"
+
+# Searching > Features > ElasticsearchCrossFields
+# Searching > Features
+#, fuzzy
+msgid "searching.pref#ElasticsearchBoostFieldMatch# Disable"
+msgstr "停用"
+
+# Searching > Features > ElasticsearchCrossFields
+# Searching > Features
+#, fuzzy
+msgid "searching.pref#ElasticsearchBoostFieldMatch# Enable"
+msgstr "啟用"
+
+# Searching > Features > ElasticsearchCrossFields
+#, fuzzy
+msgid "searching.pref#ElasticsearchBoostFieldMatch# This will not boost CCL style searches, only standard or advanced searches."
+msgstr "Elasticsearch 搜尋的 cross_fields 選項，支援 Elasticsearch 6.X 及更高版本"
+
+# Searching > Features > ElasticsearchBoostFieldMatch
+msgid "searching.pref#ElasticsearchBoostFieldMatch# adding a second 'match' field search to the ES query to boost relevancy. Keyword and title fields will be boosted with title-cover, other fields will boost directly."
+msgstr ""
 
 # Searching > Features > ElasticsearchCrossFields
 # Searching > Features

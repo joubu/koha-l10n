@@ -1,7 +1,7 @@
 # Compendium of hyw.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.12.00.028\n"
+"Project-Id-Version: Koha 24.12.00.034\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:16-0300\n"
 "PO-Revision-Date: 2022-05-01 10:04-0300\n"
@@ -1765,6 +1765,10 @@ msgstr ""
 
 # Authorities > General > GenerateAuthorityField670
 msgid "authorities.pref#GenerateAuthorityField670# Use the following text as default value for the 670$a field of MARC21 authority records (must not require <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=RequireChoosingExistingAuthority'>RequireChoosingExistingAuthority</a> and must allow <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=AutoCreateAuthorities'>AutoCreateAuthorities</a>):"
+msgstr ""
+
+# Authorities > General > LanguageToReportOnMerge
+msgid "authorities.pref#LanguageToReportOnMerge# If set, the authority field having the given language code in its $7 subfield will be reported to the bibliographic record if it exists, rather than the first field. The code can be in a short, 2 characters long form (example: ba for latin) or in a long, 8 characters long form, with the short form in position 5 and 6 starting from 1 (example: ba0yba0y for latin). A list of available codes can be found here: https://documentation.abes.fr/sudoc/formats/unmb/DonneesCodees/CodesZone104.htm#$d"
 msgstr ""
 
 # Authorities > Linker > LinkerKeepStale
@@ -8894,6 +8898,24 @@ msgstr ""
 msgid "interlibrary_loans.pref#ILLModuleUnmediated# unmediated interlibrary loan requests. If enabled and the ILL backend supports it, the newly created requests are immediately requested by backend."
 msgstr "circulation.pref#ILLModuleUnmediated# Անմիջական միջգրադարանային բաժնույթի հարցումներ։ Եթե թույլատրված է, և եթե ՄԳԲ-ի վերջնակետը աջակցում է այն, նոր ստեղծվող հարցումները անմիջապես պահանջվում են վերջնակետի կողմից:"
 
+# Interlibrary loans > Features > ILLCheckAvailability
+# Circulation > Interlibrary loans
+#, fuzzy
+msgid "interlibrary_loans.pref#ILLOpacUnauthenticatedRequest# Allow"
+msgstr "circulation.pref#ILLCheckAvailability# Չստուգել"
+
+# Interlibrary loans > Features > ILLCheckAvailability
+# Circulation > Interlibrary loans
+#, fuzzy
+msgid "interlibrary_loans.pref#ILLOpacUnauthenticatedRequest# Don't allow"
+msgstr "circulation.pref#ILLCheckAvailability# Չստուգել"
+
+# Interlibrary loans > Features > CirculateILL
+# Circulation > Interlibrary loans
+#, fuzzy
+msgid "interlibrary_loans.pref#ILLOpacUnauthenticatedRequest# OPAC users to place ILL requests without having to be logged in."
+msgstr "circulation.pref#CirculateILL# ՄԳԲ-ով պահանջված նյութերի տացք"
+
 # Interlibrary loans > OPAC > ILLOpacbackends
 # Circulation > Interlibrary loans
 #, fuzzy
@@ -9330,6 +9352,24 @@ msgstr "logs.pref#SubscriptionLog# Գրանցվի"
 #, fuzzy
 msgid "logs.pref#SuggestionsLog# any changes to purchase suggestions (create, modify, delete)."
 msgstr "opac.pref#suggestion# ընթերցողներ որ ՀՕԱՔ-ից պետք է կատարեն գնման առաջարկներ։"
+
+# Logging > Logging > FinesLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#TransfersLog# Don't log"
+msgstr "logs.pref#FinesLog# Մի գրանցվի"
+
+# Logging > Logging > FinesLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#TransfersLog# Log"
+msgstr "logs.pref#FinesLog# Գրանցվի"
+
+# Logging > Logging > RenewalLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#TransfersLog# item transfers."
+msgstr "logs.pref#RenewalLog# երբ նյութերը թարմացված են։"
 
 # OPAC
 msgid "opac.pref"
@@ -12188,6 +12228,24 @@ msgstr "patrons.pref#CollapseFieldsPatronAddForm# հաճախորդի հաղոր�
 msgid "patrons.pref#AutoRenewalNotices# never"
 msgstr "circulation.pref#RenewalSendNotice# Ուղարկի"
 
+# Patrons > Notices and notifications > UseEmailReceipts
+# Patrons > Notices and notifications
+#, fuzzy
+msgid "patrons.pref#AutomaticEmailReceipts# Don't send"
+msgstr "patrons.pref#UseEmailReceipts# Մի ուղարկիր"
+
+# Patrons > Notices and notifications > UseEmailReceipts
+# Patrons > Notices and notifications
+#, fuzzy
+msgid "patrons.pref#AutomaticEmailReceipts# Send"
+msgstr "patrons.pref#UseEmailReceipts# Ուղարկիր"
+
+# Patrons > Notices and notifications > UseEmailReceipts
+# Patrons > Notices and notifications
+#, fuzzy
+msgid "patrons.pref#AutomaticEmailReceipts# email receipts to patrons for payments and writeoffs."
+msgstr "patrons.pref#UseEmailReceipts# ընթերցողներին էլ․ փոստ ստացականներ, վճարումների և դուրս գրումների համար։"
+
 # Patrons > Patron forms > BorrowerMandatoryField
 # Patrons > Patron forms
 #, fuzzy
@@ -13514,21 +13572,6 @@ msgstr "patrons.pref#UnsubscribeReflectionDelay# օր, անանուն կողպվ
 msgid "patrons.pref#UnsubscribeReflectionDelay# days.<br>IMPORTANT: No action is performed when these delays are empty (no text). But a zero value ('0') is interpreted as no delay (do it now)! The actions are performed by the cleanup database cron job."
 msgstr "patrons.pref#UnsubscribeReflectionDelay# օրեր։<br>ԿԱՐԵՎՈՐ։ Ոչ մի գործողություն չի կատարվում, երբ այդ ուշացումները դատարկ են (տեքստ չկա): Բայց զրոյական արժեքը ('0') մեկնաբանվում է որպես ուշացում չկա (կատարիր հիմա): Գործողությունները կատարվում են շտեմարանի մաքրման կրոնի աշխատանքով:"
 
-# Patrons > Notices and notifications > UseEmailReceipts
-# Patrons > Notices and notifications
-msgid "patrons.pref#UseEmailReceipts# Don't send"
-msgstr "patrons.pref#UseEmailReceipts# Մի ուղարկիր"
-
-# Patrons > Notices and notifications > UseEmailReceipts
-# Patrons > Notices and notifications
-msgid "patrons.pref#UseEmailReceipts# Send"
-msgstr "patrons.pref#UseEmailReceipts# Ուղարկիր"
-
-# Patrons > Notices and notifications > UseEmailReceipts
-# Patrons > Notices and notifications
-msgid "patrons.pref#UseEmailReceipts# email receipts to patrons for payments and writeoffs."
-msgstr "patrons.pref#UseEmailReceipts# ընթերցողներին էլ․ փոստ ստացականներ, վճարումների և դուրս գրումների համար։"
-
 # Patrons > Patron forms > autoMemberNum
 # Patrons > Patron forms
 #, fuzzy
@@ -13864,6 +13907,26 @@ msgstr "searching.pref#DisplayLibraryFacets# տնային գրադարան"
 
 # Searching > Features > ESPreventAutoTruncate
 msgid "searching.pref#ESPreventAutoTruncate# List of search fields (separated by | or ,) that should not be autotruncated by Elasticsearch even if <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=QueryAutoTruncate'>QueryAutoTruncate</a> is set to 'Yes':"
+msgstr ""
+
+# Searching > Features > ElasticsearchCrossFields
+# Searching > Features
+#, fuzzy
+msgid "searching.pref#ElasticsearchBoostFieldMatch# Disable"
+msgstr "searching.pref#QueryWeightFields# Արգելափակի"
+
+# Searching > Features > ElasticsearchCrossFields
+# Searching > Features
+#, fuzzy
+msgid "searching.pref#ElasticsearchBoostFieldMatch# Enable"
+msgstr "searching.pref#QueryWeightFields# Թույլատրի"
+
+# Searching > Features > ElasticsearchBoostFieldMatch
+msgid "searching.pref#ElasticsearchBoostFieldMatch# This will not boost CCL style searches, only standard or advanced searches."
+msgstr ""
+
+# Searching > Features > ElasticsearchBoostFieldMatch
+msgid "searching.pref#ElasticsearchBoostFieldMatch# adding a second 'match' field search to the ES query to boost relevancy. Keyword and title fields will be boosted with title-cover, other fields will boost directly."
 msgstr ""
 
 # Searching > Features > ElasticsearchCrossFields

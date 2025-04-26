@@ -1,9 +1,9 @@
 # Compendium of mn.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.12.00.028\n"
+"Project-Id-Version: Koha 24.12.00.034\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-04-23 03:02+0000\n"
+"POT-Creation-Date: 2025-04-26 03:02+0000\n"
 "PO-Revision-Date: 2023-12-09 03:01+0000\n"
 "Last-Translator: Bayartsengel <bayartsengel@mnums.edu.mn>\n"
 "Language-Team: Koha Translation Team\n"
@@ -871,6 +871,7 @@ msgid "Save"
 msgstr "Хадгалах"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:107
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:125
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:579
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/modals/catalog_concern.inc:43
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-detail-sidebar.inc:184
@@ -884,8 +885,8 @@ msgstr "Хадгалах"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1242
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-downloadcart.tt:28
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-downloadshelf.tt:72
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:247
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:321
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:234
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:308
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-issue-note.tt:55
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:336
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-passwd.tt:95
@@ -1068,6 +1069,320 @@ msgstr "ISSN"
 #, c-format
 msgid "Date"
 msgstr "Огноо"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:6
+#, c-format
+msgid "Mandatory field Identifier is missing. "
+msgstr ""
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:6
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:8
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:10
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:12
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:14
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:16
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:118
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:124
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:137
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:168
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:171
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:204
+#, c-format
+msgid "Please note:"
+msgstr "Тэмдэглэнэ үү:"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:8
+#, c-format
+msgid "Type is a mandatory field. "
+msgstr ""
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:10
+#, c-format
+msgid "Patron data (first name, last name and e-mail) are mandatory fields. "
+msgstr ""
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:12
+#, c-format
+msgid "Library is a mandatory field. "
+msgstr ""
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:14
+#, c-format
+msgid "The patron details you entered are invalid. "
+msgstr ""
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:16
+#, fuzzy, c-format
+msgid "The library you chose is invalid. "
+msgstr "Холбоос хүчингүй байна."
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:18
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:149
+#, c-format
+msgid "You typed in the wrong characters in the box before submitting. Please try again."
+msgstr "Та илгээхээсээ өмнө нүдэнд буруу тэмдэгт оруулсан байна. Дахин оролдоно уу."
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:20
+#, fuzzy, c-format
+msgid "Unhandled error"
+msgstr "Хуудасны алдаа"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:26
+#, fuzzy, c-format
+msgid "Create an ILL request"
+msgstr "Шинэ хүсэлт илгээх "
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:30
+#, fuzzy, c-format
+msgid "Patron options"
+msgstr "Уншигчийн сэтгэгдэл %s"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:50
+#, fuzzy, c-format
+msgid "General details"
+msgstr "Хувь хүний дэлгэрэнгүй мэдээлэл"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:55
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:57
+#, c-format
+msgid "Book"
+msgstr ""
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:60
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:62
+#, fuzzy, c-format
+msgid "Chapter"
+msgstr "Бүлгүүд:"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:65
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:67
+#, c-format
+msgid "Journal"
+msgstr ""
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:70
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:72
+#, fuzzy, c-format
+msgid "Journal article"
+msgstr "Хуулийн өгүүллүүд"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:75
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:77
+#, fuzzy, c-format
+msgid "Thesis"
+msgstr "Диссертацууд"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:80
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:82
+#, c-format
+msgid "Conference"
+msgstr ""
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:85
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:87
+#, c-format
+msgid "DVD"
+msgstr ""
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:90
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:92
+#, fuzzy, c-format
+msgid "Other"
+msgstr "Бусад:"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:95
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:97
+#, fuzzy, c-format
+msgid "Generic resource"
+msgstr "Онлайн нөөцүүд:"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:109
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1157
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1159
+#, c-format
+msgid "Verification"
+msgstr "Баталгаажуулалт"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:112
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1162
+#, c-format
+msgid "Verification:"
+msgstr "Баталгаажуулалт:"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:115
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:11
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:31
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-curbside-pickups.tt:233
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-curbside-pickups.tt:238
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-downloadshelf.tt:65
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:20
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:30
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:254
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:267
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:279
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:283
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:323
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:362
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:397
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:406
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:415
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:424
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:433
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:443
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:452
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:461
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:470
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:548
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:558
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:569
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:578
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:587
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:596
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:605
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:630
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:639
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:648
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:657
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:665
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:675
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:684
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:741
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:777
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:816
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:825
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:836
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:845
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:854
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:863
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:872
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:881
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:890
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:899
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:924
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:939
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:948
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:957
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:966
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:975
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:984
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:993
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1002
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1038
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1043
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1106
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1144
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1165
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:74
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:85
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:96
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:107
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:118
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:134
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:145
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:304
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:319
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:620
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:107
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:121
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:137
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:155
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:170
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:185
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:200
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:212
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:224
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:239
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:263
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:285
+#, c-format
+msgid "Required"
+msgstr "Шаардлагатай"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:118
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1168
+#, c-format
+msgid "Please type the following characters into the preceding box: "
+msgstr "Өмнөх талбарт дараах төрлийн тэмдэгтүүдийг бичнэ үү: "
+
+#. INPUT type=submit
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:124
+#, fuzzy
+msgid "Create"
+msgstr "Үүссэн"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:132
+#, c-format
+msgid "Unknown stage. This should not have happened. "
+msgstr ""
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/custom_fields.inc:2
+#, fuzzy, c-format
+msgid "Custom fields"
+msgstr "Тусгай хайлтын шүүлтүүрүүд"
+
+#. INPUT type=text name=custom_key
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/custom_fields.inc:10
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/custom_fields.inc:13
+msgid "key"
+msgstr ""
+
+#. INPUT type=text name=custom_value
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/custom_fields.inc:11
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/custom_fields.inc:14
+msgid "value"
+msgstr ""
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/custom_fields.inc:16
+#, fuzzy, c-format
+msgid "Delete "
+msgstr "Устгах"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/custom_fields.inc:23
+#, fuzzy, c-format
+msgid "Add new field "
+msgstr "Өөр талбарыг нэмэх"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/article.inc:2
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/journal.inc:2
+#, fuzzy, c-format
+msgid "Journal details"
+msgstr "таны хувийн мэдээлэл"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/article.inc:8
+#, fuzzy, c-format
+msgid "Article details"
+msgstr "Илүү дэлгэрэнгүй мэдээлэл"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/book.inc:2
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/chapter.inc:2
+#, fuzzy, c-format
+msgid "Book details"
+msgstr "Илүү дэлгэрэнгүй мэдээлэл"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/chapter.inc:8
+#, fuzzy, c-format
+msgid "Chapter details"
+msgstr "Зүйлийн дэлгэрэнгүй"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/conference.inc:2
+#, fuzzy, c-format
+msgid "Conference details"
+msgstr "Илүү дэлгэрэнгүй мэдээлэл"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/dvd.inc:2
+#, fuzzy, c-format
+msgid "DVD details"
+msgstr "Дэлгэрэнгүй мэдээлэл"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/resource.inc:2
+#, fuzzy, c-format
+msgid "Generic resource details"
+msgstr "Илүү дэлгэрэнгүй мэдээлэл"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/thesis.inc:2
+#, fuzzy, c-format
+msgid "Thesis details"
+msgstr "Илүү дэлгэрэнгүй мэдээлэл"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/item-status.inc:12
 #, c-format
@@ -1366,7 +1681,7 @@ msgstr "Хайлтын түүхээ харах"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:173
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-full-serial-issues.tt:89
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1092
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1100
 #, c-format
 msgid "Clear"
 msgstr "Арилгах"
@@ -1581,14 +1896,14 @@ msgstr "Материал"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:460
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth.tt:200
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:173
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:174
 #, c-format
 msgid "Log in with Google"
 msgstr ""
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:461
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth.tt:201
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:174
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:175
 #, c-format
 msgid "If you do not have a Google account, but do have a local account, you can still log in: "
 msgstr ""
@@ -1621,14 +1936,14 @@ msgstr "Байршил"
 #. %2$s:  provider.description | html 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:486
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth.tt:183
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:184
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:185
 #, c-format
 msgid "%s Log in with %s "
 msgstr ""
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:493
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth.tt:190
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:191
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:192
 #, c-format
 msgid "If you do not have an external account, but do have a local account, you can still log in: "
 msgstr ""
@@ -1636,8 +1951,8 @@ msgstr ""
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:498
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/overdrive-login.inc:12
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth.tt:256
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:196
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1028
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:197
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1036
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-registration-confirmation.tt:72
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-registration-confirmation.tt:117
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:325
@@ -1648,7 +1963,7 @@ msgstr "Нууц үг:"
 #. INPUT type=submit
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:502
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth.tt:260
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:200
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:201
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-registration-confirmation.tt:124
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:331
 #, fuzzy, c-format
@@ -1657,7 +1972,7 @@ msgstr "Архив рүү харагч"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:510
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth.tt:277
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:208
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:209
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reset-password.tt:103
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reset-password.tt:112
 #, fuzzy, c-format
@@ -1666,7 +1981,7 @@ msgstr "Та нууц үгээ өөрчилж чадахгүй."
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:515
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth.tt:282
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:213
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:214
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-registration-confirmation.tt:128
 #, fuzzy, c-format
 msgid "Create an account"
@@ -1767,8 +2082,8 @@ msgstr "Авагдаагүй."
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/modals/checkout.inc:34
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-topissues.inc:69
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-authorities-home.tt:92
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:320
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1180
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:307
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1190
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-password-recovery.tt:146
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-password-recovery.tt:176
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reportproblem.tt:102
@@ -2358,14 +2673,14 @@ msgstr "Нууц үгэнд эхний болон/эсвэл төгсгөлий�
 #. For the first occurrence,
 #. SCRIPT
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/password_check.inc:2
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1199
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1209
 msgid "Password must contain at least %s characters"
 msgstr ". Нууц үг дор хаяж %s тэмдэгтүүдтэй байх ёстой."
 
 #. For the first occurrence,
 #. SCRIPT
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/password_check.inc:2
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1199
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1209
 msgid "Password must contain at least %s characters, including UPPERCASE, lowercase and numbers"
 msgstr "Нууц үг нь хамгийн багадаа %s тэмдэгт агуулсан байх ёстой, үүнд ТОМ, жижиг үсэг, тоо орно"
 
@@ -2816,7 +3131,8 @@ msgid "Checkout history"
 msgstr "Авах түүх"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/usermenu.inc:34
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:156
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:155
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:157
 #, c-format
 msgid "Privacy"
 msgstr "Нууцлал"
@@ -2855,6 +3171,8 @@ msgstr "Тооцоо дуусгах хүсэлт"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:35
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:56
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:115
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:18
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:27
 #, c-format
 msgid "Interlibrary loan requests"
 msgstr "номын сан хоорондын (ном) зээлэх хүсэлтүүд"
@@ -4267,7 +4585,7 @@ msgid "List name:"
 msgstr "Жагсаалтын нэр:"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-addbybiblionumber.tt:101
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:334
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:336
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:654
 #, c-format
 msgid "Category:"
@@ -4888,10 +5206,10 @@ msgstr "Та энэ захиалгын шинэ дугаар ирсэн туха
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-alert-subscribe.tt:53
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-alert-subscribe.tt:68
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:89
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:164
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:166
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:182
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:184
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:165
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:167
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:183
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:185
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-patron-consent.tt:60
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-patron-consent.tt:63
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-patron-consent.tt:66
@@ -4908,8 +5226,8 @@ msgstr "За"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-alert-subscribe.tt:54
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-alert-subscribe.tt:69
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:90
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:162
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:180
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:163
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:181
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-privacy.tt:110
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-privacy.tt:113
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-privacy.tt:129
@@ -4950,6 +5268,7 @@ msgstr "Захиалгууд"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-full-serial-issues.tt:131
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:96
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:232
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:234
 #, c-format
 msgid "Library"
 msgstr "Номын сан"
@@ -5718,7 +6037,7 @@ msgstr "Зааварлагчид:"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:58
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-curbside-pickups.tt:244
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:219
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:206
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:153
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:283
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:287
@@ -5904,92 +6223,6 @@ msgstr "Номын санг сонгох:"
 #, c-format
 msgid "You already have a pickup scheduled for this library."
 msgstr "Таны энэ номын сангаас юуу ч авч байгаагүй байна."
-
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-curbside-pickups.tt:233
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-curbside-pickups.tt:238
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-downloadshelf.tt:65
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:20
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:30
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:252
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:265
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:277
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:281
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:321
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:360
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:394
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:403
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:412
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:421
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:430
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:440
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:449
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:458
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:467
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:544
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:554
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:565
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:574
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:583
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:592
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:601
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:625
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:634
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:643
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:652
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:660
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:670
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:679
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:736
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:772
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:810
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:819
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:830
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:839
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:848
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:857
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:866
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:875
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:884
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:893
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:917
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:932
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:941
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:950
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:959
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:968
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:977
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:986
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:995
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1030
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1035
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1098
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1135
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1155
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:74
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:85
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:96
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:107
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:118
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:134
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:145
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:304
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:319
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:620
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:107
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:121
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:137
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:155
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:170
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:185
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:200
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:212
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:224
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:239
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:263
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:285
-#, c-format
-msgid "Required"
-msgstr "Шаардлагатай"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-curbside-pickups.tt:236
 #, c-format
@@ -7203,7 +7436,10 @@ msgid "New interlibrary loan request"
 msgstr "Номын сан хоорондын зээлийн шинэ хүсэлт"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:43
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:175
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:157
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:29
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:31
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:47
 #, c-format
 msgid "View interlibrary loan request"
 msgstr "Номын сан хоорондын зээлийн хүсэлтийг харах"
@@ -7265,71 +7501,72 @@ msgstr "Хүсэлтийн төрөл"
 msgid "Last updated"
 msgstr "Сүүлд шинэчилсэн"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:160
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:161
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:163
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:208
-#, c-format
-msgid "N/A"
-msgstr "N/A"
-
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:168
-#, c-format
-msgid "View"
-msgstr "Харах"
-
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:181
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:50
 #, c-format
 msgid "Details from library"
 msgstr "Номын сангаас дэлгэрүүлэн үзэх"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:185
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:167
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:54
 #, c-format
 msgid "Request ID:"
 msgstr "хүсэлтийн дугаар:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:189
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:171
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:58
 #, c-format
 msgid "Requested from:"
 msgstr "Хүссэн:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:194
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:176
 #, c-format
 msgid "Requested item:"
 msgstr "Хүсэлт гаргасан бүтээл:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:195
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:177
 #, c-format
 msgid "View the requested item"
 msgstr "хүсэлт гаргасан /захиалсан/ баримтыг харах"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:199
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:181
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:62
 #, c-format
 msgid "Collection library:"
 msgstr "Номын сангийн хөмрөг"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:203
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:185
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:66
 #, c-format
 msgid "Status:"
 msgstr "Төлөв:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:207
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:194
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:70
 #, c-format
 msgid "Request type:"
 msgstr "Хүсэлтийн төрөл:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:211
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:195
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:71
+#, c-format
+msgid "N/A"
+msgstr "N/A"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:198
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:74
 #, c-format
 msgid "Request placed:"
 msgstr "Хүсэлт тавьсан:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:215
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:202
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:78
 #, c-format
 msgid "Last updated:"
 msgstr "Сүүлд шинэчилсэн:"
 
 #. %1$s:  request.backend | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:229
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:216
 #, c-format
 msgid "Details from %s"
 msgstr "%s-аас дэлгэрэнгүй үзэх"
@@ -7338,60 +7575,93 @@ msgstr "%s-аас дэлгэрэнгүй үзэх"
 #. %2$s:  meta.value | html 
 #. %3$s:  ELSE 
 #. %4$s:  END 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:233
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:220
 #, c-format
 msgid "%s%s%sN/A%s"
 msgstr "%s%s%sN/A%s"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:243
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:230
 #, c-format
 msgid "Request cancellation"
 msgstr "цуцлах хүсэлт"
 
 #. INPUT type=submit
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:245
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:232
 msgid "Submit modifications"
 msgstr "Засвар оруулах"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:252
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:239
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:33
 #, c-format
 msgid "Interlibrary loan item availability"
 msgstr "номын сан хоорондын ном зээлэх хүртээмж"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:257
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:244
 #, c-format
 msgid "Displaying availability results"
 msgstr "Боломжит үр дүнг харуулж байна"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:273
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:260
 #, c-format
 msgid "If you can't find what you are looking for, you can "
 msgstr "Хэрэв та хайж буй бүтээлээ олоогүй ч та олж чадна? "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:275
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:262
 #, c-format
 msgid "continue creating your request"
 msgstr "Хүсэлтээ үргэлжлүүлэн үүсгэнэ үү"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:275
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:262
 #, c-format
 msgid "or "
 msgstr "эсвэл "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:276
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:263
 #, c-format
 msgid "cancel your request"
 msgstr "Хүсэлтээ цуцлах."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:286
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:273
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:35
 #, c-format
 msgid "ILL request disclaimer"
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:326
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:313
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:37
 #, fuzzy, c-format
 msgid "Confirming request"
 msgstr "Үргэлжилж байгаа саналууд"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:7
+#, fuzzy, c-format
+msgid "ILL requests"
+msgstr "Барилтын харьцаанууд"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:46
+#, c-format
+msgid "Your request has been placed. We'll contact you shortly."
+msgstr ""
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:82
+#, c-format
+msgid "Unauthenticated first name:"
+msgstr ""
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:86
+#, fuzzy, c-format
+msgid "Unauthenticated last name:"
+msgstr "Уншигчийгбаталгаажуулах"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:90
+#, fuzzy, c-format
+msgid "Unauthenticated email:"
+msgstr "Уншигчийгбаталгаажуулах"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:96
+#, fuzzy, c-format
+msgid "Request details"
+msgstr "Хуулийн өгүүллүүд"
 
 #. %1$s:  INCLUDE 'biblio-title-head.inc' 
 #. %2$s:  IF ( LibraryNameTitle ) 
@@ -7572,28 +7842,33 @@ msgstr "Үзүүлэх мэдээ байхгүй."
 msgid "Quote of the day"
 msgstr "өдрийн тоо хэмжээ, норм, квот"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:171
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:170
+#, fuzzy, c-format
+msgid "Login form"
+msgstr "Нэвтрэх"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:172
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-registration-confirmation.tt:110
 #, c-format
 msgid "Log in to your account:"
 msgstr "Эрхээрээ нэвтрэх:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:224
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:225
 #, c-format
 msgid "User summary"
 msgstr "Хэрэглэгчийн хураангуй"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:226
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:227
 #, c-format
 msgid "Welcome, "
 msgstr "Тавтай морилно уу, "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:264
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:265
 #, c-format
 msgid "due in fines and charges "
 msgstr "торгууль, төлбөр төлөх "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:289
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:290
 #, c-format
 msgid "total savings "
 msgstr "нийт хадгаламж "
@@ -7792,24 +8067,19 @@ msgstr "Алдаа: Хэрэглэгчийн дугаар буруу байна"
 msgid "Error %s: %s"
 msgstr "Алдаа%s: %s"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:149
-#, c-format
-msgid "You typed in the wrong characters in the box before submitting. Please try again."
-msgstr "Та илгээхээсээ өмнө нүдэнд буруу тэмдэгт оруулсан байна. Дахин оролдоно уу."
-
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:160
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:161
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-privacy.tt:107
 #, c-format
 msgid "Allow your guarantor to view your current checkouts?"
 msgstr "Таны одоогийн тооцоог батлан даагч тань харахыг зөвшөөрөх үү?"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:170
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:188
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:171
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:189
 #, c-format
 msgid "Update"
 msgstr "шинэчлэх"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:178
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:179
 #, c-format
 msgid "Allow your guarantor to view your current fines?"
 msgstr "Таны одоогийн торгуулийг батлан даагч тань харахыг зөвшөөрөх үү?"
@@ -7822,273 +8092,276 @@ msgstr "Таны одоогийн торгуулийг батлан даагч �
 #. %6$s: - IF ! loop.last 
 #. %7$s:  END 
 #. %8$s:  END 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:195
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:196
 #, fuzzy, c-format
 msgid "Guaranteed by %s %s %s %s %s %s,%s %s "
 msgstr "%s %s %s %s %s, %s %s-аар баталгаажсан "
 
 #. %1$s:  extended_unique_id_failed_value | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:214
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:215
 #, c-format
 msgid "Value is already in use (%s)"
 msgstr "Утга аль хэдийн ашиглагдаж байна (%s)"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:236
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:238
 #, c-format
 msgid "Library card number:"
 msgstr "Номын сангийн картын дугаар:"
 
 #. %1$s:  minlength_cardnumber | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:253
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:255
 #, c-format
 msgid "Card number must be exactly %s characters."
 msgstr "Картын дугаарт заавал %s тэмдэгт байх ёстой."
 
 #. %1$s:  minlength_cardnumber | html 
 #. %2$s:  maxlength_cardnumber | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:266
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:268
 #, c-format
 msgid "Card number must be between %s and %s characters."
 msgstr "Картын дугаар нь тэмдэгтийн %s хооронд %s байх ёстой."
 
 #. %1$s:  maxlength_cardnumber | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:278
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:280
 #, c-format
 msgid "Card number can be up to %s characters."
 msgstr "Картын дугаар нь тэмдэгт %s хүртэл байж болно."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:282
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:284
 #, c-format
 msgid "There is no minimum or maximum character length."
 msgstr "Тэмдэгтийн уртын хамгийн их, хамгийн бага утга байхгүй байна."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:291
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:293
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-registration-confirmation.tt:68
 #, c-format
 msgid "Username:"
 msgstr "хэрэглэгчийн нэр:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:299
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:301
 #, c-format
 msgid "Expiration date:"
 msgstr "Дуусах огноо:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:307
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:323
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:309
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:325
 #, c-format
 msgid "Home library:"
 msgstr "Үндсэн номын сан:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:377
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:378
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:380
 #, c-format
 msgid "Identity"
 msgstr "Ижил байдал"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:382
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:385
 #, c-format
 msgid "Salutation:"
 msgstr "Мэндчилгээ:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:400
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:914
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:403
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:921
 #, c-format
 msgid "Surname:"
 msgstr "Овог:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:409
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:923
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:412
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:930
 #, c-format
 msgid "First name:"
 msgstr "Өөрийн нэр:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:418
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:421
 #, c-format
 msgid "Middle name:"
 msgstr "Богино нэр:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:427
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:430
 #, fuzzy, c-format
 msgid "Preferred name:"
 msgstr "Сонгосон хэлбэр: "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:436
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:439
 #, c-format
 msgid "Date of birth:"
 msgstr "Төрсөн өдөр:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:446
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:449
 #, c-format
 msgid "Initials:"
 msgstr "Эхний:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:455
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:458
 #, c-format
 msgid "Pronouns:"
 msgstr "төлөөний үг:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:464
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:467
 #, c-format
 msgid "Other names:"
 msgstr "Бусад нэрсүүд:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:474
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:477
 #, c-format
 msgid "Female:"
 msgstr "Эмэгтэй:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:481
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:484
 #, c-format
 msgid "Male:"
 msgstr "Эрэгтэй:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:495
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:498
 #, c-format
 msgid "None specified:"
 msgstr "Тодорхойгүй:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:523
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:525
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:527
 #, c-format
 msgid "Main address"
 msgstr "Үндсэн хаяг"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:532
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:798
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:536
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:804
 #, c-format
 msgid "Street type:"
 msgstr "Гудамжны төрөл:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:551
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:816
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:938
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:555
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:822
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:945
 #, c-format
 msgid "Address:"
 msgstr "Хаяг :"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:562
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:827
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:947
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:566
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:833
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:954
 #, c-format
 msgid "Address 2:"
 msgstr "Хаяг 2:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:571
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:836
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:956
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:575
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:842
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:963
 #, c-format
 msgid "City:"
 msgstr "Хот:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:580
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:845
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:965
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:584
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:851
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:972
 #, c-format
 msgid "State:"
 msgstr "Муж:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:589
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:854
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:974
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:593
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:860
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:981
 #, c-format
 msgid "ZIP/Postal code:"
 msgstr "ZIP/Шуудангийн код:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:598
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:863
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:983
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:602
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:869
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:990
 #, c-format
 msgid "Country:"
 msgstr "Улс:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:617
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:620
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:622
 #, c-format
 msgid "Contact information"
 msgstr "Холбоо барих мэдээлэл"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:622
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:627
 #, c-format
 msgid "Primary phone:"
 msgstr "Үндсэн утас:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:631
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:636
 #, c-format
 msgid "Secondary phone:"
 msgstr "Нэмэлт утас:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:640
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:645
 #, c-format
 msgid "Other phone:"
 msgstr "өөр утас:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:649
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:654
 #, c-format
 msgid "Primary email:"
 msgstr "Үндсэн имэйл:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:657
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:662
 #, c-format
 msgid "Confirm primary email:"
 msgstr "Үндсэн имэйлийг баталгаажуулах:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:667
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:672
 #, c-format
 msgid "Secondary email:"
 msgstr "Нэмэлт имэйл:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:676
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:681
 #, c-format
 msgid "Fax:"
 msgstr "Факс:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:686
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:688
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:691
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:693
 #, c-format
 msgid "Main contact method:"
 msgstr "Холбоо барих үндсэн арга зам:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:695
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:697
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:700
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:702
 #, c-format
 msgid "Primary phone"
 msgstr "Үндсэн утас"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:702
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:704
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:707
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:709
 #, c-format
 msgid "Secondary phone"
 msgstr "Нэмэлт утас"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:709
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:711
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:714
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:716
 #, c-format
 msgid "Other phone"
 msgstr "өөр утас"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:716
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:718
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:721
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:723
 #, c-format
 msgid "Primary email"
 msgstr "Үндсэн имэйл"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:723
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:725
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:728
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:730
 #, c-format
 msgid "Secondary email"
 msgstr "Нэмэлт имэйл"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:730
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:732
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:735
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:737
 #, c-format
 msgid "Fax"
 msgstr "Факс"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:741
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:743
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:746
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:748
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:302
 #, c-format
 msgid "Preferred language for notices: "
 msgstr "мэдэгдэлд илүүд үздэг хэл: "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:746
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:751
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:304
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-privacy.tt:87
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-privacy.tt:89
@@ -8096,41 +8369,44 @@ msgstr "мэдэгдэлд илүүд үздэг хэл: "
 msgid "Default"
 msgstr "Анхдагч"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:789
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:793
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:795
 #, c-format
 msgid "Alternate address"
 msgstr "Орлуулах хаяг"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:872
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:992
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:878
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:999
 #, c-format
 msgid "Phone:"
 msgstr "Утас:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:881
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:887
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-password-recovery.tt:140
 #, c-format
 msgid "Email:"
 msgstr "Цахим шуудан:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:890
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:896
 #, c-format
 msgid "Contact note:"
 msgstr "Холбоо барих тэмдэглэл:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:909
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:914
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:916
 #, c-format
 msgid "Alternate contact"
 msgstr "Өөр бусад холбоо барих"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1010
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1016
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1018
 #, c-format
 msgid "Password"
 msgstr "Нууц үг"
 
 #. For the first occurrence,
 #. %1$s:  patron.category.effective_min_password_length | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1014
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1022
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-passwd.tt:75
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-password-recovery.tt:159
 #, c-format
@@ -8139,74 +8415,60 @@ msgstr "Нууц үг нь хамгийн багадаа %s тэмдэгт аг�
 
 #. For the first occurrence,
 #. %1$s:  patron.category.effective_min_password_length | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1016
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1024
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-passwd.tt:77
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-password-recovery.tt:161
 #, c-format
 msgid "Your password must be at least %s characters long."
 msgstr "Таны нууц үг дор хаяж %s урттай тэмдэгтүүдээс тогтсон байх ёстой."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1022
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1030
 #, c-format
 msgid "If you do not enter a password a system generated password will be created."
 msgstr "Хэрэв та нууц үгээ оруулахгүй бол системээс автоматаар нууц үг үүснэ."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1033
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1041
 #, c-format
 msgid "Confirm password:"
 msgstr "нууц үг баталгаажуул"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1095
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1103
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:990
 #, c-format
 msgid "New"
 msgstr "Шинэ"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1126
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1133
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1135
 #, c-format
 msgid "Data privacy policy consent"
 msgstr "Өгөгдлийн нууцлалын бодлогын зөвшөөрөл"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1132
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1141
 #, c-format
 msgid "I agree with your processing of my personal data as outlined in the "
 msgstr "-д дурдсанчлан миний хувийн мэдээллийг боловсруулахыг би зөвшөөрч байна "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1132
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1141
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-patron-consent.tt:47
 #, c-format
 msgid "privacy policy"
 msgstr "Нууцлалын бодлого"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1149
-#, c-format
-msgid "Verification"
-msgstr "Баталгаажуулалт"
-
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1152
-#, c-format
-msgid "Verification:"
-msgstr "Баталгаажуулалт:"
-
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1158
-#, c-format
-msgid "Please type the following characters into the preceding box: "
-msgstr "Өмнөх талбарт дараах төрлийн тэмдэгтүүдийг бичнэ үү: "
-
 #. INPUT type=submit
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1174
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1184
 msgid "Submit update request"
 msgstr "Шинэчлэх хүсэлт оруулна уу"
 
 #. For the first occurrence,
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1199
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1209
 msgid "Unable to update your setting!"
 msgstr "Таны тохиргоог шинэчлэх боломжгүй байна!"
 
 #. For the first occurrence,
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1199
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1209
 msgid "Your setting has been updated!"
 msgstr "Таны тохиргоо шинэчлэгдсэн!"
 
@@ -12600,16 +12862,6 @@ msgstr ""
 msgid "Error: %s"
 msgstr "Алдаа:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:118
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:124
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:137
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:168
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:171
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:204
-#, c-format
-msgid "Please note:"
-msgstr "Тэмдэглэнэ үү:"
-
 #. %1$s:  amountoutstanding | $Price 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:118
 #, c-format
@@ -14497,10 +14749,6 @@ msgstr ""
 #~ msgid "Note: your tag contained markup code that was removed. The tag was added as "
 #~ msgstr "Санамж: таны тааг арилгагдсан тэмдэглэгээний код агуулж байна. "
 
-#, c-format
-#~ msgid "Other:"
-#~ msgstr "Бусад:"
-
 #, fuzzy
 #~ msgid "OverDrive account page"
 #~ msgstr "холимог цуглуулга"
@@ -14667,6 +14915,10 @@ msgstr ""
 #, fuzzy, c-format
 #~ msgid "Updates to your record"
 #~ msgstr "Таны нууц үгийг өөрчлөх"
+
+#, c-format
+#~ msgid "View"
+#~ msgstr "Харах"
 
 #, fuzzy, c-format
 #~ msgid "View your cookie consents"

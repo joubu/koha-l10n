@@ -1,7 +1,7 @@
 # Compendium of hi.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.12.00.028\n"
+"Project-Id-Version: Koha 24.12.00.034\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:15-0300\n"
 "PO-Revision-Date: 2025-03-07 03:01+0000\n"
@@ -1668,6 +1668,10 @@ msgstr "MARC21 प्राधिकरण रिकॉर्ड के 667$a �
 # OPAC > Privacy
 msgid "authorities.pref#GenerateAuthorityField670# Use the following text as default value for the 670$a field of MARC21 authority records (must not require <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=RequireChoosingExistingAuthority'>RequireChoosingExistingAuthority</a> and must allow <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=AutoCreateAuthorities'>AutoCreateAuthorities</a>):"
 msgstr "MARC21 प्राधिकरण रिकॉर्ड के 670$a फ़ील्ड के लिए डिफ़ॉल्ट मान के रूप में निम्न पाठ का उपयोग करें (आवश्यक नहीं होना चाहिए<a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=RequireChoosingExistingAuthority'>RequireChoosingExistingAuthority</a> और अनुमति देनी चाहिए <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=AutoCreateAuthorities'>AutoCreateAuthorities</a>):"
+
+# Authorities > General > LanguageToReportOnMerge
+msgid "authorities.pref#LanguageToReportOnMerge# If set, the authority field having the given language code in its $7 subfield will be reported to the bibliographic record if it exists, rather than the first field. The code can be in a short, 2 characters long form (example: ba for latin) or in a long, 8 characters long form, with the short form in position 5 and 6 starting from 1 (example: ba0yba0y for latin). A list of available codes can be found here: https://documentation.abes.fr/sudoc/formats/unmb/DonneesCodees/CodesZone104.htm#$d"
+msgstr ""
 
 # Authorities > Linker > LinkerKeepStale
 # Authorities > Linker
@@ -8514,6 +8518,24 @@ msgstr "सक्षम"
 msgid "interlibrary_loans.pref#ILLModuleUnmediated# unmediated interlibrary loan requests. If enabled and the ILL backend supports it, the newly created requests are immediately requested by backend."
 msgstr "अनियंत्रित इंटरलाउंस ऋण अनुरोध। यदि सक्षम और ILL बैकएंड इसका समर्थन करता है, तो नए बनाए गए अनुरोध तुरंत बैकएंड द्वारा अनुरोध किए जाते हैं."
 
+# Interlibrary loans > Features > ILLModuleUnmediated
+# Circulation > Interlibrary loans
+#, fuzzy
+msgid "interlibrary_loans.pref#ILLOpacUnauthenticatedRequest# Allow"
+msgstr "सक्षम"
+
+# Interlibrary loans > Features > ILLModuleUnmediated
+# Circulation > Interlibrary loans
+#, fuzzy
+msgid "interlibrary_loans.pref#ILLOpacUnauthenticatedRequest# Don't allow"
+msgstr "सक्षम"
+
+# Interlibrary loans > Features > CirculateILL
+# Circulation > Interlibrary loans
+#, fuzzy
+msgid "interlibrary_loans.pref#ILLOpacUnauthenticatedRequest# OPAC users to place ILL requests without having to be logged in."
+msgstr "के रूप में आईएलएलअनुरोधों को रखने के लिए भागीदारों के रूप में।"
+
 # Interlibrary loans > OPAC > ILLOpacbackends
 # Circulation > Interlibrary loans
 msgid "interlibrary_loans.pref#ILLOpacbackends# (separated with |). If left empty, all installed backends will be enabled."
@@ -8928,6 +8950,24 @@ msgstr "logs.pref # SubscriptionLog # लॉग"
 #, fuzzy
 msgid "logs.pref#SuggestionsLog# any changes to purchase suggestions (create, modify, delete)."
 msgstr "ओपेक में खरीद सुझाव।<br>"
+
+# Logging > Logging > FinesLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#TransfersLog# Don't log"
+msgstr "logs.pref # FinesLog # लॉग न करें"
+
+# Logging > Logging > FinesLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#TransfersLog# Log"
+msgstr "logs.pref # FinesLog # लॉग"
+
+# Logging > Logging > RenewalLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#TransfersLog# item transfers."
+msgstr "logs.pref#RenewalLog# जब आइटम नवीनीकृत हो जाते हैं"
 
 # OPAC
 msgid "opac.pref"
@@ -11696,6 +11736,24 @@ msgstr "patrons.pref#AutoRenewalNotices# संरक्षक संदेश �
 msgid "patrons.pref#AutoRenewalNotices# never"
 msgstr "patrons.pref#AutoRenewalNotices# कभी नहीं"
 
+# Patrons > Notices and notifications > UseEmailReceipts
+# Patrons > Notices and notifications
+#, fuzzy
+msgid "patrons.pref#AutomaticEmailReceipts# Don't send"
+msgstr "patrons.pref#UseEmailReceipts# न भेजें"
+
+# Patrons > Notices and notifications > UseEmailReceipts
+# Patrons > Notices and notifications
+#, fuzzy
+msgid "patrons.pref#AutomaticEmailReceipts# Send"
+msgstr "patrons.pref#UseEmailReceipts# भेजें"
+
+# Patrons > Notices and notifications > UseEmailReceipts
+# Patrons > Notices and notifications
+#, fuzzy
+msgid "patrons.pref#AutomaticEmailReceipts# email receipts to patrons for payments and writeoffs."
+msgstr "patrons.pref#UseEmailReceipts# भुगतान और राइटऑफ के लिए संरक्षक को ईमेल प्राप्तियां."
+
 # Patrons > Patron forms > BorrowerMandatoryField
 # Patrons > Patron forms
 msgid "patrons.pref#BorrowerMandatoryField# <strong>NOTE:</strong> If <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=autoMemberNum\">autoMemberNum</a> is enabled, the system preference <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=BorrowerMandatoryField\">BorrowerMandatoryField</a> must not contain the field <code>cardnumber</code>."
@@ -12942,21 +13000,6 @@ msgstr "patrons.pref#UnsubscribeReflectionDelay# दिनों के बा�
 msgid "patrons.pref#UnsubscribeReflectionDelay# days.<br>IMPORTANT: No action is performed when these delays are empty (no text). But a zero value ('0') is interpreted as no delay (do it now)! The actions are performed by the cleanup database cron job."
 msgstr "patrons.pref#UnsubscribeReflectionDelay# days.<br>महत्वपूर्ण: इन देरी के खाली होने पर कोई कार्रवाई नहीं की जाती है (कोई पाठ नहीं)। लेकिन एक शून्य मान ('0') की व्याख्या बिना किसी देरी के की जाती है (इसे अभी करें)! क्रियाएँ क्लीनअप डेटाबेस क्रोन जॉब द्वारा की जाती हैं."
 
-# Patrons > Notices and notifications > UseEmailReceipts
-# Patrons > Notices and notifications
-msgid "patrons.pref#UseEmailReceipts# Don't send"
-msgstr "patrons.pref#UseEmailReceipts# न भेजें"
-
-# Patrons > Notices and notifications > UseEmailReceipts
-# Patrons > Notices and notifications
-msgid "patrons.pref#UseEmailReceipts# Send"
-msgstr "patrons.pref#UseEmailReceipts# भेजें"
-
-# Patrons > Notices and notifications > UseEmailReceipts
-# Patrons > Notices and notifications
-msgid "patrons.pref#UseEmailReceipts# email receipts to patrons for payments and writeoffs."
-msgstr "patrons.pref#UseEmailReceipts# भुगतान और राइटऑफ के लिए संरक्षक को ईमेल प्राप्तियां."
-
 # Patrons > Patron forms > autoMemberNum
 # Patrons > Patron forms
 msgid "patrons.pref#autoMemberNum# <strong>NOTE:</strong> If <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=autoMemberNum\">autoMemberNum</a> is enabled, the system preference <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=BorrowerMandatoryField\">BorrowerMandatoryField</a> must not contain the field <code>cardnumber</code>."
@@ -13271,6 +13314,27 @@ msgstr "searching.pref # DisplayLibraryFacets # घर पुस्तकाल�
 # Searching > Features > ESPreventAutoTruncate
 msgid "searching.pref#ESPreventAutoTruncate# List of search fields (separated by | or ,) that should not be autotruncated by Elasticsearch even if <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=QueryAutoTruncate'>QueryAutoTruncate</a> is set to 'Yes':"
 msgstr "खोज फ़ील्ड्स की सूची (द्वारा अलग की गई या,), जो कि elasticsearch द्वारा ऑटोट्रुनेट नहीं किया जाना चाहिए, भले ही <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=queryautotroncate'> QueryAutoTruncate </a> 'हाँ' पर सेट है:"
+
+# Searching > Features > ElasticsearchCrossFields
+# Searching > Features
+#, fuzzy
+msgid "searching.pref#ElasticsearchBoostFieldMatch# Disable"
+msgstr "searching.pref#ElasticsearchCrossFields#अक्षम"
+
+# Searching > Features > ElasticsearchCrossFields
+# Searching > Features
+#, fuzzy
+msgid "searching.pref#ElasticsearchBoostFieldMatch# Enable"
+msgstr "searching.pref#ElasticsearchCrossFields# सक्षम"
+
+# Searching > Features > ElasticsearchCrossFields
+#, fuzzy
+msgid "searching.pref#ElasticsearchBoostFieldMatch# This will not boost CCL style searches, only standard or advanced searches."
+msgstr "searching.pref#ElasticsearchCrossFields# Elasticsearch खोजों के लिए cross_fields विकल्प, Elasticsearch 6.X और इसके बाद के संस्करण में समर्थित है."
+
+# Searching > Features > ElasticsearchBoostFieldMatch
+msgid "searching.pref#ElasticsearchBoostFieldMatch# adding a second 'match' field search to the ES query to boost relevancy. Keyword and title fields will be boosted with title-cover, other fields will boost directly."
+msgstr ""
 
 # Searching > Features > ElasticsearchCrossFields
 # Searching > Features

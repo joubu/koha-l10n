@@ -1,7 +1,7 @@
 # Compendium of nl_NL.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.12.00.028\n"
+"Project-Id-Version: Koha 24.12.00.034\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:26-0300\n"
 "PO-Revision-Date: 2025-04-26 03:00+0000\n"
@@ -1671,6 +1671,10 @@ msgstr "Gebruik de volgende tekst als standaardwaarde voor het 667$a veld van MA
 # OPAC > Privacy
 msgid "authorities.pref#GenerateAuthorityField670# Use the following text as default value for the 670$a field of MARC21 authority records (must not require <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=RequireChoosingExistingAuthority'>RequireChoosingExistingAuthority</a> and must allow <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=AutoCreateAuthorities'>AutoCreateAuthorities</a>):"
 msgstr "Gebruik de volgende tekst als standaardwaarde voor het 670$a veld van MARC21 thesaurusrecords (mag niet <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=RequireChoosingExistingAuthority'>RequireChoosingExistingAuthority</a> vereisen en moet <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=AutoCreateAuthorities'>AutoCreateAuthorities</a> toestaan):"
+
+# Authorities > General > LanguageToReportOnMerge
+msgid "authorities.pref#LanguageToReportOnMerge# If set, the authority field having the given language code in its $7 subfield will be reported to the bibliographic record if it exists, rather than the first field. The code can be in a short, 2 characters long form (example: ba for latin) or in a long, 8 characters long form, with the short form in position 5 and 6 starting from 1 (example: ba0yba0y for latin). A list of available codes can be found here: https://documentation.abes.fr/sudoc/formats/unmb/DonneesCodees/CodesZone104.htm#$d"
+msgstr ""
 
 # Authorities > Linker > LinkerKeepStale
 # Authorities > Linker
@@ -8471,6 +8475,24 @@ msgstr "Activeren"
 msgid "interlibrary_loans.pref#ILLModuleUnmediated# unmediated interlibrary loan requests. If enabled and the ILL backend supports it, the newly created requests are immediately requested by backend."
 msgstr "onbemiddelde IBL verzoeken. Indien ingeschakeld en ondersteund door de IBL toepassing, worden nieuwe aanvragen direct verwerkt door de toepassing."
 
+# Interlibrary loans > Features > ILLModuleUnmediated
+# Circulation > Interlibrary Loans
+#, fuzzy
+msgid "interlibrary_loans.pref#ILLOpacUnauthenticatedRequest# Allow"
+msgstr "Activeren"
+
+# Interlibrary loans > Features > ILLModuleUnmediated
+# Circulation > Interlibrary Loans
+#, fuzzy
+msgid "interlibrary_loans.pref#ILLOpacUnauthenticatedRequest# Don't allow"
+msgstr "Activeren"
+
+# Interlibrary loans > Features > CirculateILL
+# Circulation > Checkout Policy
+#, fuzzy
+msgid "interlibrary_loans.pref#ILLOpacUnauthenticatedRequest# OPAC users to place ILL requests without having to be logged in."
+msgstr "als partners voor IBL aanvragen."
+
 # Interlibrary loans > OPAC > ILLOpacbackends
 # Circulation > Interlibrary Loans
 msgid "interlibrary_loans.pref#ILLOpacbackends# (separated with |). If left empty, all installed backends will be enabled."
@@ -8882,6 +8904,24 @@ msgstr "Loggen"
 #, fuzzy
 msgid "logs.pref#SuggestionsLog# any changes to purchase suggestions (create, modify, delete)."
 msgstr "aanschafsuggesties in de OPAC.<br>"
+
+# Logging > Logging > FinesLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#TransfersLog# Don't log"
+msgstr "Niet loggen"
+
+# Logging > Logging > FinesLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#TransfersLog# Log"
+msgstr "Loggen"
+
+# Logging > Logging > RenewalLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#TransfersLog# item transfers."
+msgstr "wanneer exemplaren verlengd worden."
 
 # OPAC
 msgid "opac.pref"
@@ -11590,6 +11630,24 @@ msgstr "overeenkomstig de lener berichtvoorkeuren"
 msgid "patrons.pref#AutoRenewalNotices# never"
 msgstr "nooit"
 
+# Patrons > Notices and notifications > UseEmailReceipts
+# Accounting > Policy
+#, fuzzy
+msgid "patrons.pref#AutomaticEmailReceipts# Don't send"
+msgstr "Verstuur geen"
+
+# Patrons > Notices and notifications > UseEmailReceipts
+# Patrons > Notices and notifications
+#, fuzzy
+msgid "patrons.pref#AutomaticEmailReceipts# Send"
+msgstr "Verstuur"
+
+# Patrons > Notices and notifications > UseEmailReceipts
+# Patrons > Notices and notifications
+#, fuzzy
+msgid "patrons.pref#AutomaticEmailReceipts# email receipts to patrons for payments and writeoffs."
+msgstr "bon per e-mail aan leners voor betalingen en afschrijvingen."
+
 # Patrons > Patron forms > BorrowerMandatoryField
 msgid "patrons.pref#BorrowerMandatoryField# <strong>NOTE:</strong> If <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=autoMemberNum\">autoMemberNum</a> is enabled, the system preference <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=BorrowerMandatoryField\">BorrowerMandatoryField</a> must not contain the field <code>cardnumber</code>."
 msgstr "<strong>LET OP:</strong> Als <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=autoMemberNum\">autoMemberNum</a> ingeschakeld is, mag de systeemvoorkeur <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=BorrowerMandatoryField\">BorrowerMandatoryField</a> niet het veld <code>cardnumber</code> bevatten."
@@ -12804,21 +12862,6 @@ msgstr "dagen, anonimiseer vergrendelde/verlopen accounts na"
 msgid "patrons.pref#UnsubscribeReflectionDelay# days.<br>IMPORTANT: No action is performed when these delays are empty (no text). But a zero value ('0') is interpreted as no delay (do it now)! The actions are performed by the cleanup database cron job."
 msgstr "days.<br>BELANGRIJK: Er wordt geen actie uitgevoerd als deze vertragingen leeg zijn (geen tekst). Een nulwaarde ('0') wordt gezien als geen vertraging (nu uitvoeren)! De acties worden verricht door de database-opschoon cron job."
 
-# Patrons > Notices and notifications > UseEmailReceipts
-# Accounting > Policy
-msgid "patrons.pref#UseEmailReceipts# Don't send"
-msgstr "Verstuur geen"
-
-# Patrons > Notices and notifications > UseEmailReceipts
-# Patrons > Notices and notifications
-msgid "patrons.pref#UseEmailReceipts# Send"
-msgstr "Verstuur"
-
-# Patrons > Notices and notifications > UseEmailReceipts
-# Patrons > Notices and notifications
-msgid "patrons.pref#UseEmailReceipts# email receipts to patrons for payments and writeoffs."
-msgstr "bon per e-mail aan leners voor betalingen en afschrijvingen."
-
 # Patrons > Patron forms > autoMemberNum
 msgid "patrons.pref#autoMemberNum# <strong>NOTE:</strong> If <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=autoMemberNum\">autoMemberNum</a> is enabled, the system preference <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=BorrowerMandatoryField\">BorrowerMandatoryField</a> must not contain the field <code>cardnumber</code>."
 msgstr "<strong>LET OP:</strong> Als <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=autoMemberNum\">autoMemberNum</a> ingeschakeld is, mag de systeemvoorkeur <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=BorrowerMandatoryField\">BorrowerMandatoryField</a> niet het veld <code>cardnumber</code> bevatten."
@@ -13126,6 +13169,27 @@ msgstr "thuisbibliotheek"
 # Searching > Features > ESPreventAutoTruncate
 msgid "searching.pref#ESPreventAutoTruncate# List of search fields (separated by | or ,) that should not be autotruncated by Elasticsearch even if <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=QueryAutoTruncate'>QueryAutoTruncate</a> is set to 'Yes':"
 msgstr "Lijst met zoekvelden (gescheiden door | of ,) die niet automatisch door Elasticsearch mogen worden afgekapt, zelfs als <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=QueryAutoTruncate'>QueryAutoTruncate</a> is ingesteld op 'Ja':"
+
+# Searching > Features > ElasticsearchCrossFields
+# Administration > Search Engine
+#, fuzzy
+msgid "searching.pref#ElasticsearchBoostFieldMatch# Disable"
+msgstr "Uitschakelen"
+
+# Searching > Features > ElasticsearchCrossFields
+# Administration > Search Engine
+#, fuzzy
+msgid "searching.pref#ElasticsearchBoostFieldMatch# Enable"
+msgstr "Inschakelen"
+
+# Searching > Features > ElasticsearchCrossFields
+#, fuzzy
+msgid "searching.pref#ElasticsearchBoostFieldMatch# This will not boost CCL style searches, only standard or advanced searches."
+msgstr "de cross_fields optie voor Elasticsearch zoekacties, ondersteund door Elasticsearch 6.X en nieuwer."
+
+# Searching > Features > ElasticsearchBoostFieldMatch
+msgid "searching.pref#ElasticsearchBoostFieldMatch# adding a second 'match' field search to the ES query to boost relevancy. Keyword and title fields will be boosted with title-cover, other fields will boost directly."
+msgstr ""
 
 # Searching > Features > ElasticsearchCrossFields
 # Administration > Search Engine

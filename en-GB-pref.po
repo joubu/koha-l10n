@@ -1,7 +1,7 @@
 # Compendium of en_GB.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.12.00.028\n"
+"Project-Id-Version: Koha 24.12.00.034\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:09-0300\n"
 "PO-Revision-Date: 2025-02-01 03:01+0000\n"
@@ -1554,6 +1554,10 @@ msgstr "users to choose their own privacy settings for their borrowing history. 
 # OPAC > Privacy > OPACPrivacy
 msgid "authorities.pref#GenerateAuthorityField670# Use the following text as default value for the 670$a field of MARC21 authority records (must not require <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=RequireChoosingExistingAuthority'>RequireChoosingExistingAuthority</a> and must allow <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=AutoCreateAuthorities'>AutoCreateAuthorities</a>):"
 msgstr "users to choose their own privacy settings for their borrowing history. This requires <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=opacreadinghistory\">opacreadinghistory</a> and <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=AnonymousPatron\">AnonymousPatron</a> system preferences."
+
+# Authorities > General > LanguageToReportOnMerge
+msgid "authorities.pref#LanguageToReportOnMerge# If set, the authority field having the given language code in its $7 subfield will be reported to the bibliographic record if it exists, rather than the first field. The code can be in a short, 2 characters long form (example: ba for latin) or in a long, 8 characters long form, with the short form in position 5 and 6 starting from 1 (example: ba0yba0y for latin). A list of available codes can be found here: https://documentation.abes.fr/sudoc/formats/unmb/DonneesCodees/CodesZone104.htm#$d"
+msgstr ""
 
 # Authorities > Linker > AutoLinkBiblios
 #, fuzzy
@@ -8356,6 +8360,24 @@ msgstr " Charge a reservation fee"
 msgid "interlibrary_loans.pref#ILLModuleUnmediated# unmediated interlibrary loan requests. If enabled and the ILL backend supports it, the newly created requests are immediately requested by backend."
 msgstr ""
 
+# Interlibrary loans > Features > ILLModuleUnmediated
+# Circulation > Fines Policy
+#, fuzzy
+msgid "interlibrary_loans.pref#ILLOpacUnauthenticatedRequest# Allow"
+msgstr " Charge a reservation fee"
+
+# Interlibrary loans > Features > ILLModuleUnmediated
+# Circulation > Fines Policy
+#, fuzzy
+msgid "interlibrary_loans.pref#ILLOpacUnauthenticatedRequest# Don't allow"
+msgstr " Charge a reservation fee"
+
+# Interlibrary loans > Features > CirculateILL
+# Circulation > Checkout Policy
+#, fuzzy
+msgid "interlibrary_loans.pref#ILLOpacUnauthenticatedRequest# OPAC users to place ILL requests without having to be logged in."
+msgstr " Use the issue and fines rules of"
+
 # Interlibrary loans > OPAC > ILLOpacbackends
 msgid "interlibrary_loans.pref#ILLOpacbackends# (separated with |). If left empty, all installed backends will be enabled."
 msgstr ""
@@ -8772,6 +8794,24 @@ msgstr " Don't show any reservation details"
 #, fuzzy
 msgid "logs.pref#SuggestionsLog# any changes to purchase suggestions (create, modify, delete)."
 msgstr " users to make purchase suggestions on the OPAC."
+
+# Logging > Logging > FinesLog
+# OPAC > Appearance
+#, fuzzy
+msgid "logs.pref#TransfersLog# Don't log"
+msgstr " Don't show any reservation details"
+
+# Logging > Logging > FinesLog
+# OPAC > Appearance
+#, fuzzy
+msgid "logs.pref#TransfersLog# Log"
+msgstr " Don't show any reservation details"
+
+# Logging > Logging > RenewalLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#TransfersLog# item transfers."
+msgstr " when items are returned."
 
 msgid "opac.pref"
 msgstr ""
@@ -11512,6 +11552,24 @@ msgstr " according to user messaging preferences"
 msgid "patrons.pref#AutoRenewalNotices# never"
 msgstr " according to user messaging preferences"
 
+# Patrons > Notices and notifications > UseEmailReceipts
+# Patrons > Security
+#, fuzzy
+msgid "patrons.pref#AutomaticEmailReceipts# Don't send"
+msgstr " User's gender"
+
+# Patrons > Notices and notifications > UseEmailReceipts
+# Patrons > Security
+#, fuzzy
+msgid "patrons.pref#AutomaticEmailReceipts# Send"
+msgstr " User's gender"
+
+# Patrons > Notices and notifications > UseEmailReceipts
+# Patrons > Notices and notifications
+#, fuzzy
+msgid "patrons.pref#AutomaticEmailReceipts# email receipts to patrons for payments and writeoffs."
+msgstr " email receipts to users for payments and writeoffs."
+
 # Patrons > Patron forms > BorrowerMandatoryField
 # Circulation > Checkin policy > StoreLastBorrower
 msgid "patrons.pref#BorrowerMandatoryField# <strong>NOTE:</strong> If <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=autoMemberNum\">autoMemberNum</a> is enabled, the system preference <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=BorrowerMandatoryField\">BorrowerMandatoryField</a> must not contain the field <code>cardnumber</code>."
@@ -12845,23 +12903,6 @@ msgstr " days, anonymise locked/expired accounts after"
 msgid "patrons.pref#UnsubscribeReflectionDelay# days.<br>IMPORTANT: No action is performed when these delays are empty (no text). But a zero value ('0') is interpreted as no delay (do it now)! The actions are performed by the cleanup database cron job."
 msgstr ""
 
-# Patrons > Notices and notifications > UseEmailReceipts
-# Patrons > Security
-#, fuzzy
-msgid "patrons.pref#UseEmailReceipts# Don't send"
-msgstr " User's gender"
-
-# Patrons > Notices and notifications > UseEmailReceipts
-# Patrons > Security
-#, fuzzy
-msgid "patrons.pref#UseEmailReceipts# Send"
-msgstr " User's gender"
-
-# Patrons > Notices and notifications > UseEmailReceipts
-# Patrons > Notices and notifications
-msgid "patrons.pref#UseEmailReceipts# email receipts to patrons for payments and writeoffs."
-msgstr " email receipts to users for payments and writeoffs."
-
 # Patrons > Patron forms > autoMemberNum
 # Circulation > Checkin policy > StoreLastBorrower
 msgid "patrons.pref#autoMemberNum# <strong>NOTE:</strong> If <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=autoMemberNum\">autoMemberNum</a> is enabled, the system preference <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=BorrowerMandatoryField\">BorrowerMandatoryField</a> must not contain the field <code>cardnumber</code>."
@@ -13176,6 +13217,26 @@ msgstr ""
 
 # Searching > Features > ESPreventAutoTruncate
 msgid "searching.pref#ESPreventAutoTruncate# List of search fields (separated by | or ,) that should not be autotruncated by Elasticsearch even if <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=QueryAutoTruncate'>QueryAutoTruncate</a> is set to 'Yes':"
+msgstr ""
+
+# Searching > Features > ElasticsearchCrossFields
+# Searching > Results display
+#, fuzzy
+msgid "searching.pref#ElasticsearchBoostFieldMatch# Disable"
+msgstr " class number"
+
+# Searching > Features > ElasticsearchCrossFields
+# Searching > Results display
+#, fuzzy
+msgid "searching.pref#ElasticsearchBoostFieldMatch# Enable"
+msgstr " class number"
+
+# Searching > Features > ElasticsearchBoostFieldMatch
+msgid "searching.pref#ElasticsearchBoostFieldMatch# This will not boost CCL style searches, only standard or advanced searches."
+msgstr ""
+
+# Searching > Features > ElasticsearchBoostFieldMatch
+msgid "searching.pref#ElasticsearchBoostFieldMatch# adding a second 'match' field search to the ES query to boost relevancy. Keyword and title fields will be boosted with title-cover, other fields will boost directly."
 msgstr ""
 
 # Searching > Features > ElasticsearchCrossFields

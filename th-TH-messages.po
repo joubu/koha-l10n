@@ -1,9 +1,9 @@
 # Compendium of th.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.12.00.028\n"
+"Project-Id-Version: Koha 24.12.00.034\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-04-24 03:03+0000\n"
+"POT-Creation-Date: 2025-04-26 03:02+0000\n"
 "PO-Revision-Date: 2022-05-01 12:28-0300\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Koha Translation Team\n"
@@ -37,7 +37,7 @@ msgid "not available"
 msgstr "ไม่พบรายการใดๆ:"
 
 # I7smUK  <a href="http://ujewqpyslpdf.com/">ujewqpyslpdf</a>, [url=http://uxhcddxbzrhd.com/]uxhcddxbzrhd[/url], [link=http://aykrpifbtenk.com/]aykrpifbtenk[/link], http://vlevzxdaueqn.com/
-#: C4/ILSDI/Services.pm:999 Koha/ILL/Request.pm:698
+#: C4/ILSDI/Services.pm:999 Koha/ILL/Request.pm:703
 #, fuzzy
 msgid "Checked out"
 msgstr "I7smUK  <a href=\"http://ujewqpyslpdf.com/\">ujewqpyslpdf</a>, [url=http://uxhcddxbzrhd.com/]uxhcddxbzrhd[/url], [link=http://aykrpifbtenk.com/]aykrpifbtenk[/link], http://vlevzxdaueqn.com/"
@@ -1974,21 +1974,25 @@ msgstr "ความคิดเห็น:"
 
 #: Koha/Database/Columns.pm:166
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:49
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:906
 msgid "Primary email"
 msgstr ""
 
 #: Koha/Database/Columns.pm:167
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:57
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:908
 msgid "Secondary email"
 msgstr ""
 
 #: Koha/Database/Columns.pm:168
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:55
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:910
 msgid "Fax"
 msgstr ""
 
 #: Koha/Database/Columns.pm:169
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:19
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:33
 msgid "First name"
 msgstr ""
 
@@ -2027,6 +2031,7 @@ msgid "Middle name"
 msgstr ""
 
 #: Koha/Database/Columns.pm:178
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:904
 #, fuzzy
 msgid "Other phone"
 msgstr "อื่นๆ"
@@ -2058,11 +2063,13 @@ msgstr "รหัสผ่าน:"
 
 #: Koha/Database/Columns.pm:184
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:51
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:900
 msgid "Primary phone"
 msgstr ""
 
 #: Koha/Database/Columns.pm:185
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:59
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:902
 msgid "Secondary phone"
 msgstr ""
 
@@ -2382,8 +2389,19 @@ msgid "Abstract"
 msgstr ""
 
 #: Koha/Database/Columns.pm:261 Koha/Database/Columns.pm:334
+#: Koha/ILL/Backend/Standard.pm:937
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:39
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/chapter.inc:10
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/dvd.inc:5
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/resource.inc:5
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/thesis.inc:5
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:39
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/chapter.inc:10
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/dvd.inc:5
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/resource.inc:5
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/thesis.inc:5
 msgid "Author"
 msgstr "ผู้แต่ง"
 
@@ -2402,6 +2420,7 @@ msgstr ""
 
 #: Koha/Database/Columns.pm:267 Koha/Database/Columns.pm:297
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:866
 msgid "Notes"
 msgstr "หมายเหตุ"
 
@@ -2426,11 +2445,22 @@ msgid "Remainder of title"
 msgstr ""
 
 #: Koha/Database/Columns.pm:274 Koha/Database/Columns.pm:345
+#: Koha/ILL/Backend/Standard.pm:962
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:38
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:51
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/dvd.inc:4
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/resource.inc:4
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/thesis.inc:4
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:38
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:51
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/dvd.inc:4
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/resource.inc:4
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/thesis.inc:4
 msgid "Title"
 msgstr "ชื่อเรื่อง"
 
@@ -2488,13 +2518,26 @@ msgid "Other physical details"
 msgstr "แท็กใหม่:"
 
 #: Koha/Database/Columns.pm:293 Koha/Database/Columns.pm:338
+#: Koha/ILL/Backend/Standard.pm:946
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/lateorders.tt:6
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:46
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/conference.inc:10
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/resource.inc:13
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:46
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/conference.inc:10
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/resource.inc:13
 msgid "ISBN"
 msgstr "ISBN"
 
-#: Koha/Database/Columns.pm:294
+#: Koha/Database/Columns.pm:294 Koha/ILL/Backend/Standard.pm:947
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:55
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/conference.inc:11
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/resource.inc:14
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:55
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/conference.inc:11
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/resource.inc:14
 msgid "ISSN"
 msgstr "ISSN"
 
@@ -2516,20 +2559,34 @@ msgid "Number of pages"
 msgstr ""
 
 #: Koha/Database/Columns.pm:300 Koha/Database/Columns.pm:342
+#: Koha/ILL/Backend/Standard.pm:958
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:42
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/resource.inc:8
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:42
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/resource.inc:8
 #, fuzzy
 msgid "Place of publication"
 msgstr "การพิมพ์:"
 
-#: Koha/Database/Columns.pm:301
+#: Koha/Database/Columns.pm:301 Koha/ILL/Backend/Standard.pm:957
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/article.inc:12
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/thesis.inc:7
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/article.inc:12
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/thesis.inc:7
 #, fuzzy
 msgid "Publication date"
 msgstr "การพิมพ์:"
 
 #: Koha/Database/Columns.pm:302 Koha/Database/Columns.pm:343
+#: Koha/ILL/Backend/Standard.pm:959
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:41
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/resource.inc:7
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:41
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/resource.inc:7
 msgid "Publisher"
 msgstr "สำนักพิมพ์"
 
@@ -2628,86 +2685,271 @@ msgstr "หมายเหตุ"
 msgid "Patron reason"
 msgstr "ไม่รู้จัก"
 
-#: Koha/ILL/Backend/Standard.pm:172
+#: Koha/ILL/Backend/Standard.pm:177
 msgid "Switched provider"
 msgstr ""
 
-#: Koha/ILL/Backend/Standard.pm:173
+#: Koha/ILL/Backend/Standard.pm:178
 msgid "Switch provider"
 msgstr ""
 
-#: Koha/ILL/Backend/Standard.pm:181
+#: Koha/ILL/Backend/Standard.pm:186
 msgid "Edited item metadata"
 msgstr ""
 
-#: Koha/ILL/Backend/Standard.pm:182
+#: Koha/ILL/Backend/Standard.pm:187
 msgid "Edit item metadata"
 msgstr ""
 
-#: Koha/ILL/Request.pm:624 Koha/ILL/Request.pm:625
+#: Koha/ILL/Backend/Standard.pm:934
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/article.inc:11
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/article.inc:11
+#, fuzzy
+msgid "Article author"
+msgstr "ผู้แต่ง"
+
+#: Koha/ILL/Backend/Standard.pm:935
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/article.inc:10
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/article.inc:10
+msgid "Article title"
+msgstr ""
+
+#: Koha/ILL/Backend/Standard.pm:936
+msgid "Associated ID"
+msgstr ""
+
+#: Koha/ILL/Backend/Standard.pm:938
+#, fuzzy
+msgid "Chapter author"
+msgstr "ผู้แต่ง"
+
+#: Koha/ILL/Backend/Standard.pm:939
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/chapter.inc:11
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/chapter.inc:11
+msgid "Chapter"
+msgstr ""
+
+#: Koha/ILL/Backend/Standard.pm:940
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/conference.inc:6
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/conference.inc:6
+#, fuzzy
+msgid "Conference date"
+msgstr "ข้อสอบ"
+
+#: Koha/ILL/Backend/Standard.pm:941
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:47
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/article.inc:14
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/journal.inc:5
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/resource.inc:15
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/thesis.inc:8
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:47
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/article.inc:14
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/journal.inc:5
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/resource.inc:15
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/thesis.inc:8
+msgid "DOI"
+msgstr ""
+
+#: Koha/ILL/Backend/Standard.pm:942
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:40
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/resource.inc:6
+#: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/editor.tt:8
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:40
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/resource.inc:6
+#, fuzzy
+msgid "Editor"
+msgstr "กำลังรอ"
+
+#: Koha/ILL/Backend/Standard.pm:943
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/dvd.inc:9
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/dvd.inc:9
+msgid "Format"
+msgstr ""
+
+#: Koha/ILL/Backend/Standard.pm:944
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/dvd.inc:7
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/dvd.inc:7
+msgid "Genre"
+msgstr ""
+
+#: Koha/ILL/Backend/Standard.pm:945
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/thesis.inc:6
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/thesis.inc:6
+msgid "Institution"
+msgstr ""
+
+#: Koha/ILL/Backend/Standard.pm:948
+msgid "Issue"
+msgstr ""
+
+#: Koha/ILL/Backend/Standard.pm:949
+msgid "Date"
+msgstr ""
+
+#: Koha/ILL/Backend/Standard.pm:950
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/dvd.inc:10
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/dvd.inc:10
+msgid "Language"
+msgstr ""
+
+#: Koha/ILL/Backend/Standard.pm:951
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/article.inc:13
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/chapter.inc:12
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/resource.inc:12
+#: koha-tmpl/intranet-tmpl/prog/en/modules/tools/additional-contents.tt:32
+#: koha-tmpl/intranet-tmpl/prog/en/modules/tools/additional-contents.tt:358
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/article.inc:13
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/chapter.inc:12
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/resource.inc:12
+msgid "Pages"
+msgstr ""
+
+#: Koha/ILL/Backend/Standard.pm:952
+#, fuzzy
+msgid "Pagination"
+msgstr "สถานที่"
+
+#: Koha/ILL/Backend/Standard.pm:953
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/conference.inc:14
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/conference.inc:14
+#, fuzzy
+msgid "Paper author"
+msgstr "ผู้แต่ง"
+
+#: Koha/ILL/Backend/Standard.pm:954
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/conference.inc:13
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/conference.inc:13
+#, fuzzy
+msgid "Paper title"
+msgstr "title"
+
+#: Koha/ILL/Backend/Standard.pm:955
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:44
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/resource.inc:10
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:44
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/resource.inc:10
+msgid "Part / Edition"
+msgstr ""
+
+#: Koha/ILL/Backend/Standard.pm:956
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/conference.inc:5
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/conference.inc:5
+#, fuzzy
+msgid "Publication"
+msgstr "การพิมพ์:"
+
+#: Koha/ILL/Backend/Standard.pm:960
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/conference.inc:8
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/conference.inc:8
+msgid "Sponsor"
+msgstr ""
+
+#: Koha/ILL/Backend/Standard.pm:961
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/dvd.inc:6
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/dvd.inc:6
+msgid "Studio"
+msgstr ""
+
+#: Koha/ILL/Backend/Standard.pm:963
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:52
+msgid "Type"
+msgstr "ชนิด"
+
+#: Koha/ILL/Backend/Standard.pm:964
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/conference.inc:7
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/conference.inc:7
+msgid "Venue"
+msgstr ""
+
+#: Koha/ILL/Backend/Standard.pm:965
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:45
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:52
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/conference.inc:9
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/resource.inc:11
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:45
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:52
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/conference.inc:9
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/resource.inc:11
+#, fuzzy
+msgid "Volume"
+msgstr "วันที่จอง"
+
+#: Koha/ILL/Backend/Standard.pm:966
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:43
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:54
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/dvd.inc:8
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/resource.inc:9
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:43
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:54
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/dvd.inc:8
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/resource.inc:9
+msgid "Year"
+msgstr ""
+
+#: Koha/ILL/Request.pm:629 Koha/ILL/Request.pm:630
 #, fuzzy
 msgid "New request"
 msgstr "แท็กใหม่:"
 
-#: Koha/ILL/Request.pm:635
+#: Koha/ILL/Request.pm:640
 msgid "Requested"
 msgstr ""
 
-#: Koha/ILL/Request.pm:636
+#: Koha/ILL/Request.pm:641
 #, fuzzy
 msgid "Confirm request"
 msgstr "การพิมพ์:"
 
-#: Koha/ILL/Request.pm:644
+#: Koha/ILL/Request.pm:649
 msgid "Requested from partners"
 msgstr ""
 
-#: Koha/ILL/Request.pm:645
+#: Koha/ILL/Request.pm:650
 msgid "Place request with partners"
 msgstr ""
 
-#: Koha/ILL/Request.pm:653
+#: Koha/ILL/Request.pm:658
 msgid "Request reverted"
 msgstr ""
 
-#: Koha/ILL/Request.pm:654
+#: Koha/ILL/Request.pm:659
 msgid "Revert request"
 msgstr ""
 
-#: Koha/ILL/Request.pm:662
+#: Koha/ILL/Request.pm:667
 msgid "Queued request"
 msgstr ""
 
-#: Koha/ILL/Request.pm:671
+#: Koha/ILL/Request.pm:676
 #, fuzzy
 msgid "Cancellation requested"
 msgstr "ไม่รู้จัก"
 
-#: Koha/ILL/Request.pm:680
+#: Koha/ILL/Request.pm:685
 msgid "Completed"
 msgstr ""
 
-#: Koha/ILL/Request.pm:681
+#: Koha/ILL/Request.pm:686
 msgid "Mark completed"
 msgstr ""
 
-#: Koha/ILL/Request.pm:690
+#: Koha/ILL/Request.pm:695
 #, fuzzy
 msgid "Delete request"
 msgstr "จัดการโดย"
 
-#: Koha/ILL/Request.pm:699
+#: Koha/ILL/Request.pm:704
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patron-search.inc:547
 #, fuzzy
 msgid "Check out"
 msgstr "รายการที่ยืมออก"
 
-#: Koha/ILL/Request.pm:712
+#: Koha/ILL/Request.pm:717
 #, fuzzy
 msgid "Returned to library"
 msgstr "จัดการโดย"
 
-#: Koha/ILL/Request.pm:713
+#: Koha/ILL/Request.pm:718
 #, fuzzy
 msgid "Check in"
 msgstr "รายการที่ยืมออก"
@@ -4054,6 +4296,27 @@ msgstr ""
 msgid "No holds on this record"
 msgstr ""
 
+#: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers.inc:709
+msgid "OK"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:53
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:53
+#, fuzzy
+msgid "Issue number"
+msgstr "ชนิดของทรัพยากร"
+
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/conference.inc:4
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/conference.inc:4
+#, fuzzy
+msgid "Conference title"
+msgstr "กลุ่มข้อมูล"
+
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/conference.inc:12
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/conference.inc:12
+msgid "Part"
+msgstr ""
+
 #: koha-tmpl/intranet-tmpl/prog/en/includes/mana/mana-report-search-result.inc:11
 msgid "Mana Knowledge Base reports search"
 msgstr ""
@@ -4282,7 +4545,7 @@ msgstr ""
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/renew.tt:12
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/request-article.tt:22
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/reserveratios.tt:15
-#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:36
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:37
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/set-library.tt:20
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/transfers_to_send.tt:14
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/transferstoreceive.tt:12
@@ -6775,11 +7038,6 @@ msgstr "ชนิดของทรัพยากร"
 msgid "Catalog concerns"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/editor.tt:8
-#, fuzzy
-msgid "Editor"
-msgstr "กำลังรอ"
-
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/linkitem.tt:8
 msgid "Link to host record"
 msgstr ""
@@ -7184,7 +7442,7 @@ msgstr ""
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/renew.tt:12
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/request-article.tt:22
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/reserveratios.tt:15
-#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:36
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:37
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/set-library.tt:19
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/transfers_to_send.tt:14
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/transferstoreceive.tt:12
@@ -7334,10 +7592,62 @@ msgstr ""
 msgid "Hold ratios"
 msgstr "กำลังรอ"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:35
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:36
 #, fuzzy, perl-brace-format
 msgid "Check in {title}"
 msgstr "กลุ่มข้อมูล"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:850
+msgid "Confirm hold and transfer"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:851
+msgid "Print slip, transfer, and confirm"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:853
+#, fuzzy
+msgid "Confirm hold"
+msgstr "การพิมพ์:"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:854
+msgid "Print slip and confirm"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:860
+msgid "Hold found"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:860
+msgid "Ignore"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:870
+#, fuzzy
+msgid "Hold for"
+msgstr "วันที่จอง"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:897
+msgid "Main contact method"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:917
+msgid "Patron is RESTRICTED"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:921
+msgid "Patron's address is in doubt"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:925
+#, fuzzy
+msgid "Transfer to"
+msgstr "ระเบียนบรรณานุกรม"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:927
+#, fuzzy
+msgid "Hold at"
+msgstr "กำลังรอ"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/transfers_to_send.tt:13
 msgid "Transfers to send"
@@ -7347,6 +7657,13 @@ msgstr ""
 #, fuzzy
 msgid "Transfers to receive"
 msgstr "วันที่คืนหนังสือ"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/transferstoreceive.tt:62
+#, perl-brace-format
+msgid "{count} day late"
+msgid_plural "{count} days late"
+msgstr[0] ""
+msgstr[1] ""
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/view_holdsqueue.tt:14
 msgid "Holds queue"
@@ -8649,11 +8966,6 @@ msgstr ""
 msgid "News"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/tools/additional-contents.tt:32
-#: koha-tmpl/intranet-tmpl/prog/en/modules/tools/additional-contents.tt:358
-msgid "Pages"
-msgstr ""
-
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/additional-contents.tt:34
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/additional-contents.tt:360
 msgid "HTML customizations"
@@ -9113,6 +9425,20 @@ msgstr ""
 msgid "Card number or username"
 msgstr "เลขเรียกหนังสือ"
 
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:34
+#, fuzzy
+msgid "Last name"
+msgstr "ไม่รู้จัก"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:35
+msgid "E-mail address"
+msgstr ""
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:37
+#, fuzzy
+msgid "Destination library"
+msgstr "จัดการโดย"
+
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:232
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:234
 msgid "Search the catalog by keyword"
@@ -9408,41 +9734,41 @@ msgstr ""
 msgid "Course reserves for '{course_name}'"
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:233
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:234
 #, fuzzy
 msgid "checkout"
 msgid_plural "checkouts"
 msgstr[0] "รายการที่ยืมออก"
 msgstr[1] "รายการที่ยืมออก"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:241
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:242
 msgid "overdue"
 msgid_plural "overdues"
 msgstr[0] ""
 msgstr[1] ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:249
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:250
 msgid "hold pending"
 msgid_plural "holds pending"
 msgstr[0] ""
 msgstr[1] ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:257
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:258
 #, fuzzy
 msgid "hold waiting"
 msgid_plural "holds waiting"
 msgstr[0] "กำลังรอ"
 msgstr[1] "กำลังรอ"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:274
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:281
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:275
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:282
 #, fuzzy
 msgid "message"
 msgid_plural "messages"
 msgstr[0] "เรียงความ"
 msgstr[1] "เรียงความ"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:488
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:491
 #, fuzzy
 msgctxt "gender"
 msgid "Other:"
@@ -9494,13 +9820,6 @@ msgstr ""
 #~ msgid "Sub classification"
 #~ msgstr "การจัดหมวดหมู่"
 
-#~ msgid "Type"
-#~ msgstr "ชนิด"
-
-#, fuzzy
-#~ msgid "author"
-#~ msgstr "ผู้แต่ง"
-
 #, fuzzy
 #~ msgid "itemtype"
 #~ msgstr "ชนิดของทรัพยากร"
@@ -9508,7 +9827,3 @@ msgstr ""
 #, fuzzy
 #~ msgid "publishercode"
 #~ msgstr "สำนักพิมพ์"
-
-#, fuzzy
-#~ msgid "title"
-#~ msgstr "title"

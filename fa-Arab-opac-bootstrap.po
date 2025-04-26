@@ -1,9 +1,9 @@
 # Compendium of fa.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.12.00.028\n"
+"Project-Id-Version: Koha 24.12.00.034\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-04-23 03:02+0000\n"
+"POT-Creation-Date: 2025-04-26 03:02+0000\n"
 "PO-Revision-Date: 2025-01-27 03:00+0000\n"
 "Last-Translator: Soghra Golmaghani <soghragolmaghani@gmail.com>\n"
 "Language-Team: Koha Translation Team\n"
@@ -872,6 +872,7 @@ msgid "Save"
 msgstr "ذخیره"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:107
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:125
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:579
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/modals/catalog_concern.inc:43
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-detail-sidebar.inc:184
@@ -885,8 +886,8 @@ msgstr "ذخیره"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1242
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-downloadcart.tt:28
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-downloadshelf.tt:72
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:247
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:321
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:234
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:308
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-issue-note.tt:55
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:336
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-passwd.tt:95
@@ -1069,6 +1070,320 @@ msgstr "شماره استاندارد بین المللی پیایندها (شا
 #, c-format
 msgid "Date"
 msgstr "تاریخ"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:6
+#, c-format
+msgid "Mandatory field Identifier is missing. "
+msgstr ""
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:6
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:8
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:10
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:12
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:14
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:16
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:118
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:124
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:137
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:168
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:171
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:204
+#, c-format
+msgid "Please note:"
+msgstr "لطفا توجه داشته باشید:"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:8
+#, c-format
+msgid "Type is a mandatory field. "
+msgstr ""
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:10
+#, c-format
+msgid "Patron data (first name, last name and e-mail) are mandatory fields. "
+msgstr ""
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:12
+#, c-format
+msgid "Library is a mandatory field. "
+msgstr ""
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:14
+#, c-format
+msgid "The patron details you entered are invalid. "
+msgstr ""
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:16
+#, fuzzy, c-format
+msgid "The library you chose is invalid. "
+msgstr "این لینک نامعتبر است."
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:18
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:149
+#, c-format
+msgid "You typed in the wrong characters in the box before submitting. Please try again."
+msgstr "شما کاراکترهای اشتباهی را پیش از تأئید کردن تایپ کرده اید. لطفا مجددا تلاش کنید."
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:20
+#, fuzzy, c-format
+msgid "Unhandled error"
+msgstr "خطای ناشناخته."
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:26
+#, fuzzy, c-format
+msgid "Create an ILL request"
+msgstr "ایجاد یک درخواست جدید "
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:30
+#, fuzzy, c-format
+msgid "Patron options"
+msgstr "نظر کاربر برای %s"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:50
+#, fuzzy, c-format
+msgid "General details"
+msgstr "مشخصات شخصی"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:55
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:57
+#, c-format
+msgid "Book"
+msgstr ""
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:60
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:62
+#, fuzzy, c-format
+msgid "Chapter"
+msgstr "‏فصل‌ها"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:65
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:67
+#, c-format
+msgid "Journal"
+msgstr ""
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:70
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:72
+#, fuzzy, c-format
+msgid "Journal article"
+msgstr "مقالات قانونی"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:75
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:77
+#, fuzzy, c-format
+msgid "Thesis"
+msgstr "پایان نامه ها"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:80
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:82
+#, c-format
+msgid "Conference"
+msgstr ""
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:85
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:87
+#, c-format
+msgid "DVD"
+msgstr ""
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:90
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:92
+#, fuzzy, c-format
+msgid "Other"
+msgstr "دیگر:"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:95
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:97
+#, fuzzy, c-format
+msgid "Generic resource"
+msgstr "منابع آنلاین:"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:109
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1157
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1159
+#, c-format
+msgid "Verification"
+msgstr "تایید"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:112
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1162
+#, c-format
+msgid "Verification:"
+msgstr "تأئید:"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:115
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:11
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:31
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-curbside-pickups.tt:233
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-curbside-pickups.tt:238
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-downloadshelf.tt:65
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:20
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:30
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:254
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:267
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:279
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:283
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:323
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:362
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:397
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:406
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:415
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:424
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:433
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:443
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:452
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:461
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:470
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:548
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:558
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:569
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:578
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:587
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:596
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:605
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:630
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:639
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:648
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:657
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:665
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:675
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:684
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:741
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:777
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:816
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:825
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:836
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:845
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:854
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:863
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:872
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:881
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:890
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:899
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:924
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:939
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:948
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:957
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:966
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:975
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:984
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:993
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1002
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1038
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1043
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1106
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1144
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1165
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:74
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:85
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:96
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:107
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:118
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:134
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:145
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:304
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:319
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:620
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:107
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:121
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:137
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:155
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:170
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:185
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:200
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:212
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:224
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:239
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:263
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:285
+#, c-format
+msgid "Required"
+msgstr "مورد نیاز"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:118
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1168
+#, c-format
+msgid "Please type the following characters into the preceding box: "
+msgstr "لطفا کاراکترهای زیر را در کادر مقابل تایپ کنید: "
+
+#. INPUT type=submit
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:124
+#, fuzzy
+msgid "Create"
+msgstr "ایجاد شده"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:132
+#, c-format
+msgid "Unknown stage. This should not have happened. "
+msgstr ""
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/custom_fields.inc:2
+#, fuzzy, c-format
+msgid "Custom fields"
+msgstr "فیلترهای جستجوی سفارشی"
+
+#. INPUT type=text name=custom_key
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/custom_fields.inc:10
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/custom_fields.inc:13
+msgid "key"
+msgstr ""
+
+#. INPUT type=text name=custom_value
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/custom_fields.inc:11
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/custom_fields.inc:14
+msgid "value"
+msgstr ""
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/custom_fields.inc:16
+#, fuzzy, c-format
+msgid "Delete "
+msgstr "حذف"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/custom_fields.inc:23
+#, fuzzy, c-format
+msgid "Add new field "
+msgstr "افزودن فیلد دیگر"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/article.inc:2
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/journal.inc:2
+#, fuzzy, c-format
+msgid "Journal details"
+msgstr "اطلاعات شخصی شما"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/article.inc:8
+#, fuzzy, c-format
+msgid "Article details"
+msgstr "جزئیات بیشتر"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/book.inc:2
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/chapter.inc:2
+#, fuzzy, c-format
+msgid "Book details"
+msgstr "جزئیات بیشتر"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/chapter.inc:8
+#, fuzzy, c-format
+msgid "Chapter details"
+msgstr "جزئیات منبع"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/conference.inc:2
+#, fuzzy, c-format
+msgid "Conference details"
+msgstr "جزئیات بیشتر"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/dvd.inc:2
+#, fuzzy, c-format
+msgid "DVD details"
+msgstr "جزئیات"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/resource.inc:2
+#, fuzzy, c-format
+msgid "Generic resource details"
+msgstr "جزئیات بیشتر"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/thesis.inc:2
+#, fuzzy, c-format
+msgid "Thesis details"
+msgstr "جزئیات بیشتر"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/item-status.inc:12
 #, c-format
@@ -1366,7 +1681,7 @@ msgstr "نمایش پیشینه جستجوی شما"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:173
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-full-serial-issues.tt:89
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1092
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1100
 #, c-format
 msgid "Clear"
 msgstr "پاک کردن"
@@ -1580,14 +1895,14 @@ msgstr "محتوا"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:460
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth.tt:200
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:173
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:174
 #, c-format
 msgid "Log in with Google"
 msgstr "ورود از طریق گوگل"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:461
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth.tt:201
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:174
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:175
 #, c-format
 msgid "If you do not have a Google account, but do have a local account, you can still log in: "
 msgstr "اگر حساب گوگل ندارید, اما یک حساب محلی دارید, باز هم می توانید وارد شوید: "
@@ -1620,14 +1935,14 @@ msgstr "ورود محلی"
 #. %2$s:  provider.description | html 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:486
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth.tt:183
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:184
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:185
 #, c-format
 msgid "%s Log in with %s "
 msgstr "%s وارد شوید با %s "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:493
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth.tt:190
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:191
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:192
 #, c-format
 msgid "If you do not have an external account, but do have a local account, you can still log in: "
 msgstr "چنانچه شما حساب کاربری خارجی ندارید، اما حساب کاربری محلی دارید، می توانید وارد شوید: "
@@ -1635,8 +1950,8 @@ msgstr "چنانچه شما حساب کاربری خارجی ندارید، ام
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:498
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/overdrive-login.inc:12
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth.tt:256
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:196
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1028
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:197
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1036
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-registration-confirmation.tt:72
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-registration-confirmation.tt:117
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:325
@@ -1647,7 +1962,7 @@ msgstr "کلمه عبور:"
 #. INPUT type=submit
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:502
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth.tt:260
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:200
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:201
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-registration-confirmation.tt:124
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:331
 #, c-format
@@ -1656,7 +1971,7 @@ msgstr "ورود"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:510
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth.tt:277
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:208
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:209
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reset-password.tt:103
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reset-password.tt:112
 #, c-format
@@ -1665,7 +1980,7 @@ msgstr "رمز عبور را فراموش کرده‌اید؟"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:515
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth.tt:282
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:213
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:214
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-registration-confirmation.tt:128
 #, c-format
 msgid "Create an account"
@@ -1766,8 +2081,8 @@ msgstr "مورد امانت گرفته شده"
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/modals/checkout.inc:34
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-topissues.inc:69
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-authorities-home.tt:92
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:320
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1180
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:307
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1190
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-password-recovery.tt:146
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-password-recovery.tt:176
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reportproblem.tt:102
@@ -2356,14 +2671,14 @@ msgstr "رمز عبور دارای فاصله ابتدا و/یا انتها می
 #. For the first occurrence,
 #. SCRIPT
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/password_check.inc:2
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1199
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1209
 msgid "Password must contain at least %s characters"
 msgstr "طول کلمه عبور شما باید حداقل %s کاراکتر باشد"
 
 #. For the first occurrence,
 #. SCRIPT
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/password_check.inc:2
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1199
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1209
 msgid "Password must contain at least %s characters, including UPPERCASE, lowercase and numbers"
 msgstr "کلمه عبور باید حداقل %s کاراکتر، شامل حروف کوچک، بزرگ و اعداد باشد"
 
@@ -2812,7 +3127,8 @@ msgid "Checkout history"
 msgstr "پیشینیه امانت"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/usermenu.inc:34
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:156
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:155
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:157
 #, c-format
 msgid "Privacy"
 msgstr "حریم خصوصی"
@@ -2851,6 +3167,8 @@ msgstr "درخواست ترخیص کنید"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:35
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:56
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:115
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:18
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:27
 #, c-format
 msgid "Interlibrary loan requests"
 msgstr "درخواست های امانت بین کتابخانه ای"
@@ -4263,7 +4581,7 @@ msgid "List name:"
 msgstr "نام فهرست:"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-addbybiblionumber.tt:101
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:334
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:336
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:654
 #, c-format
 msgid "Category:"
@@ -4884,10 +5202,10 @@ msgstr "آیا تمایل دارید به محض رسیدن شماره جدید 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-alert-subscribe.tt:53
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-alert-subscribe.tt:68
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:89
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:164
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:166
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:182
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:184
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:165
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:167
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:183
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:185
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-patron-consent.tt:60
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-patron-consent.tt:63
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-patron-consent.tt:66
@@ -4904,8 +5222,8 @@ msgstr "بله"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-alert-subscribe.tt:54
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-alert-subscribe.tt:69
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:90
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:162
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:180
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:163
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:181
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-privacy.tt:110
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-privacy.tt:113
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-privacy.tt:129
@@ -4946,6 +5264,7 @@ msgstr "هشدار اشتراکات"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-full-serial-issues.tt:131
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:96
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:232
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:234
 #, c-format
 msgid "Library"
 msgstr "کتابخانه"
@@ -5713,7 +6032,7 @@ msgstr "تعليمات:"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:58
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-curbside-pickups.tt:244
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:219
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:206
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:153
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:283
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:287
@@ -5899,92 +6218,6 @@ msgstr "یک کتابخانه انتخاب کنید"
 #, c-format
 msgid "You already have a pickup scheduled for this library."
 msgstr "شما قبلاً برای این کتابخانه برنامه ریزی کرده اید."
-
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-curbside-pickups.tt:233
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-curbside-pickups.tt:238
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-downloadshelf.tt:65
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:20
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:30
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:252
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:265
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:277
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:281
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:321
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:360
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:394
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:403
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:412
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:421
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:430
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:440
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:449
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:458
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:467
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:544
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:554
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:565
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:574
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:583
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:592
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:601
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:625
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:634
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:643
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:652
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:660
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:670
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:679
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:736
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:772
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:810
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:819
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:830
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:839
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:848
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:857
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:866
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:875
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:884
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:893
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:917
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:932
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:941
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:950
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:959
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:968
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:977
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:986
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:995
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1030
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1035
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1098
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1135
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1155
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:74
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:85
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:96
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:107
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:118
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:134
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:145
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:304
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:319
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:620
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:107
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:121
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:137
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:155
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:170
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:185
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:200
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:212
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:224
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:239
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:263
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:285
-#, c-format
-msgid "Required"
-msgstr "مورد نیاز"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-curbside-pickups.tt:236
 #, c-format
@@ -7195,7 +7428,10 @@ msgid "New interlibrary loan request"
 msgstr "درخواست امانت بین‌کتابخانه‌ای جدید"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:43
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:175
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:157
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:29
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:31
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:47
 #, c-format
 msgid "View interlibrary loan request"
 msgstr "مشاهده درخواست‌های قرض بین کتابخانه‌ای"
@@ -7257,71 +7493,72 @@ msgstr "نوع درخواست"
 msgid "Last updated"
 msgstr "تاریخ آخرین به روز رسانی"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:160
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:161
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:163
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:208
-#, c-format
-msgid "N/A"
-msgstr "در دسترس نیست"
-
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:168
-#, c-format
-msgid "View"
-msgstr "مشاهده"
-
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:181
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:50
 #, c-format
 msgid "Details from library"
 msgstr "جزئیات کتابخانه"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:185
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:167
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:54
 #, c-format
 msgid "Request ID:"
 msgstr "شناسه درخواست:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:189
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:171
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:58
 #, c-format
 msgid "Requested from:"
 msgstr "درخواست شده از:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:194
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:176
 #, c-format
 msgid "Requested item:"
 msgstr "مورد درخواستی:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:195
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:177
 #, c-format
 msgid "View the requested item"
 msgstr "مشاهده آیتم درخواستی"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:199
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:181
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:62
 #, c-format
 msgid "Collection library:"
 msgstr "مجموعه کتابخانه:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:203
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:185
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:66
 #, c-format
 msgid "Status:"
 msgstr "حالت:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:207
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:194
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:70
 #, c-format
 msgid "Request type:"
 msgstr "نوع درخواست:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:211
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:195
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:71
+#, c-format
+msgid "N/A"
+msgstr "در دسترس نیست"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:198
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:74
 #, c-format
 msgid "Request placed:"
 msgstr "درخواست انجام شد:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:215
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:202
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:78
 #, c-format
 msgid "Last updated:"
 msgstr "آخرین به‌روز رسانی:"
 
 #. %1$s:  request.backend | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:229
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:216
 #, c-format
 msgid "Details from %s"
 msgstr "جزئیات از %s"
@@ -7330,60 +7567,93 @@ msgstr "جزئیات از %s"
 #. %2$s:  meta.value | html 
 #. %3$s:  ELSE 
 #. %4$s:  END 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:233
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:220
 #, c-format
 msgid "%s%s%sN/A%s"
 msgstr "%s%s%sN/A%s"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:243
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:230
 #, c-format
 msgid "Request cancellation"
 msgstr "درخواست لغو"
 
 #. INPUT type=submit
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:245
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:232
 msgid "Submit modifications"
 msgstr "ثبت تغییرات"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:252
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:239
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:33
 #, c-format
 msgid "Interlibrary loan item availability"
 msgstr "در دسترس بودن آیتم امانت بین کتابخانه ای"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:257
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:244
 #, c-format
 msgid "Displaying availability results"
 msgstr "نمایش نتایج موجودی"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:273
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:260
 #, c-format
 msgid "If you can't find what you are looking for, you can "
 msgstr "اگر چیزی را که به دنبالش هستید پیدا نکردید، می توانید "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:275
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:262
 #, c-format
 msgid "continue creating your request"
 msgstr "ایجاد درخواست خود را ادامه دهید"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:275
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:262
 #, c-format
 msgid "or "
 msgstr "یا "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:276
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:263
 #, c-format
 msgid "cancel your request"
 msgstr "درخواست خود را لغو کنید"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:286
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:273
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:35
 #, c-format
 msgid "ILL request disclaimer"
 msgstr "درخواست سلب مسئولیت"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:326
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:313
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:37
 #, fuzzy, c-format
 msgid "Confirming request"
 msgstr "حذف را تایید کنید"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:7
+#, fuzzy, c-format
+msgid "ILL requests"
+msgstr "درخواست رزرو"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:46
+#, c-format
+msgid "Your request has been placed. We'll contact you shortly."
+msgstr ""
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:82
+#, c-format
+msgid "Unauthenticated first name:"
+msgstr ""
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:86
+#, fuzzy, c-format
+msgid "Unauthenticated last name:"
+msgstr "احراز هویت کاربر"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:90
+#, fuzzy, c-format
+msgid "Unauthenticated email:"
+msgstr "احراز هویت کاربر"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:96
+#, fuzzy, c-format
+msgid "Request details"
+msgstr "درخواست مقاله"
 
 #. %1$s:  INCLUDE 'biblio-title-head.inc' 
 #. %2$s:  IF ( LibraryNameTitle ) 
@@ -7564,28 +7834,33 @@ msgstr "هیچ خبری برای نمایش وجود ندارد."
 msgid "Quote of the day"
 msgstr "نقل قول روز"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:171
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:170
+#, fuzzy, c-format
+msgid "Login form"
+msgstr "ورود"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:172
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-registration-confirmation.tt:110
 #, c-format
 msgid "Log in to your account:"
 msgstr "ورود به حساب کاربری شما:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:224
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:225
 #, c-format
 msgid "User summary"
 msgstr "خلاصه کاربر"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:226
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:227
 #, c-format
 msgid "Welcome, "
 msgstr "خوش آمدید، "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:264
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:265
 #, c-format
 msgid "due in fines and charges "
 msgstr "سررسید جریمه ها و هزینه ها "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:289
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:290
 #, c-format
 msgid "total savings "
 msgstr "مجموع ذخیره ها "
@@ -7784,24 +8059,19 @@ msgstr "خطا: شناسه کاربری معتبر نیست"
 msgid "Error %s: %s"
 msgstr "خطا %s: %s"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:149
-#, c-format
-msgid "You typed in the wrong characters in the box before submitting. Please try again."
-msgstr "شما کاراکترهای اشتباهی را پیش از تأئید کردن تایپ کرده اید. لطفا مجددا تلاش کنید."
-
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:160
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:161
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-privacy.tt:107
 #, c-format
 msgid "Allow your guarantor to view your current checkouts?"
 msgstr "به ضامن خود اجازه می دهید امانت های شما را ببیند؟"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:170
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:188
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:171
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:189
 #, c-format
 msgid "Update"
 msgstr "به روز رسانی"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:178
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:179
 #, c-format
 msgid "Allow your guarantor to view your current fines?"
 msgstr "به ضامن خود اجازه می دهید جریمه های فعلی شما را مشاهده کند؟"
@@ -7814,273 +8084,276 @@ msgstr "به ضامن خود اجازه می دهید جریمه های فعلی
 #. %6$s: - IF ! loop.last 
 #. %7$s:  END 
 #. %8$s:  END 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:195
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:196
 #, fuzzy, c-format
 msgid "Guaranteed by %s %s %s %s %s %s,%s %s "
 msgstr "تضمین شده توسط %s %s %s %s %s %s, %s %s "
 
 #. %1$s:  extended_unique_id_failed_value | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:214
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:215
 #, c-format
 msgid "Value is already in use (%s)"
 msgstr "در حال حاضر در حال استفاده است (%s)"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:236
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:238
 #, c-format
 msgid "Library card number:"
 msgstr "شماره عضویت کتابخانه:"
 
 #. %1$s:  minlength_cardnumber | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:253
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:255
 #, c-format
 msgid "Card number must be exactly %s characters."
 msgstr "شماره کارت باید دقیقاً %s کاراکتر باشد."
 
 #. %1$s:  minlength_cardnumber | html 
 #. %2$s:  maxlength_cardnumber | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:266
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:268
 #, c-format
 msgid "Card number must be between %s and %s characters."
 msgstr "کلمه عبور شما باید حداقل %s و حداکثر %s کاراکتر داشته باشد."
 
 #. %1$s:  maxlength_cardnumber | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:278
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:280
 #, c-format
 msgid "Card number can be up to %s characters."
 msgstr "کلمه عبور شما باید حداقل %s کاراکتر داشته باشد."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:282
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:284
 #, c-format
 msgid "There is no minimum or maximum character length."
 msgstr "حداقل یا حداکثر طول کاراکتر وجود ندارد."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:291
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:293
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-registration-confirmation.tt:68
 #, c-format
 msgid "Username:"
 msgstr "نام کاربری:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:299
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:301
 #, c-format
 msgid "Expiration date:"
 msgstr "تاریخ انقضاء:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:307
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:323
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:309
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:325
 #, c-format
 msgid "Home library:"
 msgstr "صفحه اصلی کتابخانه:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:377
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:378
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:380
 #, c-format
 msgid "Identity"
 msgstr "هویت"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:382
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:385
 #, c-format
 msgid "Salutation:"
 msgstr "درود:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:400
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:914
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:403
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:921
 #, c-format
 msgid "Surname:"
 msgstr "نام خانوادگی:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:409
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:923
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:412
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:930
 #, c-format
 msgid "First name:"
 msgstr "نام:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:418
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:421
 #, c-format
 msgid "Middle name:"
 msgstr "نام میانی:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:427
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:430
 #, fuzzy, c-format
 msgid "Preferred name:"
 msgstr "فرم ترجیحی: "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:436
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:439
 #, c-format
 msgid "Date of birth:"
 msgstr "تاریخ تولد:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:446
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:449
 #, c-format
 msgid "Initials:"
 msgstr "ابتدایی:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:455
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:458
 #, c-format
 msgid "Pronouns:"
 msgstr "ضمایر:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:464
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:467
 #, c-format
 msgid "Other names:"
 msgstr "نام های دیگر:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:474
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:477
 #, c-format
 msgid "Female:"
 msgstr "مونث:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:481
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:484
 #, c-format
 msgid "Male:"
 msgstr "مذکر:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:495
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:498
 #, c-format
 msgid "None specified:"
 msgstr "مشخص نشده:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:523
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:525
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:527
 #, c-format
 msgid "Main address"
 msgstr "آدرس اصلی"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:532
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:798
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:536
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:804
 #, c-format
 msgid "Street type:"
 msgstr "نوع خیابان:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:551
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:816
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:938
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:555
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:822
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:945
 #, c-format
 msgid "Address:"
 msgstr "آدرس:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:562
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:827
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:947
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:566
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:833
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:954
 #, c-format
 msgid "Address 2:"
 msgstr "آدرس2:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:571
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:836
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:956
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:575
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:842
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:963
 #, c-format
 msgid "City:"
 msgstr "شهر:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:580
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:845
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:965
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:584
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:851
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:972
 #, c-format
 msgid "State:"
 msgstr "استان:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:589
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:854
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:974
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:593
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:860
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:981
 #, c-format
 msgid "ZIP/Postal code:"
 msgstr "کد پستی:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:598
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:863
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:983
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:602
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:869
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:990
 #, c-format
 msgid "Country:"
 msgstr "کشور:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:617
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:620
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:622
 #, c-format
 msgid "Contact information"
 msgstr "اطلاعات تماس"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:622
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:627
 #, c-format
 msgid "Primary phone:"
 msgstr "تلفن اصلی:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:631
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:636
 #, c-format
 msgid "Secondary phone:"
 msgstr "شماره تلفن دوم:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:640
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:645
 #, c-format
 msgid "Other phone:"
 msgstr "شماره تلفن دیگر:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:649
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:654
 #, c-format
 msgid "Primary email:"
 msgstr "پست الکترونیکی اصلی:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:657
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:662
 #, c-format
 msgid "Confirm primary email:"
 msgstr "تایید پست الکترونیکی اصلی:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:667
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:672
 #, c-format
 msgid "Secondary email:"
 msgstr "پست الکترونیکی دوم:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:676
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:681
 #, c-format
 msgid "Fax:"
 msgstr "فکس:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:686
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:688
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:691
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:693
 #, c-format
 msgid "Main contact method:"
 msgstr "روش تماس اصلی:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:695
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:697
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:700
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:702
 #, c-format
 msgid "Primary phone"
 msgstr "تلفن اصلی"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:702
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:704
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:707
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:709
 #, c-format
 msgid "Secondary phone"
 msgstr "شماره تلفن دوم"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:709
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:711
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:714
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:716
 #, c-format
 msgid "Other phone"
 msgstr "شماره تلفن دیگر"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:716
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:718
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:721
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:723
 #, c-format
 msgid "Primary email"
 msgstr "پست الکترونیکی اصلی"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:723
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:725
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:728
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:730
 #, c-format
 msgid "Secondary email"
 msgstr "ایمیل دوم"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:730
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:732
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:735
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:737
 #, c-format
 msgid "Fax"
 msgstr "فکس"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:741
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:743
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:746
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:748
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:302
 #, c-format
 msgid "Preferred language for notices: "
 msgstr "زبان ترجیحی برای آگهی ها: "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:746
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:751
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:304
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-privacy.tt:87
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-privacy.tt:89
@@ -8088,41 +8361,44 @@ msgstr "زبان ترجیحی برای آگهی ها: "
 msgid "Default"
 msgstr "پیش فرض"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:789
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:793
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:795
 #, c-format
 msgid "Alternate address"
 msgstr "آدرس جایگزین"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:872
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:992
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:878
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:999
 #, c-format
 msgid "Phone:"
 msgstr "تلفن:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:881
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:887
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-password-recovery.tt:140
 #, c-format
 msgid "Email:"
 msgstr "پست الکترونیکی:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:890
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:896
 #, c-format
 msgid "Contact note:"
 msgstr "یادداشت تماس:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:909
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:914
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:916
 #, c-format
 msgid "Alternate contact"
 msgstr "اطلاعات تماس جایگزین"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1010
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1016
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1018
 #, c-format
 msgid "Password"
 msgstr "کلمه عبور"
 
 #. For the first occurrence,
 #. %1$s:  patron.category.effective_min_password_length | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1014
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1022
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-passwd.tt:75
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-password-recovery.tt:159
 #, c-format
@@ -8131,74 +8407,60 @@ msgstr "کلمه عبور شما باید حداقل %s کاراکتر، شام�
 
 #. For the first occurrence,
 #. %1$s:  patron.category.effective_min_password_length | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1016
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1024
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-passwd.tt:77
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-password-recovery.tt:161
 #, c-format
 msgid "Your password must be at least %s characters long."
 msgstr "طول کلمه عبور شما باید حداقل %s کاراکتر داشته باشد."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1022
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1030
 #, c-format
 msgid "If you do not enter a password a system generated password will be created."
 msgstr "اگر رمز عبوری وارد نکنید، یک رمز عبور ایجاد شده توسط سیستم ساخته خواهد شد."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1033
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1041
 #, c-format
 msgid "Confirm password:"
 msgstr "رمزعبور را تأیید کنید:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1095
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1103
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:990
 #, c-format
 msgid "New"
 msgstr "‏جدید"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1126
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1133
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1135
 #, c-format
 msgid "Data privacy policy consent"
 msgstr "موافق سیاست حریم خصوصی داده ها"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1132
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1141
 #, c-format
 msgid "I agree with your processing of my personal data as outlined in the "
 msgstr "من با پردازش داده های شخصی ام مطابق اطلاعات شرح داده شده موافقم "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1132
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1141
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-patron-consent.tt:47
 #, c-format
 msgid "privacy policy"
 msgstr "سیاست حریم خصوصی"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1149
-#, c-format
-msgid "Verification"
-msgstr "تایید"
-
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1152
-#, c-format
-msgid "Verification:"
-msgstr "تأئید:"
-
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1158
-#, c-format
-msgid "Please type the following characters into the preceding box: "
-msgstr "لطفا کاراکترهای زیر را در کادر مقابل تایپ کنید: "
-
 #. INPUT type=submit
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1174
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1184
 msgid "Submit update request"
 msgstr "ثبت درخواست روآمد سازی"
 
 #. For the first occurrence,
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1199
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1209
 msgid "Unable to update your setting!"
 msgstr "امکان بروز رسانی تنظیمات شما وجود ندارد!"
 
 #. For the first occurrence,
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1199
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1209
 msgid "Your setting has been updated!"
 msgstr "تنظیمات شما به روز شده است!"
 
@@ -12533,16 +12795,6 @@ msgstr "خطا هنگام قرار دادن در رزرو، لطفاً این ر
 msgid "Error: %s"
 msgstr "خطا: %s"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:118
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:124
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:137
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:168
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:171
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:204
-#, c-format
-msgid "Please note:"
-msgstr "لطفا توجه داشته باشید:"
-
 #. %1$s:  amountoutstanding | $Price 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:118
 #, c-format
@@ -14371,10 +14623,6 @@ msgstr "000 "
 #~ msgid "Note: your tag contained markup code that was removed. The tag was added as "
 #~ msgstr "توجه: برچسب شما حاوی کد نشانه گذاری بود که حذف شد. برچسب افزوده شده به عنوان"
 
-#, c-format
-#~ msgid "Other:"
-#~ msgstr "دیگر:"
-
 #~ msgid "Payout"
 #~ msgstr "پرداخت"
 
@@ -14533,6 +14781,10 @@ msgstr "000 "
 #, c-format
 #~ msgid "Updates to your record"
 #~ msgstr "به روز رسانی های رکورد شما"
+
+#, c-format
+#~ msgid "View"
+#~ msgstr "مشاهده"
 
 #, fuzzy, c-format
 #~ msgid "View your cookie consents"

@@ -1,7 +1,7 @@
 # Compendium of fa.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.12.00.028\n"
+"Project-Id-Version: Koha 24.12.00.034\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:12-0300\n"
 "PO-Revision-Date: 2024-12-11 03:00+0000\n"
@@ -1667,6 +1667,10 @@ msgstr "authorities.pref#ایجاد مستندات فیلد667# از متن زی
 # Authorities > General
 msgid "authorities.pref#GenerateAuthorityField670# Use the following text as default value for the 670$a field of MARC21 authority records (must not require <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=RequireChoosingExistingAuthority'>RequireChoosingExistingAuthority</a> and must allow <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=AutoCreateAuthorities'>AutoCreateAuthorities</a>):"
 msgstr "authorities.pref#ایجاد مستندات فیلد670# از متن زیر به عنوان مقدار پیش فرض برای فیلد 670$a از پیشینه مستندات مارک 21 استفاده کنید (نباید نیاز باشد <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=RequireChoosingExistingAuthority'>RequireChoosingExistingAuthority</a> و باید اجازه دهد به <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=AutoCreateAuthorities'>AutoCreateAuthorities</a>):"
+
+# Authorities > General > LanguageToReportOnMerge
+msgid "authorities.pref#LanguageToReportOnMerge# If set, the authority field having the given language code in its $7 subfield will be reported to the bibliographic record if it exists, rather than the first field. The code can be in a short, 2 characters long form (example: ba for latin) or in a long, 8 characters long form, with the short form in position 5 and 6 starting from 1 (example: ba0yba0y for latin). A list of available codes can be found here: https://documentation.abes.fr/sudoc/formats/unmb/DonneesCodees/CodesZone104.htm#$d"
+msgstr ""
 
 # Authorities > Linker > LinkerKeepStale
 # Authorities > Linker
@@ -8462,6 +8466,24 @@ msgstr "interlibrary_loans.pref#ماژول بدون واسطه ILL# فعال ک�
 msgid "interlibrary_loans.pref#ILLModuleUnmediated# unmediated interlibrary loan requests. If enabled and the ILL backend supports it, the newly created requests are immediately requested by backend."
 msgstr "امانت بین کتابخانه ای.pref # ماژول بدون واسطهILL# مجوز درخواست های امانت بین کتابخانه ای، اگر فعال باشد و بک اند ILL آن را پشتیبانی کند، درخواست های جدید ایجاد شده بلافاصله توسط backend درخواست می شوند."
 
+# Interlibrary loans > Features > ILLModuleUnmediated
+# Circulation > Interlibrary Loans
+#, fuzzy
+msgid "interlibrary_loans.pref#ILLOpacUnauthenticatedRequest# Allow"
+msgstr "interlibrary_loans.pref#ماژول بدون واسطه ILL# فعال کنید"
+
+# Interlibrary loans > Features > ILLModuleUnmediated
+# Circulation > Interlibrary Loans
+#, fuzzy
+msgid "interlibrary_loans.pref#ILLOpacUnauthenticatedRequest# Don't allow"
+msgstr "interlibrary_loans.pref#ماژول بدون واسطه ILL# فعال کنید"
+
+# Interlibrary loans > Features > CirculateILL
+# Circulation > Checkout Policy
+#, fuzzy
+msgid "interlibrary_loans.pref#ILLOpacUnauthenticatedRequest# OPAC users to place ILL requests without having to be logged in."
+msgstr "امانت بین کتابخانه ای.pref #کد همراه ILL# به عنوان شرکایی برای ارسال درخواست های ILL."
+
 # Interlibrary loans > OPAC > ILLOpacbackends
 # Circulation > Interlibrary Loans
 msgid "interlibrary_loans.pref#ILLOpacbackends# (separated with |). If left empty, all installed backends will be enabled."
@@ -8873,6 +8895,24 @@ msgstr "logs.pref#ثبت پیشنهادات# ثبت کردن"
 #, fuzzy
 msgid "logs.pref#SuggestionsLog# any changes to purchase suggestions (create, modify, delete)."
 msgstr "opac.pref#ثبت پیشنهادات# هرگونه تغییر در پیشنهادات خرید (ایجاد، تغییر، حذف)."
+
+# Logging > Logging > FinesLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#TransfersLog# Don't log"
+msgstr "logs.pref#ثبت جریمه ها# ثبت نکنید"
+
+# Logging > Logging > FinesLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#TransfersLog# Log"
+msgstr "logs.pref#ثبت جریمه ها# ثبت کنید"
+
+# Logging > Logging > RenewalLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#TransfersLog# item transfers."
+msgstr "logs.pref#ورود مجدد# زمانی که اقلام تمدید می شوند."
 
 # OPAC
 msgid "opac.pref"
@@ -11585,6 +11625,24 @@ msgstr "patrons.pref#اعلان های تمدید خودکار# توجه به ا
 msgid "patrons.pref#AutoRenewalNotices# never"
 msgstr "patrons.pref#اعلان های تمدید خودکار# هرگز"
 
+# Patrons > Notices and notifications > UseEmailReceipts
+# Patrons > Notices and notifications
+#, fuzzy
+msgid "patrons.pref#AutomaticEmailReceipts# Don't send"
+msgstr "patrons.pref#استفاده از رسیدهای پست الکترونیکی# ارسال نکنید"
+
+# Patrons > Notices and notifications > UseEmailReceipts
+# Patrons > Notices and notifications
+#, fuzzy
+msgid "patrons.pref#AutomaticEmailReceipts# Send"
+msgstr "patrons.pref#استفاده از رسیدهای پست الکترونیکی# ارسال کنید"
+
+# Patrons > Notices and notifications > UseEmailReceipts
+# Patrons > Notices and notifications
+#, fuzzy
+msgid "patrons.pref#AutomaticEmailReceipts# email receipts to patrons for payments and writeoffs."
+msgstr "patrons.pref#استفاده از رسیدهای پست الکترونیکی# ارسال الکترونیکی رسیدها برای اعضا برای پرداخت ها و کسرکردن از بدهی ها."
+
 # Patrons > Patron forms > BorrowerMandatoryField
 # Patrons > General
 msgid "patrons.pref#BorrowerMandatoryField# <strong>NOTE:</strong> If <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=autoMemberNum\">autoMemberNum</a> is enabled, the system preference <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=BorrowerMandatoryField\">BorrowerMandatoryField</a> must not contain the field <code>cardnumber</code>."
@@ -12803,21 +12861,6 @@ msgstr "patrons.pref#تاخیر تصویر لغو اشتراک# چند روز پ
 msgid "patrons.pref#UnsubscribeReflectionDelay# days.<br>IMPORTANT: No action is performed when these delays are empty (no text). But a zero value ('0') is interpreted as no delay (do it now)! The actions are performed by the cleanup database cron job."
 msgstr "patrons.pref#بازتاب تاخیر لغو اشتراک# روزها.<br>مهم: وقتی این تاخیرها خالی هستند (بدون متن) هیچ اقدامی انجام نمی شود. اما مقدار صفر ('0') به عنوان بدون تاخیر (اکنون انجامش دهید) تفسیر می شود! اقدامات توسط کرون جاب پاکسازی پایگاه داده انجام می شود."
 
-# Patrons > Notices and notifications > UseEmailReceipts
-# Patrons > Notices and notifications
-msgid "patrons.pref#UseEmailReceipts# Don't send"
-msgstr "patrons.pref#استفاده از رسیدهای پست الکترونیکی# ارسال نکنید"
-
-# Patrons > Notices and notifications > UseEmailReceipts
-# Patrons > Notices and notifications
-msgid "patrons.pref#UseEmailReceipts# Send"
-msgstr "patrons.pref#استفاده از رسیدهای پست الکترونیکی# ارسال کنید"
-
-# Patrons > Notices and notifications > UseEmailReceipts
-# Patrons > Notices and notifications
-msgid "patrons.pref#UseEmailReceipts# email receipts to patrons for payments and writeoffs."
-msgstr "patrons.pref#استفاده از رسیدهای پست الکترونیکی# ارسال الکترونیکی رسیدها برای اعضا برای پرداخت ها و کسرکردن از بدهی ها."
-
 # Patrons > Patron forms > autoMemberNum
 msgid "patrons.pref#autoMemberNum# <strong>NOTE:</strong> If <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=autoMemberNum\">autoMemberNum</a> is enabled, the system preference <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=BorrowerMandatoryField\">BorrowerMandatoryField</a> must not contain the field <code>cardnumber</code>."
 msgstr "patrons.pref#شماره عضویت خودکار# <strong>توجه:</strong> اگر <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=autoMemberNum\">شماره عضویت خودکار</a>فعال است، اولویت سیستم <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=BorrowerMandatoryField\">فیلد اجباری امانت گیرنده</a>نباید شامل فیلد <code>شماره کارت</code>."
@@ -13126,6 +13169,28 @@ msgstr "searching.pref#نمایش جنبه های کتابخانه# کتابخا
 # Searching > Features > ESPreventAutoTruncate
 msgid "searching.pref#ESPreventAutoTruncate# List of search fields (separated by | or ,) that should not be autotruncated by Elasticsearch even if <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=QueryAutoTruncate'>QueryAutoTruncate</a> is set to 'Yes':"
 msgstr "searching.pref#جلوگیری از قطع خودکار ES# لیست فیلدهای جستجو (جدا شده با | یا،) نباید توسط الاستیک سرچ بطور خودکار کوتان شوند، حتی اگر <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=QueryAutoTruncate'>QueryAutoTruncate</a> روی 'بله' تنظیم شده باشد:"
+
+# Searching > Features > ElasticsearchCrossFields
+# Searching > Features
+#, fuzzy
+msgid "searching.pref#ElasticsearchBoostFieldMatch# Disable"
+msgstr "searching.pref#قطع فیلدهای الاستیک سرچ# غیرفعال کنید"
+
+# Searching > Features > ElasticsearchCrossFields
+# Searching > Features
+#, fuzzy
+msgid "searching.pref#ElasticsearchBoostFieldMatch# Enable"
+msgstr "searching.pref#قطع فیلدهای الاستیک سرچ# فعال کنید"
+
+# Searching > Features > ElasticsearchCrossFields
+# Searching > Features
+#, fuzzy
+msgid "searching.pref#ElasticsearchBoostFieldMatch# This will not boost CCL style searches, only standard or advanced searches."
+msgstr "searching.pref#قطع فیلدهای الاستیک سرچ# گزینه پیوند_فیلدها برای موتور جستجوهای متن باز، که جستجوی الاستیک 6.X و بالاتر را پشتیبانی می کند."
+
+# Searching > Features > ElasticsearchBoostFieldMatch
+msgid "searching.pref#ElasticsearchBoostFieldMatch# adding a second 'match' field search to the ES query to boost relevancy. Keyword and title fields will be boosted with title-cover, other fields will boost directly."
+msgstr ""
 
 # Searching > Features > ElasticsearchCrossFields
 # Searching > Features

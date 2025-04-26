@@ -1,9 +1,9 @@
 # Compendium of fr_CA.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.12.00.028\n"
+"Project-Id-Version: Koha 24.12.00.034\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-04-24 03:03+0000\n"
+"POT-Creation-Date: 2025-04-26 03:02+0000\n"
 "PO-Revision-Date: 2025-04-10 03:00+0000\n"
 "Last-Translator: Caroline Cyr-La-Rose <caroline.cyr-la-rose@inlibro.com>\n"
 "Language-Team: Koha Translation Team\n"
@@ -35,7 +35,7 @@ msgstr "Exclu du prêt"
 msgid "not available"
 msgstr "indisponible"
 
-#: C4/ILSDI/Services.pm:999 Koha/ILL/Request.pm:698
+#: C4/ILSDI/Services.pm:999 Koha/ILL/Request.pm:703
 msgid "Checked out"
 msgstr "Prêté"
 
@@ -1949,21 +1949,25 @@ msgstr "Commentaire"
 
 #: Koha/Database/Columns.pm:166
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:49
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:906
 msgid "Primary email"
 msgstr "Courriel principal"
 
 #: Koha/Database/Columns.pm:167
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:57
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:908
 msgid "Secondary email"
 msgstr "Courriel secondaire"
 
 #: Koha/Database/Columns.pm:168
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:55
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:910
 msgid "Fax"
 msgstr "Télécopieur"
 
 #: Koha/Database/Columns.pm:169
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:19
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:33
 msgid "First name"
 msgstr "Prénom"
 
@@ -2002,6 +2006,7 @@ msgid "Middle name"
 msgstr "Second prénom"
 
 #: Koha/Database/Columns.pm:178
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:904
 msgid "Other phone"
 msgstr "Autre téléphone"
 
@@ -2029,11 +2034,13 @@ msgstr "Mot de passe"
 
 #: Koha/Database/Columns.pm:184
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:51
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:900
 msgid "Primary phone"
 msgstr "Téléphone principal"
 
 #: Koha/Database/Columns.pm:185
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patronfields.inc:59
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:902
 msgid "Secondary phone"
 msgstr "Téléphone secondaire"
 
@@ -2332,8 +2339,19 @@ msgid "Abstract"
 msgstr "Résumé"
 
 #: Koha/Database/Columns.pm:261 Koha/Database/Columns.pm:334
+#: Koha/ILL/Backend/Standard.pm:937
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:39
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/chapter.inc:10
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/dvd.inc:5
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/resource.inc:5
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/thesis.inc:5
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:39
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/chapter.inc:10
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/dvd.inc:5
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/resource.inc:5
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/thesis.inc:5
 msgid "Author"
 msgstr "Auteur"
 
@@ -2351,6 +2369,7 @@ msgstr "Médium"
 
 #: Koha/Database/Columns.pm:267 Koha/Database/Columns.pm:297
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:866
 msgid "Notes"
 msgstr "Notes"
 
@@ -2375,11 +2394,22 @@ msgid "Remainder of title"
 msgstr "Reste du titre"
 
 #: Koha/Database/Columns.pm:274 Koha/Database/Columns.pm:345
+#: Koha/ILL/Backend/Standard.pm:962
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/orders_by_budget.tt:4
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:38
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:51
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/dvd.inc:4
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/resource.inc:4
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/thesis.inc:4
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:38
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:51
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/dvd.inc:4
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/resource.inc:4
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/thesis.inc:4
 msgid "Title"
 msgstr "Titre"
 
@@ -2432,13 +2462,26 @@ msgid "Other physical details"
 msgstr "Autres caractéristiques matérielles"
 
 #: Koha/Database/Columns.pm:293 Koha/Database/Columns.pm:338
+#: Koha/ILL/Backend/Standard.pm:946
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/lateorders.tt:6
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:46
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/conference.inc:10
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/resource.inc:13
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:46
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/conference.inc:10
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/resource.inc:13
 msgid "ISBN"
 msgstr "ISBN"
 
-#: Koha/Database/Columns.pm:294
+#: Koha/Database/Columns.pm:294 Koha/ILL/Backend/Standard.pm:947
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:55
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/conference.inc:11
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/resource.inc:14
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:55
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/conference.inc:11
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/resource.inc:14
 msgid "ISSN"
 msgstr "ISSN"
 
@@ -2459,18 +2502,32 @@ msgid "Number of pages"
 msgstr "Nombre de pages"
 
 #: Koha/Database/Columns.pm:300 Koha/Database/Columns.pm:342
+#: Koha/ILL/Backend/Standard.pm:958
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:42
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/resource.inc:8
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:42
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/resource.inc:8
 msgid "Place of publication"
 msgstr "Lieu de publication"
 
-#: Koha/Database/Columns.pm:301
+#: Koha/Database/Columns.pm:301 Koha/ILL/Backend/Standard.pm:957
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/article.inc:12
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/thesis.inc:7
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/article.inc:12
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/thesis.inc:7
 msgid "Publication date"
 msgstr "Date de publication"
 
 #: Koha/Database/Columns.pm:302 Koha/Database/Columns.pm:343
+#: Koha/ILL/Backend/Standard.pm:959
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basket.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/acqui/basketgroup.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:41
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/resource.inc:7
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:41
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/resource.inc:7
 msgid "Publisher"
 msgstr "Éditeur"
 
@@ -2560,93 +2617,278 @@ msgstr "Note"
 msgid "Patron reason"
 msgstr "Raison de l'utilisateur"
 
-#: Koha/ILL/Backend/Standard.pm:172
+#: Koha/ILL/Backend/Standard.pm:177
 #, fuzzy
 msgid "Switched provider"
 msgstr "Fournisseur de SMS"
 
-#: Koha/ILL/Backend/Standard.pm:173
+#: Koha/ILL/Backend/Standard.pm:178
 #, fuzzy
 msgid "Switch provider"
 msgstr "Fournisseur de SMS"
 
-#: Koha/ILL/Backend/Standard.pm:181
+#: Koha/ILL/Backend/Standard.pm:186
 msgid "Edited item metadata"
 msgstr ""
 
-#: Koha/ILL/Backend/Standard.pm:182
+#: Koha/ILL/Backend/Standard.pm:187
 msgid "Edit item metadata"
 msgstr ""
 
-#: Koha/ILL/Request.pm:624 Koha/ILL/Request.pm:625
+#: Koha/ILL/Backend/Standard.pm:934
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/article.inc:11
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/article.inc:11
+#, fuzzy
+msgid "Article author"
+msgstr "Demandes d'articles"
+
+#: Koha/ILL/Backend/Standard.pm:935
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/article.inc:10
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/article.inc:10
+#, fuzzy
+msgid "Article title"
+msgstr "Titre de série"
+
+#: Koha/ILL/Backend/Standard.pm:936
+msgid "Associated ID"
+msgstr ""
+
+#: Koha/ILL/Backend/Standard.pm:938
+#, fuzzy
+msgid "Chapter author"
+msgstr "Afficher moins d'auteurs"
+
+#: Koha/ILL/Backend/Standard.pm:939
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/chapter.inc:11
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/chapter.inc:11
+msgid "Chapter"
+msgstr ""
+
+#: Koha/ILL/Backend/Standard.pm:940
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/conference.inc:6
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/conference.inc:6
+#, fuzzy
+msgid "Conference date"
+msgstr "Date de création"
+
+#: Koha/ILL/Backend/Standard.pm:941
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:47
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/article.inc:14
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/journal.inc:5
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/resource.inc:15
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/thesis.inc:8
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:47
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/article.inc:14
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/journal.inc:5
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/resource.inc:15
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/thesis.inc:8
+msgid "DOI"
+msgstr ""
+
+#: Koha/ILL/Backend/Standard.pm:942
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:40
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/resource.inc:6
+#: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/editor.tt:8
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:40
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/resource.inc:6
+msgid "Editor"
+msgstr "Éditeur"
+
+#: Koha/ILL/Backend/Standard.pm:943
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/dvd.inc:9
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/dvd.inc:9
+msgid "Format"
+msgstr ""
+
+#: Koha/ILL/Backend/Standard.pm:944
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/dvd.inc:7
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/dvd.inc:7
+msgid "Genre"
+msgstr ""
+
+#: Koha/ILL/Backend/Standard.pm:945
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/thesis.inc:6
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/thesis.inc:6
+msgid "Institution"
+msgstr ""
+
+#: Koha/ILL/Backend/Standard.pm:948
+msgid "Issue"
+msgstr ""
+
+#: Koha/ILL/Backend/Standard.pm:949
+msgid "Date"
+msgstr ""
+
+#: Koha/ILL/Backend/Standard.pm:950
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/dvd.inc:10
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/dvd.inc:10
+msgid "Language"
+msgstr ""
+
+#: Koha/ILL/Backend/Standard.pm:951
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/article.inc:13
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/chapter.inc:12
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/resource.inc:12
+#: koha-tmpl/intranet-tmpl/prog/en/modules/tools/additional-contents.tt:32
+#: koha-tmpl/intranet-tmpl/prog/en/modules/tools/additional-contents.tt:358
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/article.inc:13
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/chapter.inc:12
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/resource.inc:12
+msgid "Pages"
+msgstr "Pages"
+
+#: Koha/ILL/Backend/Standard.pm:952
+#, fuzzy
+msgid "Pagination"
+msgstr "Localisation"
+
+#: Koha/ILL/Backend/Standard.pm:953
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/conference.inc:14
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/conference.inc:14
+#, fuzzy
+msgid "Paper author"
+msgstr "auteur"
+
+#: Koha/ILL/Backend/Standard.pm:954
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/conference.inc:13
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/conference.inc:13
+#, fuzzy
+msgid "Paper title"
+msgstr "Titre de série"
+
+#: Koha/ILL/Backend/Standard.pm:955
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:44
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/resource.inc:10
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:44
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/resource.inc:10
+msgid "Part / Edition"
+msgstr ""
+
+#: Koha/ILL/Backend/Standard.pm:956
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/conference.inc:5
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/conference.inc:5
+#, fuzzy
+msgid "Publication"
+msgstr "Date de publication"
+
+#: Koha/ILL/Backend/Standard.pm:960
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/conference.inc:8
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/conference.inc:8
+msgid "Sponsor"
+msgstr ""
+
+#: Koha/ILL/Backend/Standard.pm:961
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/dvd.inc:6
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/dvd.inc:6
+msgid "Studio"
+msgstr ""
+
+#: Koha/ILL/Backend/Standard.pm:963
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:52
+msgid "Type"
+msgstr "Type"
+
+#: Koha/ILL/Backend/Standard.pm:964
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/conference.inc:7
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/conference.inc:7
+msgid "Venue"
+msgstr ""
+
+#: Koha/ILL/Backend/Standard.pm:965
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:45
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:52
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/conference.inc:9
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/resource.inc:11
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:45
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:52
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/conference.inc:9
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/resource.inc:11
+#, fuzzy
+msgid "Volume"
+msgstr "Date de volume"
+
+#: Koha/ILL/Backend/Standard.pm:966
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:43
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:54
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/dvd.inc:8
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/resource.inc:9
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:43
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:54
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/dvd.inc:8
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/resource.inc:9
+msgid "Year"
+msgstr ""
+
+#: Koha/ILL/Request.pm:629 Koha/ILL/Request.pm:630
 #, fuzzy
 msgid "New request"
 msgstr "Nouvelle devise"
 
-#: Koha/ILL/Request.pm:635
+#: Koha/ILL/Request.pm:640
 #, fuzzy
 msgid "Requested"
 msgstr "Demander un article"
 
-#: Koha/ILL/Request.pm:636
+#: Koha/ILL/Request.pm:641
 #, fuzzy
 msgid "Confirm request"
 msgstr "Confirmer la suppression"
 
-#: Koha/ILL/Request.pm:644
+#: Koha/ILL/Request.pm:649
 #, fuzzy
 msgid "Requested from partners"
 msgstr "Demande d'annulation"
 
-#: Koha/ILL/Request.pm:645
+#: Koha/ILL/Request.pm:650
 msgid "Place request with partners"
 msgstr ""
 
-#: Koha/ILL/Request.pm:653
+#: Koha/ILL/Request.pm:658
 #, fuzzy
 msgid "Request reverted"
 msgstr "Demander un article"
 
-#: Koha/ILL/Request.pm:654
+#: Koha/ILL/Request.pm:659
 #, fuzzy
 msgid "Revert request"
 msgstr "Demandes d'articles"
 
-#: Koha/ILL/Request.pm:662
+#: Koha/ILL/Request.pm:667
 #, fuzzy
 msgid "Queued request"
 msgstr "Demandes de PEB"
 
-#: Koha/ILL/Request.pm:671
+#: Koha/ILL/Request.pm:676
 #, fuzzy
 msgid "Cancellation requested"
 msgstr "Raison de l'annulation"
 
-#: Koha/ILL/Request.pm:680
+#: Koha/ILL/Request.pm:685
 msgid "Completed"
 msgstr "Terminé"
 
-#: Koha/ILL/Request.pm:681
+#: Koha/ILL/Request.pm:686
 #, fuzzy
 msgid "Mark completed"
 msgstr "Intégration terminée"
 
-#: Koha/ILL/Request.pm:690
+#: Koha/ILL/Request.pm:695
 #, fuzzy
 msgid "Delete request"
 msgstr "Demandes d'articles"
 
-#: Koha/ILL/Request.pm:699
+#: Koha/ILL/Request.pm:704
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patron-search.inc:547
 msgid "Check out"
 msgstr "Prêt"
 
-#: Koha/ILL/Request.pm:712
+#: Koha/ILL/Request.pm:717
 #, fuzzy
 msgid "Returned to library"
 msgstr "Bibliothèque permanente"
 
-#: Koha/ILL/Request.pm:713
+#: Koha/ILL/Request.pm:718
 #, fuzzy
 msgid "Check in"
 msgstr "Prêt"
@@ -3968,6 +4210,27 @@ msgstr ""
 msgid "No holds on this record"
 msgstr "Lien à la notice mère"
 
+#: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers.inc:709
+msgid "OK"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:53
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/form_input_helpers.inc:53
+#, fuzzy
+msgid "Issue number"
+msgstr "Numéro d'exemplaire"
+
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/conference.inc:4
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/conference.inc:4
+#, fuzzy
+msgid "Conference title"
+msgstr "Titre de série"
+
+#: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/forms/conference.inc:12
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/conference.inc:12
+msgid "Part"
+msgstr ""
+
 #: koha-tmpl/intranet-tmpl/prog/en/includes/mana/mana-report-search-result.inc:11
 msgid "Mana Knowledge Base reports search"
 msgstr "Recherche de rapports dans la base de connaissances Mana"
@@ -4196,7 +4459,7 @@ msgstr "Recherche de rapports dans la base de connaissances Mana"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/renew.tt:12
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/request-article.tt:22
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/reserveratios.tt:15
-#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:36
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:37
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/set-library.tt:20
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/transfers_to_send.tt:14
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/transferstoreceive.tt:12
@@ -6631,10 +6894,6 @@ msgstr "Exemplaires"
 msgid "Catalog concerns"
 msgstr "Problèmes de catalogage"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/editor.tt:8
-msgid "Editor"
-msgstr "Éditeur"
-
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/linkitem.tt:8
 msgid "Link to host record"
 msgstr "Lien à la notice mère"
@@ -7037,7 +7296,7 @@ msgstr "Demandes d'articles"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/renew.tt:12
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/request-article.tt:22
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/reserveratios.tt:15
-#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:36
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:37
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/set-library.tt:19
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/transfers_to_send.tt:14
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/transferstoreceive.tt:12
@@ -7182,10 +7441,65 @@ msgstr "Demander un article"
 msgid "Hold ratios"
 msgstr "Ratios de réservation"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:35
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:36
 #, perl-brace-format
 msgid "Check in {title}"
 msgstr "Retourner {title}"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:850
+#, fuzzy
+msgid "Confirm hold and transfer"
+msgstr "Confirmer les réservations"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:851
+msgid "Print slip, transfer, and confirm"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:853
+#, fuzzy
+msgid "Confirm hold"
+msgstr "Confirmer les réservations"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:854
+msgid "Print slip and confirm"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:860
+#, fuzzy
+msgid "Hold found"
+msgstr "Aucun résultat"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:860
+msgid "Ignore"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:870
+#, fuzzy
+msgid "Hold for"
+msgstr "Réservation"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:897
+#, fuzzy
+msgid "Main contact method"
+msgstr "Méthode de contact principale"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:917
+msgid "Patron is RESTRICTED"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:921
+msgid "Patron's address is in doubt"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:925
+#, fuzzy
+msgid "Transfer to"
+msgstr "Transférer"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:927
+#, fuzzy
+msgid "Hold at"
+msgstr "Ratios de réservation"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/transfers_to_send.tt:13
 msgid "Transfers to send"
@@ -7194,6 +7508,13 @@ msgstr "Transferts à envoyer"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/transferstoreceive.tt:11
 msgid "Transfers to receive"
 msgstr "Transferts à recevoir"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/transferstoreceive.tt:62
+#, fuzzy, perl-brace-format
+msgid "{count} day late"
+msgid_plural "{count} days late"
+msgstr[0] "{count} exemplaire"
+msgstr[1] "{count} exemplaires"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/view_holdsqueue.tt:14
 msgid "Holds queue"
@@ -8455,11 +8776,6 @@ msgstr "Nouvelle personnalisation HTML"
 msgid "News"
 msgstr "Nouvelles"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/tools/additional-contents.tt:32
-#: koha-tmpl/intranet-tmpl/prog/en/modules/tools/additional-contents.tt:358
-msgid "Pages"
-msgstr "Pages"
-
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/additional-contents.tt:34
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/additional-contents.tt:360
 msgid "HTML customizations"
@@ -8907,6 +9223,21 @@ msgstr ""
 msgid "Card number or username"
 msgstr "Fureteur de cotes"
 
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:34
+#, fuzzy
+msgid "Last name"
+msgstr "Nom du panier"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:35
+#, fuzzy
+msgid "E-mail address"
+msgstr "Adresse complète"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:37
+#, fuzzy
+msgid "Destination library"
+msgstr "Bibliothèque de transaction"
+
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:232
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:234
 msgid "Search the catalog by keyword"
@@ -9201,38 +9532,38 @@ msgstr ""
 msgid "Course reserves for '{course_name}'"
 msgstr "Informations du cours {course_name}"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:233
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:234
 msgid "checkout"
 msgid_plural "checkouts"
 msgstr[0] "prêt"
 msgstr[1] "prêts"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:241
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:242
 msgid "overdue"
 msgid_plural "overdues"
 msgstr[0] "retard"
 msgstr[1] "retards"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:249
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:250
 msgid "hold pending"
 msgid_plural "holds pending"
 msgstr[0] "réservation en attente"
 msgstr[1] "réservations en attente"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:257
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:258
 msgid "hold waiting"
 msgid_plural "holds waiting"
 msgstr[0] "réservation en attente de retrait"
 msgstr[1] "réservations en attente de retrait"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:274
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:281
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:275
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:282
 msgid "message"
 msgid_plural "messages"
 msgstr[0] "message"
 msgstr[1] "messages"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:488
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:491
 msgctxt "gender"
 msgid "Other:"
 msgstr "Autre :"
@@ -9294,12 +9625,6 @@ msgstr ""
 
 #~ msgid "Sub classification"
 #~ msgstr "Sous-classification"
-
-#~ msgid "Type"
-#~ msgstr "Type"
-
-#~ msgid "author"
-#~ msgstr "auteur"
 
 #~ msgid "branchcode"
 #~ msgstr "branchcode"
