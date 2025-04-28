@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 24.12.00.034\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:30-0300\n"
-"PO-Revision-Date: 2025-04-24 03:00+0000\n"
+"PO-Revision-Date: 2025-04-29 03:01+0000\n"
 "Last-Translator: bibliochip <t.goverdovski@bibliotheca.ru>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: ru-RU\n"
@@ -4061,7 +4061,7 @@ msgstr "Типы ограничений читателей Koha по умолч�
 
 #: installer/data/mysql/en/mandatory/patron_restriction_types.yml:restriction_types:1:row:1
 msgid "Manual restriction"
-msgstr "Ограничения по умолчанию"
+msgstr "Ручная блокировка"
 
 #: installer/data/mysql/en/mandatory/patron_restriction_types.yml:restriction_types:1:row:2
 msgid "Overdues"
@@ -4069,7 +4069,7 @@ msgstr "Задолжности"
 
 #: installer/data/mysql/en/mandatory/patron_restriction_types.yml:restriction_types:1:row:3
 msgid "Suspension"
-msgstr "Блокировка"
+msgstr "Приостановка"
 
 #: installer/data/mysql/en/mandatory/patron_restriction_types.yml:restriction_types:1:row:4
 msgid "Discharge"
@@ -4844,7 +4844,7 @@ msgstr "%sАвтор(ы): %s%s%s%s%s; %s%s%s%s%s%s%s;%s%s%s%s%s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:104:mul:13
 msgid "%s%sISBN: %s%s%s; %s%s%s%s"
-msgstr ""
+msgstr "%s%sISBN: %s%s%s; %s%s%s%s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:104:mul:14
 msgid "%sPublished by: %s%s in %s%s%s, %s%s%s%s"
@@ -4876,11 +4876,11 @@ msgstr ""
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:104:mul:21
 msgid "%sIn: %s%s %s%s%s%s%s%s"
-msgstr ""
+msgstr "%sВ: %s%s %s%s%s%s%s%s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:104:mul:22
 msgid "%sURL: %s%s%s"
-msgstr ""
+msgstr "%sURL: %s%s%s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:104:mul:23
 msgid "[%sView in online catalog%s"
@@ -7041,13 +7041,12 @@ msgstr "Телеведущий"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:40
 msgid "Braille embosser"
-msgstr ""
+msgstr "Машина для тиснения шрифта Брайля"
 
 # http://marc21.rsl.ru/index.php?doc=2771
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:42
-#, fuzzy
 msgid "Casting director"
-msgstr "Ответственный, главный, литературный, титульный редактор"
+msgstr "Директор кастинга"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:43
 msgid "Caster"
@@ -7169,9 +7168,8 @@ msgstr "Куратор"
 
 # http://marc21.rsl.ru/index.php?doc=2771
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:86
-#, fuzzy
 msgid "Dubbing director"
-msgstr "Ответственный, главный, литературный, титульный редактор"
+msgstr "Режиссер дубляжа"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:87
 msgid "Distribution place"
@@ -7205,7 +7203,7 @@ msgstr "Организация, утвердившая ученую степен
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:95
 msgid "DJ"
-msgstr ""
+msgstr "DJ"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:96
 msgid "Delineator"
@@ -7281,9 +7279,8 @@ msgid "Field director"
 msgstr "Руководитель полевых работ"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:126
-#, fuzzy
 msgid "Film director"
-msgstr "Руководитель полевых работ"
+msgstr "Директор фильма"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:127
 msgid "Filmmaker"
@@ -7307,7 +7304,7 @@ msgstr "Специалист по географической информац�
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:136
 msgid "Host institution"
-msgstr ""
+msgstr "Принимающее учреждение"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:138
 msgid "Host"
@@ -7326,9 +7323,8 @@ msgid "Judge"
 msgstr "Судья"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:148
-#, fuzzy
 msgid "Jurisdiction governed"
-msgstr "Порядок комплектования"
+msgstr ""
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:149
 msgid "Laboratory"
@@ -7399,9 +7395,8 @@ msgid "Metadata contact"
 msgstr "Ответственный за метаданные"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:171
-#, fuzzy
 msgid "Makeup artist"
-msgstr "Мим (Mime artist) см. Артист пантомимы"
+msgstr "Визажист"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:172
 msgid "Moderator"
@@ -7458,9 +7453,8 @@ msgid "Place of address"
 msgstr ""
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:192
-#, fuzzy
 msgid "Panelist"
-msgstr "Вокалист"
+msgstr ""
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:193
 msgid "Patron"
@@ -7507,18 +7501,16 @@ msgid "Printmaker"
 msgstr "Гравировщик"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:212
-#, fuzzy
 msgid "Production company"
-msgstr "Руководитель производства"
+msgstr "Производственная компания"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:214
 msgid "Production place"
 msgstr "Место производства"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:215
-#, fuzzy
 msgid "Production designer"
-msgstr "Производственный персонал"
+msgstr "Художник-постановщик"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:217
 msgid "Provider"
@@ -7555,17 +7547,14 @@ msgid "Recordist"
 msgstr ""
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:228
-#, fuzzy
 msgid "Addressee"
-msgstr "Примечания к адресу"
+msgstr "Адресат"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:229
-#, fuzzy
 msgid "Radio director"
-msgstr "Руководитель полевых работ"
+msgstr "Директор радио"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:230
-#, fuzzy
 msgid "Redaktor"
 msgstr "Редактор-составитель"
 
@@ -7578,9 +7567,8 @@ msgid "Researcher"
 msgstr "Исследователь"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:234
-#, fuzzy
 msgid "Radio producer"
-msgstr "Продюсер записи"
+msgstr "Радиопродюсер"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:235
 msgid "Repository"
@@ -7611,19 +7599,16 @@ msgid "Respondent-appellant"
 msgstr "Ответчик по делу, рассмотренному на основе права «справедливости», подавший апелляционную жалобу"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:245
-#, fuzzy
 msgid "Remix artist"
-msgstr "Мим (Mime artist) см. Артист пантомимы"
+msgstr "Ремикс-исполнитель"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:250
-#, fuzzy
 msgid "Sound engineer"
-msgstr "Художник по звуку, дизайнер по звуку, звукодизайнер"
+msgstr "Звукорежиссер"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:251
-#, fuzzy
 msgid "Stage director"
-msgstr "Руководитель полевых работ"
+msgstr "Режиссер-постановщик"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:252
 msgid "Sound designer"
@@ -7631,16 +7616,15 @@ msgstr "Художник по звуку, дизайнер по звуку, зв
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:254
 msgid "Special effects provider"
-msgstr ""
+msgstr "Постановщик спецэффектов"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:256
 msgid "Supporting host"
 msgstr "Хост поддержки"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:257
-#, fuzzy
 msgid "Seller"
-msgstr "Рассказчик, сказитель, сказочник"
+msgstr "Продавец"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:259
 msgid "Speaker"
@@ -7660,7 +7644,7 @@ msgstr "Художник-декоратор"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:264
 msgid "Setting"
-msgstr ""
+msgstr "Декорация"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:265
 msgid "Storyteller"
@@ -7697,9 +7681,8 @@ msgstr "Преподаватель"
 
 # http://marc21.rsl.ru/index.php?doc=2771
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:275
-#, fuzzy
 msgid "Television director"
-msgstr "Ответственный, главный, литературный, титульный редактор"
+msgstr "Телевизионный режиссёр"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:276
 msgid "Television guest"
@@ -7707,12 +7690,11 @@ msgstr "Гость студии"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:277
 msgid "Television host"
-msgstr ""
+msgstr "Телеведущий"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:278
-#, fuzzy
 msgid "Television producer"
-msgstr "Продюсер записи"
+msgstr "Телевизионный продюсер"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:279
 msgid "Transcriber"
@@ -7723,9 +7705,8 @@ msgid "University place"
 msgstr "Расположение университета"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:284
-#, fuzzy
 msgid "Voice actor"
-msgstr "Редактор-составитель"
+msgstr "Актер озвучивания"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:285
 msgid "Videographer"
@@ -7740,14 +7721,12 @@ msgid "Writer of added commentary"
 msgstr ""
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:288
-#, fuzzy
 msgid "Writer of added lyrics"
-msgstr "Печатник иллюстраций"
+msgstr "Автор добавленных текстов песен"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:290
-#, fuzzy
 msgid "Writer of added text"
-msgstr "Печатник иллюстраций"
+msgstr "Автор добавленного текста"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:291
 msgid "Woodcutter"
@@ -7847,7 +7826,7 @@ msgstr "Библиотека"
 
 #: installer/data/mysql/en/optional/patron_categories.yml:categories:1:row:12
 msgid "Staff"
-msgstr "Работник библиотеки"
+msgstr "Сотрудник"
 
 #: installer/data/mysql/en/optional/patron_categories.yml:description:1
 msgid "Sample patron types and categories. Types are currently hardcoded but you can manage categories after installation from the administration module."
