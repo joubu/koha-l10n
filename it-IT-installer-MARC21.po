@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 23.11.14.000\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:18-0300\n"
-"PO-Revision-Date: 2025-04-27 18:58+0000\n"
+"PO-Revision-Date: 2025-04-30 03:30+0000\n"
 "Last-Translator: Zeno Tajoli <ztajoli@gmail.com>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: it-IT\n"
@@ -175,7 +175,7 @@ msgstr "Incipit testuale"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/authorities_normal_marc21.yml:auth_subfield_structure:3:row:56
 msgid "Uniform Resource Identifier"
-msgstr "Uniform Resource Identifier"
+msgstr "URI"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/authorities_normal_marc21.yml:auth_subfield_structure:3:row:57
 msgid "Link text"
@@ -419,15 +419,15 @@ msgstr "Numero di classificazione LC -- Numero unico o numero d'inizio del range
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/authorities_normal_marc21.yml:auth_subfield_structure:3:row:157
 msgid "LC classification number--End number of a range"
-msgstr "LC classification number--End number of a range"
+msgstr "Numero classificazione LC -- numero finale di un intervallo"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/authorities_normal_marc21.yml:auth_subfield_structure:3:row:167
 msgid "NLM classification number--Single number or beginning number of a range"
-msgstr "NLM classification number--Single number or beginning number of a range"
+msgstr "Numero classificazione NLM -- Numero singolo o inizio di un intervallo"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/authorities_normal_marc21.yml:auth_subfield_structure:3:row:168
 msgid "NLM classification number--End number of a range"
-msgstr "NLM classification number--End number of a range"
+msgstr "Numero classificazione NLM -- Numero finale di un intervallo"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/authorities_normal_marc21.yml:auth_subfield_structure:3:row:176
 msgid "Classification number element-single number or beginning of span"
@@ -535,11 +535,11 @@ msgstr "Numero di collocazione del documento (CODOC) [OBSOLETO]"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/authorities_normal_marc21.yml:auth_subfield_structure:3:row:260
 msgid "Call number ; Classification number (OCLC) (R) ; Classification number, CALL (RLIN) (NR)"
-msgstr "Call number ; Classification number (OCLC) (R) ; Classification number, CALL (RLIN) (NR)"
+msgstr "Collocazione ; Numero classificazione (OCLC) (R) ; Numero classificazione, CALL (RLIN) (NR)"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/authorities_normal_marc21.yml:auth_subfield_structure:3:row:261
 msgid "Item number ; Local cutter number (OCLC) ; Book number/undivided call number, CALL (RLIN)"
-msgstr "Item number ; Local cutter number (OCLC) ; Book number/undivided call number, CALL (RLIN)"
+msgstr "Numero copia ; Numero di Cutter localer (OCLC) ; Numero libro/collocazione, CALL (RLIN)"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/authorities_normal_marc21.yml:auth_subfield_structure:3:row:263
 msgid "Feature heading (OCLC)"
@@ -4074,35 +4074,32 @@ msgid "Duration of representative expression"
 msgstr "Durata"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_subfield_structure:8:row:1183
-#, fuzzy
 msgid "Intended audience of representative expression"
-msgstr "Pubblico destinato (età)"
+msgstr "Pubblico destinatario (età)"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_subfield_structure:8:row:1184
-#, fuzzy
 msgid "Language of representative expression"
-msgstr "Codici delle lingue usate nelle traduzioni intermedie"
+msgstr "Lingua"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_subfield_structure:8:row:1185
-#, fuzzy
 msgid "Place of capture of representative expression"
-msgstr "Luogo di origine di un’opera o espressione"
+msgstr "Luogo"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_subfield_structure:8:row:1186
 msgid "Projection of cartographic content of representative expression"
-msgstr ""
+msgstr "Proiezione cartografica usata"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_subfield_structure:8:row:1187
 msgid "Scale of representative expression"
-msgstr ""
+msgstr "Scala"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_subfield_structure:8:row:1188
 msgid "Script of representative expression"
-msgstr ""
+msgstr "Scrittura"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_subfield_structure:8:row:1189
 msgid "Sound content of representative expression"
-msgstr ""
+msgstr "Contenuto sonoro"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_subfield_structure:8:row:1193
 msgid " Materials specified"
@@ -5257,62 +5254,52 @@ msgid "Numbering scheme"
 msgstr "Schema di numerazione"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_subfield_structure:8:row:3171
-#, fuzzy
 msgid "Access number [OBSOLETE]"
-msgstr "Number [OBSOLETE]"
+msgstr "Numero d'accesso [OBSOLETO]"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_subfield_structure:8:row:3176
-#, fuzzy
 msgid "Persistent identifier"
-msgstr "Altro identificatore dell'item"
+msgstr "Identificativo permanente"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_subfield_structure:8:row:3177
-#, fuzzy
 msgid "Non-functioning Uniform Resource Identifier"
-msgstr "Uniform Resource Identifier"
+msgstr "URI non funzionante"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_subfield_structure:8:row:3178
-#, fuzzy
 msgid "Instruction [OBSOLETE]"
-msgstr "Institution code [OBSOLETE]"
+msgstr "Istruzione [OBSOLETO]"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_subfield_structure:8:row:3179
-#, fuzzy
 msgid "Bits per second [OBSOLETE]"
-msgstr "Bit per secondo"
+msgstr "Bit per secondo [OBSOLETO]"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_subfield_structure:8:row:3180
-#, fuzzy
 msgid "Password [OBSOLETE]"
-msgstr "Number [OBSOLETE]"
+msgstr "Password [OBSOLETO]"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_subfield_structure:8:row:3181
-#, fuzzy
 msgid "Standardized information governing access"
-msgstr "Condizioni che regolano l'accesso"
+msgstr "Informazioni standardizzate che regolano l'accesso"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_subfield_structure:8:row:3187
-#, fuzzy
 msgid "Standardized information governing use and reproduction"
 msgstr "Condizioni che regolano l'utilizzo e la riproduzione"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_subfield_structure:8:row:3202
-#, fuzzy
 msgid "Name of archiving agency"
-msgstr "Nome della variabile"
+msgstr "Nome dell'agenzia di archiviazione"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_subfield_structure:8:row:3203
 msgid "Name of Web archive or digital archive repository"
-msgstr ""
+msgstr "Nome dell'archivio web o del deposito digitale"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_subfield_structure:8:row:3204
-#, fuzzy
 msgid "Date range of archived material"
-msgstr "Tipologia della copia e del materiale"
+msgstr "Intervallo di date del materiale archiviato"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_subfield_structure:8:row:3206
 msgid "Archive completeness"
-msgstr ""
+msgstr "Completezza dell'archivio"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_subfield_structure:8:row:3220
 msgid "Operator's initials, OID (RLIN)"
@@ -5368,11 +5355,11 @@ msgstr "Tag e numero di sequenza"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_subfield_structure:8:row:3387
 msgid "Internal item number"
-msgstr "Internal item number"
+msgstr "Numero copia"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_subfield_structure:8:row:3388
 msgid "Invalid or canceled internal item number"
-msgstr "Invalid or canceled internal item number"
+msgstr "Numero copia invalido o cancellato"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_subfield_structure:8:row:3389
 msgid "Cost"
@@ -5392,69 +5379,59 @@ msgstr "Invalid or canceled piece designation"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_subfield_structure:8:row:3469
 msgid "Manifestation statement, high-level/general"
-msgstr ""
+msgstr "Frase generale riferita alla manifestazione"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_subfield_structure:8:row:3470
-#, fuzzy
 msgid "Manifestation identifier statement"
-msgstr "Identificativo dissertazione"
+msgstr "Frase sull'Identificativo della manifestazione"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_subfield_structure:8:row:3471
 msgid "Manifestation title and responsibility statement"
-msgstr ""
+msgstr "Frase sul titolo e la responsabilità della manifestazione"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_subfield_structure:8:row:3472
-#, fuzzy
 msgid "Manifestation edition statement"
-msgstr "Restante parte della formulazione di edizione"
+msgstr "Frase sull'edizione della manifestazione"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_subfield_structure:8:row:3473
-#, fuzzy
 msgid "Manifestation production statement"
-msgstr "Restante parte della formulazione di edizione"
+msgstr "Frase sulla produzione della manifestazione"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_subfield_structure:8:row:3474
-#, fuzzy
 msgid "Manifestation publication statement"
-msgstr "Formulazione della presentazione musicale"
+msgstr "Frase sulla pubblicazione della manifestazione"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_subfield_structure:8:row:3475
-#, fuzzy
 msgid "Manifestation distribution statement"
-msgstr "Restante parte della formulazione di edizione"
+msgstr "Frase sulla distribuzione della manifestazione"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_subfield_structure:8:row:3476
-#, fuzzy
 msgid "Manifestation manufacture statement"
-msgstr "Formulazione della presentazione musicale"
+msgstr "Frase sulla manifattura della manifestazione"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_subfield_structure:8:row:3477
-#, fuzzy
 msgid "Manifestation copyright statement"
-msgstr "Dichiarazione di copyright"
+msgstr "Frase sul copyright della manifestazione"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_subfield_structure:8:row:3478
-#, fuzzy
 msgid "Manifestation frequency statement"
-msgstr "Formulazione della presentazione musicale"
+msgstr "Frase sulla frequenza della manifestazione"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_subfield_structure:8:row:3479
 msgid "Manifestation designation of sequence statement"
-msgstr ""
+msgstr "Frase sulla designazione della sequenza della manifestazione"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_subfield_structure:8:row:3480
-#, fuzzy
 msgid "Manifestation series statement"
-msgstr "Formulazione della presentazione musicale"
+msgstr "Frase sulla serie della manifestazione"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_subfield_structure:8:row:3481
-#, fuzzy
 msgid "Manifestation dissertation statement"
-msgstr "Formulazione della presentazione musicale"
+msgstr "Frase sulla dissertazione contenuta nella manifestazione"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_subfield_structure:8:row:3482
 msgid "Manifestation regional encoding statement"
-msgstr ""
+msgstr "Frase sulla codifica della manifestazione"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_subfield_structure:8:row:3485
 msgid "Replacement title"
@@ -6318,11 +6295,11 @@ msgstr "Periodicità precedente della pubblicazione"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_tag_structure:7:row:112
 msgid "MODE OF ISSUANCE"
-msgstr ""
+msgstr "Modalità di emissione"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_tag_structure:7:row:113
 msgid "EXTENSION PLAN"
-msgstr ""
+msgstr "Piano di estensione"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_tag_structure:7:row:115
 msgid "MEDIA TYPE"
@@ -6353,9 +6330,8 @@ msgid "SOUND CHARACTERISTICS"
 msgstr "Caratteristiche del suono"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_tag_structure:7:row:122
-#, fuzzy
 msgid "MOVING IMAGE CHARACTERISTICS"
-msgstr "Caratteristiche video"
+msgstr "Caratteristiche immagine in movimento"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_tag_structure:7:row:123
 msgid "VIDEO CHARACTERISTICS"
@@ -6366,9 +6342,8 @@ msgid "DIGITAL FILE CHARACTERISTICS"
 msgstr "Caratteristiche file digitale"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_tag_structure:7:row:125
-#, fuzzy
 msgid "NOTATED MUSIC CHARACTERISTICS"
-msgstr "Caratteristiche del pubblico"
+msgstr "Caratteristiche della musica notata"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_tag_structure:7:row:126
 msgid "PRICE (NR) (BK AM CF MU VM SE) [OBSOLETE]"
@@ -6383,9 +6358,8 @@ msgid "DIGITAL GRAPHIC REPRESENTATION"
 msgstr "Rappresentazione grafica digitale"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_tag_structure:7:row:129
-#, fuzzy
 msgid "SUPPLEMENTARY CONTENT CHARACTERISTICS"
-msgstr "Caratteristiche del pubblico"
+msgstr "Caratteristiche del contenuto supplementare"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_tag_structure:7:row:130
 msgid "SECURITY CLASSIFICATION CONTROL"
@@ -6400,9 +6374,8 @@ msgid "RENTAL PRICE (VM) [OBSOLETE]"
 msgstr "RENTAL PRICE (VM) [OBSOLETE]"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_tag_structure:7:row:133
-#, fuzzy
 msgid "STRUCTURED OWNERSHIP AND CUSTODIAL HISTORY"
-msgstr "Storia della proprietà e custodia"
+msgstr "Storia strutturata della proprietà e custodia"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_tag_structure:7:row:134
 msgid "DATES OF PUBLICATION AND/OR SEQUENTIAL DESIGNATION"
@@ -6421,14 +6394,12 @@ msgid "TRADE AVAILABILITY INFORMATION"
 msgstr "Informazione sulla disponibilità editoriale"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_tag_structure:7:row:143
-#, fuzzy
 msgid "NUMERIC DESIGNATION OF MUSICAL WORK OR EXPRESSION"
-msgstr "Designazione numerica dell'opera musicale"
+msgstr "Designazione numerica dell'opera musicale o espressione"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_tag_structure:7:row:147
-#, fuzzy
 msgid "REPRESENTATIVE EXPRESSION CHARACTERISTICS"
-msgstr "Caratteristiche del creatore/contributore"
+msgstr "Caratteristiche rappresentative dell'espressione"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_tag_structure:7:row:149
 msgid "SERIES STATEMENT/ADDED ENTRY--PERSONAL NAME [OBSOLETE, CAN/MARC], [LOCAL, USA]"
@@ -6479,9 +6450,8 @@ msgid "RESTRICTIONS ON ACCESS NOTE"
 msgstr "Nota sulle restrizioni all'accesso"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_tag_structure:7:row:161
-#, fuzzy
 msgid "SCALE NOTE FOR VISUAL MATERIALS"
-msgstr "Nota di scala per materiale grafico"
+msgstr "Nota di scala per materiale visuale"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_tag_structure:7:row:162
 msgid "CREATION/PRODUCTION CREDITS NOTE"
@@ -6905,7 +6875,7 @@ msgstr "Accesso di relazione non specificata"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_tag_structure:7:row:268
 msgid "PARALLEL DESCRIPTION IN ANOTHER LANGUAGE OF CATALOGING"
-msgstr ""
+msgstr "Descrizione parallela in altra lingua della catalogazione"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_tag_structure:7:row:269
 msgid "COMPONENT ITEM ENTRY (RLIN)"
@@ -6984,7 +6954,6 @@ msgid "CAPTIONS AND PATTERN--INDEXES"
 msgstr "Legende e modello--indici"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_tag_structure:7:row:291
-#, fuzzy
 msgid "ELECTRONIC ARCHIVE LOCATION AND ACCESS"
 msgstr "Localizzazione e accesso elettronico"
 
@@ -7045,9 +7014,8 @@ msgid "ITEM INFORMATION--INDEXES"
 msgstr "Informazione sull’item--indici"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_tag_structure:7:row:307
-#, fuzzy
 msgid "MANIFESTATION STATEMENTS"
-msgstr "Formulazione della presentazione musicale"
+msgstr "Frasi sulla manifestazione"
 
 #: installer/data/mysql/en/marcflavour/marc21/mandatory/marc21_framework_DEFAULT.yml:marc_tag_structure:7:row:308
 msgid "REPLACEMENT RECORD INFORMATION"
