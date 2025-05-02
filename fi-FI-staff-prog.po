@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 24.12.00.036\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-04-29 03:03+0000\n"
-"PO-Revision-Date: 2025-05-01 03:01+0000\n"
+"PO-Revision-Date: 2025-05-03 03:00+0000\n"
 "Last-Translator: Anneli Österman <anneli.osterman@koha-suomi.fi>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: fi-FI\n"
@@ -14277,9 +14277,9 @@ msgstr "Palautuspyynnöt noudettavissa muista kirjastoista (%s)"
 #. %5$s:  END 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patron_messages.inc:227
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patron_messages.inc:278
-#, fuzzy, c-format
+#, c-format
 msgid "%s Waiting at %s %suntil %s%s "
-msgstr "%s Odottaa kirjastossa %s %s saakka %s %s "
+msgstr "%s Odottaa kirjastossa %s %s %s %s saakka "
 
 #. %1$s:  waiting_here | html 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patron_messages.inc:249
@@ -14300,7 +14300,7 @@ msgstr "Varaus tehty niteeseen %s."
 #. %3$s:  expires_on | $KohaDates 
 #. %4$s:  END 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patron_messages.inc:259
-#, fuzzy, c-format
+#, c-format
 msgid "%s Waiting here %suntil %s%s. "
 msgstr "%s Odottaa tässä kirjastossa %s %s%s saakka. "
 
@@ -15101,9 +15101,9 @@ msgid "Create purchase suggestions "
 msgstr "Luoda hankintaehdotuksia "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/permissions.inc:312
-#, fuzzy, c-format
+#, c-format
 msgid "Edit accountline notes "
-msgstr "tilirivit"
+msgstr "Muokkata maksurivin huomautusta "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/permissions.inc:315
 #, c-format
@@ -15761,7 +15761,7 @@ msgstr "Noutopiste"
 #: koha-tmpl/intranet-tmpl/prog/en/includes/recalls.inc:33
 #: koha-tmpl/intranet-tmpl/prog/en/modules/recalls/recalls_to_pull.tt:71
 #: koha-tmpl/intranet-tmpl/prog/en/modules/recalls/recalls_waiting.tt:114
-#, fuzzy, c-format
+#, c-format
 msgid "%s %sby %s%s %s %s"
 msgstr "%s %s / %s%s %s %s"
 
@@ -16780,9 +16780,9 @@ msgstr "Tilauksella on kiertolista: "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/serials-filters.inc:10
 #: koha-tmpl/intranet-tmpl/prog/en/includes/serials-filters.inc:11
-#, fuzzy, c-format
+#, c-format
 msgid "Filter missing issues"
-msgstr "Puuttuvat numerot"
+msgstr "Suodata puuttuvat numerot"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/serials-filters.inc:14
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/invoices.tt:381
@@ -19837,9 +19837,9 @@ msgid "Add items only if no matching bib was found"
 msgstr "Lisää niteitä vain, jos vastaavaa tietuetta ei löydy"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/tools-item-action.inc:9
-#, fuzzy, c-format
+#, c-format
 msgid "Replace items if matching bib was found (only for existing items)"
-msgstr "%s Korvaa niteet, jos vastaava tietue löytyy"
+msgstr "Korvaa niteet, jos vastaava tietue löytyy (vain olemassaolevat niteet)"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/tools-item-action.inc:10
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/manage-marc-import.tt:309
@@ -20048,9 +20048,9 @@ msgid "Add incoming record"
 msgstr "Lisää saapuva tietue"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/tools-nomatch-action.inc:3
-#, fuzzy, c-format
+#, c-format
 msgid "Ignore incoming record"
-msgstr "%s Ohita tuotava tietue"
+msgstr "Ohita tuotava tietue"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/tools-overlay-action.inc:2
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/manage-marc-import.tt:280
@@ -20440,9 +20440,9 @@ msgid "Fax"
 msgstr "Faksi"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/waiting_holds.inc:81
-#, fuzzy, c-format
+#, c-format
 msgid "Main contact method: None"
-msgstr "Ensisijainen yhteydenottotapa: "
+msgstr "Ensisijainen yhteydenottotapa: Ei ole"
 
 #. %1$s:  Branches.GetName( reserveloo.item.homebranch ) | html 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/waiting_holds.inc:100
@@ -20597,12 +20597,12 @@ msgstr "PSGI: "
 #: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:126
 #, c-format
 msgid "Koha is running in CGI mode. This is a security issue! Run Koha using Plack for CSRF (cross-site request forgery) protection. More information: "
-msgstr ""
+msgstr "Kohaa ajetaan CGI-tilassa. Tämä on tietoturvaongelma. Aja Kohaa käyttäen Plackia, joka turvaa CSRF:ltä (cross-site request forgery). Lisätietoja: "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:126
 #, c-format
 msgid "koha-plack --help"
-msgstr ""
+msgstr "koha-plack --help"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:131
 #, c-format
@@ -20807,9 +20807,9 @@ msgid "Environment (TZ):"
 msgstr "Ympäristö (TZ):"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:312
-#, fuzzy, c-format
+#, c-format
 msgid "Not Installed"
-msgstr "Ei asennettu %s "
+msgstr "Ei asennettu"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:328
 #, c-format
@@ -20962,7 +20962,7 @@ msgstr "Koha::Logger-osaa ei voi käynnistää oikein (tarkista lokitiedosto)."
 #: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:455
 #, c-format
 msgid "Config file log4perl.conf still refers to sip.log (instead of sip-output.log)."
-msgstr ""
+msgstr "Asetustiedosto log4perl.conf viittaa edelleen sip.log -tiedostoon (sip-output.log-tiedoston sijaan)."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:463
 #, c-format
@@ -21362,9 +21362,9 @@ msgid "No warnings."
 msgstr "Ei varoituksia."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:804
-#, fuzzy, c-format
+#, c-format
 msgid "Run the following SQL to fix the database:"
-msgstr "Käytä tätä CSV-profiilia: "
+msgstr "Aja seuraava SQL korjataksesi tietokannan:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:816
 #, c-format
@@ -21486,7 +21486,7 @@ msgstr "Kohan julkaisutiimi"
 #. %3$s:  kohaCodename | html 
 #. %4$s:  END 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:835
-#, fuzzy, c-format
+#, c-format
 msgid "Koha %s%s(%s)%s release team"
 msgstr "Kohan %s%s (%s)%s julkaisutiimi"
 
@@ -23118,7 +23118,7 @@ msgstr "Yhteensä käytettävissä"
 #. %4$s:  END 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/acqui-home.tt:133
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/aqbudgets.tt:189
-#, fuzzy, c-format
+#, c-format
 msgid "Budget %s [id=%s]%s(inactive)%s"
 msgstr "Budjetti %s [id=%s]%s (pois käytöstä)%s"
 
@@ -23168,9 +23168,9 @@ msgstr "Varoitus: Ylität %s%% tilistäsi."
 #. %3$s:  currency | html 
 #. %4$s:  END 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/addorder.tt:36
-#, fuzzy, c-format
+#, c-format
 msgid "Warning! You will exceed maximum limit (%s%s%s%s) for your fund."
-msgstr "Varoitus: Ylität asetetun rajan (%s%s %s%s) tilistäsi."
+msgstr "Varoitus: Ylität tilillesi asetetun ylärajan (%s%s %s%s)."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/addorder.tt:38
 #, c-format
@@ -23863,7 +23863,7 @@ msgstr "VIRHE! - %s"
 #. %3$s:  basketname | html 
 #. %4$s:  basketno | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/basket.tt:307
-#, fuzzy, c-format
+#, c-format
 msgid "%sNew%sBasket %s (%s) for "
 msgstr "%sUusi %sTilauskori %s (%s) kirjastolle "
 
@@ -24313,7 +24313,7 @@ msgstr "Yhteensä (%s)"
 #. %7$s:  ELSIF books_loo.deleted_biblio 
 #. %8$s:  INCLUDE 'biblio-title.inc' biblio=books_loo.deleted_biblio 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/basket.tt:664
-#, fuzzy, c-format
+#, c-format
 msgid "%s %s %s %sby %s%s %s %s "
 msgstr "%s %s %s %s / %s%s %s %s "
 
@@ -24345,7 +24345,7 @@ msgstr "Poistettu bibliografinen tietue, nimekettä ei löydy"
 #. %4$s:  END 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/basket.tt:685
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/parcel.tt:242
-#, fuzzy, c-format
+#, c-format
 msgid "Suggested by: %s%s, %s%s ("
 msgstr "Ehdottaja: %s%s, %s %s ("
 
@@ -24415,7 +24415,7 @@ msgstr ") pvm "
 #. %5$s:  END 
 #. %6$s:  END 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/basket.tt:749
-#, fuzzy, c-format
+#, c-format
 msgid "This order has been claimed %s times. On %s%s%s,%s%s "
 msgstr "Tämä tilaus on reklamoitu %s kertaa. Pvm %s%s%s, %s%s "
 
@@ -24546,7 +24546,7 @@ msgstr "Poista tilaus"
 #. %7$s:  ELSIF order.deleted_biblio 
 #. %8$s:  INCLUDE 'biblio-title.inc' biblio=order.deleted_biblio 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/basket.tt:885
-#, fuzzy, c-format
+#, c-format
 msgid "%s %s %s%sby %s%s %s %s "
 msgstr "%s %s %s%s / %s%s %s %s "
 
@@ -25101,9 +25101,9 @@ msgstr "Ei, älä peruuta (N)"
 #. %2$s:  ELSE 
 #. %3$s:  IF error_order_already_cancelled 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/cancelorder.tt:67
-#, fuzzy, c-format
+#, c-format
 msgid "%s The order has been successfully cancelled %s An error has occurred. %s "
-msgstr "Tilaus on peruutettu %s "
+msgstr "%s Tilaus on peruutettu %s Tapahtui virhe. %s "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/cancelorder.tt:73
 #, c-format
