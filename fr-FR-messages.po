@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Koha 24.12.00.036\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-04-30 03:02+0000\n"
+"POT-Creation-Date: 2025-05-03 03:02+0000\n"
 "PO-Revision-Date: 2025-04-24 03:00+0000\n"
 "Last-Translator: Victor Grousset/tuxayo <victor@tuxayo.net>\n"
 "Language-Team: Koha Translation Team\n"
@@ -4262,10 +4262,10 @@ msgstr "Recherche de rapports dans la base de connaissances Mana"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/parcels.tt:11
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/showorder.tt:7
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/spent.tt:13
-#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:158
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/transferorder.tt:8
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/uncertainprice.tt:15
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/vendor_issues.tt:25
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/vendors.tt:13
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/z3950_search.tt:16
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:26
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/admin-home.tt:9
@@ -5051,7 +5051,6 @@ msgstr "Module optionnel manquant"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/parcels.tt:11
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/showorder.tt:7
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/spent.tt:13
-#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:158
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/transferorder.tt:8
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/uncertainprice.tt:15
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/z3950_search.tt:13
@@ -5141,21 +5140,21 @@ msgstr "Ajouter un panier pour {vendor}"
 msgid "Search for vendor {vendor}"
 msgstr "Recherche du fournisseur {vendor}"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/booksellers.tt:95
-#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/booksellers.tt:98
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/booksellers.tt:69
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/booksellers.tt:72
 msgid "basket"
 msgid_plural "baskets"
 msgstr[0] "panier"
 msgstr[1] "paniers"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/booksellers.tt:102
-#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/booksellers.tt:106
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/booksellers.tt:76
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/booksellers.tt:80
 msgid "subscription"
 msgid_plural "subscriptions"
 msgstr[0] "abonnement"
 msgstr[1] "abonnements"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/booksellers.tt:133
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/booksellers.tt:107
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/transferorder.tt:27
 msgctxt "basket created by"
 msgid "Created by"
@@ -5320,21 +5319,6 @@ msgstr "Détails de la commande"
 msgid "Spent"
 msgstr "Dépensé"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:151
-#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:180
-#, perl-brace-format
-msgid "Modify vendor '{vendor}'"
-msgstr "Modifier le fournisseur '{vendor}'"
-
-#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:153
-msgid "Add vendor"
-msgstr "Ajouter un fournisseur"
-
-#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:156
-#, perl-brace-format
-msgid "Vendor '{vendor}'"
-msgstr "Fournisseur '{vendor}'"
-
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/transferorder.tt:7
 msgid "Transfer order"
 msgstr "Transférer la commande"
@@ -5367,6 +5351,11 @@ msgstr "Confirmer la suppression du problème fournisseur"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/vendor_issues.tt:24
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/vendor_issues.tt:46
 msgid "Vendor issues"
+msgstr "Problèmes fournisseur"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/vendors.tt:12
+#, fuzzy
+msgid "Vendors"
 msgstr "Problèmes fournisseur"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/z3950_search.tt:9
@@ -7326,7 +7315,7 @@ msgstr "Notes de prêt"
 msgid "Checking out to {patron}"
 msgstr "Prêt à {patron}"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:952
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:960
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:166
 #, perl-brace-format
 msgid "Bundle of {count} item"
@@ -7922,49 +7911,49 @@ msgstr "Ajouter un adhérent"
 msgid "Modify patron"
 msgstr "Modifier un adhérent"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:442
-#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:444
-#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:454
+#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:443
+#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:445
+#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:455
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/moremember-brief.tt:51
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/moremember.tt:194
 msgctxt "gender"
 msgid "Other"
 msgstr "Autre"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:920
+#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:921
 msgid "Unknown"
 msgstr "Inconnu"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:923
+#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:924
 msgid "Child"
 msgstr "Enfant"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:925
+#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:926
 msgid "Adult"
 msgstr "Adulte"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:927
+#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:928
 msgid "Staff"
 msgstr "Bibliothécaires"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:929
+#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:930
 msgid "Organization"
 msgstr "Organisation"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:931
+#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:932
 msgid "Professional"
 msgstr "Professionnel"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:933
+#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:934
 msgid "Statistical"
 msgstr "Statistiques"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:1379
+#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:1380
 msgctxt "patron restriction created on"
 msgid "Created"
 msgstr "Créée"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:1962
+#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:1963
 msgid "Add guarantor"
 msgstr "Ajouter un garant"
 
@@ -9535,6 +9524,9 @@ msgstr "Autre :"
 msgid "{renewals_left} of {renewals_allowed} renewals remaining"
 msgstr "Il reste {renewals_left} renouvellements sur {renewals_allowed}"
 
+#~ msgid "Add vendor"
+#~ msgstr "Ajouter un fournisseur"
+
 #~ msgid "Biblioitem number"
 #~ msgstr "Biblionumber"
 
@@ -9574,12 +9566,20 @@ msgstr "Il reste {renewals_left} renouvellements sur {renewals_allowed}"
 #~ msgid "Layouts"
 #~ msgstr "Formats"
 
+#, perl-brace-format
+#~ msgid "Modify vendor '{vendor}'"
+#~ msgstr "Modifier le fournisseur '{vendor}'"
+
 #~ msgctxt "citations"
 #~ msgid "Quotes"
 #~ msgstr "Citations"
 
 #~ msgid "Sub classification"
 #~ msgstr "Sous classification"
+
+#, perl-brace-format
+#~ msgid "Vendor '{vendor}'"
+#~ msgstr "Fournisseur '{vendor}'"
 
 #~ msgid "branchcode"
 #~ msgstr "Site :"

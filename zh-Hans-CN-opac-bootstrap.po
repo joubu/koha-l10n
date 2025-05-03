@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Koha 24.12.00.036\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-04-29 03:02+0000\n"
+"POT-Creation-Date: 2025-05-03 03:02+0000\n"
 "PO-Revision-Date: 2024-09-28 03:01+0000\n"
 "Last-Translator: Atron Chen <atron@customer-support.com.tw>\n"
 "Language-Team: Koha Translation Team\n"
@@ -37,7 +37,7 @@ msgstr "已更新"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/account-table.inc:13
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-readingrecord.tt:113
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:771
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:777
 #, c-format
 msgid "Type"
 msgstr "类型"
@@ -578,12 +578,18 @@ msgstr "无"
 msgid "%s %s %s No title %s %s %s %s,%s %s %s %s %s %s %s %s %s %s %s %s %s %s %s "
 msgstr "%s %s %s 无题名 %s %s%s,%s %s %s %s %s %s %s %s %s %s %s %s %s %s %s "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/biblio-title.inc:9
+#. %1$s: - PROCESS 'show-biblio-title' -
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/biblio-title.inc:5
+#, fuzzy, c-format
+msgid "(Deleted bibliographic record) %s"
+msgstr "无书目记录"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/biblio-title.inc:11
 #, c-format
 msgid "No bibliographic record"
 msgstr "无书目记录"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/biblio-title.inc:11
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/biblio-title.inc:13
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/js-biblio-format.inc:2
 #, c-format
 msgid "No title"
@@ -965,7 +971,7 @@ msgid "Pending for next available item of item type '%s'"
 msgstr "等待下个可取得的馆藏 '%s'"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:155
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:156
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:161
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:986
 #, c-format
 msgid "Pending"
@@ -1574,9 +1580,8 @@ msgstr "虚拟书架"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-downloadshelf.tt:21
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:115
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:119
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:732
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:736
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:765
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:741
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:771
 #, c-format
 msgid "Public lists"
 msgstr "公开虚拟书架"
@@ -1592,9 +1597,8 @@ msgstr "检视全部"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-downloadshelf.tt:23
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:105
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:109
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:722
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:726
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:763
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:729
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:769
 #, c-format
 msgid "Your lists"
 msgstr "您的虚拟书架"
@@ -1608,7 +1612,7 @@ msgstr "无私人虚拟书架"
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/result-batch-controls.inc:62
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:238
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:571
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:751
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:757
 #, c-format
 msgid "New list"
 msgstr "新增虚拟书架"
@@ -1799,7 +1803,7 @@ msgstr "群组"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-advsearch.tt:505
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-browse.tt:87
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1241
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:182
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:187
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-readingrecord.tt:224
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-search-history.tt:96
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-search-history.tt:147
@@ -3686,7 +3690,7 @@ msgstr "bib"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/ilsdi.tt:177
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/ilsdi.tt:185
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:781
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:787
 #, c-format
 msgid "item"
 msgstr "馆藏"
@@ -4592,7 +4596,7 @@ msgstr "类型："
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-addbybiblionumber.tt:103
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:657
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:659
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:784
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:790
 #, c-format
 msgid "Private"
 msgstr "私人"
@@ -4600,7 +4604,7 @@ msgstr "私人"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-addbybiblionumber.tt:105
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:662
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:664
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:786
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:792
 #, c-format
 msgid "Public"
 msgstr "公开"
@@ -5911,7 +5915,7 @@ msgstr "在: %s "
 #. SCRIPT
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-basket.tt:419
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:547
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:878
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:884
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:251
 msgid "No item was selected"
 msgstr "未选定馆藏"
@@ -5920,7 +5924,7 @@ msgstr "未选定馆藏"
 #. SCRIPT
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-basket.tt:419
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1590
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:878
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:884
 msgid "No tag was specified."
 msgstr "未指定标签。"
 
@@ -6711,7 +6715,7 @@ msgid "Your comment (preview, pending approval)"
 msgstr "您的评论(待审核)"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:872
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:797
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:803
 #, c-format
 msgid "Edit"
 msgstr "编辑"
@@ -6840,7 +6844,7 @@ msgid "by"
 msgstr "著者"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1172
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:804
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:810
 #, c-format
 msgid "Share"
 msgstr "共享"
@@ -7317,30 +7321,30 @@ msgstr "取消日期"
 msgid "Requested item type"
 msgstr "要求特定馆藏类型。"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:135
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:140
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:326
 #, c-format
 msgid "Any item type"
 msgstr "任何馆藏类型"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:141
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:146
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:81
 #, c-format
 msgid "Fulfilled"
 msgstr "已履行"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:143
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:151
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:148
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:156
 #, c-format
 msgid "Cancelled"
 msgstr "已取消"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:149
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:154
 #, c-format
 msgid "Waiting"
 msgstr "等待"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:154
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:159
 #, c-format
 msgid "In transit"
 msgstr "运输中"
@@ -8220,6 +8224,11 @@ msgstr "代名词:"
 #, c-format
 msgid "Other names:"
 msgstr "其他名称："
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:476
+#, c-format
+msgid "Gender:"
+msgstr ""
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:477
 #, c-format
@@ -10120,7 +10129,6 @@ msgstr "预约"
 msgid "No article requests can be made for this record. "
 msgstr "此记录不能请求论文。 "
 
-#. For the first occurrence,
 #. SCRIPT
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:258
 msgid "Please fill in at least one field."
@@ -10131,7 +10139,6 @@ msgstr "请至少填写一个字段。"
 msgid "Please select a specific item for this article request."
 msgstr "请指定此请求论文的馆藏。"
 
-#. For the first occurrence,
 #. SCRIPT
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:258
 msgid "The following fields are required and not filled in: "
@@ -10743,7 +10750,7 @@ msgid "suggestions"
 msgstr "建议"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:182
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:878
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:884
 #, c-format
 msgid "Sort"
 msgstr "排序"
@@ -11874,123 +11881,123 @@ msgstr "新增拥有者: "
 
 #. INPUT type=submit
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:710
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:812
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:818
 #, c-format
 msgid "Transfer"
 msgstr "转移"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:755
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:847
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:761
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:853
 #, c-format
 msgid "Log in to create a new list"
 msgstr "登入以新增清单"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:769
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:775
 #, c-format
 msgid "List name"
 msgstr "虚拟书架名称"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:770
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:776
 #, c-format
 msgid "Contents"
 msgstr "内容"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:772
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:778
 #, c-format
 msgid "Modification date"
 msgstr "修改日期"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:781
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:787
 #, c-format
 msgid "Empty"
 msgstr "空的"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:781
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:787
 #, c-format
 msgid "items"
 msgstr "馆藏"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:784
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:790
 #, c-format
 msgid "Shared"
 msgstr "共享"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:823
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:829
 #, c-format
 msgid "Remove share"
 msgstr "移除共享"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:836
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:842
 #, c-format
 msgid "No public lists."
 msgstr "无公共虚拟书架。"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:838
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:844
 #, c-format
 msgid "No private lists."
 msgstr "无私人虚拟书架。"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:878
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:884
 msgid "Are you sure you want to delete this list?"
 msgstr "确定删除此虚拟书架吗？"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:878
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:884
 msgid "Are you sure you want to remove sharing? You will no longer have access to the list."
 msgstr "您确定要移除共享吗？您将无法访问此清单。"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:878
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:884
 msgid "Are you sure you want to remove these items from the list?"
 msgstr "您确定要从虚拟书架移除这些馆藏吗？"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:878
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:884
 msgid "Are you sure you want to remove this item from the list?"
 msgstr "确定删除这个虚拟书架里的馆藏吗？"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:878
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:884
 msgid "Items on this list:"
 msgstr "在此列表的对象"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:878
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:884
 msgid "No, do not delete"
 msgstr "不，不要删除"
 
 #. For the first occurrence,
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:878
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:884
 #, fuzzy
 msgid "No, do not remove from list"
 msgstr "不，不要删除"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:878
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:884
 msgid "No, do not remove sharing"
 msgstr "不，不要移除分享。"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:878
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:884
 msgid "This list is shared. Other users will lose access to it."
 msgstr "此清单是共享的。其他使用者会失去访问权限。"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:878
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:884
 msgid "Yes, delete"
 msgstr "是的，删除"
 
 #. For the first occurrence,
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:878
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:884
 #, fuzzy
 msgid "Yes, remove from list"
 msgstr "从虚拟书架移除"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:878
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:884
 msgid "Yes, remove sharing"
 msgstr "是的，移除共享"
 

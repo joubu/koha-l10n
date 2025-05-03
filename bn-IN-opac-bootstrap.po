@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Koha 24.12.00.036\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-04-29 03:02+0000\n"
+"POT-Creation-Date: 2025-05-03 03:02+0000\n"
 "PO-Revision-Date: 2022-05-01 08:28-0300\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Koha Translation Team\n"
@@ -36,7 +36,7 @@ msgstr "আপডেট করুন"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/account-table.inc:13
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-readingrecord.tt:113
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:771
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:777
 #, c-format
 msgid "Type"
 msgstr "বিষয়বস্ত/টাইপ"
@@ -580,12 +580,18 @@ msgstr "কোনটিই নয়"
 msgid "%s %s %s No title %s %s %s %s,%s %s %s %s %s %s %s %s %s %s %s %s %s %s %s "
 msgstr "%s %s %s কোনো শিরোনাম নেই %s %s%s,%s %s %s %s %s %s %s %s %s %s %s %s %s %s %s "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/biblio-title.inc:9
+#. %1$s: - PROCESS 'show-biblio-title' -
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/biblio-title.inc:5
+#, fuzzy, c-format
+msgid "(Deleted bibliographic record) %s"
+msgstr "HarvestBibliographicRecords "
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/biblio-title.inc:11
 #, fuzzy, c-format
 msgid "No bibliographic record"
 msgstr "HarvestBibliographicRecords "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/biblio-title.inc:11
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/biblio-title.inc:13
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/js-biblio-format.inc:2
 #, fuzzy, c-format
 msgid "No title"
@@ -972,7 +978,7 @@ msgid "Pending for next available item of item type '%s'"
 msgstr ""
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:155
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:156
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:161
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:986
 #, fuzzy, c-format
 msgid "Pending"
@@ -1583,9 +1589,8 @@ msgstr "তালিকা"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-downloadshelf.tt:21
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:115
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:119
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:732
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:736
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:765
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:741
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:771
 #, fuzzy, c-format
 msgid "Public lists"
 msgstr "পাবলিক লিস্ট নেই "
@@ -1601,9 +1606,8 @@ msgstr "সব দেখ"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-downloadshelf.tt:23
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:105
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:109
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:722
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:726
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:763
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:729
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:769
 #, fuzzy, c-format
 msgid "Your lists"
 msgstr "আপনার তালিকা"
@@ -1617,7 +1621,7 @@ msgstr "পাবলিক লিস্ট নেই "
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/result-batch-controls.inc:62
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:238
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:571
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:751
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:757
 #, fuzzy, c-format
 msgid "New list"
 msgstr "[ নতুন তালিকা ]"
@@ -1812,7 +1816,7 @@ msgstr "গ্রুপ"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-advsearch.tt:505
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-browse.tt:87
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1241
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:182
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:187
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-readingrecord.tt:224
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-search-history.tt:96
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-search-history.tt:147
@@ -3722,7 +3726,7 @@ msgstr "বিব"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/ilsdi.tt:177
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/ilsdi.tt:185
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:781
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:787
 #, fuzzy, c-format
 msgid "item"
 msgstr "আইটেম_আইডি"
@@ -4632,7 +4636,7 @@ msgstr "শ্রেণী বিভাগ"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-addbybiblionumber.tt:103
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:657
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:659
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:784
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:790
 #, c-format
 msgid "Private"
 msgstr "ব্যক্তিগত"
@@ -4640,7 +4644,7 @@ msgstr "ব্যক্তিগত"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-addbybiblionumber.tt:105
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:662
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:664
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:786
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:792
 #, c-format
 msgid "Public"
 msgstr "প্রকাশ্য"
@@ -5955,7 +5959,7 @@ msgstr "আই এস বি এন:"
 #. SCRIPT
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-basket.tt:419
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:547
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:878
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:884
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:251
 #, fuzzy
 msgid "No item was selected"
@@ -5965,7 +5969,7 @@ msgstr "কোনো পরামর্শ বাছাই করা হয় ন�
 #. SCRIPT
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-basket.tt:419
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1590
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:878
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:884
 #, fuzzy
 msgid "No tag was specified."
 msgstr " উপাদান নির্দিষ্টকরণ"
@@ -6769,7 +6773,7 @@ msgid "Your comment (preview, pending approval)"
 msgstr "আপনার মতামত (প্রিভিউ, অনিষ্পন্ন অনুমোদন)"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:872
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:797
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:803
 #, c-format
 msgid "Edit"
 msgstr "সংশোধন"
@@ -6900,7 +6904,7 @@ msgid "by"
 msgstr "দ্বারা"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1172
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:804
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:810
 #, c-format
 msgid "Share"
 msgstr "শেয়ার"
@@ -7384,30 +7388,30 @@ msgstr "লেনদেনের তারিখ"
 msgid "Requested item type"
 msgstr "যে কোন ধরণের উপাদান"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:135
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:140
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:326
 #, fuzzy, c-format
 msgid "Any item type"
 msgstr "যে কোন টি"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:141
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:146
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:81
 #, c-format
 msgid "Fulfilled"
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:143
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:151
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:148
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:156
 #, fuzzy, c-format
 msgid "Cancelled"
 msgstr "বাতিল"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:149
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:154
 #, fuzzy, c-format
 msgid "Waiting"
 msgstr "অপেক্ষমাণ"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:154
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:159
 #, fuzzy, c-format
 msgid "In transit"
 msgstr "%s টি পরিবহনাধীন অবস্থায় আছে "
@@ -8289,6 +8293,11 @@ msgstr ""
 #, fuzzy, c-format
 msgid "Other names:"
 msgstr "ইউজারনেম:"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:476
+#, c-format
+msgid "Gender:"
+msgstr ""
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:477
 #, fuzzy, c-format
@@ -10205,7 +10214,6 @@ msgstr "জায়গাসমূহ"
 msgid "No article requests can be made for this record. "
 msgstr "এই রেকর্ডের জন্য কপির অনুরোধ করা যাবে না।"
 
-#. For the first occurrence,
 #. SCRIPT
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:258
 #, fuzzy
@@ -10217,7 +10225,6 @@ msgstr "এই উইন্ডোটি বন্ধ করুন"
 msgid "Please select a specific item for this article request."
 msgstr ""
 
-#. For the first occurrence,
 #. SCRIPT
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:258
 msgid "The following fields are required and not filled in: "
@@ -10836,7 +10843,7 @@ msgid "suggestions"
 msgstr "পরামর্শ গুলি"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:182
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:878
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:884
 #, fuzzy, c-format
 msgid "Sort"
 msgstr "সাজান"
@@ -11975,129 +11982,129 @@ msgstr ""
 
 #. INPUT type=submit
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:710
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:812
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:818
 #, c-format
 msgid "Transfer"
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:755
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:847
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:761
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:853
 #, fuzzy, c-format
 msgid "Log in to create a new list"
 msgstr "আপনার নিজস্ব তালিকা তৈরি করতে লগ-ইন করুন"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:769
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:775
 #, fuzzy, c-format
 msgid "List name"
 msgstr "প্রথম নাম"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:770
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:776
 #, c-format
 msgid "Contents"
 msgstr "বিষয়বস্তু"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:772
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:778
 #, fuzzy, c-format
 msgid "Modification date"
 msgstr "লেনদেনের তারিখ"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:781
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:787
 #, c-format
 msgid "Empty"
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:781
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:787
 #, fuzzy, c-format
 msgid "items"
 msgstr "আইটেম_আইডি"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:784
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:790
 #, fuzzy, c-format
 msgid "Shared"
 msgstr "শেয়ার"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:823
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:829
 #, fuzzy, c-format
 msgid "Remove share"
 msgstr "শেয়ার বন্ধ "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:836
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:842
 #, fuzzy, c-format
 msgid "No public lists."
 msgstr "পাবলিক লিস্ট নেই "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:838
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:844
 #, fuzzy, c-format
 msgid "No private lists."
 msgstr "পাবলিক লিস্ট নেই "
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:878
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:884
 #, fuzzy
 msgid "Are you sure you want to delete this list?"
 msgstr "আপনি কি নিশ্চিত যে আপনি হোল্ড বাদ দিতে চান?"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:878
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:884
 #, fuzzy
 msgid "Are you sure you want to remove sharing? You will no longer have access to the list."
 msgstr "আপনি কি নিশ্চিত যে আপনি নির্বাচিত আইটেমগুলি লিস্ট থেকে বাদ দিতে চান?"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:878
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:884
 msgid "Are you sure you want to remove these items from the list?"
 msgstr "আপনি কি নিশ্চিত যে আপনি নির্বাচিত আইটেমগুলি লিস্ট থেকে বাদ দিতে চান?"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:878
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:884
 msgid "Are you sure you want to remove this item from the list?"
 msgstr "আপনি কি নিশ্চিত যে আপনি নির্বাচিত আইটেমটি লিস্ট থেকে বাদ দিতে চান?"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:878
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:884
 #, fuzzy
 msgid "Items on this list:"
 msgstr "তালিকা থেকে অপসারণ করুন"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:878
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:884
 #, fuzzy
 msgid "No, do not delete"
 msgstr "মুছে ফেলার জন্য কোনো পাঠ্য ইতিহাস নেই"
 
 #. For the first occurrence,
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:878
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:884
 #, fuzzy
 msgid "No, do not remove from list"
 msgstr "মুছে ফেলার জন্য কোনো পাঠ্য ইতিহাস নেই"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:878
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:884
 #, fuzzy
 msgid "No, do not remove sharing"
 msgstr ", আপনি স্থগিত রাখতে পারবেন না ।"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:878
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:884
 msgid "This list is shared. Other users will lose access to it."
 msgstr ""
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:878
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:884
 #, fuzzy
 msgid "Yes, delete"
 msgstr "ক্রয়ের পরামর্শ"
 
 #. For the first occurrence,
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:878
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:884
 #, fuzzy
 msgid "Yes, remove from list"
 msgstr "অপসারণ ফ্যাসেট %s"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:878
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:884
 #, fuzzy
 msgid "Yes, remove sharing"
 msgstr "শেয়ার বন্ধ "

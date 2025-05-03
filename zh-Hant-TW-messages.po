@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Koha 24.12.00.036\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-04-30 03:02+0000\n"
+"POT-Creation-Date: 2025-05-03 03:02+0000\n"
 "PO-Revision-Date: 2025-04-14 03:00+0000\n"
 "Last-Translator: Frank Chou <frank@sris.com.tw>\n"
 "Language-Team: Koha Translation Team\n"
@@ -4262,10 +4262,10 @@ msgstr "Mana 知識庫報告搜尋"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/parcels.tt:11
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/showorder.tt:7
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/spent.tt:13
-#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:158
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/transferorder.tt:8
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/uncertainprice.tt:15
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/vendor_issues.tt:25
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/vendors.tt:13
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/z3950_search.tt:16
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/additional-fields.tt:26
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/admin-home.tt:9
@@ -5050,7 +5050,6 @@ msgstr "缺少可選模組"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/parcels.tt:11
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/showorder.tt:7
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/spent.tt:13
-#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:158
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/transferorder.tt:8
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/uncertainprice.tt:15
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/z3950_search.tt:13
@@ -5140,19 +5139,19 @@ msgstr "將採購籃加入{vendor}"
 msgid "Search for vendor {vendor}"
 msgstr "搜尋供應商 {vendor}"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/booksellers.tt:95
-#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/booksellers.tt:98
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/booksellers.tt:69
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/booksellers.tt:72
 msgid "basket"
 msgid_plural "baskets"
 msgstr[0] "採購單"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/booksellers.tt:102
-#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/booksellers.tt:106
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/booksellers.tt:76
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/booksellers.tt:80
 msgid "subscription"
 msgid_plural "subscriptions"
 msgstr[0] "訂閱"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/booksellers.tt:133
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/booksellers.tt:107
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/transferorder.tt:27
 msgctxt "basket created by"
 msgid "Created by"
@@ -5318,21 +5317,6 @@ msgstr "訂單詳情"
 msgid "Spent"
 msgstr "廢酸"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:151
-#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:180
-#, perl-brace-format
-msgid "Modify vendor '{vendor}'"
-msgstr "修改供應商 '{vendor}'"
-
-#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:153
-msgid "Add vendor"
-msgstr "新增供應商"
-
-#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/supplier.tt:156
-#, perl-brace-format
-msgid "Vendor '{vendor}'"
-msgstr "供應商 '{vendor}'"
-
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/transferorder.tt:7
 msgid "Transfer order"
 msgstr "轉帳單"
@@ -5365,6 +5349,11 @@ msgstr "確認刪除供應商問題"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/vendor_issues.tt:24
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/vendor_issues.tt:46
 msgid "Vendor issues"
+msgstr "供應商問題"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/vendors.tt:12
+#, fuzzy
+msgid "Vendors"
 msgstr "供應商問題"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/z3950_search.tt:9
@@ -7320,7 +7309,7 @@ msgstr "借出說明"
 msgid "Checking out to {patron}"
 msgstr "借出至 {patron}"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:952
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:960
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:166
 #, perl-brace-format
 msgid "Bundle of {count} item"
@@ -7913,49 +7902,49 @@ msgstr "新增讀者"
 msgid "Modify patron"
 msgstr "修改讀者"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:442
-#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:444
-#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:454
+#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:443
+#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:445
+#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:455
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/moremember-brief.tt:51
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/moremember.tt:194
 msgctxt "gender"
 msgid "Other"
 msgstr "其他"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:920
+#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:921
 msgid "Unknown"
 msgstr "未知的"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:923
+#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:924
 msgid "Child"
 msgstr "孩童"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:925
+#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:926
 msgid "Adult"
 msgstr "成人"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:927
+#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:928
 msgid "Staff"
 msgstr "館員"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:929
+#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:930
 msgid "Organization"
 msgstr "組織"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:931
+#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:932
 msgid "Professional"
 msgstr "專業的"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:933
+#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:934
 msgid "Statistical"
 msgstr "統計"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:1379
+#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:1380
 msgctxt "patron restriction created on"
 msgid "Created"
 msgstr "已建立"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:1962
+#: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:1963
 msgid "Add guarantor"
 msgstr "新增保證人"
 
@@ -9520,6 +9509,9 @@ msgstr "其他:"
 msgid "{renewals_left} of {renewals_allowed} renewals remaining"
 msgstr "{renewals_left} 剩餘的 {renewals_allowed} 續借次數"
 
+#~ msgid "Add vendor"
+#~ msgstr "新增供應商"
+
 #~ msgid "Biblioitem number"
 #~ msgstr "書目館藏號"
 
@@ -9557,6 +9549,10 @@ msgstr "{renewals_left} 剩餘的 {renewals_allowed} 續借次數"
 #~ msgid "Layouts"
 #~ msgstr "布局"
 
+#, perl-brace-format
+#~ msgid "Modify vendor '{vendor}'"
+#~ msgstr "修改供應商 '{vendor}'"
+
 #, fuzzy
 #~ msgctxt "citations"
 #~ msgid "Quotes"
@@ -9564,6 +9560,10 @@ msgstr "{renewals_left} 剩餘的 {renewals_allowed} 續借次數"
 
 #~ msgid "Sub classification"
 #~ msgstr "次分類法"
+
+#, perl-brace-format
+#~ msgid "Vendor '{vendor}'"
+#~ msgstr "供應商 '{vendor}'"
 
 #~ msgid "branchcode"
 #~ msgstr "branchcode 分館代碼"
