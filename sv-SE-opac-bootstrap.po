@@ -1,9 +1,9 @@
 # Compendium of sv.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.12.00.040\n"
+"Project-Id-Version: Koha 24.12.00.041\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-05-09 03:03+0000\n"
+"POT-Creation-Date: 2025-05-10 03:03+0000\n"
 "PO-Revision-Date: 2025-05-10 03:01+0000\n"
 "Last-Translator: \"marie.hedbom\" <marie.hedbom@musikochteaterbiblioteket.se>\n"
 "Language-Team: Koha Translation Team\n"
@@ -752,7 +752,7 @@ msgstr "Reservationer "
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-browse.tt:58
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:67
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:93
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:145
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:147
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-readingrecord.tt:115
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:36
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:323
@@ -804,7 +804,7 @@ msgstr "Köplats"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1316
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-full-serial-issues.tt:136
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:104
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:148
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:150
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:40
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:428
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:867
@@ -815,8 +815,8 @@ msgid "Status"
 msgstr "Status"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:29
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:179
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:186
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:183
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:190
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:1059
 #, c-format
 msgid "Suspend"
@@ -892,9 +892,9 @@ msgstr "Spara"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1242
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-downloadcart.tt:28
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-downloadshelf.tt:72
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:234
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:308
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:350
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:236
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:310
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:352
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-issue-note.tt:55
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:336
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-passwd.tt:95
@@ -913,8 +913,8 @@ msgstr "Spara"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:908
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:1005
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sci/sci-main.tt:167
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:658
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:663
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:668
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:673
 #, c-format
 msgid "Cancel"
 msgstr "Avbryt"
@@ -956,51 +956,52 @@ msgstr "Under transport från %s sedan"
 msgid "Item in processing"
 msgstr "Exemplar bearbetas"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:150
+#. %1$s:  HOLD.suspend_until | $KohaDates 
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:151
+#, fuzzy, c-format
+msgid "Suspended until %s"
+msgstr "Pausa tills:"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:153
 #, c-format
 msgid "Suspended"
 msgstr "Pausad"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:150
-#, c-format
-msgid "until"
-msgstr "tills"
-
 #. %1$s:  ItemTypes.GetDescription( HOLD.itemtype ) | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:153
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:157
 #, c-format
 msgid "Pending for next available item of item type '%s'"
 msgstr "Väntar på nästa tillgängliga exemplar av exemplartypen '%s'"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:155
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:159
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:161
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:986
 #, c-format
 msgid "Pending"
 msgstr "Väntande"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:168
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:172
 #, c-format
 msgid "Resume"
 msgstr "Återuppta"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:230
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:234
 #, c-format
 msgid "Suspend all holds"
 msgstr "Pausa alla reservationer"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:234
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:238
 #, c-format
 msgid "until "
 msgstr "tills "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:236
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:240
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:1056
 #, c-format
 msgid "Clear date to suspend indefinitely"
 msgstr "Lämna tomt för att pausa utan slutdatum"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:245
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:249
 #, c-format
 msgid "Resume all suspended holds"
 msgstr "Återuppta alla pausade reservationer"
@@ -1038,7 +1039,7 @@ msgstr "Källa"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-browse.tt:56
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:68
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:94
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:144
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:146
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-readingrecord.tt:116
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:311
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:631
@@ -1658,7 +1659,7 @@ msgstr "Logga ut"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth.tt:59
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:920
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reset-password.tt:51
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:316
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:326
 #, c-format
 msgid "Log in to your account"
 msgstr "Logga in på ditt konto"
@@ -1811,7 +1812,7 @@ msgstr "Grupper"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-search-history.tt:246
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-search-history.tt:295
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:1082
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:398
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:408
 #, c-format
 msgid "Search"
 msgstr "Sök"
@@ -1959,7 +1960,7 @@ msgstr "Om du inte har ett externt konto, men har ett lokalt konto, kan du änd�
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1039
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-registration-confirmation.tt:72
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-registration-confirmation.tt:117
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:326
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:336
 #, c-format
 msgid "Password:"
 msgstr "Lösenord:"
@@ -1969,7 +1970,7 @@ msgstr "Lösenord:"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth.tt:260
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:201
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-registration-confirmation.tt:124
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:332
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:342
 #, c-format
 msgid "Log in"
 msgstr "Logga in"
@@ -2035,7 +2036,7 @@ msgid "Report a concern"
 msgstr "Rapportera ett problem"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/modals/catalog_concern.inc:16
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:542
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:552
 #, c-format
 msgid "Title: "
 msgstr "Titel: "
@@ -2086,13 +2087,13 @@ msgstr "utlånade exemplar"
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/modals/checkout.inc:34
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-topissues.inc:69
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-authorities-home.tt:92
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:307
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:309
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1193
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-password-recovery.tt:146
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-password-recovery.tt:176
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reportproblem.tt:102
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:110
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:345
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:355
 #, c-format
 msgid "Submit"
 msgstr "Skicka"
@@ -3171,7 +3172,7 @@ msgstr "Begär borttagning"
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/usermenu.inc:69
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:35
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:56
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:115
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:117
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:18
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:27
 #, c-format
@@ -5218,7 +5219,7 @@ msgstr "Vill du få ett e-postmeddelande när det kommer ett nytt nummer för de
 #. INPUT type=submit
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-alert-subscribe.tt:53
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-alert-subscribe.tt:68
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:89
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:91
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:168
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:170
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:186
@@ -5238,7 +5239,7 @@ msgstr "Ja"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-alert-subscribe.tt:54
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-alert-subscribe.tt:69
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:90
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:92
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:166
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:184
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-privacy.tt:110
@@ -5374,7 +5375,7 @@ msgstr "Kataloginloggning inaktiverad"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth.tt:47
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sci/sci-main.tt:90
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:672
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:682
 #, c-format
 msgid "Access denied"
 msgstr "Åtkomst nekad"
@@ -5404,7 +5405,7 @@ msgstr "Du loggar in från en annan IP-adress. Logga in igen."
 #. %1$s:  IF Koha.Preference('FailedLoginAttempts') 
 #. %2$s:  END 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth.tt:79
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:303
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:313
 #, c-format
 msgid "You entered an incorrect username or password. Please try again! But note that passwords are case sensitive. %s Your account will be locked after a fixed number of failed login attempts. %s Please contact a library staff member if you continue to have problems."
 msgstr "Du skrev ett felaktigt användarnamn eller lösenord. Försök igen! Notera att lösenord är skiftlägeskänsliga.%s Ditt konto kommer att låsas efter ett visst antal misslyckade inloggningsförsök. %s Kontakta personalen om problemen kvarstår."
@@ -6048,7 +6049,7 @@ msgstr "Instruktörer:"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:58
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-curbside-pickups.tt:244
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:206
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:208
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:153
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:283
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:287
@@ -6823,7 +6824,7 @@ msgid "See: %s%s%snext biblio%s"
 msgstr "Se: %s%s%snästa biblio%s"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1082
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:107
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:109
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-overdrive-search.tt:79
 #, c-format
 msgid "Next"
@@ -7427,19 +7428,19 @@ msgid "Request updated"
 msgstr "Beställning uppdaterad"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:21
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:149
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:151
 #, c-format
 msgid "Request placed"
 msgstr "Beställning sparad"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:39
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:79
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:81
 #, c-format
 msgid "New interlibrary loan request"
 msgstr "Ny fjärrlånebeställning"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:43
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:157
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:159
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:29
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:31
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:47
@@ -7457,123 +7458,123 @@ msgstr "Fjärrlån - ansvarsfriskrivning"
 msgid "Confirm request"
 msgstr "Bekräfta beställning"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:75
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:77
 #, c-format
 msgid "ILL module configuration problem. Contact your administrator."
 msgstr "Konfigurationsproblem med fjärrlånemodulen. Kontakta din administratör."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:96
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:98
 #, c-format
 msgid "Backends"
 msgstr "Backends"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:98
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:100
 #, c-format
 msgid "Provider:"
 msgstr "Leverantör:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:121
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:124
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:133
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:123
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:126
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:135
 #, c-format
 msgid "Create a new request "
 msgstr "Skapa en ny begäran "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:140
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:142
 #, c-format
 msgid "Requests"
 msgstr "Beställningar"
 
 # opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:115 Betyder att det handlar om InterLibraryLoans
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:143
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:145
 #, c-format
 msgid "Request ID"
 msgstr "Beställningsnr"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:146
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:148
 #, c-format
 msgid "Requested from"
 msgstr "Beställd från"
 
 # Det är vilken typ av material= artikel eller bok som fjärrlånas
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:147
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:149
 #, c-format
 msgid "Request type"
 msgstr "Typ av fjärrlånebeställning"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:150
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:152
 #, c-format
 msgid "Last updated"
 msgstr "Senast uppdaterad"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:163
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:165
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:50
 #, c-format
 msgid "Details from library"
 msgstr "Detaljer från biblioteket"
 
 # "Typ av förfrågan"?
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:167
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:169
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:54
 #, c-format
 msgid "Request ID:"
 msgstr "Beställningsnr:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:171
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:173
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:58
 #, c-format
 msgid "Requested from:"
 msgstr "Beställd från:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:176
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:178
 #, c-format
 msgid "Requested item:"
 msgstr "Beställt exemplar:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:177
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:179
 #, c-format
 msgid "View the requested item"
 msgstr "Se reserverat exemplar"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:181
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:183
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:62
 #, c-format
 msgid "Collection library:"
 msgstr "Samlingsbibliotek:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:185
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:187
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:66
 #, c-format
 msgid "Status:"
 msgstr "Status:"
 
 # "Typ av förfrågan"?
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:194
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:196
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:70
 #, c-format
 msgid "Request type:"
 msgstr "Materialtyp:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:195
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:197
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:71
 #, c-format
 msgid "N/A"
 msgstr "Ej tillgänglig"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:198
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:200
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:74
 #, c-format
 msgid "Request placed:"
 msgstr "Beställning sparad:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:202
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:204
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:78
 #, c-format
 msgid "Last updated:"
 msgstr "Senast uppdaterad:"
 
 #. %1$s:  request.backend | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:216
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:218
 #, c-format
 msgid "Details from %s"
 msgstr "Detaljer från %s"
@@ -7582,65 +7583,65 @@ msgstr "Detaljer från %s"
 #. %2$s:  meta.value | html 
 #. %3$s:  ELSE 
 #. %4$s:  END 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:220
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:222
 #, c-format
 msgid "%s%s%sN/A%s"
 msgstr "%s%s%sN/A%s"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:230
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:232
 #, c-format
 msgid "Request cancellation"
 msgstr "Avbryt beställning"
 
 #. INPUT type=submit
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:232
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:234
 msgid "Submit modifications"
 msgstr "Spara ändringar"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:239
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:241
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:33
 #, c-format
 msgid "Interlibrary loan item availability"
 msgstr "Fjärrlånstillgänglighet"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:244
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:246
 #, c-format
 msgid "Displaying availability results"
 msgstr "Visa tillgängliga resultat"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:260
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:262
 #, c-format
 msgid "If you can't find what you are looking for, you can "
 msgstr "Om du inte hittar vad du sökte efter så kan du "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:262
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:264
 #, c-format
 msgid "continue creating your request"
 msgstr "fortsätt skapa din beställning"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:262
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:264
 #, c-format
 msgid "or "
 msgstr "eller "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:263
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:265
 #, c-format
 msgid "cancel your request"
 msgstr "Avbryt begäran"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:273
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:275
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:35
 #, c-format
 msgid "ILL request disclaimer"
 msgstr "Fjärrlån - ansvarsfriskrivning"
 
 # Det är vilken typ av material= artikel eller bok som fjärrlånas
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:313
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:315
 #, c-format
 msgid "Request history check"
 msgstr "Kontroll av lånehistorik"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:319
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:321
 #, c-format
 msgid "You have requested this interlibrary loan before:"
 msgstr "Du har redan beställt det här fjärrlånet tidigare:"
@@ -7649,17 +7650,17 @@ msgstr "Du har redan beställt det här fjärrlånet tidigare:"
 #. %2$s:  matching_request_for_patron.illrequest_id | html 
 #. %3$s:  matching_request_for_patron.capabilities.$matching_req_status.name | html 
 #. %4$s:  matching_request_for_patron.placed | $KohaDates 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:326
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:328
 #, c-format
 msgid "Request %s%s (%s) on %s"
 msgstr "Beställ %s%s (%s) den %s"
 
 #. INPUT type=submit
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:349
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:351
 msgid "Submit anyway"
 msgstr "Skicka ändå"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:355
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:357
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:37
 #, c-format
 msgid "Confirming request"
@@ -9077,7 +9078,7 @@ msgid "Forgotten password recovery"
 msgstr "Återställning av glömt lösenord"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-password-recovery.tt:77
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:596
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:606
 #, c-format
 msgid "Error"
 msgstr "Fel"
@@ -12897,7 +12898,7 @@ msgid "You have renewed this item the maximum number of times allowed."
 msgstr "Du har nått gränsen för max antal omlån för detta exemplar."
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:146
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:233
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:236
 #, c-format
 msgid "You have renewed this item the maximum number of consecutive times without it being seen by the library."
 msgstr "Du har nått gränsen för max antal omlån för detta exemplar."
@@ -12908,7 +12909,7 @@ msgid "It is too soon after the checkout date for this item to be renewed."
 msgstr "Du kan inte låna om exemplaret ännu."
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:150
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:563
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:573
 #, c-format
 msgid "This item is on hold for another patron."
 msgstr "Exemplaret är reserverat för en annan låntagare."
@@ -13110,15 +13111,15 @@ msgstr "Återlämnas"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:740
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:816
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:184
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:634
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:646
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:644
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:656
 #, c-format
 msgid "Renew"
 msgstr "Låna om"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:356
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:743
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:186
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:189
 #, c-format
 msgid "Fines"
 msgstr "Avgifter"
@@ -13649,7 +13650,7 @@ msgid "Sorry, this self check-in station has lost authentication. Please contact
 msgstr "Den här självbetjäningsstationen har tappat autentiseringen. Kontakta administratören för att lösa problemet."
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sci/sci-main.tt:96
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:681
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:691
 #, c-format
 msgid "Session lost"
 msgstr "Session avbruten"
@@ -13692,6 +13693,7 @@ msgid "Barcodes"
 msgstr "Streckkoder"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sci/sci-main.tt:166
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:186
 #, c-format
 msgid "Check in"
 msgstr "Återlämna"
@@ -13807,8 +13809,8 @@ msgstr "Självutlåning &rsaquo; %s%s%sKoha %s"
 #. For the first occurrence,
 #. %1$s:  LibraryName | html 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:76
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:296
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:377
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:306
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:387
 #, c-format
 msgid "%s Self checkout system"
 msgstr "%s Självutlåningsautomat"
@@ -13885,253 +13887,254 @@ msgstr "Utlånad: "
 msgid "Checkouts for %s "
 msgstr "Utlåning för %s "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:202
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:205
 #, c-format
 msgid "NEW"
 msgstr "NY"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:216
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:219
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:252
 #, c-format
 msgid "Issue renews"
 msgstr "Exemplaret omlånat"
 
 #. INPUT type=submit name=confirm  
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:225
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:227
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:641
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:653
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:228
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:230
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:651
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:663
 #, c-format
 msgid "Renew item"
 msgstr "Låna om exemplar"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:231
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:234
 #, c-format
 msgid "This is a on-site checkout, it cannot be renewed."
 msgstr "Detta är ett lån på plats och kan inte lånas om."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:235
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:238
 #, c-format
 msgid "This item cannot yet be renewed."
 msgstr "Det här exemplaret kan inte lånas om."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:237
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:240
 #, c-format
 msgid "No renewals allowed"
 msgstr "Inga omlån tillåts"
 
-#. INPUT type=submit name=confirm
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:241
-msgid "Check in item"
-msgstr "Lämna tillbaka exemplar"
-
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:248
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:244
 #, c-format
 msgid "This item is scheduled for automatic renewal"
 msgstr "Detta exemplar kommer att lånas om automatiskt"
 
+#. INPUT type=submit name=confirm
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:256
+msgid "Check in item"
+msgstr "Lämna tillbaka exemplar"
+
 #. %1$s:  IF ( ISSUE.charges ) 
 #. %2$s:  ELSE 
 #. %3$s:  END 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:253
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:263
 #, c-format
 msgid "%sYes%sNo%s "
 msgstr "%sJa%sNej%s "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:261
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:271
 #, c-format
 msgid "Show your checkouts"
 msgstr "Visa din utlån"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:264
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:274
 #, c-format
 msgid "You currently have nothing checked out."
 msgstr "Du har inte lånat något."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:274
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:284
 #, c-format
 msgid "You currently have no pending holds."
 msgstr "Du har för närvarande inga väntande reservationer."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:339
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:349
 #, c-format
 msgid "Please enter your card number:"
 msgstr "Ange ditt kortnummer:"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:398
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:408
 msgid "End session"
 msgstr "Avsluta session"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:398
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:408
 msgid "Print receipt and end session"
 msgstr "Skriv ut kvitto och avsluta session"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:398
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:408
 msgid "Would you like to print a receipt?"
 msgstr "Vill du skriva ut ett kvitto?"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:539
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:549
 #, c-format
 msgid "Item cannot be checked out."
 msgstr "Exemplaret kan inte lånas ut."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:540
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:550
 #, c-format
 msgid "Sorry, this item cannot be checked out at this station."
 msgstr "Det går inte att låna exemplaret på den här stationen."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:547
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:557
 #, c-format
 msgid "The system does not recognize this barcode."
 msgstr "Systemet känner inte igen den här streckkoden."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:549
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:559
 #, c-format
 msgid "You have reached the maximum limit of items checked out."
 msgstr "Du har nått maxgränsen för antal utlån."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:551
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:561
 #, c-format
 msgid "This item is checked out to someone else."
 msgstr "Exemplaret är utlånat till någon annan."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:553
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:563
 #, c-format
 msgid "You cannot renew this item again."
 msgstr "Du kan inte låna om det här exemplaret igen."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:555
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:565
 #, c-format
 msgid "This item is not for loan."
 msgstr "Exemplaret lånas inte ut."
 
 #. %1$s:  item.DEBT | $Price with_symbol => 1 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:557
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:567
 #, c-format
 msgid "You owe the library %s and cannot check out."
 msgstr "Du är skyldig biblioteket %s och kan inte låna material."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:559
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:569
 #, c-format
 msgid "This item has been withdrawn from the collection."
 msgstr "Exemplaret har tagits bort från avdelningen."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:561
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:571
 #, c-format
 msgid "This item is restricted."
 msgstr "Exemplaret är begränsat."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:565
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:575
 #, c-format
 msgid "This item belongs to another library."
 msgstr "Exemplaret tillhör ett annat bibliotek."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:567
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:577
 #, c-format
 msgid "Your account has expired."
 msgstr "Kontot är inte längre giltigt."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:569
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:579
 #, c-format
 msgid "Your account has been suspended."
 msgstr "Ditt konto har blivit avstängt."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:571
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:581
 #, c-format
 msgid "This library card has been declared lost."
 msgstr "Ditt lånekort har registrerats som förlorat."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:573
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:583
 #, c-format
 msgid "Your contact information seems to be incomplete."
 msgstr "Din kontaktinformation verkar inte vara komplett."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:575
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:585
 #, c-format
 msgid "Due date is not valid."
 msgstr "Återlämningsdatumet är inte giltigt."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:577
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:587
 #, c-format
 msgid "Item must be checked out at a circulation desk."
 msgstr "Exemplaret måste lånas ut i informationsdisken."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:579
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:589
 #, c-format
 msgid "Please see a member of the library staff."
 msgstr "Kontakta någon ur bibliotekspersonalen."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:585
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:620
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:595
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:630
 #, c-format
 msgid "Return"
 msgstr "Återlämna"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:591
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:627
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:601
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:637
 #, c-format
 msgid "Return this item"
 msgstr "Lämna tillbaka det här exemplaret"
 
 #. INPUT type=submit name=confirm
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:602
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:612
 msgid "Return to account summary"
 msgstr "Tillbaka till kontosammanfattningen"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:611
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:621
 #, c-format
 msgid "Please confirm the checkout:"
 msgstr "Bekräfta lån:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:614
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:624
 #, c-format
 msgid "This item is already checked out to you: "
 msgstr "Det här exemplaret har redan lånats ut till dig: "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:673
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:683
 #, c-format
 msgid "Sorry, this self-checkout station has lost authentication. Please contact the administrator to resolve this problem."
 msgstr "Den här självutlåningsstationen har förlorat inloggningen. Kontakta administratören för att lösa problemet."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:682
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:692
 #, c-format
 msgid "You are accessing self-checkout from a different IP address! please log in again."
 msgstr "Du ansluter till självutlåningen från en annan IP-adress! Logga in igen."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:690
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:700
 #, c-format
 msgid "Record not found"
 msgstr "Posten hittades inte"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:691
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:701
 #, c-format
 msgid "Your userid was not found in the database. Please try again."
 msgstr "Ditt användar-ID saknas i databasen. Försök igen."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:700
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:706
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:710
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:716
 #, c-format
 msgid "Item checked out "
 msgstr "Exemplaret utlånat "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:712
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:722
 #, c-format
 msgid "Item renewed "
 msgstr "Exemplaret omlånat "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:717
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:727
 #, c-format
 msgid "Item not renewed"
 msgstr "Exemplaret har inte lånats om"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:722
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:732
 #, c-format
 msgid "Item not checked in: please see circulation staff for assistance"
 msgstr "Exemplaret går ej att återlämna, kontakta personal för hjälp"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:727
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:737
 #, c-format
 msgid "Item checked in "
 msgstr "Exemplaret återlämnat "
@@ -14965,6 +14968,10 @@ msgstr "000 "
 
 #~ msgid "text/html; charset=utf-8"
 #~ msgstr "text/html; charset=utf-8"
+
+#, c-format
+#~ msgid "until"
+#~ msgstr "tills"
 
 #, c-format
 #~ msgid "was not found in the database. Please try again."

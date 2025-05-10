@@ -1,9 +1,9 @@
 # Compendium of mn.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.12.00.040\n"
+"Project-Id-Version: Koha 24.12.00.041\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-05-09 03:03+0000\n"
+"POT-Creation-Date: 2025-05-10 03:03+0000\n"
 "PO-Revision-Date: 2023-12-09 03:01+0000\n"
 "Last-Translator: Bayartsengel <bayartsengel@mnums.edu.mn>\n"
 "Language-Team: Koha Translation Team\n"
@@ -751,7 +751,7 @@ msgstr "Захиалгууд "
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-browse.tt:58
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:67
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:93
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:145
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:147
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-readingrecord.tt:115
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:36
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:323
@@ -803,7 +803,7 @@ msgstr "Эрэмбэ"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1316
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-full-serial-issues.tt:136
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:104
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:148
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:150
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:40
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:428
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:867
@@ -814,8 +814,8 @@ msgid "Status"
 msgstr "Төлөв"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:29
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:179
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:186
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:183
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:190
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:1059
 #, c-format
 msgid "Suspend"
@@ -891,9 +891,9 @@ msgstr "Хадгалах"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1242
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-downloadcart.tt:28
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-downloadshelf.tt:72
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:234
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:308
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:350
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:236
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:310
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:352
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-issue-note.tt:55
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:336
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-passwd.tt:95
@@ -912,8 +912,8 @@ msgstr "Хадгалах"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:908
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:1005
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sci/sci-main.tt:167
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:658
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:663
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:668
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:673
 #, c-format
 msgid "Cancel"
 msgstr "Цуцлах"
@@ -955,51 +955,52 @@ msgstr "Зүйл %s-с дамжуулагдаж байна"
 msgid "Item in processing"
 msgstr "Боловсруулж буй зүйл"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:150
+#. %1$s:  HOLD.suspend_until | $KohaDates 
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:151
+#, fuzzy, c-format
+msgid "Suspended until %s"
+msgstr "Түр зогсоосон"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:153
 #, c-format
 msgid "Suspended"
 msgstr "Түр зогсоосон"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:150
-#, c-format
-msgid "until"
-msgstr "хүртэл"
-
 #. %1$s:  ItemTypes.GetDescription( HOLD.itemtype ) | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:153
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:157
 #, c-format
 msgid "Pending for next available item of item type '%s'"
 msgstr "'%s' төрлийн дараагийн боломжтой зүйлийг хүлээж байна"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:155
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:159
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:161
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:986
 #, c-format
 msgid "Pending"
 msgstr "хүлээгдэж буй"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:168
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:172
 #, c-format
 msgid "Resume"
 msgstr "үргэлжлүүлэх"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:230
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:234
 #, c-format
 msgid "Suspend all holds"
 msgstr "Бүх захиалгыг түр зогсоо"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:234
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:238
 #, c-format
 msgid "until "
 msgstr "хүртэл "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:236
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:240
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:1056
 #, c-format
 msgid "Clear date to suspend indefinitely"
 msgstr "Тодорхойгүй хугацаагаар түдгэлзүүлэх огноо арилгах"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:245
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:249
 #, c-format
 msgid "Resume all suspended holds"
 msgstr "Бүх түр зогсоосон захиалгыг үргэлжлүүлнэ үү"
@@ -1037,7 +1038,7 @@ msgstr "Эх сурвалж/ үүсвэр"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-browse.tt:56
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:68
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:94
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:144
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:146
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-readingrecord.tt:116
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:311
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:631
@@ -1659,7 +1660,7 @@ msgstr "Системээс гарах"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth.tt:59
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:920
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reset-password.tt:51
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:316
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:326
 #, c-format
 msgid "Log in to your account"
 msgstr "Эрхээрээ нэвтрэх"
@@ -1813,7 +1814,7 @@ msgstr "Бүлэг"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-search-history.tt:246
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-search-history.tt:295
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:1082
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:398
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:408
 #, c-format
 msgid "Search"
 msgstr "Хайх"
@@ -1961,7 +1962,7 @@ msgstr ""
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1039
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-registration-confirmation.tt:72
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-registration-confirmation.tt:117
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:326
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:336
 #, c-format
 msgid "Password:"
 msgstr "Нууц үг:"
@@ -1971,7 +1972,7 @@ msgstr "Нууц үг:"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth.tt:260
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:201
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-registration-confirmation.tt:124
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:332
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:342
 #, fuzzy, c-format
 msgid "Log in"
 msgstr "Архив рүү харагч"
@@ -2037,7 +2038,7 @@ msgid "Report a concern"
 msgstr ""
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/modals/catalog_concern.inc:16
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:542
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:552
 #, fuzzy, c-format
 msgid "Title: "
 msgstr "Гарчиг:"
@@ -2088,13 +2089,13 @@ msgstr "Авагдаагүй."
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/modals/checkout.inc:34
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-topissues.inc:69
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-authorities-home.tt:92
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:307
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:309
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1193
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-password-recovery.tt:146
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-password-recovery.tt:176
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reportproblem.tt:102
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:110
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:345
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:355
 #, c-format
 msgid "Submit"
 msgstr "Тушаах"
@@ -3176,7 +3177,7 @@ msgstr "Тооцоо дуусгах хүсэлт"
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/usermenu.inc:69
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:35
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:56
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:115
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:117
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:18
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:27
 #, c-format
@@ -5211,7 +5212,7 @@ msgstr "Та энэ захиалгын шинэ дугаар ирсэн туха
 #. INPUT type=submit
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-alert-subscribe.tt:53
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-alert-subscribe.tt:68
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:89
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:91
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:168
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:170
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:186
@@ -5231,7 +5232,7 @@ msgstr "За"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-alert-subscribe.tt:54
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-alert-subscribe.tt:69
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:90
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:92
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:166
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:184
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-privacy.tt:110
@@ -5368,7 +5369,7 @@ msgstr ""
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth.tt:47
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sci/sci-main.tt:90
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:672
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:682
 #, c-format
 msgid "Access denied"
 msgstr "нэвтрэлт цуцлагдлаа"
@@ -5398,7 +5399,7 @@ msgstr "Та өөр IP хаягаас нэвтэрч байна. Дахиж нэ
 #. %1$s:  IF Koha.Preference('FailedLoginAttempts') 
 #. %2$s:  END 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth.tt:79
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:303
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:313
 #, fuzzy, c-format
 msgid "You entered an incorrect username or password. Please try again! But note that passwords are case sensitive. %s Your account will be locked after a fixed number of failed login attempts. %s Please contact a library staff member if you continue to have problems."
 msgstr "Та хэрэглэгчийн нэр эсвэл нууц үг буруу оруулсан байна. Дахин оролдоно уу! Гэхдээ нууц үгнүүд %s том жижиг үсгийн харгалзах шинж чанартай байдаг бөгөөд%s нэвтрэх оролдлого амжилтгүй болсны дараа таны бүртгэл хаагдах болно гэдгийг анхаарна уу. Хэрэв танд асуудал гарсаар байвал номын сангийн ажилтантай холбоо барина уу."
@@ -6043,7 +6044,7 @@ msgstr "Зааварлагчид:"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:58
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-curbside-pickups.tt:244
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:206
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:208
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:153
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:283
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:287
@@ -6818,7 +6819,7 @@ msgid "See: %s%s%snext biblio%s"
 msgstr "Харна уу:%s%s%sдараагийн номыг%s"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1082
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:107
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:109
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-overdrive-search.tt:79
 #, c-format
 msgid "Next"
@@ -7425,19 +7426,19 @@ msgid "Request updated"
 msgstr "Хүсэлтийг шинэчилсэн"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:21
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:149
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:151
 #, c-format
 msgid "Request placed"
 msgstr "Хүсэлт тавьсан"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:39
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:79
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:81
 #, c-format
 msgid "New interlibrary loan request"
 msgstr "Номын сан хоорондын зээлийн шинэ хүсэлт"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:43
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:157
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:159
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:29
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:31
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:47
@@ -7455,119 +7456,119 @@ msgstr ""
 msgid "Confirm request"
 msgstr "Үргэлжилж байгаа саналууд"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:75
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:77
 #, c-format
 msgid "ILL module configuration problem. Contact your administrator."
 msgstr "Номын сан хоорондын бүтээл зээлдэх модуль (ILL module)-ийн тохируулгын алдаа. Админтай холбогдоно уу."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:96
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:98
 #, c-format
 msgid "Backends"
 msgstr "Ар тал"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:98
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:100
 #, c-format
 msgid "Provider:"
 msgstr "Үйлчилгээ үзүүлэгч:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:121
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:124
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:133
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:123
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:126
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:135
 #, c-format
 msgid "Create a new request "
 msgstr "Шинэ хүсэлт илгээх "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:140
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:142
 #, c-format
 msgid "Requests"
 msgstr "Хүсэлтүүд"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:143
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:145
 #, c-format
 msgid "Request ID"
 msgstr "хүсэлтийн дугаар"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:146
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:148
 #, c-format
 msgid "Requested from"
 msgstr "-аас хүссэн"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:147
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:149
 #, c-format
 msgid "Request type"
 msgstr "Хүсэлтийн төрөл"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:150
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:152
 #, c-format
 msgid "Last updated"
 msgstr "Сүүлд шинэчилсэн"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:163
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:165
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:50
 #, c-format
 msgid "Details from library"
 msgstr "Номын сангаас дэлгэрүүлэн үзэх"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:167
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:169
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:54
 #, c-format
 msgid "Request ID:"
 msgstr "хүсэлтийн дугаар:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:171
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:173
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:58
 #, c-format
 msgid "Requested from:"
 msgstr "Хүссэн:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:176
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:178
 #, c-format
 msgid "Requested item:"
 msgstr "Хүсэлт гаргасан бүтээл:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:177
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:179
 #, c-format
 msgid "View the requested item"
 msgstr "хүсэлт гаргасан /захиалсан/ баримтыг харах"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:181
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:183
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:62
 #, c-format
 msgid "Collection library:"
 msgstr "Номын сангийн хөмрөг"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:185
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:187
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:66
 #, c-format
 msgid "Status:"
 msgstr "Төлөв:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:194
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:196
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:70
 #, c-format
 msgid "Request type:"
 msgstr "Хүсэлтийн төрөл:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:195
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:197
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:71
 #, c-format
 msgid "N/A"
 msgstr "N/A"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:198
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:200
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:74
 #, c-format
 msgid "Request placed:"
 msgstr "Хүсэлт тавьсан:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:202
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:204
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:78
 #, c-format
 msgid "Last updated:"
 msgstr "Сүүлд шинэчилсэн:"
 
 #. %1$s:  request.backend | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:216
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:218
 #, c-format
 msgid "Details from %s"
 msgstr "%s-аас дэлгэрэнгүй үзэх"
@@ -7576,64 +7577,64 @@ msgstr "%s-аас дэлгэрэнгүй үзэх"
 #. %2$s:  meta.value | html 
 #. %3$s:  ELSE 
 #. %4$s:  END 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:220
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:222
 #, c-format
 msgid "%s%s%sN/A%s"
 msgstr "%s%s%sN/A%s"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:230
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:232
 #, c-format
 msgid "Request cancellation"
 msgstr "цуцлах хүсэлт"
 
 #. INPUT type=submit
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:232
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:234
 msgid "Submit modifications"
 msgstr "Засвар оруулах"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:239
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:241
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:33
 #, c-format
 msgid "Interlibrary loan item availability"
 msgstr "номын сан хоорондын ном зээлэх хүртээмж"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:244
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:246
 #, c-format
 msgid "Displaying availability results"
 msgstr "Боломжит үр дүнг харуулж байна"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:260
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:262
 #, c-format
 msgid "If you can't find what you are looking for, you can "
 msgstr "Хэрэв та хайж буй бүтээлээ олоогүй ч та олж чадна? "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:262
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:264
 #, c-format
 msgid "continue creating your request"
 msgstr "Хүсэлтээ үргэлжлүүлэн үүсгэнэ үү"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:262
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:264
 #, c-format
 msgid "or "
 msgstr "эсвэл "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:263
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:265
 #, c-format
 msgid "cancel your request"
 msgstr "Хүсэлтээ цуцлах."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:273
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:275
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:35
 #, c-format
 msgid "ILL request disclaimer"
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:313
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:315
 #, fuzzy, c-format
 msgid "Request history check"
 msgstr "Хүсэлтийн төрөл"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:319
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:321
 #, c-format
 msgid "You have requested this interlibrary loan before:"
 msgstr ""
@@ -7642,18 +7643,18 @@ msgstr ""
 #. %2$s:  matching_request_for_patron.illrequest_id | html 
 #. %3$s:  matching_request_for_patron.capabilities.$matching_req_status.name | html 
 #. %4$s:  matching_request_for_patron.placed | $KohaDates 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:326
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:328
 #, c-format
 msgid "Request %s%s (%s) on %s"
 msgstr ""
 
 #. INPUT type=submit
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:349
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:351
 #, fuzzy
 msgid "Submit anyway"
 msgstr "Тушаах"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:355
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:357
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:37
 #, fuzzy, c-format
 msgid "Confirming request"
@@ -9078,7 +9079,7 @@ msgid "Forgotten password recovery"
 msgstr "Мартсан нууц үг сэргээх"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-password-recovery.tt:77
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:596
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:606
 #, c-format
 msgid "Error"
 msgstr "Алдаа"
@@ -12946,7 +12947,7 @@ msgid "You have renewed this item the maximum number of times allowed."
 msgstr ""
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:146
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:233
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:236
 #, c-format
 msgid "You have renewed this item the maximum number of consecutive times without it being seen by the library."
 msgstr ""
@@ -12957,7 +12958,7 @@ msgid "It is too soon after the checkout date for this item to be renewed."
 msgstr ""
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:150
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:563
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:573
 #, fuzzy, c-format
 msgid "This item is on hold for another patron."
 msgstr "Энэ зүйл таны сагсанд аль хэдийн байна"
@@ -13154,15 +13155,15 @@ msgstr "Буцааж өгөх хугацаа"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:740
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:816
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:184
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:634
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:646
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:644
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:656
 #, c-format
 msgid "Renew"
 msgstr "Шинэчлэх"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:356
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:743
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:186
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:189
 #, c-format
 msgid "Fines"
 msgstr "Торгуулиууд"
@@ -13710,7 +13711,7 @@ msgid "Sorry, this self check-in station has lost authentication. Please contact
 msgstr "Уучлаарай, Энэ өөрөө авалтын станц нь танилтгүй болсон байна. Энэ асуудлыг шийдэхээр системийн зохицуулагчтай холбоо барина уу."
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sci/sci-main.tt:96
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:681
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:691
 #, fuzzy, c-format
 msgid "Session lost"
 msgstr "Зүйлс алдагдсан"
@@ -13753,6 +13754,7 @@ msgid "Barcodes"
 msgstr "Бар код"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sci/sci-main.tt:166
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:186
 #, c-format
 msgid "Check in"
 msgstr "Өгөх"
@@ -13868,8 +13870,8 @@ msgstr "Өөрөө авах тусламж"
 #. For the first occurrence,
 #. %1$s:  LibraryName | html 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:76
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:296
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:377
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:306
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:387
 #, fuzzy, c-format
 msgid "%s Self checkout system"
 msgstr "%s Өөрөө авах систем"
@@ -13946,256 +13948,257 @@ msgstr "(Уншлагад гарсан)"
 msgid "Checkouts for %s "
 msgstr "%s-д зориулсан авалтын түүх"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:202
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:205
 #, c-format
 msgid "NEW"
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:216
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:219
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:252
 #, fuzzy, c-format
 msgid "Issue renews"
 msgstr "Дугаарын дугаарлал"
 
 #. INPUT type=submit name=confirm  
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:225
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:227
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:641
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:653
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:228
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:230
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:651
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:663
 #, fuzzy, c-format
 msgid "Renew item"
 msgstr "Шинэчлэх"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:231
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:234
 #, c-format
 msgid "This is a on-site checkout, it cannot be renewed."
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:235
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:238
 #, fuzzy, c-format
 msgid "This item cannot yet be renewed."
 msgstr "Зүйлс хүлээгдсэн"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:237
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:240
 #, fuzzy, c-format
 msgid "No renewals allowed"
 msgstr "Барилтууд зөвшөөрөгдөөгүй байна."
 
-#. INPUT type=submit name=confirm
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:241
-#, fuzzy
-msgid "Check in item"
-msgstr "Өгөх"
-
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:248
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:244
 #, fuzzy, c-format
 msgid "This item is scheduled for automatic renewal"
 msgstr ": зүйл авагдсан байна."
 
+#. INPUT type=submit name=confirm
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:256
+#, fuzzy
+msgid "Check in item"
+msgstr "Өгөх"
+
 #. %1$s:  IF ( ISSUE.charges ) 
 #. %2$s:  ELSE 
 #. %3$s:  END 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:253
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:263
 #, fuzzy, c-format
 msgid "%sYes%sNo%s "
 msgstr "Гарчиггүй "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:261
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:271
 #, fuzzy, c-format
 msgid "Show your checkouts"
 msgstr "Авагдаагүй."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:264
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:274
 #, c-format
 msgid "You currently have nothing checked out."
 msgstr "Та одоогоор юу ч аваагүй байна."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:274
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:284
 #, fuzzy, c-format
 msgid "You currently have no pending holds."
 msgstr "Та одоогоор юу ч аваагүй байна."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:339
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:349
 #, fuzzy, c-format
 msgid "Please enter your card number:"
 msgstr "Нэр эсвэл картын дугаар:"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:398
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:408
 #, fuzzy
 msgid "End session"
 msgstr "Одоогийн томьёололууд"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:398
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:408
 msgid "Print receipt and end session"
 msgstr ""
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:398
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:408
 msgid "Would you like to print a receipt?"
-msgstr ""
-
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:539
-#, fuzzy, c-format
-msgid "Item cannot be checked out."
-msgstr "Авагдаагүй."
-
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:540
-#, fuzzy, c-format
-msgid "Sorry, this item cannot be checked out at this station."
-msgstr "Уучлаарай, таагууд энэ системд зөвшөөрөгдөөгүй байна."
-
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:547
-#, c-format
-msgid "The system does not recognize this barcode."
 msgstr ""
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:549
 #, fuzzy, c-format
+msgid "Item cannot be checked out."
+msgstr "Авагдаагүй."
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:550
+#, fuzzy, c-format
+msgid "Sorry, this item cannot be checked out at this station."
+msgstr "Уучлаарай, таагууд энэ системд зөвшөөрөгдөөгүй байна."
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:557
+#, c-format
+msgid "The system does not recognize this barcode."
+msgstr ""
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:559
+#, fuzzy, c-format
 msgid "You have reached the maximum limit of items checked out."
 msgstr "Энэ зүйлд сэтгэгдэл алга байна."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:551
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:561
 #, fuzzy, c-format
 msgid "This item is checked out to someone else."
 msgstr ": зүйл авагдсан байна."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:553
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:563
 #, fuzzy, c-format
 msgid "You cannot renew this item again."
 msgstr "АЛДАА"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:555
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:565
 #, fuzzy, c-format
 msgid "This item is not for loan."
 msgstr "Энэ зүйл таны сагсанд аль хэдийн байна "
 
 #. %1$s:  item.DEBT | $Price with_symbol => 1 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:557
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:567
 #, fuzzy, c-format
 msgid "You owe the library %s and cannot check out."
 msgstr "Та одоогоор юу ч аваагүй байна."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:559
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:569
 #, fuzzy, c-format
 msgid "This item has been withdrawn from the collection."
 msgstr "Зүйл буцааж татагдсан байна"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:561
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:571
 #, fuzzy, c-format
 msgid "This item is restricted."
 msgstr "Зүйл хязгаарлагдсан"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:565
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:575
 #, fuzzy, c-format
 msgid "This item belongs to another library."
 msgstr "Энэ зүйл таны сагсанд аль хэдийн байна"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:567
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:577
 #, fuzzy, c-format
 msgid "Your account has expired."
 msgstr "Материалын кафе"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:569
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:579
 #, fuzzy, c-format
 msgid "Your account has been suspended."
 msgstr "%s хүртэл үйлчлүүлэгчийн данс шинэчлэгдсэн байна"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:571
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:581
 #, fuzzy, c-format
 msgid "This library card has been declared lost."
 msgstr "Үйлчлүүлэгчийн карт алдагдсанаар мэдээлэгдсэн байна."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:573
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:583
 #, c-format
 msgid "Your contact information seems to be incomplete."
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:575
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:585
 #, fuzzy, c-format
 msgid "Due date is not valid."
 msgstr "Төрсөн өдөр хүчингүй байна."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:577
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:587
 #, fuzzy, c-format
 msgid "Item must be checked out at a circulation desk."
 msgstr "Уучлаарай, энэ зүйлийг энэ салбар дээрээс авч болохооргүй байна."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:579
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:589
 #, fuzzy, c-format
 msgid "Please see a member of the library staff."
 msgstr "Зүйлийг үндсэн номын сан руу нь буцаана уу: %s"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:585
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:620
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:595
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:630
 #, fuzzy, c-format
 msgid "Return"
 msgstr "Буцаалтууд"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:591
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:627
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:601
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:637
 #, c-format
 msgid "Return this item"
 msgstr "Энэ зүйлийг буцаах"
 
 #. INPUT type=submit name=confirm
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:602
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:612
 #, fuzzy
 msgid "Return to account summary"
 msgstr "Бүртгэлийн дүгнэлт рүү буцах"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:611
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:621
 #, fuzzy, c-format
 msgid "Please confirm the checkout:"
 msgstr "Хамгийн их авалттай үйлчлүүлэгчид"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:614
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:624
 #, fuzzy, c-format
 msgid "This item is already checked out to you: "
 msgstr ": зүйл авагдсан байна."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:673
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:683
 #, fuzzy, c-format
 msgid "Sorry, this self-checkout station has lost authentication. Please contact the administrator to resolve this problem."
 msgstr "Уучлаарай, Энэ өөрөө авалтын станц нь танилтгүй болсон байна. Энэ асуудлыг шийдэхээр системийн зохицуулагчтай холбоо барина уу."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:682
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:692
 #, fuzzy, c-format
 msgid "You are accessing self-checkout from a different IP address! please log in again."
 msgstr "Та өөр IP хаягаас нэвтэрч байна. Дахиж нэвтэрнэ үү."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:690
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:700
 #, c-format
 msgid "Record not found"
 msgstr "Бичлэг олдсонгүй"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:691
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:701
 #, fuzzy, c-format
 msgid "Your userid was not found in the database. Please try again."
 msgstr "Таны Ашиглагчийн нэр өгөгдлийн санд байхгүй байна. Дахиж оролдоно уу."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:700
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:706
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:710
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:716
 #, fuzzy, c-format
 msgid "Item checked out "
 msgstr "Авагдаагүй."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:712
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:722
 #, fuzzy, c-format
 msgid "Item renewed "
 msgstr "Зүйлс хүлээгдсэн"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:717
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:727
 #, fuzzy, c-format
 msgid "Item not renewed"
 msgstr "Зүйлс хүлээгдсэн"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:722
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:732
 #, fuzzy, c-format
 msgid "Item not checked in: please see circulation staff for assistance"
 msgstr "Таны Ашиглагчийн нэр өгөгдлийн санд байхгүй байна. Дахиж оролдоно уу."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:727
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:737
 #, fuzzy, c-format
 msgid "Item checked in "
 msgstr ": зүйл авагдсан байна."
@@ -15084,6 +15087,10 @@ msgstr ""
 
 #~ msgid "text/html; charset=utf-8"
 #~ msgstr "text/html; charset=utf-8"
+
+#, c-format
+#~ msgid "until"
+#~ msgstr "хүртэл"
 
 #, fuzzy, c-format
 #~ msgid "was not found in the database. Please try again."

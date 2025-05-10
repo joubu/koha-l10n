@@ -1,9 +1,9 @@
 # Compendium of is.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.12.00.040\n"
+"Project-Id-Version: Koha 24.12.00.041\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-05-09 03:03+0000\n"
+"POT-Creation-Date: 2025-05-10 03:03+0000\n"
 "PO-Revision-Date: 2022-05-01 10:15-0300\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Koha Translation Team\n"
@@ -755,7 +755,7 @@ msgstr "Frátekið"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-browse.tt:58
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:67
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:93
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:145
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:147
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-readingrecord.tt:115
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:36
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:323
@@ -807,7 +807,7 @@ msgstr "Forgangsröðun"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1316
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-full-serial-issues.tt:136
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:104
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:148
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:150
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:40
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:428
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:867
@@ -818,8 +818,8 @@ msgid "Status"
 msgstr "Staða"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:29
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:179
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:186
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:183
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:190
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:1059
 #, fuzzy, c-format
 msgid "Suspend"
@@ -895,9 +895,9 @@ msgstr "Vista"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1242
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-downloadcart.tt:28
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-downloadshelf.tt:72
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:234
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:308
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:350
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:236
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:310
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:352
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-issue-note.tt:55
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:336
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-passwd.tt:95
@@ -916,8 +916,8 @@ msgstr "Vista"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:908
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:1005
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sci/sci-main.tt:167
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:658
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:663
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:668
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:673
 #, c-format
 msgid "Cancel"
 msgstr "Hætta"
@@ -959,51 +959,52 @@ msgstr "Í flutningi frá %s, til %s, síðan %s"
 msgid "Item in processing"
 msgstr "Engar endurnýjanir eftir"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:150
+#. %1$s:  HOLD.suspend_until | $KohaDates 
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:151
+#, fuzzy, c-format
+msgid "Suspended until %s"
+msgstr "Taka frá"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:153
 #, fuzzy, c-format
 msgid "Suspended"
 msgstr "Taka frá"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:150
-#, fuzzy, c-format
-msgid "until"
-msgstr "Unglingur; "
-
 #. %1$s:  ItemTypes.GetDescription( HOLD.itemtype ) | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:153
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:157
 #, c-format
 msgid "Pending for next available item of item type '%s'"
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:155
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:159
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:161
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:986
 #, fuzzy, c-format
 msgid "Pending"
 msgstr "Taka frá"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:168
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:172
 #, fuzzy, c-format
 msgid "Resume"
 msgstr "Niðurstöður"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:230
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:234
 #, c-format
 msgid "Suspend all holds"
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:234
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:238
 #, fuzzy, c-format
 msgid "until "
 msgstr "Unglingur; "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:236
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:240
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:1056
 #, c-format
 msgid "Clear date to suspend indefinitely"
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:245
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:249
 #, c-format
 msgid "Resume all suspended holds"
 msgstr ""
@@ -1041,7 +1042,7 @@ msgstr ""
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-browse.tt:56
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:68
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:94
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:144
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:146
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-readingrecord.tt:116
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:311
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:631
@@ -1665,7 +1666,7 @@ msgstr "Útskrá"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth.tt:59
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:920
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reset-password.tt:51
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:316
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:326
 #, fuzzy, c-format
 msgid "Log in to your account"
 msgstr "Skráðu þig inn á þínu auðkenni"
@@ -1820,7 +1821,7 @@ msgstr ""
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-search-history.tt:246
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-search-history.tt:295
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:1082
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:398
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:408
 #, c-format
 msgid "Search"
 msgstr "Leit"
@@ -1968,7 +1969,7 @@ msgstr "Ef þú hefur ekki CAS auðkenni, heldur einungis venjulegt auðkenni, �
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1039
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-registration-confirmation.tt:72
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-registration-confirmation.tt:117
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:326
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:336
 #, c-format
 msgid "Password:"
 msgstr "Aðgangsorð:"
@@ -1978,7 +1979,7 @@ msgstr "Aðgangsorð:"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth.tt:260
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:201
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-registration-confirmation.tt:124
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:332
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:342
 #, fuzzy, c-format
 msgid "Log in"
 msgstr "Innskráning"
@@ -2044,7 +2045,7 @@ msgid "Report a concern"
 msgstr ""
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/modals/catalog_concern.inc:16
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:542
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:552
 #, fuzzy, c-format
 msgid "Title: "
 msgstr "Titill:"
@@ -2095,13 +2096,13 @@ msgstr "Það er ekki hægt að fá gagnið lánað."
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/modals/checkout.inc:34
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-topissues.inc:69
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-authorities-home.tt:92
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:307
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:309
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1193
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-password-recovery.tt:146
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-password-recovery.tt:176
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reportproblem.tt:102
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:110
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:345
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:355
 #, c-format
 msgid "Submit"
 msgstr "Senda"
@@ -3191,7 +3192,7 @@ msgstr "Sektir og gjöld"
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/usermenu.inc:69
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:35
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:56
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:115
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:117
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:18
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:27
 #, c-format
@@ -5242,7 +5243,7 @@ msgstr "Viltu fá netpóst þegar nýtt eintak fyrir þessa áskrift kemur ?"
 #. INPUT type=submit
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-alert-subscribe.tt:53
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-alert-subscribe.tt:68
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:89
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:91
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:168
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:170
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:186
@@ -5262,7 +5263,7 @@ msgstr "Já"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-alert-subscribe.tt:54
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-alert-subscribe.tt:69
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:90
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:92
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:166
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:184
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-privacy.tt:110
@@ -5399,7 +5400,7 @@ msgstr ""
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth.tt:47
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sci/sci-main.tt:90
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:672
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:682
 #, fuzzy, c-format
 msgid "Access denied"
 msgstr "Aðgangur óheimild"
@@ -5429,7 +5430,7 @@ msgstr "Þú ert að skrá þig inn frá annari IP tölu. Vinsamlegast skráðu 
 #. %1$s:  IF Koha.Preference('FailedLoginAttempts') 
 #. %2$s:  END 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth.tt:79
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:303
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:313
 #, c-format
 msgid "You entered an incorrect username or password. Please try again! But note that passwords are case sensitive. %s Your account will be locked after a fixed number of failed login attempts. %s Please contact a library staff member if you continue to have problems."
 msgstr ""
@@ -6075,7 +6076,7 @@ msgstr "Mynd"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:58
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-curbside-pickups.tt:244
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:206
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:208
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:153
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:283
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:287
@@ -6856,7 +6857,7 @@ msgid "See: %s%s%snext biblio%s"
 msgstr ""
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1082
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:107
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:109
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-overdrive-search.tt:79
 #, c-format
 msgid "Next"
@@ -7467,19 +7468,19 @@ msgid "Request updated"
 msgstr "Lagalegar greinar"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:21
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:149
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:151
 #, fuzzy, c-format
 msgid "Request placed"
 msgstr "Lagalegar greinar"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:39
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:79
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:81
 #, c-format
 msgid "New interlibrary loan request"
 msgstr ""
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:43
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:157
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:159
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:29
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:31
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:47
@@ -7497,119 +7498,119 @@ msgstr ""
 msgid "Confirm request"
 msgstr "Ný kauptillaga"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:75
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:77
 #, c-format
 msgid "ILL module configuration problem. Contact your administrator."
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:96
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:98
 #, c-format
 msgid "Backends"
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:98
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:100
 #, c-format
 msgid "Provider:"
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:121
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:124
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:133
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:123
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:126
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:135
 #, fuzzy, c-format
 msgid "Create a new request "
 msgstr "Búa til nýjan lista"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:140
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:142
 #, fuzzy, c-format
 msgid "Requests"
 msgstr "Lagalegar greinar"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:143
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:145
 #, fuzzy, c-format
 msgid "Request ID"
 msgstr "Lagalegar greinar"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:146
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:148
 #, fuzzy, c-format
 msgid "Requested from"
 msgstr "Aðskilið frá:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:147
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:149
 #, fuzzy, c-format
 msgid "Request type"
 msgstr "Lagalegar greinar"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:150
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:152
 #, fuzzy, c-format
 msgid "Last updated"
 msgstr "Stillingar uppfærðar"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:163
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:165
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:50
 #, fuzzy, c-format
 msgid "Details from library"
 msgstr "Tög frá þessu safni:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:167
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:169
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:54
 #, fuzzy, c-format
 msgid "Request ID:"
 msgstr "Lagalegar greinar"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:171
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:173
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:58
 #, fuzzy, c-format
 msgid "Requested from:"
 msgstr "Aðskilið frá:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:176
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:178
 #, fuzzy, c-format
 msgid "Requested item:"
 msgstr "Velja sértækt afrit:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:177
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:179
 #, fuzzy, c-format
 msgid "View the requested item"
 msgstr "Velja sértækt afrit:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:181
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:183
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:62
 #, fuzzy, c-format
 msgid "Collection library:"
 msgstr "Safn"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:185
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:187
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:66
 #, fuzzy, c-format
 msgid "Status:"
 msgstr "Staða"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:194
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:196
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:70
 #, fuzzy, c-format
 msgid "Request type:"
 msgstr "Lagalegar greinar"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:195
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:197
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:71
 #, c-format
 msgid "N/A"
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:198
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:200
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:74
 #, fuzzy, c-format
 msgid "Request placed:"
 msgstr "Lagalegar greinar"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:202
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:204
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:78
 #, fuzzy, c-format
 msgid "Last updated:"
 msgstr "Stillingar uppfærðar"
 
 #. %1$s:  request.backend | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:216
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:218
 #, fuzzy, c-format
 msgid "Details from %s"
 msgstr "Upplýsingar"
@@ -7618,65 +7619,65 @@ msgstr "Upplýsingar"
 #. %2$s:  meta.value | html 
 #. %3$s:  ELSE 
 #. %4$s:  END 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:220
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:222
 #, fuzzy, c-format
 msgid "%s%s%sN/A%s"
 msgstr "Enginn titill "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:230
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:232
 #, fuzzy, c-format
 msgid "Request cancellation"
 msgstr "request_location"
 
 #. INPUT type=submit
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:232
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:234
 #, fuzzy
 msgid "Submit modifications"
 msgstr "Senda breytingar"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:239
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:241
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:33
 #, c-format
 msgid "Interlibrary loan item availability"
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:244
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:246
 #, c-format
 msgid "Displaying availability results"
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:260
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:262
 #, fuzzy, c-format
 msgid "If you can't find what you are looking for, you can "
 msgstr "Ekki að finna það sem þú ert að leita eftir ?"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:262
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:264
 #, c-format
 msgid "continue creating your request"
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:262
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:264
 #, fuzzy, c-format
 msgid "or "
 msgstr "eða"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:263
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:265
 #, fuzzy, c-format
 msgid "cancel your request"
 msgstr "Ertu viss um að þú viljir afpanta þessa pöntun ?"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:273
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:275
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:35
 #, c-format
 msgid "ILL request disclaimer"
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:313
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:315
 #, fuzzy, c-format
 msgid "Request history check"
 msgstr "Lagalegar greinar"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:319
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:321
 #, fuzzy, c-format
 msgid "You have requested this interlibrary loan before:"
 msgstr "Þú hefur nú þegar beðið um þennan titil."
@@ -7685,18 +7686,18 @@ msgstr "Þú hefur nú þegar beðið um þennan titil."
 #. %2$s:  matching_request_for_patron.illrequest_id | html 
 #. %3$s:  matching_request_for_patron.capabilities.$matching_req_status.name | html 
 #. %4$s:  matching_request_for_patron.placed | $KohaDates 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:326
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:328
 #, c-format
 msgid "Request %s%s (%s) on %s"
 msgstr ""
 
 #. INPUT type=submit
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:349
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:351
 #, fuzzy
 msgid "Submit anyway"
 msgstr "Senda"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:355
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:357
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:37
 #, fuzzy, c-format
 msgid "Confirming request"
@@ -9135,7 +9136,7 @@ msgid "Forgotten password recovery"
 msgstr ""
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-password-recovery.tt:77
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:596
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:606
 #, fuzzy, c-format
 msgid "Error"
 msgstr "Villa:"
@@ -13009,7 +13010,7 @@ msgid "You have renewed this item the maximum number of times allowed."
 msgstr ""
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:146
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:233
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:236
 #, c-format
 msgid "You have renewed this item the maximum number of consecutive times without it being seen by the library."
 msgstr ""
@@ -13020,7 +13021,7 @@ msgid "It is too soon after the checkout date for this item to be renewed."
 msgstr "Það er ekki hægt að biðja um þennan titil."
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:150
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:563
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:573
 #, fuzzy, c-format
 msgid "This item is on hold for another patron."
 msgstr "Þessi hlutur er nú þegar í körfunni þinni"
@@ -13217,15 +13218,15 @@ msgstr "Rennur út"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:740
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:816
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:184
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:634
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:646
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:644
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:656
 #, c-format
 msgid "Renew"
 msgstr "Endunýja"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:356
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:743
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:186
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:189
 #, c-format
 msgid "Fines"
 msgstr "Sektir"
@@ -13771,7 +13772,7 @@ msgid "Sorry, this self check-in station has lost authentication. Please contact
 msgstr "Afsakaðu, Þessi sjálfsafgreiðslustöð hefur týnt auðkenninu sínu. Vinsamlegast hafðu samband við kerfisstjóra til að leysa þetta vandarmál."
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sci/sci-main.tt:96
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:681
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:691
 #, fuzzy, c-format
 msgid "Session lost"
 msgstr "Tenging týnd"
@@ -13814,6 +13815,7 @@ msgid "Barcodes"
 msgstr "Strikamerki"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sci/sci-main.tt:166
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:186
 #, fuzzy, c-format
 msgid "Check in"
 msgstr "Í útláni"
@@ -13929,8 +13931,8 @@ msgstr "Sjálfsafgreiðslu hjálp"
 #. For the first occurrence,
 #. %1$s:  LibraryName | html 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:76
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:296
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:377
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:306
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:387
 #, fuzzy, c-format
 msgid "%s Self checkout system"
 msgstr "Sjálfsafgreiðslukerfi %s"
@@ -14007,256 +14009,257 @@ msgstr "Í útláni"
 msgid "Checkouts for %s "
 msgstr "Útlán"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:202
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:205
 #, c-format
 msgid "NEW"
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:216
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:219
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:252
 #, fuzzy, c-format
 msgid "Issue renews"
 msgstr "Útgáfa #"
 
 #. INPUT type=submit name=confirm  
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:225
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:227
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:641
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:653
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:228
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:230
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:651
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:663
 #, fuzzy, c-format
 msgid "Renew item"
 msgstr "Endunýja"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:231
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:234
 #, fuzzy, c-format
 msgid "This is a on-site checkout, it cannot be renewed."
 msgstr "Það er ekki hægt að biðja um þennan titil."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:235
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:238
 #, fuzzy, c-format
 msgid "This item cannot yet be renewed."
 msgstr "Það er ekki hægt að biðja um þennan titil."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:237
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:240
 #, fuzzy, c-format
 msgid "No renewals allowed"
 msgstr "Engar endurnýjanir eftir"
 
-#. INPUT type=submit name=confirm
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:241
-#, fuzzy
-msgid "Check in item"
-msgstr "Endurnýja hlut"
-
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:248
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:244
 #, fuzzy, c-format
 msgid "This item is scheduled for automatic renewal"
 msgstr "Þessi hlutur er nú þegar í körfunni þinni"
 
+#. INPUT type=submit name=confirm
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:256
+#, fuzzy
+msgid "Check in item"
+msgstr "Endurnýja hlut"
+
 #. %1$s:  IF ( ISSUE.charges ) 
 #. %2$s:  ELSE 
 #. %3$s:  END 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:253
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:263
 #, fuzzy, c-format
 msgid "%sYes%sNo%s "
 msgstr "Enginn titill "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:261
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:271
 #, fuzzy, c-format
 msgid "Show your checkouts"
 msgstr "Útlán"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:264
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:274
 #, c-format
 msgid "You currently have nothing checked out."
 msgstr "Þú ert ekki með neitt í útláni."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:274
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:284
 #, fuzzy, c-format
 msgid "You currently have no pending holds."
 msgstr "Þú ert ekki með neitt í útláni."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:339
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:349
 #, c-format
 msgid "Please enter your card number:"
 msgstr "Vinsamlegast skráðu korta númerið þitt:"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:398
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:408
 #, fuzzy
 msgid "End session"
 msgstr "Núverandi tenging"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:398
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:408
 msgid "Print receipt and end session"
 msgstr ""
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:398
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:408
 msgid "Would you like to print a receipt?"
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:539
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:549
 #, c-format
 msgid "Item cannot be checked out."
 msgstr "Það er ekki hægt að fá gagnið lánað."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:540
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:550
 #, fuzzy, c-format
 msgid "Sorry, this item cannot be checked out at this station."
 msgstr "Það er ekki hægt að fá gagnið lánað."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:547
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:557
 #, c-format
 msgid "The system does not recognize this barcode."
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:549
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:559
 #, fuzzy, c-format
 msgid "You have reached the maximum limit of items checked out."
 msgstr "Þú hefur nú þegar beðið um þennan titil."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:551
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:561
 #, fuzzy, c-format
 msgid "This item is checked out to someone else."
 msgstr "Þessi hlutur er merktur sem í útláni hjá þér. Spurning um að skila honum ?"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:553
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:563
 #, fuzzy, c-format
 msgid "You cannot renew this item again."
 msgstr "VILLA: Þú getur ekki þurrka út tagið %s."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:555
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:565
 #, fuzzy, c-format
 msgid "This item is not for loan."
 msgstr "Þessi hlutur er nú þegar í körfunni þinni"
 
 #. %1$s:  item.DEBT | $Price with_symbol => 1 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:557
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:567
 #, fuzzy, c-format
 msgid "You owe the library %s and cannot check out."
 msgstr "Þú ert ekki með neitt í útláni."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:559
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:569
 #, fuzzy, c-format
 msgid "This item has been withdrawn from the collection."
 msgstr "Það er búið að bæta þessum hlut í körfuna þína"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:561
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:571
 #, fuzzy, c-format
 msgid "This item is restricted."
 msgstr "Þessi hlutur er nú þegar í körfunni þinni"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:565
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:575
 #, fuzzy, c-format
 msgid "This item belongs to another library."
 msgstr "Þessi hlutur er merktur sem í útláni hjá þér. Spurning um að skila honum ?"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:567
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:577
 #, fuzzy, c-format
 msgid "Your account has expired."
 msgstr "um innihald síðu,"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:569
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:579
 #, fuzzy, c-format
 msgid "Your account has been suspended."
 msgstr "Tillaga þín hefur verið send."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:571
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:581
 #, fuzzy, c-format
 msgid "This library card has been declared lost."
 msgstr ", þú getur ekki tekið frá efni þar sem að safnkortið þitt hefur verið merkt sem týnt eða stolið."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:573
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:583
 #, c-format
 msgid "Your contact information seems to be incomplete."
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:575
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:585
 #, fuzzy, c-format
 msgid "Due date is not valid."
 msgstr "Aðgangsorð uppfært"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:577
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:587
 #, fuzzy, c-format
 msgid "Item must be checked out at a circulation desk."
 msgstr "Afsakaðu, Það er ekki hægt að afgreiða þennan hlut á þessari vinnustöð."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:579
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:589
 #, c-format
 msgid "Please see a member of the library staff."
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:585
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:620
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:595
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:630
 #, fuzzy, c-format
 msgid "Return"
 msgstr "return_fmt"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:591
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:627
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:601
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:637
 #, c-format
 msgid "Return this item"
 msgstr "Skila þessum hlut"
 
 #. INPUT type=submit name=confirm
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:602
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:612
 #, fuzzy
 msgid "Return to account summary"
 msgstr "Fara aftur í notenda yfirlitið"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:611
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:621
 #, c-format
 msgid "Please confirm the checkout:"
 msgstr "Vinsamlegast staðfestu pöntunina:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:614
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:624
 #, fuzzy, c-format
 msgid "This item is already checked out to you: "
 msgstr "Þessi hlutur er nú þegar í körfunni þinni"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:673
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:683
 #, fuzzy, c-format
 msgid "Sorry, this self-checkout station has lost authentication. Please contact the administrator to resolve this problem."
 msgstr "Afsakaðu, Þessi sjálfsafgreiðslustöð hefur týnt auðkenninu sínu. Vinsamlegast hafðu samband við kerfisstjóra til að leysa þetta vandarmál."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:682
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:692
 #, fuzzy, c-format
 msgid "You are accessing self-checkout from a different IP address! please log in again."
 msgstr "Þú ert að skrá þig inn frá annari IP tölu. Vinsamlegast skráðu þig inn aftur."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:690
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:700
 #, c-format
 msgid "Record not found"
 msgstr "Færslan fannst ekki"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:691
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:701
 #, c-format
 msgid "Your userid was not found in the database. Please try again."
 msgstr "Notendafnið þitt fannst ekki í gagnagrunninum. Vinsamlegast reyndu aftur."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:700
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:706
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:710
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:716
 #, fuzzy, c-format
 msgid "Item checked out "
 msgstr "Það er ekki hægt að fá gagnið lánað."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:712
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:722
 #, fuzzy, c-format
 msgid "Item renewed "
 msgstr "Engar endurnýjanir eftir"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:717
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:727
 #, fuzzy, c-format
 msgid "Item not renewed"
 msgstr "Það er ekki hægt að fá gagnið lánað."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:722
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:732
 #, fuzzy, c-format
 msgid "Item not checked in: please see circulation staff for assistance"
 msgstr "fannst ekki í gagnagrunninum. Vinsamlegast reynið aftur."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:727
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:737
 #, fuzzy, c-format
 msgid "Item checked in "
 msgstr "Það er ekki hægt að fá gagnið lánað."
@@ -15265,6 +15268,10 @@ msgstr ""
 
 #~ msgid "text/html; charset=utf-8"
 #~ msgstr "text/html; charset=utf-8"
+
+#, fuzzy, c-format
+#~ msgid "until"
+#~ msgstr "Unglingur; "
 
 #, c-format
 #~ msgid "was not found in the database. Please try again."

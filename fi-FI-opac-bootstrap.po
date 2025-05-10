@@ -1,9 +1,9 @@
 # Compendium of fi.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.12.00.040\n"
+"Project-Id-Version: Koha 24.12.00.041\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-05-09 03:03+0000\n"
+"POT-Creation-Date: 2025-05-10 03:03+0000\n"
 "PO-Revision-Date: 2025-05-10 03:01+0000\n"
 "Last-Translator: Anneli Österman <anneli.osterman@koha-suomi.fi>\n"
 "Language-Team: Koha Translation Team\n"
@@ -752,7 +752,7 @@ msgstr "Varaukset "
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-browse.tt:58
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:67
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:93
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:145
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:147
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-readingrecord.tt:115
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:36
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:323
@@ -804,7 +804,7 @@ msgstr "Sija jonossa"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1316
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-full-serial-issues.tt:136
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:104
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:148
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:150
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:40
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:428
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:867
@@ -815,8 +815,8 @@ msgid "Status"
 msgstr "Tila"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:29
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:179
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:186
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:183
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:190
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:1059
 #, c-format
 msgid "Suspend"
@@ -892,9 +892,9 @@ msgstr "Tallenna"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1242
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-downloadcart.tt:28
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-downloadshelf.tt:72
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:234
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:308
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:350
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:236
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:310
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:352
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-issue-note.tt:55
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:336
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-passwd.tt:95
@@ -913,8 +913,8 @@ msgstr "Tallenna"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:908
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:1005
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sci/sci-main.tt:167
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:658
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:663
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:668
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:673
 #, c-format
 msgid "Cancel"
 msgstr "Peruuta"
@@ -956,51 +956,52 @@ msgstr "Kuljetettavana kirjastosta %s lähtien"
 msgid "Item in processing"
 msgstr "Nide käsiteltävänä"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:150
+#. %1$s:  HOLD.suspend_until | $KohaDates 
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:151
+#, fuzzy, c-format
+msgid "Suspended until %s"
+msgstr "Keskeytä varaus ja aktivoi se:"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:153
 #, c-format
 msgid "Suspended"
 msgstr "Keskeytetty"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:150
-#, c-format
-msgid "until"
-msgstr "ja aktivoi varaukset"
-
 #. %1$s:  ItemTypes.GetDescription( HOLD.itemtype ) | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:153
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:157
 #, c-format
 msgid "Pending for next available item of item type '%s'"
 msgstr "Odottaa seuraavaa vapaa olevaa nidettä nidetyypillä '%s'"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:155
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:159
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:161
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:986
 #, c-format
 msgid "Pending"
 msgstr "Odottava"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:168
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:172
 #, c-format
 msgid "Resume"
 msgstr "Aktivoi"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:230
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:234
 #, c-format
 msgid "Suspend all holds"
 msgstr "Keskeytä kaikki varaukset"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:234
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:238
 #, c-format
 msgid "until "
 msgstr "tähän saakka "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:236
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:240
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:1056
 #, c-format
 msgid "Clear date to suspend indefinitely"
 msgstr "Jos kentässä ei ole päivämäärää, keskeytyvät varaukset toistaiseksi"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:245
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:249
 #, c-format
 msgid "Resume all suspended holds"
 msgstr "Aktivoi kaikki keskeytetyt varaukset"
@@ -1038,7 +1039,7 @@ msgstr "Lähde"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-browse.tt:56
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:68
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:94
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:144
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:146
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-readingrecord.tt:116
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:311
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:631
@@ -1658,7 +1659,7 @@ msgstr "Kirjaudu ulos"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth.tt:59
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:920
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reset-password.tt:51
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:316
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:326
 #, c-format
 msgid "Log in to your account"
 msgstr "Kirjaudu sisään"
@@ -1811,7 +1812,7 @@ msgstr "Ryhmät"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-search-history.tt:246
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-search-history.tt:295
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:1082
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:398
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:408
 #, c-format
 msgid "Search"
 msgstr "Haku"
@@ -1961,7 +1962,7 @@ msgstr "Voit kirjautua ilman ulkoista tiliä paikallisella tililläsi: "
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1039
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-registration-confirmation.tt:72
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-registration-confirmation.tt:117
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:326
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:336
 #, c-format
 msgid "Password:"
 msgstr "Salasana:"
@@ -1971,7 +1972,7 @@ msgstr "Salasana:"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth.tt:260
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:201
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-registration-confirmation.tt:124
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:332
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:342
 #, c-format
 msgid "Log in"
 msgstr "Kirjaudu"
@@ -2037,7 +2038,7 @@ msgid "Report a concern"
 msgstr "Raportoi ongelmasta"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/modals/catalog_concern.inc:16
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:542
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:552
 #, c-format
 msgid "Title: "
 msgstr "Nimeke: "
@@ -2088,13 +2089,13 @@ msgstr "lainattua nidettä"
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/modals/checkout.inc:34
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/opac-topissues.inc:69
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-authorities-home.tt:92
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:307
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:309
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1193
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-password-recovery.tt:146
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-password-recovery.tt:176
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reportproblem.tt:102
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:110
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:345
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:355
 #, c-format
 msgid "Submit"
 msgstr "OK"
@@ -3174,7 +3175,7 @@ msgstr "Pyydä vapautusta"
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/usermenu.inc:69
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:35
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:56
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:115
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:117
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:18
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:27
 #, c-format
@@ -5211,7 +5212,7 @@ msgstr "Haluatko sähköpostiisi ilmoituksen kausijulkaisutilauksen saapumisesta
 #. INPUT type=submit
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-alert-subscribe.tt:53
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-alert-subscribe.tt:68
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:89
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:91
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:168
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:170
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:186
@@ -5231,7 +5232,7 @@ msgstr "Kyllä"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-alert-subscribe.tt:54
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-alert-subscribe.tt:69
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:90
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:92
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:166
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:184
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-privacy.tt:110
@@ -5367,7 +5368,7 @@ msgstr "Kirjautuminen on poissa käytöstä"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth.tt:47
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sci/sci-main.tt:90
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:672
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:682
 #, c-format
 msgid "Access denied"
 msgstr "Ei käyttöoikeutta"
@@ -5397,7 +5398,7 @@ msgstr "Tunnuksen käyttämä IP-osoite on muuttunut. Kirjaudu uudelleen sisää
 #. %1$s:  IF Koha.Preference('FailedLoginAttempts') 
 #. %2$s:  END 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth.tt:79
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:303
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:313
 #, c-format
 msgid "You entered an incorrect username or password. Please try again! But note that passwords are case sensitive. %s Your account will be locked after a fixed number of failed login attempts. %s Please contact a library staff member if you continue to have problems."
 msgstr "Väärä käyttäjätunnus tai salasana. Yritä uudelleen. Huomioi, että salasanat ovat kirjainkoosta riippuvaisia, joten pieni kirjain on eri merkki kuin ISO KIRJAIN.%s Käyttäjätilisi lukitaan liian monen epäonnistuneen kirjautumisen jälkeen.%s Ota yhteyttä kirjastoosi, jos kirjautumisongelmat jatkuvat."
@@ -6041,7 +6042,7 @@ msgstr "Luennoitsijat:"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:58
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-curbside-pickups.tt:244
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:206
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:208
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:153
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:283
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:287
@@ -6817,7 +6818,7 @@ msgid "See: %s%s%snext biblio%s"
 msgstr "Katso teosta: %s%s%sseuraava teos%s"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1082
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:107
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:109
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-overdrive-search.tt:79
 #, c-format
 msgid "Next"
@@ -7423,19 +7424,19 @@ msgid "Request updated"
 msgstr "Pyyntö päivitetty"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:21
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:149
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:151
 #, c-format
 msgid "Request placed"
 msgstr "Pyyntö tehty"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:39
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:79
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:81
 #, c-format
 msgid "New interlibrary loan request"
 msgstr "Uusi kaukolainapyyntö"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:43
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:157
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:159
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:29
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:31
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:47
@@ -7453,119 +7454,119 @@ msgstr "Kaukolainapyynnön vastuusvapauslauseke"
 msgid "Confirm request"
 msgstr "Vahvista kaukolainapyyntö"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:75
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:77
 #, c-format
 msgid "ILL module configuration problem. Contact your administrator."
 msgstr "Kaukolainamoduulin asetuksissa on virhe. Ole hyvä ja ota yhteyttä kirjastoon."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:96
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:98
 #, c-format
 msgid "Backends"
 msgstr "Kaukolainayhteydet"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:98
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:100
 #, c-format
 msgid "Provider:"
 msgstr "Kaukolainayhteys:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:121
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:124
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:133
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:123
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:126
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:135
 #, c-format
 msgid "Create a new request "
 msgstr "Luo uusi kaukolainapyyntö "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:140
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:142
 #, c-format
 msgid "Requests"
 msgstr "Pyynnöt"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:143
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:145
 #, c-format
 msgid "Request ID"
 msgstr "Pyynnön ID"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:146
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:148
 #, c-format
 msgid "Requested from"
 msgstr "Pyydetty kohteesta"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:147
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:149
 #, c-format
 msgid "Request type"
 msgstr "Pyynnön tyyppi"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:150
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:152
 #, c-format
 msgid "Last updated"
 msgstr "Viimeksi päivitetty"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:163
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:165
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:50
 #, c-format
 msgid "Details from library"
 msgstr "Tiedot kirjastolta"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:167
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:169
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:54
 #, c-format
 msgid "Request ID:"
 msgstr "Pyynnön ID:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:171
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:173
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:58
 #, c-format
 msgid "Requested from:"
 msgstr "Pyydetty kohteesta:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:176
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:178
 #, c-format
 msgid "Requested item:"
 msgstr "Pyydetty nide:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:177
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:179
 #, c-format
 msgid "View the requested item"
 msgstr "Katso pyydettyä nidettä"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:181
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:183
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:62
 #, c-format
 msgid "Collection library:"
 msgstr "Noutopaikka:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:185
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:187
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:66
 #, c-format
 msgid "Status:"
 msgstr "Tila:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:194
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:196
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:70
 #, c-format
 msgid "Request type:"
 msgstr "Pyynnön tyyppi:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:195
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:197
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:71
 #, c-format
 msgid "N/A"
 msgstr "Ei saatavilla"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:198
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:200
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:74
 #, c-format
 msgid "Request placed:"
 msgstr "Pyyntö tehty:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:202
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:204
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:78
 #, c-format
 msgid "Last updated:"
 msgstr "Viimeisin päivitys:"
 
 #. %1$s:  request.backend | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:216
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:218
 #, c-format
 msgid "Details from %s"
 msgstr "Tiedot kaukolainayhteydestä %s"
@@ -7574,64 +7575,64 @@ msgstr "Tiedot kaukolainayhteydestä %s"
 #. %2$s:  meta.value | html 
 #. %3$s:  ELSE 
 #. %4$s:  END 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:220
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:222
 #, c-format
 msgid "%s%s%sN/A%s"
 msgstr "%s%s%sN/A%s"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:230
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:232
 #, c-format
 msgid "Request cancellation"
 msgstr "Pyynnön peruutus"
 
 #. INPUT type=submit
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:232
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:234
 msgid "Submit modifications"
 msgstr "Tallenna muutokset"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:239
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:241
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:33
 #, c-format
 msgid "Interlibrary loan item availability"
 msgstr "Kaukolainaniteen saatavuus"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:244
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:246
 #, c-format
 msgid "Displaying availability results"
 msgstr "Näytetään saatavuustiedot"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:260
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:262
 #, c-format
 msgid "If you can't find what you are looking for, you can "
 msgstr "Jos et löydä etsimääsi, voit "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:262
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:264
 #, c-format
 msgid "continue creating your request"
 msgstr "jatka pyyntösi luomista"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:262
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:264
 #, c-format
 msgid "or "
 msgstr "tai "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:263
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:265
 #, c-format
 msgid "cancel your request"
 msgstr "peru pyyntö"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:273
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:275
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:35
 #, c-format
 msgid "ILL request disclaimer"
 msgstr "Kaukolainapyynnön vastuuvapauslauseke"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:313
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:315
 #, c-format
 msgid "Request history check"
 msgstr "Kaukolainapyyntöhistorian tarkistus"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:319
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:321
 #, c-format
 msgid "You have requested this interlibrary loan before:"
 msgstr "Olet tehnyt kaukolainapyynnön jo aikaisemmin tähän teokseen:"
@@ -7640,17 +7641,17 @@ msgstr "Olet tehnyt kaukolainapyynnön jo aikaisemmin tähän teokseen:"
 #. %2$s:  matching_request_for_patron.illrequest_id | html 
 #. %3$s:  matching_request_for_patron.capabilities.$matching_req_status.name | html 
 #. %4$s:  matching_request_for_patron.placed | $KohaDates 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:326
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:328
 #, c-format
 msgid "Request %s%s (%s) on %s"
 msgstr "Pyynnöt %s%s (%s) toimittajalle %s"
 
 #. INPUT type=submit
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:349
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:351
 msgid "Submit anyway"
 msgstr "Tallenna silti"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:355
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:357
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:37
 #, c-format
 msgid "Confirming request"
@@ -9068,7 +9069,7 @@ msgid "Forgotten password recovery"
 msgstr "Unohtuneen salasanan palautus"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-password-recovery.tt:77
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:596
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:606
 #, c-format
 msgid "Error"
 msgstr "Virhe"
@@ -12886,7 +12887,7 @@ msgid "You have renewed this item the maximum number of times allowed."
 msgstr "Lainan uusimiskerrat ovat tulleet täyteen."
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:146
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:233
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:236
 #, c-format
 msgid "You have renewed this item the maximum number of consecutive times without it being seen by the library."
 msgstr "Lainan uusimiskerrat ovat tulleet täyteen."
@@ -12897,7 +12898,7 @@ msgid "It is too soon after the checkout date for this item to be renewed."
 msgstr "Lainaa ei voi vielä uusia."
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:150
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:563
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:573
 #, c-format
 msgid "This item is on hold for another patron."
 msgstr "Tämä aineisto varattu toiselle asiakkaalle."
@@ -13094,15 +13095,15 @@ msgstr "Eräpäivä"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:740
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:816
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:184
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:634
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:646
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:644
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:656
 #, c-format
 msgid "Renew"
 msgstr "Uusinta"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:356
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:743
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:186
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:189
 #, c-format
 msgid "Fines"
 msgstr "Myöhästymismaksut"
@@ -13634,7 +13635,7 @@ msgid "Sorry, this self check-in station has lost authentication. Please contact
 msgstr "Itsepalvelulainausaseman autentikoitu yhteys tietokantaan on katkennut. Ole hyvä ja ota yhteys ylläpitoon."
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sci/sci-main.tt:96
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:681
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:691
 #, c-format
 msgid "Session lost"
 msgstr "Yhteys on katkennut"
@@ -13678,6 +13679,7 @@ msgstr "Viivakoodit"
 
 # painike
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sci/sci-main.tt:166
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:186
 #, c-format
 msgid "Check in"
 msgstr "Palauta"
@@ -13793,8 +13795,8 @@ msgstr "Itsepalvelulainaus &rsaquo; %s%s%sKoha %s"
 #. For the first occurrence,
 #. %1$s:  LibraryName | html 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:76
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:296
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:377
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:306
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:387
 #, c-format
 msgid "%s Self checkout system"
 msgstr "%s Itsepalvelulainaus"
@@ -13871,253 +13873,254 @@ msgstr "Lainassa: "
 msgid "Checkouts for %s "
 msgstr "Asiakkaan %s lainat "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:202
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:205
 #, c-format
 msgid "NEW"
 msgstr "UUSI"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:216
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:219
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:252
 #, c-format
 msgid "Issue renews"
 msgstr "Uusinta"
 
 #. INPUT type=submit name=confirm  
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:225
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:227
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:641
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:653
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:228
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:230
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:651
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:663
 #, c-format
 msgid "Renew item"
 msgstr "Uusi laina"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:231
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:234
 #, c-format
 msgid "This is a on-site checkout, it cannot be renewed."
 msgstr "Tämä on on-site-laina, jota ei voi uusia."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:235
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:238
 #, c-format
 msgid "This item cannot yet be renewed."
 msgstr "Nidettä ei voi vielä uusia."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:237
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:240
 #, c-format
 msgid "No renewals allowed"
 msgstr "Ei voi uusia"
 
-#. INPUT type=submit name=confirm
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:241
-msgid "Check in item"
-msgstr "Palauta laina"
-
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:248
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:244
 #, c-format
 msgid "This item is scheduled for automatic renewal"
 msgstr "Tämä nide on määritetty uusiutumaan automaattisesti"
 
+#. INPUT type=submit name=confirm
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:256
+msgid "Check in item"
+msgstr "Palauta laina"
+
 #. %1$s:  IF ( ISSUE.charges ) 
 #. %2$s:  ELSE 
 #. %3$s:  END 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:253
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:263
 #, c-format
 msgid "%sYes%sNo%s "
 msgstr "%sKyllä%sEi%s "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:261
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:271
 #, c-format
 msgid "Show your checkouts"
 msgstr "Näytä lainat"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:264
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:274
 #, c-format
 msgid "You currently have nothing checked out."
 msgstr "Ei lainoja."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:274
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:284
 #, c-format
 msgid "You currently have no pending holds."
 msgstr "Ei odottavia varauksia."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:339
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:349
 #, c-format
 msgid "Please enter your card number:"
 msgstr "Kirjastokortin numero:"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:398
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:408
 msgid "End session"
 msgstr "Lopeta istunto"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:398
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:408
 msgid "Print receipt and end session"
 msgstr "Tulosta kuitti ja päätä istunto"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:398
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:408
 msgid "Would you like to print a receipt?"
 msgstr "Haluatko tulostaa kuitin?"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:539
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:549
 #, c-format
 msgid "Item cannot be checked out."
 msgstr "Ei lainata"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:540
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:550
 #, c-format
 msgid "Sorry, this item cannot be checked out at this station."
 msgstr "Nidettä ei voi lainata tästä lainauspisteestä."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:547
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:557
 #, c-format
 msgid "The system does not recognize this barcode."
 msgstr "Järjestelmä ei tunnista tätä viivakoodia."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:549
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:559
 #, c-format
 msgid "You have reached the maximum limit of items checked out."
 msgstr "Lainojen enimmäismäärä on tulleet täyteen."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:551
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:561
 #, c-format
 msgid "This item is checked out to someone else."
 msgstr "Tämä nide on lainattu toiselle asiakkaalle."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:553
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:563
 #, c-format
 msgid "You cannot renew this item again."
 msgstr "Et voi uusia tätä nidettä uudestaan."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:555
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:565
 #, c-format
 msgid "This item is not for loan."
 msgstr "Tämä teos ei ole lainattavana."
 
 #. %1$s:  item.DEBT | $Price with_symbol => 1 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:557
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:567
 #, c-format
 msgid "You owe the library %s and cannot check out."
 msgstr "Lainaus estetty, koska sinulle on kertynyt maksamattomia maksuja %s."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:559
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:569
 #, c-format
 msgid "This item has been withdrawn from the collection."
 msgstr "Tämä nide on poistettu lainauskierrosta."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:561
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:571
 #, c-format
 msgid "This item is restricted."
 msgstr "Niteellä on rajoituksia."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:565
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:575
 #, c-format
 msgid "This item belongs to another library."
 msgstr "Tämän nide kuuluu toiseen kirjastoon."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:567
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:577
 #, c-format
 msgid "Your account has expired."
 msgstr "Kirjastokortti on vanhentunut."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:569
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:579
 #, c-format
 msgid "Your account has been suspended."
 msgstr "Käyttäjätilisi on jäädytetty."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:571
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:581
 #, c-format
 msgid "This library card has been declared lost."
 msgstr "Tämä kirjastokortti on ilmoitettu kadonneeksi."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:573
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:583
 #, c-format
 msgid "Your contact information seems to be incomplete."
 msgstr "Yhteystietonne ovat puutteelliset."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:575
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:585
 #, c-format
 msgid "Due date is not valid."
 msgstr "Virheellinen eräpäivä."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:577
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:587
 #, c-format
 msgid "Item must be checked out at a circulation desk."
 msgstr "Nide täytyy lainata lainaustiskistä."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:579
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:589
 #, c-format
 msgid "Please see a member of the library staff."
 msgstr "Ole hyvä ja ota yhteyttä kirjaston henkilökuntaan."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:585
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:620
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:595
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:630
 #, c-format
 msgid "Return"
 msgstr "Takaisin"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:591
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:627
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:601
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:637
 #, c-format
 msgid "Return this item"
 msgstr "Palauta laina"
 
 #. INPUT type=submit name=confirm
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:602
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:612
 msgid "Return to account summary"
 msgstr "Palaa etusivulle"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:611
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:621
 #, c-format
 msgid "Please confirm the checkout:"
 msgstr "Vahvista laina:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:614
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:624
 #, c-format
 msgid "This item is already checked out to you: "
 msgstr "Nide on jo lainattu sinulle: "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:673
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:683
 #, c-format
 msgid "Sorry, this self-checkout station has lost authentication. Please contact the administrator to resolve this problem."
 msgstr "Itsepalvelulainausaseman autentikoitu yhteys tietokantaan on katkennut. Ole hyvä ja ota yhteys ylläpitoon."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:682
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:692
 #, c-format
 msgid "You are accessing self-checkout from a different IP address! please log in again."
 msgstr "Tunnuksen käyttämä IP-osoite on muuttunut. Kirjaudu uudelleen sisään."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:690
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:700
 #, c-format
 msgid "Record not found"
 msgstr "Ei tietueita"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:691
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:701
 #, c-format
 msgid "Your userid was not found in the database. Please try again."
 msgstr "Kirjastokorttia ei löytynyt tietokannasta. Ole hyvä ja yritä uudelleen."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:700
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:706
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:710
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:716
 #, c-format
 msgid "Item checked out "
 msgstr "Nide lainattu "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:712
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:722
 #, c-format
 msgid "Item renewed "
 msgstr "Nide uusittu "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:717
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:727
 #, c-format
 msgid "Item not renewed"
 msgstr "Nidettä ei uusittu"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:722
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:732
 #, c-format
 msgid "Item not checked in: please see circulation staff for assistance"
 msgstr "Nidettä ei palautettu: ole hyvä ja ota yhteyttä kirjaston henkilökuntaan"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:727
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:737
 #, c-format
 msgid "Item checked in "
 msgstr "Nide palautettu "
@@ -14956,6 +14959,10 @@ msgstr "000 "
 
 #~ msgid "text/html; charset=utf-8"
 #~ msgstr "text/html; charset=utf-8"
+
+#, c-format
+#~ msgid "until"
+#~ msgstr "ja aktivoi varaukset"
 
 #, c-format
 #~ msgid "was not found in the database. Please try again."
