@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Koha 22.11.26.000\n"
 "POT-Creation-Date: 2025-03-27 03:28+0000\n"
-"PO-Revision-Date: 2025-05-10 04:26+0000\n"
+"PO-Revision-Date: 2025-05-13 04:17+0000\n"
 "Last-Translator: Anneli Österman <anneli.osterman@koha-suomi.fi>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: fi-FI\n"
@@ -188,14 +188,14 @@ msgid "Hold waiting too long"
 msgstr "Noutamaton varaus"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/accounts.inc:28
-#, fuzzy, c-format
+#, c-format
 msgid "Payment from library to patron"
-msgstr "Tiedot kirjastolta"
+msgstr "Maksusuoritus kirjastolta asiakkaalle"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/accounts.inc:29
-#, fuzzy, c-format
+#, c-format
 msgid "Credit has been voided"
-msgstr "Asetuksesi on päivitetty."
+msgstr "Hyvitys on mitätöity"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/accounts.inc:36
 #, c-format
@@ -240,7 +240,7 @@ msgstr "Kadonneen niteen käsittelykulun hyvitys"
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/accounts.inc:44
 #, c-format
 msgid "Purchase"
-msgstr ""
+msgstr "Osto"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/accounts.inc:45
 #, c-format
@@ -436,14 +436,14 @@ msgid "%s %s %s No title %s %s%s,%s %s %s %s %s %s %s %s %s %s %s %s %s %s %s "
 msgstr "%s %s %s Ei nimekettä %s %s%s,%s %s %s %s %s %s %s %s %s %s %s %s %s %s %s "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/biblio-title.inc:7
-#, fuzzy, c-format
+#, c-format
 msgid "No bibliographic record"
-msgstr "HarvestBibliographicRecords "
+msgstr "Ei nimeketietuetta"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/biblio-title.inc:9
-#, fuzzy, c-format
+#, c-format
 msgid "No title"
-msgstr "10 nimekettä"
+msgstr "Ei otsikkoa"
 
 #. SCRIPT
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/calendar.inc:51
@@ -1010,9 +1010,9 @@ msgid "%s %s %s %s %s %s %s %s %s %s %s%s %s %s %s %s [%% # [ WRAPPER tab_item t
 msgstr "%s %s %s %s %s %s %s %s %s %s %s%s %s %s %s %s [%% # [ WRAPPER tab_item tabname= \"tab_name_1\" bt_active= 1 ] "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/html_helpers.inc:40
-#, fuzzy, c-format
+#, c-format
 msgid "Tab text 1"
-msgstr "Tyhjennä päiväys"
+msgstr "Välilehtiteksti 1"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/html_helpers.inc:40
 #, c-format
@@ -1020,9 +1020,9 @@ msgid "[ END ] %%] [%% # [ WRAPPER tab_item tabname= \"tab_name_2\" ] "
 msgstr "[ END ] %%] [%% # [ WRAPPER tab_item tabname= \"tab_name_2\" ] "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/html_helpers.inc:41
-#, fuzzy, c-format
+#, c-format
 msgid "Tab text 2"
-msgstr "Tyhjennä päiväys"
+msgstr "Välilehtiteksti 2"
 
 #. %1$s:  #             ...                                                                                     
 #. %2$s:  #         [ END ]                                                                                     
@@ -1258,7 +1258,7 @@ msgstr "Kori"
 #. A
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:41
 msgid "Show dropdown with detailed list information"
-msgstr ""
+msgstr "Näytä pudotusvalikko, jossa on yksityiskohtaiset luettelotiedot"
 
 #. A
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:41
@@ -4307,7 +4307,7 @@ msgstr "Maksusi %s on käsitelty."
 
 #. %1$s:  message_value | html 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-account.tt:54
-#, fuzzy, c-format
+#, c-format
 msgid "A payment with the transaction ID '%s' has already been posted to an account."
 msgstr "Maksu tapahtumatunnisteella '%s' löytyy jo tiedoistasi."
 
@@ -4319,7 +4319,7 @@ msgstr "Ota yhteys kirjastoon, jos tarvitset lisätietoja."
 
 #. %1$s:  message_value | html 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-account.tt:57
-#, fuzzy, c-format
+#, c-format
 msgid "The transaction ID '%s' for this payment is invalid."
 msgstr "Tapahtumatunnus '%s' tälle maksulle on virheellinen."
 
@@ -4493,7 +4493,7 @@ msgstr "%s &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; %s ja %s "
 #. SELECT name=idx
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-advsearch.tt:60
 msgid "Choose search type for field %s"
-msgstr ""
+msgstr "Valitse hakutyyppi kentälle %s"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-advsearch.tt:61
 #, c-format
@@ -4619,9 +4619,8 @@ msgstr "Viivakoodi"
 
 #. INPUT type=text name=q
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-advsearch.tt:115
-#, fuzzy
 msgid "Enter field %s search terms"
-msgstr "Syötä hakusanat"
+msgstr "Syötä kentän %s hakusanat"
 
 #. A
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-advsearch.tt:119
@@ -5618,9 +5617,8 @@ msgstr "Lataa "
 
 #. A
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-basket.tt:34
-#, fuzzy
 msgid "Select format and download cart"
-msgstr "Valitse tallennusmuoto"
+msgstr "Valitse tallennusmuoto ja lataa kori"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-basket.tt:36
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-downloadcart.tt:17
@@ -6593,9 +6591,9 @@ msgid "Images"
 msgstr "Kuvat"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:491
-#, fuzzy, c-format
+#, c-format
 msgid "Play media"
-msgstr "Toista media "
+msgstr "Toista media"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:497
 #, c-format
@@ -8455,9 +8453,9 @@ msgid "New"
 msgstr "Uusi"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:993
-#, fuzzy, c-format
+#, c-format
 msgid "Data privacy policy consent"
-msgstr "tietosuojaselosteessa"
+msgstr "Tietosuojakäytännön suostumus"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:999
 #, c-format
@@ -9133,9 +9131,9 @@ msgid "Your consents"
 msgstr "Suostumukset"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-patron-consent.tt:42
-#, fuzzy, c-format
+#, c-format
 msgid "In order to keep you logged in, we need your consent to process personal data as specified in the privacy policy linked below."
-msgstr "Voidaksemme pitää sinut sisäänkirjautuneena, tarvitsemme EU:n yleisen tietosuoja-asetuksen (25.5.2018) mukaisesti hyväksyntäsi henkilötietojesi käsittelyyn."
+msgstr "Voidaksemme pitää sinut sisäänkirjautuneena, tarvitsemme alla määritellyn tietosuoja-asetuksen mukaisen hyväksyntäsi henkilötietojesi käsittelyyn."
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-patron-consent.tt:43
 #, c-format
@@ -9143,9 +9141,9 @@ msgid "Please save your consent below or log out. Thank you!"
 msgstr "Tallenna alla oleva suostumus tai kirjaudu ulos. Kiitos!"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-patron-consent.tt:51
-#, fuzzy, c-format
+#, c-format
 msgid "Privacy policy consents"
-msgstr "tietosuojaselosteessa"
+msgstr "Tietosuojakäytännön suostumus"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-patron-consent.tt:56
 #, c-format
@@ -9286,9 +9284,9 @@ msgid "Never"
 msgstr "Ei koskaan"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-privacy.tt:124
-#, fuzzy, c-format
+#, c-format
 msgid "Allow your guarantor to view your current charges?"
-msgstr "Saako huoltajasi nähdä lainasi?"
+msgstr "Saako takaajasi nähdä maksusi?"
 
 #. %1$s:  FOREACH gr IN borrower.guarantor_relationships 
 #. %2$s:  SET g = gr.guarantor 
@@ -10130,7 +10128,7 @@ msgstr "Voit tehdä vain %s yhtäaikaista varausta "
 
 #. %1$s:  bad_biblionumber | html 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:87
-#, fuzzy, c-format
+#, c-format
 msgid "ERROR: No record found for record ID %s. "
 msgstr "VIRHE: Ei teostietoja tällä ID-numerolla %s. "
 
@@ -10145,9 +10143,9 @@ msgid "You must select a library for pickup. "
 msgstr "Valitse noutopaikka. "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:105
-#, fuzzy, c-format
+#, c-format
 msgid "ERROR: No record ID specified. "
-msgstr "VIRHE: ID-numeroa ei ole määritetty. "
+msgstr "VIRHE: Tietueen ID-numeroa ei ole määritetty. "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:111
 #, c-format
@@ -10533,9 +10531,8 @@ msgstr "Haun '%s'%s tulokset, sivu %s / %s%s"
 #. A
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:47
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:49
-#, fuzzy
 msgid "You searched %sfor '%s'%s%s with limit(s): '%s'%s"
-msgstr "Etsit %s haulla '%s'%s%s rajauksilla: '%s'%s"
+msgstr "Etsit %shaulla '%s'%s%s rajauksilla: '%s'%s"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:49
 #, c-format
@@ -11795,9 +11792,8 @@ msgstr "Tässä listassa on %s nimekettä"
 
 #. A
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:226
-#, fuzzy
 msgid "Select format and download list"
-msgstr "Valitse tallennusmuoto"
+msgstr "Valitse tallennusmuoto ja lataa lista"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:239
 #, c-format
@@ -11951,7 +11947,7 @@ msgstr "Uusi omistaja: "
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:756
 #, c-format
 msgid "Transfer"
-msgstr "Siirto"
+msgstr "Siirrä"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:701
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:786
@@ -12809,34 +12805,34 @@ msgid "You've reached your daily holds limit"
 msgstr "Et voi tehdä enempää varauksia tänään"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:84
-#, fuzzy, c-format
+#, c-format
 msgid "You have too many holds already"
-msgstr "Ei noudettavia varauksia tässä kirjastossa"
+msgstr "Sinulla on liikaa varauksia"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:86
-#, fuzzy, c-format
+#, c-format
 msgid "Not holdable"
-msgstr "Ei saatavilla"
+msgstr "Ei varattavissa"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:88
-#, fuzzy, c-format
+#, c-format
 msgid "You are from a different library"
-msgstr "Coce-kuva Open Librarysta"
+msgstr "Olet toisesta kirjastosta"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:90
 #, c-format
 msgid "Holds are not allowed from your library"
-msgstr ""
+msgstr "Kirjastostasi ei voi varata"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:92
-#, fuzzy, c-format
+#, c-format
 msgid "You already have a hold for this item"
-msgstr "Noudosta on jo sovittu tämän kirjaston kanssa."
+msgstr "Sinulla on jo varaus tähän teokseen"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:94
 #, c-format
 msgid "Cannot be transferred to pickup library"
-msgstr ""
+msgstr "Ei voi kuljettaa noutokirjastoon"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:96
 #, c-format
@@ -12844,9 +12840,9 @@ msgid "The chosen pickup location is not allowed"
 msgstr "Valittu noutopaikka ei ole sallittu"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:98
-#, fuzzy, c-format
+#, c-format
 msgid "No holds are allowed on this item"
-msgstr "Et voi tehdä varauspyyntöä tähän niteeseen."
+msgstr "Ei varattavissa"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:100
 #, c-format
@@ -12854,9 +12850,9 @@ msgid "Library is not a valid pickup location"
 msgstr "Tämä kirjasto ei ole sallittu noutopaikka"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:102
-#, fuzzy, c-format
+#, c-format
 msgid "No valid pickup location"
-msgstr "Uusi noutopaikka:"
+msgstr "Ei kelvollista noutokirjastoa"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:104
 #, c-format
@@ -12866,18 +12862,18 @@ msgstr "Ei lainata"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:106
 #, c-format
 msgid "There are items available in the library, please visit to check them out"
-msgstr ""
+msgstr "Kirjastossasi on saatavana olevia niteitä, käy lainaamassa ne kirjastostasi"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:108
 #, c-format
 msgid "Error when placing hold, please report this to the library"
-msgstr ""
+msgstr "Varaamisessa tapahtui virhe, otathan yhteyttä kirjastoon"
 
 #. %1$s:  fail | html 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:110
-#, fuzzy, c-format
+#, c-format
 msgid "Error: %s"
-msgstr "Virhe %s"
+msgstr "Virhe: %s"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:120
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:126
