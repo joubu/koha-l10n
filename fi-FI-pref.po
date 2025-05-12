@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 23.05.16.000\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:12-0300\n"
-"PO-Revision-Date: 2025-05-07 03:58+0000\n"
+"PO-Revision-Date: 2025-05-13 04:13+0000\n"
 "Last-Translator: Anneli Österman <anneli.osterman@koha-suomi.fi>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: fi-FI\n"
@@ -629,7 +629,7 @@ msgstr "<a href=\"/cgi-bin/koha/admin/branches.pl\">Linkki kirjastojen ylläpito
 
 # Administration > Login options > AutoLocation
 msgid "admin.pref#AutoLocation# Limit the libraries staff can select at login to those where their computer's IP address is within the library's specified range or to libraries without an IP restriction: "
-msgstr ""
+msgstr "Rajoita käyttäjän valittavissa olevat kirjastot niihin, joiden IP-osoite kuuluu kirjastolle määritettyyn IP-osoiteavaruuteen tai kirjastoihin, joilla ei ole IP-osoite-rajauksia: "
 
 # Administration > Login options > AutoLocation
 # Administration > Login options
@@ -638,7 +638,7 @@ msgstr "Ei"
 
 # Administration > Login options > AutoLocation
 msgid "admin.pref#AutoLocation# Staff can only choose their library at login if they have the \"loggedinlibrary\" permission. This setting will override the <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=StaffLoginBranchBasedOnIP\">StaffLoginBranchBasedOnIP</a> system preference. In the event of multiple libraries with matching IPs, branchcode (alphabetically) will be the tie breaker."
-msgstr ""
+msgstr "Käyttäjät voivat valita kirjautumiskirjastonsa vain, jos heillä on \"loggedinlibrary\"-käyttäjäoikeus. Tämä asetus ohittaa <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=StaffLoginBranchBasedOnIP\">StaffLoginLibraryBasedOnIP</a> -järjestelmäasetuksen. Jos useammalla kirjastoyksiköllä on sama IP-osoite, käytetään aakkosissa ensimmäistä kirjastoyksikköä."
 
 # Administration > Login options > AutoLocation
 # Administration > Login options
@@ -1015,25 +1015,23 @@ msgstr "Väliaikaistiedostoon"
 
 # Administration > Login options > AutoLocation
 # Administration > Login options
-#, fuzzy
 msgid "admin.pref#StaffLoginBranchBasedOnIP# No"
 msgstr "Ei"
 
 # Administration > Login options > StaffLoginBranchBasedOnIP
 msgid "admin.pref#StaffLoginBranchBasedOnIP# Note: If IPs overlap, the first found match will be used."
-msgstr ""
+msgstr "Huomioi: Jos IP-osoitteet ovat päällekäisiä, käytetään ensimmäistä vastaavaa."
 
 # Administration > Login options > StaffLoginBranchBasedOnIP
 msgid "admin.pref#StaffLoginBranchBasedOnIP# Set logged in library for staff by matching their current IP to the library configuration: "
-msgstr ""
+msgstr "Aseta henkilökunnan kirjautumiskirjasto automaattisesti, jos heidän nykyinen IP-osoitteensa vastaa kirjaston asetuksia: "
 
 # Administration > Login options > StaffLoginBranchBasedOnIP
 msgid "admin.pref#StaffLoginBranchBasedOnIP# This setting will be overridden by <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=AutoLocation\">AutoLocation</a> system preference. In the event of multiple branches with matching IPs, branchcode (alphabetically) will be the tie breaker."
-msgstr ""
+msgstr "Tämä asetus ohittaa <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=AutoLocation\">AutoLocation</a> -järjestelmäasetuksen. Jos useammalla kirjastoyksiköllä on sama IP-osoite, käytetään aakkosissa ensimmäistä kirjastoyksikköä."
 
 # Administration > Login options > AutoLocation
 # Administration > Login options
-#, fuzzy
 msgid "admin.pref#StaffLoginBranchBasedOnIP# Yes"
 msgstr "Kyllä"
 
@@ -5516,7 +5514,7 @@ msgstr "Älä salli"
 # Circulation > Holds policy > OPACHoldsIfAvailableAtPickup
 # Circulation > Holds policy
 msgid "circulation.pref#OPACHoldsIfAvailableAtPickup# patrons to place a hold at pickup locations (libraries) where the item is available."
-msgstr "asiakkaiden tehdä varauksia noutopaikoihin (kirjastoihin), joissa nide on saatavana."
+msgstr "varausten noutamista sellaisista kirjastoista, joissa nide on saatavana."
 
 # Circulation > Holds policy > OPACHoldsIfAvailableAtPickupExceptions
 msgid "circulation.pref#OPACHoldsIfAvailableAtPickupExceptions# Patron categories not affected by <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACHoldsIfAvailableAtPickup\">OPACHoldsIfAvailableAtPickup</a>:"
@@ -12400,9 +12398,8 @@ msgstr "oletuksena järjestyksessä seuraavaa käytettävissä olevaa kirjastoko
 
 # Patrons > Patron relationships > borrowerRelationship
 # Patrons > Patron relationships
-#, fuzzy
 msgid "patrons.pref#borrowerRelationship# (input multiple choices separated by |)."
-msgstr "(erota useampi vaihtoehto |-merkillä). Jätä tyhjäksi, jos ei käytössä."
+msgstr "(erota useampi vaihtoehto |-merkillä)."
 
 # Patrons > Patron relationships > borrowerRelationship
 # Patrons > Patron relationships
