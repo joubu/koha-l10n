@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Koha 22.11.26.000\n"
 "POT-Creation-Date: 2025-04-05 03:20+0000\n"
-"PO-Revision-Date: 2025-05-10 04:26+0000\n"
+"PO-Revision-Date: 2025-05-13 04:17+0000\n"
 "Last-Translator: Anneli Österman <anneli.osterman@koha-suomi.fi>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: fi-FI\n"
@@ -3676,9 +3676,9 @@ msgid "%s records have successfully been reindexed. "
 msgstr "%s tietuetta on uudelleen indeksoitu. "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/update_elastic_index.inc:11
-#, fuzzy, c-format
+#, c-format
 msgid "Job data could not be read, see the logs for details "
-msgstr "Kenttää ei voitu poistaa. Tarkista loki."
+msgstr "Työn tietoja ei voitu lukea, katso lokeilta tarkemmat tiedot "
 
 #. %1$s:  END 
 #. %2$s:  SWITCH m.code 
@@ -3691,9 +3691,9 @@ msgid "%s %s %s Something went wrong during the indexation process: %s %s "
 msgstr "%s %s %s Jotain meni pieleen indeksoinnin aikana: %s %s "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/update_elastic_index.inc:37
-#, fuzzy, c-format
+#, c-format
 msgid "Record IDs:"
-msgstr "Tietue:"
+msgstr "Tietue IDt:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/update_holds_queue_for_biblios.inc:6
 #, c-format
@@ -3946,9 +3946,9 @@ msgid "Vendor not found."
 msgstr "Toimittajaa ei löytynyt."
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/blocking_errors.inc:17
-#, fuzzy, c-format
+#, c-format
 msgid "This order cannot be edited, the basket is closed or the order was already received."
-msgstr "Tätä tilausta ei voi muokata, tilauskori on suljettu."
+msgstr "Tätä tilausta ei voi muokata, tilauskori on suljettu tai tilaus on jo vastaanotettu."
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/blocking_errors.inc:19
 #, c-format
@@ -5569,7 +5569,6 @@ msgstr "Ilmeni ongelma, ole hyvä ja tarkista lokitiedot"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/includes/cateditor-ui.inc:42
-#, fuzzy
 msgid "This will retrieve macros stored in the browser, save them in the database, and delete them from the browser. Proceed?"
 msgstr "Tämä hakee selaimeen tallennetut macrot, tallentaa ne tietokantaan ja poistaa ne selaimesta. Jatketaanko?"
 
@@ -5649,7 +5648,7 @@ msgstr "Sallittu ikäväli on %s-%s. "
 #: koha-tmpl/intranet-tmpl/prog/en/includes/category-out-of-age-limit.inc:2
 #, c-format
 msgid "Patron's age is incorrect for their category."
-msgstr "Asiakkaan ikä on asiakaslajin ikärajan ulkopuolella."
+msgstr "Asiakkaan ikä ei ole asiakastyypin sallituissa rajoissa."
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/category-out-of-age-limit.inc:4
 #, c-format
@@ -6881,7 +6880,7 @@ msgstr "Kuljetukset ja siirrot"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/virtualshelves/tables/shelves_results.tt:67
 #, c-format
 msgid "Transfer"
-msgstr "Siirto"
+msgstr "Siirrä"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/circ-nav.inc:102
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation-home.tt:127
@@ -8650,9 +8649,9 @@ msgid "Move hold down"
 msgstr "Siirrä varausta alas"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/holds_table.inc:131
-#, fuzzy, c-format
+#, c-format
 msgid "Expired:"
-msgstr "Vanhentunut"
+msgstr "Vanhentunut:"
 
 #. %1$s: - IF ( hold.atdestination ) -
 #: koha-tmpl/intranet-tmpl/prog/en/includes/holds_table.inc:137
@@ -10360,9 +10359,9 @@ msgstr "(ref)"
 
 #. %1$s:  authtypetext | html 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/merge-record.inc:73
-#, fuzzy, c-format
+#, c-format
 msgid "Destination record (%s)"
-msgstr "Kohdetietue"
+msgstr "Kohdetietue (%s)"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/messaging-preference-form.inc:9
 #, c-format
@@ -13092,9 +13091,9 @@ msgid "Add, edit and delete patron lists and their contents "
 msgstr "Lisätä, muokata ja poistaa asiakaslistoja ja niiden sisältöjä "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/permissions.inc:565
-#, fuzzy, c-format
+#, c-format
 msgid "Manage staged MARC records, including completing and reversing imports "
-msgstr "Hallinnoida välivarastoituja MARC-tietueita, myös tuontien täydentäminen ja peruutus"
+msgstr "Hallinnoida välivarastoituja MARC-tietueita, myös tuontien hyväksyminen ja peruutus "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/permissions.inc:570
 #, c-format
@@ -27530,7 +27529,7 @@ msgstr "kirjastoittain"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/pendingreserves.tt:98
 #, c-format
 msgid "by %s"
-msgstr "%s"
+msgstr "/ %s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/aqplan.tt:211
 #, c-format
@@ -38924,7 +38923,7 @@ msgstr "Kuvailupohja:"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/authorities/merge.tt:115
 #, c-format
 msgid "Multiple authority types are used. There may be data loss when merging."
-msgstr ""
+msgstr "Useita auktoriteettityyppejä käytössä. Yhdistettäessä voidaan menettää tietoja."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/authorities/searchresultlist-auth.tt:24
 #: koha-tmpl/intranet-tmpl/prog/en/modules/authorities/searchresultlist.tt:32
@@ -59614,7 +59613,7 @@ msgstr "Tämä kirjasto ei ole sallittu noutopaikka"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:774
 #, c-format
 msgid "No valid pickup location"
-msgstr "Ei sallittua noutopaikkaa"
+msgstr "Ei kelvollista noutokirjastoa"
 
 #. %1$s:  itemloo.date_due | $KohaDates as_due_date => 1 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:836
