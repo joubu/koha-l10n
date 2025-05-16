@@ -1,7 +1,7 @@
 # Compendium of es.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.12.00.043\n"
+"Project-Id-Version: Koha 24.12.00.045\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:11-0300\n"
 "PO-Revision-Date: 2025-05-01 03:01+0000\n"
@@ -4905,14 +4905,31 @@ msgid "circulation.pref#LoadCheckoutsTableDelay# seconds when \"Always show chec
 msgstr "segundos cuando \"Mostrar siempre los préstamos automáticamente\" o <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=AlwaysLoadCheckoutsTable\">AlwaysLoadCheckoutsTable</a> estén habilitados."
 
 # Circulation > Holds policy > LocalHoldsPriority
+msgid "circulation.pref#LocalHoldsPriority# <br/><strong>Note:</strong> If a group option is selected, LocalHoldsPriorityPatronControl and LocalHoldsPriorityItemControl will use the <a href=\"/cgi-bin/koha/admin/library_groups.pl\">library hold group</a> of the selected libraries."
+msgstr ""
+
+# Circulation > Holds policy > LocalHoldsPriority
 # Circulation > Holds Policy
 msgid "circulation.pref#LocalHoldsPriority# Don't give"
 msgstr "No proporcionar"
 
 # Circulation > Holds policy > LocalHoldsPriority
 # Circulation > Holds Policy
-msgid "circulation.pref#LocalHoldsPriority# Give"
-msgstr "Proporcionar"
+#, fuzzy
+msgid "circulation.pref#LocalHoldsPriority# Give library"
+msgstr "biblioteca de origen"
+
+# Circulation > Holds policy > LocalHoldsPriority
+# Circulation > Holds Policy
+#, fuzzy
+msgid "circulation.pref#LocalHoldsPriority# Give library group"
+msgstr "biblioteca de origen"
+
+# Circulation > Holds policy > LocalHoldsPriority
+# Circulation > Holds Policy
+#, fuzzy
+msgid "circulation.pref#LocalHoldsPriority# Give library then library group"
+msgstr "biblioteca de origen"
 
 # Circulation > Holds policy > LocalHoldsPriority
 # Circulation > Holds Policy
@@ -9348,7 +9365,8 @@ msgid "opac.pref#OPACAcquisitionDetails# the acquisition details on OPAC detail 
 msgstr "los detalles de adquisición en las páginas de detalles del OPAC."
 
 # OPAC > Features > OPACAuthorIdentifiersAndInformation
-msgid "opac.pref#OPACAuthorIdentifiersAndInformation# <strong>NOTE:</strong> Identifiers for authors and contributors - valid codes to use in the source subfield (024$2) are currently: orcid (ORCID), scopus (ScopusID), loop (Loop ID), rid (Publons ID), and viaf (VIAF ID)."
+#, fuzzy
+msgid "opac.pref#OPACAuthorIdentifiersAndInformation# <strong>NOTE:</strong> Identifiers for authors and contributors - valid codes to use in the source subfield (024$2) are currently: isni (ISNI), orcid (ORCID), scopus (ScopusID), loop (Loop ID), rid (Publons ID), viaf (VIAF ID), and wikidata (WIKIDATA ID)."
 msgstr "<strong>NOTA:</strong> Identificadores para autores y contribuyentes - los códigos válidos para utilizar en el subcampo de fuente (024$2) actualmente son: orcid (ORCID), scopus (ScopusID), loop (Loop ID), rid (Publons ID), y viaf (VIAF ID)."
 
 # OPAC > Features > OPACAuthorIdentifiers
@@ -16391,6 +16409,11 @@ msgstr "filas del reporte solicitado a través del web service de reportes."
 # Circulation > Checkout Policy
 #~ msgid "circulation.pref#HoldsInNoissuesCharge# Include"
 #~ msgstr "Incluir"
+
+# Circulation > Holds policy > LocalHoldsPriority
+# Circulation > Holds Policy
+#~ msgid "circulation.pref#LocalHoldsPriority# Give"
+#~ msgstr "Proporcionar"
 
 # Circulation > Checkout policy > ManInvInNoissuesCharge
 # Circulation > Checkout Policy
