@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 24.12.00.045\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:13-0300\n"
-"PO-Revision-Date: 2025-04-26 03:00+0000\n"
+"PO-Revision-Date: 2025-05-17 03:01+0000\n"
 "Last-Translator: marieluce <marie-luce.laflamme@inLibro.com>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: fr-CA\n"
@@ -59,19 +59,19 @@ msgstr "Annulation"
 
 #: installer/data/mysql/en/mandatory/account_credit_types.yml:account_credit_types:1:row:11
 msgid "Lost item processing fee refund"
-msgstr "Remboursement de frais d'administration pour exemplaire perdu"
+msgstr "Remboursement des frais de traitement d'exemplaire perdu"
 
 #: installer/data/mysql/en/mandatory/account_credit_types.yml:description:1
 msgid "Credit types used in Koha"
-msgstr "Types de crédits utilisés dans Koha"
+msgstr "Types de crédit utilisés dans Koha"
 
 #: installer/data/mysql/en/mandatory/account_debit_types.yml:account_debit_types:1:row:1
 msgid "Account creation fee"
-msgstr "Frais d'abonnement"
+msgstr "Frais de création de compte"
 
 #: installer/data/mysql/en/mandatory/account_debit_types.yml:account_debit_types:1:row:2
 msgid "Account renewal fee"
-msgstr "Frais de renouvellement d'abonnement"
+msgstr "Frais de renouvellement de compte"
 
 #: installer/data/mysql/en/mandatory/account_debit_types.yml:account_debit_types:1:row:3
 msgid "Article request fee"
@@ -83,7 +83,7 @@ msgstr "Exemplaire perdu"
 
 #: installer/data/mysql/en/mandatory/account_debit_types.yml:account_debit_types:1:row:5
 msgid "Manual fee"
-msgstr "Frais manuel"
+msgstr "Frais manuels"
 
 #: installer/data/mysql/en/mandatory/account_debit_types.yml:account_debit_types:1:row:6
 msgid "New card fee"
@@ -95,11 +95,11 @@ msgstr "Frais de retard"
 
 #: installer/data/mysql/en/mandatory/account_debit_types.yml:account_debit_types:1:row:8
 msgid "Lost item processing fee"
-msgstr "Frais d'administration pour exemplaire perdu"
+msgstr "Frais de traitement d'exemplaire perdu"
 
 #: installer/data/mysql/en/mandatory/account_debit_types.yml:account_debit_types:1:row:9
 msgid "Payment from library to patron"
-msgstr "Paiement de la bibliothèque à l'utilisateur"
+msgstr "Remboursement de la bibliothèque à l'utilisateur"
 
 #: installer/data/mysql/en/mandatory/account_debit_types.yml:account_debit_types:1:row:10
 msgid "Rental fee"
@@ -111,15 +111,15 @@ msgstr "Frais quotidien de location"
 
 #: installer/data/mysql/en/mandatory/account_debit_types.yml:account_debit_types:1:row:12
 msgid "Renewal of daily rental item"
-msgstr "Renouvellement d'une location quotidienne"
+msgstr "Renouvellement d'exemplaire en location avec frais quotidien"
 
 #: installer/data/mysql/en/mandatory/account_debit_types.yml:account_debit_types:1:row:13
 msgid "Renewal of rental item"
-msgstr "Renouvellement d'une location"
+msgstr "Renouvellement d'exemplaire en location"
 
 #: installer/data/mysql/en/mandatory/account_debit_types.yml:account_debit_types:1:row:14
 msgid "Hold fee"
-msgstr "Coût de réservation"
+msgstr "Frais de réservation"
 
 #: installer/data/mysql/en/mandatory/account_debit_types.yml:account_debit_types:1:row:15
 msgid "Hold waiting too long"
@@ -5515,11 +5515,11 @@ msgstr "%sEnvoyé le %s%s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:32:mul:4
 msgid "According to our current records, you have items that are overdue."
-msgstr ""
+msgstr "Selon nos informations, vous avez des documents en retard."
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:32:mul:5
 msgid "Please return or renew them at the branch below as soon as possible."
-msgstr ""
+msgstr "Merci de les renouveler ou les rendre dès que possible à la bibliothèque mentionnée ci-dessous."
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:32:mul:10
 msgid "Phone: %s"
@@ -5534,48 +5534,40 @@ msgid "Email: %s"
 msgstr "Courriel : %s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:32:mul:14
-#, fuzzy
 msgid "If you have registered a password with the library, and you have a renewal available, you may renew online."
-msgstr "Si vous avez le mot de passe de votre compte d'utilisateur et que les documents peuvent toujours être renouvelés, vous pouvez renouveler directement en ligne. Si un emprunt est en retard de plus de 30 jours, vous ne pourrez pas utiliser votre carte de bibliothèque jusqu'à ce que les documents soient retournés."
+msgstr "Si vous avez un mot de passe de votre dossier de bibliothèque, et que vous avez droit à un renouvellement, vous pouvez renouveler ce prêt en ligne."
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:32:mul:15
-#, fuzzy
 msgid "If an item becomes more than 30 days overdue, you will be unable to use your library card until the item is returned."
-msgstr "Si vous avez le mot de passe de votre compte d'utilisateur et que les documents peuvent toujours être renouvelés, vous pouvez renouveler directement en ligne. Si un emprunt est en retard de plus de 30 jours, vous ne pourrez pas utiliser votre carte de bibliothèque jusqu'à ce que les documents soient retournés."
+msgstr "Si un document a un retard de plus de 30 jours, vous ne pourrez plus utiliser votre carte de bibliothèque jusqu'au retour de ce document."
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:32:mul:17
 msgid "%sThese items are overdue:%sThis item is overdue:%s"
-msgstr ""
+msgstr "%sCes exemplaires sont en retard:%scet exemplaire est en retard:%s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:32:mul:21
-#, fuzzy
 msgid "\"%s\" by %s, %s, Barcode: %s, Fine: %s"
-msgstr "%s\"%s\" par %s, %s, Code-barres : %s Amende : %s%s"
+msgstr "\"%s\" par %s, %s, Code-barres: %s, Frais de retard: %s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:32:mul:24
-#, fuzzy
 msgid "Thank you for your prompt attention to this matter."
-msgstr "Nous vous remercions de l'attention immédiate que vous accorderez à la présente."
+msgstr "Nous vous remercions de votre attention rapide à ce sujet."
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:32:mul:26
-#, fuzzy
 msgid "%s staff"
-msgstr "L'équipe de %s"
+msgstr "%s membre du personnel"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:33:mul:2
-#, fuzzy
 msgid "The following %sitems are%sitem is%s currently overdue:"
-msgstr "L'(es) exemplaire(s) suivant(s) sont en retard :"
+msgstr "%sLes exemplaires suivants sont%sL'exemplaire suivant est%s actuellement en retard:"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:33:mul:6
-#, fuzzy
 msgid "by %s"
-msgstr "%s par %s"
+msgstr "par %s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:33:mul:12
-#, fuzzy
 msgid "Fine: %s"
-msgstr "Téléphone : %s"
+msgstr "Frais de retard: %s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:34:mul:3
 msgid "The following item will be due soon:"
@@ -5880,29 +5872,24 @@ msgid "If you have any problems or questions regarding your account, please cont
 msgstr "Si vous rencontrez des problèmes ou avez des questions concernant votre compte, veuillez contacter la bibliothèque."
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:67:mul:28
-#, fuzzy
 msgid "      %sHello %s %s %s%s"
-msgstr "Bonjour %s %s %s.%s"
+msgstr "      %sBonjour %s %s %s%s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:67:mul:34
-#, fuzzy
 msgid "        Thank you for joining %s%s%sthe library%s%s"
-msgstr "Merci de vous être inscrit à %s%s%sla bibliothèque%s%s"
+msgstr "        Merci de vous être inscrit à %s%s%sla bibliothèque%s%s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:67:mul:37
-#, fuzzy
 msgid "        You can search for all our materials in our %scatalog%s.%s"
-msgstr "Vous pouvez chercher parmi toutes nos collections à partir de notre %scatalogue%s.%s"
+msgstr "        Vous pouvez chercher parmi toutes nos collections à partir de notre %scatalogue%s.%s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:67:mul:40
-#, fuzzy
 msgid "        Your library card number is %s%s"
-msgstr "Votre numéro de carte de bibliothèque est le %s%s"
+msgstr "        Votre numéro de carte de bibliothèque est le %s%s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:67:mul:43
-#, fuzzy
 msgid "        If you have any problems or questions regarding your account, please contact the library.%s"
-msgstr "Si vous rencontrez des problèmes ou avez des questions concernant votre compte, veuillez contacter la bibliothèque."
+msgstr "        Si vous rencontrez des problèmes ou avez des questions concernant votre compte, veuillez contacter la bibliothèque.%s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:68:mul:3
 msgid "Your authentication token is %s."
@@ -7844,9 +7831,8 @@ msgid "Software developer"
 msgstr "Développeur de logiciel"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:270
-#, fuzzy
 msgid "Technical advisor"
-msgstr "Directeur technique"
+msgstr "Conseiller technique"
 
 #: installer/data/mysql/en/optional/marc21_relatorterms.yml:authorised_values:1:row:271
 msgid "Television writer"
