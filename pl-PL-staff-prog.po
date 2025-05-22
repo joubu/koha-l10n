@@ -4,8 +4,8 @@ msgstr ""
 "Project-Id-Version: Koha 24.12.00.046\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-05-21 03:03+0000\n"
-"PO-Revision-Date: 2025-05-21 03:01+0000\n"
-"Last-Translator: Ilona <szczudlo@biblos.pk.edu.pl>\n"
+"PO-Revision-Date: 2025-05-22 08:01+0000\n"
+"Last-Translator: \"bibl.systemowy\" <bibl.systemowy@users.noreply.translate.koha-community.org>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: pl-PL\n"
 "MIME-Version: 1.0\n"
@@ -4421,7 +4421,7 @@ msgstr "Co najmniej jeden egzemplarz jest wypożyczony w tym rekordzie bibliogra
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/batch_biblio_record_deletion.inc:30
 #, c-format
 msgid "Bibliographic record %s was not deleted. A hold could not be canceled (reserve_id %s)."
-msgstr "Rekord bibliograficzny %s nie został usunięty. Zamówienie/rezerwacja nie może zostać anulowana (reserve_id %s)."
+msgstr "Rekord bibliograficzny %s nie został usunięty. Zamówienie nie może zostać anulowane (reserve_id %s)."
 
 #. %1$s:  m.biblionumber | html 
 #. %2$s:  m.itemnumber | html 
@@ -11308,20 +11308,20 @@ msgstr "Wprowadź "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/create.inc:9
 #: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/migrate.inc:6
-#, fuzzy, c-format
+#, c-format
 msgid "Library is a mandatory field."
-msgstr "Błędna biblioteka."
+msgstr "Biblioteka jest polem obowiązkowym."
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/create.inc:11
-#, fuzzy, c-format
+#, c-format
 msgid "The patron details you entered are invalid."
-msgstr "Wprowadzony identyfikator użytkownika jest nieprawidłowy."
+msgstr "Wprowadzone dane użytkownika są nieprawidłowe."
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/create.inc:13
 #: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/migrate.inc:10
-#, fuzzy, c-format
+#, c-format
 msgid "The library you chose is invalid."
-msgstr "E-mail jest nieprawidłowy."
+msgstr "Wybrana biblioteka jest nieprawidłowa."
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/create.inc:20
 #, fuzzy, c-format
@@ -11523,9 +11523,9 @@ msgid "The patrons details you entered are invalid."
 msgstr "Wprowadzony identyfikator użytkownika jest nieprawidłowy."
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/migrate.inc:17
-#, fuzzy, c-format
+#, c-format
 msgid "Migrating an ILL request"
-msgstr "Składanie zamówień na wypożyczenia międzybiblioteczne "
+msgstr "Przenoszenie zamówienia do innej bazy"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/migrate.inc:88
 #, fuzzy, c-format
@@ -11534,9 +11534,8 @@ msgstr "Numer karty lub nazwa użytkownika"
 
 #. INPUT type=submit
 #: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/migrate.inc:105
-#, fuzzy
 msgid "Migrate"
-msgstr "jQuery Migrate"
+msgstr "Zmień bazę"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/shared/custom_fields.inc:2
 #, fuzzy, c-format
@@ -11696,9 +11695,8 @@ msgstr "Zamówienie egzemplarza (złożone %s) do dostarczenia do %s."
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/includes/js-biblio-format.inc:2
-#, fuzzy
 msgid "(Bibliographic record deleted) "
-msgstr "Rekordy bibliograficzne dodano"
+msgstr "(Rekord bibliograficzny usunięty) "
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/includes/js-patron-format.inc:2
@@ -13963,20 +13961,20 @@ msgstr "Karta użytkownika wygasła %s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patron_messages.inc:62
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patron_messages.inc:64
-#, fuzzy, c-format
+#, c-format
 msgid "Locked: "
-msgstr "Zamknięty"
+msgstr "Zablokowany: "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patron_messages.inc:62
-#, fuzzy, c-format
+#, c-format
 msgid "Patron's account has been administratively locked"
-msgstr "Konto zostało zamknięte administracyjnie"
+msgstr "Konto zostało administracyjnie zablokowane"
 
 #. %1$s:  patron.login_attempts | html 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patron_messages.inc:64
-#, fuzzy, c-format
+#, c-format
 msgid "Patron's account has been locked (due to %s failed login attempts)"
-msgstr "Konto użytkownika zostało odnowione do %s"
+msgstr "Konto użytkownika zostało zablokowane (z powodu %s nieudanych prób logowania)"
 
 #. SPAN
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patron_messages.inc:69
@@ -19747,9 +19745,9 @@ msgid "Add items only if no matching bib was found"
 msgstr "Dodaj egzemplarze tylko wtedy, gdy nie znaleziono pasującego numeru systemowego"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/tools-item-action.inc:9
-#, fuzzy, c-format
+#, c-format
 msgid "Replace items if matching bib was found (only for existing items)"
-msgstr "%s Zastąp egzemplarze, jeśli znaleziono pasujący numer systemowy (wyłącznie dla istniejących egzemplarzy)"
+msgstr "Zastąp egzemplarze, jeśli znaleziono pasujący rekord bibliograficzny (wyłącznie dla istniejących egzemplarzy)"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/tools-item-action.inc:10
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/manage-marc-import.tt:309
@@ -25240,9 +25238,8 @@ msgstr "Zobacz wiadomość"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/edifactmsgs.tt:78
-#, fuzzy
 msgid "with errors"
-msgstr "Błąd danych"
+msgstr "z błędami"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/edimsg.tt:30
 #, c-format
@@ -30181,7 +30178,7 @@ msgstr "Kategoria dopuszczonej wartości już istnieje."
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authorised_values.tt:277
 #, c-format
 msgid "The authorized value category 'branches', 'itemtypes' and 'cn_source' are used internally by Koha and are not valid."
-msgstr "Kategorie dopuszczonych wartości 'branches', 'itemtypes' i 'cn_source' są używane przez Koha i nie są obowiązkowe."
+msgstr "Kategorie wartości kontrolowanych 'branches', 'itemtypes' i 'cn_source' są przeznaczone do wewnętrznego użytku Kohy i nie są dozwolone."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/authorised_values.tt:288
 #, c-format
