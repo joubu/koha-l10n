@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 24.11.04.000\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:30-0300\n"
-"PO-Revision-Date: 2025-05-14 03:54+0000\n"
+"PO-Revision-Date: 2025-05-23 15:30+0000\n"
 "Last-Translator: bibliochip <t.goverdovski@bibliotheca.ru>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: ru-RU\n"
@@ -452,7 +452,7 @@ msgstr "расположение"
 # Acquisitions > Policy > EmailPurchaseSuggestions
 # Acquisitions > Policy
 msgid "acquisitions.pref#EmailPurchaseSuggestions# <br>If you choose <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=EmailAddressForSuggestions\">EmailAddressForSuggestions</a> you have to enter a valid email address:"
-msgstr "<br>Если выбираете <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=EmailAddressForSuggestions\">EmailAddressForSuggestions</a>, необходимо ввести действующий email:"
+msgstr "<br>Если выбираете <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=EmailAddressForSuggestions\">EmailAddressForSuggestions</a>, необходимо ввести действующий адрес электронной почты:"
 
 # Acquisitions > Policy > EmailPurchaseSuggestions
 # Acquisitions > Policy
@@ -941,7 +941,7 @@ msgstr "Требуется <a href=\"/cgi-bin/koha/admin/preferences.pl?op=searc
 # Administration > Google OpenID Connect > GoogleOpenIDConnectDefaultBranch
 # Administration > Google OpenID Connect
 msgid "admin.pref#GoogleOpenIDConnectDefaultBranch# Use this branch code when automatically registering a Google Open ID patron: "
-msgstr "Использовать этот код подразделения при автоматической регистрации читателя Google Open ID. "
+msgstr "Использовать этот код подразделения при автоматической регистрации пользователя Google Open ID. "
 
 # Administration > Google OpenID Connect > GoogleOpenIDConnectDefaultCategory
 # Patrons > General
@@ -951,7 +951,7 @@ msgstr "Требуется <a href=\"/cgi-bin/koha/admin/preferences.pl?op=searc
 # Administration > Google OpenID Connect > GoogleOpenIDConnectDefaultCategory
 # Administration > Google OpenID Connect
 msgid "admin.pref#GoogleOpenIDConnectDefaultCategory# Use this category code when automatically registering a Google Open ID patron: "
-msgstr "Использовать этот код типа при автоматической регистрации читателя Google Open ID. "
+msgstr "Использовать этот код категории при автоматической регистрации пользователя Google Open ID. "
 
 # Administration > Google OpenID Connect > GoogleOpenIDConnectDomain
 # OPAC > OpenURL
@@ -965,7 +965,7 @@ msgstr "Google OpenID Connect Ограничить доменом (или суб
 
 # Administration > Login options > IndependentBranches
 msgid "admin.pref#IndependentBranches# <p class='text-danger'><strong>Warning:</strong> Changing this system preference will radically alter the behavior of Koha. Changing preference on a production system is highly discouraged.</p>"
-msgstr "<p class='text-danger'><strong>Внимание:</strong> Изменение этой системной настройки радикально изменит поведение Koha. Крайне не рекомендуется менять настройки в производственной системе.</p>"
+msgstr "<p class='text-danger'><strong>Внимание:</strong> Изменение этой системной настройки радикально изменит поведение системы. Крайне не рекомендуется менять эту настройку в производственной системе.</p>"
 
 # Administration > Login options > IndependentBranches
 # Administration > Login options
@@ -1036,12 +1036,12 @@ msgstr "Нет"
 # Administration > Interface options > KohaAdminEmailAddress
 # Administration > Interface options
 msgid "admin.pref#KohaAdminEmailAddress# (This is the default From: address for emails unless there is one for the particular library, and is referred to when an internal error occurs.)"
-msgstr "(Это адрес отправителя по умолчанию для e-mail, если он не указан для конкретной библиотеки, и на него ссылаются при возникновении внутренней ошибки.)"
+msgstr "(Адрес отправителя по умолчанию для электронных писем, если не указан адрес конкретной библиотеки или при возникновении внутренней ошибки.)"
 
 # Administration > Interface options > KohaAdminEmailAddress
 # Administration > Interface options
 msgid "admin.pref#KohaAdminEmailAddress# Email address for the administrator of Koha: "
-msgstr "Адрес e-mail для администратора Koha: "
+msgstr "Адрес электронной почты администратора системы: "
 
 # Administration > Interface options > ReplytoDefault
 # Administration > Interface options
@@ -1144,9 +1144,8 @@ msgstr "Установите для сотрудников доступ к би�
 
 # OPAC > Suggestions > AnonSuggestions
 # OPAC > Privacy
-#, fuzzy
 msgid "admin.pref#StaffLoginLibraryBasedOnIP# This setting will be overridden by <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=StaffLoginRestrictLibraryByIP\">StaffLoginRestrictLibraryByIP</a> system preference. In the event of multiple libraries with matching IPs, branchcode (alphabetically) will be the tie breaker."
-msgstr "читателям, которые не вошли в систему, вносить предложения о покупке. Предложения связаны с системной настройкой <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=AnonymousPatron\">AnonymousPatron</a>."
+msgstr "This setting will be overridden by <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=StaffLoginRestrictLibraryByIP\">StaffLoginRestrictLibraryByIP</a> system preference. In the event of multiple libraries with matching IPs, branchcode (alphabetically) will be the tie breaker."
 
 # Administration > Login options > AutoLocation
 # Administration > Login options
@@ -1172,9 +1171,8 @@ msgstr "Нет"
 
 # Circulation > Checkout policy > HoldsInNoissuesCharge
 # Circulation > Checkout policy
-#, fuzzy
 msgid "admin.pref#StaffLoginRestrictLibraryByIP# Staff can only choose their library at login if they have the \"loggedinlibrary\" permission. This setting will override the <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=StaffLoginLibraryBasedOnIP\">StaffLoginLibraryBasedOnIP</a> system preference. In the event of multiple libraries with matching IPs, branchcode (alphabetically) will be the tie breaker."
-msgstr "плату за резервирование при суммировании начислений для предела, установленного в системной настройке <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=noissuescharge\">noissuescharge</a>."
+msgstr "Staff can only choose their library at login if they have the \"loggedinlibrary\" permission. This setting will override the <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=StaffLoginLibraryBasedOnIP\">StaffLoginLibraryBasedOnIP</a> system preference. In the event of multiple libraries with matching IPs, branchcode (alphabetically) will be the tie breaker."
 
 # Administration > Login options > SessionRestrictionByIP
 # Administration > Login options
@@ -1190,7 +1188,7 @@ msgstr "."
 # Administration > Share anonymous usage statistics > UsageStats
 # Administration > Share anonymous usage statistics
 msgid "admin.pref#UsageStats# <br><strong>NOTE:</strong> The other <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=UsageStats\">UsageStats</a> system preferences have no effect if this system preference is set to \"No\" (don't share)."
-msgstr "<br><strong>Примечание:</strong> Другие системные настройки <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=UsageStats\">UsageStats</a> не действуют, если для них установлено значение \"Нет\" (не предоставлять общий доступ)."
+msgstr "<br><strong>ВНИМАНИЕ:</strong> Другие системные настройки <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=UsageStats\">UsageStats</a> не действуют, если для них установлено значение \"Нет\" (не предоставлять общий доступ)."
 
 # Administration > Share anonymous usage statistics > UsageStats
 # Administration > Share anonymous usage statistics
@@ -1443,9 +1441,8 @@ msgstr "Время ожидания при бездействии в секун�
 
 # Administration > Interface options > virtualshelves
 # Administration > Interface options
-#, fuzzy
 msgid "admin.pref#virtualshelves# Allow staff and patrons to create and view saved lists of bibliographic records: "
-msgstr "Разрешить сотрудникам и читателям создавать и просматривать сохраненные списки изданий: "
+msgstr "Разрешить сотрудникам и пользователям создавать и просматривать сохраненные подборки изданий: "
 
 # Administration > Interface options > virtualshelves
 # Administration > Interface options
@@ -2257,12 +2254,12 @@ msgstr "<br/><strong>Примечание:</strong> Между полем и п�
 # Cataloging > Record structure > MarcFieldForCreatorId
 # Cataloging > Record structure
 msgid "cataloguing.pref#MarcFieldForCreatorId# Store record's creator borrowernumber in MARC subfield"
-msgstr "Сохранить borrowernumber (ID читателя) создателя записи в подполе MARC"
+msgstr "Сохранить borrowernumber (номер пользователя), создателя записи в подполе MARC"
 
 # Cataloging > Record structure > MarcFieldForCreatorId
 # Cataloging > Record structure
 msgid "cataloguing.pref#MarcFieldForCreatorId# Store record's last modifier borrowernumber in MARC subfield"
-msgstr "Сохранить borrowernumber (ID читателя), внесшего последние изменения в запись, в подполе MARC"
+msgstr "Сохранить borrowernumber (номер пользователя) , редактора последних изменений записи в подполе MARC"
 
 # Cataloging > Record structure > MarcFieldForCreatorId
 # Cataloging > Record structure
@@ -11526,7 +11523,7 @@ msgstr "автоматическое одобрение изменений ин�
 
 # Patrons > Notices and notifications > AutoEmailNewUser
 msgid "patrons.pref#AutoEmailNewUser# <br><strong>NOTE:</strong> This uses the WELCOME notice."
-msgstr "<br><strong>Примечание:</strong> Используется приветственное уведомление."
+msgstr "<br><strong>Внимание:</strong> Используется приветственное сообщение WELCOME."
 
 # Patrons > Notices and notifications > AutoEmailNewUser
 # Patrons > Notices and notifications
@@ -11541,7 +11538,7 @@ msgstr "Отправить"
 # Patrons > Notices and notifications > AutoEmailNewUser
 # Patrons > Notices and notifications
 msgid "patrons.pref#AutoEmailNewUser# an email to newly created patrons."
-msgstr "e-mail сообщение новым читателям."
+msgstr "электронные письма новым пользователям."
 
 # Patrons > Notices and notifications > AutoRenewalNotices
 msgid "patrons.pref#AutoRenewalNotices# (Deprecated) according to --send-notices cron switch"
@@ -11575,7 +11572,7 @@ msgstr "Следующие <a href='http://schema.koha-community.org/__VERSION__
 # Patrons > Membership expiry > BorrowerRenewalPeriodBase
 # Patrons > General
 msgid "patrons.pref#BorrowerRenewalPeriodBase# When renewing borrowers, base the new expiry date on"
-msgstr "При продлении читателей основывать новую дату истечения срока действия на"
+msgstr "При продлении срока регистрации пользователя, считать новую дату истечения срока от"
 
 # Patrons > Membership expiry > BorrowerRenewalPeriodBase
 # Patrons > General
@@ -11787,9 +11784,8 @@ msgstr "Требовать"
 
 # Patrons > General > PatronsPerPage
 # Patrons > General
-#, fuzzy
 msgid "patrons.pref#CookieConsent# cookie consent to be displayed in the OPAC and staff interface."
-msgstr "результатов на страницу в служебном клиенте."
+msgstr "согласие на использование файлов cookie в электронном каталоге и служебном интерфейсе."
 
 # Patrons > Privacy > CookieConsentedJS
 msgid "patrons.pref#CookieConsentedJS# <br><strong>NOTE:</strong> The cookie consent modal can be customised using the <a href=\"/cgi-bin/koha/tools/additional-contents.pl?category=html_customizations\" target=\"_blank\">CookieConsentPopup</a> html customisation."
@@ -12001,12 +11997,12 @@ msgstr "Включить"
 # Patrons > General > ExtendedPatronAttributes
 # Patrons > General
 msgid "patrons.pref#ExtendedPatronAttributes# searching, editing and display of custom attributes on patrons."
-msgstr "поиск, редактирование и отображение настраиваемых атрибутов читателей."
+msgstr "поиск, редактирование и отображение настраиваемых атрибутов пользователей."
 
 # Patrons > Security > FailedLoginAttempts
 # Patrons > Security
 msgid "patrons.pref#FailedLoginAttempts# Block a patron's account if it reaches"
-msgstr "Заблокировать аккаунт читателя, если он достигнет"
+msgstr "Заблокировать учетную запись пользователя при достижении"
 
 # Patrons > Security > FailedLoginAttempts
 # Patrons > Security
@@ -12088,7 +12084,7 @@ msgstr "Все публичные или общие списки этого чи
 
 # Patrons > General > ListOwnershipUponPatronDeletion
 msgid "patrons.pref#ListOwnershipUponPatronDeletion# When deleting a patron who owns public or shared lists,"
-msgstr "При удалении читателя, который владеет публичным или общим списком,"
+msgstr "При удалении пользователя, владельца общедоступного или с предоставленным доступом списком,"
 
 # Patrons > General > ListOwnershipUponPatronDeletion
 msgid "patrons.pref#ListOwnershipUponPatronDeletion# as new list owner, or leave this field empty in order to change owner to the active staff member who deletes the patron."
@@ -12139,7 +12135,7 @@ msgstr "<br><strong>Примечание:</strong> Эта системная н�
 # Patrons > Membership expiry > MembershipExpiryDaysNotice
 # Patrons > Membership expiry
 msgid "patrons.pref#MembershipExpiryDaysNotice# Send an account expiration notice when a patron's card will expire in"
-msgstr "Отправить уведомление об истечении срока действия учетной записи, когда срок действия карты читателя истечет в"
+msgstr "Отправить уведомление об истечении срока действия учетной записи за"
 
 # Patrons > Membership expiry > MembershipExpiryDaysNotice
 # Patrons > Membership expiry
@@ -12149,7 +12145,7 @@ msgstr "дней."
 # Patrons > Membership expiry > NotifyBorrowerDeparture
 # Patrons > Membership expiry
 msgid "patrons.pref#NotifyBorrowerDeparture# Show a notice if the patron is about to expire or has expired"
-msgstr "Показать уведомление, если у читателя скоро закончится срок действия чит.билета или уже истек"
+msgstr "Показывать уведомления о завершении срока действия учетной записи пользователя за"
 
 # Patrons > Membership expiry > NotifyBorrowerDeparture
 # Patrons > Membership expiry
@@ -12199,7 +12195,7 @@ msgstr "По умолчанию, показывать"
 # Patrons > General > PatronsPerPage
 # Patrons > General
 msgid "patrons.pref#PatronsPerPage# results per page in the staff interface."
-msgstr "результатов на страницу в служебном клиенте."
+msgstr "записей результа на страницу в служебном интерфейсе."
 
 # Patrons > Notices and notifications > PhoneNotification
 msgid "patrons.pref#PhoneNotification# <br/><i class=\"fa fa-exclamation-triangle\"></i> If <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=PhoneNotification\">PhoneNotification</a> is enabled, <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=TalkingTechItivaPhoneNotification\">TalkingTechItivaPhoneNotification</a> should be disabled."
@@ -12474,7 +12470,7 @@ msgstr "<br/> И следующие поля для транзакций:"
 # Patrons > Security > Pseudonymization
 # Patrons > Security
 msgid "patrons.pref#Pseudonymization# <br/>Use the following fields for patrons:"
-msgstr "<br/>Использовать следующие поля для читателей:"
+msgstr "<br/>Использовать следующие поля для пользователей:"
 
 # Patrons > Security > Pseudonymization
 # Patrons > Security
@@ -12569,7 +12565,7 @@ msgstr "Название читателя"
 # Patrons > Security > Pseudonymization
 # Patrons > Security
 msgid "patrons.pref#Pseudonymization# Patrons and transactions will be copied to a separate table for statistical purposes."
-msgstr "Читатели и транзакции будут скопированы в отдельную таблицу для статистических целей."
+msgstr "Пользователи и транзакции будут скопированы в отдельную таблицу для статистических целей."
 
 # Patrons > Security > Pseudonymization
 # Patrons > Security
@@ -12635,7 +12631,7 @@ msgstr "Требовать"
 # Patrons > Security > RequireStrongPassword
 # Patrons > Security
 msgid "patrons.pref#RequireStrongPassword# a strong password for staff and patrons"
-msgstr "надежный пароль для сотрудников и читателей"
+msgstr "надежный пароль для пользователей и сотрудников"
 
 # Patrons > Membership expiry > MembershipExpiryDaysNotice
 # Patrons > Membership expiry
@@ -12882,7 +12878,7 @@ msgstr "сотрудникам получить доступ к книговыд
 # Patrons > Security > minPasswordLength
 # Patrons > General
 msgid "patrons.pref#minPasswordLength# Login passwords for staff and patrons must be at least"
-msgstr "Пароли входа для сотрудников и читателей должны быть не менее"
+msgstr "Пароль учетной записи пользователя или сотрудника должен содержать не менее"
 
 # Patrons > Security > minPasswordLength
 # Patrons > General
