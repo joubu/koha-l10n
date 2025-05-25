@@ -4,8 +4,8 @@ msgstr ""
 "Project-Id-Version: Koha 24.12.00.046\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-05-23 03:02+0000\n"
-"PO-Revision-Date: 2025-05-25 13:16+0000\n"
-"Last-Translator: Nicolas Hunstein <nicolas.hunstein@bsz-bw.de>\n"
+"PO-Revision-Date: 2025-05-25 13:27+0000\n"
+"Last-Translator: Katrin Fischer <katrin.fischer@bsz-bw.de>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: de-DE\n"
 "MIME-Version: 1.0\n"
@@ -11230,7 +11230,7 @@ msgstr "Manuelle Bestellung stornieren"
 #: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/cancel.inc:7
 #, c-format
 msgid "Proceeding with this action will set this request to 'Cancelled'."
-msgstr "Wenn Sie mit dieser Aktion fortfahren, wird die Bestellung auf 'Storniert' gesetzt"
+msgstr "Wenn Sie mit dieser Aktion fortfahren, wird die Bestellung auf 'Storniert' gesetzt."
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/cancel.inc:8
 #, c-format
@@ -48836,7 +48836,7 @@ msgstr "Bestellung %s bei Partnern aufgeben"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/ill/ill-requests.tt:53
 #, c-format
 msgid "Edit item metadata for request %s"
-msgstr "Bearbeiten von Exemplar-Metadaten für Anfrage %s"
+msgstr "Exemplar-Metadaten für Bestellung %s bearbeiten"
 
 #. %1$s:  request.id_prefix _ request.illrequest_id | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/ill/ill-requests.tt:55
@@ -48846,9 +48846,9 @@ msgstr "Bestellung %s bearbeiten"
 
 #. %1$s:  request.id_prefix _ request.illrequest_id | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/ill/ill-requests.tt:57
-#, fuzzy, c-format
+#, c-format
 msgid "Check out request %s"
-msgstr "Ausleihen an %s"
+msgstr "Bestellung %s ausleihen"
 
 #. %1$s:  request.id_prefix _ request.illrequest_id | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/ill/ill-requests.tt:59
@@ -48857,9 +48857,9 @@ msgid "Cancel request %s"
 msgstr "Bestellung %s stornieren"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/ill/ill-requests.tt:61
-#, fuzzy, c-format
+#, c-format
 msgid "Availability check"
-msgstr "Verfügbarkeit "
+msgstr "Verfügbarkeitsprüfung"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/ill/ill-requests.tt:63
 #: koha-tmpl/intranet-tmpl/prog/en/modules/ill/ill-requests.tt:893
@@ -48869,9 +48869,9 @@ msgstr "Bestelltypdisclaimer"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/ill/ill-requests.tt:66
 #: koha-tmpl/intranet-tmpl/prog/en/modules/ill/ill-requests.tt:996
-#, fuzzy, c-format
+#, c-format
 msgid "Confirm switch provider"
-msgstr "Benutzer mit diesem Anbieter"
+msgstr "Wechsel des Providers bestätigen"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/ill/ill-requests.tt:71
 #: koha-tmpl/intranet-tmpl/prog/en/modules/ill/ill-requests.tt:934
@@ -49255,9 +49255,9 @@ msgid "Order ID:"
 msgstr "Bestell-ID:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/ill/ill-requests.tt:652
-#, fuzzy, c-format
+#, c-format
 msgid "History check requests:"
-msgstr "Artikelbestellungen:"
+msgstr "Anfragen auf Prüfung der Historie:"
 
 #. For the first occurrence,
 #. %1$s:  historycheck_request.id_prefix | html 
@@ -49281,9 +49281,9 @@ msgid "Type disclaimer date:"
 msgstr "Datum des Disclaimers:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/ill/ill-requests.tt:704
-#, fuzzy, c-format
+#, c-format
 msgid "Unauthenticated request details"
-msgstr "Zurück zu den Bestelldetails"
+msgstr "Details zu nicht authentifizierten Bestellungen"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/ill/ill-requests.tt:709
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/modborrowers.tt:351
@@ -49292,9 +49292,9 @@ msgid "First name:"
 msgstr "Vorname:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/ill/ill-requests.tt:716
-#, fuzzy, c-format
+#, c-format
 msgid "Last name:"
-msgstr "Listenname: "
+msgstr "Nachname:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/ill/ill-requests.tt:723
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/scheduler.tt:74
@@ -49382,15 +49382,15 @@ msgid "cancel your request"
 msgstr "Bestellung stornieren"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/ill/ill-requests.tt:938
-#, fuzzy, c-format
+#, c-format
 msgid "You are attempting to place the following request:"
-msgstr "Ihre Anfrage ergab folgende Ergebnisse:"
+msgstr "Sie versuchen folgende Bestellung aufzugeben:"
 
 #. %1$s: - INCLUDE 'patron-title.inc' patron => request_patron_obj hide_patron_infos_if_needed => 1 -
 #: koha-tmpl/intranet-tmpl/prog/en/modules/ill/ill-requests.tt:957
 #, c-format
 msgid "This request has already been placed by patron %s:"
-msgstr ""
+msgstr "Diese Bestellung wurde bereits von %s aufgegeben:"
 
 #. INPUT type=submit
 #: koha-tmpl/intranet-tmpl/prog/en/modules/ill/ill-requests.tt:988
@@ -49398,14 +49398,14 @@ msgid "Submit anyway"
 msgstr "Trotzdem bestellen"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/ill/ill-requests.tt:1020
-#, fuzzy, c-format
+#, c-format
 msgid "Return to request "
-msgstr "Zurück zur Bestellung"
+msgstr "Zurück zur Bestellung "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/ill/ill-requests.tt:1022
-#, fuzzy, c-format
+#, c-format
 msgid "Return to form "
-msgstr "Zurück zum Plan"
+msgstr "Zurück zum Formular "
 
 #. %1$s:  USE KohaDates 
 #. %2$s:  PROCESS 'i18n.inc' 
@@ -51581,15 +51581,15 @@ msgstr "Bezahlen "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/boraccount.tt:206
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/boraccount.tt:465
-#, fuzzy, c-format
+#, c-format
 msgid "Void payment"
-msgstr "Zahlung ungültig machen "
+msgstr "Zahlung ungültig machen"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/boraccount.tt:217
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/boraccount.tt:546
-#, fuzzy, c-format
+#, c-format
 msgid "Cancel charge"
-msgstr "Gebühr stornieren "
+msgstr "Gebühr stornieren"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/boraccount.tt:229
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/boraccount.tt:298
@@ -51677,9 +51677,9 @@ msgid "Discount to apply: "
 msgstr "Anzuwendender Rabatt: "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/boraccount.tt:505
-#, fuzzy, c-format
+#, c-format
 msgid "Edit note"
-msgstr "Exemplar bearbeiten"
+msgstr "Notiz bearbeiten"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/boraccount.tt:580
@@ -51756,26 +51756,26 @@ msgid "%s An error occurs when generating the PDF file. Please contact the admin
 msgstr "%s Es ist ein Fehler bei der Erstellung der PDF-Datei aufgetreten. Bitte informieren Sie die Bibliothek, damit das Problem behoben werden kann. %s "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/discharge.tt:56
-#, fuzzy, c-format
+#, c-format
 msgid "A discharge cannot be generated for this patron for following reasons:"
-msgstr "Das Erscheinungsmuster kann aus folgenden Gründen nicht getestet werden:"
+msgstr "Eine Entlastung kann aus den folgenden Gründen für dieses Konto nicht erteilt werden:"
 
 #. %1$s:  discharge_problems.checkouts | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/discharge.tt:59
-#, fuzzy, c-format
+#, c-format
 msgid "The patron has %s item(s) checked out"
-msgstr "Benutzer hat %s Exemplar(e) ausgeliehen."
+msgstr "Der Benutzer hat noch %s Exemplar(e) entliehen"
 
 #. %1$s:  discharge_problems.debt | $Price 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/discharge.tt:63
-#, fuzzy, c-format
+#, c-format
 msgid "The patron has unpaid charges of %s"
-msgstr "Der Benutzer hat offene Gebühren in Höhe von %s."
+msgstr "Der Benutzer hat offene Gebühren in Höhe von %s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/discharge.tt:68
-#, fuzzy, c-format
+#, c-format
 msgid "The patron has holds. The holds will be cancelled if the discharge is generated."
-msgstr "Der Benutzer hat Vormerkungen. Diese werden storniert, wenn die Entlastung durchgeführt wird."
+msgstr "Der Benutzer hat Vormerkungen. Diese werden storniert, wenn die Entlastung ausgeführt wird."
 
 #. INPUT type=submit name=discharge
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/discharge.tt:75
@@ -51835,14 +51835,14 @@ msgid "This is the anonymous patron, so no holds history is displayed."
 msgstr "Dies ist der Anonyme Benutzer, deshalb wird keine Vormerkhistorie angezeigt."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/holdshistory.tt:55
-#, fuzzy, c-format
+#, c-format
 msgid "Current holds"
-msgstr "aktuelle Vormerkungen"
+msgstr "Aktuelle Vormerkungen"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/holdshistory.tt:57
-#, fuzzy, c-format
+#, c-format
 msgid "View past holds"
-msgstr "Zeige Benutzer"
+msgstr "Zeige vergangene Vormerkungen"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/holdshistory.tt:94
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/holdshistory.tt:138
@@ -51865,24 +51865,24 @@ msgid "Requested item type"
 msgstr "Gewünschter Medientyp"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/holdshistory.tt:104
-#, fuzzy, c-format
+#, c-format
 msgid "This patron has no current holds."
-msgstr "Dieser Benutzer hat keine Vormerkhistorie."
+msgstr "Dieser Benutzer hat aktuell keine Vormerkungen."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/holdshistory.tt:107
-#, fuzzy, c-format
+#, c-format
 msgid "Past holds"
-msgstr "Vormerkungen"
+msgstr "Vergangene Vormerkungen"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/holdshistory.tt:109
-#, fuzzy, c-format
+#, c-format
 msgid "View current holds"
-msgstr "aktuelle Vormerkungen"
+msgstr "Zeige aktuelle Vormerkungen"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/holdshistory.tt:148
-#, fuzzy, c-format
+#, c-format
 msgid "This patron has no past holds."
-msgstr "Dieser Benutzer hat abholbereite Vormerkungen"
+msgstr "Dieser Benutzer hat keine vergangenen Vormerkungen."
 
 #. For the first occurrence,
 #. SCRIPT
@@ -54381,7 +54381,6 @@ msgstr "Zahlung bestätigen?"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/paycollect.tt:446
-#, fuzzy
 msgid "You are attempting to writeoff more than the value of the fee."
 msgstr "Sie versuchen mehr als die Höhe der Gebühr zu erlassen."
 
@@ -57670,12 +57669,12 @@ msgstr "Der folgende Fehler trat auf:"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/dictionary.tt:156
 #, c-format
 msgid "The previous column selection included a password field."
-msgstr ""
+msgstr "Die vorherige Spaltenauswahl beinhaltete ein Passwortfeld."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/dictionary.tt:157
-#, fuzzy, c-format
+#, c-format
 msgid "The column cannot be used due to security risks."
-msgstr "Dieser Report kann aus Sicherheitsgründen nicht ausgeführt werden."
+msgstr "Die Spalte kann aus Sicherheitsgründen nicht verwendet werden."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/dictionary.tt:158
 #, c-format
@@ -59926,9 +59925,8 @@ msgstr "Bitte wählen Sie mindestens einen Titel aus"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:1433
-#, fuzzy
 msgid "This action will cancel <span class='badge bg-danger'>%s</span> hold(s)."
-msgstr "Diese Aktion storniert <span class='badge'>%s</span> Vormerkung(en)."
+msgstr "Diese Aktion storniert <span class='badge bg-danger'>%s</span> Vormerkung(en)."
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:1433
