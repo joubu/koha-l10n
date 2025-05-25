@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 24.12.00.046\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:08-0300\n"
-"PO-Revision-Date: 2025-05-23 21:12+0000\n"
+"PO-Revision-Date: 2025-05-26 03:00+0000\n"
 "Last-Translator: Katrin Fischer <katrin.fischer@bsz-bw.de>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: de-DE\n"
@@ -473,9 +473,8 @@ msgstr "keine Benachrichtigung"
 
 # Acquisitions > Policy > MarcFieldsToOrder
 # Acquisitions > Policy
-#, fuzzy
 msgid "acquisitions.pref#MarcFieldsToOrder# <br><p>When there is no mapping for price, Koha will use 345$c and 020$c for MARC21 records and 345$c and 010$c for UNIMARC records.</p>"
-msgstr "Mapping-Werte festlegen für neue Bestellposten aus MARC-Datensätzen einer zwischengespeicherten Datei."
+msgstr "<br><p>Wenn es kein Mapping für das Feld price gibt, verwendet Koha 345$c und 020$c für MARC21 und 345$c und 010$c für UNIMARC.</p>"
 
 # Acquisitions > Policy > MarcFieldsToOrder
 # Acquisitions > Policy
@@ -1582,23 +1581,21 @@ msgstr "zuvor bereits in der Katalogisierung verlinkte Ansetzungen erneut. (erfo
 
 # Authorities > General > ConsiderHeadingUse
 msgid "authorities.pref#ConsiderHeadingUse# <br/>NOTE: If you enable this preference, 'No attempt to code' in 008/14-16 is excluded from search results too."
-msgstr ""
+msgstr "<br/>Hinweis: Wenn Sie diesen Systemparameter aktivieren, wird auch 'Kein Codierungsversuch' in 008/14-16 von den Suchergebnissen ausgenommen."
 
 # Authorities > Linker > LinkerKeepStale
 # Authorities > Linker
-#, fuzzy
 msgid "authorities.pref#ConsiderHeadingUse# Do"
-msgstr "Vergleiche"
+msgstr "Berücksichtige"
 
 # Authorities > Linker > LinkerKeepStale
 # Authorities > Linker
-#, fuzzy
 msgid "authorities.pref#ConsiderHeadingUse# Don't"
-msgstr "Vergleiche nicht"
+msgstr "Berücksichtigte nicht"
 
 # Authorities > General > ConsiderHeadingUse
 msgid "authorities.pref#ConsiderHeadingUse# consider the intended use of MARC21 authority records (008/14-16) during cataloging and linking."
-msgstr ""
+msgstr "die intendierte Verwendung von MARC21-Normsätzen (008/14-16) bei der Katalogisierung und Verlinkung."
 
 # Authorities > General > UseAuthoritiesForTracings
 # Authorities > General
@@ -1671,24 +1668,21 @@ msgstr "Verwende den folgenden Text als Standard für das Feld 670$a in MARC21-N
 
 # Authorities > General > LanguageToUseOnMerge
 msgid "authorities.pref#LanguageToUseOnMerge# If set, the authority field having the given language code in its $7 subfield will be used in the bibliographic record if it exists, rather than the first field. The code can be in a short, 2 characters long form (example: ba for latin) or in a long, 8 characters long form, with the short form in position 5 and 6 starting from 1 (example: ba0yba0y for latin). A list of available codes can be found here: https://documentation.abes.fr/sudoc/formats/unmb/DonneesCodees/CodesZone104.htm#$d. Please note that this feature is available only for UNIMARC."
-msgstr ""
+msgstr "Wenn ausgefüllt, wird die Hauptansetzung mit dem angegebenen Sprachcode in $7 in den Titelsatz übernommen, wenn eine solche existiert, statt dem ersten Eintrag. Der Code kann als Kurzform mit 2 Zeichen (z. B. ba für Latein) oder in einer Langform mit 8 Zeichen angeben werden, mit der Kurzform an Position 5 und 6, beginnend bei 1 (Beispiel: ba0yba0y für Latein). Eine Liste der verfügbaren Codes finden Sie hier: https://documentation.abes.fr/sudoc/formats/unmb/DonneesCodees/CodesZone104.htm#$d. Bitte beachten Sie, dass dieses Feature nur für UNIMARC verfügbar ist."
 
 # Authorities > Linker > LinkerKeepStale
 # Authorities > Linker
-#, fuzzy
 msgid "authorities.pref#LinkerConsiderDiacritics# Do"
-msgstr "Vergleiche"
+msgstr "Berücksichtige"
 
 # Authorities > Linker > LinkerKeepStale
 # Authorities > Linker
-#, fuzzy
 msgid "authorities.pref#LinkerConsiderDiacritics# Don't"
-msgstr "Vergleiche nicht"
+msgstr "Berücksichtige keine"
 
 # Authorities > Linker > LinkerConsiderThesaurus
-#, fuzzy
 msgid "authorities.pref#LinkerConsiderDiacritics# consider diacritics when linking, i.e. distinguish between 'A', 'Å', 'Ä', etc. Enabling this preference may generate new authority records if AutoCreateAuthorities is enabled."
-msgstr "die Quelle bei Ansetzungen in 6xx mit der Quelle der Normdatensätze beim Verknüpfen. Wenn dieser Systemparameter aktiviert wird, kann es erforderlich sein den Index neu aufzubauen und es können neue Normsätze angelegt werden, wenn AutoCreateAuthorities verwendet wird."
+msgstr "Diakritika bei der Verlinkung, d. h. es würde zwischen 'A', 'Å', 'Ä', etc. unterschieden. Wenn diese Systemparameter aktiviert ist, können neue Normsätze angelegt werden, wenn AutoCreateAuthorities aktiviert ist."
 
 # Authorities > Linker > LinkerKeepStale
 # Authorities > Linker
@@ -2226,51 +2220,47 @@ msgstr "Verwende"
 
 # Cataloging > Display > MarcFieldDocURL
 # Cataloging > Display
-#, fuzzy
 msgid "cataloguing.pref#MarcFieldDocURL# <br><br>"
-msgstr "Verwende"
+msgstr "<br><br>"
 
 # Cataloging > Display > MarcFieldDocURL
 msgid "cataloguing.pref#MarcFieldDocURL# <li><code>{FIELD}</code>: field number, for example, \"000\" or \"048\"</li>"
-msgstr ""
+msgstr "<li><code>{FIELD}</code>: Feldnummer, zum Beispiel \"000\" oder \"048\"</li>"
 
 # Cataloging > Display > MarcFieldDocURL
 msgid "cataloguing.pref#MarcFieldDocURL# <li><code>{LANG}</code>: language, for example, \"en\" or \"fi-FI\"</li></ul>"
-msgstr ""
+msgstr "<li><code>{LANG}</code>: Sprache, zum Beispiel \"en\" oder \"fi-FI\"</li></ul>"
 
 # Cataloging > Display > MarcFieldDocURL
 msgid "cataloguing.pref#MarcFieldDocURL# <li>UNIMARC: https://www.ifla.org/g/unimarc-rg/unimarc-updates/</a></li></ul>"
-msgstr ""
+msgstr "<li>UNIMARC: https://www.ifla.org/g/unimarc-rg/unimarc-updates/</a></li></ul>"
 
 # Cataloging > Display > MarcFieldDocURL
 msgid "cataloguing.pref#MarcFieldDocURL# <li>https://www.marc21.ca/MaJ/BIB/B{FIELD}.pdf</li></ul>"
-msgstr ""
+msgstr "<li>https://www.marc21.ca/MaJ/BIB/B{FIELD}.pdf</li></ul>"
 
 # Cataloging > Display > MarcFieldDocURL
 msgid "cataloguing.pref#MarcFieldDocURL# <ul><li><code>{MARC}</code>: MARC flavor, \"MARC21\" or \"UNIMARC\"</li>"
-msgstr ""
+msgstr "<ul><li><code>{MARC}</code>: MARC-Standard, \"MARC21\" oder \"UNIMARC\"</li>"
 
 # Cataloging > Display > MarcFieldDocURL
 msgid "cataloguing.pref#MarcFieldDocURL# <ul><li>MARC21: field-level pages at https://www.loc.gov/marc/bibliographic/</li>"
-msgstr ""
+msgstr "<ul><li>MARC21: Seiten auf Feldebene unter https://www.loc.gov/marc/bibliographic/</li>"
 
 # Cataloging > Display > MarcFieldDocURL
 # Cataloging > Display
-#, fuzzy
 msgid "cataloguing.pref#MarcFieldDocURL# Examples:<ul><li>https://www.example.com/marcdocs?marc={MARC}&field={FIELD}&language={LANG}</li>"
-msgstr "Zum Beispiel: <tt>http://fielddoc.example.com/?marc={MARC}&field={FIELD}&language={LANG}</tt>"
+msgstr "<ul><li>https://www.example.com/marcdocs?marc={MARC}&field={FIELD}&language={LANG}</li>"
 
 # Cataloging > Display > MarcFieldDocURL
 # Cataloging > Display
-#, fuzzy
 msgid "cataloguing.pref#MarcFieldDocURL# If left empty, the default URLs are:"
-msgstr "Verwende"
+msgstr "Wenn der Eintrag leer gelassen wird, dann werden die Standard-URLS verwendet:"
 
 # Cataloging > Display > MarcFieldDocURL
 # Cataloging > Display
-#, fuzzy
 msgid "cataloguing.pref#MarcFieldDocURL# Placeholders available for use in the URL:"
-msgstr "Verwende"
+msgstr "Verfügbare Platzhalter zur Verwendung in der URL sind:"
 
 # Cataloging > Display > MarcFieldDocURL
 # Cataloging > Display
@@ -4144,9 +4134,8 @@ msgstr "das Modul für Abholungen in der Bibliothek."
 
 # OPAC > Self registration and modification > PatronSelfRegistration
 # OPAC > Self registration and modification
-#, fuzzy
 msgid "circulation.pref#DefaultHoldExpirationdate# <br><strong>NOTE:</strong> If <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=DefaultHoldExpirationdatePeriod\">DefaultHoldExpirationdatePeriod</a> is left blank, no default expiration date is set.</br>"
-msgstr "<br><strong>HINWEIS:</strong> Dieser Parameter erfordert, dass bei <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=PatronSelfRegistrationDefaultCategory'>PatronSelfRegistrationDefaultCategory</a> ein gültiger Benutzertypcode eingetragen ist."
+msgstr "<br><strong>NOTE:</strong> Wenn <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=DefaultHoldExpirationdatePeriod\">DefaultHoldExpirationdatePeriod</a> frei gelassen wird, wird kein Ablaufdatum eingetragen.<br/>"
 
 # Circulation > Holds policy > DefaultHoldExpirationdate
 # Circulation > Fines Policy
@@ -4591,21 +4580,18 @@ msgstr "die Telefonnummer, E-Mail-Adresse und die Adressdaten eines Benutzers au
 
 # Circulation > Holds policy > HoldsSplitQueue
 # Circulation > Holds policy
-#, fuzzy
 msgid "circulation.pref#HoldCancellationRequestSIP# Do"
-msgstr "."
+msgstr "Erstelle eine"
 
 # Circulation > Checkin policy > CalculateFinesOnReturn
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#HoldCancellationRequestSIP# Don't"
-msgstr "Berechne und aktualisiere nicht"
+msgstr "Erstelle keine"
 
 # Circulation > Checkout policy > CircControl
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#HoldCancellationRequestSIP# set holds cancelled via SIP as cancellation requests."
-msgstr "Verwende den Kalender und die Ausleihkonditionen"
+msgstr "Stornierungsanfrage, wenn Vormerkungen über SIP2 storniert werden."
 
 # Circulation > Fines Policy > HoldFeeMode
 # Circulation > Fines Policy
@@ -4889,35 +4875,32 @@ msgstr "Sekunden wenn \"Ausleihen immer sofort anzeigen\" oder <a href=\"/cgi-bi
 
 # Circulation > Holds policy > LocalHoldsPriority
 msgid "circulation.pref#LocalHoldsPriority# <br/><strong>Note:</strong> If a group option is selected, LocalHoldsPriorityPatronControl and LocalHoldsPriorityItemControl will use the <a href=\"/cgi-bin/koha/admin/library_groups.pl\">library hold group</a> of the selected libraries."
-msgstr ""
+msgstr "des Exemplars entspricht. <br/><strong>Hinweis:</strong> Wenn eine Gruppenoption ausgewählt wurde, verwenden LocalHoldsPriorityPatronControl und LocalHoldsPriorityItemControl die <a href=\"/cgi-bin/koha/admin/library_groups.pl\">Vormerkgruppe</a> der ausgewählten Bibliotheken."
 
 # Circulation > Holds policy > LocalHoldsPriority
 # Circulation > Holds policy
 msgid "circulation.pref#LocalHoldsPriority# Don't give"
-msgstr "Bevorzuge nicht"
+msgstr "Keine"
 
 # Circulation > Holds policy > LocalHoldsPriority
 # Circulation > Holds policy
-#, fuzzy
 msgid "circulation.pref#LocalHoldsPriority# Give library"
-msgstr "Heimatbibliothek"
+msgstr "Die Bibliothek"
 
 # Circulation > Holds policy > LocalHoldsPriority
 # Circulation > Holds policy
-#, fuzzy
 msgid "circulation.pref#LocalHoldsPriority# Give library group"
-msgstr "Heimatbibliothek"
+msgstr "Die Bibliotheksgruppe"
 
 # Circulation > Holds policy > LocalHoldsPriority
 # Circulation > Holds policy
-#, fuzzy
 msgid "circulation.pref#LocalHoldsPriority# Give library then library group"
-msgstr "Heimatbibliothek"
+msgstr "Die Bibliothek und danach die Bibliotheksgruppe"
 
 # Circulation > Holds policy > LocalHoldsPriority
 # Circulation > Holds policy
 msgid "circulation.pref#LocalHoldsPriority# holding library"
-msgstr "aktuellen Aufenthaltsbibliothek des Exemplars entspricht"
+msgstr "aktuelle Bibliothek"
 
 # Circulation > Holds policy > LocalHoldsPriority
 # Circulation > Holds policy
@@ -4937,7 +4920,7 @@ msgstr "Abholbibliothek"
 # Circulation > Holds policy > LocalHoldsPriority
 # Circulation > Holds policy
 msgid "circulation.pref#LocalHoldsPriority# priority for filling holds to patrons whose"
-msgstr "Vormerkungen von Benutzern, deren"
+msgstr "erhält die Priorität bei der Erfüllung von Vormerkungen für Benutzende, deren"
 
 # Circulation > Checkout policy > MarkLostItemsAsReturned
 # Circulation > Checkout policy
@@ -8302,11 +8285,11 @@ msgstr "Workflows"
 
 # Interlibrary loans > Workflow > AutoILLBackendPriority
 msgid "interlibrary_loans.pref#AutoILLBackendPriority# If no backend is selected, automatic backend selection will not take place."
-msgstr ""
+msgstr "Wenn kein Backend ausgewählt wurde, kann keine automatische Backendauswahl erfolgen."
 
 # Interlibrary loans > Workflow > AutoILLBackendPriority
 msgid "interlibrary_loans.pref#AutoILLBackendPriority# Select which backends will be queried for availability and in what order of priority. The first available backend will be suggested to place the request with.<br>"
-msgstr ""
+msgstr "Wählen Sie aus, für welche Backends und in welcher Reihenfolge eine Verfügarkeitsprüfung durchgeführt werden soll. Das erste Backend mit erfolgreicher Verfügbarkeitsprüfung wird für die Erfüllung der Fernleihbestellung vorgeschlagen.<br>"
 
 # Interlibrary loans > Features > CirculateILL
 # Circulation > Interlibrary loans
@@ -8360,19 +8343,17 @@ msgstr "Fernleihstatuscodes, die als erledigt anzusehen sind und nicht im Fernle
 
 # Interlibrary loans > Features > ILLCheckAvailability
 # Circulation > Interlibrary loans
-#, fuzzy
 msgid "interlibrary_loans.pref#ILLHistoryCheck# Check"
-msgstr "Prüfe"
+msgstr "Prüfe,"
 
 # Interlibrary loans > Features > ILLCheckAvailability
 # Circulation > Interlibrary loans
-#, fuzzy
 msgid "interlibrary_loans.pref#ILLHistoryCheck# Don't check"
-msgstr "Prüfe keine"
+msgstr "Prüfe nicht,"
 
 # Interlibrary loans > Workflow > ILLHistoryCheck
 msgid "interlibrary_loans.pref#ILLHistoryCheck# if an ILL request has previously been placed by the same patron. Verification is done using one of the following identifier fields: DOI, Pubmed ID or ISBN."
-msgstr ""
+msgstr "ob ein Medium bereits zuvor von diesem Benutzenden per Fernleihe bestellt wurde. Für die Prüfung werden die folgenden Identifier verwendet: DOI, Pubmed ID oder ISBN."
 
 # Interlibrary loans > Features > ILLModule
 # Circulation > Interlibrary loans
@@ -8477,21 +8458,18 @@ msgstr "direkte Fernleihbestellungen. Wenn aktiviert und durch das Fernleih-Back
 
 # Interlibrary loans > Features > ILLModuleUnmediated
 # Circulation > Interlibrary loans
-#, fuzzy
 msgid "interlibrary_loans.pref#ILLOpacUnauthenticatedRequest# Allow"
-msgstr "Aktiviere"
+msgstr "Erlaube"
 
 # Interlibrary loans > Features > ILLModuleUnmediated
 # Circulation > Interlibrary loans
-#, fuzzy
 msgid "interlibrary_loans.pref#ILLOpacUnauthenticatedRequest# Don't allow"
-msgstr "Aktiviere"
+msgstr "Erlaube keine"
 
 # Interlibrary loans > Features > CirculateILL
 # Circulation > Interlibrary loans
-#, fuzzy
 msgid "interlibrary_loans.pref#ILLOpacUnauthenticatedRequest# OPAC users to place ILL requests without having to be logged in."
-msgstr "als Fernleihpartner für die Aufgabe von Fernleihbestellungen."
+msgstr "Fernleihbestellungen durch nicht angemeldete Benutzende im OPAC."
 
 # Interlibrary loans > OPAC > ILLOpacbackends
 # Circulation > Interlibrary loans
@@ -8515,65 +8493,56 @@ msgstr "als Fernleihpartner für die Aufgabe von Fernleihbestellungen."
 
 # Interlibrary loans > Features > ILLRequestsTabs
 msgid "interlibrary_loans.pref#ILLRequestsTabs# <pre>    - ANOTHER_ORDER_STATUS</pre>"
-msgstr ""
+msgstr "<pre>    - ANOTHER_ORDER_STATUS</pre>"
 
 # Interlibrary loans > Features > ILLModule
 # Circulation > Interlibrary loans
-#, fuzzy
 msgid "interlibrary_loans.pref#ILLRequestsTabs# <pre>    - CHK</pre>"
-msgstr "Deaktiviere"
+msgstr "<pre>    - CHK</pre>"
 
 # Interlibrary loans > Features > ILLModule
 # Circulation > Interlibrary loans
-#, fuzzy
 msgid "interlibrary_loans.pref#ILLRequestsTabs# <pre>    - COMP</pre>"
-msgstr "Deaktiviere"
+msgstr "<pre>    - COMP</pre>"
 
 # Interlibrary loans > Features > ILLModule
 # Circulation > Interlibrary loans
-#, fuzzy
 msgid "interlibrary_loans.pref#ILLRequestsTabs# <pre>    - REQ</pre>"
-msgstr "Aktiviere"
+msgstr "<pre>    - REQ</pre>"
 
 # Interlibrary loans > Features > ILLModule
 # Circulation > Interlibrary loans
-#, fuzzy
 msgid "interlibrary_loans.pref#ILLRequestsTabs# <pre>  status:</pre>"
-msgstr "Deaktiviere"
+msgstr "<pre>  status:</pre>"
 
 # Interlibrary loans > Features > ILLModule
 # Circulation > Interlibrary loans
-#, fuzzy
 msgid "interlibrary_loans.pref#ILLRequestsTabs# <pre>- name: Closed</pre>"
-msgstr "Aktiviere"
+msgstr "<pre>- name: Abgeschlossen</pre>"
 
 # Interlibrary loans > Features > ILLModule
 # Circulation > Interlibrary loans
-#, fuzzy
 msgid "interlibrary_loans.pref#ILLRequestsTabs# <pre>- name: On loan</pre>"
-msgstr "Aktiviere"
+msgstr "<pre>- name: Ausgeliehen</pre>"
 
 # Interlibrary loans > Features > ILLModule
 # Circulation > Interlibrary loans
-#, fuzzy
 msgid "interlibrary_loans.pref#ILLRequestsTabs# <pre>- name: Ordered</pre>"
-msgstr "Aktiviere"
+msgstr "<pre>- name: Bestellt</pre>"
 
 # Interlibrary loans > Features > ILLModule
 # Circulation > Interlibrary loans
-#, fuzzy
 msgid "interlibrary_loans.pref#ILLRequestsTabs# Add customizable tabs to interlibrary loan requests list:"
-msgstr "das Fernleihmodul (Hauptschalter)."
+msgstr "Fügt benutzerdefinierte Reiter zur Liste der Fernleihbestellungen hinzu:"
 
 # Interlibrary loans > Features > ILLModule
 # Circulation > Interlibrary loans
-#, fuzzy
 msgid "interlibrary_loans.pref#ILLRequestsTabs# Examples:<br/>"
-msgstr "Aktiviere"
+msgstr "Beispiele:<br/>"
 
 # Interlibrary loans > Features > ILLRequestsTabs
 msgid "interlibrary_loans.pref#ILLRequestsTabs# This is a list that defines tab names and statuses that will be sorted under that tab.<br/><br/>"
-msgstr ""
+msgstr "Dies ist eine Liste, die den Anzeigenamen des Reiters und die Status definiert, die dort aufgelistet werden.<br/><br/>"
 
 # Interlibrary loans > Notifications > ILLSendStaffNotices
 # Circulation > Interlibrary loans
@@ -8698,21 +8667,18 @@ msgstr "Änderungen an Benutzerdatensätzen und Sperren."
 
 # Logging > Logging > CronjobLog
 # Logging > Logging
-#, fuzzy
 msgid "logs.pref#CardnumberLog# Don't log"
-msgstr "Protokolliere nicht"
+msgstr "Protokolliere keine"
 
 # Logging > Logging > CronjobLog
 # Logging > Logging
-#, fuzzy
 msgid "logs.pref#CardnumberLog# Log"
 msgstr "Protokolliere"
 
 # Logging > Logging > BorrowersLog
 # Logging > Logging
-#, fuzzy
 msgid "logs.pref#CardnumberLog# changes to patron cardnumbers."
-msgstr "Änderungen an Benutzerdatensätzen und Sperren."
+msgstr "Änderungen an Ausweisnummern."
 
 # Logging > Logging > CataloguingLog
 # Logging > Logging
@@ -8986,21 +8952,18 @@ msgstr "logs.pref#SuggestionsLog# der Änderungen an Anschaffungsvorschlägen (a
 
 # Logging > Logging > FinesLog
 # Logging > Logging
-#, fuzzy
 msgid "logs.pref#TransfersLog# Don't log"
-msgstr "Keine Aufzeichnung"
+msgstr "Protokolliere keine"
 
 # Logging > Logging > FinesLog
 # Logging > Logging
-#, fuzzy
 msgid "logs.pref#TransfersLog# Log"
-msgstr "Aufzeichnung"
+msgstr "Protokolliere"
 
 # Logging > Logging > RenewalLog
 # Logging > Logging
-#, fuzzy
 msgid "logs.pref#TransfersLog# item transfers."
-msgstr "wenn Ausleihen verlängert werden."
+msgstr "Transporte von Exemplaren zwischen Standorten."
 
 # OPAC
 msgid "opac.pref"
@@ -9227,7 +9190,7 @@ msgstr "das Format, die Zielgruppe und die Materialtypicons mit den zugehörigen
 # OPAC > Self registration and modification > EmailPatronRegistrations
 # Acquisitions > Policy
 msgid "opac.pref#EmailPatronRegistrations# <br>If you choose <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=EmailAddressForPatronRegistrations\">EmailAddressForPatronRegistrations</a> you have to enter a valid email address: "
-msgstr "opac.pref#EmailPatronRegistrations# <br>Wenn Sie <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=EmailAddressForPatronRegistrations\">EmailAddressForPatronRegistrations</a> aktiviert haben, müssen Sie eine gültige E-Mail-Adresse angeben: "
+msgstr "<br>Wenn Sie <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=EmailAddressForPatronRegistrations\">EmailAddressForPatronRegistrations</a> aktiviert haben, müssen Sie eine gültige E-Mail-Adresse angeben: "
 
 # OPAC > Self registration and modification > EmailPatronRegistrations
 # Acquisitions > Policy
@@ -9320,9 +9283,8 @@ msgid "opac.pref#OPACAcquisitionDetails# the acquisition details on OPAC detail 
 msgstr "Erwerbungsinformationen in der Detailansicht im OPAC."
 
 # OPAC > Features > OPACAuthorIdentifiersAndInformation
-#, fuzzy
 msgid "opac.pref#OPACAuthorIdentifiersAndInformation# <strong>NOTE:</strong> Identifiers for authors and contributors - valid codes to use in the source subfield (024$2) are currently: isni (ISNI), orcid (ORCID), scopus (ScopusID), loop (Loop ID), rid (Publons ID), viaf (VIAF ID), and wikidata (WIKIDATA ID)."
-msgstr "<strong>HINWEIS:</strong> Identifikatoren für Verfasser und Beitragende - gültige Codes für die Quelle (024$2) sind aktuell: orcid (ORCID), scopus (ScopusID), loop (Loop ID), rid (Publons ID), and viaf (VIAF ID)."
+msgstr "<strong>HINWEIS:</strong> Identifikatoren für Verfasser und Beitragende - gültige Codes für die Quelle (024$2) sind aktuell: isni (ISNI), orcid (ORCID), scopus (ScopusID), loop (Loop ID), rid (Publons ID), viaf (VIAF ID) und wikidata (WIKIDATA ID)."
 
 # OPAC > Features > OPACAuthorIdentifiers
 # OPAC > Features
@@ -9415,19 +9377,17 @@ msgstr "die Option einen QR-Code in der Detailansicht im OPAC anzuzeigen."
 
 # OPAC > Features > OPACFinesTab
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OPACDisableSendList# Allow"
 msgstr "Erlaube,"
 
 # OPAC > Features > OPACFinesTab
 # OPAC > Features
-#, fuzzy
 msgid "opac.pref#OPACDisableSendList# Don't allow"
 msgstr "Erlaube nicht,"
 
 # OPAC > Features > OPACDisableSendList
 msgid "opac.pref#OPACDisableSendList# OPAC users to email lists via a 'Send list' button."
-msgstr ""
+msgstr "dass OPAC-Nutzende Listen als E-Mail über die Schaltfläche 'Liste versenden' verschicken."
 
 # OPAC > Appearance > OPACDisplay856uAsImage
 # OPAC > Appearance
@@ -11052,15 +11012,13 @@ msgstr "dass die Benutzer über den OPAC neue Bibliothekskonten registrieren kö
 
 # OPAC > Self registration and modification > PatronSelfRegistrationDefaultCategory
 # OPAC > Self registration and modification
-#, fuzzy
 msgid "opac.pref#PatronSelfRegistrationAgeRestriction# <br />Note: If empty, do not restrict patron's age during self registration"
-msgstr "opac.pref#PatronSelfRegistrationDefaultCategory# <br><strong>WARNUNG: Verwenden Sie keinen regulären Benutzertyp für die Benutzerselbstanmeldung.</strong>"
+msgstr "<br />Hinweis: Wenn nicht angegeben wurde, wird das Alter bei der Selbstanmeldung nicht begrenzt"
 
 # OPAC > Self registration and modification > PatronSelfRegistration
 # OPAC > Self registration and modification
-#, fuzzy
 msgid "opac.pref#PatronSelfRegistrationAgeRestriction# Patron's maximum age when registering: "
-msgstr "Zeige keine"
+msgstr "Höchstalter der Benutzenden beim Anlegen eines Kontos: "
 
 # OPAC > Self registration and modification > PatronSelfRegistration
 # OPAC > Self registration and modification
@@ -11600,7 +11558,6 @@ msgstr "Beziehungen zwischen Benutzern"
 
 # Circulation
 # Circulation > Return claims
-#, fuzzy
 msgid "patrons.pref Patron restrictions"
 msgstr "Benutzersperren"
 
@@ -11719,21 +11676,18 @@ msgstr "nie"
 
 # Patrons > Notices and notifications > UseEmailReceipts
 # Patrons > Notices and notifications
-#, fuzzy
 msgid "patrons.pref#AutomaticEmailReceipts# Don't send"
 msgstr "Schicke keine"
 
 # Patrons > Notices and notifications > UseEmailReceipts
 # Patrons > Notices and notifications
-#, fuzzy
 msgid "patrons.pref#AutomaticEmailReceipts# Send"
 msgstr "Schicke"
 
 # Patrons > Notices and notifications > UseEmailReceipts
 # Patrons > Notices and notifications
-#, fuzzy
 msgid "patrons.pref#AutomaticEmailReceipts# email receipts to patrons for payments and writeoffs."
-msgstr "E-Mail-Quittungen für Zahlungen und Erlasse an den betreffenden Benutzer."
+msgstr "E-Mail-Quittungen für Zahlungen und Erlasse an die Benutzenden."
 
 # Patrons > Patron forms > BorrowerMandatoryField
 # Patrons > Patron forms
@@ -13280,24 +13234,21 @@ msgstr "Liste von Suchfeldern (getrennt mit | oder ,), die bei einer Suche mit E
 
 # Searching > Features > ElasticsearchCrossFields
 # Searching > Features
-#, fuzzy
 msgid "searching.pref#ElasticsearchBoostFieldMatch# Disable"
 msgstr "Deaktiviere"
 
 # Searching > Features > ElasticsearchCrossFields
 # Searching > Features
-#, fuzzy
 msgid "searching.pref#ElasticsearchBoostFieldMatch# Enable"
 msgstr "Aktiviere"
 
 # Searching > Features > ElasticsearchCrossFields
-#, fuzzy
 msgid "searching.pref#ElasticsearchBoostFieldMatch# This will not boost CCL style searches, only standard or advanced searches."
-msgstr "die cross_fields-Option für Elasticsearch-Suchen, unterstützt von Elasticsearch 6.X und später."
+msgstr "Dies boostet keine Suchen mit CCL, nur Abragen aus der einfachen oder erweiterten Suche."
 
 # Searching > Features > ElasticsearchBoostFieldMatch
 msgid "searching.pref#ElasticsearchBoostFieldMatch# adding a second 'match' field search to the ES query to boost relevancy. Keyword and title fields will be boosted with title-cover, other fields will boost directly."
-msgstr ""
+msgstr "das Hinzufügen einer weiteren 'Match'-Feldsuche zur Elasticsearch-Abfrage, um die Relevanz zu boosten. Stichwort- und Titelfelder werden durch title-cover geboostet, andere Felder direkt."
 
 # Searching > Features > ElasticsearchCrossFields
 # Searching > Features
@@ -13841,22 +13792,21 @@ msgstr "suche"
 # Searching > Results display > ShowHeadingUse
 # Searching > Results display
 msgid "searching.pref#ShowHeadingUse# Don't show"
-msgstr "Zeige keine"
+msgstr "Zeige nicht,"
 
 # Searching > Results display > ShowHeadingUse
 # Searching > Results display
 msgid "searching.pref#ShowHeadingUse# Show"
-msgstr "Zeige"
+msgstr "Zeige,"
 
 # Searching > Results display > ShowHeadingUse
-#, fuzzy
 msgid "searching.pref#ShowHeadingUse# whether a MARC21 authority record contains an established heading that conforms to descriptive cataloguing rules, and can therefore be used as a main/added entry, or subject, or series title."
-msgstr "ob ein Normsatz eine den Katalogisierungsregeln konforme Ansetzung enthält, die als Haupt- oder Nebeneintrag, Schlagwort oder Reihentitel verwendet werden kann."
+msgstr "ob ein MARC21-Normsatz eine den Katalogisierungsregeln konforme Ansetzung enthält, die als Haupt- oder Nebeneintrag, Schlagwort oder Reihentitel verwendet werden kann."
 
 # Searching > Features > TraceCompleteSubfields
 # Searching > Features
 msgid "searching.pref#TraceCompleteSubfields# Don't force"
-msgstr "Erzwinge nicht"
+msgstr "Erzwinge nicht,"
 
 # Searching > Features > TraceCompleteSubfields
 # Searching > Features
@@ -14954,15 +14904,13 @@ msgstr "web_services.pref#ILS-DI# ILS-DI Services für OPAC-Benutzer (erreichbar
 
 # Web services > ILS-DI > ILS-DI:AuthorizedIPs
 # Web services > ILS-DI
-#, fuzzy
 msgid "web_services.pref#ILS-DI:AuthorizedIPs# Allow only IP addresses"
-msgstr "Erlaube den IP-Adressen"
+msgstr "Erlaube nur den IP-Adressen"
 
 # Web services > ILS-DI > ILS-DI:AuthorizedIPs
 # Web services > ILS-DI
-#, fuzzy
 msgid "web_services.pref#ILS-DI:AuthorizedIPs# to use the ILS-DI services (when enabled). Separate the IP addresses with commas and without spaces. Enter '0:0:0:0/0' or '::/0' to allow any IP."
-msgstr "die ILS-DI-Services zu verwenden (falls eingeschaltet). IP-Adressen mit Komma (ohne Leerzeichen) trennen. Feld leer lassen, um die ILS-DI-Services für alle IP-Adresse zu erlauben."
+msgstr "die ILS-DI-Services zu verwenden (falls aktiviert). IP-Adressen mit Komma und ohne Leerzeichen trennen. Geben Sie '0:0:0:0/0' oder '::/0' ein, um alle IP-Adressen zu erlauben."
 
 # Web services > IdRef > IdRef
 # Web services > IdRef
