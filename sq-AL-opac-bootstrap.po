@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Koha 24.11.04.000\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-05-23 03:34+0000\n"
+"POT-Creation-Date: 2025-05-27 03:07+0000\n"
 "PO-Revision-Date: 2022-05-01 12:03-0300\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Koha Translation Team\n"
@@ -576,12 +576,18 @@ msgstr "Asnjë"
 msgid "%s %s %s No title %s %s%s,%s %s %s %s %s %s %s %s %s %s %s %s %s %s %s "
 msgstr "%s %s %s nga %s %s%s,%s %s %s %s %s %s %s %s %s %s %s %s %s %s %s "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/biblio-title.inc:7
+#. %1$s: - PROCESS 'show-biblio-title' -
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/biblio-title.inc:5
+#, fuzzy, c-format
+msgid "(Deleted bibliographic record) %s"
+msgstr "HarvestBibliographicRecords "
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/biblio-title.inc:11
 #, fuzzy, c-format
 msgid "No bibliographic record"
 msgstr "HarvestBibliographicRecords "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/biblio-title.inc:9
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/biblio-title.inc:13
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/js-biblio-format.inc:1
 #, fuzzy, c-format
 msgid "No title"
@@ -761,7 +767,7 @@ msgstr "unAPI"
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:7
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:714
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:1080
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:356
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:357
 #, c-format
 msgid "(%s total)"
 msgstr "(%s total)"
@@ -796,7 +802,7 @@ msgstr "Kopje "
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:719
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:844
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:918
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:361
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:362
 #, c-format
 msgid "Title"
 msgstr "Titulli"
@@ -940,8 +946,8 @@ msgstr "Ruaj"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:897
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:1012
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sci/sci-main.tt:157
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:179
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:184
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:180
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:185
 #, c-format
 msgid "Cancel"
 msgstr "Anullo"
@@ -1000,7 +1006,7 @@ msgid "Pending for next available item of item type '%s'"
 msgstr ""
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:159
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:163
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:168
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:995
 #, fuzzy, c-format
 msgid "Pending"
@@ -1372,7 +1378,7 @@ msgstr "Dil"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth.tt:56
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:870
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reset-password.tt:49
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:474
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:475
 #, c-format
 msgid "Log in to your account"
 msgstr "Hyr në llogari"
@@ -1466,7 +1472,7 @@ msgstr "Seritë"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:346
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:671
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:722
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:362
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:363
 #, c-format
 msgid "Call number"
 msgstr "Numri i regjistrit"
@@ -1518,7 +1524,7 @@ msgstr "Grupet"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-advsearch.tt:451
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-browse.tt:86
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1138
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:183
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:188
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-readingrecord.tt:227
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-search-history.tt:96
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-search-history.tt:144
@@ -1526,7 +1532,7 @@ msgstr "Grupet"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-search-history.tt:241
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-search-history.tt:293
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:1080
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:533
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:534
 #, c-format
 msgid "Search"
 msgstr "Kërko"
@@ -1677,7 +1683,7 @@ msgstr "Nëse nuk keni një llogari CAS, por keni llogari lokale, mund të kyçe
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:967
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-registration-confirmation.tt:74
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-registration-confirmation.tt:119
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:486
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:487
 #, c-format
 msgid "Password:"
 msgstr "Fjalëkalimi:"
@@ -1687,7 +1693,7 @@ msgstr "Fjalëkalimi:"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth.tt:253
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:209
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-registration-confirmation.tt:126
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:492
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:493
 #, c-format
 msgid "Log in"
 msgstr "Kyçu në sistem"
@@ -1753,7 +1759,7 @@ msgid "Report a concern"
 msgstr ""
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/modals/catalog_concern.inc:16
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:66
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:67
 #, c-format
 msgid "Title: "
 msgstr "Titulli: "
@@ -1809,8 +1815,8 @@ msgstr "Titulli dhënë në dorëzim"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-password-recovery.tt:147
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-password-recovery.tt:177
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reportproblem.tt:102
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:294
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:504
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:295
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:505
 #, c-format
 msgid "Submit"
 msgstr "Dërgo"
@@ -5101,7 +5107,7 @@ msgstr ""
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth.tt:44
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sci/sci-main.tt:77
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:193
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:194
 #, c-format
 msgid "Access denied"
 msgstr "Akses i kufizuar"
@@ -7148,30 +7154,30 @@ msgstr "Data e skadencës:"
 msgid "Requested item type"
 msgstr "Kërko lloj materiali specifik:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:142
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:147
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:324
 #, c-format
 msgid "Any item type"
 msgstr "Çdo tip"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:148
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:153
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:86
 #, c-format
 msgid "Fulfilled"
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:150
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:158
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:155
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:163
 #, fuzzy, c-format
 msgid "Cancelled"
 msgstr "CancelHold"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:156
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:161
 #, fuzzy, c-format
 msgid "Waiting"
 msgstr "Data e skadencës:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:161
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:166
 #, fuzzy, c-format
 msgid "In transit"
 msgstr "%s %s Titull në tranzit për tek "
@@ -8829,7 +8835,7 @@ msgid "Forgotten password recovery"
 msgstr "Rikuperimi i fjalëkalimit të harruar"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-password-recovery.tt:78
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:120
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:121
 #, c-format
 msgid "Error"
 msgstr "Gabim"
@@ -12672,7 +12678,7 @@ msgid "You have renewed this item the maximum number of times allowed."
 msgstr ""
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:145
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:417
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:418
 #, c-format
 msgid "You have renewed this item the maximum number of consecutive times without it being seen by the library."
 msgstr ""
@@ -12683,7 +12689,7 @@ msgid "It is too soon after the checkout date for this item to be renewed."
 msgstr "Ky titull nuk mund të kërkohet."
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:149
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:87
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:88
 #, fuzzy, c-format
 msgid "This item is on hold for another patron."
 msgstr "Bashkëndaj listën me një përdorues tjetër"
@@ -12799,7 +12805,7 @@ msgstr "Tejkaluar afati (%s)"
 #. For the first occurrence,
 #. %1$s:  amountoutstanding | $Price 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:277
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:330
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:331
 #, fuzzy, c-format
 msgid "Charges (%s)"
 msgstr "Falenderime (%s)"
@@ -12863,7 +12869,7 @@ msgstr "%s Titull(tituj) dhënë në dorëzim"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:339
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:669
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:723
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:363
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:364
 #, c-format
 msgid "Due"
 msgstr "Afati"
@@ -12873,16 +12879,16 @@ msgstr "Afati"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:559
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:725
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:798
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:155
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:167
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:364
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:156
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:168
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:365
 #, c-format
 msgid "Renew"
 msgstr "Rinovo"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:351
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:728
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:366
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:367
 #, c-format
 msgid "Fines"
 msgstr "Gjobat"
@@ -13418,7 +13424,7 @@ msgid "Sorry, this self check-in station has lost authentication. Please contact
 msgstr "Na vjen keq, terminali ku ju po punoni është shkëputur nga sistemi. Ju lutemi të kontaktoni me administratorin për të zgjidhur problemin."
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sci/sci-main.tt:83
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:202
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:203
 #, c-format
 msgid "Session lost"
 msgstr "Seanca u ndërpre"
@@ -13440,7 +13446,7 @@ msgid "Not checked in %s"
 msgstr "Dhënë në dorëzim"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sci/sci-main.tt:112
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:297
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:298
 #, c-format
 msgid "Finish"
 msgstr "Përfundim"
@@ -13574,243 +13580,243 @@ msgid "Self checkout &rsaquo; %s%s%sKoha %s"
 msgstr "Ndihma për vetë-marrjen në dorëzim"
 
 #. %1$s:  LibraryName | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:58
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:59
 #, c-format
 msgid "%s Self checkout system"
 msgstr "%s Sistem me vetë-shërbim"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:63
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:64
 #, c-format
 msgid "Item cannot be checked out."
 msgstr "Titulli nuk mund të jepet në dorëzim."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:64
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:65
 #, c-format
 msgid "Sorry, this item cannot be checked out at this station."
 msgstr "Na vjen keq, ky titull nuk mund të jepet në dorëzim nga ky terminal."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:71
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:72
 #, c-format
 msgid "The system does not recognize this barcode."
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:73
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:74
 #, fuzzy, c-format
 msgid "You have reached the maximum limit of items checked out."
 msgstr "E keni kërkuar njëherë këtë titull."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:75
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:76
 #, fuzzy, c-format
 msgid "This item is checked out to someone else."
 msgstr "Ky titull ju është dhënë tashmë në dorëzim."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:77
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:78
 #, fuzzy, c-format
 msgid "You cannot renew this item again."
 msgstr "Gabim! Nuk mund të fshini tag-un"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:79
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:80
 #, fuzzy, c-format
 msgid "This item is not for loan."
 msgstr "Ky titull nuk ekziston."
 
 #. %1$s:  item.DEBT | $Price with_symbol => 1
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:81
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:82
 #, fuzzy, c-format
 msgid "You owe the library %s and cannot check out."
 msgstr "Aktualisht nuk keni marrë tituj në dorëzim."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:83
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:84
 #, fuzzy, c-format
 msgid "This item has been withdrawn from the collection."
 msgstr "Titulli u hoq nga lista."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:85
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:86
 #, fuzzy, c-format
 msgid "This item is restricted."
 msgstr "Ky titull nuk ekziston."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:89
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:90
 #, fuzzy, c-format
 msgid "This item belongs to another library."
 msgstr "Ky titull nuk ekziston."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:91
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:92
 #, fuzzy, c-format
 msgid "Your account has expired."
 msgstr "Menu-ja e llogarisë tuaj"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:93
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:94
 #, fuzzy, c-format
 msgid "Your account has been suspended."
 msgstr "Parametrat u përditësuan!"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:95
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:96
 #, fuzzy, c-format
 msgid "This library card has been declared lost."
 msgstr "Karta juaj e bibliotekës është denoncuar si e humbur ose e vjedhur."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:97
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:98
 #, c-format
 msgid "Your contact information seems to be incomplete."
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:99
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:100
 #, fuzzy, c-format
 msgid "Due date is not valid."
 msgstr "Linku është i pavlefshëm."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:101
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:102
 #, fuzzy, c-format
 msgid "Item must be checked out at a circulation desk."
 msgstr "%sArtikulli i kontrolluar%sArtikulli permban mbajen e pritjes%s"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:103
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:104
 #, c-format
 msgid "Please see a member of the library staff."
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:109
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:141
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:110
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:142
 #, fuzzy, c-format
 msgid "Return"
 msgstr "return_fmt"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:115
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:148
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:116
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:149
 #, c-format
 msgid "Return this item"
 msgstr "Ktheje titullin"
 
 #. INPUT type=submit name=confirm
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:126
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:127
 msgid "Return to account summary"
 msgstr "Kthehu tek përmbledhja e llogarisë"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:132
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:133
 #, c-format
 msgid "Please confirm the checkout:"
 msgstr "Ju lutemi konfirmoni marrjen në zotërim:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:135
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:136
 #, fuzzy, c-format
 msgid "This item is already checked out to you: "
 msgstr "Ky titull ju është dhënë tashmë në dorëzim."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:162
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:174
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:409
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:411
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:163
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:175
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:410
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:412
 #, c-format
 msgid "Renew item"
 msgstr "Rinovo titullin"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:194
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:195
 #, c-format
 msgid "Sorry, this self-checkout station has lost authentication. Please contact the administrator to resolve this problem."
 msgstr "Na vjen keq, terminali ku ju po punoni është shkëputur nga sistemi. Ju lutemi të kontaktoni me administratorin për të zgjidhur problemin."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:203
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:204
 #, c-format
 msgid "You are accessing self-checkout from a different IP address! please log in again."
 msgstr "Po aksesoni një vetë-marrje në dorëzim nga një adresë IP tjetër! ju lutemi të kyçeni përseri në sistem."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:211
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:212
 #, c-format
 msgid "Record not found"
 msgstr "Rekordi nuk u gjet"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:212
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:213
 #, c-format
 msgid "Your userid was not found in the database. Please try again."
 msgstr "Identifikuesi juaj personal nuk u gjet në databazë. Ju lutemi të provoni përsëri."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:221
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:227
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:222
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:228
 #, fuzzy, c-format
 msgid "Item checked out "
 msgstr "Titulli dhënë në dorëzim"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:233
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:234
 #, fuzzy, c-format
 msgid "Item renewed "
 msgstr "Artikulli u rinovua"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:238
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:239
 #, fuzzy, c-format
 msgid "Item not renewed"
 msgstr "Artikulli u rinovua"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:243
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:244
 #, fuzzy, c-format
 msgid "Item not checked in: please see circulation staff for assistance"
 msgstr "nuk u gjet në databazë. Ju lutemi provoni përsëri."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:248
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:249
 #, fuzzy, c-format
 msgid "Item checked in "
 msgstr "Dhënë në dorëzim"
 
 #. %1$s:  borrowername | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:256
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:257
 #, c-format
 msgid "You are logged in as %s."
 msgstr "Jeni kyçur në sistem si %s."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:259
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:260
 #, c-format
 msgid "A hold fee was charged to your account for collecting this item."
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:265
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:266
 #, c-format
 msgid "Sorry"
 msgstr "Na vjen keq"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:266
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:267
 #, c-format
 msgid "The userid "
 msgstr "ID e përdoruesit "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:266
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:267
 #, c-format
 msgid "was not found in the database. Please try again."
 msgstr "nuk u gjet në databazë. Ju lutemi provoni përsëri."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:277
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:278
 #, fuzzy, c-format
 msgid "Check out, return, or renew an item:"
 msgstr "Merr në dorëzim%s, kthe%s ose rinovo një titull: "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:279
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:280
 #, fuzzy, c-format
 msgid "Check out or renew an item:"
 msgstr "Dorëzo titullin"
 
 #. %1$s:  IF batch_checkouts_allowed 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:284
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:285
 #, fuzzy, c-format
 msgid "Scan a new item or enter its barcode%s (or for "
 msgstr "Skano një titull të ri ose shtyp barkodin:"
 
 #. %1$s:  END 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:284
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:285
 #, c-format
 msgid "enter a barcode list, one barcode per line)%s:"
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:284
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:285
 #, fuzzy, c-format
 msgid "multiple checkouts only,"
 msgstr "Historiku i marrjeve në dorëzim"
 
 #. %1$s:  issues_count | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:321
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:322
 #, fuzzy, c-format
 msgid "Checkouts (%s)"
 msgstr "Dhënë në dorëzim (%s)"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:327
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:328
 #, fuzzy, c-format
 msgid "Holds"
 msgstr "Kopje "
@@ -13822,58 +13828,58 @@ msgstr "Kopje "
 #. %5$s:  tnx('Bundle of {count} item', 'Bundle of {count} items', bundle_items_count, { count = bundle_items_count }) | html 
 #. %6$s:  END 
 #. %7$s:  new_issue.date_due | $KohaDates as_due_date => 1 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:341
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:342
 #, fuzzy, c-format
 msgid "%s (%s). %s %s %s. %s Due on %s "
 msgstr "%s nga %s %s %s %s "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:341
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:342
 #, fuzzy, c-format
 msgid "Checked out: "
 msgstr "Dhënë në dorëzim"
 
 #. %1$s:  borrowername | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:356
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:357
 #, c-format
 msgid "Checkouts for %s "
 msgstr "Dhëniet në dorëzim për %s "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:360
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:361
 #, c-format
 msgid "Checked out on"
 msgstr "Dhënë në dorëzim më"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:382
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:383
 #, c-format
 msgid "NEW"
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:400
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:401
 #, fuzzy, c-format
 msgid "Issue renews"
 msgstr "Artikulli u rinovua"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:415
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:416
 #, fuzzy, c-format
 msgid "This is a on-site checkout, it cannot be renewed."
 msgstr "Ky titull nuk mund të kërkohet."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:419
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:420
 #, fuzzy, c-format
 msgid "This item cannot yet be renewed."
 msgstr "Ky titull nuk mund të kërkohet."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:421
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:422
 #, c-format
 msgid "No renewals allowed"
 msgstr "Nuk lejohen rinovimet"
 
 #. INPUT type=submit name=confirm
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:425
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:426
 msgid "Check in item"
 msgstr "Dorëzo titullin"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:432
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:433
 #, fuzzy, c-format
 msgid "This item is scheduled for automatic renewal"
 msgstr "Ky titull ju është dhënë tashmë në dorëzim."
@@ -13881,44 +13887,44 @@ msgstr "Ky titull ju është dhënë tashmë në dorëzim."
 #. %1$s:  IF ( ISSUE.charges ) 
 #. %2$s:  ELSE 
 #. %3$s:  END 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:437
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:438
 #, c-format
 msgid "%sYes%sNo%s "
 msgstr "%sPo%sJo%s "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:447
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:448
 #, fuzzy, c-format
 msgid "Show your checkouts"
 msgstr "Dhëniet në dorëzim"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:450
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:451
 #, c-format
 msgid "You currently have nothing checked out."
 msgstr "Aktualisht nuk keni marrë tituj në dorëzim."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:459
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:460
 #, fuzzy, c-format
 msgid "You currently have no pending holds."
 msgstr "Aktualisht nuk keni marrë tituj në dorëzim."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:498
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:499
 #, c-format
 msgid "Please enter your card number:"
 msgstr "Ju lutemi shkruani numrin e kartës tuaj:"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:533
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:534
 #, fuzzy
 msgid "End session"
 msgstr "Seanca aktuale"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:533
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:534
 msgid "Print receipt and end session"
 msgstr ""
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:533
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:534
 msgid "Would you like to print a receipt?"
 msgstr "Dëshironi të printoni faturë?"
 

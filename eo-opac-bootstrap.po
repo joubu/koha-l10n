@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Koha 24.11.04.000\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-05-23 03:34+0000\n"
+"POT-Creation-Date: 2025-05-27 03:07+0000\n"
 "PO-Revision-Date: 2024-04-15 03:00+0000\n"
 "Last-Translator: Victor Grousset/tuxayo <victor@tuxayo.net>\n"
 "Language-Team: Koha Translation Team\n"
@@ -579,12 +579,18 @@ msgstr "Neniu/j"
 msgid "%s %s %s No title %s %s%s,%s %s %s %s %s %s %s %s %s %s %s %s %s %s %s "
 msgstr "%s %s %s Neniu titolo %s %s%s,%s %s %s %s %s %s %s %s %s %s %s %s %s %s %s "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/biblio-title.inc:7
+#. %1$s: - PROCESS 'show-biblio-title' -
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/biblio-title.inc:5
+#, fuzzy, c-format
+msgid "(Deleted bibliographic record) %s"
+msgstr "HarvestBibliographicRecords "
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/biblio-title.inc:11
 #, fuzzy, c-format
 msgid "No bibliographic record"
 msgstr "HarvestBibliographicRecords "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/biblio-title.inc:9
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/biblio-title.inc:13
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/js-biblio-format.inc:1
 #, fuzzy, c-format
 msgid "No title"
@@ -764,7 +770,7 @@ msgstr "unAPI"
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:7
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:714
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:1080
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:356
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:357
 #, c-format
 msgid "(%s total)"
 msgstr "(%s totalo)"
@@ -799,7 +805,7 @@ msgstr "Rezervoj "
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:719
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:844
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:918
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:361
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:362
 #, c-format
 msgid "Title"
 msgstr "Titolo"
@@ -943,8 +949,8 @@ msgstr "Konservu"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:897
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:1012
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sci/sci-main.tt:157
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:179
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:184
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:180
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:185
 #, c-format
 msgid "Cancel"
 msgstr "Nuligu"
@@ -1003,7 +1009,7 @@ msgid "Pending for next available item of item type '%s'"
 msgstr ""
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:159
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:163
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:168
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:995
 #, fuzzy, c-format
 msgid "Pending"
@@ -1376,7 +1382,7 @@ msgstr "Elsalutu"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth.tt:56
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:870
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reset-password.tt:49
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:474
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:475
 #, c-format
 msgid "Log in to your account"
 msgstr "Ensalutu al via konto"
@@ -1470,7 +1476,7 @@ msgstr "Serio"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:346
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:671
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:722
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:362
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:363
 #, c-format
 msgid "Call number"
 msgstr "Signaturo"
@@ -1522,7 +1528,7 @@ msgstr "Grupoj"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-advsearch.tt:451
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-browse.tt:86
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1138
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:183
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:188
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-readingrecord.tt:227
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-search-history.tt:96
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-search-history.tt:144
@@ -1530,7 +1536,7 @@ msgstr "Grupoj"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-search-history.tt:241
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-search-history.tt:293
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:1080
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:533
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:534
 #, c-format
 msgid "Search"
 msgstr "Serĉu"
@@ -1682,7 +1688,7 @@ msgstr "Se vi ne havas CAS-konton, sed vi ja havas lokan konton, vi povas tamen 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:967
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-registration-confirmation.tt:74
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-registration-confirmation.tt:119
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:486
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:487
 #, c-format
 msgid "Password:"
 msgstr "Pasvorto:"
@@ -1692,7 +1698,7 @@ msgstr "Pasvorto:"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth.tt:253
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:209
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-registration-confirmation.tt:126
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:492
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:493
 #, c-format
 msgid "Log in"
 msgstr "Ensalutu"
@@ -1758,7 +1764,7 @@ msgid "Report a concern"
 msgstr ""
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/modals/catalog_concern.inc:16
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:66
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:67
 #, c-format
 msgid "Title: "
 msgstr "Titolo: "
@@ -1814,8 +1820,8 @@ msgstr "Ekzemplero prunteprenita"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-password-recovery.tt:147
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-password-recovery.tt:177
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reportproblem.tt:102
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:294
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:504
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:295
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:505
 #, c-format
 msgid "Submit"
 msgstr "Sendu"
@@ -5102,7 +5108,7 @@ msgstr ""
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth.tt:44
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sci/sci-main.tt:77
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:193
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:194
 #, c-format
 msgid "Access denied"
 msgstr "Aliro malpermesita"
@@ -7163,30 +7169,30 @@ msgstr "Dato de nuligo"
 msgid "Requested item type"
 msgstr "Speco de ekzemplero petita"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:142
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:147
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:324
 #, c-format
 msgid "Any item type"
 msgstr "Iu ajn speco de ekzemplero"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:148
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:153
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:86
 #, c-format
 msgid "Fulfilled"
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:150
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:158
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:155
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:163
 #, fuzzy, c-format
 msgid "Cancelled"
 msgstr "(Nuligita)"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:156
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:161
 #, fuzzy, c-format
 msgid "Waiting"
 msgstr "Atendodato"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:161
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:166
 #, fuzzy, c-format
 msgid "In transit"
 msgstr "%s Ekzemplero survojas al "
@@ -8849,7 +8855,7 @@ msgid "Forgotten password recovery"
 msgstr "Retrovo de forgestita pasvorto"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-password-recovery.tt:78
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:120
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:121
 #, c-format
 msgid "Error"
 msgstr "Eraro"
@@ -12685,7 +12691,7 @@ msgid "You have renewed this item the maximum number of times allowed."
 msgstr "Vi renovigis tiun ĉi ekzempleron jam la maksimume permesitajn fojojn."
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:145
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:417
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:418
 #, c-format
 msgid "You have renewed this item the maximum number of consecutive times without it being seen by the library."
 msgstr "Vi renovigis tiun ĉi ekzempleron jam la maksimume sinsekvajn fojojn sen tio, ke biblioteka stabano ĝin vidis."
@@ -12696,7 +12702,7 @@ msgid "It is too soon after the checkout date for this item to be renewed."
 msgstr "Ne forpasis sufiĉa tempo post la pruntodato por renovigi tiun ĉi ekzempleron."
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:149
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:87
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:88
 #, fuzzy, c-format
 msgid "This item is on hold for another patron."
 msgstr "Tiu ĉi ekzemplero estas rezervita por alia prunteprenanto."
@@ -12814,7 +12820,7 @@ msgstr "Malfruaĵo (%s)"
 #. For the first occurrence,
 #. %1$s:  amountoutstanding | $Price 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:277
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:330
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:331
 #, c-format
 msgid "Charges (%s)"
 msgstr "Pagendaĵoj (%s)"
@@ -12878,7 +12884,7 @@ msgstr "%s Ekzemplero/j prunteprenita/j"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:339
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:669
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:723
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:363
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:364
 #, c-format
 msgid "Due"
 msgstr "Redonenda"
@@ -12888,16 +12894,16 @@ msgstr "Redonenda"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:559
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:725
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:798
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:155
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:167
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:364
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:156
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:168
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:365
 #, c-format
 msgid "Renew"
 msgstr "Renovigu"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:351
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:728
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:366
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:367
 #, c-format
 msgid "Fines"
 msgstr "Monpunoj"
@@ -13425,7 +13431,7 @@ msgid "Sorry, this self check-in station has lost authentication. Please contact
 msgstr "Pardonu, tiu ĉi memserva redonejo perdis aŭtentikigon. Bonvolu kontakti la administranton por solvi tiun ĉi problemon."
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sci/sci-main.tt:83
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:202
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:203
 #, c-format
 msgid "Session lost"
 msgstr "Seanco malkonektita"
@@ -13447,7 +13453,7 @@ msgid "Not checked in %s"
 msgstr "Redono ne registrita %s"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sci/sci-main.tt:112
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:297
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:298
 #, c-format
 msgid "Finish"
 msgstr "Finu"
@@ -13581,243 +13587,243 @@ msgid "Self checkout &rsaquo; %s%s%sKoha %s"
 msgstr "Helpo pri memserva pruntado"
 
 #. %1$s:  LibraryName | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:58
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:59
 #, c-format
 msgid "%s Self checkout system"
 msgstr "%s Sistemo de memserva pruntado"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:63
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:64
 #, c-format
 msgid "Item cannot be checked out."
 msgstr "Ne eblas pruntepreni la ekzempleron."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:64
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:65
 #, c-format
 msgid "Sorry, this item cannot be checked out at this station."
 msgstr "Pardonu, tiu ĉi ekzemplero ne estas prunteprenebla ĉe tiu ĉi pruntejo."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:71
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:72
 #, c-format
 msgid "The system does not recognize this barcode."
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:73
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:74
 #, fuzzy, c-format
 msgid "You have reached the maximum limit of items checked out."
 msgstr "Vi renovigis tiun ĉi ekzempleron jam la maksimume permesitajn fojojn."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:75
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:76
 #, fuzzy, c-format
 msgid "This item is checked out to someone else."
 msgstr "La ekzempleron vi jam prunteprenis."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:77
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:78
 #, fuzzy, c-format
 msgid "You cannot renew this item again."
 msgstr "Eraro! Vi ne povas forigi la etikedon"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:79
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:80
 #, fuzzy, c-format
 msgid "This item is not for loan."
 msgstr "Tiu ĉi ekzemplero estas rezervita por alia prunteprenanto."
 
 #. %1$s:  item.DEBT | $Price with_symbol => 1
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:81
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:82
 #, fuzzy, c-format
 msgid "You owe the library %s and cannot check out."
 msgstr "Aktuale vi nenion prunteprenis."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:83
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:84
 #, fuzzy, c-format
 msgid "This item has been withdrawn from the collection."
 msgstr "La ero estis forigita de la listo."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:85
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:86
 #, fuzzy, c-format
 msgid "This item is restricted."
 msgstr "Tiu ĉi ekzemplero ne ekzistas."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:89
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:90
 #, fuzzy, c-format
 msgid "This item belongs to another library."
 msgstr "Tiu ĉi ekzemplero estas rezervita por alia prunteprenanto."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:91
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:92
 #, fuzzy, c-format
 msgid "Your account has expired."
 msgstr "Via kontomenuo"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:93
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:94
 #, fuzzy, c-format
 msgid "Your account has been suspended."
 msgstr "Via agordo estis ĝisdatigita!"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:95
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:96
 #, fuzzy, c-format
 msgid "This library card has been declared lost."
 msgstr "Via pruntokarto estas markita kiel perdita aŭ ŝtelita."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:97
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:98
 #, c-format
 msgid "Your contact information seems to be incomplete."
 msgstr "Viaj kontaktinformoj ŝajnas estis nekompletaj."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:99
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:100
 #, fuzzy, c-format
 msgid "Due date is not valid."
 msgstr "La ligilo estas nevalida."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:101
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:102
 #, fuzzy, c-format
 msgid "Item must be checked out at a circulation desk."
 msgstr "Pardonu, tiu ĉi ekzemplero ne estas prunteprenebla ĉe tiu ĉi pruntejo."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:103
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:104
 #, c-format
 msgid "Please see a member of the library staff."
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:109
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:141
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:110
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:142
 #, fuzzy, c-format
 msgid "Return"
 msgstr "(Redonita)"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:115
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:148
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:116
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:149
 #, c-format
 msgid "Return this item"
 msgstr "Redonu tiun ĉi ekzempleron"
 
 #. INPUT type=submit name=confirm
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:126
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:127
 msgid "Return to account summary"
 msgstr "Reen al kontoresumo"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:132
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:133
 #, c-format
 msgid "Please confirm the checkout:"
 msgstr "Bonvolu konfirmi la prunteprenon:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:135
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:136
 #, fuzzy, c-format
 msgid "This item is already checked out to you: "
 msgstr "La ekzempleron vi jam prunteprenis."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:162
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:174
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:409
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:411
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:163
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:175
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:410
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:412
 #, c-format
 msgid "Renew item"
 msgstr "Renovigu ekzempleron"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:194
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:195
 #, c-format
 msgid "Sorry, this self-checkout station has lost authentication. Please contact the administrator to resolve this problem."
 msgstr "Pardonu, tiu ĉi memserva pruntejo perdis aŭtentikigon. Bonvolu kontakti la administranton por solvi tiun ĉi problemon."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:203
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:204
 #, c-format
 msgid "You are accessing self-checkout from a different IP address! please log in again."
 msgstr "Vi aliras memservan pruntadon per malsama IP-adreso! Bonvolu ensaluti denove."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:211
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:212
 #, c-format
 msgid "Record not found"
 msgstr "Rikordo ne troviĝis"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:212
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:213
 #, c-format
 msgid "Your userid was not found in the database. Please try again."
 msgstr "Via uzanto-identigilo ne estis trovita en la datumbazo. Bonvolu provi denove."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:221
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:227
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:222
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:228
 #, fuzzy, c-format
 msgid "Item checked out "
 msgstr "Ekzemplero prunteprenita"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:233
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:234
 #, fuzzy, c-format
 msgid "Item renewed "
 msgstr "Ekzemplero renovigita"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:238
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:239
 #, fuzzy, c-format
 msgid "Item not renewed"
 msgstr "Ekzemplero renovigita"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:243
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:244
 #, c-format
 msgid "Item not checked in: please see circulation staff for assistance"
 msgstr "Redono de ekzemplero ne registrita: Bonvolu konsulti bibliotekan stabanon por helpo"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:248
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:249
 #, fuzzy, c-format
 msgid "Item checked in "
 msgstr "Redono registrita"
 
 #. %1$s:  borrowername | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:256
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:257
 #, c-format
 msgid "You are logged in as %s."
 msgstr "Vi ensalutis kiel %s."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:259
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:260
 #, c-format
 msgid "A hold fee was charged to your account for collecting this item."
 msgstr "Rezervo-pagigo estis aldonita al via konto pro la kolekto de tiu ĉi ekzemplero."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:265
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:266
 #, c-format
 msgid "Sorry"
 msgstr "Pardonu"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:266
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:267
 #, c-format
 msgid "The userid "
 msgstr "La uzanto-identigilo "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:266
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:267
 #, c-format
 msgid "was not found in the database. Please try again."
 msgstr "ne estis trovita en la datumbazo. Bonvolu provi denove."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:277
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:278
 #, fuzzy, c-format
 msgid "Check out, return, or renew an item:"
 msgstr "%s Pruntepreni, redoni aŭ renovigi ekzempleron: %s Pruntepreni aŭ renovigi ekzempleron: %s "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:279
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:280
 #, fuzzy, c-format
 msgid "Check out or renew an item:"
 msgstr "Registru redonon de ekzemplero"
 
 #. %1$s:  IF batch_checkouts_allowed 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:284
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:285
 #, fuzzy, c-format
 msgid "Scan a new item or enter its barcode%s (or for "
 msgstr "Skanu novan ekzempleron aŭ enigu ĝian strikodon:"
 
 #. %1$s:  END 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:284
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:285
 #, c-format
 msgid "enter a barcode list, one barcode per line)%s:"
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:284
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:285
 #, fuzzy, c-format
 msgid "multiple checkouts only,"
 msgstr "Via pruntohistorio"
 
 #. %1$s:  issues_count | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:321
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:322
 #, c-format
 msgid "Checkouts (%s)"
 msgstr "Prunteprenoj (%s)"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:327
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:328
 #, c-format
 msgid "Holds"
 msgstr "Rezervoj"
@@ -13829,58 +13835,58 @@ msgstr "Rezervoj"
 #. %5$s:  tnx('Bundle of {count} item', 'Bundle of {count} items', bundle_items_count, { count = bundle_items_count }) | html 
 #. %6$s:  END 
 #. %7$s:  new_issue.date_due | $KohaDates as_due_date => 1 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:341
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:342
 #, fuzzy, c-format
 msgid "%s (%s). %s %s %s. %s Due on %s "
 msgstr "%s de %s %s %s%s "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:341
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:342
 #, c-format
 msgid "Checked out: "
 msgstr "Prunteprenita: "
 
 #. %1$s:  borrowername | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:356
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:357
 #, c-format
 msgid "Checkouts for %s "
 msgstr "Prunteprenoj por %s "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:360
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:361
 #, c-format
 msgid "Checked out on"
 msgstr "Prunteprenita je"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:382
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:383
 #, c-format
 msgid "NEW"
 msgstr "NOVA"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:400
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:401
 #, fuzzy, c-format
 msgid "Issue renews"
 msgstr "Ekzemplero renovigita"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:415
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:416
 #, c-format
 msgid "This is a on-site checkout, it cannot be renewed."
 msgstr "Tiu ĉi estas surloka prunto, ĝi ne estas renovigebla."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:419
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:420
 #, fuzzy, c-format
 msgid "This item cannot yet be renewed."
 msgstr "Tiu ĉi titolo ne estas petebla."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:421
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:422
 #, c-format
 msgid "No renewals allowed"
 msgstr "Ne eblas renovigi"
 
 #. INPUT type=submit name=confirm
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:425
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:426
 msgid "Check in item"
 msgstr "Registru redonon de ekzemplero"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:432
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:433
 #, fuzzy, c-format
 msgid "This item is scheduled for automatic renewal"
 msgstr "Tiu ĉi ekzemplero atendas aŭtomatan renovigon"
@@ -13888,43 +13894,43 @@ msgstr "Tiu ĉi ekzemplero atendas aŭtomatan renovigon"
 #. %1$s:  IF ( ISSUE.charges ) 
 #. %2$s:  ELSE 
 #. %3$s:  END 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:437
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:438
 #, c-format
 msgid "%sYes%sNo%s "
 msgstr "%sJes%sNe%s "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:447
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:448
 #, c-format
 msgid "Show your checkouts"
 msgstr "Montri viajn prunteprenoj"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:450
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:451
 #, c-format
 msgid "You currently have nothing checked out."
 msgstr "Aktuale vi nenion prunteprenis."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:459
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:460
 #, c-format
 msgid "You currently have no pending holds."
 msgstr "Aktuale vi ne havas atendantajn rezervojn."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:498
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:499
 #, c-format
 msgid "Please enter your card number:"
 msgstr "Bonvolu enigi vian kreditkartan numeron:"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:533
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:534
 msgid "End session"
 msgstr "Finu seancon"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:533
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:534
 msgid "Print receipt and end session"
 msgstr "Printu kvitancon kaj finu seancon"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:533
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:534
 msgid "Would you like to print a receipt?"
 msgstr "Ĉu vi deziras elprinti kvitancon?"
 
