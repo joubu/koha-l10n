@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 24.12.00.046\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:30-0300\n"
-"PO-Revision-Date: 2025-05-25 03:00+0000\n"
+"PO-Revision-Date: 2025-05-30 03:00+0000\n"
 "Last-Translator: bibliochip <t.goverdovski@bibliotheca.ru>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: ru-RU\n"
@@ -12,7 +12,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Weblate 5.6.2\n"
+"X-Generator: Weblate 5.11.4\n"
 "X-Pootle-Revision: 1\n"
 "X-Pootle-Path: /ru/22.11/ru-RU-pref.po\n"
 "X-POOTLE-MTIME: 1698973572.213799\n"
@@ -4027,9 +4027,8 @@ msgstr "библиотеки, из которой взят экземпляр."
 
 # Circulation > Checkout policy > CircControl
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#CircControl# the library the patron is from"
-msgstr "библиотеки, из которой читатель."
+msgstr "библиотеки, в которой пользователь зарегистрирован."
 
 # Circulation > Checkout policy > CircControl
 # Circulation > Checkout policy
@@ -4229,9 +4228,8 @@ msgstr "модуль постамата."
 
 # OPAC > Self registration and modification > PatronSelfRegistration
 # OPAC > Self registration and modification
-#, fuzzy
 msgid "circulation.pref#DefaultHoldExpirationdate# <br><strong>NOTE:</strong> If <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=DefaultHoldExpirationdatePeriod\">DefaultHoldExpirationdatePeriod</a> is left blank, no default expiration date is set.</br>"
-msgstr "<br><strong>Примечание:</strong> Для этого необходимо, чтобы для <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=PatronSelfRegistrationDefaultCategory'>PatronSelfRegistrationDefaultCategory</a> был установлен действительный код типа читателя."
+msgstr "<br><strong>Внимание:</strong> В случае, если <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=DefaultHoldExpirationdatePeriod\">DefaultHoldExpirationdatePeriod</a> будет пустым, то дата истечения срока действия по умолчанию не установлена.</br>"
 
 # Circulation > Holds policy > DefaultHoldExpirationdate
 # Circulation > Fines Policy
@@ -5109,7 +5107,7 @@ msgstr "[% local_currency %] в штрафах."
 # Circulation > Checkout policy > NoIssuesChargeGuarantorsWithGuarantees
 # Circulation > Checkout policy
 msgid "circulation.pref#NoIssuesChargeGuarantorsWithGuarantees# Prevent a patron from checking out if the patron has guarantors and those guarantor's guarantees owing in total more than"
-msgstr "Запретить читателю книговыдачу, если читатель имеет поручителей и поручители задолжали более"
+msgstr "Запретить пользователю выдачу, если он имеет поручителей и поручители задолжали более"
 
 # Circulation > Checkout policy > NoIssuesChargeGuarantorsWithGuarantees
 # Circulation > Checkout policy
@@ -5195,7 +5193,7 @@ msgstr "пользователям размещать резервировани
 # Circulation > Holds policy > OPACAllowUserToChangeBranch
 # Circulation > Holds policy
 msgid "circulation.pref#OPACAllowUserToChangeBranch# Allow users to change the library to pick up a hold for these statuses:"
-msgstr "Позволить читателю выбирать библиотеку для получения заказов в следующих случаях:"
+msgstr "Позволить пользователю выбирать библиотеку для получения заказов в следующих случаях:"
 
 # Circulation > Holds policy > OPACAllowUserToChangeBranch
 # Circulation > Holds policy
@@ -5230,7 +5228,7 @@ msgstr "пользователю выбирать библиотеку для п
 # Circulation > Checkout policy > OPACFineNoRenewalsBlockAutoRenew
 # Circulation > Checkout policy
 msgid "circulation.pref#OPACFineNoRenewalsBlockAutoRenew# If a patron owes more than the value of <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACFineNoRenewals\">OPACFineNoRenewals</a>,"
-msgstr "Если читатель задолжал больше чем значение <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACFineNoRenewals\">OPACFineNoRenewals</a>,"
+msgstr "Если пользователь имеет задолженность по оплате больше чем <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACFineNoRenewals\">OPACFineNoRenewals</a>,"
 
 # Circulation > Checkout policy > OPACFineNoRenewalsBlockAutoRenew
 # Circulation > Checkout policy
@@ -5265,7 +5263,7 @@ msgstr "получать заказы в библиотеках, где экзе
 # Circulation > Holds policy > OPACHoldsIfAvailableAtPickupExceptions
 # Circulation > Holds policy
 msgid "circulation.pref#OPACHoldsIfAvailableAtPickupExceptions# Patron categories not affected by <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACHoldsIfAvailableAtPickup\">OPACHoldsIfAvailableAtPickup</a>:"
-msgstr "Типы читателей, на которые не влияет <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACHoldsIfAvailableAtPickup\">OPACHoldsIfAvailableAtPickup</a>:"
+msgstr "Категории пользователей, на которые не влияет <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=OPACHoldsIfAvailableAtPickup\">OPACHoldsIfAvailableAtPickup</a>:"
 
 # Circulation > Holds policy > OPACMandatoryHoldDates
 # Circulation > Checkin policy
