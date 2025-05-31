@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 25.05.00.000\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-05-23 03:01+0000\n"
-"PO-Revision-Date: 2025-05-31 03:05+0000\n"
+"PO-Revision-Date: 2025-06-01 03:06+0000\n"
 "Last-Translator: grenier <aurelie.grenier@orleans-metropole.fr>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: fr-FR\n"
@@ -448,14 +448,14 @@ msgid "VIAF ID: "
 msgstr "Identifiant VIAF : "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:22
-#, fuzzy, c-format
+#, c-format
 msgid "ISNI ID: "
-msgstr "Identifiant VIAF : "
+msgstr "Identifiant ISNI : "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/authority-information.inc:25
-#, fuzzy, c-format
+#, c-format
 msgid "WIKIDATA ID: "
-msgstr "Identifiant VIAF : "
+msgstr "Identifiant WIKIDATA : "
 
 #. %1$s:  info.field_of_activity | html 
 #. %2$s:  IF info.start_period || info.end_period 
@@ -969,9 +969,9 @@ msgstr "Document en traitement"
 
 #. %1$s:  HOLD.suspend_until | $KohaDates 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:151
-#, fuzzy, c-format
+#, c-format
 msgid "Suspended until %s"
-msgstr "Suspendre jusqu'au :"
+msgstr "Suspendu jusqu'au%s"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:153
 #, c-format
@@ -1093,7 +1093,7 @@ msgstr "Date"
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:6
 #, c-format
 msgid "Mandatory field Identifier is missing. "
-msgstr ""
+msgstr "Le champ obligatoire Identifiant est manquant. "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:6
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:8
@@ -1114,27 +1114,27 @@ msgstr "Merci de noter :"
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:8
 #, c-format
 msgid "Type is a mandatory field. "
-msgstr ""
+msgstr "Le type est un champ obligatoire. "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:10
 #, c-format
 msgid "Patron data (first name, last name and e-mail) are mandatory fields. "
-msgstr ""
+msgstr "Les données de l'adhérent (prénom, nom et courriel) sont des champs obligatoires. "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:12
 #, c-format
 msgid "Library is a mandatory field. "
-msgstr ""
+msgstr "La bibliothèque est un champ obligatoire. "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:14
 #, c-format
 msgid "The patron details you entered are invalid. "
-msgstr ""
+msgstr "Les détails de l'adhérent que vous avez saisis sont invalides. "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:16
-#, fuzzy, c-format
+#, c-format
 msgid "The library you chose is invalid. "
-msgstr "Le lien n'est pas valable."
+msgstr "La bibliothèque que vous avez choisie n'est pas valide. "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:18
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:152
@@ -1148,25 +1148,25 @@ msgid "Unhandled error"
 msgstr "Erreur non gérée"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:26
-#, fuzzy, c-format
+#, c-format
 msgid "Create an ILL request"
-msgstr "Créer une nouvelle demande "
+msgstr "Créer une demande de PEB"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:30
-#, fuzzy, c-format
+#, c-format
 msgid "Patron options"
-msgstr "Commentaire d'usager sur %s"
+msgstr "Options de l'adhérent"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:50
-#, fuzzy, c-format
+#, c-format
 msgid "General details"
-msgstr "Informations personnelles"
+msgstr "Détails généraux"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:55
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:57
 #, c-format
 msgid "Book"
-msgstr ""
+msgstr "Livre"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:60
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:62
@@ -1178,43 +1178,43 @@ msgstr "Chapitre"
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:67
 #, c-format
 msgid "Journal"
-msgstr ""
+msgstr "Journal"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:70
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:72
-#, fuzzy, c-format
+#, c-format
 msgid "Journal article"
-msgstr "Articles juridiques"
+msgstr "Article de journal"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:75
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:77
-#, fuzzy, c-format
+#, c-format
 msgid "Thesis"
-msgstr "Thèses"
+msgstr "Thèse"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:80
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:82
 #, c-format
 msgid "Conference"
-msgstr ""
+msgstr "Conférence"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:85
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:87
 #, c-format
 msgid "DVD"
-msgstr ""
+msgstr "DVD"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:90
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:92
-#, fuzzy, c-format
+#, c-format
 msgid "Other"
-msgstr "Autre :"
+msgstr "Autre"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:95
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:97
-#, fuzzy, c-format
+#, c-format
 msgid "Generic resource"
-msgstr "Ressources en ligne :"
+msgstr "Ressource générique"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:109
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:1316
@@ -1326,83 +1326,82 @@ msgstr "Merci de saisir les caractères suivants dans la boîte précédente&nbs
 
 #. INPUT type=submit
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:124
-#, fuzzy
 msgid "Create"
-msgstr "Créé"
+msgstr "Créer"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:132
 #, c-format
 msgid "Unknown stage. This should not have happened. "
-msgstr ""
+msgstr "Etape inconnue. Ceci n'aurait pas dû arriver. "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/custom_fields.inc:2
-#, fuzzy, c-format
+#, c-format
 msgid "Custom fields"
-msgstr "Filtres de recherche personnalisés"
+msgstr "Champs personnalisés"
 
 #. INPUT type=text name=custom_key
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/custom_fields.inc:10
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/custom_fields.inc:13
 msgid "key"
-msgstr ""
+msgstr "clé"
 
 #. INPUT type=text name=custom_value
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/custom_fields.inc:11
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/custom_fields.inc:14
 msgid "value"
-msgstr ""
+msgstr "valeur"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/custom_fields.inc:16
-#, fuzzy, c-format
+#, c-format
 msgid "Delete "
-msgstr "Supprimer"
+msgstr "Supprimer "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/custom_fields.inc:23
-#, fuzzy, c-format
+#, c-format
 msgid "Add new field "
-msgstr "Ajouter un autre champ"
+msgstr "Ajouter un nouveau champ "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/article.inc:2
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/journal.inc:2
-#, fuzzy, c-format
+#, c-format
 msgid "Journal details"
-msgstr "Mes informations personnelles"
+msgstr "Détails du journal"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/article.inc:8
-#, fuzzy, c-format
+#, c-format
 msgid "Article details"
-msgstr "Plus de détails"
+msgstr "Détails de l'article"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/book.inc:2
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/chapter.inc:2
-#, fuzzy, c-format
+#, c-format
 msgid "Book details"
-msgstr "Plus de détails"
+msgstr "Détails du livre"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/chapter.inc:8
-#, fuzzy, c-format
+#, c-format
 msgid "Chapter details"
-msgstr "Détails des exemplaires"
+msgstr "Détails du chapitre"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/conference.inc:2
-#, fuzzy, c-format
+#, c-format
 msgid "Conference details"
-msgstr "Plus de détails"
+msgstr "Détails de la conférence"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/dvd.inc:2
-#, fuzzy, c-format
+#, c-format
 msgid "DVD details"
-msgstr "Détails"
+msgstr "Détails du DVD"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/resource.inc:2
-#, fuzzy, c-format
+#, c-format
 msgid "Generic resource details"
-msgstr "Plus de détails"
+msgstr "Détails de la ressource générique"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/shared/forms/thesis.inc:2
-#, fuzzy, c-format
+#, c-format
 msgid "Thesis details"
-msgstr "Plus de détails"
+msgstr "Détails de la thèse"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/item-status.inc:12
 #, c-format
@@ -5406,9 +5405,9 @@ msgstr "Vous êtes déjà connecté depuis une autre adresse IP. Merci de vous r
 #. %2$s:  END 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth.tt:79
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:313
-#, fuzzy, c-format
+#, c-format
 msgid "You entered an incorrect username or password. Please try again! But note that passwords are case sensitive. %s Your account will be locked after a fixed number of failed login attempts. %s Please contact a library staff member if you continue to have problems."
-msgstr "Vous avez saisi un nom utilisateur ou un mot de passe incorrect. Merci de réessayer ! Notez que les mots de passe sont sensibles à la casse%set que votre compte sera verrouillé après un nombre déterminé de tentatives de connexion%s. Merci de contacter le personnel de la bibliothèque si vous avez encore des problèmes."
+msgstr "Vous avez saisi un nom utilisateur ou un mot de passe incorrect. Merci de réessayer ! Notez que les mots de passe sont sensibles à la casse. %sVotre compte sera verrouillé après un nombre déterminé de tentatives de connexion.%s Merci de contacter le personnel de la bibliothèque si vous avez encore des problèmes."
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth.tt:90
 #, c-format
@@ -6931,7 +6930,7 @@ msgstr "Priorité de la file des réservations"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1428
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1435
 msgid "Browse the shelf for items near %s"
-msgstr ""
+msgstr "Parcourir l'étagère pour les exemplaires proches de %s"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1432
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1438
@@ -7069,26 +7068,26 @@ msgid "Ask for a discharge"
 msgstr "Demander un quitus"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-discharge.tt:60
-#, fuzzy, c-format
+#, c-format
 msgid "There was an error during the discharge process "
-msgstr "Problème lors de l'envoi de votre panier..."
+msgstr "Il y a eu une erreur lors du processus de décharge "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-discharge.tt:63
-#, fuzzy, c-format
+#, c-format
 msgid "You cannot be discharged because: "
-msgstr "Vous ne pouvez pas partager une liste publique."
+msgstr "Vous ne pouvez pas être déchargé car : "
 
 #. %1$s:  discharge_problems.checkouts | html 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-discharge.tt:66
 #, c-format
 msgid "You have %s item(s) checked out. Please return your checked out items before reapplying. "
-msgstr ""
+msgstr "Vous avez %sexemplaire(s) en prêt. Merci de les rendre avant de redemander. "
 
 #. %1$s:  discharge_problems.debt | $Price 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-discharge.tt:70
 #, c-format
 msgid "You have unpaid charges of %s. Please pay your charges before reapplying. "
-msgstr ""
+msgstr "Vous avez des frais impayés de %s. Merci de payer vos frais avant de redemander. "
 
 #. %1$s:  IF ( LibraryNameTitle ) 
 #. %2$s:  LibraryNameTitle | html 
@@ -7640,14 +7639,14 @@ msgid "ILL request disclaimer"
 msgstr "Avis de non-responsabilité concernant les demandes de PEB"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:315
-#, fuzzy, c-format
+#, c-format
 msgid "Request history check"
-msgstr "Type de demande"
+msgstr "Demande de vérification de l'historique"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:321
-#, fuzzy, c-format
+#, c-format
 msgid "You have requested this interlibrary loan before:"
-msgstr "Vous avez déjà ce titre en réservation."
+msgstr "Vous avez demandé ce prêt inter-bibliothèques avant :"
 
 #. %1$s:  matching_request_for_patron.id_prefix | html 
 #. %2$s:  matching_request_for_patron.illrequest_id | html 
@@ -7656,13 +7655,12 @@ msgstr "Vous avez déjà ce titre en réservation."
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:328
 #, c-format
 msgid "Request %s%s (%s) on %s"
-msgstr ""
+msgstr "Requête %s%s (%s) sur %s"
 
 #. INPUT type=submit
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:351
-#, fuzzy
 msgid "Submit anyway"
-msgstr "Valider "
+msgstr "Soumettre quand même"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:357
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:37
@@ -7671,34 +7669,34 @@ msgid "Confirming request"
 msgstr "Confirmer la requête"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:7
-#, fuzzy, c-format
+#, c-format
 msgid "ILL requests"
-msgstr "Demandes de réservation"
+msgstr "Demandes de PEB"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:46
 #, c-format
 msgid "Your request has been placed. We'll contact you shortly."
-msgstr ""
+msgstr "Votre demande a été prise en compte. Nous vous contacterons rapidement."
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:82
 #, c-format
 msgid "Unauthenticated first name:"
-msgstr ""
+msgstr "Nom de famille non authentifié :"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:86
-#, fuzzy, c-format
+#, c-format
 msgid "Unauthenticated last name:"
-msgstr "AuthenticatePatron"
+msgstr "Nom de famille non authentifié :"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:90
-#, fuzzy, c-format
+#, c-format
 msgid "Unauthenticated email:"
-msgstr "AuthenticatePatron"
+msgstr "Courriel non authentifié :"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests_unauthenticated.tt:96
-#, fuzzy, c-format
+#, c-format
 msgid "Request details"
-msgstr "Demander un article"
+msgstr "Détails de la requête"
 
 #. %1$s:  INCLUDE 'biblio-title-head.inc' 
 #. %2$s:  IF ( LibraryNameTitle ) 
@@ -7880,9 +7878,9 @@ msgid "Quote of the day"
 msgstr "Citation du jour"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:170
-#, fuzzy, c-format
+#, c-format
 msgid "Login form"
-msgstr "Identifiant"
+msgstr "Formulaire d'authentification"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:172
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-registration-confirmation.tt:110
@@ -8068,9 +8066,9 @@ msgid "Patron's age is incorrect for their category."
 msgstr "L'âge de l'adhérent n'est pas adapté à sa catégorie."
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:119
-#, fuzzy, c-format
+#, c-format
 msgid "Patron's age exceeds the maximum age allowed."
-msgstr "Vous avez renouvelé ce prêt le nombre maximum de fois autorisées."
+msgstr "L'âge de l'adhérent dépasse l'âge maximum autorisé."
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:123
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:134
@@ -8247,7 +8245,7 @@ msgstr "Autres noms&nbsp;:"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:529
 #, c-format
 msgid "Gender:"
-msgstr ""
+msgstr "Genre :"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:530
 #, c-format
@@ -11060,7 +11058,7 @@ msgstr "Votre historique de recherche dans le catalogue est vide."
 #. I
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-search-history.tt:202
 msgid "Check the boxes in this column to select searches for deletion"
-msgstr ""
+msgstr "Cochez les cases dans cette colonne pour sélectionner des recherches pour suppression"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-search-history.tt:273
 #, c-format
@@ -12345,7 +12343,7 @@ msgstr "Utiliser la sélection pour les&nbsp;: "
 #. I
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:420
 msgid "Check the boxes in this column to select purchase suggestions for deletion"
-msgstr ""
+msgstr "Cochez les cases dans cette colonne pour sélectionner des suggestions d'achat pour suppression"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:424
 #, c-format
@@ -12723,9 +12721,9 @@ msgstr "%s Pas de réponse, essayez de changer les filtres. %s "
 #. %3$s:  ELSE 
 #. %4$s:  END 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:21
-#, fuzzy, c-format
+#, c-format
 msgid "Your summary &rsaquo; %s%s%sKoha online%s catalog"
-msgstr "Votre panier &rsaquo; %s%s%sKoha en ligne%s catalogue"
+msgstr "Votre résumé &rsaquo; %s%s%sKoha en ligne%s catalogue"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:42
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:53
