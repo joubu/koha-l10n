@@ -4968,20 +4968,31 @@ msgstr ""
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:3
 #, fuzzy
-msgid "Recall for pickup at %s"
+msgid "Recall for pickup at %s%s"
 msgstr "O exemplar encontra-se em reserva para levantamento em %s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:9
-msgid "ITEM RECALLED"
+msgid "ITEM RECALLED%s"
 msgstr ""
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:10
-msgid "%s by %s"
-msgstr "%s por %s"
+#, fuzzy
+msgid "%s%s by %s%s%s"
+msgstr "%s%sFax: %s%s%s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:12
-msgid "Callnumber: %s"
-msgstr "Cota: %s"
+#, fuzzy
+msgid "%s Callnumber: %s%s%s"
+msgstr "%s%sNúmero de cartão: %s%s%s"
+
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:13
+#, fuzzy
+msgid "Waiting since: %s%s"
+msgstr "Em espera desde: %s"
+
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:14
+msgid "%sNotes: %s%s%s"
+msgstr "%sNotas: %s%s%s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:101:mul:1
 msgid "%sDear %s %s,%s"
@@ -5079,10 +5090,6 @@ msgstr "%sColeção: %s%s%s"
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:104:mul:16
 msgid "%sCopyright year: %s%s%s"
 msgstr "%sAno dos direitos de autor: %s%s%s"
-
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:104:mul:17
-msgid "%sNotes: %s%s%s"
-msgstr "%sNotas: %s%s%s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:104:mul:18
 msgid "%sUnified title: %s%s%s"
@@ -6368,21 +6375,28 @@ msgstr "Existem %s exemplares que foram renovados."
 msgid "was renewed until %s"
 msgstr "foi renovado até %s"
 
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:1
+#, fuzzy
+msgid "Date: %s%s"
+msgstr "%sData: %s%s"
+
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:5
-msgid "A recall has been placed on the following item: %s / %s (%s). The due date has been updated, and is now %s. Please return the item before the due date."
+#, fuzzy
+msgid "A recall has been placed on the following item:%s%s/ %s%s (%s). The due date has been updated, and is now %s. Please return the item before the due date.%s"
 msgstr "Foi feita uma reclamação para o seguinte exemplar: %s / %s (%s). A data de término foi atualizada para %s. Por favor, retorne o exemplar antes dessa data."
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:97:mul:5
-msgid "A recall that you requested on the following item: %s / %s (%s) is now ready for you to pick up at %s. Please pick up your item by %s."
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:97:mul:6
+#, fuzzy
+msgid "A recall that you requested on the following item: %s%s / %s%s (%s) is now ready for you to pick up at %s. Please pick up your item by %s.%s"
 msgstr "A reclamação que pediu para o seguinte exemplar: %s / %s (%s) está pronta para levantamento em %s. Por favor, levante o exemplar até à data %s."
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:98:mul:1
-msgid "Your item has been recalled: %s (%s). Please return it by %s."
+msgid "Your item has been recalled: %s (%s). Please return by %s."
 msgstr ""
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:99:mul:1
 #, fuzzy
-msgid "A recalled item: %s (%s) is ready for you to pick up at %s. Please collect by %s."
+msgid "A recalled item: %s(%s) is ready for you to pick up at %s. Please collect by %s."
 msgstr "A reclamação que pediu para o seguinte exemplar: %s / %s (%s) está pronta para levantamento em %s. Por favor, levante o exemplar até à data %s."
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:9:mul:4
@@ -8937,6 +8951,9 @@ msgstr ""
 #~ msgid "      Card number: %s%s"
 #~ msgstr "      Número de cartão: %s%s"
 
+#~ msgid "%s by %s"
+#~ msgstr "%s por %s"
+
 #~ msgid "%s\"%s\" by %s, %s, Barcode: %s Fine: %s%s"
 #~ msgstr "%s\"%s\" por %s, %s, Código de barras: %s Multa: %s%s"
 
@@ -8948,6 +8965,9 @@ msgstr ""
 
 #~ msgid "Author of screenplay"
 #~ msgstr "Autor do roteiro"
+
+#~ msgid "Callnumber: %s"
+#~ msgstr "Cota: %s"
 
 #~ msgid "EBook"
 #~ msgstr "EBook"

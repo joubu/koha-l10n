@@ -4729,20 +4729,33 @@ msgid "OAI harvest report for [% servername %]"
 msgstr ""
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:3
-msgid "Recall for pickup at %s"
+#, fuzzy
+msgid "Recall for pickup at %s%s"
 msgstr "催还 %s 取书"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:9
-msgid "ITEM RECALLED"
+#, fuzzy
+msgid "ITEM RECALLED%s"
 msgstr "馆藏催还"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:10
-msgid "%s by %s"
-msgstr "%s 由 %s"
+#, fuzzy
+msgid "%s%s by %s%s%s"
+msgstr "%s%s传真: %s%s%s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:12
-msgid "Callnumber: %s"
-msgstr "索书号：%s"
+#, fuzzy
+msgid "%s Callnumber: %s%s%s"
+msgstr "%s%s卡号: %s%s%s"
+
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:13
+#, fuzzy
+msgid "Waiting since: %s%s"
+msgstr "等待: %s"
+
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:14
+msgid "%sNotes: %s%s%s"
+msgstr "%s注释: %s%s%s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:101:mul:1
 msgid "%sDear %s %s,%s"
@@ -4839,10 +4852,6 @@ msgstr "%s馆藏: %s%s%s"
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:104:mul:16
 msgid "%sCopyright year: %s%s%s"
 msgstr "%s出版年: %s%s%s"
-
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:104:mul:17
-msgid "%sNotes: %s%s%s"
-msgstr "%s注释: %s%s%s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:104:mul:18
 msgid "%sUnified title: %s%s%s"
@@ -6110,21 +6119,28 @@ msgstr "%s 馆藏被续约."
 msgid "was renewed until %s"
 msgstr "已续借直到 %s"
 
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:1
+#, fuzzy
+msgid "Date: %s%s"
+msgstr "%s日期: %s%s"
+
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:5
-msgid "A recall has been placed on the following item: %s / %s (%s). The due date has been updated, and is now %s. Please return the item before the due date."
+#, fuzzy
+msgid "A recall has been placed on the following item:%s%s/ %s%s (%s). The due date has been updated, and is now %s. Please return the item before the due date.%s"
 msgstr "已催还以下馆藏: %s / %s (%s). 截止日期现已更新为 %s. 请于截止日之前归还馆藏。"
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:97:mul:5
-msgid "A recall that you requested on the following item: %s / %s (%s) is now ready for you to pick up at %s. Please pick up your item by %s."
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:97:mul:6
+#, fuzzy
+msgid "A recall that you requested on the following item: %s%s / %s%s (%s) is now ready for you to pick up at %s. Please pick up your item by %s.%s"
 msgstr "您对以下馆藏请求催还：%s / %s (%s) 现在可以在 %s 取件。请在 %s 之前取走您的馆藏。"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:98:mul:1
-msgid "Your item has been recalled: %s (%s). Please return it by %s."
+msgid "Your item has been recalled: %s (%s). Please return by %s."
 msgstr ""
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:99:mul:1
 #, fuzzy
-msgid "A recalled item: %s (%s) is ready for you to pick up at %s. Please collect by %s."
+msgid "A recalled item: %s(%s) is ready for you to pick up at %s. Please collect by %s."
 msgstr "您对以下馆藏请求催还：%s / %s (%s) 现在可以在 %s 取件。请在 %s 之前取走您的馆藏。"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:9:mul:4
@@ -8526,6 +8542,9 @@ msgstr "法国国家图书馆"
 #~ msgid "      Card number: %s%s"
 #~ msgstr "读者证号码："
 
+#~ msgid "%s by %s"
+#~ msgstr "%s 由 %s"
+
 #~ msgid "%s\"%s\" by %s, %s, Barcode: %s Fine: %s%s"
 #~ msgstr "%s\"%s\" 由 %s, %s, 条形码: %s 罚款: %s%s"
 
@@ -8535,6 +8554,9 @@ msgstr "法国国家图书馆"
 #, fuzzy
 #~ msgid "AudioBook"
 #~ msgstr "书籍"
+
+#~ msgid "Callnumber: %s"
+#~ msgstr "索书号：%s"
 
 #, fuzzy
 #~ msgid "EBook"

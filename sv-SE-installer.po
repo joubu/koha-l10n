@@ -4739,20 +4739,33 @@ msgid "OAI harvest report for [% servername %]"
 msgstr ""
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:3
-msgid "Recall for pickup at %s"
+#, fuzzy
+msgid "Recall for pickup at %s%s"
 msgstr "Återkrav för upphämtning på %s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:9
-msgid "ITEM RECALLED"
+#, fuzzy
+msgid "ITEM RECALLED%s"
 msgstr "EXEMPLAR ÅTERKRÄVT"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:10
-msgid "%s by %s"
-msgstr "%s av %s"
+#, fuzzy
+msgid "%s%s by %s%s%s"
+msgstr "%s%sFax: %s%s%s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:12
-msgid "Callnumber: %s"
-msgstr "Hyllsignatur: %s"
+#, fuzzy
+msgid "%s Callnumber: %s%s%s"
+msgstr "%s%sKortnummer: %s%s%s"
+
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:13
+#, fuzzy
+msgid "Waiting since: %s%s"
+msgstr "Väntar sedan: %s"
+
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:14
+msgid "%sNotes: %s%s%s"
+msgstr "%sAnmärkning: %s%s%s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:101:mul:1
 msgid "%sDear %s %s,%s"
@@ -4850,10 +4863,6 @@ msgstr "%Samling: %s%s%s"
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:104:mul:16
 msgid "%sCopyright year: %s%s%s"
 msgstr "Utgivningsår: %s"
-
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:104:mul:17
-msgid "%sNotes: %s%s%s"
-msgstr "%sAnmärkning: %s%s%s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:104:mul:18
 msgid "%sUnified title: %s%s%s"
@@ -6127,21 +6136,29 @@ msgstr "%s exemplar lånades om."
 msgid "was renewed until %s"
 msgstr "lånades om till %s"
 
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:1
+#, fuzzy
+msgid "Date: %s%s"
+msgstr "%sDatum: %s%s"
+
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:5
-msgid "A recall has been placed on the following item: %s / %s (%s). The due date has been updated, and is now %s. Please return the item before the due date."
+#, fuzzy
+msgid "A recall has been placed on the following item:%s%s/ %s%s (%s). The due date has been updated, and is now %s. Please return the item before the due date.%s"
 msgstr "Ett återkrav har gjorts på följande exemplar: %s / %s (%s). Förfallodatumet har uppdaterats, och är nu %s. Vänligen återlämna exemplaret före detta datum."
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:97:mul:5
-msgid "A recall that you requested on the following item: %s / %s (%s) is now ready for you to pick up at %s. Please pick up your item by %s."
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:97:mul:6
+#, fuzzy
+msgid "A recall that you requested on the following item: %s%s / %s%s (%s) is now ready for you to pick up at %s. Please pick up your item by %s.%s"
 msgstr "Ett krav som du har registrerat på följande exemplar: %s / %s (%s) finns nu att hämta hos %s. Hämta detta senast den %s."
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:98:mul:1
-msgid "Your item has been recalled: %s (%s). Please return it by %s."
+#, fuzzy
+msgid "Your item has been recalled: %s (%s). Please return by %s."
 msgstr "Ditt exemplar har blivit återkrävt: %s (%s). Vänligen återlämna det senast %s."
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:99:mul:1
 #, fuzzy
-msgid "A recalled item: %s (%s) is ready for you to pick up at %s. Please collect by %s."
+msgid "A recalled item: %s(%s) is ready for you to pick up at %s. Please collect by %s."
 msgstr "Ett krav som du har registrerat på följande exemplar: %s / %s (%s) finns nu att hämta hos %s. Hämta detta senast den %s."
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:9:mul:4
@@ -8695,6 +8712,9 @@ msgstr ""
 #~ msgid "      Card number: %s%s"
 #~ msgstr "      Kortnummer: %s%s"
 
+#~ msgid "%s by %s"
+#~ msgstr "%s av %s"
+
 #, fuzzy
 #~ msgid "According to our current records, you have items that are overdue.Your library does not charge late fines, but please return or renew them at the branch below as soon as possible."
 #~ msgstr "Enligt våra register hade du vid tiden för detta meddelande försenade lån. Lämna tillbaka eller låna om dem så snart som möjligt för att undvika högre förseningsavgifter."
@@ -8702,6 +8722,9 @@ msgstr ""
 #, fuzzy
 #~ msgid "AudioBook"
 #~ msgstr "bok"
+
+#~ msgid "Callnumber: %s"
+#~ msgstr "Hyllsignatur: %s"
 
 #, fuzzy
 #~ msgid "EBook"

@@ -4711,20 +4711,33 @@ msgid "OAI harvest report for [% servername %]"
 msgstr "OAI-haravoinnin raportti palvelimelle [% servername %]"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:3
-msgid "Recall for pickup at %s"
+#, fuzzy
+msgid "Recall for pickup at %s%s"
 msgstr "Palautuspyyntö odottaa noutoa kirjastossa: %s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:9
-msgid "ITEM RECALLED"
+#, fuzzy
+msgid "ITEM RECALLED%s"
 msgstr "PALAUTUSPYYNTÖ"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:10
-msgid "%s by %s"
-msgstr "%s / %s"
+#, fuzzy
+msgid "%s%s by %s%s%s"
+msgstr "%s%sFaksi: %s%s%s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:12
-msgid "Callnumber: %s"
-msgstr "Luokka: %s"
+#, fuzzy
+msgid "%s Callnumber: %s%s%s"
+msgstr "%s%sKirjastokortin numero: %s%s%s"
+
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:13
+#, fuzzy
+msgid "Waiting since: %s%s"
+msgstr "Odottaa alkaen: %s"
+
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:14
+msgid "%sNotes: %s%s%s"
+msgstr "%sHuomautukset: %s%s%s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:101:mul:1
 msgid "%sDear %s %s,%s"
@@ -4821,10 +4834,6 @@ msgstr "%sKokoelma: %s%s%s"
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:104:mul:16
 msgid "%sCopyright year: %s%s%s"
 msgstr "%sTekijänoikeusvuosi: %s%s%s"
-
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:104:mul:17
-msgid "%sNotes: %s%s%s"
-msgstr "%sHuomautukset: %s%s%s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:104:mul:18
 msgid "%sUnified title: %s%s%s"
@@ -6056,20 +6065,29 @@ msgstr "%s nidettä uusittiin."
 msgid "was renewed until %s"
 msgstr "on uusittu %s asti"
 
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:1
+#, fuzzy
+msgid "Date: %s%s"
+msgstr "%sPvm: %s%s"
+
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:5
-msgid "A recall has been placed on the following item: %s / %s (%s). The due date has been updated, and is now %s. Please return the item before the due date."
+#, fuzzy
+msgid "A recall has been placed on the following item:%s%s/ %s%s (%s). The due date has been updated, and is now %s. Please return the item before the due date.%s"
 msgstr "Seuraavaan niteeseen on palautuspyyntö: %s / %s (%s). Eräpäivä on muuttunu. Uusi eräpäivä on: %s. Palauta nide muuttuneeseen eräpäivään mennessä."
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:97:mul:5
-msgid "A recall that you requested on the following item: %s / %s (%s) is now ready for you to pick up at %s. Please pick up your item by %s."
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:97:mul:6
+#, fuzzy
+msgid "A recall that you requested on the following item: %s%s / %s%s (%s) is now ready for you to pick up at %s. Please pick up your item by %s.%s"
 msgstr "Tekemäsi palautuspyyntö niteeseen: %s / %s (%s) on noudettavissa kirjastosta: %s. Niteen nouto %s mennessä."
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:98:mul:1
-msgid "Your item has been recalled: %s (%s). Please return it by %s."
+#, fuzzy
+msgid "Your item has been recalled: %s (%s). Please return by %s."
 msgstr "Lainaamasi nide on takaisinkutsuttu: %s (%s). Palauta se kirjastoon %s."
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:99:mul:1
-msgid "A recalled item: %s (%s) is ready for you to pick up at %s. Please collect by %s."
+#, fuzzy
+msgid "A recalled item: %s(%s) is ready for you to pick up at %s. Please collect by %s."
 msgstr "Tekemäsi palautuspyyntö niteeseen: %s (%s) on noudettavissa kirjastosta: %s. Niteen nouto %s mennessä."
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:9:mul:4
@@ -8403,6 +8421,9 @@ msgstr "NATIONAL LIBRARY OF FRANCE"
 #~ msgid "      Card number: %s%s"
 #~ msgstr "      Kirjastokortin numero: %s%s"
 
+#~ msgid "%s by %s"
+#~ msgstr "%s / %s"
+
 #~ msgid "%s\"%s\" by %s, %s, Barcode: %s Fine: %s%s"
 #~ msgstr "%s\"%s\" / %s, %s, Viivakoodi: %s Maksu: %s%s"
 
@@ -8415,6 +8436,9 @@ msgstr "NATIONAL LIBRARY OF FRANCE"
 
 #~ msgid "Author of screenplay"
 #~ msgstr "Käsikirjoittaja"
+
+#~ msgid "Callnumber: %s"
+#~ msgstr "Luokka: %s"
 
 #~ msgid "EBook"
 #~ msgstr "E-kirja"

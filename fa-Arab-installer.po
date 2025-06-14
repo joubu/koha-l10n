@@ -4712,20 +4712,33 @@ msgid "OAI harvest report for [% servername %]"
 msgstr "گزارش نتیجه OAI برای[% نام سرور %]"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:3
-msgid "Recall for pickup at %s"
+#, fuzzy
+msgid "Recall for pickup at %s%s"
 msgstr "فراخوان برای تجدید فعالیت در %s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:9
-msgid "ITEM RECALLED"
+#, fuzzy
+msgid "ITEM RECALLED%s"
 msgstr "مورد یادآوری شد"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:10
-msgid "%s by %s"
-msgstr "%s توسط %s"
+#, fuzzy
+msgid "%s%s by %s%s%s"
+msgstr "%s%sفاکس: %s%s%s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:12
-msgid "Callnumber: %s"
-msgstr "شماره بازیابی: %s"
+#, fuzzy
+msgid "%s Callnumber: %s%s%s"
+msgstr "%s%sشماره کارت: %s%s%s"
+
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:13
+#, fuzzy
+msgid "Waiting since: %s%s"
+msgstr "چندی است منتظر است: %s"
+
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:14
+msgid "%sNotes: %s%s%s"
+msgstr "%sیادداشت ها: %s%s%s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:101:mul:1
 msgid "%sDear %s %s,%s"
@@ -4823,10 +4836,6 @@ msgstr "%sمجموعه: %s%s%s"
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:104:mul:16
 msgid "%sCopyright year: %s%s%s"
 msgstr "%sسال حق چاپ: %s%s%s"
-
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:104:mul:17
-msgid "%sNotes: %s%s%s"
-msgstr "%sیادداشت ها: %s%s%s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:104:mul:18
 msgid "%sUnified title: %s%s%s"
@@ -6070,20 +6079,29 @@ msgstr "وجود دارد %s منابعی که تمدید شدند."
 msgid "was renewed until %s"
 msgstr "تمدید شد تا %s"
 
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:1
+#, fuzzy
+msgid "Date: %s%s"
+msgstr "%sتاریخ: %s%s"
+
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:5
-msgid "A recall has been placed on the following item: %s / %s (%s). The due date has been updated, and is now %s. Please return the item before the due date."
+#, fuzzy
+msgid "A recall has been placed on the following item:%s%s/ %s%s (%s). The due date has been updated, and is now %s. Please return the item before the due date.%s"
 msgstr "یک فراخوان در مورد زیر انجام شده است: %s / %s (%s). تاریخ سررسید اکنون به روز شده است %s. لطفا قبل از موعد مقرر منبع را برگردانید."
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:97:mul:5
-msgid "A recall that you requested on the following item: %s / %s (%s) is now ready for you to pick up at %s. Please pick up your item by %s."
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:97:mul:6
+#, fuzzy
+msgid "A recall that you requested on the following item: %s%s / %s%s (%s) is now ready for you to pick up at %s. Please pick up your item by %s.%s"
 msgstr "فراخوان مورد زیر را درخواست کردید: %s / %s (%s) اکنون آماده است آن را دریافت کنید %s. لطفاً منبع خود را تحویل بگیرید %s."
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:98:mul:1
-msgid "Your item has been recalled: %s (%s). Please return it by %s."
+#, fuzzy
+msgid "Your item has been recalled: %s (%s). Please return by %s."
 msgstr "منبع شما فراخوان شد: %s (%s). لطفاً آن را برگردانید تا %s."
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:99:mul:1
-msgid "A recalled item: %s (%s) is ready for you to pick up at %s. Please collect by %s."
+#, fuzzy
+msgid "A recalled item: %s(%s) is ready for you to pick up at %s. Please collect by %s."
 msgstr "یک منبع فراخوان شده: %s / %s (%s) اکنون آماده است آن را دریافت کنید %s. لطفاً منبع خود را تحویل بگیرید %s."
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:9:mul:4
@@ -8421,6 +8439,9 @@ msgstr "کتابخانه ملی فرانسه"
 #~ msgid "      Card number: %s%s"
 #~ msgstr "      شماره کارت: %s%s"
 
+#~ msgid "%s by %s"
+#~ msgstr "%s توسط %s"
+
 #~ msgid "%s\"%s\" by %s, %s, Barcode: %s Fine: %s%s"
 #~ msgstr "%s\"%s\" توسط %s, %s, بارکد: %s جریمه: %s%s"
 
@@ -8432,6 +8453,9 @@ msgstr "کتابخانه ملی فرانسه"
 
 #~ msgid "Author of screenplay"
 #~ msgstr "فیلمنامه نویس"
+
+#~ msgid "Callnumber: %s"
+#~ msgstr "شماره بازیابی: %s"
 
 #~ msgid "EBook"
 #~ msgstr "کتاب الکترونیکی"

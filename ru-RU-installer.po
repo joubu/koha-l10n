@@ -4747,20 +4747,33 @@ msgid "OAI harvest report for [% servername %]"
 msgstr ""
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:3
-msgid "Recall for pickup at %s"
+#, fuzzy
+msgid "Recall for pickup at %s%s"
 msgstr "Экземпляр зарезервирован для получения в %s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:9
-msgid "ITEM RECALLED"
+#, fuzzy
+msgid "ITEM RECALLED%s"
 msgstr "ЭКЗЕМПЛЯР ЗАПРОШЕН"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:10
-msgid "%s by %s"
-msgstr "%s / %s"
+#, fuzzy
+msgid "%s%s by %s%s%s"
+msgstr "%s%sФакс: %s%s%s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:12
-msgid "Callnumber: %s"
-msgstr "Шифр хранения: %s"
+#, fuzzy
+msgid "%s Callnumber: %s%s%s"
+msgstr "%s%sНомер читательского билета: %s%s%s"
+
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:13
+#, fuzzy
+msgid "Waiting since: %s%s"
+msgstr "Ожидание с: %s"
+
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:14
+msgid "%sNotes: %s%s%s"
+msgstr "%sПримечания: %s%s%s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:101:mul:1
 msgid "%sDear %s %s,%s"
@@ -4857,10 +4870,6 @@ msgstr "%sКоллекция: %s%s%s"
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:104:mul:16
 msgid "%sCopyright year: %s%s%s"
 msgstr "%sГод авторского права: %s%s%s"
-
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:104:mul:17
-msgid "%sNotes: %s%s%s"
-msgstr "%sПримечания: %s%s%s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:104:mul:18
 msgid "%sUnified title: %s%s%s"
@@ -6114,21 +6123,28 @@ msgstr "%s продленных экземпляров."
 msgid "was renewed until %s"
 msgstr "был продлён до %s"
 
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:1
+#, fuzzy
+msgid "Date: %s%s"
+msgstr "%sДата: %s%s"
+
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:5
-msgid "A recall has been placed on the following item: %s / %s (%s). The due date has been updated, and is now %s. Please return the item before the due date."
+#, fuzzy
+msgid "A recall has been placed on the following item:%s%s/ %s%s (%s). The due date has been updated, and is now %s. Please return the item before the due date.%s"
 msgstr "Запрошен экземпляр: %s / %s (%s). Срок сдачи обновлен %s. Экземпляр должен быть возвращен до срока сдачи."
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:97:mul:5
-msgid "A recall that you requested on the following item: %s / %s (%s) is now ready for you to pick up at %s. Please pick up your item by %s."
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:97:mul:6
+#, fuzzy
+msgid "A recall that you requested on the following item: %s%s / %s%s (%s) is now ready for you to pick up at %s. Please pick up your item by %s.%s"
 msgstr "Запрос на экземпляр: %s / %s (%s) выполнен, ожидается выдача в %s. Заберите свой экземпляр до %s."
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:98:mul:1
-msgid "Your item has been recalled: %s (%s). Please return it by %s."
+msgid "Your item has been recalled: %s (%s). Please return by %s."
 msgstr ""
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:99:mul:1
 #, fuzzy
-msgid "A recalled item: %s (%s) is ready for you to pick up at %s. Please collect by %s."
+msgid "A recalled item: %s(%s) is ready for you to pick up at %s. Please collect by %s."
 msgstr "Запрос на экземпляр: %s / %s (%s) выполнен, ожидается выдача в %s. Заберите свой экземпляр до %s."
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:9:mul:4
@@ -8499,6 +8515,9 @@ msgstr "НАЦИОНАЛЬНАЯ БИБЛИОТЕКА ФРАНЦИИ"
 #~ msgid "      Card number: %s%s"
 #~ msgstr "      Номер читательского билета: %s%s"
 
+#~ msgid "%s by %s"
+#~ msgstr "%s / %s"
+
 #~ msgid "%s\"%s\" by %s, %s, Barcode: %s Fine: %s%s"
 #~ msgstr "%s\"%s\" по %s, %s, штрих-коду: %s Штраф: %s%s"
 
@@ -8510,6 +8529,9 @@ msgstr "НАЦИОНАЛЬНАЯ БИБЛИОТЕКА ФРАНЦИИ"
 
 #~ msgid "Author of screenplay"
 #~ msgstr "Автор сценария и т. п."
+
+#~ msgid "Callnumber: %s"
+#~ msgstr "Шифр хранения: %s"
 
 #~ msgid "EBook"
 #~ msgstr "Электронная книга"

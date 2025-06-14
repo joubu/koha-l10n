@@ -4706,20 +4706,33 @@ msgid "OAI harvest report for [% servername %]"
 msgstr "Rapport de moissonnage OAI pour [% nomduserveur %]"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:3
-msgid "Recall for pickup at %s"
+#, fuzzy
+msgid "Recall for pickup at %s%s"
 msgstr "Rappel à retirer à %s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:9
-msgid "ITEM RECALLED"
+#, fuzzy
+msgid "ITEM RECALLED%s"
 msgstr "EXEMPLAIRE RAPPELE"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:10
-msgid "%s by %s"
-msgstr "%s par %s"
+#, fuzzy
+msgid "%s%s by %s%s%s"
+msgstr "%s%sFax : %s%s%s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:12
-msgid "Callnumber: %s"
-msgstr "Cote : %s"
+#, fuzzy
+msgid "%s Callnumber: %s%s%s"
+msgstr "%s%sNuméro de carte : %s%s%s"
+
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:13
+#, fuzzy
+msgid "Waiting since: %s%s"
+msgstr "En attente depuis le : %s"
+
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:14
+msgid "%sNotes: %s%s%s"
+msgstr "%sNotes : %s%s%s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:101:mul:1
 msgid "%sDear %s %s,%s"
@@ -4816,10 +4829,6 @@ msgstr "%sCollection : %s%s%s"
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:104:mul:16
 msgid "%sCopyright year: %s%s%s"
 msgstr "%sAnnée de copyright : %s%s%s"
-
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:104:mul:17
-msgid "%sNotes: %s%s%s"
-msgstr "%sNotes : %s%s%s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:104:mul:18
 msgid "%sUnified title: %s%s%s"
@@ -6049,20 +6058,29 @@ msgstr "Il y a %s exemplaires qui ont été renouvelés."
 msgid "was renewed until %s"
 msgstr "a été renouvelé jusqu'au %s"
 
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:1
+#, fuzzy
+msgid "Date: %s%s"
+msgstr "%sDate : %s%s"
+
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:5
-msgid "A recall has been placed on the following item: %s / %s (%s). The due date has been updated, and is now %s. Please return the item before the due date."
+#, fuzzy
+msgid "A recall has been placed on the following item:%s%s/ %s%s (%s). The due date has been updated, and is now %s. Please return the item before the due date.%s"
 msgstr "Un rappel a été placé sur l'exemplaire suivant : %s / %s (%s). La date de retour a été mise à jour et est maintenant %s. Merci de rendre l'exemplaire avant cette date."
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:97:mul:5
-msgid "A recall that you requested on the following item: %s / %s (%s) is now ready for you to pick up at %s. Please pick up your item by %s."
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:97:mul:6
+#, fuzzy
+msgid "A recall that you requested on the following item: %s%s / %s%s (%s) is now ready for you to pick up at %s. Please pick up your item by %s.%s"
 msgstr "Le rappel que vous avez demandé sur l'exemplaire suivant : %s / %s (%s) est en attente de retrait à %s. Merci de récupérer votre document avant %s."
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:98:mul:1
-msgid "Your item has been recalled: %s (%s). Please return it by %s."
+#, fuzzy
+msgid "Your item has been recalled: %s (%s). Please return by %s."
 msgstr "Votre exemplaire a été rappelé : %s (%s). Merci de le rendre avant %s."
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:99:mul:1
-msgid "A recalled item: %s (%s) is ready for you to pick up at %s. Please collect by %s."
+#, fuzzy
+msgid "A recalled item: %s(%s) is ready for you to pick up at %s. Please collect by %s."
 msgstr "Le rappel que vous avez demandé sur l'exemplaire suivant : %s (%s) est en attente de retrait à %s. Merci de récupérer votre document avant %s."
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:9:mul:4
@@ -8405,6 +8423,9 @@ msgstr "BIBLIOTHEQUE NATIONALE DE FRANCE"
 #~ msgid "    %sUpdated%s"
 #~ msgstr "    %sMis à jour%s"
 
+#~ msgid "%s by %s"
+#~ msgstr "%s par %s"
+
 #~ msgid "%s\"%s\" by %s, %s, Barcode: %s Fine: %s%s"
 #~ msgstr "%s\"%s\" by %s, %s, Code à barres : %s Amende : %s%s"
 
@@ -8416,6 +8437,9 @@ msgstr "BIBLIOTHEQUE NATIONALE DE FRANCE"
 
 #~ msgid "Author of screenplay"
 #~ msgstr "Auteur d'un scénario, etc."
+
+#~ msgid "Callnumber: %s"
+#~ msgstr "Cote : %s"
 
 #~ msgid "EBook"
 #~ msgstr "Livre numérique"

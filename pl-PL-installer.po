@@ -4709,20 +4709,33 @@ msgid "OAI harvest report for [% servername %]"
 msgstr "Raport z pobierania OAI z serwera [% servername %]"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:3
-msgid "Recall for pickup at %s"
+#, fuzzy
+msgid "Recall for pickup at %s%s"
 msgstr "Zamówienie z prośby o zwrot jest gotowe do odbioru w %s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:9
-msgid "ITEM RECALLED"
+#, fuzzy
+msgid "ITEM RECALLED%s"
 msgstr "PROŚBA O ZWROT EGZEMPLARZA"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:10
-msgid "%s by %s"
-msgstr "%s / %s"
+#, fuzzy
+msgid "%s%s by %s%s%s"
+msgstr "%s%sFax: %s%s%s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:12
-msgid "Callnumber: %s"
-msgstr "Sygnatura: %s"
+#, fuzzy
+msgid "%s Callnumber: %s%s%s"
+msgstr "%s%sNumer karty: %s%s%s"
+
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:13
+#, fuzzy
+msgid "Waiting since: %s%s"
+msgstr "Oczekuje od: %s"
+
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:14
+msgid "%sNotes: %s%s%s"
+msgstr "%sUwagi: %s%s%s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:101:mul:1
 msgid "%sDear %s %s,%s"
@@ -4819,10 +4832,6 @@ msgstr "%sKolekcja: %s%s%s"
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:104:mul:16
 msgid "%sCopyright year: %s%s%s"
 msgstr "%sData wydania: %s%s%s"
-
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:104:mul:17
-msgid "%sNotes: %s%s%s"
-msgstr "%sUwagi: %s%s%s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:104:mul:18
 msgid "%sUnified title: %s%s%s"
@@ -6052,20 +6061,29 @@ msgstr "%s egzemplarzy nie zostało sprolongowanych."
 msgid "was renewed until %s"
 msgstr "sprolongowany do %s"
 
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:1
+#, fuzzy
+msgid "Date: %s%s"
+msgstr "%sData: %s%s"
+
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:5
-msgid "A recall has been placed on the following item: %s / %s (%s). The due date has been updated, and is now %s. Please return the item before the due date."
+#, fuzzy
+msgid "A recall has been placed on the following item:%s%s/ %s%s (%s). The due date has been updated, and is now %s. Please return the item before the due date.%s"
 msgstr "Na następujący egzemplarz złożona prośba o zwrot: %s / %s (%s). Termin zwrotu został uaktualniony, nowy to %s. Proszę zwrócić egzemplarz w terminie."
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:97:mul:5
-msgid "A recall that you requested on the following item: %s / %s (%s) is now ready for you to pick up at %s. Please pick up your item by %s."
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:97:mul:6
+#, fuzzy
+msgid "A recall that you requested on the following item: %s%s / %s%s (%s) is now ready for you to pick up at %s. Please pick up your item by %s.%s"
 msgstr "Egzemplarz, na który złożyłeś prośbę o zwrot: %s / %s (%s) jest gotowy do odbioru w %s. Proszę odbierz egzemplarz przed %s."
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:98:mul:1
-msgid "Your item has been recalled: %s (%s). Please return it by %s."
+#, fuzzy
+msgid "Your item has been recalled: %s (%s). Please return by %s."
 msgstr "Poproszono o zwrot Twojego egzemplarza: %s (%s). Zwróć go do %s."
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:99:mul:1
-msgid "A recalled item: %s (%s) is ready for you to pick up at %s. Please collect by %s."
+#, fuzzy
+msgid "A recalled item: %s(%s) is ready for you to pick up at %s. Please collect by %s."
 msgstr "Egzemplarz zwrócony na Twoją prośbę: %s / %s (%s) jest gotowy do odbioru w %s. Odbierz go do %s."
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:9:mul:4
@@ -8408,6 +8426,9 @@ msgstr "BIBLIOTEKA NARODOWA FRANCJI"
 #~ msgid "    %sUpdated%s"
 #~ msgstr "    %sUaktualniono%s"
 
+#~ msgid "%s by %s"
+#~ msgstr "%s / %s"
+
 #~ msgid "%s\"%s\" by %s, %s, Barcode: %s Fine: %s%s"
 #~ msgstr "%s\"%s\" / %s, %s, Kod kreskowy: %s Należność: %s%s"
 
@@ -8419,6 +8440,9 @@ msgstr "BIBLIOTEKA NARODOWA FRANCJI"
 
 #~ msgid "Author of screenplay"
 #~ msgstr "Author of screenplay"
+
+#~ msgid "Callnumber: %s"
+#~ msgstr "Sygnatura: %s"
 
 #~ msgid "EBook"
 #~ msgstr "EBook"

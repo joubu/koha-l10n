@@ -4719,20 +4719,33 @@ msgid "OAI harvest report for [% servername %]"
 msgstr ""
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:3
-msgid "Recall for pickup at %s"
+#, fuzzy
+msgid "Recall for pickup at %s%s"
 msgstr "مستدعاة للالتقاط من %s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:9
-msgid "ITEM RECALLED"
+#, fuzzy
+msgid "ITEM RECALLED%s"
 msgstr "تم استدعاء المادة"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:10
-msgid "%s by %s"
-msgstr "%s بواسطة %s"
+#, fuzzy
+msgid "%s%s by %s%s%s"
+msgstr "%s%sفاكس: %s%s%s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:12
-msgid "Callnumber: %s"
-msgstr "رقم الاستدعاء: %s"
+#, fuzzy
+msgid "%s Callnumber: %s%s%s"
+msgstr "%s%sرقم البطاقة: %s%s%s"
+
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:13
+#, fuzzy
+msgid "Waiting since: %s%s"
+msgstr "في الانتظار منذ: %s"
+
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:14
+msgid "%sNotes: %s%s%s"
+msgstr "%sملاحظات: %s%s%s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:101:mul:1
 msgid "%sDear %s %s,%s"
@@ -4829,10 +4842,6 @@ msgstr "%sالمجموعة: %s%s%s"
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:104:mul:16
 msgid "%sCopyright year: %s%s%s"
 msgstr "%sسنة حقوق النشر: %s%s%s"
-
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:104:mul:17
-msgid "%sNotes: %s%s%s"
-msgstr "%sملاحظات: %s%s%s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:104:mul:18
 msgid "%sUnified title: %s%s%s"
@@ -6094,21 +6103,28 @@ msgstr "هناك %s مادة تم تجديدها."
 msgid "was renewed until %s"
 msgstr "تم التجديد حتى %s"
 
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:1
+#, fuzzy
+msgid "Date: %s%s"
+msgstr "%sالتاريخ: %s%s"
+
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:5
-msgid "A recall has been placed on the following item: %s / %s (%s). The due date has been updated, and is now %s. Please return the item before the due date."
+#, fuzzy
+msgid "A recall has been placed on the following item:%s%s/ %s%s (%s). The due date has been updated, and is now %s. Please return the item before the due date.%s"
 msgstr "تم وضع استدعاء على المادة التالية: %s / %s (%s). تم تحديث تاريخ الاستحقاق، وأصبح الآن %s. يرجى إعادة المادة قبل تاريخ الاستحقاق."
 
-#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:97:mul:5
-msgid "A recall that you requested on the following item: %s / %s (%s) is now ready for you to pick up at %s. Please pick up your item by %s."
+#: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:97:mul:6
+#, fuzzy
+msgid "A recall that you requested on the following item: %s%s / %s%s (%s) is now ready for you to pick up at %s. Please pick up your item by %s.%s"
 msgstr "الاستدعاء الذي طلبته للمادة التالية: %s / %s (%s) جاهز للالتقاط من %s. يرجى التقاط مادتك خلال %s."
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:98:mul:1
-msgid "Your item has been recalled: %s (%s). Please return it by %s."
+msgid "Your item has been recalled: %s (%s). Please return by %s."
 msgstr ""
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:99:mul:1
 #, fuzzy
-msgid "A recalled item: %s (%s) is ready for you to pick up at %s. Please collect by %s."
+msgid "A recalled item: %s(%s) is ready for you to pick up at %s. Please collect by %s."
 msgstr "الاستدعاء الذي طلبته للمادة التالية: %s / %s (%s) جاهز للالتقاط من %s. يرجى التقاط مادتك خلال %s."
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:9:mul:4
@@ -8447,6 +8463,9 @@ msgstr "مكتبة فرنسا الوطنية"
 #~ msgid "      Card number: %s%s"
 #~ msgstr "      رقم البطاقة: %s%s"
 
+#~ msgid "%s by %s"
+#~ msgstr "%s بواسطة %s"
+
 #~ msgid "%s\"%s\" by %s, %s, Barcode: %s Fine: %s%s"
 #~ msgstr "%s\"%s\" بواسطة %s, %s, الباركود: %s الغرامة: %s%s"
 
@@ -8459,6 +8478,9 @@ msgstr "مكتبة فرنسا الوطنية"
 
 #~ msgid "Author of screenplay"
 #~ msgstr "مؤلف السيناريو"
+
+#~ msgid "Callnumber: %s"
+#~ msgstr "رقم الاستدعاء: %s"
 
 #~ msgid "EBook"
 #~ msgstr "كتاب إلكتروني"
