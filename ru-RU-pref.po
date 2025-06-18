@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 23.11.15.000\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:30-0300\n"
-"PO-Revision-Date: 2025-05-30 03:17+0000\n"
+"PO-Revision-Date: 2025-06-19 00:58+0000\n"
 "Last-Translator: bibliochip <t.goverdovski@bibliotheca.ru>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: ru-RU\n"
@@ -4043,7 +4043,7 @@ msgstr "Запретить"
 # Circulation > Holds policy > AllowHoldsOnPatronsPossessions
 # Circulation > Holds policy
 msgid "circulation.pref#AllowHoldsOnPatronsPossessions# a patron to place a hold on a record where the patron already has one or more items attached to that record checked out."
-msgstr "читателю резервировать запись, если у читателя уже есть один или несколько экземпляров, прикрепленных к этой записи, уже выданных."
+msgstr "пользователю размещать резервирование по биб. описанию, если у читателя уже есть один или несколько выданных экземпляров этого заглавия."
 
 # Circulation > Checkout policy > AllowItemsOnHoldCheckoutSCO
 # Circulation > Checkout policy
@@ -4128,7 +4128,7 @@ msgstr "Запретить"
 # Circulation > Holds policy > AllowRenewalIfOtherItemsAvailable
 # Circulation > Holds policy
 msgid "circulation.pref#AllowRenewalIfOtherItemsAvailable# a patron to renew an item with unfilled holds if other available items can fill that hold."
-msgstr "читателю продлевать экземпляр с невыполненными резервированиями, если другие доступные экземпляры могут выполнить это резервирование."
+msgstr "пользователю продлевать экземпляр, который может быть использован для выполнения резервирования, а также если другие доступные экземпляры могут выполнить это резервирование."
 
 # Circulation > Checkout policy > AllowRenewalLimitOverride
 # Circulation > Checkout Policy
@@ -5928,12 +5928,12 @@ msgstr "Не блокировать"
 # Circulation > Checkout policy > OverduesBlockCirc
 # Circulation > Checkout policy
 msgid "circulation.pref#OverduesBlockCirc# when checking out to a patron that has overdues outstanding."
-msgstr "при выдаче читателю, у которого есть просроченная задолженность."
+msgstr "при выдаче пользователю с просроченной задолженностью."
 
 # Circulation > Checkout policy > OverduesBlockRenewing
 # Circulation > Checkout policy
 msgid "circulation.pref#OverduesBlockRenewing# When a patron's checked out item is overdue,"
-msgstr "Когда выданный читателю экземпляр просрочен,"
+msgstr "При наличии у пользователя просроченных экземпляров,"
 
 # Circulation > Checkout policy > OverduesBlockRenewing
 # Circulation > Checkout policy
@@ -5983,7 +5983,7 @@ msgstr "Запретить"
 # Circulation > Patron restrictions > PatronRestrictionTypes
 # Circulation > Checkin policy
 msgid "circulation.pref#PatronRestrictionTypes# the type of patron restriction to be specified when applying manually."
-msgstr "тип ограничения читателей, который необходимо указать вручную."
+msgstr "тип ограничения пользователя, который необходимо указать вручную."
 
 # Circulation > Checkout policy > PrintNoticesMaxLines
 # Circulation > Checkout policy
@@ -6083,7 +6083,7 @@ msgstr "домашней библиотеке экземпляра."
 # Circulation > Checkout policy > RenewAccruingItemInOpac
 # Circulation > Checkout policy
 msgid "circulation.pref#RenewAccruingItemInOpac# If a patron pays off all fines on an overdue item that is accruing fines in the OPAC via a payment plugin,"
-msgstr "Если читатель оплачивает все штрафы по просроченному экземпляру, на который начисляются штрафы в ЭК через платежный плагин,"
+msgstr "Если пользователь оплачивает все штрафы по просроченному экземпляру, на который начисляются штрафы, в ЭК через платежный плагин,"
 
 # Circulation > Checkout policy > RenewAccruingItemInOpac
 # Circulation > Checkout policy
@@ -6103,7 +6103,7 @@ msgstr "экземпляр автоматически. Если системна
 # Circulation > Checkout policy > RenewAccruingItemWhenPaid
 # Circulation > Checkout policy
 msgid "circulation.pref#RenewAccruingItemWhenPaid# If a patron pays off all fines on an overdue item that is accruing fines,"
-msgstr "Если читатель оплачивает все штрафы по просроченному экземпляру, на который начисляются штрафы,"
+msgstr "Если пользователь оплачивает все штрафы по просроченному экземпляру, на который начисляются штрафы,"
 
 # Circulation > Checkout policy > RenewAccruingItemWhenPaid
 # Circulation > Checkout policy
@@ -6188,7 +6188,7 @@ msgstr "домашнюю библиотеку пользователя"
 # Circulation > Holds policy > ReservesControlBranch
 # Circulation > Holds policy
 msgid "circulation.pref#ReservesControlBranch# to see if the patron can place a hold on the item."
-msgstr "чтобы узнать, может ли читатель резервировать экземпляр."
+msgstr "чтобы узнать, может ли пользователь резервировать экземпляр."
 
 # Circulation > Holds policy > ReservesMaxPickUpDelay
 # Circulation > Holds policy
@@ -6218,7 +6218,7 @@ msgstr "отметить резервирование как найденное 
 # Circulation > Patron restrictions > RestrictionBlockRenewing
 # Circulation > Checkout policy
 msgid "circulation.pref#RestrictionBlockRenewing# If a patron is restricted,"
-msgstr "Если читатель имеет ограничения,"
+msgstr "Если пользователь имеет ограничения,"
 
 # Circulation > Patron restrictions > RestrictionBlockRenewing
 # Circulation > Checkout policy
@@ -6248,7 +6248,7 @@ msgstr "Требовать"
 # Circulation > Checkout policy > ReturnBeforeExpiry
 # Circulation > Checkout policy
 msgid "circulation.pref#ReturnBeforeExpiry# patrons to return items before their accounts expire (by restricting due dates to before the patron's expiration date)."
-msgstr "от читателей возвращать экземпляры до истечения срока их учетных записей (путем ограничения сроков возврата до окончания срока действия читательских билетов)."
+msgstr "пользователю возвращать экземпляры до истечения срока действия учетной записи (Дата возврата устанавливается до окончания срока действия читательского билета)."
 
 # Circulation > Self check-out module > SCOAllowCheckin
 # Circulation > Self check-out module
@@ -6449,7 +6449,7 @@ msgstr "</br>Внимание: При использовании \"cardnumber\" 
 # Circulation > Self check-out module > SelfCheckoutByLogin
 # Circulation > Self check-out module
 msgid "circulation.pref#SelfCheckoutByLogin# Have patrons log into the web-based self checkout system with their"
-msgstr "Попросить читателей войти в веб-систему самовыдачи со своим"
+msgstr "Способ авторизация пользователя в модуле самообслуживания:"
 
 # Circulation > Self check-out module > SelfCheckoutByLogin
 # Circulation > Self check-out module
@@ -7142,7 +7142,7 @@ msgstr "Не взимать"
 # Circulation > Fines Policy > WhenLostChargeReplacementFee
 # Circulation > Fines Policy
 msgid "circulation.pref#WhenLostChargeReplacementFee# the replacement price when a patron loses an item."
-msgstr "стоимость замены, когда читатель теряет экземпляр."
+msgstr "стоимость замены, при утери экземпляра."
 
 # Circulation > Fines Policy > WhenLostForgiveFine
 # Circulation > Fines Policy
@@ -7371,7 +7371,7 @@ msgstr "[% local_currency %] в штрафах."
 # Circulation > Holds policy > maxreserves
 # Circulation > Holds policy
 msgid "circulation.pref#maxreserves# Patrons can have a maximum of"
-msgstr "Читатели могут иметь только"
+msgstr "Пользователи могут иметь максимально"
 
 # Circulation > Holds policy > maxreserves
 msgid "circulation.pref#maxreserves# holds at once (leave blank or set to 0 to disable). Additional limits may apply based on circulation rules."
@@ -8726,7 +8726,7 @@ msgstr "Вторник"
 # I18N/L10N > Global > CalendarFirstDayOfWeek
 # I18N/L10N
 msgid "i18n_l10n.pref#CalendarFirstDayOfWeek# Use"
-msgstr "Считать"
+msgstr "Календарная неделя начинается с"
 
 # I18N/L10N > Global > CalendarFirstDayOfWeek
 # I18N/L10N
@@ -8781,7 +8781,7 @@ msgstr "Запретить"
 # I18N/L10N > Global > TranslateNotices
 # I18N/L10N
 msgid "i18n_l10n.pref#TranslateNotices# If set, notices will be translatable from the \"Notices and slips\" interface. The language used to send a notice to a patron will be the one defined for the patron."
-msgstr "Если установлено, уведомления будут переводиться из интерфейса \"Уведомления и бланки\". Для отправки уведомления читателю будет использоваться язык, выбранный для него."
+msgstr "Если установлено, тексты переводов можно редактировать в разделе \"Уведомления и квитанции\". При отправки уведомлений пользователю будет использоваться указанный язык."
 
 # I18N/L10N > Global > TranslateNotices
 # I18N/L10N
@@ -8791,7 +8791,7 @@ msgstr "уведомления для перевода."
 # I18N/L10N > Global > alphabet
 # I18N/L10N
 msgid "i18n_l10n.pref#alphabet# <br/> Hint: Changing collation in the database for the 'surname' column of the 'borrowers' table is helpful to make browsing by last name work in members-home.pl when using an alphabet outside of A-Z."
-msgstr "<br/> Подсказка: изменение параметров сортировки в базе данных для столбца 'фамилия' таблицы 'заемщики' (читатели) полезно для обзора по фамилии в members-home.pl при использовании алфавита вне А-Я."
+msgstr "<br/> Рекомендация: изменение параметров сортировки в базе данных для столбца 'фамилия' таблицы 'borrowers' полезно для обзора по фамилии в members-home.pl при использовании алфавита вне А-Я."
 
 # I18N/L10N > Global > alphabet
 # I18N/L10N
@@ -9654,7 +9654,7 @@ msgstr "<br>Если выбрано <a href=\"/cgi-bin/koha/admin/preferences.pl
 # OPAC > Self registration and modification > EmailPatronRegistrations
 # Acquisitions > Policy
 msgid "opac.pref#EmailPatronRegistrations# Choose email address that new patron self-registrations will be sent to: "
-msgstr "Выбрать адрес e-mail, на который будут отправляться саморегистрация новых читателей: "
+msgstr "Укажите адрес электронной почты, на который будут отправляться уведомления о саморегистрации новых пользователей: "
 
 # OPAC > Self registration and modification > EmailPatronRegistrations
 # Acquisitions > Policy
@@ -9704,7 +9704,7 @@ msgstr "в качестве названия библиотеки в OPAC."
 # OPAC > Suggestions > MaxOpenSuggestions
 # OPAC > Policy
 msgid "opac.pref#MaxOpenSuggestions# Limit patrons to"
-msgstr "Ограничить читателей"
+msgstr "Ограничить пользователей"
 
 # OPAC > Suggestions > MaxOpenSuggestions
 # OPAC > Policy
@@ -9957,7 +9957,7 @@ msgstr "<br />Примечание: метки-заполнители {BIBLIONUM
 # OPAC > Appearance > OPACMySummaryHTML
 # OPAC > Appearance
 msgid "opac.pref#OPACMySummaryHTML# Include a \"Links\" column on the \"my summary\" and \"my checkout history\" tabs when a patron is logged in to the OPAC, with the following HTML (leave blank to disable):"
-msgstr "Включить столбец \"Ссылки\" на вкладках \"Моя сводка\" и \"Моя история чтения\", когда читатель авторизуется в ЭК, со следующим HTML (оставить поле пустым, чтобы отключить):"
+msgstr "Показывать столбец \"Ссылки\" на вкладках \"Личный кабинет\" и \"История выдачи\", при авторизации пользователя в ЭК, со следующим HTML (оставить поле пустым, если не применяется):"
 
 # OPAC > Appearance > OPACNoResultsFound
 # OPAC > Appearance
@@ -10037,7 +10037,7 @@ msgstr "Запретить"
 # OPAC > Privacy > OPACPrivacy
 # OPAC > Privacy
 msgid "opac.pref#OPACPrivacy# patrons to choose their own privacy settings for their checkout history. This requires <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=opacreadinghistory\">opacreadinghistory</a> and <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=AnonymousPatron\">AnonymousPatron</a> system preferences."
-msgstr "читателям выбирать собственные настройки конфиденциальности для своей истории книговыдачи. Для этого необходимы системные настройки <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=opacreadinghistory\">opacreadinghistory</a> и <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=AnonymousPatron\">AnonymousPatron</a>."
+msgstr "пользователям выбирать собственные настройки конфиденциальности для своей истории книговыдачи. Для этого необходимы системные настройки <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=opacreadinghistory\">opacreadinghistory</a> и <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=AnonymousPatron\">AnonymousPatron</a>."
 
 # OPAC > Features > OPACReportProblem
 # OPAC > Features
@@ -10163,7 +10163,7 @@ msgstr "Запретить"
 # OPAC > Authentication > OPACShibOnly
 # OPAC > Privacy
 msgid "opac.pref#OPACShibOnly# patrons to login by means other than Shibboleth."
-msgstr "читателям входить в систему с помощью других средств, кроме Shibboleth."
+msgstr "пользователям авторизовываться с помощью других средств, кроме Shibboleth."
 
 # OPAC > Appearance > OPACShowCheckoutName
 # OPAC > Appearance
