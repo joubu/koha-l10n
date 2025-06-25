@@ -1,7 +1,7 @@
 # Compendium of nl_NL.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 25.05.00.000\n"
+"Project-Id-Version: Koha 25.05.01.000\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:26-0300\n"
 "PO-Revision-Date: 2025-06-25 03:06+0000\n"
@@ -11885,23 +11885,32 @@ msgstr "Activeer een waarschuwing als het huidige exemplaar niet langer uitgelee
 msgid "patrons.pref#CheckPrevCheckoutDelay# days ago."
 msgstr "dagen geleden."
 
-# Patrons > Notices and notifications > EmailFieldPrimary
-msgid "patrons.pref#ChildNeedsGuarantor# A child patron"
-msgstr "Een lener (kind)"
+# Patrons > Patron relationships > ChildNeedsGuarantor
+msgid "patrons.pref#ChildNeedsGuarantor# <p><strong>WARNING:</strong> Setting this preference to <em>requires</em> will cause errors for any pre-existing patrons that would now require a guarantor and do not have one."
+msgstr ""
 
 # Patrons > Patron forms > CollapseFieldsPatronAddForm
 # Patrons > Patron forms
-msgid "patrons.pref#ChildNeedsGuarantor# a guarantor when adding the patron."
+#, fuzzy
+msgid "patrons.pref#ChildNeedsGuarantor# Any patron of a patron type than can have a guarantor"
+msgstr "een borgsteller wanneer de lener wordt toegevoegd."
+
+# Patrons > Patron forms > CollapseFieldsPatronAddForm
+# Patrons > Patron forms
+#, fuzzy
+msgid "patrons.pref#ChildNeedsGuarantor# a guarantor be set when adding the patron."
 msgstr "een borgsteller wanneer de lener wordt toegevoegd."
 
 # Patrons > Notices and notifications > AutoEmailNewUser
 # Circulation > Checkout Policy
-msgid "patrons.pref#ChildNeedsGuarantor# doesn't need"
+#, fuzzy
+msgid "patrons.pref#ChildNeedsGuarantor# does not require"
 msgstr "behoeft geen"
 
 # Patrons > Patron relationships > PrefillGuaranteeField
 # Patrons > Patron relationships
-msgid "patrons.pref#ChildNeedsGuarantor# must have"
+#, fuzzy
+msgid "patrons.pref#ChildNeedsGuarantor# requires"
 msgstr "is nodig"
 
 # Patrons > Patron forms > CollapseFieldsPatronAddForm
@@ -14994,7 +15003,8 @@ msgstr "Alleen IP adressen toestaan"
 
 # Web services > ILS-DI > ILS-DI:AuthorizedIPs
 # Web services > ILS-DI
-msgid "web_services.pref#ILS-DI:AuthorizedIPs# to use the ILS-DI services (when enabled). Separate the IP addresses with commas and without spaces. Enter '0:0:0:0/0' or '::/0' to allow any IP."
+#, fuzzy
+msgid "web_services.pref#ILS-DI:AuthorizedIPs# to use the ILS-DI services (when enabled). Separate the IP addresses with commas and without spaces. Enter '0.0.0.0/0' or '::/0' to allow any IP."
 msgstr "om de ILS-DI services te gebruiken (indien ingeschakeld). Scheid IP adressen door komma's zonder spaties. Laat leeg (0:0:0:0/0) om alle adressen toe te laten."
 
 # Web services > IdRef > IdRef
@@ -16572,6 +16582,10 @@ msgstr "rijen van een rapport dat opgevraagd is via de rapporten webservice."
 # Patrons > General
 #~ msgid "patrons.pref#AutoEmailPrimaryAddress# work"
 #~ msgstr "werk"
+
+# Patrons > Notices and notifications > EmailFieldPrimary
+#~ msgid "patrons.pref#ChildNeedsGuarantor# A child patron"
+#~ msgstr "Een lener (kind)"
 
 # Patrons > Patron forms > CollapseFieldsPatronAddForm
 # Patrons > Patron forms
