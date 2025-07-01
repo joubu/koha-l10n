@@ -1,9 +1,9 @@
 # Compendium of uk.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 25.06.00.001\n"
+"Project-Id-Version: Koha 25.06.00.002\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-06-27 03:02+0000\n"
+"POT-Creation-Date: 2025-07-01 03:01+0000\n"
 "PO-Revision-Date: 2025-06-16 19:19+0000\n"
 "Last-Translator: Serhij Dubyk <dubyk@ukr.net>\n"
 "Language-Team: Koha Translation Team\n"
@@ -4132,6 +4132,11 @@ msgid "Checkouts"
 msgstr "Видача"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+#, fuzzy
+msgid "Date accessioned"
+msgstr "Дата надходження"
+
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
 msgid "Item type"
 msgstr "Тип одиниці"
@@ -4663,7 +4668,7 @@ msgstr ""
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/itemslost.tt:16
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/itemtypes.tt:12
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/orders_by_budget.tt:13
-#: koha-tmpl/intranet-tmpl/prog/en/modules/reports/reports-home.tt:8
+#: koha-tmpl/intranet-tmpl/prog/en/modules/reports/reports-home.tt:9
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/reserves_stats.tt:14
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/serials_stats.tt:12
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:36
@@ -4754,7 +4759,7 @@ msgstr ""
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/itemslost.tt:16
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/itemtypes.tt:12
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/orders_by_budget.tt:13
-#: koha-tmpl/intranet-tmpl/prog/en/modules/reports/reports-home.tt:7
+#: koha-tmpl/intranet-tmpl/prog/en/modules/reports/reports-home.tt:8
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/reserves_stats.tt:14
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/serials_stats.tt:12
 msgid "Reports"
@@ -5230,7 +5235,7 @@ msgid "Managed by:"
 msgstr "Створено: "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/basket.tt:566
-#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/basket.tt:871
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/basket.tt:884
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/ordered.tt:43
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/orderreceive.tt:112
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/parcel.tt:270
@@ -5243,7 +5248,14 @@ msgctxt "noun"
 msgid "Order"
 msgstr "Замовлення"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/basket.tt:1324
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/basket.tt:826
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/newordersuggestion.tt:103
+#, fuzzy
+msgctxt "verb"
+msgid "Link suggestion"
+msgstr "Нова пропозиція на придбання"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/basket.tt:1337
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/neworderempty.tt:785
 msgid "Add user"
 msgstr ""
@@ -5399,8 +5411,8 @@ msgid "Add order from a subscription"
 msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/newordersubscription.tt:93
-#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/newordersuggestion.tt:96
-#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/newordersuggestion.tt:100
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/newordersuggestion.tt:109
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/newordersuggestion.tt:113
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/z3950_search.tt:242
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/z3950_search.tt:244
 msgctxt "verb"
@@ -7490,13 +7502,9 @@ msgid "Circulation statistics for {title}"
 msgstr "Статистика з обігу: „{title}“"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/branchoverdues.tt:9
-#, fuzzy, perl-brace-format
-msgid "Overdues with fines at {library}"
-msgstr "Постійна бібліотека"
-
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/branchoverdues.tt:26
 #, fuzzy, perl-brace-format
-msgid "Overdues at with fines {library}"
+msgid "Overdues with fines at {library}"
 msgstr "Постійна бібліотека"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/branchtransfers.tt:12
@@ -9886,6 +9894,10 @@ msgstr ""
 #, fuzzy, perl-brace-format
 #~ msgid "Modify vendor '{vendor}'"
 #~ msgstr "Періодичність"
+
+#, fuzzy, perl-brace-format
+#~ msgid "Overdues at with fines {library}"
+#~ msgstr "Постійна бібліотека"
 
 #, fuzzy
 #~ msgctxt "citations"
