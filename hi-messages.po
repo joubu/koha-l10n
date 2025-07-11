@@ -1,9 +1,9 @@
 # Compendium of hi.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 25.05.01.000\n"
+"Project-Id-Version: Koha 25.05.01.001\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-06-23 03:04+0000\n"
+"POT-Creation-Date: 2025-07-11 03:08+0000\n"
 "PO-Revision-Date: 2025-07-11 03:06+0000\n"
 "Last-Translator: Nikunj Tyagi <nikunj1@gmail.com>\n"
 "Language-Team: Koha Translation Team\n"
@@ -4085,6 +4085,11 @@ msgid "Checkouts"
 msgstr "चेकआउटस"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
+#, fuzzy
+msgid "Date accessioned"
+msgstr "दिनांक को प्राप्त"
+
+#: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/catalogue/itemsearch.tt:6
 #: koha-tmpl/intranet-tmpl/prog/en/includes/csv_headers/reports/cash_register_stats.tt:4
 msgid "Item type"
 msgstr "आइटम प्रकार"
@@ -4605,7 +4610,7 @@ msgstr "माना ज्ञान आधार रिपोर्ट खो�
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/dictionary.tt:9
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/guided_reports_start.tt:72
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/issues_avg_stats.tt:10
-#: koha-tmpl/intranet-tmpl/prog/en/modules/reports/issues_stats.tt:14
+#: koha-tmpl/intranet-tmpl/prog/en/modules/reports/issues_stats.tt:17
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/itemslost.tt:16
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/itemtypes.tt:12
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/orders_by_budget.tt:13
@@ -4696,7 +4701,7 @@ msgstr "कोहा"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/dictionary.tt:9
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/guided_reports_start.tt:72
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/issues_avg_stats.tt:10
-#: koha-tmpl/intranet-tmpl/prog/en/modules/reports/issues_stats.tt:14
+#: koha-tmpl/intranet-tmpl/prog/en/modules/reports/issues_stats.tt:17
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/itemslost.tt:16
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/itemtypes.tt:12
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/orders_by_budget.tt:13
@@ -5049,21 +5054,21 @@ msgstr "प्रशासन"
 msgid "About Koha"
 msgstr "कोहा के बारे में"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:284
+#: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:289
 #, fuzzy
 msgid "Module current"
 msgstr "नई मुद्रा"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:287
+#: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:292
 msgid "Module upgrade needed"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:291
+#: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:296
 #, fuzzy
 msgid "Required module missing"
 msgstr "पर्ल मॉड्यूल गायब"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:294
+#: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:299
 #, fuzzy
 msgid "Optional module missing"
 msgstr "पर्ल मॉड्यूल गायब"
@@ -5142,7 +5147,7 @@ msgid "Managed by:"
 msgstr "के द्वारा प्रबंधित:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/basket.tt:566
-#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/basket.tt:871
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/basket.tt:884
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/ordered.tt:43
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/orderreceive.tt:112
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/parcel.tt:270
@@ -5155,7 +5160,14 @@ msgctxt "noun"
 msgid "Order"
 msgstr "आदेश"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/basket.tt:1324
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/basket.tt:826
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/newordersuggestion.tt:103
+#, fuzzy
+msgctxt "verb"
+msgid "Link suggestion"
+msgstr "सुझाव जोड़े"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/basket.tt:1337
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/neworderempty.tt:785
 msgid "Add user"
 msgstr "उपयोक्ता जोड़ें"
@@ -5299,8 +5311,8 @@ msgid "Add order from a subscription"
 msgstr "एक सदस्यता से आदेश जोड़ें"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/newordersubscription.tt:93
-#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/newordersuggestion.tt:96
-#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/newordersuggestion.tt:100
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/newordersuggestion.tt:109
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/newordersuggestion.tt:113
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/z3950_search.tt:242
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/z3950_search.tt:244
 msgctxt "verb"
@@ -7346,13 +7358,9 @@ msgid "Circulation statistics for {title}"
 msgstr "के लिए परिसंचलन सांख्यिकी {title}"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/branchoverdues.tt:9
-#, fuzzy, perl-brace-format
-msgid "Overdues with fines at {library}"
-msgstr "पर अतिदेय {library}"
-
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/branchoverdues.tt:26
 #, fuzzy, perl-brace-format
-msgid "Overdues at with fines {library}"
+msgid "Overdues with fines at {library}"
 msgstr "पर अतिदेय {library}"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/branchtransfers.tt:12
@@ -7369,7 +7377,7 @@ msgid "Checking out to {patron}"
 msgstr "को चैकिंग आउट {patron}"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:964
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:167
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:166
 #, perl-brace-format
 msgid "Bundle of {count} item"
 msgid_plural "Bundle of {count} items"
@@ -8297,7 +8305,7 @@ msgstr "रिकॉल"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/cash_register_stats.tt:16
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/cat_issues_top.tt:10
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/catalogue_stats.tt:10
-#: koha-tmpl/intranet-tmpl/prog/en/modules/reports/issues_stats.tt:10
+#: koha-tmpl/intranet-tmpl/prog/en/modules/reports/issues_stats.tt:13
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/reserves_stats.tt:10
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/batch_extend_due_dates.tt:18
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/batch_extend_due_dates.tt:54
@@ -8420,7 +8428,7 @@ msgstr "क्या आप सुनिश्चित हैं कि आप 
 msgid "Average loan time"
 msgstr "औसत ऋण समय"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/reports/issues_stats.tt:13
+#: koha-tmpl/intranet-tmpl/prog/en/modules/reports/issues_stats.tt:16
 msgid "Circulation statistics"
 msgstr "परिसंचालन सांख्यिकी"
 
@@ -9642,11 +9650,11 @@ msgctxt "gender"
 msgid "Other:"
 msgstr "अन्य:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:476
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:495
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:504
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:513
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:819
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:447
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:466
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:475
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:484
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:790
 #, perl-brace-format
 msgid "{renewals_left} of {renewals_allowed} renewals remaining"
 msgstr "{renewals_left} of {renewals_allowed} नवीकरण शेष"
@@ -9696,6 +9704,10 @@ msgstr "{renewals_left} of {renewals_allowed} नवीकरण शेष"
 #, fuzzy, perl-brace-format
 #~ msgid "Modify vendor '{vendor}'"
 #~ msgstr "विक्रेता {vendor}"
+
+#, fuzzy, perl-brace-format
+#~ msgid "Overdues at with fines {library}"
+#~ msgstr "पर अतिदेय {library}"
 
 #, fuzzy
 #~ msgctxt "citations"
