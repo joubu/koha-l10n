@@ -4,8 +4,8 @@ msgstr ""
 "Project-Id-Version: Koha 25.06.00.004\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-07-19 03:02+0000\n"
-"PO-Revision-Date: 2025-07-12 03:00+0000\n"
-"Last-Translator: Lari Taskula <lari.taskula@hypernova.fi>\n"
+"PO-Revision-Date: 2025-07-23 03:00+0000\n"
+"Last-Translator: Anneli Österman <anneli.osterman@koha-suomi.fi>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: fi-FI\n"
 "MIME-Version: 1.0\n"
@@ -4679,9 +4679,9 @@ msgstr "Ei muokattuja niteitä."
 
 #. %1$s:  report.errors.size | html 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/batch_item_record_modification.inc:19
-#, fuzzy, c-format
+#, c-format
 msgid "%s item(s) could not be modified."
-msgstr "%s niteitä ei voitu poistaa: %s%s %s "
+msgstr "%s nidettä ei voinut muokata."
 
 #. For the first occurrence,
 #. %1$s:  report.modified_itemnumbers.size | html 
@@ -6477,9 +6477,9 @@ msgstr "Hakuindeksi"
 #. %54$s:  item.checkout.date_due | $KohaDates | $raw 
 #. %55$s:  END 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/catalogue/itemsearch_item.csv.inc:1
-#, fuzzy, c-format
+#, c-format
 msgid "%s %s %s %s %s %s %s %s %s \"%s %sby%s%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s%s%s\" "
-msgstr "%s %s %s %s %s %s %s %s %s \"%s %s/ %s%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s%s%s\" "
+msgstr "%s %s %s %s %s %s %s %s %s \"%s %s/%s%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s\" %s \"%s%s%s\" "
 
 #. A
 #: koha-tmpl/intranet-tmpl/prog/en/includes/catalogue/itemsearch_item.json.inc:14
@@ -9729,9 +9729,9 @@ msgid "Include this content in its own section on the main page of the staff int
 msgstr "Näytä tämä sisältö omana palstanaan virkailijaliittymän etusivulla. "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html-customization-help.inc:19
-#, fuzzy, c-format
+#, c-format
 msgid "Include this content in its own section on the reports home page"
-msgstr "Näytä tämä sisältö omana palstanaan virkailijaliittymän etusivulla. "
+msgstr "Näytä tämä sisältö omana palstanaan raporttiosion etusivulla"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html-customization-help.inc:21
 #, c-format
@@ -10277,9 +10277,9 @@ msgstr "Paikalliskäytöt"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:32
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/itemsearch.tt:379
-#, fuzzy, c-format
+#, c-format
 msgid "Date accessioned"
-msgstr "Hankintapvm"
+msgstr "Hankinnan käsittelypäivä"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:33
 #, c-format
@@ -14090,9 +14090,9 @@ msgstr "asiakkaan kortti on merkitty kadonneeksi"
 
 #. %1$s:  debarredsince | $KohaDates 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patron_messages.inc:95
-#, fuzzy, c-format
+#, c-format
 msgid "Account restricted since %s"
-msgstr "Rajoitettu lähtien %s:"
+msgstr "Rajoitettu %s lähtien"
 
 #. %1$s:  restriction.expiration | $KohaDates 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patron_messages.inc:101
@@ -14101,9 +14101,9 @@ msgid "Restriction expiring %s"
 msgstr "Rajoitus päättyy %s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patron_messages.inc:103
-#, fuzzy, c-format
+#, c-format
 msgid "Indefinite restriction"
-msgstr "Voimassa toistaiseksi"
+msgstr "Rajoitus voimassa toistaiseksi"
 
 #. %1$s:  IF restriction.comment.search('OVERDUES_PROCESS') 
 #. %2$s:  restriction.comment.remove('OVERDUES_PROCESS ') | $raw | html_line_break 
@@ -24536,34 +24536,34 @@ msgid "No, don't close (N)"
 msgstr "Ei, älä sulje (N)"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/basket.tt:1033
-#, fuzzy, c-format
+#, c-format
 msgid "Are you sure you want to generate this EDIFACT order?"
-msgstr "Haluatko varmasti poistaa tämän tilausrivin?"
+msgstr "Haluatko varmasti luoda tämän EDIFACT-tilauksen?"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/basket.tt:1035
 #, c-format
 msgid "An EDIFACT order will be generated for "
-msgstr ""
+msgstr "EDIFACT-tilaus luodaan kirjastolle "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/basket.tt:1036
-#, fuzzy, c-format
+#, c-format
 msgid "The basket "
-msgstr "Näytä kori"
+msgstr "Tilauskori "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/basket.tt:1036
-#, fuzzy, c-format
+#, c-format
 msgid "will be closed "
-msgstr "Piilota suljetut"
+msgstr "suljetaan "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/basket.tt:1050
-#, fuzzy, c-format
+#, c-format
 msgid "Yes, generate order and close basket (Y)"
-msgstr "Haluatko varmasti luoda EDIFACT-tilauksen ja sulkea tilauskorin %s?"
+msgstr "Kyllä, luo tilaus ja sulje tilauskori (Y)"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/basket.tt:1054
-#, fuzzy, c-format
+#, c-format
 msgid "Cancel (C)"
-msgstr "Peruuta "
+msgstr "Peruuta (C)"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/basket.tt:1069
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/lateorders.tt:330
@@ -32220,7 +32220,7 @@ msgstr "Lainausmaksun rajoitus: "
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:489
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:495
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/categories.tt:509
-#, fuzzy, c-format
+#, c-format
 msgid "If set, this will override the global value set in the %s system preference."
 msgstr "Jos määritetty, tämä ylikirjoittaa yleisen määrityksen järjestelmäasetuksessa %s."
 
@@ -42603,7 +42603,7 @@ msgstr "%s Viivakoodi %s %s Nidenumero %s %s %s%s%s "
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/moredetail.tt:156
 #, c-format
 msgid "%s Cannot withdraw item in transit. %s %s Cannot withdraw checked out item. %s "
-msgstr ""
+msgstr "%s Ei voi ottaa pois kierrosta kuljetettavana olevaa nidettä. %s %s Ei voi ottaa pois kierrosta lainassa olevaa nidettä. %s "
 
 #. %1$s:  UNLESS ( ITEM_DAT.nomod ) 
 #. %2$s:  IF ( CAN_user_editcatalogue_edit_items ) 
@@ -43649,9 +43649,9 @@ msgid "Jump to form"
 msgstr "Siirry lomakkeelle"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/additem.tt:91
-#, fuzzy, c-format
+#, c-format
 msgid ": Onloan item cannot be withdrawn."
-msgstr "Nide on poistettu kierrosta."
+msgstr ": Lainassa olevaa nidettä ei voi poistaa kierrosta."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/additem.tt:91
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/additem.tt:92
@@ -43662,9 +43662,9 @@ msgid "Error saving item"
 msgstr "Virhe tallennettaessa nidettä"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/additem.tt:92
-#, fuzzy, c-format
+#, c-format
 msgid ": In transit item cannot be withdrawn."
-msgstr "Nide on poistettu kierrosta."
+msgstr ": Kuljetettavana olevaa nidettä ei voi poistaa kierrosta."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/additem.tt:93
 #, c-format
@@ -47929,9 +47929,9 @@ msgstr "%s %s Palautuspyyntö asiakkaalle "
 
 #. %1$s:  reser.patron.cardnumber | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/transferstoreceive.tt:82
-#, fuzzy, c-format
+#, c-format
 msgid "Card number: %s"
-msgstr "Korttinumero: "
+msgstr "Korttinumero: %s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/transferstoreceive.tt:97
 #, c-format
@@ -48090,21 +48090,21 @@ msgstr "Poista kaikki"
 
 #. %1$s:  IF ( CAN_user_parameters_manage_sysprefs ) 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/waitingreserves.tt:138
-#, fuzzy, c-format
+#, c-format
 msgid "Only items that need not be transferred will be cancelled %s ("
-msgstr "Vain niteistä, joita ei tarvitse kuljettaa, poistetaan odottavat varaukset (TransferWhenCancelAllWaitingHolds-järjestelmäasetus)"
+msgstr "Vain niteistä, joita ei tarvitse kuljettaa, poistetaan odottavat varaukset %s ("
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/waitingreserves.tt:140
 #, c-format
 msgid "TransferWhenCancelAllWaitingHolds"
-msgstr ""
+msgstr "TransferWhenCancelAllWaitingHolds"
 
 #. %1$s:  ELSE 
 #. %2$s:  END 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/waitingreserves.tt:140
-#, fuzzy, c-format
+#, c-format
 msgid "system preference) %s (TransferWhenCancelAllWaitingHolds system preference) %s "
-msgstr "-järjestelmäasetus) %s (StaffSerialIssueDisplayCount-järjestelmäasetus) %s "
+msgstr "-järjestelmäasetus) %s (TransferWhenCancelAllWaitingHolds-järjestelmäasetus) %s "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/waitingreserves.tt:175
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:1395
@@ -58803,52 +58803,52 @@ msgid "Returns"
 msgstr "Palautus"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/issues_stats.tt:73
-#, fuzzy, c-format
+#, c-format
 msgid "Period from:"
-msgstr "Jakso alkaen %s"
+msgstr "Jakso alkaen:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/issues_stats.tt:75
-#, fuzzy, c-format
+#, c-format
 msgid "Period to:"
-msgstr "Jakso loppuen %s"
+msgstr "Jakso loppuen:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/issues_stats.tt:81
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/issues_stats.tt:101
-#, fuzzy, c-format
+#, c-format
 msgid "Issuing library:"
-msgstr "Lainaava kirjasto"
+msgstr "Lainaava kirjasto:"
 
 #. %1$s:  loopfilte.filter | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/issues_stats.tt:87
-#, fuzzy, c-format
+#, c-format
 msgid "Item call number &gt; %s "
-msgstr "Niteen luokka &gt;= %s"
+msgstr "Niteen luokka &gt; %s "
 
 #. %1$s:  loopfilte.filter | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/issues_stats.tt:89
-#, fuzzy, c-format
+#, c-format
 msgid "Item call number &lt; %s "
-msgstr "Niteen luokka &lt; %s"
+msgstr "Niteen luokka &lt; %s "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/issues_stats.tt:91
-#, fuzzy, c-format
+#, c-format
 msgid "Patron sort1:"
-msgstr "Asiakaslajittelu 1"
+msgstr "Asiakkaan lajittelu1:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/issues_stats.tt:93
-#, fuzzy, c-format
+#, c-format
 msgid "Patron sort2:"
-msgstr "Asiakaslajittelu 2"
+msgstr "Asiakkaan lajittelu2:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/issues_stats.tt:99
-#, fuzzy, c-format
+#, c-format
 msgid "Patron library:"
-msgstr "Asiakkaan kirjasto"
+msgstr "Asiakkaan kirjasto:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/issues_stats.tt:103
-#, fuzzy, c-format
+#, c-format
 msgid "Event:"
-msgstr "Ilta"
+msgstr "Tapahtuma:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/issues_stats.tt:110
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/issues_stats.tt:199
@@ -58857,9 +58857,9 @@ msgid "Renewal"
 msgstr "Uusinta"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/issues_stats.tt:115
-#, fuzzy, c-format
+#, c-format
 msgid "Select day:"
-msgstr "Valitse päivä: "
+msgstr "Valitse päivä:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/issues_stats.tt:117
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/issues_stats.tt:226
@@ -58868,9 +58868,9 @@ msgid "Select month:"
 msgstr "Valitse kuukausi:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/issues_stats.tt:119
-#, fuzzy, c-format
+#, c-format
 msgid "Group by:"
-msgstr "ryhmittele"
+msgstr "Ryhmittele:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/issues_stats.tt:128
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/issues_stats.tt:208
