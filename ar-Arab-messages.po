@@ -1,9 +1,9 @@
 # Compendium of ar.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 25.06.00.004\n"
+"Project-Id-Version: Koha 25.06.00.006\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-07-19 03:02+0000\n"
+"POT-Creation-Date: 2025-07-24 03:01+0000\n"
 "PO-Revision-Date: 2024-05-08 03:00+0000\n"
 "Last-Translator: \"KnowledgeWare Technologies Est.\" <massoudalshareef@kwareict.com>\n"
 "Language-Team: Koha Translation Team\n"
@@ -4354,7 +4354,7 @@ msgstr "بحث تقارير قاعدة معرفة مانا"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/debit_types.tt:21
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/desks.tt:24
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/didyoumean.tt:36
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/edi_accounts.tt:21
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/edi_accounts.tt:22
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/edi_ean_accounts.tt:26
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/identity_provider_domains.tt:19
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/identity_providers.tt:19
@@ -5034,7 +5034,7 @@ msgstr "الأدوات"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/debit_types.tt:21
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/desks.tt:24
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/didyoumean.tt:36
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/edi_accounts.tt:21
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/edi_accounts.tt:22
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/edi_ean_accounts.tt:26
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/identity_provider_domains.tt:19
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/identity_providers.tt:19
@@ -6122,28 +6122,28 @@ msgstr "مكاتب"
 msgid "Did you mean?"
 msgstr "هل تعني؟"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/edi_accounts.tt:11
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/edi_accounts.tt:54
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/edi_accounts.tt:93
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/edi_accounts.tt:12
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/edi_accounts.tt:55
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/edi_accounts.tt:94
 #, perl-brace-format
 msgid "Modify account '{edi_account}' for vendor '{vendor}'"
 msgstr "تعديل حساب '{edi_account}' للمزود '{vendor}'"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/edi_accounts.tt:13
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/edi_accounts.tt:14
 msgid "New account"
 msgstr "حساب جديد"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/edi_accounts.tt:18
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/edi_accounts.tt:63
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/edi_accounts.tt:19
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/edi_accounts.tt:64
 #, perl-brace-format
 msgid "Confirm deletion of account '{edi_account}' for vendor '{vendor}'"
 msgstr "تأكيد حذف حساب '{edi_account}' للمزود '{vendor}'"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/edi_accounts.tt:20
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/edi_accounts.tt:21
 msgid "EDI accounts"
 msgstr "حسابات EDI"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/edi_accounts.tt:312
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/edi_accounts.tt:314
 msgctxt "EDIFACT message QUOTE"
 msgid "Quotes"
 msgstr "اقتباسات"
@@ -6855,12 +6855,24 @@ msgstr "نتائج البحث"
 msgid "You did not specify any search criteria"
 msgstr "أنت لم تحدد أي معايير للبحث"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/results.tt:750
-#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/results.tt:757
+#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/results.tt:753
+#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/results.tt:771
 #: koha-tmpl/intranet-tmpl/prog/en/modules/virtualshelves/tables/shelves_results.tt:18
 #, perl-brace-format
 msgid "{count} item"
 msgid_plural "{count} items"
+msgstr[0] "{count} مادة"
+msgstr[1] "{count} مادة"
+msgstr[2] "{count} مادة"
+msgstr[3] "{count} مادة"
+msgstr[4] "{count} مادة"
+msgstr[5] "{count} مادة"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/results.tt:761
+#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/results.tt:779
+#, fuzzy, perl-brace-format
+msgid "{count} local item"
+msgid_plural "{count} local items"
 msgstr[0] "{count} مادة"
 msgstr[1] "{count} مادة"
 msgstr[2] "{count} مادة"
