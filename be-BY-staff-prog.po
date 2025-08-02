@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Koha 24.11.07.000\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-08-01 03:11+0000\n"
+"POT-Creation-Date: 2025-08-02 03:11+0000\n"
 "PO-Revision-Date: 2022-05-01 08:19-0300\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Koha Translation Team\n"
@@ -8844,7 +8844,7 @@ msgstr "нет"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/patron_lists/patron-lists-tab.tt:50
 #: koha-tmpl/intranet-tmpl/prog/en/modules/plugins/plugins-home.tt:210
 #: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:135
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:163
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:161
 #, fuzzy, c-format
 msgid "Actions "
 msgstr "Действия"
@@ -9833,6 +9833,7 @@ msgid "del"
 msgstr "модель"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/holds_table.inc:81
+#: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:95
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/results.tt:665
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/stockrotation.tt:55
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/holdshistory.tt:82
@@ -10694,6 +10695,17 @@ msgstr "Доступность"
 #. For the first occurrence,
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:95
+#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/itemsearch.tt:251
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/article-requests.tt:74
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:669
+#: koha-tmpl/intranet-tmpl/prog/en/modules/members/readingrec.tt:135
+#, c-format
+msgid "Checked out"
+msgstr "Выдано"
+
+#. For the first occurrence,
+#. SCRIPT
+#: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:95
 #: koha-tmpl/intranet-tmpl/prog/en/includes/item-status.inc:24
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/moredetail.tt:184
 #, fuzzy, c-format
@@ -10735,6 +10747,12 @@ msgstr "Плата за резервирование: "
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:95
 #, fuzzy
+msgid "In bundle"
+msgstr "Средства: %s "
+
+#. SCRIPT
+#: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:95
+#, fuzzy
 msgid "In bundle: %s"
 msgstr "Средства: %s "
 
@@ -10765,6 +10783,18 @@ msgstr "Ссылка на ресурс "
 msgid "Local cover image"
 msgstr "Загрузка локальных изображений обложек"
 
+#. For the first occurrence,
+#. SCRIPT
+#: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:95
+#: koha-tmpl/intranet-tmpl/prog/en/includes/item-status.inc:14
+#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/detail.tt:1675
+#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/itemsearch.tt:33
+#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/moredetail.tt:170
+#: koha-tmpl/intranet-tmpl/prog/en/modules/tools/inventory.tt:295
+#, fuzzy, c-format
+msgid "Lost"
+msgstr "Потеряно ("
+
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:95
 #, fuzzy
@@ -10788,11 +10818,50 @@ msgstr "Управление предложениями"
 msgid "Not for loan"
 msgstr "Не для ссуды"
 
+#. For the first occurrence,
+#. SCRIPT
+#: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:95
+#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/results.tt:668
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/article-requests.tt:75
+#, c-format
+msgid "On hold"
+msgstr "Зарезервировано"
+
+#. For the first occurrence,
+#. SCRIPT
+#: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:95
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:865
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:867
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation_batch_checkouts.tt:116
+#, fuzzy, c-format
+msgid "On-site checkout"
+msgstr "Выданные экземпляры"
+
+# название функции ILS-DI
+#. SCRIPT
+#: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:95
+#, fuzzy
+msgid "Recalled"
+msgstr "RecallItem "
+
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:95
 #, fuzzy
 msgid "Recalled by %s on %s"
 msgstr "Дата получения"
+
+#. For the first occurrence,
+#. SCRIPT
+#: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:95
+#: koha-tmpl/intranet-tmpl/prog/en/includes/item-status.inc:94
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/neworderempty.tt:504
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/orderreceive.tt:225
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/orderreceive.tt:266
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/overdue.tt:209
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/overdue.tt:210
+#, c-format
+msgid "Restricted"
+msgstr "Заблокированно"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:95
@@ -11539,15 +11608,6 @@ msgstr ""
 msgid "Accept selected non-essential cookies"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/item-status.inc:14
-#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/detail.tt:1675
-#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/itemsearch.tt:33
-#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/moredetail.tt:170
-#: koha-tmpl/intranet-tmpl/prog/en/modules/tools/inventory.tt:295
-#, fuzzy, c-format
-msgid "Lost"
-msgstr "Потеряно ("
-
 #. %1$s:  checkout.date_due | $KohaDates 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/item-status.inc:26
 #, fuzzy, c-format
@@ -11565,16 +11625,6 @@ msgstr "Ожидает"
 #, fuzzy, c-format
 msgid "Item-level hold (placed %s) for delivery at %s."
 msgstr "Резервирование экземпляров"
-
-#: koha-tmpl/intranet-tmpl/prog/en/includes/item-status.inc:94
-#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/neworderempty.tt:504
-#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/orderreceive.tt:225
-#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/orderreceive.tt:266
-#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/overdue.tt:209
-#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/overdue.tt:210
-#, c-format
-msgid "Restricted"
-msgstr "Заблокированно"
 
 # название функции ILS-DI
 #. SCRIPT
@@ -16720,7 +16770,7 @@ msgstr "Получение"
 #: koha-tmpl/intranet-tmpl/prog/en/includes/serials-toolbar.inc:70
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/basketgroup.tt:336
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/invoices.tt:107
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:143
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:142
 #, c-format
 msgid "Reopen"
 msgstr "Снова открыть"
@@ -24761,7 +24811,7 @@ msgstr "."
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/invoices.tt:428
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/detail.tt:1234
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/concerns.tt:80
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:258
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:256
 #, c-format
 msgid "Open"
 msgstr "Открытая"
@@ -24769,7 +24819,7 @@ msgstr "Открытая"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/basketgroup.tt:252
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/booksellers.tt:136
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/serials_stats.tt:78
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:259
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:257
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/problem-reports.tt:109
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/problem-reports.tt:149
 #, fuzzy, c-format
@@ -43024,14 +43074,6 @@ msgstr "Пашыраны пошук"
 msgid "Availability:"
 msgstr "Доступность:"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/itemsearch.tt:251
-#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/article-requests.tt:74
-#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:669
-#: koha-tmpl/intranet-tmpl/prog/en/modules/members/readingrec.tt:135
-#, c-format
-msgid "Checked out"
-msgstr "Выдано"
-
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/itemsearch.tt:257
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/moredetail.tt:191
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:1296
@@ -43900,12 +43942,6 @@ msgstr "Выданные экземпляры"
 #, c-format
 msgid "%s unavailable:"
 msgstr "%s недоступно: "
-
-#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/results.tt:668
-#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/article-requests.tt:75
-#, c-format
-msgid "On hold"
-msgstr "Зарезервировано"
 
 #. %1$s:  items_loo.due_date | $KohaDates 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/results.tt:677
@@ -46498,13 +46534,6 @@ msgstr ""
 #, c-format
 msgid "On-site checkouts only. Automatic due date: "
 msgstr ""
-
-#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:865
-#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:867
-#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation_batch_checkouts.tt:116
-#, fuzzy, c-format
-msgid "On-site checkout"
-msgstr "Выданные экземпляры"
 
 #. %1$s:  issue.item.biblio.title | html 
 #. %2$s:  issue.item.barcode | html 
@@ -61482,7 +61511,7 @@ msgid "Vendor search results"
 msgstr "Поиск поставщика"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/serials/acqui-search-result.tt:20
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:292
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:290
 #, fuzzy, c-format
 msgid "Your search returned no results."
 msgstr "Вы искали по: "
@@ -61637,14 +61666,14 @@ msgstr "Искать поставщиков: "
 
 #. INPUT type=text
 #: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:187
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:201
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:199
 #, fuzzy
 msgid "Search library"
 msgstr "Выбар бібліятэкі"
 
 #. INPUT type=text
 #: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:188
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:199
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:197
 #, fuzzy
 msgid "Search title"
 msgstr "Поиск городов"
@@ -61652,7 +61681,7 @@ msgstr "Поиск городов"
 # Search — ../../koha-tmpl/opac-tmpl/prog/en/modules/ilsdi.tmpl (название функции в ILS-DI)
 #. INPUT type=text
 #: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:189
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:198
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:196
 #, fuzzy
 msgid "Search ISSN"
 msgstr "Search "
@@ -61696,7 +61725,7 @@ msgstr "Поиск городов"
 # Search — ../../koha-tmpl/opac-tmpl/prog/en/modules/ilsdi.tmpl (название функции в ILS-DI)
 #. INPUT type=text
 #: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:197
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:210
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:208
 #, fuzzy
 msgid "Search %s"
 msgstr "Search "
@@ -61783,7 +61812,7 @@ msgid "Save and preview routing slip"
 msgstr "Сохранить и просмотреть запись"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/serials/routing.tt:35
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:176
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:174
 #, fuzzy, c-format
 msgid "New routing list"
 msgstr "Создание списка направления"
@@ -62116,31 +62145,31 @@ msgstr "Редактировать cериальные издания"
 msgid "You cannot edit this subscription"
 msgstr "Действительно ли Вы хотите удалить эту подписку?"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:149
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:183
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:147
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:181
 #, c-format
 msgid "Issue history"
 msgstr "История выпусков"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:159
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:157
 #, c-format
 msgid "Serial receive"
 msgstr "Получение сериального издания"
 
 #. %1$s:  subscription.routingedit | html 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:172
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:170
 #, fuzzy, c-format
 msgid "Edit routing list (%s)"
 msgstr "Редактирование списка направления"
 
 #. INPUT type=text
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:200
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:198
 #, fuzzy
 msgid "Search notes"
 msgstr "Поиск оповещений"
 
 #. INPUT type=text
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:202
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:200
 #, fuzzy
 msgid "Search location"
 msgstr "Параметры поиска"
@@ -62148,63 +62177,63 @@ msgstr "Параметры поиска"
 # Шифр для заказа экземпляра:
 # (длинное - разлазиться таблица)
 #. INPUT type=text
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:203
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:201
 #, fuzzy
 msgid "Search callnumber"
 msgstr "Шифр экземпляра: "
 
 #. INPUT type=text
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:206
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:204
 #, fuzzy
 msgid "Search expiration date"
 msgstr "Дата истечения"
 
 #. %1$s:  total | html 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:229
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:227
 #, fuzzy, c-format
 msgid "Mana subscriptions (%s found)"
 msgstr "Эту подписку закрыто."
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:231
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:229
 #, fuzzy, c-format
 msgid "Mana subscriptions search"
 msgstr "подробность подписки"
 
 #. %1$s:  orig_total | html 
 #. %2$s:  total | html 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:237
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:235
 #, c-format
 msgid "The search originally produced %s results and was limited to %s."
 msgstr ""
 
 #. %1$s:  total | html 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:240
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:238
 #, fuzzy, c-format
 msgid "Serials subscriptions (%s found)"
 msgstr "Подписки сериальных изданий"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:242
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:240
 #, fuzzy, c-format
 msgid "Serials subscriptions search"
 msgstr "Подписки сериальных изданий"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:256
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:254
 #, fuzzy, c-format
 msgid "Mana"
 msgstr "Ведётся кем"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:273
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:271
 #, fuzzy, c-format
 msgid "Your search returned no open subscriptions."
 msgstr "Поиск подписки"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:282
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:280
 #, fuzzy, c-format
 msgid "Your search returned no closed subscriptions."
 msgstr "Действительно ли Вы хотите закрыть эту подписку?"
 
 #. SCRIPT
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:320
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:318
 msgid "Are you sure you want to reopen this subscription?"
 msgstr "Действительно ли Вы хотите заново открыть эту подписку?"
 

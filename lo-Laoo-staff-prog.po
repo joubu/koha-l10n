@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Koha 24.11.07.000\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-08-01 03:11+0000\n"
+"POT-Creation-Date: 2025-08-02 03:11+0000\n"
 "PO-Revision-Date: 2022-05-01 10:40-0300\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Koha Translation Team\n"
@@ -8794,7 +8794,7 @@ msgstr "ບໍ່"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/patron_lists/patron-lists-tab.tt:50
 #: koha-tmpl/intranet-tmpl/prog/en/modules/plugins/plugins-home.tt:210
 #: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:135
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:163
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:161
 #, fuzzy, c-format
 msgid "Actions "
 msgstr "ນະວະນິຍາຍ "
@@ -9776,6 +9776,7 @@ msgid "del"
 msgstr "ລຸ້ນ"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/holds_table.inc:81
+#: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:95
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/results.tt:665
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/stockrotation.tt:55
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/holdshistory.tt:82
@@ -10634,6 +10635,17 @@ msgstr "ຍັງຫວ້າງຢູ່:"
 #. For the first occurrence,
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:95
+#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/itemsearch.tt:251
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/article-requests.tt:74
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:669
+#: koha-tmpl/intranet-tmpl/prog/en/modules/members/readingrec.tt:135
+#, fuzzy, c-format
+msgid "Checked out"
+msgstr "(ຢື່ມອອກແລ້ວ)"
+
+#. For the first occurrence,
+#. SCRIPT
+#: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:95
 #: koha-tmpl/intranet-tmpl/prog/en/includes/item-status.inc:24
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/moredetail.tt:184
 #, fuzzy, c-format
@@ -10676,6 +10688,12 @@ msgstr "ຈ່ອງ "
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:95
 #, fuzzy
+msgid "In bundle"
+msgstr "&rsaquo; ການໃຊ້ຈ່າຍ%s %s"
+
+#. SCRIPT
+#: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:95
+#, fuzzy
 msgid "In bundle: %s"
 msgstr "&rsaquo; ການໃຊ້ຈ່າຍ%s %s"
 
@@ -10706,6 +10724,18 @@ msgstr "%s ບໍ່ມີບາໂຄດ %s"
 msgid "Local cover image"
 msgstr "ບໍ່ມີຫນ້າປົກຮູບຫວ້າງ"
 
+#. For the first occurrence,
+#. SCRIPT
+#: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:95
+#: koha-tmpl/intranet-tmpl/prog/en/includes/item-status.inc:14
+#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/detail.tt:1675
+#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/itemsearch.tt:33
+#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/moredetail.tt:170
+#: koha-tmpl/intranet-tmpl/prog/en/modules/tools/inventory.tt:295
+#, fuzzy, c-format
+msgid "Lost"
+msgstr "ເສັຍ ("
+
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:95
 #, fuzzy
@@ -10729,11 +10759,49 @@ msgstr "ຈັດການໂດຍ"
 msgid "Not for loan"
 msgstr "ຢືມອອກບໍ່ໄດ້ (%s)"
 
+#. For the first occurrence,
+#. SCRIPT
+#: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:95
+#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/results.tt:668
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/article-requests.tt:75
+#, fuzzy, c-format
+msgid "On hold"
+msgstr "ຢູ່ໃນການຈ່ອງ ("
+
+#. For the first occurrence,
+#. SCRIPT
+#: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:95
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:865
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:867
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation_batch_checkouts.tt:116
+#, fuzzy, c-format
+msgid "On-site checkout"
+msgstr "ການຢື່ມອອກພາຍໃນມື້ນີ້"
+
+#. SCRIPT
+#: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:95
+#, fuzzy
+msgid "Recalled"
+msgstr "RecallItem "
+
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:95
 #, fuzzy
 msgid "Recalled by %s on %s"
 msgstr "ວັນທີ່ໄດ້ຮັບ"
+
+#. For the first occurrence,
+#. SCRIPT
+#: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:95
+#: koha-tmpl/intranet-tmpl/prog/en/includes/item-status.inc:94
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/neworderempty.tt:504
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/orderreceive.tt:225
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/orderreceive.tt:266
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/overdue.tt:209
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/overdue.tt:210
+#, c-format
+msgid "Restricted"
+msgstr ""
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:95
@@ -11476,15 +11544,6 @@ msgstr ""
 msgid "Accept selected non-essential cookies"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/item-status.inc:14
-#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/detail.tt:1675
-#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/itemsearch.tt:33
-#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/moredetail.tt:170
-#: koha-tmpl/intranet-tmpl/prog/en/modules/tools/inventory.tt:295
-#, fuzzy, c-format
-msgid "Lost"
-msgstr "ເສັຍ ("
-
 #. %1$s:  checkout.date_due | $KohaDates 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/item-status.inc:26
 #, fuzzy, c-format
@@ -11502,16 +11561,6 @@ msgstr "ກຳລັງສົ່ງລາຍການຂອງທ່ານ"
 #, fuzzy, c-format
 msgid "Item-level hold (placed %s) for delivery at %s."
 msgstr "ທີ່ຈ່ອງ"
-
-#: koha-tmpl/intranet-tmpl/prog/en/includes/item-status.inc:94
-#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/neworderempty.tt:504
-#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/orderreceive.tt:225
-#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/orderreceive.tt:266
-#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/overdue.tt:209
-#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/overdue.tt:210
-#, c-format
-msgid "Restricted"
-msgstr ""
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/includes/js-biblio-format.inc:1
@@ -16634,7 +16683,7 @@ msgstr "ວັນທີ່ໄດ້ຮັບ"
 #: koha-tmpl/intranet-tmpl/prog/en/includes/serials-toolbar.inc:70
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/basketgroup.tt:336
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/invoices.tt:107
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:143
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:142
 #, fuzzy, c-format
 msgid "Reopen"
 msgstr "%s ບັນດາລາຍການ "
@@ -24585,7 +24634,7 @@ msgstr ""
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/invoices.tt:428
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/detail.tt:1234
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/concerns.tt:80
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:258
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:256
 #, fuzzy, c-format
 msgid "Open"
 msgstr "%s (%s)"
@@ -24593,7 +24642,7 @@ msgstr "%s (%s)"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/basketgroup.tt:252
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/booksellers.tt:136
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/serials_stats.tt:78
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:259
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:257
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/problem-reports.tt:109
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/problem-reports.tt:149
 #, fuzzy, c-format
@@ -42774,14 +42823,6 @@ msgstr "&rsaquo; ສັ່ງຈ່ອງ - %s"
 msgid "Availability:"
 msgstr "ຍັງຫວ້າງຢູ່:"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/itemsearch.tt:251
-#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/article-requests.tt:74
-#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:669
-#: koha-tmpl/intranet-tmpl/prog/en/modules/members/readingrec.tt:135
-#, fuzzy, c-format
-msgid "Checked out"
-msgstr "(ຢື່ມອອກແລ້ວ)"
-
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/itemsearch.tt:257
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/moredetail.tt:191
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:1296
@@ -43646,12 +43687,6 @@ msgstr "%s ຢື່ມອອກແລ້ວ (%s),"
 #, c-format
 msgid "%s unavailable:"
 msgstr "%s ບໍ່ຫວ້າງ:"
-
-#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/results.tt:668
-#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/article-requests.tt:75
-#, fuzzy, c-format
-msgid "On hold"
-msgstr "ຢູ່ໃນການຈ່ອງ ("
 
 #. %1$s:  items_loo.due_date | $KohaDates 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/results.tt:677
@@ -46230,13 +46265,6 @@ msgstr ""
 #, c-format
 msgid "On-site checkouts only. Automatic due date: "
 msgstr ""
-
-#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:865
-#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:867
-#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation_batch_checkouts.tt:116
-#, fuzzy, c-format
-msgid "On-site checkout"
-msgstr "ການຢື່ມອອກພາຍໃນມື້ນີ້"
 
 #. %1$s:  issue.item.biblio.title | html 
 #. %2$s:  issue.item.barcode | html 
@@ -61138,7 +61166,7 @@ msgid "Vendor search results"
 msgstr "ຜົນຂອງການຄົ້ນຫາຂໍ້ມູນດ້ວຍຄຳສັບທີ່ກຳນົດ"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/serials/acqui-search-result.tt:20
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:292
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:290
 #, fuzzy, c-format
 msgid "Your search returned no results."
 msgstr "ຜົນຂອງການຄົ້ນຫາຂໍ້ມູນດ້ວຍຄຳສັບທີ່ກຳນົດ"
@@ -61293,21 +61321,21 @@ msgstr "ຄົ້ນຫາກ່ຽວກັບ:"
 
 #. INPUT type=text
 #: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:187
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:201
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:199
 #, fuzzy
 msgid "Search library"
 msgstr "ຄົ້ນຫາປະຫວັດ"
 
 #. INPUT type=text
 #: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:188
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:199
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:197
 #, fuzzy
 msgid "Search title"
 msgstr "ຄົ້ນຫາ "
 
 #. INPUT type=text
 #: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:189
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:198
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:196
 #, fuzzy
 msgid "Search ISSN"
 msgstr "ຄົ້ນຫາ "
@@ -61350,7 +61378,7 @@ msgstr "%s ວັນລົງທະບຽນ:"
 
 #. INPUT type=text
 #: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:197
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:210
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:208
 #, fuzzy
 msgid "Search %s"
 msgstr "ຄົ້ນຫາ "
@@ -61432,7 +61460,7 @@ msgid "Save and preview routing slip"
 msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/serials/routing.tt:35
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:176
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:174
 #, fuzzy, c-format
 msgid "New routing list"
 msgstr "ວັນທີ່ສັ່ງຈ່ອງ"
@@ -61766,93 +61794,93 @@ msgstr "ລາຍການທີ່ເລືອກແລ້ວ : "
 msgid "You cannot edit this subscription"
 msgstr "ສະບັບຫລ້າສຸດທີ່ໄດ້ຮັບການຕອບຮັບ %s ໃນການສະຫມັກນີ້:"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:149
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:183
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:147
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:181
 #, fuzzy, c-format
 msgid "Issue history"
 msgstr "ປະຫວັດເຕັມ"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:159
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:157
 #, fuzzy, c-format
 msgid "Serial receive"
 msgstr "ວັນທີ່ໄດ້ຮັບ"
 
 #. %1$s:  subscription.routingedit | html 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:172
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:170
 #, fuzzy, c-format
 msgid "Edit routing list (%s)"
 msgstr "%sການແກ້ໄຂ "
 
 #. INPUT type=text
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:200
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:198
 #, fuzzy
 msgid "Search notes"
 msgstr "ຄົ້ນຫາ "
 
 #. INPUT type=text
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:202
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:200
 #, fuzzy
 msgid "Search location"
 msgstr "ຄົ້ນຫາ "
 
 #. INPUT type=text
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:203
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:201
 #, fuzzy
 msgid "Search callnumber"
 msgstr "%s ໜາຍເລກບັດ:"
 
 #. INPUT type=text
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:206
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:204
 #, fuzzy
 msgid "Search expiration date"
 msgstr "%s ວັນລົງທະບຽນ: "
 
 #. %1$s:  total | html 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:229
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:227
 #, fuzzy, c-format
 msgid "Mana subscriptions (%s found)"
 msgstr "%s ອອກຈາກການລົງລາຍຊື່"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:231
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:229
 #, fuzzy, c-format
 msgid "Mana subscriptions search"
 msgstr "%s ອອກຈາກການລົງລາຍຊື່"
 
 #. %1$s:  orig_total | html 
 #. %2$s:  total | html 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:237
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:235
 #, c-format
 msgid "The search originally produced %s results and was limited to %s."
 msgstr ""
 
 #. %1$s:  total | html 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:240
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:238
 #, fuzzy, c-format
 msgid "Serials subscriptions (%s found)"
 msgstr "%s ອອກຈາກການລົງລາຍຊື່"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:242
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:240
 #, fuzzy, c-format
 msgid "Serials subscriptions search"
 msgstr "%s ອອກຈາກການລົງລາຍຊື່"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:256
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:254
 #, fuzzy, c-format
 msgid "Mana"
 msgstr "ຈັດການໂດຍ"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:273
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:271
 #, fuzzy, c-format
 msgid "Your search returned no open subscriptions."
 msgstr "%sເພີ່ມການລົງລາຍຊື່ໃໜ່%s"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:282
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:280
 #, fuzzy, c-format
 msgid "Your search returned no closed subscriptions."
 msgstr "%sບໍໄດ້ຮັບລາຍການສັ່ງຈ່ອງໃດ.%s"
 
 #. SCRIPT
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:320
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:318
 #, fuzzy
 msgid "Are you sure you want to reopen this subscription?"
 msgstr "ທ່ານແນ່ໃຈບໍ່ທີ່ທ່ານຈະລົບລາຍການນີ້?"

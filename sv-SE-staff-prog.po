@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Koha 24.11.07.000\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-08-01 03:11+0000\n"
+"POT-Creation-Date: 2025-08-02 03:11+0000\n"
 "PO-Revision-Date: 2025-07-18 03:07+0000\n"
 "Last-Translator: plumflower <jeff_lindqvist@hotmail.com>\n"
 "Language-Team: Koha Translation Team\n"
@@ -8735,7 +8735,7 @@ msgstr "Nej"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/patron_lists/patron-lists-tab.tt:50
 #: koha-tmpl/intranet-tmpl/prog/en/modules/plugins/plugins-home.tt:210
 #: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:135
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:163
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:161
 #, c-format
 msgid "Actions "
 msgstr "Åtgärder "
@@ -9712,6 +9712,7 @@ msgid "del"
 msgstr "del"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/holds_table.inc:81
+#: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:95
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/results.tt:665
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/stockrotation.tt:55
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/holdshistory.tt:82
@@ -10554,6 +10555,17 @@ msgstr "Tillgänglig"
 #. For the first occurrence,
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:95
+#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/itemsearch.tt:251
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/article-requests.tt:74
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:669
+#: koha-tmpl/intranet-tmpl/prog/en/modules/members/readingrec.tt:135
+#, c-format
+msgid "Checked out"
+msgstr "Utlånad"
+
+#. For the first occurrence,
+#. SCRIPT
+#: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:95
 #: koha-tmpl/intranet-tmpl/prog/en/includes/item-status.inc:24
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/moredetail.tt:184
 #, c-format
@@ -10594,6 +10606,12 @@ msgstr "Reserverad för: %s"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:95
+#, fuzzy
+msgid "In bundle"
+msgstr "I paket: %s"
+
+#. SCRIPT
+#: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:95
 msgid "In bundle: %s"
 msgstr "I paket: %s"
 
@@ -10623,6 +10641,18 @@ msgstr "Länk till resurs"
 msgid "Local cover image"
 msgstr "Lokal omslagsbild"
 
+#. For the first occurrence,
+#. SCRIPT
+#: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:95
+#: koha-tmpl/intranet-tmpl/prog/en/includes/item-status.inc:14
+#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/detail.tt:1675
+#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/itemsearch.tt:33
+#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/moredetail.tt:170
+#: koha-tmpl/intranet-tmpl/prog/en/modules/tools/inventory.tt:295
+#, c-format
+msgid "Lost"
+msgstr "Förlorad"
+
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:95
 msgid "Manage bundle (%s|%s)"
@@ -10645,11 +10675,49 @@ msgstr "Hantera paket (%s|%s)"
 msgid "Not for loan"
 msgstr "Ej för utlån"
 
+#. For the first occurrence,
+#. SCRIPT
+#: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:95
+#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/results.tt:668
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/article-requests.tt:75
+#, c-format
+msgid "On hold"
+msgstr "Reserverad"
+
+#. For the first occurrence,
+#. SCRIPT
+#: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:95
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:865
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:867
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation_batch_checkouts.tt:116
+#, c-format
+msgid "On-site checkout"
+msgstr "Lån på plats"
+
+#. SCRIPT
+#: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:95
+#, fuzzy
+msgid "Recalled"
+msgstr "Återkrav"
+
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:95
 #, fuzzy
 msgid "Recalled by %s on %s"
 msgstr "återkrävd av %s den %s"
+
+#. For the first occurrence,
+#. SCRIPT
+#: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:95
+#: koha-tmpl/intranet-tmpl/prog/en/includes/item-status.inc:94
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/neworderempty.tt:504
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/orderreceive.tt:225
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/orderreceive.tt:266
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/overdue.tt:209
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/overdue.tt:210
+#, c-format
+msgid "Restricted"
+msgstr "Begränsad"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html_helpers/tables/items/catalogue_detail.inc:95
@@ -11365,15 +11433,6 @@ msgstr "Samtycke till cookie"
 msgid "Accept selected non-essential cookies"
 msgstr "Acceptera utvalda icke-nödvändiga cookies"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/item-status.inc:14
-#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/detail.tt:1675
-#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/itemsearch.tt:33
-#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/moredetail.tt:170
-#: koha-tmpl/intranet-tmpl/prog/en/modules/tools/inventory.tt:295
-#, c-format
-msgid "Lost"
-msgstr "Förlorad"
-
 #. %1$s:  checkout.date_due | $KohaDates 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/item-status.inc:26
 #, c-format
@@ -11391,16 +11450,6 @@ msgstr "Köad reservation"
 #, c-format
 msgid "Item-level hold (placed %s) for delivery at %s."
 msgstr "Reservation på exemplarnivå (lagd %s) för hämtning på %s."
-
-#: koha-tmpl/intranet-tmpl/prog/en/includes/item-status.inc:94
-#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/neworderempty.tt:504
-#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/orderreceive.tt:225
-#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/orderreceive.tt:266
-#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/overdue.tt:209
-#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/overdue.tt:210
-#, c-format
-msgid "Restricted"
-msgstr "Begränsad"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/includes/js-biblio-format.inc:1
@@ -16487,7 +16536,7 @@ msgstr "Ta emot"
 #: koha-tmpl/intranet-tmpl/prog/en/includes/serials-toolbar.inc:70
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/basketgroup.tt:336
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/invoices.tt:107
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:143
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:142
 #, c-format
 msgid "Reopen"
 msgstr "Öppna om"
@@ -24231,7 +24280,7 @@ msgstr "Ingen EDIFACT konfiguration för %s"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/invoices.tt:428
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/detail.tt:1234
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/concerns.tt:80
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:258
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:256
 #, c-format
 msgid "Open"
 msgstr "Öppna"
@@ -24239,7 +24288,7 @@ msgstr "Öppna"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/basketgroup.tt:252
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/booksellers.tt:136
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/serials_stats.tt:78
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:259
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:257
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/problem-reports.tt:109
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/problem-reports.tt:149
 #, c-format
@@ -42227,14 +42276,6 @@ msgstr "Gå till avancerad sökning"
 msgid "Availability:"
 msgstr "Tillgänglighet:"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/itemsearch.tt:251
-#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/article-requests.tt:74
-#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:669
-#: koha-tmpl/intranet-tmpl/prog/en/modules/members/readingrec.tt:135
-#, c-format
-msgid "Checked out"
-msgstr "Utlånad"
-
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/itemsearch.tt:257
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/moredetail.tt:191
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:1296
@@ -43084,12 +43125,6 @@ msgstr "%s utlånade:"
 #, c-format
 msgid "%s unavailable:"
 msgstr "%s ej tillgängliga:"
-
-#: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/results.tt:668
-#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/article-requests.tt:75
-#, c-format
-msgid "On hold"
-msgstr "Reserverad"
 
 #. %1$s:  items_loo.due_date | $KohaDates 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/results.tt:677
@@ -45634,13 +45669,6 @@ msgstr "Förkorta inte lånetiden baserat på reservationer"
 #, c-format
 msgid "On-site checkouts only. Automatic due date: "
 msgstr "Endast lån på plats. Automatiskt återlämningsdatum: "
-
-#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:865
-#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:867
-#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation_batch_checkouts.tt:116
-#, c-format
-msgid "On-site checkout"
-msgstr "Lån på plats"
 
 #. %1$s:  issue.item.biblio.title | html 
 #. %2$s:  issue.item.barcode | html 
@@ -60403,7 +60431,7 @@ msgid "Vendor search results"
 msgstr "Sökresultat leverantör"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/serials/acqui-search-result.tt:20
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:292
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:290
 #, c-format
 msgid "Your search returned no results."
 msgstr "Din sökning gav inga resultat."
@@ -60557,19 +60585,19 @@ msgstr "Sök leverantör"
 
 #. INPUT type=text
 #: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:187
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:201
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:199
 msgid "Search library"
 msgstr "Sök bibliotek"
 
 #. INPUT type=text
 #: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:188
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:199
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:197
 msgid "Search title"
 msgstr "Sök titel"
 
 #. INPUT type=text
 #: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:189
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:198
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:196
 msgid "Search ISSN"
 msgstr "Sök ISSN"
 
@@ -60605,7 +60633,7 @@ msgstr "Sök reklamationsdatum"
 
 #. INPUT type=text
 #: koha-tmpl/intranet-tmpl/prog/en/modules/serials/claims.tt:197
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:210
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:208
 msgid "Search %s"
 msgstr "Sök %s"
 
@@ -60683,7 +60711,7 @@ msgid "Save and preview routing slip"
 msgstr "Spara och förhandsgranska mottagarkvitto"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/serials/routing.tt:35
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:176
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:174
 #, c-format
 msgid "New routing list"
 msgstr "Ny mottagarlista"
@@ -61008,89 +61036,89 @@ msgstr "Redigera vald periodika"
 msgid "You cannot edit this subscription"
 msgstr "Du kan inte ändra denna prenumeration"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:149
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:183
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:147
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:181
 #, c-format
 msgid "Issue history"
 msgstr "Nummerhistorik"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:159
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:157
 #, c-format
 msgid "Serial receive"
 msgstr "Mottagning av periodika"
 
 #. %1$s:  subscription.routingedit | html 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:172
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:170
 #, c-format
 msgid "Edit routing list (%s)"
 msgstr "Redigera mottagarlista (%s)"
 
 #. INPUT type=text
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:200
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:198
 msgid "Search notes"
 msgstr "Sök anteckningar"
 
 #. INPUT type=text
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:202
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:200
 msgid "Search location"
 msgstr "Sök plats"
 
 #. INPUT type=text
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:203
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:201
 msgid "Search callnumber"
 msgstr "Sök nummer"
 
 #. INPUT type=text
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:206
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:204
 msgid "Search expiration date"
 msgstr "Sök utgångsdatum"
 
 #. %1$s:  total | html 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:229
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:227
 #, c-format
 msgid "Mana subscriptions (%s found)"
 msgstr "Manaprenumerationer (%s hittades)"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:231
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:229
 #, c-format
 msgid "Mana subscriptions search"
 msgstr "Sök Manaprenumerationer"
 
 #. %1$s:  orig_total | html 
 #. %2$s:  total | html 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:237
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:235
 #, c-format
 msgid "The search originally produced %s results and was limited to %s."
 msgstr "Sökningen resulterade i %s resultat och begränsades till %s."
 
 #. %1$s:  total | html 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:240
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:238
 #, c-format
 msgid "Serials subscriptions (%s found)"
 msgstr "Periodikaprenumerationer (%s hittades)"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:242
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:240
 #, c-format
 msgid "Serials subscriptions search"
 msgstr "Sök periodikaprenumerationer"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:256
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:254
 #, c-format
 msgid "Mana"
 msgstr "Mana"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:273
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:271
 #, c-format
 msgid "Your search returned no open subscriptions."
 msgstr "Din sökning hittade inga pågående prenumerationer."
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:282
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:280
 #, c-format
 msgid "Your search returned no closed subscriptions."
 msgstr "Din sökning hittade inga avslutade prenumerationer."
 
 #. SCRIPT
-#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:320
+#: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:318
 msgid "Are you sure you want to reopen this subscription?"
 msgstr "Är du säker på att du vill öppna denna prenumeration?"
 
