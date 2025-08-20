@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 25.05.02.000\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-07-25 03:06+0000\n"
-"PO-Revision-Date: 2025-08-19 03:05+0000\n"
+"PO-Revision-Date: 2025-08-21 03:05+0000\n"
 "Last-Translator: Rebeca Moura <rebecamoura@ibict.br>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: pt-BR\n"
@@ -47803,9 +47803,9 @@ msgstr "%s %spor %s%s %s ("
 #. %3$s:  ELSE 
 #. %4$s:  END 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/transfers_to_send.tt:70
-#, fuzzy, c-format
+#, c-format
 msgid "%sDue %s%sNot checked out%s"
-msgstr "%s %s Não está emprestado %s "
+msgstr "%sDevolução em %s%sNão emprestado%s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/transfers_to_send.tt:78
 #, c-format
@@ -47886,9 +47886,9 @@ msgstr "%s %s Recall solicitado por "
 
 #. %1$s:  reser.patron.cardnumber | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/transferstoreceive.tt:82
-#, fuzzy, c-format
+#, c-format
 msgid "Card number: %s"
-msgstr "Número do carteirinha: "
+msgstr "Número do carteirinha: %s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/transferstoreceive.tt:97
 #, c-format
@@ -47925,9 +47925,9 @@ msgstr "e localização na estante: %s"
 
 # Traduzido por Ricardo Dias Marques em 28-Mai-2009 (estava 9- Niveau pré-print o que é estranho... Passa de 8 para 9?
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/view_holdsqueue.tt:85
-#, fuzzy, c-format
+#, c-format
 msgid "Publication details"
-msgstr "Detalhes da publicação:"
+msgstr "Detalhes da publicação"
 
 #. INPUT type=text
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/view_holdsqueue.tt:97
@@ -48048,9 +48048,9 @@ msgstr "Cancelar todos"
 
 #. %1$s:  IF ( CAN_user_parameters_manage_sysprefs ) 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/waitingreserves.tt:138
-#, fuzzy, c-format
+#, c-format
 msgid "Only items that need not be transferred will be cancelled %s ("
-msgstr "Somente exemplares que não precisam ser transferidos serão cancelados (syspref TransferWhenCancelAllWaitingHolds)"
+msgstr "Somente exemplares que não precisam ser transferidos serão cancelados %s ("
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/waitingreserves.tt:140
 #, c-format
@@ -48608,34 +48608,34 @@ msgid "Delete course"
 msgstr "Excluir curso"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/course_reserves/course-details.tt:96
-#, fuzzy, c-format
+#, c-format
 msgid "Course name: "
-msgstr "Nome do curso:"
+msgstr "Nome do curso: "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/course_reserves/course-details.tt:103
-#, fuzzy, c-format
+#, c-format
 msgid "Department: "
-msgstr "Departamento:"
+msgstr "Departamento: "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/course_reserves/course-details.tt:104
-#, fuzzy, c-format
+#, c-format
 msgid "Course number: "
-msgstr "Número do curso:"
+msgstr "Número do curso: "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/course_reserves/course-details.tt:107
-#, fuzzy, c-format
+#, c-format
 msgid "Section: "
-msgstr "Seção:"
+msgstr "Seção: "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/course_reserves/course-details.tt:113
-#, fuzzy, c-format
+#, c-format
 msgid "Instructors: "
-msgstr "Instrutores:"
+msgstr "Instrutores: "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/course_reserves/course-details.tt:125
-#, fuzzy, c-format
+#, c-format
 msgid "Staff note: "
-msgstr "Nota interna:"
+msgstr "Nota interna: "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/course_reserves/course-details.tt:130
 #: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-batchedit.tt:129
@@ -48644,9 +48644,9 @@ msgid "Public note: "
 msgstr "Nota pública: "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/course_reserves/course-details.tt:132
-#, fuzzy, c-format
+#, c-format
 msgid "Student count: "
-msgstr "Contagem de estudantes"
+msgstr "Contagem de estudantes: "
 
 #. %1$s:  IF course.enabled == 'yes' 
 #. %2$s:  ELSE 
@@ -48943,15 +48943,15 @@ msgstr "Confirme o pedido %s"
 
 #. %1$s:  request.id_prefix _ request.illrequest_id | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/ill/ill-requests.tt:49
-#, fuzzy, c-format
+#, c-format
 msgid "Delete request %s"
-msgstr "Apagar solicitação"
+msgstr "Apagar solicitação %s"
 
 #. %1$s:  request.id_prefix _ request.illrequest_id | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/ill/ill-requests.tt:51
-#, fuzzy, c-format
+#, c-format
 msgid "Place request %s with partners"
-msgstr "Fazer solicitação com bibliotecas parceiras"
+msgstr "Fazer solicitação %s com bibliotecas parceiras"
 
 #. %1$s:  request.id_prefix _ request.illrequest_id | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/ill/ill-requests.tt:53
@@ -48961,9 +48961,9 @@ msgstr "Editar metadados do item para a solicitação %s"
 
 #. %1$s:  request.id_prefix _ request.illrequest_id | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/ill/ill-requests.tt:55
-#, fuzzy, c-format
+#, c-format
 msgid "Edit request %s"
-msgstr "Editar pedido "
+msgstr "Editar requisição %s"
 
 #. %1$s:  request.id_prefix _ request.illrequest_id | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/ill/ill-requests.tt:57
@@ -61075,7 +61075,7 @@ msgstr "Selecionar um aviso e os usuários da lista de circulação para que sej
 #: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-add.tt:204
 #, c-format
 msgid "To notify patrons of new serial issues, you must "
-msgstr "Para avisar os usuários sobre a chegada de novos exemplares, você precisa "
+msgstr "Para avisar os usuários sobre a chegada de novos fascículos de periódicos, você precisa "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/serials/subscription-add.tt:204
 #, c-format
@@ -64065,7 +64065,7 @@ msgstr "Exportar registros"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/csv-profiles.tt:144
 #, c-format
 msgid "Late serial issues claims"
-msgstr "Reivindicações de problemas em seriados atrasados"
+msgstr "Reivindicações de fascículos de periódicos atrasados"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/csv-profiles.tt:146
 #, c-format
@@ -64181,7 +64181,7 @@ msgstr "Exemplo: Nome=subscription.name|Título=subscription.title|Número da ed
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/csv-profiles.tt:277
 #, c-format
 msgid "For late issues claims you can use data from following tables: serial, subscription, biblio, biblioitems and aqbookseller."
-msgstr "Para reivindicações de atrasos, você pode usar dados das seguintes tabelas: serial, subscription, biblio, biblioitems and aqbookseller."
+msgstr "Para reivindicações de atrasos, você pode usar dados das seguintes tabelas: serial, subscription, biblio, biblioitems e aqbookseller."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/csv-profiles.tt:278
 #, c-format
