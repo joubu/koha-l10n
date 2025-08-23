@@ -3157,7 +3157,7 @@ msgstr "Selvbetjent utlån"
 # Circulation
 # Circulation > Self check-in module
 #, fuzzy
-msgid "circulation.pref Self check-out module"
+msgid "circulation.pref Self-checkout module"
 msgstr "Selvbetjent utlån"
 
 # Circulation
@@ -3202,9 +3202,11 @@ msgstr "Ikke krev"
 msgid "circulation.pref#AllFinesNeedOverride# Require"
 msgstr "Krev"
 
-# Circulation > Checkout policy > AllFinesNeedOverride
-msgid "circulation.pref#AllFinesNeedOverride# staff to manually override all fines, even fines less than set in the <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=noissuescharge\">noissuescharge</a> system preference. Enabling this system preference will block all checkouts for patrons with fines both via the web-based self checkout system and via SIP."
-msgstr ""
+# Circulation > Checkout policy > AllowFineOverride
+# Circulation > Checkout Policy
+#, fuzzy
+msgid "circulation.pref#AllFinesNeedOverride# staff to manually override all fines, even fines less than set in the <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=noissuescharge\">noissuescharge</a> system preference. Enabling this system preference will block all checkouts for patrons with fines both via the web-based self-checkout system and via SIP."
+msgstr "at ansatte kan overstyre og låne ut eksemplarer til lånere som har mer i gebyrer enn det som er oppgitt i <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=noissuescharge\">noissuescharge</a>-innstillingen. "
 
 # Circulation > Interface > AllowAllMessageDeletion
 # Circulation > Interface
@@ -3340,7 +3342,8 @@ msgstr "Ikke tillat"
 
 # Circulation > Checkout policy > AllowItemsOnHoldCheckoutSCO
 # Circulation > Checkout policy
-msgid "circulation.pref#AllowItemsOnHoldCheckoutSCO# checkouts of items reserved to someone else in the SCO module. If allowed do not generate RESERVE_WAITING and RESERVED warning. This allows self checkouts for those items."
+#, fuzzy
+msgid "circulation.pref#AllowItemsOnHoldCheckoutSCO# checkouts of items reserved to someone else in the SCO module. If allowed do not generate RESERVE_WAITING and RESERVED warning. This allows self-checkouts for those items."
 msgstr "utlån av eksemplarer som er reservert av andre i SCO-modulen. Hvis dette tillates, vil advarslene RESERVE_WAITING og RESERVED ikke bli generert. Dette gjør det mulig å låne disse eksemplarene via selvbetjent utlån."
 
 # Circulation > Checkout policy > AllowItemsOnHoldCheckoutSIP
@@ -3362,7 +3365,7 @@ msgid "circulation.pref#AllowItemsOnHoldCheckoutSIP# If allowed do not generate 
 msgstr "Tillat"
 
 # Circulation > Checkout policy > AllowItemsOnHoldCheckoutSIP
-msgid "circulation.pref#AllowItemsOnHoldCheckoutSIP# This allows self checkouts for those items. If using the holds queue items with pending holds will be marked as \"unavailable\" if this set to \"Don't allow\"."
+msgid "circulation.pref#AllowItemsOnHoldCheckoutSIP# This allows self-checkouts for those items. If using the holds queue items with pending holds will be marked as \"unavailable\" if this set to \"Don't allow\"."
 msgstr ""
 
 # Circulation > Checkout policy > AllowItemsOnHoldCheckoutSIP
@@ -3392,7 +3395,7 @@ msgstr "Tillat"
 # Circulation > Checkout policy > AllowItemsOnHoldCheckoutSIP
 # Circulation > Checkout policy
 #, fuzzy
-msgid "circulation.pref#AllowItemsOnLoanCheckoutSIP# This allows self checkouts for those items."
+msgid "circulation.pref#AllowItemsOnLoanCheckoutSIP# This allows self-checkouts for those items."
 msgstr "Tillat"
 
 # Circulation > Checkout policy > AllowItemsOnHoldCheckoutSIP
@@ -3898,7 +3901,7 @@ msgstr "og dette passordet"
 # Circulation > Self check-out module > AutoSelfCheckAllowed
 # Circulation > Self Checkout
 #, fuzzy
-msgid "circulation.pref#AutoSelfCheckAllowed# the web-based self checkout system to automatically log in with this staff login"
+msgid "circulation.pref#AutoSelfCheckAllowed# the web-based self-checkout system to automatically log in with this staff login"
 msgstr "det nettbaserte selvbetjeningssystemet for utlån å logge seg på automatisk med denne ansattes pålogging"
 
 # Circulation > Interface > AutoSwitchPatron
@@ -6066,13 +6069,13 @@ msgstr "Ikke tillat"
 # Circulation > Self check-out module > SCOAllowCheckin
 # Circulation > Self Checkout
 #, fuzzy
-msgid "circulation.pref#SCOAllowCheckin# patrons to return items through web-based self checkout system."
+msgid "circulation.pref#SCOAllowCheckin# patrons to return items through web-based self-checkout system."
 msgstr "at lånere leverer tilbake eksemplarer gjennom det nettbaserte selvbetjeningssystemet for utlån."
 
 # Circulation > Batch checkout > BatchCheckoutsValidCategories
 # Circulation > Batch checkout
 #, fuzzy
-msgid "circulation.pref#SCOBatchCheckoutsValidCategories# Patron categories allowed to check out in a batch while logged into the self checkout system:"
+msgid "circulation.pref#SCOBatchCheckoutsValidCategories# Patron categories allowed to check out in a batch while logged into the self-checkout system:"
 msgstr "Lånerkategorier som kan utføre et partiutlån"
 
 # Circulation > Interface > ShowAllCheckins
@@ -6090,17 +6093,19 @@ msgstr "Tillat"
 # Circulation > Self check-out module > ShowPatronImageInWebBasedSelfCheck
 # Circulation > Self check-out module
 #, fuzzy
-msgid "circulation.pref#SCOLoadCheckoutsByDefault# the patron's list of current checkouts by default when they log in to the self checkout module."
+msgid "circulation.pref#SCOLoadCheckoutsByDefault# the patron's list of current checkouts by default when they log in to the self-checkout module."
 msgstr "lånernes bilde (om et slikt bilde er lagt til) når de bruker den nettbaserte selvbetjeningen for utlån."
 
 # Circulation > Self check-out module > SCOUserCSS
 # Circulation > Self check-out module
-msgid "circulation.pref#SCOUserCSS# Include the following CSS on all pages in the web-based self checkout:"
+#, fuzzy
+msgid "circulation.pref#SCOUserCSS# Include the following CSS on all pages in the web-based self-checkout:"
 msgstr "Inkluder følgende CSS på alle sider i det nettbaserte selvbetjente utlånet:"
 
 # Circulation > Self check-out module > SCOUserJS
 # Circulation > Self check-out module
-msgid "circulation.pref#SCOUserJS# Include the following JavaScript on all pages in the web-based self checkout:"
+#, fuzzy
+msgid "circulation.pref#SCOUserJS# Include the following JavaScript on all pages in the web-based self-checkout:"
 msgstr "Inkluder følgende JavaScript på alle sider i det nettbaserte selvbetjente utlånet:"
 
 # Circulation > Interface > AllowAllMessageDeletion
@@ -6240,12 +6245,13 @@ msgstr "Vis"
 # Circulation > Self check-out module > SelfCheckReceiptPrompt
 # Circulation > Self Checkout
 #, fuzzy
-msgid "circulation.pref#SelfCheckReceiptPrompt# the print receipt popup dialog when self checkout is finished."
+msgid "circulation.pref#SelfCheckReceiptPrompt# the print receipt popup dialog when self-checkout is finished."
 msgstr "popup-dialogboksen for utskrift av kvittering når selvbetjent utlån avsluttes"
 
 # Circulation > Self check-out module > SelfCheckTimeout
 # Circulation > Self check-out module
-msgid "circulation.pref#SelfCheckTimeout# Time out the current patron's web-based self checkout system login after"
+#, fuzzy
+msgid "circulation.pref#SelfCheckTimeout# Time out the current patron's web-based self-checkout system login after"
 msgstr "La den aktuelle lånerens pålogging i det nettbaserte selvbetjeningssystemet for utlån gå ut på tid etter"
 
 # Circulation > Self check-out module > SelfCheckTimeout
@@ -6260,7 +6266,7 @@ msgstr ""
 # Circulation > Self check-out module > SelfCheckoutByLogin
 # Circulation > Self Checkout
 #, fuzzy
-msgid "circulation.pref#SelfCheckoutByLogin# Have patrons log into the web-based self checkout system with their"
+msgid "circulation.pref#SelfCheckoutByLogin# Have patrons log into the web-based self-checkout system with their"
 msgstr "La lånerne logge på det nettbaserte selvbetjeningssystemet for utlån ved hjelp av"
 
 # Circulation > Self check-out module > SelfCheckoutByLogin
@@ -6303,7 +6309,8 @@ msgstr "Vis"
 
 # Circulation > Self check-out module > ShowPatronImageInWebBasedSelfCheck
 # Circulation > Self check-out module
-msgid "circulation.pref#ShowPatronImageInWebBasedSelfCheck# the patron's picture (if one has been added) when they use the web-based self checkout."
+#, fuzzy
+msgid "circulation.pref#ShowPatronImageInWebBasedSelfCheck# the patron's picture (if one has been added) when they use the web-based self-checkout."
 msgstr "lånernes bilde (om et slikt bilde er lagt til) når de bruker den nettbaserte selvbetjeningen for utlån."
 
 # Circulation > Item bundles > BundleNotLoanValue
@@ -6996,7 +7003,7 @@ msgstr "Aktiver"
 # Circulation > Self check-out module > WebBasedSelfCheck
 # Circulation > Self Checkout
 #, fuzzy
-msgid "circulation.pref#WebBasedSelfCheck# the web-based self checkout system (available at: /cgi-bin/koha/sco/sco-main.pl)."
+msgid "circulation.pref#WebBasedSelfCheck# the web-based self-checkout system (available at: /cgi-bin/koha/sco/sco-main.pl)."
 msgstr "det nettbaserte selvbetjeningssystemet for utlån. (Tilgjengelig på: /cgi-bin/koha/sco/sco-main.pl)"
 
 # Circulation > Fines Policy > WhenLostChargeReplacementFee
@@ -13751,7 +13758,7 @@ msgstr "et sterkt passord for ansatte og lånere"
 # Patrons > Membership expiry > MembershipExpiryDaysNotice
 # Circulation > Checkout policy
 #, fuzzy
-msgid "patrons.pref#RestrictPatronsWithFailedNotices# <br><strong>NOTE:</strong> This system preference requires the <code>misc/cronjobs/restrict_patrons_with_failed_notices.pl</code> cronjob. Ask your system administrator to schedule it."
+msgid "patrons.pref#RestrictPatronsWithFailedNotices# <br><strong>NOTE:</strong> This system preference requires the <code>misc/cronjobs/restrict_patrons_with_failed_notices.pl</code> cronjob. Ask your system administrator to schedule it. When run, the cronjob restricts any patron with a failed email or SMS message in the preceding 7 days."
 msgstr "<br><strong>NB:</strong> Denne innstillingen forutsetter at cronjobben <code>misc/cronjobs/membership_expiry.pl</code> kjører. Be systemadministratoren din om å sette den opp. "
 
 # Patrons > General > patronimages
@@ -14145,10 +14152,14 @@ msgstr ","
 msgid "searching.pref#AuthorLinkSortBy# ."
 msgstr ","
 
+# Searching > Results display > AuthorLinkSortBy
+msgid "searching.pref#AuthorLinkSortBy# <br /><strong>NOTE:</strong> If you are using custom XSLT you need to make sure the system preference check is implemented."
+msgstr ""
+
 # Searching > Results display > defaultSortField
 # Searching > Results Display
 #, fuzzy
-msgid "searching.pref#AuthorLinkSortBy# By default, sort search results from author links in MARC21 detail pages and result lists by"
+msgid "searching.pref#AuthorLinkSortBy# By default, sort search results from author links in detail pages and result lists by"
 msgstr "Sorter som standard søkeresultater i ansattklienten etter"
 
 # Searching > Results display > defaultSortField

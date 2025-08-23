@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Koha 25.05.02.000\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-07-25 03:06+0000\n"
+"POT-Creation-Date: 2025-08-23 03:06+0000\n"
 "PO-Revision-Date: 2025-08-15 03:04+0000\n"
 "Last-Translator: Ronald Wijlens <r.j.wijlens@saxion.nl>\n"
 "Language-Team: Koha Translation Team\n"
@@ -1640,8 +1640,8 @@ msgstr "Zelfuitleen"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:115
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/modals/checkout.inc:6
-#, c-format
-msgid "Self checkout"
+#, fuzzy, c-format
+msgid "Self-checkout"
 msgstr "Zelfuitleen"
 
 #. %1$s:  INCLUDE 'patron-title.inc' patron = logged_in_user no_html = 1 
@@ -7110,7 +7110,7 @@ msgstr "Vraag om een afboeking"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-discharge.tt:60
 #, fuzzy, c-format
-msgid "There was an error during the discharge process "
+msgid "There was an error during the discharge process"
 msgstr "Er was een probleem met het versturen van de mand."
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-discharge.tt:63
@@ -7120,14 +7120,19 @@ msgstr "Je kunt geen openbare lijst delen."
 
 #. %1$s:  discharge_problems.checkouts | html 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-discharge.tt:66
-#, c-format
-msgid "You have %s item(s) checked out. Please return your checked out items before reapplying. "
-msgstr ""
+#, fuzzy, c-format
+msgid "You have %s items checked out. Please return them before reapplying."
+msgstr "Er kan geen afboeking gedaan worden, je hebt nog geleende exemplaren. Breng alle exemplaren terug voordat een afboeking wordt aangevraagd."
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-discharge.tt:68
+#, fuzzy, c-format
+msgid "You currently have an item checked out. Please return it before reapplying."
+msgstr "Er kan geen afboeking gedaan worden, je hebt nog geleende exemplaren. Breng alle exemplaren terug voordat een afboeking wordt aangevraagd."
 
 #. %1$s:  discharge_problems.debt | $Price 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-discharge.tt:70
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-discharge.tt:72
 #, c-format
-msgid "You have unpaid charges of %s. Please pay your charges before reapplying. "
+msgid "You have unpaid charges of %s. Please pay them before reapplying."
 msgstr ""
 
 #. %1$s:  IF ( LibraryNameTitle ) 
@@ -10656,7 +10661,7 @@ msgid "You searched %sfor '%s'%s%swith limit(s): '%s'%s"
 msgstr "Gezocht %s naar '%s'%s%s met als beperking(en): '%s'%s"
 
 #. %1$s:  ms_value | html 
-#. %2$s:  IF ( pages > 1) 
+#. %2$s:  IF ( pages && pages > 1) 
 #. %3$s:  current_page_number | html 
 #. %4$s:  pages | html 
 #. %5$s:  END 
@@ -13691,17 +13696,17 @@ msgstr "Bij elke stap, kan de 'Annuleer'-knop gebruikt worden om de gescande bar
 #. %4$s:  END 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/help.tt:9
 #, fuzzy, c-format
-msgid "Self checkout help &rsaquo; %s%s%sKoha%s"
+msgid "Self-checkout help &rsaquo; %s%s%sKoha%s"
 msgstr "Zelfservice uitleen help &rsaquo; %s%s%sKoha %s"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/help.tt:55
-#, c-format
-msgid "Self checkout help"
+#, fuzzy, c-format
+msgid "Self-checkout help"
 msgstr "Zelfservice uitleen help"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/help.tt:62
-#, c-format
-msgid "If this is your first time using the self checkout system, or if the system is not behaving as expected, you may want to refer to this guide to get yourself started."
+#, fuzzy, c-format
+msgid "If this is your first time using the self-checkout system, or if the system is not behaving as expected, you may want to refer to this guide to get yourself started."
 msgstr "Als dit de eerste keer is dat je het zelfservicesysteem gebruikt, of het systeem reageert niet zoals verwacht, kun je beginnen met het nalezen van deze handleiding."
 
 #. %1$s:  IF ( SelfCheckoutByLogin ) 
@@ -13751,7 +13756,7 @@ msgstr "Terugkeren naar de zelfservice"
 #. %5$s:  END 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/printslip.tt:5
 #, fuzzy, c-format
-msgid "Print receipt for %s &rsaquo; Self checkout &rsaquo; %s%s%sKoha%s"
+msgid "Print receipt for %s &rsaquo; Self-checkout &rsaquo; %s%s%sKoha%s"
 msgstr "Print bon voor %s &rsaquo; uitleen via zelfservice &rsaquo; %s%s%sKoha %s"
 
 #. %1$s:  IF ( LibraryNameTitle ) 
@@ -13760,7 +13765,7 @@ msgstr "Print bon voor %s &rsaquo; uitleen via zelfservice &rsaquo; %s%s%sKoha %
 #. %4$s:  END 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:13
 #, fuzzy, c-format
-msgid "Self checkout &rsaquo; %s%s%sKoha%s"
+msgid "Self-checkout &rsaquo; %s%s%sKoha%s"
 msgstr "Zelfservice uitlenen &rsaquo; %s%s%sKoha %s"
 
 #. For the first occurrence,
@@ -13768,8 +13773,8 @@ msgstr "Zelfservice uitlenen &rsaquo; %s%s%sKoha %s"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:75
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:305
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:386
-#, c-format
-msgid "%s Self checkout system"
+#, fuzzy, c-format
+msgid "%s Self-checkout system"
 msgstr "%s Zelfservicesysteem"
 
 #. %1$s:  borrowername | html 
@@ -14874,10 +14879,6 @@ msgstr "000 "
 
 #~ msgid "Yes, delete from list"
 #~ msgstr "Ja, verwijder uit de lijst"
-
-#, c-format
-#~ msgid "You cannot be discharged, you have checked out items. Please return items before asking for a discharge."
-#~ msgstr "Er kan geen afboeking gedaan worden, je hebt nog geleende exemplaren. Breng alle exemplaren terug voordat een afboeking wordt aangevraagd."
 
 #, c-format
 #~ msgid "You do not have permission to transfer ownership of this list."

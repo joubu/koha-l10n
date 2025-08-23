@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Koha 25.05.02.000\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-07-25 03:06+0000\n"
+"POT-Creation-Date: 2025-08-23 03:06+0000\n"
 "PO-Revision-Date: 2025-08-09 03:05+0000\n"
 "Last-Translator: Илиян Дамянов <aioiliyan@gmail.com>\n"
 "Language-Team: Koha Translation Team\n"
@@ -1639,8 +1639,8 @@ msgstr "Самостоятелно заемане"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:115
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/modals/checkout.inc:6
-#, c-format
-msgid "Self checkout"
+#, fuzzy, c-format
+msgid "Self-checkout"
 msgstr "Самостоятелно заемане"
 
 #. %1$s:  INCLUDE 'patron-title.inc' patron = logged_in_user no_html = 1 
@@ -7102,8 +7102,8 @@ msgid "Ask for a discharge"
 msgstr "Поискайте помощ"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-discharge.tt:60
-#, c-format
-msgid "There was an error during the discharge process "
+#, fuzzy, c-format
+msgid "There was an error during the discharge process"
 msgstr "При изпращането на количката за книги възникна грешка. "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-discharge.tt:63
@@ -7113,14 +7113,19 @@ msgstr "Не можете да бъдете освободен, защото: "
 
 #. %1$s:  discharge_problems.checkouts | html 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-discharge.tt:66
-#, c-format
-msgid "You have %s item(s) checked out. Please return your checked out items before reapplying. "
+#, fuzzy, c-format
+msgid "You have %s items checked out. Please return them before reapplying."
+msgstr "Имате %s зает(и) екземпляр(и). Моля, върнете вашите заети екземпляри, преди да заемате отново. "
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-discharge.tt:68
+#, fuzzy, c-format
+msgid "You currently have an item checked out. Please return it before reapplying."
 msgstr "Имате %s зает(и) екземпляр(и). Моля, върнете вашите заети екземпляри, преди да заемате отново. "
 
 #. %1$s:  discharge_problems.debt | $Price 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-discharge.tt:70
-#, c-format
-msgid "You have unpaid charges of %s. Please pay your charges before reapplying. "
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-discharge.tt:72
+#, fuzzy, c-format
+msgid "You have unpaid charges of %s. Please pay them before reapplying."
 msgstr "Имате неплатени такси от %s. Моля, платете таксите си. "
 
 #. %1$s:  IF ( LibraryNameTitle ) 
@@ -10646,7 +10651,7 @@ msgid "You searched %sfor '%s'%s%swith limit(s): '%s'%s"
 msgstr "Търсихте %sза '%s'%s%sс ограничение(я): '%s'%s"
 
 #. %1$s:  ms_value | html 
-#. %2$s:  IF ( pages > 1) 
+#. %2$s:  IF ( pages && pages > 1) 
 #. %3$s:  current_page_number | html 
 #. %4$s:  pages | html 
 #. %5$s:  END 
@@ -13679,18 +13684,18 @@ msgstr "На всяка стъпка натискането на бутона '�
 #. %3$s:  ELSE 
 #. %4$s:  END 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/help.tt:9
-#, c-format
-msgid "Self checkout help &rsaquo; %s%s%sKoha%s"
+#, fuzzy, c-format
+msgid "Self-checkout help &rsaquo; %s%s%sKoha%s"
 msgstr "Помощ при самостоятелно заемане &rsaquo; %s%s%sKoha%s"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/help.tt:55
-#, c-format
-msgid "Self checkout help"
+#, fuzzy, c-format
+msgid "Self-checkout help"
 msgstr "Помощ при самостоятелно заемане"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/help.tt:62
-#, c-format
-msgid "If this is your first time using the self checkout system, or if the system is not behaving as expected, you may want to refer to this guide to get yourself started."
+#, fuzzy, c-format
+msgid "If this is your first time using the self-checkout system, or if the system is not behaving as expected, you may want to refer to this guide to get yourself started."
 msgstr "Ако за първи път използвате системата за самоуправление, или ако системата не се държи според очакванията Ви, може да се обърнете към това ръководство за помощ."
 
 #. %1$s:  IF ( SelfCheckoutByLogin ) 
@@ -13739,8 +13744,8 @@ msgstr "Назад"
 #. %4$s:  ELSE 
 #. %5$s:  END 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/printslip.tt:5
-#, c-format
-msgid "Print receipt for %s &rsaquo; Self checkout &rsaquo; %s%s%sKoha%s"
+#, fuzzy, c-format
+msgid "Print receipt for %s &rsaquo; Self-checkout &rsaquo; %s%s%sKoha%s"
 msgstr "Отпечатване на разписка за %s &rsaquo; Самостоятелно заемане &rsaquo; %s%s%sKoha%s"
 
 #. %1$s:  IF ( LibraryNameTitle ) 
@@ -13748,8 +13753,8 @@ msgstr "Отпечатване на разписка за %s &rsaquo; Самос
 #. %3$s:  ELSE 
 #. %4$s:  END 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:13
-#, c-format
-msgid "Self checkout &rsaquo; %s%s%sKoha%s"
+#, fuzzy, c-format
+msgid "Self-checkout &rsaquo; %s%s%sKoha%s"
 msgstr "Самостоятелно заемане &rsaquo; %s%s%sKoha%s"
 
 #. For the first occurrence,
@@ -13757,8 +13762,8 @@ msgstr "Самостоятелно заемане &rsaquo; %s%s%sKoha%s"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:75
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:305
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:386
-#, c-format
-msgid "%s Self checkout system"
+#, fuzzy, c-format
+msgid "%s Self-checkout system"
 msgstr "%s Система за самообслужване"
 
 #. %1$s:  borrowername | html 

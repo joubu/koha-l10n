@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Koha 25.05.02.000\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-07-25 03:06+0000\n"
+"POT-Creation-Date: 2025-08-23 03:06+0000\n"
 "PO-Revision-Date: 2025-07-08 03:06+0000\n"
 "Last-Translator: Frank Chou <frank@sris.com.tw>\n"
 "Language-Team: Koha Translation Team\n"
@@ -1639,8 +1639,8 @@ msgstr "自助借出系統"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:115
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/modals/checkout.inc:6
-#, c-format
-msgid "Self checkout"
+#, fuzzy, c-format
+msgid "Self-checkout"
 msgstr "自助借出系統"
 
 #. %1$s:  INCLUDE 'patron-title.inc' patron = logged_in_user no_html = 1 
@@ -7103,7 +7103,7 @@ msgstr "要求離館除籍"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-discharge.tt:60
 #, fuzzy, c-format
-msgid "There was an error during the discharge process "
+msgid "There was an error during the discharge process"
 msgstr "送至此書目清單有問題。"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-discharge.tt:63
@@ -7113,14 +7113,19 @@ msgstr "您不能共享公共虛擬書架。"
 
 #. %1$s:  discharge_problems.checkouts | html 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-discharge.tt:66
-#, c-format
-msgid "You have %s item(s) checked out. Please return your checked out items before reapplying. "
-msgstr ""
+#, fuzzy, c-format
+msgid "You have %s items checked out. Please return them before reapplying."
+msgstr "不能退館除籍，還有未還館藏。請先還入館藏再辦理退館除籍手續。"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-discharge.tt:68
+#, fuzzy, c-format
+msgid "You currently have an item checked out. Please return it before reapplying."
+msgstr "不能退館除籍，還有未還館藏。請先還入館藏再辦理退館除籍手續。"
 
 #. %1$s:  discharge_problems.debt | $Price 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-discharge.tt:70
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-discharge.tt:72
 #, c-format
-msgid "You have unpaid charges of %s. Please pay your charges before reapplying. "
+msgid "You have unpaid charges of %s. Please pay them before reapplying."
 msgstr ""
 
 #. %1$s:  IF ( LibraryNameTitle ) 
@@ -10647,7 +10652,7 @@ msgid "You searched %sfor '%s'%s%swith limit(s): '%s'%s"
 msgstr "您在 %s中搜尋了 '%s'%s%s限制為: '%s'%s"
 
 #. %1$s:  ms_value | html 
-#. %2$s:  IF ( pages > 1) 
+#. %2$s:  IF ( pages && pages > 1) 
 #. %3$s:  current_page_number | html 
 #. %4$s:  pages | html 
 #. %5$s:  END 
@@ -13680,18 +13685,18 @@ msgstr "任何時候，按下 '取消' 鈕將刪除剛讀入的條碼並重新�
 #. %3$s:  ELSE 
 #. %4$s:  END 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/help.tt:9
-#, c-format
-msgid "Self checkout help &rsaquo; %s%s%sKoha%s"
+#, fuzzy, c-format
+msgid "Self-checkout help &rsaquo; %s%s%sKoha%s"
 msgstr "自助借出幫助 &rsaquo; %s%s%sKoha %s"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/help.tt:55
-#, c-format
-msgid "Self checkout help"
+#, fuzzy, c-format
+msgid "Self-checkout help"
 msgstr "自助借出系統說明"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/help.tt:62
-#, c-format
-msgid "If this is your first time using the self checkout system, or if the system is not behaving as expected, you may want to refer to this guide to get yourself started."
+#, fuzzy, c-format
+msgid "If this is your first time using the self-checkout system, or if the system is not behaving as expected, you may want to refer to this guide to get yourself started."
 msgstr "第一次使用自助借出系統，或操作不順手，可參考此手冊。"
 
 #. %1$s:  IF ( SelfCheckoutByLogin ) 
@@ -13740,8 +13745,8 @@ msgstr "返回自助借出"
 #. %4$s:  ELSE 
 #. %5$s:  END 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/printslip.tt:5
-#, c-format
-msgid "Print receipt for %s &rsaquo; Self checkout &rsaquo; %s%s%sKoha%s"
+#, fuzzy, c-format
+msgid "Print receipt for %s &rsaquo; Self-checkout &rsaquo; %s%s%sKoha%s"
 msgstr "列印收據給 %s &rsaquo; 自助借出 &rsaquo; %s%s%sKoha %s"
 
 #. %1$s:  IF ( LibraryNameTitle ) 
@@ -13749,8 +13754,8 @@ msgstr "列印收據給 %s &rsaquo; 自助借出 &rsaquo; %s%s%sKoha %s"
 #. %3$s:  ELSE 
 #. %4$s:  END 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:13
-#, c-format
-msgid "Self checkout &rsaquo; %s%s%sKoha%s"
+#, fuzzy, c-format
+msgid "Self-checkout &rsaquo; %s%s%sKoha%s"
 msgstr "自助借出 &rsaquo; %s%s%sKoha%s"
 
 #. For the first occurrence,
@@ -13758,8 +13763,8 @@ msgstr "自助借出 &rsaquo; %s%s%sKoha%s"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:75
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:305
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:386
-#, c-format
-msgid "%s Self checkout system"
+#, fuzzy, c-format
+msgid "%s Self-checkout system"
 msgstr "%s 自助借出系統"
 
 #. %1$s:  borrowername | html 
@@ -14860,10 +14865,6 @@ msgstr "000 "
 #, fuzzy
 #~ msgid "Yes, delete from list"
 #~ msgstr "是的，刪除"
-
-#, c-format
-#~ msgid "You cannot be discharged, you have checked out items. Please return items before asking for a discharge."
-#~ msgstr "不能退館除籍，還有未還館藏。請先還入館藏再辦理退館除籍手續。"
 
 #, c-format
 #~ msgid "You do not have permission to transfer ownership of this list."
