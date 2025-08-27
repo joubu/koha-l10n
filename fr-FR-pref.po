@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 25.06.00.011\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:13-0300\n"
-"PO-Revision-Date: 2025-08-21 03:00+0000\n"
+"PO-Revision-Date: 2025-08-28 03:00+0000\n"
 "Last-Translator: grenier <aurelie.grenier@orleans-metropole.fr>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: fr-FR\n"
@@ -3155,7 +3155,7 @@ msgstr "Ne pas autoriser"
 # Circulation > Checkout policy > AllowItemsOnHoldCheckoutSCO
 # Circulation > Checkout policy
 msgid "circulation.pref#AllowItemsOnHoldCheckoutSCO# checkouts of items reserved to someone else in the SCO module. If allowed do not generate RESERVE_WAITING and RESERVED warning. This allows self-checkouts for those items."
-msgstr "Prêts des exemplaires réservés par quelqu'un d'autre dans le module SCO. Si c'est autorisé cela ne génère pas l'alerte RESERVE_WAITING and RESERVED.Cela permet le prêt en libre service de ces exemplaires."
+msgstr "prêts des exemplaires réservés par quelqu'un d'autre dans le module SCO. Si c'est autorisé, cela ne génère pas l'alerte RESERVE_WAITING et RESERVED. Cela permet le prêt en libre service de ces exemplaires."
 
 # Circulation > Checkout policy > AllowItemsOnHoldCheckoutSIP
 # Circulation > Checkout policy
@@ -3175,7 +3175,7 @@ msgstr "S'ils sont autorisés, ne pas générer les notifications RESERVED."
 # Circulation > Checkout policy > AllowItemsOnHoldCheckoutSIP
 # Circulation > Checkout policy
 msgid "circulation.pref#AllowItemsOnHoldCheckoutSIP# This allows self-checkouts for those items. If using the holds queue items with pending holds will be marked as \"unavailable\" if this set to \"Don't allow\"."
-msgstr "Ceci autorise le prêt en libre service de ces exemplaires. Si la file d'attente des réservations est d'usage, les exemplaires en attente seront signalés comme \"Non disponible\" quand le paramétrage est sur \"Ne pas autoriser\"."
+msgstr "Ceci autorise le prêt en libre service de ces exemplaires. Si la file d'attente des réservations est utilisée, les exemplaires en attente seront signalés comme \"Non disponible\" quand le paramétrage est sur \"Ne pas autoriser\"."
 
 # Circulation > Checkout policy > AllowItemsOnHoldCheckoutSIP
 # Circulation > Checkout policy
@@ -3646,7 +3646,7 @@ msgstr "et ce mot de passe"
 # Circulation > Self check-out module > AutoSelfCheckAllowed
 # Circulation > Self check-out module
 msgid "circulation.pref#AutoSelfCheckAllowed# the web-based self-checkout system to automatically log in with this staff login"
-msgstr "le système de prêt en libre service en ligne à se connecter avec cet identifiant professionnel"
+msgstr "le système de prêt en libre service en ligne à se connecter automatiquement avec cet identifiant professionnel"
 
 # Circulation > Interface > AutoSwitchPatron
 # Circulation > Interface
@@ -5826,7 +5826,7 @@ msgstr "Montrer"
 # Circulation > Self check-out module > ShowPatronImageInWebBasedSelfCheck
 # Circulation > Self check-out module
 msgid "circulation.pref#ShowPatronImageInWebBasedSelfCheck# the patron's picture (if one has been added) when they use the web-based self-checkout."
-msgstr "la photo de l'adhérent quand il utilise le prêt en libre service en ligne."
+msgstr "la photo de l'adhérent (s'il y en a une) quand il utilise le prêt en libre service en ligne."
 
 # Circulation > Item bundles > BundleNotLoanValue
 msgid "circulation.pref#SkipHoldTrapOnNotForLoanValue# (list of <a href='/cgi-bin/koha/admin/authorised_values.pl?searchfield=NOT_LOAN'>not for loan</a> authorized values separated with a pipe '|')"
@@ -6474,7 +6474,7 @@ msgstr "Activer"
 # Circulation > Self check-out module > WebBasedSelfCheck
 # Circulation > Self check-out module
 msgid "circulation.pref#WebBasedSelfCheck# the web-based self-checkout system (available at: /cgi-bin/koha/sco/sco-main.pl)."
-msgstr "le système de prêt en libre service en ligne. Disponible à l'adresse /cgi-bin/koha/sco/sco-main.pl."
+msgstr "le système de prêt en libre service en ligne (disponible à l'adresse /cgi-bin/koha/sco/sco-main.pl.)."
 
 # Circulation > Fines Policy > WhenLostChargeReplacementFee
 # Circulation > Fines Policy
@@ -11724,15 +11724,13 @@ msgstr "Non, ne pas"
 
 # Patrons > General > CheckPrevCheckout
 # Patrons > General
-#, fuzzy
 msgid "patrons.pref#CheckPrevCheckout# Unless overridden by patron category or by item type, do"
-msgstr "Sauf si outrepassé par la catégorie d'adhérent,"
+msgstr "Sauf si outrepassé par la catégorie d'adhérent ou le type de document, oui"
 
 # Patrons > General > CheckPrevCheckout
 # Patrons > General
-#, fuzzy
 msgid "patrons.pref#CheckPrevCheckout# Unless overridden by patron category or by item type, do not"
-msgstr "Sauf si outrepassé par la catégorie d'adhérent, ne pas"
+msgstr "Sauf si outrepassé par la catégorie d'adhérent ou le type de document, ne pas"
 
 # Patrons > General > CheckPrevCheckoutDelay
 msgid "patrons.pref#CheckPrevCheckoutDelay# Requires <a href='/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=CheckPrevCheckout'>CheckPrevCheckout</a> to be enabled. There is no time limit if 0 or empty."
@@ -12714,7 +12712,7 @@ msgstr "un mot de passe robuste pour les bibliothécaires et les adhérents"
 # Patrons > Membership expiry > MembershipExpiryDaysNotice
 # Patrons > Membership expiry
 msgid "patrons.pref#RestrictPatronsWithFailedNotices# <br><strong>NOTE:</strong> This system preference requires the <code>misc/cronjobs/restrict_patrons_with_failed_notices.pl</code> cronjob. Ask your system administrator to schedule it. When run, the cronjob restricts any patron with a failed email or SMS message in the preceding 7 days."
-msgstr "<br><strong>NOTE :</strong> Cette préférence système nécessite le cronjob <code>misc/cronjobs/restrict_patrons_with_failed_notices.pl</code>. Demandez à votre administrateur système de le planifier. Lorsqu'il est lancé, le cronjob suspend tous les adhérents ayant eu un courriel ou un sms en échec dans les 7 jours précédents."
+msgstr "<br><strong>NOTE :</strong> Cette préférence système nécessite le cronjob <code>misc/cronjobs/restrict_patrons_with_failed_notices.pl</code>. Demandez à votre administrateur système de le planifier. Lorsqu'il est lancé, le cronjob suspend tous les adhérents pour lesquels une notification par courriel ou SMS a échoué dans les 7 jours précédents."
 
 # Patrons > General > patronimages
 # Patrons > General
@@ -13082,7 +13080,7 @@ msgstr "."
 
 # Searching > Results display > AuthorLinkSortBy
 msgid "searching.pref#AuthorLinkSortBy# <br /><strong>NOTE:</strong> If you are using custom XSLT you need to make sure the system preference check is implemented."
-msgstr "<br /><strong>NOTE :</strong> Si vous utilisez une XSLT personnalisée, vous devrez vous assurer que la vérification des préférences système est activée."
+msgstr "<br /><strong>NOTE :</strong> Si vous utilisez une feuille de style XSLT personnalisée, vous devrez vous assurer que la vérification de la préférence système est implémentée."
 
 # Searching > Results display > defaultSortField
 # Searching > Results display
