@@ -1,9 +1,9 @@
 # Compendium of it.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 25.06.00.011\n"
+"Project-Id-Version: Koha 25.06.00.013\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-08-21 03:02+0000\n"
+"POT-Creation-Date: 2025-09-04 03:02+0000\n"
 "PO-Revision-Date: 2025-08-04 03:00+0000\n"
 "Last-Translator: Zeno Tajoli <ztajoli@gmail.com>\n"
 "Language-Team: Koha Translation Team\n"
@@ -378,7 +378,7 @@ msgstr "(Ente superiore immediato)"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-curbside-pickups.tt:171
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1318
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-full-serial-issues.tt:133
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:360
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:372
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:908
 #, c-format
 msgid "Notes"
@@ -397,7 +397,7 @@ msgstr "vedi anche:"
 #. BUTTON
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/authorities-search-results.inc:141
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/authorities-search-results.inc:151
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:94
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:110
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:463
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/modals/catalog_cite.inc:8
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/modals/catalog_cite.inc:17
@@ -824,8 +824,8 @@ msgid "Status"
 msgstr "Status"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:29
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:183
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:190
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:199
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:206
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:1030
 #, c-format
 msgid "Suspend"
@@ -848,6 +848,16 @@ msgstr "Prossima copia disponibile dal gruppo copie: "
 msgid "Item on hold: %s"
 msgstr "Copia prenotata: %s"
 
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:69
+#, c-format
+msgid "(part of a hold group)"
+msgstr ""
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:73
+#, fuzzy, c-format
+msgid "Containing the following:"
+msgstr "Limita la ricerca a uno dei seguenti:"
+
 #. %1$s:  IF ! HOLD.found 
 #. %2$s:  IF ( HOLD.expirationdate ) 
 #. %3$s:  HOLD.expirationdate | $KohaDates 
@@ -855,27 +865,27 @@ msgstr "Copia prenotata: %s"
 #. %5$s:  END 
 #. %6$s:  ELSE 
 #. %7$s:  END 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:69
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:85
 #, c-format
 msgid "%s %s %s %s Never expires %s %s - %s "
 msgstr "%s %s %s %s Non scade mai %s %s - %s "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:84
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:100
 #, c-format
 msgid "Change "
 msgstr "Cambia "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:93
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:109
 #, c-format
 msgid "Change pickup location for "
 msgstr "Cambia punto di raccolta per "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:98
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:114
 #, c-format
 msgid "New pickup location:"
 msgstr "Nuovo punto di raccolta:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:106
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:122
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-addbybiblionumber.tt:71
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-addbybiblionumber.tt:86
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-addbybiblionumber.tt:115
@@ -886,7 +896,7 @@ msgstr "Nuovo punto di raccolta:"
 msgid "Save"
 msgstr "Salva"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:107
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:123
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:125
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:589
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/modals/catalog_concern.inc:43
@@ -922,14 +932,14 @@ msgstr "Salva"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:879
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:976
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sci/sci-main.tt:167
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:656
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:661
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:657
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:662
 #, c-format
 msgid "Cancel"
 msgstr "Cancella"
 
 #. %1$s:  IF ( HOLD.is_at_destination ) 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:127
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:143
 #, c-format
 msgid "%s Item waiting at "
 msgstr "%s Articolo in attesa a "
@@ -943,74 +953,74 @@ msgstr "%s Articolo in attesa a "
 #. %7$s:  HOLD.expirationdate | $KohaDates 
 #. %8$s:  END 
 #. %9$s:  END 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:129
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:145
 #, c-format
 msgid "%s, %s,%s %s since %s %s until %s %s %s "
 msgstr "%s, %s,%s %s da %s %s fino a %s %s %s "
 
 #. %1$s:  ELSE 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:137
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:153
 #, c-format
 msgid "%s Item in transit to "
 msgstr "%s Copia in transito verso "
 
 #. %1$s:  branch_name| $raw 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:145
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:161
 #, c-format
 msgid "Item in transit from %s since"
 msgstr "Copia in transito da %s sino a"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:148
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:164
 #, c-format
 msgid "Item in processing"
 msgstr "Copia in lavorazione"
 
 #. %1$s:  HOLD.suspend_until | $KohaDates 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:151
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:167
 #, c-format
 msgid "Suspended until %s"
 msgstr "Sospendi fino a:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:153
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:169
 #, c-format
 msgid "Suspended"
 msgstr "Sospeso"
 
 #. %1$s:  ItemTypes.GetDescription( HOLD.itemtype ) | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:157
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:173
 #, c-format
 msgid "Pending for next available item of item type '%s'"
 msgstr "In attesa della prossima copia disponibile del tipo di copia '%s'"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:159
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:175
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:161
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:957
 #, c-format
 msgid "Pending"
 msgstr "Da lavorare"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:172
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:188
 #, c-format
 msgid "Resume"
 msgstr "Riprendi"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:234
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:250
 #, c-format
 msgid "Suspend all holds"
 msgstr "Sospendi tutte le prenotazioni"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:238
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:254
 #, c-format
 msgid "until "
 msgstr "fino al "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:240
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:256
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:1027
 #, c-format
 msgid "Clear date to suspend indefinitely"
 msgstr "Cancella la data per sospendere a tempo indefinito"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:249
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:265
 #, c-format
 msgid "Resume all suspended holds"
 msgstr "Riattiva tutte le prenotazioni sospese"
@@ -1296,8 +1306,8 @@ msgstr "Verifica:"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:118
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:134
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:145
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:270
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:285
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:282
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:297
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:620
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:107
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:121
@@ -1452,7 +1462,7 @@ msgstr "Richiama"
 #. %3$s:  transfertwhen | $KohaDates 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/item-status.inc:76
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:132
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:448
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:460
 #, c-format
 msgid "In transit from %s to %s since %s"
 msgstr "In transito da %s a %s sino a %s"
@@ -1754,7 +1764,7 @@ msgstr "Serie"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-readingrecord.tt:118
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:102
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:201
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:356
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:368
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:335
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:641
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:643
@@ -2049,7 +2059,7 @@ msgid "Report a concern"
 msgstr "Segnalare un problema"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/modals/catalog_concern.inc:16
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:540
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:541
 #, c-format
 msgid "Title: "
 msgstr "Titolo: "
@@ -2076,7 +2086,7 @@ msgstr "Esamina una nuova copia o inserisci il suo codice a barre: "
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:95
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:96
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:199
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:348
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:360
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:320
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:664
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:706
@@ -4845,7 +4855,7 @@ msgstr "Vedi da (forma non preferita), le intestazioni sono incluse "
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-readingrecord.tt:117
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:95
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:198
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:346
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:358
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-topissues.tt:85
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:317
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:705
@@ -4858,7 +4868,7 @@ msgstr "Tipo di copia"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:72
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1296
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:101
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:354
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:366
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-topissues.tt:86
 #, c-format
 msgid "Collection"
@@ -5413,7 +5423,7 @@ msgstr "Accesso al catalogo disabilitato"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth.tt:47
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sci/sci-main.tt:90
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:670
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:671
 #, c-format
 msgid "Access denied"
 msgstr "Accesso negato"
@@ -5963,7 +5973,7 @@ msgstr "ISBN: %s "
 #. For the first occurrence,
 #. SCRIPT
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-basket.tt:419
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:513
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:525
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:884
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:251
 msgid "No item was selected"
@@ -6104,7 +6114,7 @@ msgstr "Corsi"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:74
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1314
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:103
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:344
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:356
 #, c-format
 msgid "Copy number"
 msgstr "Numero copia"
@@ -6321,7 +6331,7 @@ msgid "koha:biblionumber:%s"
 msgstr "koha:biblionumber:%s"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:185
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:197
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:209
 #, c-format
 msgid "Item type: "
 msgstr "Tipo di copia: "
@@ -6931,7 +6941,7 @@ msgstr "Biblioteca corrente"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1293
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:98
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:200
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:350
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:362
 #, c-format
 msgid "Home library"
 msgstr "Biblioteca di appartenenza"
@@ -6944,7 +6954,7 @@ msgstr "Dati materiali"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1308
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-readingrecord.tt:119
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:104
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:358
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:370
 #, c-format
 msgid "Vol info"
 msgstr "Info sul volume"
@@ -7377,7 +7387,7 @@ msgid "Requested item type"
 msgstr "Richiedi una tipologia di copia"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:140
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:292
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:304
 #, c-format
 msgid "Any item type"
 msgstr "Qualsiasi tipo"
@@ -9114,7 +9124,7 @@ msgid "Forgotten password recovery"
 msgstr "Recupero password dimenticata"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-password-recovery.tt:77
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:594
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:595
 #, c-format
 msgid "Error"
 msgstr "Errore"
@@ -9675,7 +9685,7 @@ msgid "Place a recall on "
 msgstr "Fai un richiamo su "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:69
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:221
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:233
 #, c-format
 msgid "Pick up location:"
 msgstr "Punto di raccolta:"
@@ -9697,19 +9707,19 @@ msgstr "Richiamare una copia specifica"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:92
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:194
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:341
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:353
 #, c-format
 msgid "Select a specific item:"
 msgstr "Seleziona una copia specifica:"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:99
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:351
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:363
 #, c-format
 msgid "Last location"
 msgstr "Ultima collocazione"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:105
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:361
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:373
 #, c-format
 msgid "Information"
 msgstr "Informazione"
@@ -9722,13 +9732,13 @@ msgstr "Impossibile richiamare"
 #. For the first occurrence,
 #. %1$s:  item.checkout.date_due | $KohaDates as_due_date => 1 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:129
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:445
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:457
 #, c-format
 msgid "Due %s"
 msgstr "Restituzione %s"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:137
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:455
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:467
 #, c-format
 msgid "Unavailable (lost or missing)"
 msgstr "Non disponibile (perduto o mancante)"
@@ -9736,7 +9746,7 @@ msgstr "Non disponibile (perduto o mancante)"
 #. For the first occurrence,
 #. %1$s:  item.notforloan | html 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:140
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:460
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:472
 #, c-format
 msgid "Not for loan (%s)"
 msgstr "Escluso dal prestito (%s)"
@@ -10310,29 +10320,34 @@ msgstr "puoi fare solo %s altre prenotazioni. Per favore, deseleziona le caselle
 msgid "Hold requests"
 msgstr "Richieste di prenotazione"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:122
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:118
+#, c-format
+msgid "Treat as hold group (next available item fulfills all holds):"
+msgstr ""
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:134
 #, c-format
 msgid "You already have at least one item level hold on this title. All further holds must be item level."
 msgstr "Hai almeno una prenotazione a livello di copia su questo titolo. Tutte le ulteriori prenotazioni devono essere a livello di copia."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:124
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:136
 #, c-format
 msgid "You already have at least one record level hold on this title. All further holds must be record level."
 msgstr "Hai almeno una prenotazione a livello di record per questo titoli. Tutte le ulteriori prenotazioni devono essere a livello di record."
 
 #. %1$s:  bibitemloo.reserve_charge | $Price 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:132
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:144
 #, c-format
 msgid "You will be charged a hold fee of %s when you collect this item"
 msgstr "Ti verrà addebitato un costo di prenotazione di %s quando prenderai questa copia"
 
 #. %1$s:  bibitemloo.reserve_charge | $Price 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:134
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:146
 #, c-format
 msgid "You will be charged a hold fee of %s for placing this hold"
 msgstr "Ti verrà addebitato un costo di prenotazione di %s per questa prenotazione"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:153
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:165
 #, c-format
 msgid "Place a hold on "
 msgstr "Fai una prenotazione "
@@ -10342,200 +10357,200 @@ msgstr "Fai una prenotazione "
 #. %3$s:  IF ( bibitemloo.author ) 
 #. %4$s:  bibitemloo.author | html 
 #. %5$s:  END 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:154
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:166
 #, c-format
 msgid "%s %s %s, by %s%s "
 msgstr "%s %s %s, di %s%s "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:164
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:176
 #, c-format
 msgid "Sorry, you are too young to place a hold for this item."
 msgstr "Ci dispiace ma sei troppo giovane per riservare questo materiale."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:167
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:179
 #, c-format
 msgid "You have already requested this title."
 msgstr "Hai già richiesto questo titolo."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:169
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:181
 #, c-format
 msgid "You have already placed a recall on this title."
 msgstr "Hai già inserito un richiamo su questo titolo."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:172
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:184
 #, c-format
 msgid "This title cannot be requested because it's already in your possession."
 msgstr "Questo titolo non può essere richiesto perchè risulta gia in tuo possesso."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:174
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:186
 #, c-format
 msgid "This title cannot be requested because you reached the maximum number of holds."
 msgstr "Questo titolo non può essere richiesto perché hai raggiunto il limite di prenotazioni."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:176
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:188
 #, c-format
 msgid "This title cannot be requested because you exceeded max holds per record."
 msgstr "Questo titolo non può essere richiesto perché hai sorpassato il massimo di prenotazioni per record."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:178
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:190
 #, c-format
 msgid "This title cannot be requested because you reached the daily hold limit."
 msgstr "Questo titolo non può essere richiesto perché hai raggiunto il limite di prenotazioni giornaliere."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:180
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:192
 #, c-format
 msgid "This title cannot be requested because you already have hold for this item."
 msgstr "Questo titolo non può essere richiesto perché risulta già da te prenotato."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:183
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:195
 #, c-format
 msgid "There are no items that can be placed on hold."
 msgstr "Su nessuna copia può essere messa una prenotazione."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:185
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:197
 #, c-format
 msgid "This title cannot be requested."
 msgstr "Questo titolo non può essere richiesto."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:206
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:218
 #, c-format
 msgid "Your priority: "
 msgstr "La tua priorità: "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:213
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:225
 #, c-format
 msgid "Number of holds: "
 msgstr "Numero di prenotazioni: "
 
 #. OPTION
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:237
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:249
 msgid "At least one item is available at this library"
 msgstr "In questa biblioteca è disponibile almeno una copia"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:242
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:254
 #, c-format
 msgid "Note: Library policy does not allow hold/pickup of an item available locally. Please come to the library to retrieve these items "
 msgstr "Nota: le regole della biblioteca non permettono la prenotazione/presa di una copia disponibile localmente. Si prega di passare dalla biblioteca per prelevare queste copie "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:252
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:513
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:264
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:525
 #, c-format
 msgid "Show more options"
 msgstr "Mostra più opzioni"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:258
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:270
 #, c-format
 msgid "Hold starts on date:"
 msgstr "La prenotazione vale dal:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:275
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:287
 #, c-format
 msgid "Hold not needed after:"
 msgstr "La prenotazione non + necessaria dopo il:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:290
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:302
 #, c-format
 msgid "Request specific item type:"
 msgstr "Richiedi una specifica tipologia di copia:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:303
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:315
 #, c-format
 msgid "Request specific item group:"
 msgstr "Richiedi una specifica tipologia di copia:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:305
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:317
 #, c-format
 msgid "Any item group"
 msgstr "Qualsiasi gruppo di copie"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:319
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:331
 #, c-format
 msgid "Hold notes:"
 msgstr "Note alla prenotazione:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:329
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:341
 #, c-format
 msgid "Next available item"
 msgstr "Prossima copia disponibile"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:332
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:344
 #, c-format
 msgid "A specific item"
 msgstr "Una copia specifica"
 
 #. INPUT type=radio name=checkitem
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:400
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:409
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:412
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:421
 msgid "Cannot be put on hold"
 msgstr "Impossibile effettuare la prenotazione"
 
 #. %1$s:  Branches.GetName( itemLoo.ExpectedAtLibrary ) | html 
 #. %2$s:  itemLoo.waitingdate | $KohaDates 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:467
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:479
 #, c-format
 msgid "Waiting for patron at %s since %s"
 msgstr "In attesa dell'utente presso %s dal %s"
 
 #. %1$s:  Branches.GetName( itemLoo.ExpectedAtLibrary ) | html 
 #. %2$s:  itemLoo.reservedate | $KohaDates 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:469
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:481
 #, c-format
 msgid "On hold for patron expected at %s since %s"
 msgstr "Prenotato per l'utente il %s sino a %s"
 
 #. %1$s:  Branches.GetName( itemLoo.ExpectedAtLibrary ) | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:471
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:483
 #, c-format
 msgid "On hold for patron expected at %s"
 msgstr "Prenotato per l'utente per il %s"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:475
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:487
 #, c-format
 msgid "Not on hold"
 msgstr "Non prenotato"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:484
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:496
 #, c-format
 msgid "Show unholdable items"
 msgstr "Visualizza le copie non prenotabili"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:485
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:497
 #, c-format
 msgid "Hide unholdable items"
 msgstr "Nascondi copie non prenotabili"
 
 #. INPUT type=submit
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:499
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:511
 msgid "Confirm hold"
 msgstr "Conferma prenotazione"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:513
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:525
 msgid "Expecting a specific item selection."
 msgstr "In attesa di una selezione di una copia specifica."
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:513
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:525
 msgid "Hide options"
 msgstr "Nascondi le opzioni"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:513
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:525
 msgid "Hold expiration date should be filled."
 msgstr "La data di scadenza della prenotazione deve essere riempita."
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:513
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:525
 msgid "Hold start date should be filled."
 msgstr "La data di inizio della prenotazione deve essere riempita."
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:513
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:525
 msgid "Place a hold on"
 msgstr "Fai una prenotazione"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:513
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:525
 msgid "Place a hold on: "
 msgstr "Fai una prenotazione: "
 
@@ -12890,7 +12905,7 @@ msgid "It is too soon after the checkout date for this item to be renewed."
 msgstr "È troppo vicina la data di inizio per rinnovare questo prestito."
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:150
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:561
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:562
 #, c-format
 msgid "This item is on hold for another patron."
 msgstr "Questa copia è prenotata da un altro utente."
@@ -13004,7 +13019,7 @@ msgstr "Costi imputati ai genitori"
 msgid "Clubs (%s/%s)"
 msgstr "Clubs (%s/%s)"
 
-#. %1$s:  RESERVES.count | html 
+#. %1$s:  reserves_count | html 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:275
 #, c-format
 msgid "Holds (%s)"
@@ -13063,8 +13078,8 @@ msgstr "Scaduto"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:711
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:787
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:183
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:632
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:644
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:633
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:645
 #, c-format
 msgid "Renew"
 msgstr "Rinnova"
@@ -13607,7 +13622,7 @@ msgid "Sorry, this self check-in station has lost authentication. Please contact
 msgstr "Ci dispiace ma la postazione per il prestito automatico ha perso l'autenticazione. Contatta il bibliotecario per risolvere questo problema."
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sci/sci-main.tt:96
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:679
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:680
 #, c-format
 msgid "Session lost"
 msgstr "Sessione persa"
@@ -13858,8 +13873,8 @@ msgstr "Prestito rinnovato"
 #. INPUT type=submit name=confirm  
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:227
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:229
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:639
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:651
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:640
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:652
 #, c-format
 msgid "Renew item"
 msgstr "Rinnova copia"
@@ -13932,166 +13947,166 @@ msgstr "Stampa e chiudi la sessione"
 msgid "Would you like to print a receipt?"
 msgstr "Vuoi stampare una ricevuta ?"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:537
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:538
 #, c-format
 msgid "Item cannot be checked out."
 msgstr "La copia non può essere prestata."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:538
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:539
 #, c-format
 msgid "Sorry, this item cannot be checked out at this station."
 msgstr "Ci dispiace ma questa copia non può essere prestata in automatico da questa postazione."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:545
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:546
 #, c-format
 msgid "The system does not recognize this barcode."
 msgstr "Il sistema non riconosce questo codice a barre."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:547
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:548
 #, c-format
 msgid "You have reached the maximum limit of items checked out."
 msgstr "Hai raggiunto il numero massimo di richiami su questo record."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:549
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:550
 #, c-format
 msgid "This item is checked out to someone else."
 msgstr "Questa copia è già in prestito a qualcun altro."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:551
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:552
 #, c-format
 msgid "You cannot renew this item again."
 msgstr "Non è possibile rinnovare nuovamente questa copia."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:553
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:554
 #, c-format
 msgid "This item is not for loan."
 msgstr "Questa copia non è prestabile."
 
 #. %1$s:  item.DEBT | $Price with_symbol => 1 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:555
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:556
 #, c-format
 msgid "You owe the library %s and cannot check out."
 msgstr "Sei in debito con la biblioteca %s e non hai diritto al prestito."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:557
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:558
 #, c-format
 msgid "This item has been withdrawn from the collection."
 msgstr "La copia è stata rimossa dalla lista."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:559
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:560
 #, c-format
 msgid "This item is restricted."
 msgstr "La copia ha delle restrizioni."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:563
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:564
 #, c-format
 msgid "This item belongs to another library."
 msgstr "Questa copia appartiene ad un'altra biblioteca."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:565
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:566
 #, c-format
 msgid "Your account has expired."
 msgstr "Il tuo account è scaduto."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:567
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:568
 #, c-format
 msgid "Your account has been suspended."
 msgstr "Il tuo account è stato sospeso."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:569
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:570
 #, c-format
 msgid "This library card has been declared lost."
 msgstr "La tua tessera della biblioteca risulta persa."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:571
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:572
 #, c-format
 msgid "Your contact information seems to be incomplete."
 msgstr "Le tue informazioni di contatto sembrano essere incomplete."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:573
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:574
 #, c-format
 msgid "Due date is not valid."
 msgstr "La data di scadenza non è valida."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:575
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:576
 #, c-format
 msgid "Item must be checked out at a circulation desk."
 msgstr "La copia deve essere prestata presso un bancone presidiato."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:577
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:578
 #, c-format
 msgid "Please see a member of the library staff."
 msgstr "Si prega di consultare un membro del personale della biblioteca."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:583
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:618
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:584
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:619
 #, c-format
 msgid "Return"
 msgstr "Restituzione"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:589
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:625
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:590
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:626
 #, c-format
 msgid "Return this item"
 msgstr "Restituisci questa copia"
 
 #. INPUT type=submit name=confirm
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:600
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:601
 msgid "Return to account summary"
 msgstr "Ritorna al riepilogo dell'account"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:609
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:610
 #, c-format
 msgid "Please confirm the checkout:"
 msgstr "Conferma il prestito:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:612
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:613
 #, c-format
 msgid "This item is already checked out to you: "
 msgstr "Hai già in prestito questo documento. "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:671
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:672
 #, c-format
 msgid "Sorry, this self-checkout station has lost authentication. Please contact the administrator to resolve this problem."
 msgstr "Ci dispiace ma la postazione per il prestito automatico ha perso l'autenticazione. Contatta il bibliotecario per risolvere questo problema."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:680
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:681
 #, c-format
 msgid "You are accessing self-checkout from a different IP address! please log in again."
 msgstr "Stai accedendo all'autoprestito da un IP diverso. Per favore rifai il login."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:688
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:689
 #, c-format
 msgid "Record not found"
 msgstr "Record non trovato"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:689
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:690
 #, c-format
 msgid "Your userid was not found in the database. Please try again."
 msgstr "Il tuo identificativo non è stato trovato nel database. Per favore prova ancora."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:698
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:704
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:699
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:705
 #, c-format
 msgid "Item checked out "
 msgstr "Copia in prestito "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:710
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:711
 #, c-format
 msgid "Item renewed "
 msgstr "Copia rinnovata "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:715
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:716
 #, c-format
 msgid "Item not renewed"
 msgstr "Copia non rinnovata"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:720
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:721
 #, c-format
 msgid "Item not checked in: please see circulation staff for assistance"
 msgstr "Restituzione non possibile, si prega di rivolgersi al personale della biblioteca"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:725
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:726
 #, c-format
 msgid "Item checked in "
 msgstr "Copia restituita "

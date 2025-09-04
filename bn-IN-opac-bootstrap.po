@@ -1,9 +1,9 @@
 # Compendium of bn.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 25.06.00.011\n"
+"Project-Id-Version: Koha 25.06.00.013\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-08-21 03:02+0000\n"
+"POT-Creation-Date: 2025-09-04 03:02+0000\n"
 "PO-Revision-Date: 2022-05-01 08:28-0300\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Koha Translation Team\n"
@@ -379,7 +379,7 @@ msgstr "অবিলম্বে মুছে ফেলা"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-curbside-pickups.tt:171
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1318
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-full-serial-issues.tt:133
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:360
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:372
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:908
 #, c-format
 msgid "Notes"
@@ -398,7 +398,7 @@ msgstr "এছাড়াও দেখুন:"
 #. BUTTON
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/authorities-search-results.inc:141
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/authorities-search-results.inc:151
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:94
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:110
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:463
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/modals/catalog_cite.inc:8
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/modals/catalog_cite.inc:17
@@ -830,8 +830,8 @@ msgid "Status"
 msgstr "Status"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:29
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:183
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:190
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:199
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:206
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:1030
 #, fuzzy, c-format
 msgid "Suspend"
@@ -854,6 +854,16 @@ msgstr "টেবিলে কোন ডেটা উপলব্ধ নেই"
 msgid "Item on hold: %s"
 msgstr "%s %s আটক নেই %s %s "
 
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:69
+#, c-format
+msgid "(part of a hold group)"
+msgstr ""
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:73
+#, fuzzy, c-format
+msgid "Containing the following:"
+msgstr "নিম্নোক্ত যে কোনো সীমা:"
+
 #. %1$s:  IF ! HOLD.found 
 #. %2$s:  IF ( HOLD.expirationdate ) 
 #. %3$s:  HOLD.expirationdate | $KohaDates 
@@ -861,27 +871,27 @@ msgstr "%s %s আটক নেই %s %s "
 #. %5$s:  END 
 #. %6$s:  ELSE 
 #. %7$s:  END 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:69
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:85
 #, fuzzy, c-format
 msgid "%s %s %s %s Never expires %s %s - %s "
 msgstr "মেয়াদ শেষ হবে না কোনো দিনও "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:84
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:100
 #, fuzzy, c-format
 msgid "Change "
 msgstr "পাসওয়ার্ড পরিবর্তন"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:93
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:109
 #, fuzzy, c-format
 msgid "Change pickup location for "
 msgstr "বর্তমান অবস্থান"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:98
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:114
 #, fuzzy, c-format
 msgid "New pickup location:"
 msgstr "পিকআপ লাইব্রেরি:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:106
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:122
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-addbybiblionumber.tt:71
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-addbybiblionumber.tt:86
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-addbybiblionumber.tt:115
@@ -892,7 +902,7 @@ msgstr "পিকআপ লাইব্রেরি:"
 msgid "Save"
 msgstr "সংরক্ষণ করুন"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:107
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:123
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/ill/backends/Standard/create.inc:125
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/masthead.inc:589
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/modals/catalog_concern.inc:43
@@ -928,14 +938,14 @@ msgstr "সংরক্ষণ করুন"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:879
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:976
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sci/sci-main.tt:167
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:656
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:661
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:657
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:662
 #, c-format
 msgid "Cancel"
 msgstr "বাতিল"
 
 #. %1$s:  IF ( HOLD.is_at_destination ) 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:127
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:143
 #, c-format
 msgid "%s Item waiting at "
 msgstr "%s টি অপেক্ষমান "
@@ -949,74 +959,74 @@ msgstr "%s টি অপেক্ষমান "
 #. %7$s:  HOLD.expirationdate | $KohaDates 
 #. %8$s:  END 
 #. %9$s:  END 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:129
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:145
 #, c-format
 msgid "%s, %s,%s %s since %s %s until %s %s %s "
 msgstr "%s, %s,%s %s এর পর থেকে %s %s পর্যন্ত %s %s %s"
 
 #. %1$s:  ELSE 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:137
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:153
 #, c-format
 msgid "%s Item in transit to "
 msgstr "%s টি পরিবহনাধীন অবস্থায় আছে "
 
 #. %1$s:  branch_name| $raw 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:145
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:161
 #, fuzzy, c-format
 msgid "Item in transit from %s since"
 msgstr "ট্রানজিট থেকে %s প্রতি %s হতে %s"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:148
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:164
 #, c-format
 msgid "Item in processing"
 msgstr ""
 
 #. %1$s:  HOLD.suspend_until | $KohaDates 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:151
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:167
 #, fuzzy, c-format
 msgid "Suspended until %s"
 msgstr "হোল্ড করা হচ্ছে"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:153
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:169
 #, fuzzy, c-format
 msgid "Suspended"
 msgstr "হোল্ড করা হচ্ছে"
 
 #. %1$s:  ItemTypes.GetDescription( HOLD.itemtype ) | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:157
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:173
 #, c-format
 msgid "Pending for next available item of item type '%s'"
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:159
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:175
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:161
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:957
 #, fuzzy, c-format
 msgid "Pending"
 msgstr "বিচারাধীন "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:172
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:188
 #, c-format
 msgid "Resume"
 msgstr "পুনরায় চালু করুন"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:234
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:250
 #, c-format
 msgid "Suspend all holds"
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:238
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:254
 #, c-format
 msgid "until "
 msgstr "পর্যন্ত"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:240
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:256
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:1027
 #, fuzzy, c-format
 msgid "Clear date to suspend indefinitely"
 msgstr "অনির্দিষ্টকাল স্থগিত রাখার  জন্য তারিখ নির্দিষ্ট করুন"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:249
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:265
 #, fuzzy, c-format
 msgid "Resume all suspended holds"
 msgstr "আপনি কি নিশ্চিত যে আপনি সব স্থগিত হোল্ড পুনরায় চালু করতে চান?"
@@ -1302,8 +1312,8 @@ msgstr "শ্রেণীবিভাগ"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:118
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:134
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:145
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:270
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:285
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:282
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:297
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:620
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:107
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-suggestions.tt:121
@@ -1459,7 +1469,7 @@ msgstr "প্রত্যাহার বাতিল করুন"
 #. %3$s:  transfertwhen | $KohaDates 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/item-status.inc:76
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:132
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:448
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:460
 #, fuzzy, c-format
 msgid "In transit from %s to %s since %s"
 msgstr "ট্রানজিট থেকে %s প্রতি %s হতে %s"
@@ -1767,7 +1777,7 @@ msgstr "সিরিয়াল"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-readingrecord.tt:118
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:102
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:201
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:356
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:368
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:335
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:641
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:643
@@ -2063,7 +2073,7 @@ msgid "Report a concern"
 msgstr ""
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/includes/modals/catalog_concern.inc:16
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:540
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:541
 #, c-format
 msgid "Title: "
 msgstr "Titel:"
@@ -2090,7 +2100,7 @@ msgstr ""
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:95
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:96
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:199
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:348
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:360
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:320
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:664
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:706
@@ -4885,7 +4895,7 @@ msgstr ""
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-readingrecord.tt:117
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:95
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:198
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:346
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:358
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-topissues.tt:85
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:317
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:705
@@ -4898,7 +4908,7 @@ msgstr "পদ"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:72
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1296
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:101
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:354
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:366
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-topissues.tt:86
 #, c-format
 msgid "Collection"
@@ -5455,7 +5465,7 @@ msgstr ""
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-auth.tt:47
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sci/sci-main.tt:90
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:670
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:671
 #, fuzzy, c-format
 msgid "Access denied"
 msgstr "প্রবেশাধিকার নেই"
@@ -6006,7 +6016,7 @@ msgstr "আই এস বি এন:"
 #. For the first occurrence,
 #. SCRIPT
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-basket.tt:419
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:513
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:525
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-shelves.tt:884
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-tags.tt:251
 #, fuzzy
@@ -6151,7 +6161,7 @@ msgstr "কোর্স সমূহ"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-course-details.tt:74
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1314
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:103
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:344
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:356
 #, fuzzy, c-format
 msgid "Copy number"
 msgstr "ডাক নম্বর"
@@ -6376,7 +6386,7 @@ msgid "koha:biblionumber:%s"
 msgstr "এবং বিবলিও নং="
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:185
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:197
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:209
 #, fuzzy, c-format
 msgid "Item type: "
 msgstr "পদ"
@@ -6992,7 +7002,7 @@ msgstr "বর্তমান অবস্থান"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1293
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:98
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:200
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:350
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:362
 #, fuzzy, c-format
 msgid "Home library"
 msgstr "%s কোনো গ্রন্থাগার নেই"
@@ -7005,7 +7015,7 @@ msgstr " উপাদান নির্দিষ্টকরণ"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:1308
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-readingrecord.tt:119
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:104
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:358
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:370
 #, c-format
 msgid "Vol info"
 msgstr ""
@@ -7443,7 +7453,7 @@ msgid "Requested item type"
 msgstr "যে কোন ধরণের উপাদান"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:140
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:292
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:304
 #, fuzzy, c-format
 msgid "Any item type"
 msgstr "যে কোন টি"
@@ -9203,7 +9213,7 @@ msgid "Forgotten password recovery"
 msgstr "নতুন পাসওয়ার্ড পুনরুদ্ধার লিঙ্ক"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-password-recovery.tt:77
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:594
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:595
 #, c-format
 msgid "Error"
 msgstr "ত্রুটি"
@@ -9765,7 +9775,7 @@ msgid "Place a recall on "
 msgstr "অনুরোধ রাখুন"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:69
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:221
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:233
 #, fuzzy, c-format
 msgid "Pick up location:"
 msgstr "পিকআপ লাইব্রেরি:"
@@ -9787,19 +9797,19 @@ msgstr "একটি নির্দিষ্ট আইটেম "
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:92
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:194
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:341
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:353
 #, fuzzy, c-format
 msgid "Select a specific item:"
 msgstr "অনুসন্ধানগুলি নির্বাচন করুন:"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:99
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:351
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:363
 #, fuzzy, c-format
 msgid "Last location"
 msgstr "অবস্থান"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:105
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:361
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:373
 #, c-format
 msgid "Information"
 msgstr "তথ্য"
@@ -9813,13 +9823,13 @@ msgstr "ধরে রাখা যাবে না"
 #. For the first occurrence,
 #. %1$s:  item.checkout.date_due | $KohaDates as_due_date => 1 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:129
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:445
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:457
 #, fuzzy, c-format
 msgid "Due %s"
 msgstr "পাওনা %s"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:137
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:455
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:467
 #, c-format
 msgid "Unavailable (lost or missing)"
 msgstr ""
@@ -9827,7 +9837,7 @@ msgstr ""
 #. For the first occurrence,
 #. %1$s:  item.notforloan | html 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:140
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:460
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:472
 #, fuzzy, c-format
 msgid "Not for loan (%s)"
 msgstr "ইস্যু করার জন্য নয় (%s)"
@@ -10406,29 +10416,34 @@ msgstr ""
 msgid "Hold requests"
 msgstr "অনুরোধ রাখুন"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:122
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:118
+#, c-format
+msgid "Treat as hold group (next available item fulfills all holds):"
+msgstr ""
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:134
 #, c-format
 msgid "You already have at least one item level hold on this title. All further holds must be item level."
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:124
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:136
 #, c-format
 msgid "You already have at least one record level hold on this title. All further holds must be record level."
 msgstr ""
 
 #. %1$s:  bibitemloo.reserve_charge | $Price 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:132
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:144
 #, fuzzy, c-format
 msgid "You will be charged a hold fee of %s when you collect this item"
 msgstr "%s আপনাকে হোল্ড ফি চার্জ করা হবে %s যখন আপনি আইটেমটি সংগ্রহ করবেন %s আপনাকে হোল্ড ফি চার্জ করা হবে %s হোল্ড প্রদানের জন্য %s "
 
 #. %1$s:  bibitemloo.reserve_charge | $Price 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:134
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:146
 #, fuzzy, c-format
 msgid "You will be charged a hold fee of %s for placing this hold"
 msgstr "%s আপনাকে হোল্ড ফি চার্জ করা হবে %s যখন আপনি আইটেমটি সংগ্রহ করবেন %s আপনাকে হোল্ড ফি চার্জ করা হবে %s হোল্ড প্রদানের জন্য %s "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:153
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:165
 #, c-format
 msgid "Place a hold on "
 msgstr ""
@@ -10438,204 +10453,204 @@ msgstr ""
 #. %3$s:  IF ( bibitemloo.author ) 
 #. %4$s:  bibitemloo.author | html 
 #. %5$s:  END 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:154
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:166
 #, fuzzy, c-format
 msgid "%s %s %s, by %s%s "
 msgstr "%s %s মাধ্যমে %s %s "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:164
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:176
 #, fuzzy, c-format
 msgid "Sorry, you are too young to place a hold for this item."
 msgstr "আপনি কি নিশ্চিত যে আপনি এই শেয়ার বাদ দিতে চান?"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:167
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:179
 #, c-format
 msgid "You have already requested this title."
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:169
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:181
 #, fuzzy, c-format
 msgid "You have already placed a recall on this title."
 msgstr "এই আইটেম সম্পর্কে আপনার মন্তব্য লিখুন. "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:172
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:184
 #, c-format
 msgid "This title cannot be requested because it's already in your possession."
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:174
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:186
 #, c-format
 msgid "This title cannot be requested because you reached the maximum number of holds."
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:176
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:188
 #, c-format
 msgid "This title cannot be requested because you exceeded max holds per record."
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:178
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:190
 #, c-format
 msgid "This title cannot be requested because you reached the daily hold limit."
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:180
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:192
 #, c-format
 msgid "This title cannot be requested because you already have hold for this item."
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:183
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:195
 #, fuzzy, c-format
 msgid "There are no items that can be placed on hold."
 msgstr ", এই উপাদানগুলোর কোনটাই রাখা যাবে না।"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:185
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:197
 #, c-format
 msgid "This title cannot be requested."
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:206
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:218
 #, fuzzy, c-format
 msgid "Your priority: "
 msgstr "আপনার বেছে নেয়া অপশনগুলি হল:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:213
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:225
 #, fuzzy, c-format
 msgid "Number of holds: "
 msgstr "পৃষ্ঠার সংখ্যা"
 
 #. OPTION
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:237
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:249
 #, fuzzy
 msgid "At least one item is available at this library"
 msgstr "গ্রন্থাগারে অন্তত একটি উপাদান আছে"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:242
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:254
 #, c-format
 msgid "Note: Library policy does not allow hold/pickup of an item available locally. Please come to the library to retrieve these items "
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:252
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:513
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:264
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:525
 #, c-format
 msgid "Show more options"
 msgstr "অারো বিকল্প প্রদর্শনী"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:258
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:270
 #, fuzzy, c-format
 msgid "Hold starts on date:"
 msgstr "শুরুর তারিখ"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:275
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:287
 #, fuzzy, c-format
 msgid "Hold not needed after:"
 msgstr "বছর"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:290
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:302
 #, fuzzy, c-format
 msgid "Request specific item type:"
 msgstr "অনুসন্ধানগুলি নির্বাচন করুন:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:303
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:315
 #, fuzzy, c-format
 msgid "Request specific item group:"
 msgstr "অনুসন্ধানগুলি নির্বাচন করুন:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:305
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:317
 #, fuzzy, c-format
 msgid "Any item group"
 msgstr "যে কোন টি"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:319
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:331
 #, fuzzy, c-format
 msgid "Hold notes:"
 msgstr "উপন্যাস নোট্‌স"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:329
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:341
 #, fuzzy, c-format
 msgid "Next available item"
 msgstr "টেবিলে কোন ডেটা উপলব্ধ নেই"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:332
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:344
 #, fuzzy, c-format
 msgid "A specific item"
 msgstr "একটি নির্দিষ্ট আইটেম "
 
 #. INPUT type=radio name=checkitem
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:400
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:409
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:412
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:421
 #, fuzzy
 msgid "Cannot be put on hold"
 msgstr "ধরে রাখা যাবে না"
 
 #. %1$s:  Branches.GetName( itemLoo.ExpectedAtLibrary ) | html 
 #. %2$s:  itemLoo.waitingdate | $KohaDates 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:467
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:479
 #, fuzzy, c-format
 msgid "Waiting for patron at %s since %s"
 msgstr "ট্রানজিট থেকে %s প্রতি %s হতে %s"
 
 #. %1$s:  Branches.GetName( itemLoo.ExpectedAtLibrary ) | html 
 #. %2$s:  itemLoo.reservedate | $KohaDates 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:469
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:481
 #, fuzzy, c-format
 msgid "On hold for patron expected at %s since %s"
 msgstr "ট্রানজিট থেকে %s প্রতি %s হতে %s"
 
 #. %1$s:  Branches.GetName( itemLoo.ExpectedAtLibrary ) | html 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:471
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:483
 #, fuzzy, c-format
 msgid "On hold for patron expected at %s"
 msgstr "ট্রানজিট থেকে %s প্রতি %s হতে %s"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:475
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:487
 #, fuzzy, c-format
 msgid "Not on hold"
 msgstr "%s %s আটক নেই %s %s "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:484
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:496
 #, fuzzy, c-format
 msgid "Show unholdable items"
 msgstr "আরও প্রদর্শন করুন"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:485
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:497
 #, fuzzy, c-format
 msgid "Hide unholdable items"
 msgstr "পরবর্তী সহজলভ্য উপাদান"
 
 #. INPUT type=submit
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:499
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:511
 msgid "Confirm hold"
 msgstr "হোল্ড নিশ্চিত করুন"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:513
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:525
 #, fuzzy
 msgid "Expecting a specific item selection."
 msgstr "একটি নির্দিষ্ট আইটেম নির্বাচন করা।"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:513
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:525
 #, fuzzy
 msgid "Hide options"
 msgstr "আরও অপশন"
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:513
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:525
 msgid "Hold expiration date should be filled."
 msgstr ""
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:513
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:525
 msgid "Hold start date should be filled."
 msgstr ""
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:513
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:525
 msgid "Place a hold on"
 msgstr ""
 
 #. SCRIPT
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:513
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:525
 msgid "Place a hold on: "
 msgstr ""
 
@@ -13031,7 +13046,7 @@ msgid "It is too soon after the checkout date for this item to be renewed."
 msgstr "আইটেমটি চেকআউট করার পর রিনিউ করার জন্য ইহা অতিরিক্ত তাড়াতাড়ি."
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:150
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:561
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:562
 #, fuzzy, c-format
 msgid "This item is on hold for another patron."
 msgstr " item(s) added to your cart"
@@ -13145,7 +13160,7 @@ msgstr "পরিবর্তনগুলো সংরক্ষণ করুন"
 msgid "Clubs (%s/%s)"
 msgstr "ক্লাব (%s/%s) "
 
-#. %1$s:  RESERVES.count | html 
+#. %1$s:  reserves_count | html 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:275
 #, c-format
 msgid "Holds (%s)"
@@ -13204,8 +13219,8 @@ msgstr "ডিসে"
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:711
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:787
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:183
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:632
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:644
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:633
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:645
 #, c-format
 msgid "Renew"
 msgstr "নবায়ন করা"
@@ -13763,7 +13778,7 @@ msgid "Sorry, this self check-in station has lost authentication. Please contact
 msgstr "দুঃখিত, এই স্বয়ং চেক ইন স্টেশন প্রমাণীকরণ হারিয়ে গেছে। এই সমস্যা সমাধানের জন্য প্রশাসকের সাথে যোগাযোগ করুন।"
 
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sci/sci-main.tt:96
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:679
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:680
 #, c-format
 msgid "Session lost"
 msgstr ""
@@ -14014,8 +14029,8 @@ msgstr "রি-ইস্যু অসম্ভব"
 #. INPUT type=submit name=confirm  
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:227
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:229
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:639
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:651
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:640
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:652
 #, fuzzy, c-format
 msgid "Renew item"
 msgstr "নবায়ন করা"
@@ -14090,166 +14105,166 @@ msgstr ""
 msgid "Would you like to print a receipt?"
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:537
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:538
 #, fuzzy, c-format
 msgid "Item cannot be checked out."
 msgstr "ইস্যু হয়েছে"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:538
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:539
 #, c-format
 msgid "Sorry, this item cannot be checked out at this station."
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:545
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:546
 #, c-format
 msgid "The system does not recognize this barcode."
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:547
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:548
 #, fuzzy, c-format
 msgid "You have reached the maximum limit of items checked out."
 msgstr "এই আইটেম সম্পর্কে আপনার মন্তব্য লিখুন. "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:549
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:550
 #, fuzzy, c-format
 msgid "This item is checked out to someone else."
 msgstr "আইটেমটি ইস্যু করা হয়েছে"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:551
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:552
 #, fuzzy, c-format
 msgid "You cannot renew this item again."
 msgstr "ত্রুটি!  আপনি ট্যাগটি মুছতে পারবেন না"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:553
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:554
 #, fuzzy, c-format
 msgid "This item is not for loan."
 msgstr "১ আইটেম অর্ডার করা আছে।"
 
 #. %1$s:  item.DEBT | $Price with_symbol => 1 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:555
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:556
 #, c-format
 msgid "You owe the library %s and cannot check out."
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:557
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:558
 #, fuzzy, c-format
 msgid "This item has been withdrawn from the collection."
 msgstr " item(s) added to your cart"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:559
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:560
 #, fuzzy, c-format
 msgid "This item is restricted."
 msgstr "রি-ইস্যু অসম্ভব"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:563
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:564
 #, fuzzy, c-format
 msgid "This item belongs to another library."
 msgstr "আইটেমটি আপনার লাইব্রেরির অন্তর্ভুক্ত নয়"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:565
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:566
 #, fuzzy, c-format
 msgid "Your account has expired."
 msgstr "আপনার মন্তব্য সম্পর্কে %sমুছে ফেলা হয়েছে।"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:567
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:568
 #, fuzzy, c-format
 msgid "Your account has been suspended."
 msgstr "আপনার পাসওয়ার্ড পরিবর্তিত হয়েছে।"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:569
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:570
 #, c-format
 msgid "This library card has been declared lost."
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:571
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:572
 #, c-format
 msgid "Your contact information seems to be incomplete."
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:573
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:574
 #, fuzzy, c-format
 msgid "Due date is not valid."
 msgstr "রি-ইস্যু অসম্ভব"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:575
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:576
 #, c-format
 msgid "Item must be checked out at a circulation desk."
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:577
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:578
 #, c-format
 msgid "Please see a member of the library staff."
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:583
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:618
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:584
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:619
 #, fuzzy, c-format
 msgid "Return"
 msgstr "ফেরত দানের তারিখ"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:589
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:625
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:590
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:626
 #, fuzzy, c-format
 msgid "Return this item"
 msgstr "ফেরত দানের তারিখ"
 
 #. INPUT type=submit name=confirm
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:600
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:601
 msgid "Return to account summary"
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:609
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:610
 #, c-format
 msgid "Please confirm the checkout:"
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:612
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:613
 #, fuzzy, c-format
 msgid "This item is already checked out to you: "
 msgstr "আইটেমটি ইস্যু করা হয়েছে"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:671
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:672
 #, fuzzy, c-format
 msgid "Sorry, this self-checkout station has lost authentication. Please contact the administrator to resolve this problem."
 msgstr "দুঃখিত, এই স্বয়ং চেক ইন স্টেশন প্রমাণীকরণ হারিয়ে গেছে। এই সমস্যা সমাধানের জন্য প্রশাসকের সাথে যোগাযোগ করুন।"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:680
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:681
 #, c-format
 msgid "You are accessing self-checkout from a different IP address! please log in again."
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:688
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:689
 #, c-format
 msgid "Record not found"
 msgstr ""
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:689
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:690
 #, c-format
 msgid "Your userid was not found in the database. Please try again."
 msgstr "আপনার ইউজার আইডি ডাটাবেজে পাওয়া যায়নি. আবার চেষ্টা করুণ."
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:698
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:704
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:699
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:705
 #, fuzzy, c-format
 msgid "Item checked out "
 msgstr "ইস্যু হয়েছে"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:710
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:711
 #, fuzzy, c-format
 msgid "Item renewed "
 msgstr "রি-ইস্যু অসম্ভব"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:715
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:716
 #, fuzzy, c-format
 msgid "Item not renewed"
 msgstr "%s স্বয়ংক্রিয় পুনঃইস্যু "
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:720
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:721
 #, fuzzy, c-format
 msgid "Item not checked in: please see circulation staff for assistance"
 msgstr "(নিয়ম অনুয়ায়ী গ্রন্থোপকরণ জমা ও উত্তোলন বন্ধ, সহায়তার জন্য লাইব্রেরি কর্মীদের সাথে যোগাযোগ করুন)"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:725
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/sco/sco-main.tt:726
 #, fuzzy, c-format
 msgid "Item checked in "
 msgstr "চেক-ইন কপি"

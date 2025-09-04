@@ -1,9 +1,9 @@
 # Compendium of fi.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 25.06.00.011\n"
+"Project-Id-Version: Koha 25.06.00.013\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-08-30 03:01+0000\n"
+"POT-Creation-Date: 2025-09-04 03:02+0000\n"
 "PO-Revision-Date: 2025-08-14 03:00+0000\n"
 "Last-Translator: Anneli Österman <anneli.osterman@koha-suomi.fi>\n"
 "Language-Team: Koha Translation Team\n"
@@ -4622,6 +4622,7 @@ msgstr "Mana-tietämyskantaraporttihaku"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/batchMod.tt:14
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/batch_delete_records.tt:19
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/batch_extend_due_dates.tt:22
+#: koha-tmpl/intranet-tmpl/prog/en/modules/tools/batch_modify_holds.tt:14
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/batch_record_modification.tt:18
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/cleanborrowers.tt:20
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/csv-profiles.tt:22
@@ -4928,6 +4929,7 @@ msgstr "Liitännäiset"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tags/review.tt:21
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/additional-contents.tt:44
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/batch_extend_due_dates.tt:22
+#: koha-tmpl/intranet-tmpl/prog/en/modules/tools/batch_modify_holds.tt:14
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/cleanborrowers.tt:20
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/csv-profiles.tt:22
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/holidays.tt:12
@@ -6672,6 +6674,32 @@ msgstr "Tulosta päivän {today} ilmoitukset"
 msgid "Bookings"
 msgstr "Käyttövaraukset"
 
+#: koha-tmpl/intranet-tmpl/prog/en/modules/bookings/list.tt:44
+msgid "Exclude cancelled"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/bookings/list.tt:44
+#, fuzzy
+msgid "Exclude completed"
+msgstr "Merkitse valmiiksi"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/bookings/list.tt:44
+msgid "Exclude expired"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/bookings/list.tt:44
+msgid "Include cancelled"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/bookings/list.tt:44
+#, fuzzy
+msgid "Include completed"
+msgstr "Merkitse valmiiksi"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/bookings/list.tt:44
+msgid "Include expired"
+msgstr ""
+
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/ISBDdetail.tt:10
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/MARCdetail.tt:10
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/detail.tt:30
@@ -8409,7 +8437,7 @@ msgstr "Vahvista varaukset"
 msgid "Holds"
 msgstr "Varaukset"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:1254
+#: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:1270
 msgid "Hold"
 msgid_plural "Holds"
 msgstr[0] "Varaus"
@@ -8832,6 +8860,10 @@ msgstr "Tietueiden poisto eräajona"
 msgid "Batch extend due dates"
 msgstr "Eräpäivien siirto eräajona"
 
+#: koha-tmpl/intranet-tmpl/prog/en/modules/tools/batch_modify_holds.tt:14
+msgid "Batch modify holds"
+msgstr ""
+
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/batch_record_modification.tt:17
 msgid "Batch record modification"
 msgstr "Tietueiden muokkaus eräajona"
@@ -9186,12 +9218,12 @@ msgstr "Poista"
 msgid "Transfer"
 msgstr "Siirrä"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:206
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:222
 msgctxt "Cancel hold button"
 msgid "Cancel"
 msgstr "Peruuta"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:216
+#: koha-tmpl/opac-tmpl/bootstrap/en/includes/holds-table.inc:232
 msgctxt "Request to cancel hold button"
 msgid "Request to cancel"
 msgstr "Pyydä perumaan"
