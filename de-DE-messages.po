@@ -1,9 +1,9 @@
 # Compendium of de.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 25.06.00.013\n"
+"Project-Id-Version: Koha 25.06.00.016\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-09-04 03:02+0000\n"
+"POT-Creation-Date: 2025-09-06 03:01+0000\n"
 "PO-Revision-Date: 2025-08-19 03:00+0000\n"
 "Last-Translator: Katrin Fischer <katrin.fischer@bsz-bw.de>\n"
 "Language-Team: Koha Translation Team\n"
@@ -4167,12 +4167,12 @@ msgstr "Kasse wählen"
 msgid "Set desk"
 msgstr "Theke wählen"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/holds_table.inc:237
+#: koha-tmpl/intranet-tmpl/prog/en/includes/holds_table.inc:247
 #, perl-brace-format
 msgid "Only item {barcode}"
 msgstr "Nur Exemplar {barcode}"
 
-#: koha-tmpl/intranet-tmpl/prog/en/includes/holds_table.inc:239
+#: koha-tmpl/intranet-tmpl/prog/en/includes/holds_table.inc:249
 msgid "Only item [No barcode]"
 msgstr "Nur Exemplar [Kein Barcode]"
 
@@ -5027,19 +5027,19 @@ msgstr "Administration"
 msgid "About Koha"
 msgstr "Über Koha"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:289
+#: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:290
 msgid "Module current"
 msgstr "Aktuelles Modul"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:292
+#: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:293
 msgid "Module upgrade needed"
 msgstr "Modul-Upgrade benötigt"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:296
+#: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:297
 msgid "Required module missing"
 msgstr "Benötigtes Modul fehlt"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:299
+#: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:300
 msgid "Optional module missing"
 msgstr "Optionales Modul fehlt"
 
@@ -5117,7 +5117,7 @@ msgid "Managed by:"
 msgstr "Verwaltet von:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/basket.tt:567
-#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/basket.tt:885
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/basket.tt:873
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/ordered.tt:43
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/orderreceive.tt:112
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/parcel.tt:270
@@ -5130,14 +5130,14 @@ msgctxt "noun"
 msgid "Order"
 msgstr "Bestellung"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/basket.tt:827
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/basket.tt:811
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/newordersuggestion.tt:103
 #, fuzzy
 msgctxt "verb"
 msgid "Link suggestion"
 msgstr "Anschaffungsvorschlag anlegen"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/basket.tt:1342
+#: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/basket.tt:1346
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/neworderempty.tt:785
 msgid "Add user"
 msgstr "Benutzer hinzufügen"
@@ -8450,7 +8450,7 @@ msgstr "Vormerkungen bestätigen"
 msgid "Holds"
 msgstr "Vormerkungen"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:1270
+#: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:1331
 msgid "Hold"
 msgid_plural "Holds"
 msgstr[0] "Vormerkung"
@@ -8925,8 +8925,8 @@ msgid "Export data"
 msgstr "Datenexport"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/holidays.tt:11
-#: koha-tmpl/intranet-tmpl/prog/en/modules/tools/holidays.tt:29
-#: koha-tmpl/intranet-tmpl/prog/en/modules/tools/holidays.tt:35
+#: koha-tmpl/intranet-tmpl/prog/en/modules/tools/holidays.tt:33
+#: koha-tmpl/intranet-tmpl/prog/en/modules/tools/holidays.tt:39
 #, perl-brace-format
 msgid "{library} calendar"
 msgstr "Kalender für {library}"
@@ -9593,6 +9593,48 @@ msgstr "Divers:"
 #, perl-brace-format
 msgid "{renewals_left} of {renewals_allowed} renewals remaining"
 msgstr "{renewals_left} von {renewals_allowed} Verlängerungen verbleiben"
+
+#: tools/inventory.pl:449
+msgid "Problem"
+msgstr ""
+
+#: tools/inventory.pl:464
+#, fuzzy
+msgid "wrong place"
+msgstr "Rechnungsstelle"
+
+#: tools/inventory.pl:466
+#, fuzzy
+msgid "unselected notforloan status"
+msgstr "Nicht-ausleihbar-Status"
+
+#: tools/inventory.pl:468
+msgid "missing"
+msgstr ""
+
+#: tools/inventory.pl:470
+#, fuzzy
+msgid "no barcode"
+msgstr "Barcode"
+
+#: tools/inventory.pl:472
+#, fuzzy
+msgid "checked out"
+msgstr "Ausgeliehen"
+
+#: tools/inventory.pl:474
+#, fuzzy
+msgid "shelved out of order"
+msgstr "Steuersumme bei Bestellung"
+
+#: tools/inventory.pl:476
+#, fuzzy
+msgid "item was lost"
+msgstr "Exemplar vermisst"
+
+#: tools/inventory.pl:491
+msgid "barcode not found"
+msgstr ""
 
 #~ msgid "Add vendor"
 #~ msgstr "Neuer Lieferant"
