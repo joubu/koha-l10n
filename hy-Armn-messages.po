@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Koha 25.06.00.016\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-09-06 03:01+0000\n"
+"POT-Creation-Date: 2025-09-19 03:01+0000\n"
 "PO-Revision-Date: 2025-09-13 03:00+0000\n"
 "Last-Translator: tigran <tigran@flib.sci.am>\n"
 "Language-Team: Koha Translation Team\n"
@@ -4308,7 +4308,7 @@ msgstr "Mana Knowledge Base հաշվետվությունների որոնում"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/itemtypes.tt:34
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/koha2marclinks.tt:10
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/library_groups.tt:11
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/localization.tt:9
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/localization.tt:15
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marc-overlay-rules.tt:13
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marc_subfields_structure.tt:30
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marctagstructure.tt:30
@@ -4490,7 +4490,7 @@ msgstr "Mana Knowledge Base հաշվետվությունների որոնում"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/labels/label-edit-template.tt:13
 #: koha-tmpl/intranet-tmpl/prog/en/modules/labels/label-home.tt:10
 #: koha-tmpl/intranet-tmpl/prog/en/modules/labels/label-manage.tt:31
-#: koha-tmpl/intranet-tmpl/prog/en/modules/labels/label-print.tt:7
+#: koha-tmpl/intranet-tmpl/prog/en/modules/labels/label-print.tt:8
 #: koha-tmpl/intranet-tmpl/prog/en/modules/labels/result.tt:50
 #: koha-tmpl/intranet-tmpl/prog/en/modules/labels/search.tt:7
 #: koha-tmpl/intranet-tmpl/prog/en/modules/labels/spinelabel-home.tt:10
@@ -4881,6 +4881,7 @@ msgid "Suspension"
 msgstr "Կասեցում"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/restriction-types.inc:13
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-discharge.tt:12
 msgid "Discharge"
 msgstr "Ապագանձում"
 
@@ -4900,7 +4901,6 @@ msgstr "Փլագիններ"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/clubs/clubs-add-modify.tt:17
 #: koha-tmpl/intranet-tmpl/prog/en/modules/clubs/clubs.tt:12
 #: koha-tmpl/intranet-tmpl/prog/en/modules/clubs/templates-add-modify.tt:17
-#: koha-tmpl/intranet-tmpl/prog/en/modules/labels/label-print.tt:7
 #: koha-tmpl/intranet-tmpl/prog/en/modules/labels/spinelabel-print.tt:10
 #: koha-tmpl/intranet-tmpl/prog/en/modules/patron_lists/add-modify.tt:14
 #: koha-tmpl/intranet-tmpl/prog/en/modules/patron_lists/list.tt:12
@@ -4983,6 +4983,7 @@ msgstr "Գործիքներ"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/itemtypes.tt:34
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/koha2marclinks.tt:10
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/library_groups.tt:11
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/localization.tt:11
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marc-overlay-rules.tt:13
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marc_subfields_structure.tt:30
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marctagstructure.tt:30
@@ -5201,6 +5202,7 @@ msgstr "Պատվերի փնտրում"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/member.tt:20
 #: koha-tmpl/intranet-tmpl/prog/en/modules/serials/result.tt:7
 #: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-search.tt:13
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:41
 msgid "Search results"
 msgstr "Փնտրման արդյունքներ"
 
@@ -5789,6 +5791,7 @@ msgid "Confirm deletion of library '{library}'"
 msgstr "Հաստատիր '{library}' գրադարանի ջնջումը"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/branches.tt:25
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-library.tt:18
 msgid "Libraries"
 msgstr "Գրադարաններ"
 
@@ -6178,10 +6181,11 @@ msgid "Data deleted"
 msgstr "Տվյալները ջնջված են"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/itemtypes.tt:33
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/localization.tt:11
 msgid "Item types"
 msgstr "Նյութի տեսակներ"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/itemtypes.tt:392
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/itemtypes.tt:390
 #, perl-brace-format
 msgid "Are you sure you want to delete item type '{item_type}'?"
 msgstr "Իսկապե՞ս ուզում եք ջնջել '{item_type}' նյութի տեսակը:"
@@ -6194,9 +6198,28 @@ msgstr "Կոհայից դեպի ՄԵԸՔ քարտեզավորում"
 msgid "Library groups"
 msgstr "Գրադարանային խմբեր"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/localization.tt:8
-msgid "Localization"
-msgstr "Տեղայնացում"
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/localization.tt:10
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/localization.tt:57
+#, fuzzy, perl-brace-format
+msgid "Add translations for item type '{code}'"
+msgstr "Ձևափոխել այցելուի հատկանիշի '{code}' տեսակը"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/localization.tt:13
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/localization.tt:48
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/localization.tt:59
+#, perl-brace-format
+msgid "Add translations for '{code}'"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/localization.tt:41
+#, fuzzy, perl-brace-format
+msgid "Modify item type '{code}'"
+msgstr "Ձևափոխիր նյութի '{item_type}' տեսակը"
+
+#: koha-tmpl/intranet-tmpl/prog/en/modules/admin/localization.tt:137
+#, fuzzy, perl-brace-format
+msgid "Return to item type '{code}'"
+msgstr "Ձևափոխել այցելուի հատկանիշի '{code}' տեսակը"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/marc-overlay-rules.tt:12
 msgid "Record overlay rules"
@@ -6647,6 +6670,7 @@ msgid "Catalog"
 msgstr "Քարտարան"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/basket/downloadcart.tt:6
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-downloadcart.tt:6
 msgid "Download cart"
 msgstr "Ներբեռնեք զամբյուղը"
 
@@ -6710,6 +6734,7 @@ msgid "Advanced search"
 msgstr "Խորացված որոնում"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/detail.tt:33
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-detail.tt:39
 #, perl-brace-format
 msgid "Details for {title}"
 msgstr "մանրամասներ {title} վերնագրի համար"
@@ -6770,6 +6795,7 @@ msgid "Results of search"
 msgstr "Որոնման արդյունքներ"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/results.tt:32
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:44
 msgid "You did not specify any search criteria"
 msgstr "Դուք որոնման որևէ չափանիշ չեք նշել"
 
@@ -6823,6 +6849,7 @@ msgstr "ՄԵԸՔ ներմուծում"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/labels/label-edit-template.tt:13
 #: koha-tmpl/intranet-tmpl/prog/en/modules/labels/label-home.tt:10
 #: koha-tmpl/intranet-tmpl/prog/en/modules/labels/label-manage.tt:31
+#: koha-tmpl/intranet-tmpl/prog/en/modules/labels/label-print.tt:8
 #: koha-tmpl/intranet-tmpl/prog/en/modules/labels/spinelabel-home.tt:10
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/automatic_item_modification_by_age.tt:14
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/batchMod-del.tt:20
@@ -7756,7 +7783,7 @@ msgstr "Պիտակների փաթեթներ"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/labels/label-edit-template.tt:13
 #: koha-tmpl/intranet-tmpl/prog/en/modules/labels/label-home.tt:9
 #: koha-tmpl/intranet-tmpl/prog/en/modules/labels/label-manage.tt:31
-#: koha-tmpl/intranet-tmpl/prog/en/modules/labels/label-print.tt:7
+#: koha-tmpl/intranet-tmpl/prog/en/modules/labels/label-print.tt:8
 msgid "Label creator"
 msgstr "Պիտակի ստեղծող"
 
@@ -7836,9 +7863,10 @@ msgstr "փաթեթ"
 msgid "Are you sure you want to delete this?"
 msgstr "Իսկապե՞ս ուզում եք ջնջել սա:"
 
-#: koha-tmpl/intranet-tmpl/prog/en/modules/labels/label-print.tt:6
-msgid "Label printing/exporting"
-msgstr "Պիտակի տպում/արտահանում"
+#: koha-tmpl/intranet-tmpl/prog/en/modules/labels/label-print.tt:7
+#, fuzzy
+msgid "Label export"
+msgstr "Պիտակի ստեղծող"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/labels/result.tt:50
 #: koha-tmpl/intranet-tmpl/prog/en/modules/labels/search.tt:7
@@ -8192,8 +8220,9 @@ msgid "Actions"
 msgstr "Գործողություններ"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/patroncards/print.tt:8
-msgid "Patron card printing/exporting"
-msgstr "Հաճախորդի քարտի տպում/արտահանում"
+#, fuzzy
+msgid "Export"
+msgstr "Արտահանել տվյալները"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/patroncards/print.tt:9
 msgid "Patron cards"
@@ -9024,6 +9053,7 @@ msgid "Overdue notice/status triggers"
 msgstr "Ժամկետանց ծանուցում/կարգավիճակի գործարկիչներ"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/page.tt:12
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-page.tt:14
 msgid "Page error"
 msgstr "Էջի սխալ"
 
@@ -9508,42 +9538,196 @@ msgstr "Թերթիր մեր քարտարանը"
 msgid "Course reserves for '{course_name}'"
 msgstr "Դասընթացի պահուստներ '{course_name}' համար"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:234
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-curbside-pickups.tt:14
+#, fuzzy
+msgid "Your curbside pickups"
+msgstr "Մայթեզրի վերցնումներ"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-downloadshelf.tt:12
+#, fuzzy, perl-brace-format
+msgid "Download list {list}"
+msgstr "Բեռնաթափիր ցուցակ"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-full-serial-issues.tt:14
+#, fuzzy, perl-brace-format
+msgid "Full subscription history for {title}"
+msgstr "Դուրս տրումների պատմությունը՝ {title}"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-holdshistory.tt:17
+#, fuzzy
+msgid "Your holds history"
+msgstr "Պահումների պատմությունը"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-idref.tt:6
+#, perl-brace-format
+msgid "Your search IDREF for ppn {ppn}"
+msgstr ""
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-illrequests.tt:15
+msgid "Your interlibrary loan requests"
+msgstr ""
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-imageviewer.tt:12
+#, fuzzy, perl-brace-format
+msgid "Images for {title}"
+msgstr "Նյութի մանրամասներ՝ {title}"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-issue-note.tt:13
+#, fuzzy, perl-brace-format
+msgid "Editing checkout note for {title}"
+msgstr "Դուրս տրումների պատմությունը՝ {title}"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:239
 msgid "checkout"
 msgid_plural "checkouts"
 msgstr[0] "դուրս տրումներ"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:242
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:247
 msgid "overdue"
 msgid_plural "overdues"
 msgstr[0] "Ժամկետանցներ"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:250
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:255
 msgid "hold pending"
 msgid_plural "holds pending"
 msgstr[0] "առկախված պահումներ"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:258
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:263
 msgid "hold waiting"
 msgid_plural "holds waiting"
 msgstr[0] "սպասող պահումներ"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:275
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:282
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:280
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-main.tt:287
 msgid "message"
 msgid_plural "messages"
 msgstr[0] "հաղորդագրություններ"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:544
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry-update-submitted.tt:11
+msgid "Updates submitted"
+msgstr ""
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:40
+#, fuzzy
+msgid "Update your personal details"
+msgstr "Այլ ֆիզիկական մանրամասներ"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:42
+#, fuzzy
+msgid "Register a new account"
+msgstr "Գրանցման ամսաթիվ"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-memberentry.tt:554
 msgctxt "gender"
 msgid "Other:"
 msgstr "Այլ:"
 
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:447
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-messaging.tt:11
+msgid "Your messaging settings"
+msgstr ""
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-news-rss.tt:11
+#, fuzzy, perl-brace-format
+msgid "News from {library} catalog"
+msgstr "{library} քարտարան"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-news-rss.tt:13
+#, fuzzy
+msgid "News from the library"
+msgstr "Նոր գրադարան"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-overdrive-search.tt:12
+#, fuzzy, perl-brace-format
+msgid "OverDrive search for '{keyword}'"
+msgstr "Որոնման արդյունքներ '{search_keyword}' համար"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-passwd.tt:12
+#, fuzzy
+msgid "Change your password"
+msgstr "Անվավեր մուտքանուն կամ գաղտնաբառ"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-password-recovery.tt:12
+#, fuzzy
+msgid "Forgotten password recovery"
+msgstr "Թարմացրու գաղտնաբառը"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-patron-consent.tt:13
+#, fuzzy
+msgid "Your consents"
+msgstr "Ձեր գանձումները"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-privacy.tt:11
+#, fuzzy
+msgid "Your privacy management"
+msgstr "Ձեր վճարումը"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-readingrecord.tt:15
+#, fuzzy
+msgid "Your checkout history"
+msgstr "Որոնման պատմություն"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recall.tt:13
+#, fuzzy
+msgid "Recall"
+msgstr "Հետ կանչեր"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-recalls.tt:9
+#, fuzzy
+msgid "Your recalls history"
+msgstr "Հետկանչերի պատմություն"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-registration-email-sent.tt:11
+msgid "Please confirm your registration"
+msgstr ""
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reportproblem.tt:11
+msgid "Report a problem"
+msgstr ""
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-request-article.tt:14
+#, fuzzy, perl-brace-format
+msgid "Request article from {title}"
+msgstr "Հոդվածի հարցում"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reserve.tt:17
+msgid "Placing a hold"
+msgstr ""
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-reset-password.tt:10
+msgid "Reset your password"
+msgstr ""
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-restrictedpage.tt:14
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-restrictedpage.tt:32
+#, fuzzy
+msgid "Restricted page"
+msgstr "Սահմանափակված"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-results.tt:39
+#, fuzzy, perl-brace-format
+msgid "Results of search for '{keyword}'"
+msgstr "Որոնման արդյունքներ՝ {query_desc}"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-review.tt:7
+#, fuzzy, perl-brace-format
+msgid "Comments on {title}"
+msgstr "Հետ ընդունեք {title} -ը"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-routing-lists.tt:13
+#, fuzzy
+msgid "Your routing lists"
+msgstr "Շրջաբերական նոր ցուցակ"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-search-history.tt:14
+#, fuzzy
+msgid "Your search history"
+msgstr "Որոնման պատմություն"
+
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:438
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:457
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:466
 #: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:475
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:484
-#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:790
+#: koha-tmpl/opac-tmpl/bootstrap/en/modules/opac-user.tt:791
 #, perl-brace-format
 msgid "{renewals_left} of {renewals_allowed} renewals remaining"
 msgstr "{renewals_left} ընդամենը {renewals_allowed} մնացող թարմացումներից"
@@ -9625,8 +9809,14 @@ msgstr "շտրիխ կոդը չի գտնվել"
 #~ msgid "Koha itemtype"
 #~ msgstr "Կոհա նյութի տեսակ"
 
+#~ msgid "Label printing/exporting"
+#~ msgstr "Պիտակի տպում/արտահանում"
+
 #~ msgid "Layouts"
 #~ msgstr "Դասավորություններ"
+
+#~ msgid "Localization"
+#~ msgstr "Տեղայնացում"
 
 #, perl-brace-format
 #~ msgid "Modify system preference '{searchfield}'"
@@ -9639,6 +9829,9 @@ msgstr "շտրիխ կոդը չի գտնվել"
 #, perl-brace-format
 #~ msgid "Overdues at with fines {library}"
 #~ msgstr "Ժամկետանցներ այստեղ տուգանքներով {library}"
+
+#~ msgid "Patron card printing/exporting"
+#~ msgstr "Հաճախորդի քարտի տպում/արտահանում"
 
 #~ msgctxt "citations"
 #~ msgid "Quotes"
