@@ -1,7 +1,7 @@
 # Compendium of hi.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 25.05.03.005\n"
+"Project-Id-Version: Koha 25.05.03.008\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:15-0300\n"
 "PO-Revision-Date: 2025-07-19 03:05+0000\n"
@@ -4072,7 +4072,8 @@ msgstr "circulation.pref # ConfirmFutureHolds # भविष्य कैसा 
 
 # Circulation > Holds policy > ConfirmFutureHolds
 # Circulation > Holds policy
-msgid "circulation.pref#ConfirmFutureHolds# days from now) at checkin time. Note that this number of days will be used too in calculating the default end date for the Holds to pull-report. But it does not interfere with issuing, renewing or transferring items."
+#, fuzzy
+msgid "circulation.pref#ConfirmFutureHolds# days from now) at checkin time. Note that this number of days is used in determining which holds are considered as 'current holds'. It also sets the default end date for the Holds to pull-report. It still does not interfere with renewing items."
 msgstr "circulation.pref#ConfirmFutureHolds# अब से दिन) चेकइन के समय पर। ध्यान दें कि इस दिन की संख्या का उपयोग पुल-रिपोर्ट के लिए होल्ड्स के लिए डिफ़ॉल्ट समाप्ति तिथि की गणना में भी किया जाएगा। लेकिन यह आइटम जारी करने, नवीनीकरण करने या स्थानांतरित करने में हस्तक्षेप नहीं करता है."
 
 # Circulation > Checkout policy > RentalFeesCheckoutConfirmation
@@ -8726,6 +8727,24 @@ msgstr "लॉगिंग कार्रवाई करते समय, ए�
 msgid "logs.pref#ActionLogsTraceDepth# levels deep."
 msgstr "स्तर गहरा।"
 
+# Logging > Logging > NewsLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#AdditionalContentLog#  changes to HTML customizations, news entries, pages, and other content managed in the additional content tools."
+msgstr "logs.pref#NewsLog#  समाचार उपकरण में प्रबंधित समाचार प्रविष्टियों और अन्य सामग्री में परिवर्तन।"
+
+# Logging > Logging > AcquisitionLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#AdditionalContentLog# Don't log"
+msgstr "logs.pref#AcquisitionLog# लॉग न करें"
+
+# Tools > News > AdditionalContentsEditor
+# Tools > News
+#, fuzzy
+msgid "logs.pref#AdditionalContentLog# Log"
+msgstr "tools.pref#AdditionalContentsEditor# ."
+
 # Logging > Logging > AuthFailureLog
 # Logging > Logging
 msgid "logs.pref#AuthFailureLog#  authentication failures."
@@ -8954,21 +8973,6 @@ msgstr "logs.pref # IssueLog # लॉग"
 # Logging > Logging
 msgid "logs.pref#IssueLog# when items are checked out."
 msgstr "logs.pref # IssueLog # जब आइटम बाहर की जाँच कर रहे हैं।"
-
-# Logging > Logging > NewsLog
-# Logging > Logging
-msgid "logs.pref#NewsLog#  changes to news entries and other contents managed in the news tool."
-msgstr "logs.pref#NewsLog#  समाचार उपकरण में प्रबंधित समाचार प्रविष्टियों और अन्य सामग्री में परिवर्तन।"
-
-# Logging > Logging > NewsLog
-# Logging > Logging
-msgid "logs.pref#NewsLog# Don't log"
-msgstr "logs.pref#NewsLog# लॉग न करें"
-
-# Logging > Logging > NewsLog
-# Logging > Logging
-msgid "logs.pref#NewsLog# Log"
-msgstr "logs.pref#NewsLog# लॉग"
 
 # Logging > Logging > NoticesLog
 # Logging > Logging
@@ -13126,6 +13130,12 @@ msgstr "लॉगिंग इन"
 
 # Patrons > General > TrackLastPatronActivity
 # Patrons > General
+#, fuzzy
+msgid "patrons.pref#TrackLastPatronActivityTriggers# Patron authentication via API"
+msgstr "एक आइटम को नवीनीकृत करना"
+
+# Patrons > General > TrackLastPatronActivity
+# Patrons > General
 msgid "patrons.pref#TrackLastPatronActivityTriggers# Placing a hold on an item"
 msgstr "किसी आइटम पर एक होल्ड रखना"
 
@@ -14687,11 +14697,6 @@ msgstr "staff_interface.pref#IntranetFavicon# स्टाफ इंटरफ़
 # Staff interface > Appearance
 msgid "staff_interface.pref#IntranetNav# Show the following HTML to the left of the More menu at the top of each page on the staff interface (should be a list of links or blank):"
 msgstr "staff_interface.pref#IntranetNav# स्टाफ इंटरफ़ेस पर प्रत्येक पृष्ठ के शीर्ष पर अधिक मेनू के बाईं ओर निम्न HTML दिखाएं (लिंक या रिक्त की एक सूची होनी चाहिए):"
-
-# Staff interface > Appearance > IntranetReportsHomeHTML
-# Staff interface > Appearance
-msgid "staff_interface.pref#IntranetReportsHomeHTML# Show the following HTML in its own div on the bottom of the home page of the reports module:"
-msgstr "staff_interface.pref#IntranetReportsHomeHTML# रिपोर्ट मॉड्यूल के मुख पृष्ठ के तल पर अपनी स्वयं की div में निम्न HTML दिखाएं:"
 
 # Staff interface > Appearance > IntranetSlipPrinterJS
 # Staff interface > Appearance
@@ -16713,6 +16718,16 @@ msgstr "web_services.pref # SvcMaxReportRows # एक रिपोर्ट र�
 #~ msgid "logs.pref#DumpSearchQueryTemplate# dump search query as a template parameter, requires <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=DumpTemplateVars\">DumpTemplateVars</a>[interface] to be visible."
 #~ msgstr "logs.pref#DumpSearchQueryTemplate# एक टेम्पलेट पैरामीटर के रूप में खोज क्वेरी को डंप करें, की आवश्यकता है <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=DumpTemplateVars\">DumpTemplateVars</a>[इंटरफ़ेस] दिखाई देने के लिए."
 
+# Logging > Logging > NewsLog
+# Logging > Logging
+#~ msgid "logs.pref#NewsLog# Don't log"
+#~ msgstr "logs.pref#NewsLog# लॉग न करें"
+
+# Logging > Logging > NewsLog
+# Logging > Logging
+#~ msgid "logs.pref#NewsLog# Log"
+#~ msgstr "logs.pref#NewsLog# लॉग"
+
 # OPAC > Policy > BlockExpiredPatronOpacActions
 # OPAC > Policy
 #~ msgid "opac.pref#BlockExpiredPatronOpacActions# Don't block"
@@ -16814,6 +16829,11 @@ msgstr "web_services.pref # SvcMaxReportRows # एक रिपोर्ट र�
 # Serials
 #~ msgid "serials.pref#RoutingSerials# the routing list feature in the serials module."
 #~ msgstr "सीरियल मॉड्यूल में रूटिंग सूची सुविधा."
+
+# Staff interface > Appearance > IntranetReportsHomeHTML
+# Staff interface > Appearance
+#~ msgid "staff_interface.pref#IntranetReportsHomeHTML# Show the following HTML in its own div on the bottom of the home page of the reports module:"
+#~ msgstr "staff_interface.pref#IntranetReportsHomeHTML# रिपोर्ट मॉड्यूल के मुख पृष्ठ के तल पर अपनी स्वयं की div में निम्न HTML दिखाएं:"
 
 # Staff interface > Appearance > IntranetmainUserblock
 # Staff interface > Appearance

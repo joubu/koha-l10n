@@ -1,7 +1,7 @@
 # Compendium of eu.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 25.05.03.005\n"
+"Project-Id-Version: Koha 25.05.03.008\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:11-0300\n"
 "PO-Revision-Date: 2022-05-01 09:14-0300\n"
@@ -4364,7 +4364,7 @@ msgstr "Etorkizunean itxaronegoeran dauden eskaerak baieztatu (hasi beranduenez"
 # Circulation > Holds policy > ConfirmFutureHolds
 # Circulation > Holds Policy
 #, fuzzy
-msgid "circulation.pref#ConfirmFutureHolds# days from now) at checkin time. Note that this number of days will be used too in calculating the default end date for the Holds to pull-report. But it does not interfere with issuing, renewing or transferring items."
+msgid "circulation.pref#ConfirmFutureHolds# days from now) at checkin time. Note that this number of days is used in determining which holds are considered as 'current holds'. It also sets the default end date for the Holds to pull-report. It still does not interfere with renewing items."
 msgstr "Hemendik aurreragoko egunak) erregistroaren denboran. Kontuan izan egun kopuru hau Holds to pull txosteneko lehentasuneko data amaieraren kalkulua egiteko erabiliko dela. Baina ez du oztopatzen liburuen mailegu, berritze edo transferentzian."
 
 # Circulation > Checkout policy > RentalFeesCheckoutConfirmation
@@ -9298,6 +9298,24 @@ msgstr ""
 msgid "logs.pref#ActionLogsTraceDepth# levels deep."
 msgstr ""
 
+# Logging > Logging > NewsLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#AdditionalContentLog#  changes to HTML customizations, news entries, pages, and other content managed in the additional content tools."
+msgstr "autoritate erregistroetako aldaketak."
+
+# Logging > Logging > AcquisitionLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#AdditionalContentLog# Don't log"
+msgstr "Ez erregistratu"
+
+# Logging > Logging > AcquisitionLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#AdditionalContentLog# Log"
+msgstr "Erregistratu"
+
 # Logging > Logging > AuthFailureLog
 # Logging > Logging
 #, fuzzy
@@ -9541,24 +9559,6 @@ msgstr "Erregistratu"
 # Logging > Logging
 msgid "logs.pref#IssueLog# when items are checked out."
 msgstr "elementuak maileguan uzten direnean."
-
-# Logging > Logging > NewsLog
-# Logging > Logging
-#, fuzzy
-msgid "logs.pref#NewsLog#  changes to news entries and other contents managed in the news tool."
-msgstr "autoritate erregistroetako aldaketak."
-
-# Logging > Logging > NewsLog
-# Logging > Logging
-#, fuzzy
-msgid "logs.pref#NewsLog# Don't log"
-msgstr "Ez erregistratu"
-
-# Logging > Logging > NewsLog
-# Logging > Logging
-#, fuzzy
-msgid "logs.pref#NewsLog# Log"
-msgstr "Erregistratu"
 
 # Logging > Logging > NoticesLog
 # Logging > Logging
@@ -13904,6 +13904,12 @@ msgstr "Bai"
 # Patrons > General > TrackLastPatronActivity
 # Patrons > General
 #, fuzzy
+msgid "patrons.pref#TrackLastPatronActivityTriggers# Patron authentication via API"
+msgstr "Ez"
+
+# Patrons > General > TrackLastPatronActivity
+# Patrons > General
+#, fuzzy
 msgid "patrons.pref#TrackLastPatronActivityTriggers# Placing a hold on an item"
 msgstr "bazkide orokor motak"
 
@@ -15567,12 +15573,6 @@ msgstr "(e)ko irudia langileen interfazearen gogokoen ikonoarentzat. (URL oso ba
 #, fuzzy
 msgid "staff_interface.pref#IntranetNav# Show the following HTML to the left of the More menu at the top of each page on the staff interface (should be a list of links or blank):"
 msgstr "Erakutsi ondorengo HTML ezkerreko...  (loturen zerrenda bat edo hutsunea izan daiteke):"
-
-# Staff interface > Appearance > IntranetReportsHomeHTML
-# Staff Client > Appearance
-#, fuzzy
-msgid "staff_interface.pref#IntranetReportsHomeHTML# Show the following HTML in its own div on the bottom of the home page of the reports module:"
-msgstr "Erakutsi ondorengo HTML zure div-ean txosten-moduloko orri nagusiko amaieran:"
 
 # Staff interface > Appearance > IntranetSlipPrinterJS
 msgid "staff_interface.pref#IntranetSlipPrinterJS# Use the following JavaScript for printing slips. See detailed description on the <a href='https://wiki.koha-community.org/wiki/Setting_up_slip_printer_to_print_silently'>Koha Wiki</a> and eventually Firefox add-on <a href='https://github.com/edabg/jsprintsetup/wiki'>jsPrintSetup documentation</a>:"
@@ -17631,6 +17631,18 @@ msgstr "Txosten baten lerroak informeen web-zerbitzu bidez eskatua"
 #~ msgid "enhanced_content.pref#RecordedBooksLibraryID# Show items from the RecordedBooks catalog of library ID"
 #~ msgstr "Erakutsi elementuak liburutegiko katalogoko OverDrive-etik #"
 
+# Logging > Logging > NewsLog
+# Logging > Logging
+#, fuzzy
+#~ msgid "logs.pref#NewsLog# Don't log"
+#~ msgstr "Ez erregistratu"
+
+# Logging > Logging > NewsLog
+# Logging > Logging
+#, fuzzy
+#~ msgid "logs.pref#NewsLog# Log"
+#~ msgstr "Erregistratu"
+
 # OPAC > Policy > BlockExpiredPatronOpacActions
 # OPAC > Policy
 #~ msgid "opac.pref#BlockExpiredPatronOpacActions# Don't block"
@@ -17711,6 +17723,12 @@ msgstr "Txosten baten lerroak informeen web-zerbitzu bidez eskatua"
 # Serials
 #~ msgid "serials.pref#RoutingSerials# the routing list feature in the serials module."
 #~ msgstr "aldizkako argitalpenen moduloan zirkulazio-zerrendaren funtzioa."
+
+# Staff interface > Appearance > IntranetReportsHomeHTML
+# Staff Client > Appearance
+#, fuzzy
+#~ msgid "staff_interface.pref#IntranetReportsHomeHTML# Show the following HTML in its own div on the bottom of the home page of the reports module:"
+#~ msgstr "Erakutsi ondorengo HTML zure div-ean txosten-moduloko orri nagusiko amaieran:"
 
 # Staff interface > Appearance > IntranetmainUserblock
 # Staff Client > Appearance

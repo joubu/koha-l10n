@@ -1,7 +1,7 @@
 # Compendium of nl_NL.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 25.05.03.005\n"
+"Project-Id-Version: Koha 25.05.03.008\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:26-0300\n"
 "PO-Revision-Date: 2025-08-15 03:04+0000\n"
@@ -4090,7 +4090,8 @@ msgstr "Bevestig toekomstige aanvraagverzoeken (vanaf niet later dan"
 
 # Circulation > Holds policy > ConfirmFutureHolds
 # Circulation > Holds Policy
-msgid "circulation.pref#ConfirmFutureHolds# days from now) at checkin time. Note that this number of days will be used too in calculating the default end date for the Holds to pull-report. But it does not interfere with issuing, renewing or transferring items."
+#, fuzzy
+msgid "circulation.pref#ConfirmFutureHolds# days from now) at checkin time. Note that this number of days is used in determining which holds are considered as 'current holds'. It also sets the default end date for the Holds to pull-report. It still does not interfere with renewing items."
 msgstr "dagen vanaf nu) op het inlevermoment. Dit aantal dagen wordt ook gebruikt in het berekenen van de standaard inleverdatum voor het Op te halen aanvragen-overzicht. Het heeft geen invloed op de uitgifte, verlenging of het versturen van materialen."
 
 # Circulation > Checkout policy > RentalFeesCheckoutConfirmation
@@ -8711,6 +8712,23 @@ msgstr "Sla bij het loggen van acties een stack trace op die maximaal"
 msgid "logs.pref#ActionLogsTraceDepth# levels deep."
 msgstr "niveaus diep gaat."
 
+# Logging > Logging > NewsLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#AdditionalContentLog#  changes to HTML customizations, news entries, pages, and other content managed in the additional content tools."
+msgstr "van veranderingen van nieuwsberichten en andere zaken in de nieuwssectie."
+
+# Logging > Logging > AcquisitionLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#AdditionalContentLog# Don't log"
+msgstr "Niet loggen"
+
+# Tools > News > AdditionalContentsEditor
+#, fuzzy
+msgid "logs.pref#AdditionalContentLog# Log"
+msgstr "."
+
 # Logging > Logging > AuthFailureLog
 # Logging > Logging
 msgid "logs.pref#AuthFailureLog#  authentication failures."
@@ -8938,21 +8956,6 @@ msgstr "Loggen"
 # Logging > Logging
 msgid "logs.pref#IssueLog# when items are checked out."
 msgstr "wanneer exemplaren uitgeleend worden."
-
-# Logging > Logging > NewsLog
-# Logging > Logging
-msgid "logs.pref#NewsLog#  changes to news entries and other contents managed in the news tool."
-msgstr "van veranderingen van nieuwsberichten en andere zaken in de nieuwssectie."
-
-# Logging > Logging > NewsLog
-# Logging > Logging
-msgid "logs.pref#NewsLog# Don't log"
-msgstr "Niet loggen"
-
-# Logging > Logging > NewsLog
-# Logging > Logging
-msgid "logs.pref#NewsLog# Log"
-msgstr "Loggen"
 
 # Logging > Logging > NoticesLog
 # Logging > Logging
@@ -13011,6 +13014,12 @@ msgstr "Log in"
 
 # Patrons > General > TrackLastPatronActivity
 # Patrons > General
+#, fuzzy
+msgid "patrons.pref#TrackLastPatronActivityTriggers# Patron authentication via API"
+msgstr "Een lener aanmaken"
+
+# Patrons > General > TrackLastPatronActivity
+# Patrons > General
 msgid "patrons.pref#TrackLastPatronActivityTriggers# Placing a hold on an item"
 msgstr "Een exemplaar reserveren"
 
@@ -14551,11 +14560,6 @@ msgstr "als stafinterface favicon. (Dit moet een volledige URL zijn, beginnend m
 # Staff interface > Appearance
 msgid "staff_interface.pref#IntranetNav# Show the following HTML to the left of the More menu at the top of each page on the staff interface (should be a list of links or blank):"
 msgstr "Toon de volgende HTML links van het Meer menu bovenaan elke pagina in de stafinterface (moet een lijst met links zijn of leeg):"
-
-# Staff interface > Appearance > IntranetReportsHomeHTML
-# OPAC > Appearance
-msgid "staff_interface.pref#IntranetReportsHomeHTML# Show the following HTML in its own div on the bottom of the home page of the reports module:"
-msgstr "Toon de volgende HTML in een apart blok op de hoofdpagina van de rapporten module:"
 
 # Staff interface > Appearance > IntranetSlipPrinterJS
 # Staff interface > Appearance
@@ -16560,6 +16564,16 @@ msgstr "rijen van een rapport dat opgevraagd is via de rapporten webservice."
 #~ msgid "logs.pref#DumpSearchQueryTemplate# dump search query as a template parameter, requires <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=DumpTemplateVars\">DumpTemplateVars</a>[interface] to be visible."
 #~ msgstr "de zoekopdracht als sjabloonparameter opslaan, vereist <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=DumpTemplateVars\">DumpTemplateVars</a>[interface] om zichtbaar te zijn."
 
+# Logging > Logging > NewsLog
+# Logging > Logging
+#~ msgid "logs.pref#NewsLog# Don't log"
+#~ msgstr "Niet loggen"
+
+# Logging > Logging > NewsLog
+# Logging > Logging
+#~ msgid "logs.pref#NewsLog# Log"
+#~ msgstr "Loggen"
+
 # OPAC > Policy > BlockExpiredPatronOpacActions
 # OPAC > Policy
 #~ msgid "opac.pref#BlockExpiredPatronOpacActions# Don't block"
@@ -16661,6 +16675,11 @@ msgstr "rijen van een rapport dat opgevraagd is via de rapporten webservice."
 # Serials
 #~ msgid "serials.pref#RoutingSerials# the routing list feature in the serials module."
 #~ msgstr "de circulatielijst optie in de tijdschriftenmodule."
+
+# Staff interface > Appearance > IntranetReportsHomeHTML
+# OPAC > Appearance
+#~ msgid "staff_interface.pref#IntranetReportsHomeHTML# Show the following HTML in its own div on the bottom of the home page of the reports module:"
+#~ msgstr "Toon de volgende HTML in een apart blok op de hoofdpagina van de rapporten module:"
 
 # Staff interface > Appearance > IntranetmainUserblock
 # OPAC > Appearance

@@ -1,7 +1,7 @@
 # Compendium of pbr.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 25.05.03.005\n"
+"Project-Id-Version: Koha 25.05.03.008\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:27-0300\n"
 "PO-Revision-Date: 2022-05-01 11:18-0300\n"
@@ -3770,7 +3770,7 @@ msgid "circulation.pref#ConfirmFutureHolds# Confirm future hold requests (starti
 msgstr ""
 
 # Circulation > Holds policy > ConfirmFutureHolds
-msgid "circulation.pref#ConfirmFutureHolds# days from now) at checkin time. Note that this number of days will be used too in calculating the default end date for the Holds to pull-report. But it does not interfere with issuing, renewing or transferring items."
+msgid "circulation.pref#ConfirmFutureHolds# days from now) at checkin time. Note that this number of days is used in determining which holds are considered as 'current holds'. It also sets the default end date for the Holds to pull-report. It still does not interfere with renewing items."
 msgstr ""
 
 # Circulation > Checkout policy > ConsiderLibraryHoursInCirculation
@@ -8336,6 +8336,22 @@ msgstr ""
 msgid "logs.pref#ActionLogsTraceDepth# levels deep."
 msgstr ""
 
+# Logging > Logging > AdditionalContentLog
+msgid "logs.pref#AdditionalContentLog#  changes to HTML customizations, news entries, pages, and other content managed in the additional content tools."
+msgstr ""
+
+# Logging > Logging > AcquisitionLog
+# OPAC > Features
+#, fuzzy
+msgid "logs.pref#AdditionalContentLog# Don't log"
+msgstr "opac.pref#OPACpatronimages# Ne pas afficher"
+
+# Logging > Logging > FinesLog
+# OPAC > Features
+#, fuzzy
+msgid "logs.pref#AdditionalContentLog# Log"
+msgstr "opac.pref#OPACpatronimages# Ne pas afficher"
+
 # Logging > Logging > AuthFailureLog
 msgid "logs.pref#AuthFailureLog#  authentication failures."
 msgstr ""
@@ -8557,22 +8573,6 @@ msgstr "opac.pref#OPACpatronimages# Ne pas afficher"
 # Logging > Logging > IssueLog
 msgid "logs.pref#IssueLog# when items are checked out."
 msgstr ""
-
-# Logging > Logging > NewsLog
-msgid "logs.pref#NewsLog#  changes to news entries and other contents managed in the news tool."
-msgstr ""
-
-# Logging > Logging > NewsLog
-# OPAC > Features
-#, fuzzy
-msgid "logs.pref#NewsLog# Don't log"
-msgstr "opac.pref#OPACpatronimages# Ne pas afficher"
-
-# Logging > Logging > NewsLog
-# OPAC > Features
-#, fuzzy
-msgid "logs.pref#NewsLog# Log"
-msgstr "opac.pref#OPACpatronimages# Ne pas afficher"
 
 # Logging > Logging > NoticesLog
 msgid "logs.pref#NoticesLog#  changes to notice templates."
@@ -12500,6 +12500,10 @@ msgid "patrons.pref#TrackLastPatronActivityTriggers# Logging in"
 msgstr ""
 
 # Patrons > General > TrackLastPatronActivityTriggers
+msgid "patrons.pref#TrackLastPatronActivityTriggers# Patron authentication via API"
+msgstr ""
+
+# Patrons > General > TrackLastPatronActivityTriggers
 msgid "patrons.pref#TrackLastPatronActivityTriggers# Placing a hold on an item"
 msgstr ""
 
@@ -13927,10 +13931,6 @@ msgstr ""
 msgid "staff_interface.pref#IntranetNav# Show the following HTML to the left of the More menu at the top of each page on the staff interface (should be a list of links or blank):"
 msgstr ""
 
-# Staff interface > Appearance > IntranetReportsHomeHTML
-msgid "staff_interface.pref#IntranetReportsHomeHTML# Show the following HTML in its own div on the bottom of the home page of the reports module:"
-msgstr ""
-
 # Staff interface > Appearance > IntranetSlipPrinterJS
 msgid "staff_interface.pref#IntranetSlipPrinterJS# Use the following JavaScript for printing slips. See detailed description on the <a href='https://wiki.koha-community.org/wiki/Setting_up_slip_printer_to_print_silently'>Koha Wiki</a> and eventually Firefox add-on <a href='https://github.com/edabg/jsprintsetup/wiki'>jsPrintSetup documentation</a>:"
 msgstr ""
@@ -14688,6 +14688,18 @@ msgstr ""
 #, fuzzy
 #~ msgid "enhanced_content.pref#RecordedBooksLibraryID# ."
 #~ msgstr "enhanced_content.pref#LocalCoverImages# Afficher"
+
+# Logging > Logging > NewsLog
+# OPAC > Features
+#, fuzzy
+#~ msgid "logs.pref#NewsLog# Don't log"
+#~ msgstr "opac.pref#OPACpatronimages# Ne pas afficher"
+
+# Logging > Logging > NewsLog
+# OPAC > Features
+#, fuzzy
+#~ msgid "logs.pref#NewsLog# Log"
+#~ msgstr "opac.pref#OPACpatronimages# Ne pas afficher"
 
 # OPAC > Policy > BlockExpiredPatronOpacActions
 # OPAC > Features

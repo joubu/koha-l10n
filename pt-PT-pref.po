@@ -1,7 +1,7 @@
 # Compendium of pt.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 25.05.03.005\n"
+"Project-Id-Version: Koha 25.05.03.008\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:29-0300\n"
 "PO-Revision-Date: 2025-09-04 03:06+0000\n"
@@ -4065,7 +4065,8 @@ msgstr "Confirmar futuros pedidos de reserva (a começar antes de"
 
 # Circulation > Holds policy > ConfirmFutureHolds
 # Circulation > Holds policy
-msgid "circulation.pref#ConfirmFutureHolds# days from now) at checkin time. Note that this number of days will be used too in calculating the default end date for the Holds to pull-report. But it does not interfere with issuing, renewing or transferring items."
+#, fuzzy
+msgid "circulation.pref#ConfirmFutureHolds# days from now) at checkin time. Note that this number of days is used in determining which holds are considered as 'current holds'. It also sets the default end date for the Holds to pull-report. It still does not interfere with renewing items."
 msgstr "dias a partir de hoje) na altura da devolução. Note que este número de dias também será usado para calcular a data de término por omissão para o relatório de reservas a levantar. Mas não interfere com o empréstimo, renovação ou transferência de exemplares."
 
 # Circulation > Checkout policy > RentalFeesCheckoutConfirmation
@@ -8666,6 +8667,24 @@ msgstr "Ao registar ações, armazenar uma pilha de rastreamento que vá no máx
 msgid "logs.pref#ActionLogsTraceDepth# levels deep."
 msgstr "níveis."
 
+# Logging > Logging > NewsLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#AdditionalContentLog#  changes to HTML customizations, news entries, pages, and other content managed in the additional content tools."
+msgstr "as alterações as entradas das notícias e de outros conteúdos geridos na ferramenta de notícias."
+
+# Logging > Logging > AcquisitionLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#AdditionalContentLog# Don't log"
+msgstr "Não registar"
+
+# Tools > News > AdditionalContentsEditor
+# Tools > News
+#, fuzzy
+msgid "logs.pref#AdditionalContentLog# Log"
+msgstr "."
+
 # Logging > Logging > AuthFailureLog
 # Logging > Logging
 msgid "logs.pref#AuthFailureLog#  authentication failures."
@@ -8893,21 +8912,6 @@ msgstr "Registar"
 # Logging > Logging
 msgid "logs.pref#IssueLog# when items are checked out."
 msgstr "quando os exemplares são emprestados."
-
-# Logging > Logging > NewsLog
-# Logging > Logging
-msgid "logs.pref#NewsLog#  changes to news entries and other contents managed in the news tool."
-msgstr "as alterações as entradas das notícias e de outros conteúdos geridos na ferramenta de notícias."
-
-# Logging > Logging > NewsLog
-# Logging > Logging
-msgid "logs.pref#NewsLog# Don't log"
-msgstr "Não registar"
-
-# Logging > Logging > NewsLog
-# Logging > Logging
-msgid "logs.pref#NewsLog# Log"
-msgstr "Registar"
 
 # Logging > Logging > NoticesLog
 # Logging > Logging
@@ -12970,6 +12974,12 @@ msgstr "Autenticar"
 
 # Patrons > General > TrackLastPatronActivity
 # Patrons > General
+#, fuzzy
+msgid "patrons.pref#TrackLastPatronActivityTriggers# Patron authentication via API"
+msgstr "Criar um leitor"
+
+# Patrons > General > TrackLastPatronActivity
+# Patrons > General
 msgid "patrons.pref#TrackLastPatronActivityTriggers# Placing a hold on an item"
 msgstr "Reservar um exemplar"
 
@@ -14498,11 +14508,6 @@ msgstr "como favicon do interface do técnicos. (Deve ser um URL completo, come�
 # Staff interface > Appearance
 msgid "staff_interface.pref#IntranetNav# Show the following HTML to the left of the More menu at the top of each page on the staff interface (should be a list of links or blank):"
 msgstr "Mostrar o seguinte HTML à esquerda do menu Mais no topo de cada página do interface dos técnicos (deve ser uma lista de ligações ou vazio):"
-
-# Staff interface > Appearance > IntranetReportsHomeHTML
-# Staff interface > Appearance
-msgid "staff_interface.pref#IntranetReportsHomeHTML# Show the following HTML in its own div on the bottom of the home page of the reports module:"
-msgstr "Mostrar o seguinte HTML na sua própria div no final da página principal do módulo de relatórios:"
 
 # Staff interface > Appearance > IntranetSlipPrinterJS
 # Staff interface > Appearance
@@ -16510,6 +16515,16 @@ msgstr "linhas de um relatório pedido via web service."
 #~ msgid "logs.pref#DumpSearchQueryTemplate# dump search query as a template parameter, requires <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=DumpTemplateVars\">DumpTemplateVars</a>[interface] to be visible."
 #~ msgstr "a frase de pesquisa como parâmetro, necessita que a variável <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=DumpTemplateVars\">DumpTemplateVars</a>[interface] esteja visível."
 
+# Logging > Logging > NewsLog
+# Logging > Logging
+#~ msgid "logs.pref#NewsLog# Don't log"
+#~ msgstr "Não registar"
+
+# Logging > Logging > NewsLog
+# Logging > Logging
+#~ msgid "logs.pref#NewsLog# Log"
+#~ msgstr "Registar"
+
 # OPAC > Policy > BlockExpiredPatronOpacActions
 # OPAC > Policy
 #~ msgid "opac.pref#BlockExpiredPatronOpacActions# Don't block"
@@ -16611,6 +16626,11 @@ msgstr "linhas de um relatório pedido via web service."
 # Serials
 #~ msgid "serials.pref#RoutingSerials# the routing list feature in the serials module."
 #~ msgstr "a funcionalidade de lista de circulação no módulo de periódicos."
+
+# Staff interface > Appearance > IntranetReportsHomeHTML
+# Staff interface > Appearance
+#~ msgid "staff_interface.pref#IntranetReportsHomeHTML# Show the following HTML in its own div on the bottom of the home page of the reports module:"
+#~ msgstr "Mostrar o seguinte HTML na sua própria div no final da página principal do módulo de relatórios:"
 
 # Staff interface > Appearance > IntranetmainUserblock
 # Staff interface > Appearance

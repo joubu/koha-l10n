@@ -1,7 +1,7 @@
 # Compendium of ku.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 25.05.03.005\n"
+"Project-Id-Version: Koha 25.05.03.008\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:21-0300\n"
 "PO-Revision-Date: 2022-05-01 10:36-0300\n"
@@ -4240,7 +4240,7 @@ msgid "circulation.pref#ConfirmFutureHolds# Confirm future hold requests (starti
 msgstr ""
 
 # Circulation > Holds policy > ConfirmFutureHolds
-msgid "circulation.pref#ConfirmFutureHolds# days from now) at checkin time. Note that this number of days will be used too in calculating the default end date for the Holds to pull-report. But it does not interfere with issuing, renewing or transferring items."
+msgid "circulation.pref#ConfirmFutureHolds# days from now) at checkin time. Note that this number of days is used in determining which holds are considered as 'current holds'. It also sets the default end date for the Holds to pull-report. It still does not interfere with renewing items."
 msgstr ""
 
 # Circulation > Checkout policy > RentalFeesCheckoutConfirmation
@@ -9196,6 +9196,24 @@ msgstr ""
 msgid "logs.pref#ActionLogsTraceDepth# levels deep."
 msgstr ""
 
+# Logging > Logging > NewsLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#AdditionalContentLog#  changes to HTML customizations, news entries, pages, and other content managed in the additional content tools."
+msgstr "بۆ گۆڕینی تۆماره‌كانی نوسه‌ر"
+
+# Logging > Logging > AcquisitionLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#AdditionalContentLog# Don't log"
+msgstr "هاتنه‌ژوره‌وه‌ت تۆمار مه‌كه‌  ‌"
+
+# Logging > Logging > AcquisitionLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#AdditionalContentLog# Log"
+msgstr "هاتنه‌ژوره‌وه‌ت تۆمار بكه‌ ‌"
+
 # Logging > Logging > AuthFailureLog
 # Logging > Logging
 #, fuzzy
@@ -9441,24 +9459,6 @@ msgstr "هاتنه‌ژوره‌وه‌ت تۆمار بكه‌ ‌"
 # Logging > Logging
 msgid "logs.pref#IssueLog# when items are checked out."
 msgstr "كاتێك ئایتم به‌خواستن ده‌درێت"
-
-# Logging > Logging > NewsLog
-# Logging > Logging
-#, fuzzy
-msgid "logs.pref#NewsLog#  changes to news entries and other contents managed in the news tool."
-msgstr "بۆ گۆڕینی تۆماره‌كانی نوسه‌ر"
-
-# Logging > Logging > NewsLog
-# Logging > Logging
-#, fuzzy
-msgid "logs.pref#NewsLog# Don't log"
-msgstr "هاتنه‌ژوره‌وه‌ت تۆمار مه‌كه‌  ‌"
-
-# Logging > Logging > NewsLog
-# Logging > Logging
-#, fuzzy
-msgid "logs.pref#NewsLog# Log"
-msgstr "هاتنه‌ژوره‌وه‌ت تۆمار بكه‌ ‌"
 
 # Logging > Logging > NoticesLog
 # Logging > Logging
@@ -13763,6 +13763,12 @@ msgstr "ئه‌نجام بده‌"
 # Patrons > General > TrackLastPatronActivity
 # Patrons > General
 #, fuzzy
+msgid "patrons.pref#TrackLastPatronActivityTriggers# Patron authentication via API"
+msgstr "كارا مه‌كه‌"
+
+# Patrons > General > TrackLastPatronActivity
+# Patrons > General
+#, fuzzy
 msgid "patrons.pref#TrackLastPatronActivityTriggers# Placing a hold on an item"
 msgstr "كارا مه‌كه‌"
 
@@ -15427,12 +15433,6 @@ msgstr "بۆ ئایكۆنی ڕوكاری كارمه‌ندان (پێویسته�
 #, fuzzy
 msgid "staff_interface.pref#IntranetNav# Show the following HTML to the left of the More menu at the top of each page on the staff interface (should be a list of links or blank):"
 msgstr "إظهار HTML التالية إلى اليسار أكثر من القائمة في أعلى كل صفحة على العميل الموظفين (يجب أن تكون قائمة روابط أو فارغة):"
-
-# Staff interface > Appearance > IntranetReportsHomeHTML
-# Staff Client > Appearance
-#, fuzzy
-msgid "staff_interface.pref#IntranetReportsHomeHTML# Show the following HTML in its own div on the bottom of the home page of the reports module:"
-msgstr "ئه‌م HTML  ه‌ له‌ ستونی خۆیدا له‌ په‌ڕه‌ی سه‌ره‌كی پێگه‌ی كارمه‌نداندا نیشان بده‌"
 
 # Staff interface > Appearance > IntranetSlipPrinterJS
 msgid "staff_interface.pref#IntranetSlipPrinterJS# Use the following JavaScript for printing slips. See detailed description on the <a href='https://wiki.koha-community.org/wiki/Setting_up_slip_printer_to_print_silently'>Koha Wiki</a> and eventually Firefox add-on <a href='https://github.com/edabg/jsprintsetup/wiki'>jsPrintSetup documentation</a>:"
@@ -17512,6 +17512,18 @@ msgstr "web_services.pref#SvcMaxReportRows# rows of a report requested via the r
 #~ msgid "enhanced_content.pref#RecordedBooksLibraryID# ."
 #~ msgstr "كتێبخانه‌ی كراوه‌"
 
+# Logging > Logging > NewsLog
+# Logging > Logging
+#, fuzzy
+#~ msgid "logs.pref#NewsLog# Don't log"
+#~ msgstr "هاتنه‌ژوره‌وه‌ت تۆمار مه‌كه‌  ‌"
+
+# Logging > Logging > NewsLog
+# Logging > Logging
+#, fuzzy
+#~ msgid "logs.pref#NewsLog# Log"
+#~ msgstr "هاتنه‌ژوره‌وه‌ت تۆمار بكه‌ ‌"
+
 # OPAC > Policy > BlockExpiredPatronOpacActions
 # OPAC > Self registration and modification
 #, fuzzy
@@ -17577,6 +17589,12 @@ msgstr "web_services.pref#SvcMaxReportRows# rows of a report requested via the r
 #, fuzzy
 #~ msgid "serials.pref#RoutingListNote# Include the following note on all routing lists:"
 #~ msgstr "ئه‌م تێبینیانه‌ی لای خواره‌وه‌ له‌ سه‌رجه‌ لیسته‌كانی گواستنه‌وه‌دا"
+
+# Staff interface > Appearance > IntranetReportsHomeHTML
+# Staff Client > Appearance
+#, fuzzy
+#~ msgid "staff_interface.pref#IntranetReportsHomeHTML# Show the following HTML in its own div on the bottom of the home page of the reports module:"
+#~ msgstr "ئه‌م HTML  ه‌ له‌ ستونی خۆیدا له‌ په‌ڕه‌ی سه‌ره‌كی پێگه‌ی كارمه‌نداندا نیشان بده‌"
 
 # Staff interface > Appearance > IntranetmainUserblock
 # Staff Client > Appearance

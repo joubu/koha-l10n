@@ -1,7 +1,7 @@
 # Compendium of te.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 25.05.03.005\n"
+"Project-Id-Version: Koha 25.05.03.008\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:34-0300\n"
 "PO-Revision-Date: 2022-05-01 12:17-0300\n"
@@ -4275,7 +4275,8 @@ msgstr "భవిష్యత్ హోల్డ్ అభ్యర్థనల�
 
 # Circulation > Holds policy > ConfirmFutureHolds
 # Circulation > Holds policy
-msgid "circulation.pref#ConfirmFutureHolds# days from now) at checkin time. Note that this number of days will be used too in calculating the default end date for the Holds to pull-report. But it does not interfere with issuing, renewing or transferring items."
+#, fuzzy
+msgid "circulation.pref#ConfirmFutureHolds# days from now) at checkin time. Note that this number of days is used in determining which holds are considered as 'current holds'. It also sets the default end date for the Holds to pull-report. It still does not interfere with renewing items."
 msgstr "ఇప్పటి నుండి రోజులు) చెక్ఇన్ సమయంలో. పుల్డ్-రిపోర్ట్ కోసం హోల్డ్స్ డిఫాల్ట్ ముగింపు తేదీని లెక్కించడంలో ఈ రోజుల సంఖ్య కూడా ఉపయోగించబడుతుందని గమనించండి. కానీ వస్తువులను జారీ చేయడం, పునరుద్ధరించడం లేదా బదిలీ చేయడంలో ఇది జోక్యం చేసుకోదు."
 
 # Circulation > Checkout policy > RentalFeesCheckoutConfirmation
@@ -9103,6 +9104,24 @@ msgstr ""
 msgid "logs.pref#ActionLogsTraceDepth# levels deep."
 msgstr ""
 
+# Logging > Logging > NewsLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#AdditionalContentLog#  changes to HTML customizations, news entries, pages, and other content managed in the additional content tools."
+msgstr "  వార్తల సాధనంలో నిర్వహించబడే వార్తల ఎంట్రీలు మరియు ఇతర విషయాలకు మార్పులు."
+
+# Logging > Logging > AcquisitionLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#AdditionalContentLog# Don't log"
+msgstr "లాగిన్ చేయవద్దు"
+
+# Tools > News > AdditionalContentsEditor
+# Tools > News
+#, fuzzy
+msgid "logs.pref#AdditionalContentLog# Log"
+msgstr "tools.pref#NewsToolEditor# ."
+
 # Logging > Logging > AuthFailureLog
 # Logging > Logging
 msgid "logs.pref#AuthFailureLog#  authentication failures."
@@ -9332,21 +9351,6 @@ msgstr "లాగ్"
 # Logging > Logging
 msgid "logs.pref#IssueLog# when items are checked out."
 msgstr "అంశాలను తనిఖీ చేసినప్పుడు."
-
-# Logging > Logging > NewsLog
-# Logging > Logging
-msgid "logs.pref#NewsLog#  changes to news entries and other contents managed in the news tool."
-msgstr "  వార్తల సాధనంలో నిర్వహించబడే వార్తల ఎంట్రీలు మరియు ఇతర విషయాలకు మార్పులు."
-
-# Logging > Logging > NewsLog
-# Logging > Logging
-msgid "logs.pref#NewsLog# Don't log"
-msgstr "లాగిన్ చేయవద్దు"
-
-# Logging > Logging > NewsLog
-# Logging > Logging
-msgid "logs.pref#NewsLog# Log"
-msgstr "లాగ్"
 
 # Logging > Logging > NoticesLog
 # Logging > Logging
@@ -13621,6 +13625,12 @@ msgstr "చేయు"
 # Patrons > General > TrackLastPatronActivity
 # Patrons > General
 #, fuzzy
+msgid "patrons.pref#TrackLastPatronActivityTriggers# Patron authentication via API"
+msgstr "లేదు"
+
+# Patrons > General > TrackLastPatronActivity
+# Patrons > General
+#, fuzzy
 msgid "patrons.pref#TrackLastPatronActivityTriggers# Placing a hold on an item"
 msgstr "చివరి పోషక కార్యాచరణను ట్రాక్ చేయండి."
 
@@ -15238,11 +15248,6 @@ msgstr " స్టాఫ్ ఇంటర్ఫేస్ యొక్క ఫె�
 # Staff interface > Appearance
 msgid "staff_interface.pref#IntranetNav# Show the following HTML to the left of the More menu at the top of each page on the staff interface (should be a list of links or blank):"
 msgstr "స్టాఫ్ ఇంటర్‌ఫేస్‌లోని ప్రతి పేజీ ఎగువన ఉన్న మరిన్ని మెనూ యొక్క ఎడమ వైపున క్రింది HTML ని చూపించు (లింక్‌ల జాబితా లేదా ఖాళీగా ఉండాలి):"
-
-# Staff interface > Appearance > IntranetReportsHomeHTML
-# Staff interface > Appearance
-msgid "staff_interface.pref#IntranetReportsHomeHTML# Show the following HTML in its own div on the bottom of the home page of the reports module:"
-msgstr "నివేదికల మాడ్యూల్ యొక్క హోమ్ పేజీ దిగువన కింది HTML ను దాని స్వంత డివిలో చూపించు:"
 
 # Staff interface > Appearance > IntranetSlipPrinterJS
 # Staff interface > Appearance
@@ -17287,6 +17292,16 @@ msgstr "నివేదికల వెబ్ సేవ ద్వారా అ�
 #~ msgid "logs.pref#DumpSearchQueryTemplate# dump search query as a template parameter, requires <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=DumpTemplateVars\">DumpTemplateVars</a>[interface] to be visible."
 #~ msgstr "logs.pref#DumpSearchQueryTemplate# శోధన ప్రశ్నను టెంప్లేట్ పరామితిగా డంప్ చేయండి <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=DumpTemplateVars\">DumpTemplateVars</a>[ఇంటర్ఫేస్] కనిపిస్తుంది.."
 
+# Logging > Logging > NewsLog
+# Logging > Logging
+#~ msgid "logs.pref#NewsLog# Don't log"
+#~ msgstr "లాగిన్ చేయవద్దు"
+
+# Logging > Logging > NewsLog
+# Logging > Logging
+#~ msgid "logs.pref#NewsLog# Log"
+#~ msgstr "లాగ్"
+
 # OPAC > Policy > BlockExpiredPatronOpacActions
 # OPAC > Policy
 #~ msgid "opac.pref#BlockExpiredPatronOpacActions# Don't block"
@@ -17374,6 +17389,11 @@ msgstr "నివేదికల వెబ్ సేవ ద్వారా అ�
 # Serials
 #~ msgid "serials.pref#RoutingSerials# the routing list feature in the serials module."
 #~ msgstr "సీరియల్స్ మాడ్యూల్‌లోని రౌటింగ్ జాబితా లక్షణం."
+
+# Staff interface > Appearance > IntranetReportsHomeHTML
+# Staff interface > Appearance
+#~ msgid "staff_interface.pref#IntranetReportsHomeHTML# Show the following HTML in its own div on the bottom of the home page of the reports module:"
+#~ msgstr "నివేదికల మాడ్యూల్ యొక్క హోమ్ పేజీ దిగువన కింది HTML ను దాని స్వంత డివిలో చూపించు:"
 
 # Staff interface > Appearance > IntranetmainUserblock
 # Staff interface > Appearance

@@ -1,7 +1,7 @@
 # Compendium of sq.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 25.05.03.005\n"
+"Project-Id-Version: Koha 25.05.03.008\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:31-0300\n"
 "PO-Revision-Date: 2022-05-01 12:03-0300\n"
@@ -4084,7 +4084,7 @@ msgid "circulation.pref#ConfirmFutureHolds# Confirm future hold requests (starti
 msgstr ""
 
 # Circulation > Holds policy > ConfirmFutureHolds
-msgid "circulation.pref#ConfirmFutureHolds# days from now) at checkin time. Note that this number of days will be used too in calculating the default end date for the Holds to pull-report. But it does not interfere with issuing, renewing or transferring items."
+msgid "circulation.pref#ConfirmFutureHolds# days from now) at checkin time. Note that this number of days is used in determining which holds are considered as 'current holds'. It also sets the default end date for the Holds to pull-report. It still does not interfere with renewing items."
 msgstr ""
 
 # Circulation > Checkout policy > ConsiderLibraryHoursInCirculation
@@ -8879,6 +8879,24 @@ msgstr ""
 msgid "logs.pref#ActionLogsTraceDepth# levels deep."
 msgstr ""
 
+# Logging > Logging > NewsLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#AdditionalContentLog#  changes to HTML customizations, news entries, pages, and other content managed in the additional content tools."
+msgstr "les changements apportés aux autorités."
+
+# Logging > Logging > AcquisitionLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#AdditionalContentLog# Don't log"
+msgstr "Ne pas journaliser"
+
+# Logging > Logging > AcquisitionLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#AdditionalContentLog# Log"
+msgstr "Journaliser"
+
 # Logging > Logging > AuthFailureLog
 # Logging > Logging
 #, fuzzy
@@ -9115,24 +9133,6 @@ msgstr "Journaliser"
 # Logging > Logging > IssueLog
 msgid "logs.pref#IssueLog# when items are checked out."
 msgstr ""
-
-# Logging > Logging > NewsLog
-# Logging > Logging
-#, fuzzy
-msgid "logs.pref#NewsLog#  changes to news entries and other contents managed in the news tool."
-msgstr "les changements apportés aux autorités."
-
-# Logging > Logging > NewsLog
-# Logging > Logging
-#, fuzzy
-msgid "logs.pref#NewsLog# Don't log"
-msgstr "Ne pas journaliser"
-
-# Logging > Logging > NewsLog
-# Logging > Logging
-#, fuzzy
-msgid "logs.pref#NewsLog# Log"
-msgstr "Journaliser"
 
 # Logging > Logging > NoticesLog
 # Logging > Logging
@@ -13263,6 +13263,12 @@ msgstr "admin.pref#Persona# Mos lejo"
 msgid "patrons.pref#TrackLastPatronActivityTriggers# Logging in"
 msgstr "admin.pref#Persona# Mos lejo"
 
+# Patrons > General > ExtendedPatronAttributes
+# Patrons > General
+#, fuzzy
+msgid "patrons.pref#TrackLastPatronActivityTriggers# Patron authentication via API"
+msgstr "admin.pref#Persona# Mos lejo"
+
 # Patrons > General > TrackLastPatronActivityTriggers
 msgid "patrons.pref#TrackLastPatronActivityTriggers# Placing a hold on an item"
 msgstr ""
@@ -14906,12 +14912,6 @@ msgstr "pour le favicon de l'interface pro. Ce doit être une URL complète comm
 # Staff Client > Appearance
 #, fuzzy
 msgid "staff_interface.pref#IntranetNav# Show the following HTML to the left of the More menu at the top of each page on the staff interface (should be a list of links or blank):"
-msgstr "Afficher le code HTML suivant sur la page principale de l'interface pro :"
-
-# Staff interface > Appearance > IntranetReportsHomeHTML
-# Staff Client > Appearance
-#, fuzzy
-msgid "staff_interface.pref#IntranetReportsHomeHTML# Show the following HTML in its own div on the bottom of the home page of the reports module:"
 msgstr "Afficher le code HTML suivant sur la page principale de l'interface pro :"
 
 # Staff interface > Appearance > IntranetSlipPrinterJS
@@ -16957,6 +16957,18 @@ msgstr ""
 #~ msgid "enhanced_content.pref#RecordedBooksLibraryID# ."
 #~ msgstr "."
 
+# Logging > Logging > NewsLog
+# Logging > Logging
+#, fuzzy
+#~ msgid "logs.pref#NewsLog# Don't log"
+#~ msgstr "Ne pas journaliser"
+
+# Logging > Logging > NewsLog
+# Logging > Logging
+#, fuzzy
+#~ msgid "logs.pref#NewsLog# Log"
+#~ msgstr "Journaliser"
+
 # OPAC > Policy > BlockExpiredPatronOpacActions
 # OPAC > Features
 #, fuzzy
@@ -17024,6 +17036,12 @@ msgstr ""
 #, fuzzy
 #~ msgid "serials.pref#RoutingListNote# Include the following note on all routing lists:"
 #~ msgstr "serials.pref#RoutingListNote# Ajouter la note suivante sur tous les bordereaux de circulation:"
+
+# Staff interface > Appearance > IntranetReportsHomeHTML
+# Staff Client > Appearance
+#, fuzzy
+#~ msgid "staff_interface.pref#IntranetReportsHomeHTML# Show the following HTML in its own div on the bottom of the home page of the reports module:"
+#~ msgstr "Afficher le code HTML suivant sur la page principale de l'interface pro :"
 
 # Staff interface > Appearance > IntranetmainUserblock
 # Staff Client > Appearance

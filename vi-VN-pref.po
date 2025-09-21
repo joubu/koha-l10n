@@ -1,7 +1,7 @@
 # Compendium of vi.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 25.05.03.005\n"
+"Project-Id-Version: Koha 25.05.03.008\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:36-0300\n"
 "PO-Revision-Date: 2022-05-01 12:47-0300\n"
@@ -4286,7 +4286,7 @@ msgstr " Chấp nhập các đặt mượn trong tương lai của bạn đọc 
 # Circulation > Holds policy > ConfirmFutureHolds
 # Circulation > Holds Policy
 #, fuzzy
-msgid "circulation.pref#ConfirmFutureHolds# days from now) at checkin time. Note that this number of days will be used too in calculating the default end date for the Holds to pull-report. But it does not interfere with issuing, renewing or transferring items."
+msgid "circulation.pref#ConfirmFutureHolds# days from now) at checkin time. Note that this number of days is used in determining which holds are considered as 'current holds'. It also sets the default end date for the Holds to pull-report. It still does not interfere with renewing items."
 msgstr " ngày từ thời điểm tài liệu được ghi trả. Số ngày thiết lập được sử dụng để tính toán ngày hết hạn đặt mượn và không ảnh hưởng tới việc ghi mượn, gia hạn hoặc chuyển tài liệu sang các thư viện khác."
 
 # Circulation > Checkout policy > RentalFeesCheckoutConfirmation
@@ -9250,6 +9250,24 @@ msgstr ""
 msgid "logs.pref#ActionLogsTraceDepth# levels deep."
 msgstr ""
 
+# Logging > Logging > NewsLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#AdditionalContentLog#  changes to HTML customizations, news entries, pages, and other content managed in the additional content tools."
+msgstr " các thay đổi của biểu ghi nhất quán."
+
+# Logging > Logging > AcquisitionLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#AdditionalContentLog# Don't log"
+msgstr " Không ghi lại"
+
+# Logging > Logging > AcquisitionLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#AdditionalContentLog# Log"
+msgstr " Ghi lại"
+
 # Logging > Logging > AuthFailureLog
 # Logging > Logging
 #, fuzzy
@@ -9494,24 +9512,6 @@ msgstr " Ghi lại"
 # Logging > Logging
 msgid "logs.pref#IssueLog# when items are checked out."
 msgstr " khi các tài liệu được cho bạn đọc mượn."
-
-# Logging > Logging > NewsLog
-# Logging > Logging
-#, fuzzy
-msgid "logs.pref#NewsLog#  changes to news entries and other contents managed in the news tool."
-msgstr " các thay đổi của biểu ghi nhất quán."
-
-# Logging > Logging > NewsLog
-# Logging > Logging
-#, fuzzy
-msgid "logs.pref#NewsLog# Don't log"
-msgstr " Không ghi lại"
-
-# Logging > Logging > NewsLog
-# Logging > Logging
-#, fuzzy
-msgid "logs.pref#NewsLog# Log"
-msgstr " Ghi lại"
 
 # Logging > Logging > NoticesLog
 # Logging > Logging
@@ -13844,6 +13844,12 @@ msgstr " Thực hiện"
 # Patrons > General > TrackLastPatronActivity
 # Patrons > General
 #, fuzzy
+msgid "patrons.pref#TrackLastPatronActivityTriggers# Patron authentication via API"
+msgstr " Không thực hiện"
+
+# Patrons > General > TrackLastPatronActivity
+# Patrons > General
+#, fuzzy
 msgid "patrons.pref#TrackLastPatronActivityTriggers# Placing a hold on an item"
 msgstr " Không thực hiện"
 
@@ -15507,12 +15513,6 @@ msgstr " thay thế cho logo Koha trong giao diện nhân viên.(Bạn nên nh�
 #, fuzzy
 msgid "staff_interface.pref#IntranetNav# Show the following HTML to the left of the More menu at the top of each page on the staff interface (should be a list of links or blank):"
 msgstr " Hiển thị các HTML sau đây ở phía trái của trình đơn 'Khác' tại trên cùng của mỗi trang trong giao diện nhân viên (Nên nhập các liên kết hoặc bỏ trống):"
-
-# Staff interface > Appearance > IntranetReportsHomeHTML
-# Staff Client > Appearance
-#, fuzzy
-msgid "staff_interface.pref#IntranetReportsHomeHTML# Show the following HTML in its own div on the bottom of the home page of the reports module:"
-msgstr " Hiển thị các HTML sau đây trong các cột trên trang chính của giao diện nhân viên:"
 
 # Staff interface > Appearance > IntranetSlipPrinterJS
 msgid "staff_interface.pref#IntranetSlipPrinterJS# Use the following JavaScript for printing slips. See detailed description on the <a href='https://wiki.koha-community.org/wiki/Setting_up_slip_printer_to_print_silently'>Koha Wiki</a> and eventually Firefox add-on <a href='https://github.com/edabg/jsprintsetup/wiki'>jsPrintSetup documentation</a>:"
@@ -17653,6 +17653,18 @@ msgstr " hàng của một báo cáo được yêu cầu thông qua các báo c�
 #~ msgid "enhanced_content.pref#RecordedBooksLibraryID# Show items from the RecordedBooks catalog of library ID"
 #~ msgstr " Hiển thị thông tin tài liệu từ OverDrive của thư viện (Nhập ID thư viện)"
 
+# Logging > Logging > NewsLog
+# Logging > Logging
+#, fuzzy
+#~ msgid "logs.pref#NewsLog# Don't log"
+#~ msgstr " Không ghi lại"
+
+# Logging > Logging > NewsLog
+# Logging > Logging
+#, fuzzy
+#~ msgid "logs.pref#NewsLog# Log"
+#~ msgstr " Ghi lại"
+
 # OPAC > Policy > BlockExpiredPatronOpacActions
 # OPAC > Policy
 #~ msgid "opac.pref#BlockExpiredPatronOpacActions# Don't block"
@@ -17723,6 +17735,12 @@ msgstr " hàng của một báo cáo được yêu cầu thông qua các báo c�
 #, fuzzy
 #~ msgid "serials.pref#RoutingListNote# Include the following note on all routing lists:"
 #~ msgstr " Bao gồm các ghi chú dưới đây trên tất cả các danh sách đặt mượn dài hạn ấn phẩm định kỳ:"
+
+# Staff interface > Appearance > IntranetReportsHomeHTML
+# Staff Client > Appearance
+#, fuzzy
+#~ msgid "staff_interface.pref#IntranetReportsHomeHTML# Show the following HTML in its own div on the bottom of the home page of the reports module:"
+#~ msgstr " Hiển thị các HTML sau đây trong các cột trên trang chính của giao diện nhân viên:"
 
 # Staff interface > Appearance > IntranetmainUserblock
 # Staff Client > Appearance

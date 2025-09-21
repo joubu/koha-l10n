@@ -1,7 +1,7 @@
 # Compendium of nb.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 25.05.03.005\n"
+"Project-Id-Version: Koha 25.05.03.008\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:25-0300\n"
 "PO-Revision-Date: 2023-11-01 07:42+0000\n"
@@ -4324,7 +4324,7 @@ msgstr "Bekreft fremtidige reservasjoner (som starter senest"
 # Circulation > Holds policy > ConfirmFutureHolds
 # Circulation > Holds Policy
 #, fuzzy
-msgid "circulation.pref#ConfirmFutureHolds# days from now) at checkin time. Note that this number of days will be used too in calculating the default end date for the Holds to pull-report. But it does not interfere with issuing, renewing or transferring items."
+msgid "circulation.pref#ConfirmFutureHolds# days from now) at checkin time. Note that this number of days is used in determining which holds are considered as 'current holds'. It also sets the default end date for the Holds to pull-report. It still does not interfere with renewing items."
 msgstr "dager fra nå) ved utlån. Vær oppmerksom på at dette antallet dager også vil bli brukt for å beregne standard sluttdato for rapporten Reservasjoner som skal plukkes, men det påvirker ikke utlån, fornyelser eller overføring av bøker."
 
 # Circulation > Checkout policy > RentalFeesCheckoutConfirmation
@@ -9271,6 +9271,24 @@ msgstr ""
 msgid "logs.pref#ActionLogsTraceDepth# levels deep."
 msgstr ""
 
+# Logging > Logging > NewsLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#AdditionalContentLog#  changes to HTML customizations, news entries, pages, and other content managed in the additional content tools."
+msgstr "endringer i autoritetsposter."
+
+# Logging > Logging > AcquisitionLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#AdditionalContentLog# Don't log"
+msgstr "Ikke loggfør"
+
+# Logging > Logging > AcquisitionLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#AdditionalContentLog# Log"
+msgstr "Loggfør"
+
 # Logging > Logging > AuthFailureLog
 # Logging > Logging
 #, fuzzy
@@ -9515,24 +9533,6 @@ msgstr "Loggfør"
 # Logging > Logging
 msgid "logs.pref#IssueLog# when items are checked out."
 msgstr "når eksemplarer lånes ut."
-
-# Logging > Logging > NewsLog
-# Logging > Logging
-#, fuzzy
-msgid "logs.pref#NewsLog#  changes to news entries and other contents managed in the news tool."
-msgstr "endringer i autoritetsposter."
-
-# Logging > Logging > NewsLog
-# Logging > Logging
-#, fuzzy
-msgid "logs.pref#NewsLog# Don't log"
-msgstr "Ikke loggfør"
-
-# Logging > Logging > NewsLog
-# Logging > Logging
-#, fuzzy
-msgid "logs.pref#NewsLog# Log"
-msgstr "Loggfør"
 
 # Logging > Logging > NoticesLog
 # Logging > Logging
@@ -13913,6 +13913,12 @@ msgstr "Spor"
 # Patrons > General > TrackLastPatronActivity
 # Patrons > General
 #, fuzzy
+msgid "patrons.pref#TrackLastPatronActivityTriggers# Patron authentication via API"
+msgstr "Ikke spor"
+
+# Patrons > General > TrackLastPatronActivity
+# Patrons > General
+#, fuzzy
 msgid "patrons.pref#TrackLastPatronActivityTriggers# Placing a hold on an item"
 msgstr "siste låneraktivitet."
 
@@ -15573,12 +15579,6 @@ msgstr "som ansattklientens favorittikon. (Dette skal være en fullstendig URL-a
 #, fuzzy
 msgid "staff_interface.pref#IntranetNav# Show the following HTML to the left of the More menu at the top of each page on the staff interface (should be a list of links or blank):"
 msgstr "Vis følgende HTML til venstre for menyen Mer øverst på hver side i ansattklienten (skal være en liste over koblinger eller tom):"
-
-# Staff interface > Appearance > IntranetReportsHomeHTML
-# Staff Client > Appearance
-#, fuzzy
-msgid "staff_interface.pref#IntranetReportsHomeHTML# Show the following HTML in its own div on the bottom of the home page of the reports module:"
-msgstr "Vis følgende HTML i sin egen div nederst på startsiden til rapportmodulen:"
 
 # Staff interface > Appearance > IntranetSlipPrinterJS
 # Staff Client > Appearance
@@ -17665,6 +17665,18 @@ msgstr "rader med data for en rapport som det er bedt om via nettjenesten for ra
 #~ msgid "interlibrary_loans.pref#ILLModuleCopyrightClearance# Adding text will enable the copyright clearance stage in request creation. The text you enter will be the text displayed. OPAC only."
 #~ msgstr "Ved å legge til tekst aktiveres trinnet for opphavsrettsklarering i opprettelse av forespørsel. Teksten du angir er teksten som vises."
 
+# Logging > Logging > NewsLog
+# Logging > Logging
+#, fuzzy
+#~ msgid "logs.pref#NewsLog# Don't log"
+#~ msgstr "Ikke loggfør"
+
+# Logging > Logging > NewsLog
+# Logging > Logging
+#, fuzzy
+#~ msgid "logs.pref#NewsLog# Log"
+#~ msgstr "Loggfør"
+
 # OPAC > Policy > BlockExpiredPatronOpacActions
 # OPAC > Policy
 #~ msgid "opac.pref#BlockExpiredPatronOpacActions# Don't block"
@@ -17744,6 +17756,12 @@ msgstr "rader med data for en rapport som det er bedt om via nettjenesten for ra
 # Serials
 #~ msgid "serials.pref#RoutingSerials# the routing list feature in the serials module."
 #~ msgstr "funksjonen for rutingslister i periodikamodulen. "
+
+# Staff interface > Appearance > IntranetReportsHomeHTML
+# Staff Client > Appearance
+#, fuzzy
+#~ msgid "staff_interface.pref#IntranetReportsHomeHTML# Show the following HTML in its own div on the bottom of the home page of the reports module:"
+#~ msgstr "Vis følgende HTML i sin egen div nederst på startsiden til rapportmodulen:"
 
 # Staff interface > Appearance > IntranetmainUserblock
 # Staff Client > Appearance

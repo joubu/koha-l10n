@@ -1,7 +1,7 @@
 # Compendium of zh_CN.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 25.05.03.005\n"
+"Project-Id-Version: Koha 25.05.03.008\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:37-0300\n"
 "PO-Revision-Date: 2025-04-14 03:56+0000\n"
@@ -4020,7 +4020,8 @@ msgstr "确认未来的预约需求(不能晚于"
 
 # Circulation > Holds policy > ConfirmFutureHolds
 # Circulation > Holds Policy
-msgid "circulation.pref#ConfirmFutureHolds# days from now) at checkin time. Note that this number of days will be used too in calculating the default end date for the Holds to pull-report. But it does not interfere with issuing, renewing or transferring items."
+#, fuzzy
+msgid "circulation.pref#ConfirmFutureHolds# days from now) at checkin time. Note that this number of days is used in determining which holds are considered as 'current holds'. It also sets the default end date for the Holds to pull-report. It still does not interfere with renewing items."
 msgstr "天前) 在借出时。注意，此天数将用于计算预约终止日，但不影响借出、续借或转移馆藏。"
 
 # Circulation > Checkout policy > RentalFeesCheckoutConfirmation
@@ -8643,6 +8644,23 @@ msgstr "记录操作时，储存最多运行的堆栈追踪"
 msgid "logs.pref#ActionLogsTraceDepth# levels deep."
 msgstr "深层级"
 
+# Logging > Logging > NewsLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#AdditionalContentLog#  changes to HTML customizations, news entries, pages, and other content managed in the additional content tools."
+msgstr "改变新闻款目和新闻工具的其他内容管理。"
+
+# Logging > Logging > AcquisitionLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#AdditionalContentLog# Don't log"
+msgstr "不记录"
+
+# Tools > News > AdditionalContentsEditor
+#, fuzzy
+msgid "logs.pref#AdditionalContentLog# Log"
+msgstr "."
+
 # Logging > Logging > AuthFailureLog
 # Logging > Logging
 msgid "logs.pref#AuthFailureLog#  authentication failures."
@@ -8869,21 +8887,6 @@ msgstr "记录"
 # Logging > Logging
 msgid "logs.pref#IssueLog# when items are checked out."
 msgstr "借出馆藏时。"
-
-# Logging > Logging > NewsLog
-# Logging > Logging
-msgid "logs.pref#NewsLog#  changes to news entries and other contents managed in the news tool."
-msgstr "改变新闻款目和新闻工具的其他内容管理。"
-
-# Logging > Logging > NewsLog
-# Logging > Logging
-msgid "logs.pref#NewsLog# Don't log"
-msgstr "不记录"
-
-# Logging > Logging > NewsLog
-# Logging > Logging
-msgid "logs.pref#NewsLog# Log"
-msgstr "记录"
 
 # Logging > Logging > NoticesLog
 # Logging > Logging
@@ -12920,6 +12923,12 @@ msgstr "做"
 # Patrons > General > TrackLastPatronActivity
 # Patrons > General
 #, fuzzy
+msgid "patrons.pref#TrackLastPatronActivityTriggers# Patron authentication via API"
+msgstr "停用"
+
+# Patrons > General > TrackLastPatronActivity
+# Patrons > General
+#, fuzzy
 msgid "patrons.pref#TrackLastPatronActivityTriggers# Placing a hold on an item"
 msgstr "停用"
 
@@ -14482,11 +14491,6 @@ msgstr "做为馆员接口的标识。(必须是 <code>http://</code> 开头的�
 # Staff Client > Appearance
 msgid "staff_interface.pref#IntranetNav# Show the following HTML to the left of the More menu at the top of each page on the staff interface (should be a list of links or blank):"
 msgstr "在馆员接口上端的更多选单左侧，显示以下 HTML (应该是一个链接或空白的清单)："
-
-# Staff interface > Appearance > IntranetReportsHomeHTML
-# Staff Client > Appearance
-msgid "staff_interface.pref#IntranetReportsHomeHTML# Show the following HTML in its own div on the bottom of the home page of the reports module:"
-msgstr "在报表模块首页最下方显示以下的 HTML："
 
 # Staff interface > Appearance > IntranetSlipPrinterJS
 msgid "staff_interface.pref#IntranetSlipPrinterJS# Use the following JavaScript for printing slips. See detailed description on the <a href='https://wiki.koha-community.org/wiki/Setting_up_slip_printer_to_print_silently'>Koha Wiki</a> and eventually Firefox add-on <a href='https://github.com/edabg/jsprintsetup/wiki'>jsPrintSetup documentation</a>:"
@@ -16651,6 +16655,16 @@ msgstr "经由报表页面服务指定报表的列数。"
 #~ msgid "enhanced_content.pref#RecordedBooksLibraryID# Show items from the RecordedBooks catalog of library ID"
 #~ msgstr "从图书馆# OverDrive 目录显示馆藏"
 
+# Logging > Logging > NewsLog
+# Logging > Logging
+#~ msgid "logs.pref#NewsLog# Don't log"
+#~ msgstr "不记录"
+
+# Logging > Logging > NewsLog
+# Logging > Logging
+#~ msgid "logs.pref#NewsLog# Log"
+#~ msgstr "记录"
+
 # OPAC > Policy > BlockExpiredPatronOpacActions
 # OPAC > Policy
 #~ msgid "opac.pref#BlockExpiredPatronOpacActions# Don't block"
@@ -16730,6 +16744,11 @@ msgstr "经由报表页面服务指定报表的列数。"
 # Serials
 #~ msgid "serials.pref#RoutingSerials# the routing list feature in the serials module."
 #~ msgstr "期刊模块内的传阅列表功能。"
+
+# Staff interface > Appearance > IntranetReportsHomeHTML
+# Staff Client > Appearance
+#~ msgid "staff_interface.pref#IntranetReportsHomeHTML# Show the following HTML in its own div on the bottom of the home page of the reports module:"
+#~ msgstr "在报表模块首页最下方显示以下的 HTML："
 
 # Staff interface > Appearance > IntranetmainUserblock
 # Staff Client > Appearance

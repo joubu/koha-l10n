@@ -1,7 +1,7 @@
 # Compendium of uk.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 25.05.03.005\n"
+"Project-Id-Version: Koha 25.05.03.008\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:36-0300\n"
 "PO-Revision-Date: 2025-09-04 03:06+0000\n"
@@ -4160,7 +4160,8 @@ msgstr "Підтверджувати майбутні запити на замо
 
 # Circulation > Holds policy > ConfirmFutureHolds
 # Circulation > Holds policy
-msgid "circulation.pref#ConfirmFutureHolds# days from now) at checkin time. Note that this number of days will be used too in calculating the default end date for the Holds to pull-report. But it does not interfere with issuing, renewing or transferring items."
+#, fuzzy
+msgid "circulation.pref#ConfirmFutureHolds# days from now) at checkin time. Note that this number of days is used in determining which holds are considered as 'current holds'. It also sets the default end date for the Holds to pull-report. It still does not interfere with renewing items."
 msgstr "дні(в)) під час повернення. Зауважте, що ця кількість днів також використовуватиметься для розрахунку дати завершення за умовчанням для звіту „Невиконані замовлення“. Але це не заважає видавати, продовжувати чи переміщувати примірники."
 
 # Circulation > Checkout policy > RentalFeesCheckoutConfirmation
@@ -8879,6 +8880,24 @@ msgstr "Під час журналювання дій зберігайте ст�
 msgid "logs.pref#ActionLogsTraceDepth# levels deep."
 msgstr "рівня углиб."
 
+# Logging > Logging > NewsLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#AdditionalContentLog#  changes to HTML customizations, news entries, pages, and other content managed in the additional content tools."
+msgstr "зміни до новинних публікацій та іншого вмісту, керованого за допомогою інструмента новин."
+
+# Logging > Logging > AcquisitionLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#AdditionalContentLog# Don't log"
+msgstr "Не записувати у журнал"
+
+# Tools > News > AdditionalContentsEditor
+# Tools > News
+#, fuzzy
+msgid "logs.pref#AdditionalContentLog# Log"
+msgstr "."
+
 # Logging > Logging > AuthFailureLog
 # Logging > Logging
 msgid "logs.pref#AuthFailureLog#  authentication failures."
@@ -9103,21 +9122,6 @@ msgstr "Записувати у журнал "
 # Logging > Logging
 msgid "logs.pref#IssueLog# when items are checked out."
 msgstr " коли примірники видаються."
-
-# Logging > Logging > NewsLog
-# Logging > Logging
-msgid "logs.pref#NewsLog#  changes to news entries and other contents managed in the news tool."
-msgstr "зміни до новинних публікацій та іншого вмісту, керованого за допомогою інструмента новин."
-
-# Logging > Logging > NewsLog
-# Logging > Logging
-msgid "logs.pref#NewsLog# Don't log"
-msgstr "Не записувати у журнал"
-
-# Logging > Logging > NewsLog
-# Logging > Logging
-msgid "logs.pref#NewsLog# Log"
-msgstr "Записувати у журнал"
 
 # Logging > Logging > NoticesLog
 # Logging > Logging
@@ -13279,6 +13283,12 @@ msgstr "Відстежувати"
 # Patrons > General > TrackLastPatronActivity
 # Patrons > General
 #, fuzzy
+msgid "patrons.pref#TrackLastPatronActivityTriggers# Patron authentication via API"
+msgstr "Не відстежувати"
+
+# Patrons > General > TrackLastPatronActivity
+# Patrons > General
+#, fuzzy
 msgid "patrons.pref#TrackLastPatronActivityTriggers# Placing a hold on an item"
 msgstr "останню активність користувача."
 
@@ -14868,11 +14878,6 @@ msgstr " на <a href=\"https://uk.wikipedia.org/wiki/Favicon\">значок fav
 # Staff Client > Appearance
 msgid "staff_interface.pref#IntranetNav# Show the following HTML to the left of the More menu at the top of each page on the staff interface (should be a list of links or blank):"
 msgstr "Показувати наступний HTML-код ліворуч від меню „Більше“ у верхній частині кожної сторінки інтерфейсу бібліотекаря (має бути список посилань або бути порожнім):"
-
-# Staff interface > Appearance > IntranetReportsHomeHTML
-# Staff Client > Appearance
-msgid "staff_interface.pref#IntranetReportsHomeHTML# Show the following HTML in its own div on the bottom of the home page of the reports module:"
-msgstr "Показати наступний HTML-код у відповідному div-блоці на домашній сторінці модуля звітів: "
 
 # Staff interface > Appearance > IntranetSlipPrinterJS
 # Staff interface > Appearance
@@ -16897,6 +16902,16 @@ msgstr " рядків у повідомленні, яке було запита�
 #~ msgid "logs.pref#DumpSearchQueryTemplate# dump search query as a template parameter, requires <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=DumpTemplateVars\">DumpTemplateVars</a>[interface] to be visible."
 #~ msgstr "дамп пошукового запиту як параметр шаблону, для видимості вимагає включення <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=DumpTemplateVars\">DumpTemplateVars</a>[інтерфейс]."
 
+# Logging > Logging > NewsLog
+# Logging > Logging
+#~ msgid "logs.pref#NewsLog# Don't log"
+#~ msgstr "Не записувати у журнал"
+
+# Logging > Logging > NewsLog
+# Logging > Logging
+#~ msgid "logs.pref#NewsLog# Log"
+#~ msgstr "Записувати у журнал"
+
 # OPAC > Policy > BlockExpiredPatronOpacActions
 # OPAC > Policy
 #~ msgid "opac.pref#BlockExpiredPatronOpacActions# Don't block"
@@ -16992,6 +17007,11 @@ msgstr " рядків у повідомленні, яке було запита�
 # Serials
 #~ msgid "serials.pref#RoutingSerials# the routing list feature in the serials module."
 #~ msgstr " функціональність списку маршрутизації у модулі серійних видань."
+
+# Staff interface > Appearance > IntranetReportsHomeHTML
+# Staff Client > Appearance
+#~ msgid "staff_interface.pref#IntranetReportsHomeHTML# Show the following HTML in its own div on the bottom of the home page of the reports module:"
+#~ msgstr "Показати наступний HTML-код у відповідному div-блоці на домашній сторінці модуля звітів: "
 
 # Staff interface > Appearance > IntranetmainUserblock
 # Staff Client > Appearance

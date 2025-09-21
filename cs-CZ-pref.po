@@ -1,7 +1,7 @@
 # Compendium of cs.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 25.05.03.005\n"
+"Project-Id-Version: Koha 25.05.03.008\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:07-0300\n"
 "PO-Revision-Date: 2024-04-17 12:30+0000\n"
@@ -4389,7 +4389,7 @@ msgstr "Vyřizovat při vracení i rezervace, které mají platnost v budoucnost
 # Circulation > Holds policy > ConfirmFutureHolds
 # Circulation > Holds Policy
 #, fuzzy
-msgid "circulation.pref#ConfirmFutureHolds# days from now) at checkin time. Note that this number of days will be used too in calculating the default end date for the Holds to pull-report. But it does not interfere with issuing, renewing or transferring items."
+msgid "circulation.pref#ConfirmFutureHolds# days from now) at checkin time. Note that this number of days is used in determining which holds are considered as 'current holds'. It also sets the default end date for the Holds to pull-report. It still does not interfere with renewing items."
 msgstr "dní). Poznámka: Tento počet dní bude použit i ve výchozím filtru, při vyhledávání rezervací, které je třeba najít na regále. Toto nastavení nemá vliv na půjčování, prodlužování ani přesun jednotek."
 
 # Circulation > Checkout policy > RentalFeesCheckoutConfirmation
@@ -9343,6 +9343,24 @@ msgstr ""
 msgid "logs.pref#ActionLogsTraceDepth# levels deep."
 msgstr ""
 
+# Logging > Logging > NewsLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#AdditionalContentLog#  changes to HTML customizations, news entries, pages, and other content managed in the additional content tools."
+msgstr "  změny v novinkách a dalším obsahu, který je spravovaný v nástroji Novinky."
+
+# Logging > Logging > AcquisitionLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#AdditionalContentLog# Don't log"
+msgstr "Nelogovat"
+
+# Logging > Logging > AcquisitionLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#AdditionalContentLog# Log"
+msgstr "Logovat"
+
 # Logging > Logging > AuthFailureLog
 # Logging > Logging
 msgid "logs.pref#AuthFailureLog#  authentication failures."
@@ -9584,23 +9602,6 @@ msgstr "Logovat"
 # Logging > Logging
 msgid "logs.pref#IssueLog# when items are checked out."
 msgstr "výpůjčky."
-
-# Logging > Logging > NewsLog
-# Logging > Logging
-msgid "logs.pref#NewsLog#  changes to news entries and other contents managed in the news tool."
-msgstr "  změny v novinkách a dalším obsahu, který je spravovaný v nástroji Novinky."
-
-# Logging > Logging > NewsLog
-# Logging > Logging
-#, fuzzy
-msgid "logs.pref#NewsLog# Don't log"
-msgstr "Nelogovat"
-
-# Logging > Logging > NewsLog
-# Logging > Logging
-#, fuzzy
-msgid "logs.pref#NewsLog# Log"
-msgstr "Logovat"
 
 # Logging > Logging > NoticesLog
 # Logging > Logging
@@ -14008,6 +14009,12 @@ msgstr "Zaznamenávat"
 # Patrons > General > TrackLastPatronActivity
 # Patrons > General
 #, fuzzy
+msgid "patrons.pref#TrackLastPatronActivityTriggers# Patron authentication via API"
+msgstr "Nezaznamenávat"
+
+# Patrons > General > TrackLastPatronActivity
+# Patrons > General
+#, fuzzy
 msgid "patrons.pref#TrackLastPatronActivityTriggers# Placing a hold on an item"
 msgstr "poslední aktivitu čtenáře."
 
@@ -15678,12 +15685,6 @@ msgstr "jako ikonu pro intranet. (musí to být kompletní URL začínající na
 #, fuzzy
 msgid "staff_interface.pref#IntranetNav# Show the following HTML to the left of the More menu at the top of each page on the staff interface (should be a list of links or blank):"
 msgstr "Zobrazit následující HTML na levé straně menu Další volby na vrchu každé stránky v uživatelském intranetu (musí to být seznam odkazů nebo prázdné):"
-
-# Staff interface > Appearance > IntranetReportsHomeHTML
-# Staff Client > Appearance
-#, fuzzy
-msgid "staff_interface.pref#IntranetReportsHomeHTML# Show the following HTML in its own div on the bottom of the home page of the reports module:"
-msgstr "Zobrazit následující HTML ve vlastním sloupci na hlavní stránce intranetu obsluhy:"
 
 # Staff interface > Appearance > IntranetSlipPrinterJS
 msgid "staff_interface.pref#IntranetSlipPrinterJS# Use the following JavaScript for printing slips. See detailed description on the <a href='https://wiki.koha-community.org/wiki/Setting_up_slip_printer_to_print_silently'>Koha Wiki</a> and eventually Firefox add-on <a href='https://github.com/edabg/jsprintsetup/wiki'>jsPrintSetup documentation</a>:"
@@ -17775,6 +17776,18 @@ msgstr "řádků z výstupů vyžádaných pomocí webové služby SVC."
 #~ msgid "enhanced_content.pref#RecordedBooksLibraryID# Show items from the RecordedBooks catalog of library ID"
 #~ msgstr "Identifikátor knihovny v systému OverDrive:"
 
+# Logging > Logging > NewsLog
+# Logging > Logging
+#, fuzzy
+#~ msgid "logs.pref#NewsLog# Don't log"
+#~ msgstr "Nelogovat"
+
+# Logging > Logging > NewsLog
+# Logging > Logging
+#, fuzzy
+#~ msgid "logs.pref#NewsLog# Log"
+#~ msgstr "Logovat"
+
 # OPAC > Policy > BlockExpiredPatronOpacActions
 # OPAC > Policy
 #~ msgid "opac.pref#BlockExpiredPatronOpacActions# Don't block"
@@ -17855,6 +17868,12 @@ msgstr "řádků z výstupů vyžádaných pomocí webové služby SVC."
 # Serials
 #~ msgid "serials.pref#RoutingSerials# the routing list feature in the serials module."
 #~ msgstr "funkci distribučních seznamů v modulu Periodika."
+
+# Staff interface > Appearance > IntranetReportsHomeHTML
+# Staff Client > Appearance
+#, fuzzy
+#~ msgid "staff_interface.pref#IntranetReportsHomeHTML# Show the following HTML in its own div on the bottom of the home page of the reports module:"
+#~ msgstr "Zobrazit následující HTML ve vlastním sloupci na hlavní stránce intranetu obsluhy:"
 
 # Staff interface > Appearance > IntranetmainUserblock
 # Staff Client > Appearance

@@ -1,7 +1,7 @@
 # Compendium of ar.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 25.05.03.005\n"
+"Project-Id-Version: Koha 25.05.03.008\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:04-0300\n"
 "PO-Revision-Date: 2024-05-12 03:00+0000\n"
@@ -4144,7 +4144,8 @@ msgstr "تأكيد طلبات الحجز المستقبلية ( في موعد أ
 
 # Circulation > Holds policy > ConfirmFutureHolds
 # Circulation > Holds policy
-msgid "circulation.pref#ConfirmFutureHolds# days from now) at checkin time. Note that this number of days will be used too in calculating the default end date for the Holds to pull-report. But it does not interfere with issuing, renewing or transferring items."
+#, fuzzy
+msgid "circulation.pref#ConfirmFutureHolds# days from now) at checkin time. Note that this number of days is used in determining which holds are considered as 'current holds'. It also sets the default end date for the Holds to pull-report. It still does not interfere with renewing items."
 msgstr "يوماً من الآن) في وقت الرد. لاحظ أن عدد الأيام هذا سيتم استخدامه أيضاً في حساب تاريخ الانتهاء الافتراضي لتقرير حجوزات للسحب. لكنه لا يتدخل مع إصدار، تجديد، أو نقل المواد."
 
 # Circulation > Checkout policy > RentalFeesCheckoutConfirmation
@@ -8811,6 +8812,24 @@ msgstr "عند تسجيل الإجراءات، قم بتخزين تتبع الم
 msgid "logs.pref#ActionLogsTraceDepth# levels deep."
 msgstr "مستوى من العمق."
 
+# Logging > Logging > NewsLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#AdditionalContentLog#  changes to HTML customizations, news entries, pages, and other content managed in the additional content tools."
+msgstr "التغييرات على مدخلات الأخبار والمحتويات الأخرى المدارة في أداة الأخبار."
+
+# Logging > Logging > AcquisitionLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#AdditionalContentLog# Don't log"
+msgstr "عدم تسجيل"
+
+# Tools > News > AdditionalContentsEditor
+# Tools > News
+#, fuzzy
+msgid "logs.pref#AdditionalContentLog# Log"
+msgstr "."
+
 # Logging > Logging > AuthFailureLog
 # Logging > Logging
 msgid "logs.pref#AuthFailureLog#  authentication failures."
@@ -9039,21 +9058,6 @@ msgstr "تسجيل"
 # Logging > Logging
 msgid "logs.pref#IssueLog# when items are checked out."
 msgstr "عندما تكون المواد معارة."
-
-# Logging > Logging > NewsLog
-# Logging > Logging
-msgid "logs.pref#NewsLog#  changes to news entries and other contents managed in the news tool."
-msgstr "التغييرات على مدخلات الأخبار والمحتويات الأخرى المدارة في أداة الأخبار."
-
-# Logging > Logging > NewsLog
-# Logging > Logging
-msgid "logs.pref#NewsLog# Don't log"
-msgstr "عدم تسجيل"
-
-# Logging > Logging > NewsLog
-# Logging > Logging
-msgid "logs.pref#NewsLog# Log"
-msgstr "تسجيل"
 
 # Logging > Logging > NoticesLog
 # Logging > Logging
@@ -13221,6 +13225,12 @@ msgstr "تسجيل الدخول"
 
 # Patrons > General > TrackLastPatronActivity
 # Patrons > General
+#, fuzzy
+msgid "patrons.pref#TrackLastPatronActivityTriggers# Patron authentication via API"
+msgstr "تجديد مادة"
+
+# Patrons > General > TrackLastPatronActivity
+# Patrons > General
 msgid "patrons.pref#TrackLastPatronActivityTriggers# Placing a hold on an item"
 msgstr "وضع حجز على مادة"
 
@@ -14796,11 +14806,6 @@ msgstr "للأيقونة المفضلة لواجهة الموظف. (يجب أن 
 # Staff interface > Appearance
 msgid "staff_interface.pref#IntranetNav# Show the following HTML to the left of the More menu at the top of each page on the staff interface (should be a list of links or blank):"
 msgstr "عرض ال HTML التالي على يمين قائمة المزيد أعلى كل صفحة على واجهة الموظف (يجب أن تكون قائمة روابط أو فارغة):"
-
-# Staff interface > Appearance > IntranetReportsHomeHTML
-# Staff interface > Appearance
-msgid "staff_interface.pref#IntranetReportsHomeHTML# Show the following HTML in its own div on the bottom of the home page of the reports module:"
-msgstr "عرض HTML التالي في القسم الخاص به أدنى الصفحة الرئيسية لنظام التقارير الفرعي:"
 
 # Staff interface > Appearance > IntranetSlipPrinterJS
 # Staff interface > Appearance
@@ -16834,6 +16839,16 @@ msgstr "صفوف التقارير قد طلبت عبر خدمة تقارير و�
 #~ msgid "logs.pref#DumpSearchQueryTemplate# dump search query as a template parameter, requires <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=DumpTemplateVars\">DumpTemplateVars</a>[interface] to be visible."
 #~ msgstr "تفريغ استعلام البحث كمعامل للقالب، يتطلب أن يكون DumpTemplateVars[الواجهة] مرئياً."
 
+# Logging > Logging > NewsLog
+# Logging > Logging
+#~ msgid "logs.pref#NewsLog# Don't log"
+#~ msgstr "عدم تسجيل"
+
+# Logging > Logging > NewsLog
+# Logging > Logging
+#~ msgid "logs.pref#NewsLog# Log"
+#~ msgstr "تسجيل"
+
 # OPAC > Policy > BlockExpiredPatronOpacActions
 # OPAC > Policy
 #~ msgid "opac.pref#BlockExpiredPatronOpacActions# Don't block"
@@ -16933,6 +16948,11 @@ msgstr "صفوف التقارير قد طلبت عبر خدمة تقارير و�
 # Serials
 #~ msgid "serials.pref#RoutingSerials# the routing list feature in the serials module."
 #~ msgstr "خاصية قائمة التمرير في نظام الدوريات الفرعي."
+
+# Staff interface > Appearance > IntranetReportsHomeHTML
+# Staff interface > Appearance
+#~ msgid "staff_interface.pref#IntranetReportsHomeHTML# Show the following HTML in its own div on the bottom of the home page of the reports module:"
+#~ msgstr "عرض HTML التالي في القسم الخاص به أدنى الصفحة الرئيسية لنظام التقارير الفرعي:"
 
 # Staff interface > Appearance > IntranetmainUserblock
 # Staff interface > Appearance

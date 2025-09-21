@@ -1,7 +1,7 @@
 # Compendium of en_NZ.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 25.05.03.005\n"
+"Project-Id-Version: Koha 25.05.03.008\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:10-0300\n"
 "PO-Revision-Date: 2025-05-22 04:39+0000\n"
@@ -4153,7 +4153,8 @@ msgstr "Confirm future reserve requests (starting no later than"
 
 # Circulation > Holds policy > ConfirmFutureHolds
 # Circulation > Holds Policy
-msgid "circulation.pref#ConfirmFutureHolds# days from now) at checkin time. Note that this number of days will be used too in calculating the default end date for the Holds to pull-report. But it does not interfere with issuing, renewing or transferring items."
+#, fuzzy
+msgid "circulation.pref#ConfirmFutureHolds# days from now) at checkin time. Note that this number of days is used in determining which holds are considered as 'current holds'. It also sets the default end date for the Holds to pull-report. It still does not interfere with renewing items."
 msgstr "days from now) at return time. Note that this number of days will be used too in calculating the default end date for the Reserves to pull-report. But it does not interfere with issuing, renewing or transferring items."
 
 # Circulation > Checkout policy > RentalFeesCheckoutConfirmation
@@ -8905,6 +8906,23 @@ msgstr "logs.pref#ActionLogsTraceDepth# When logging actions, store a stack trac
 msgid "logs.pref#ActionLogsTraceDepth# levels deep."
 msgstr "logs.pref#ActionLogsTraceDepth# levels deep."
 
+# Logging > Logging > NewsLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#AdditionalContentLog#  changes to HTML customizations, news entries, pages, and other content managed in the additional content tools."
+msgstr "changes to news entries and other contents managed in the news tool."
+
+# Logging > Logging > AcquisitionLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#AdditionalContentLog# Don't log"
+msgstr "Don't log"
+
+# Tools > News > AdditionalContentsEditor
+#, fuzzy
+msgid "logs.pref#AdditionalContentLog# Log"
+msgstr "."
+
 # Logging > Logging > AuthFailureLog
 # Logging > Logging
 msgid "logs.pref#AuthFailureLog#  authentication failures."
@@ -9133,21 +9151,6 @@ msgstr "Log"
 # Logging > Logging
 msgid "logs.pref#IssueLog# when items are checked out."
 msgstr "when items are issued."
-
-# Logging > Logging > NewsLog
-# Logging > Logging
-msgid "logs.pref#NewsLog#  changes to news entries and other contents managed in the news tool."
-msgstr "changes to news entries and other contents managed in the news tool."
-
-# Logging > Logging > NewsLog
-# Logging > Logging
-msgid "logs.pref#NewsLog# Don't log"
-msgstr "Don't log"
-
-# Logging > Logging > NewsLog
-# Logging > Logging
-msgid "logs.pref#NewsLog# Log"
-msgstr "Log"
 
 # Logging > Logging > NoticesLog
 # Logging > Logging
@@ -13338,6 +13341,12 @@ msgstr "Do"
 # Patrons > General > TrackLastPatronActivity
 # Patrons > General
 #, fuzzy
+msgid "patrons.pref#TrackLastPatronActivityTriggers# Patron authentication via API"
+msgstr "Don't"
+
+# Patrons > General > TrackLastPatronActivity
+# Patrons > General
+#, fuzzy
 msgid "patrons.pref#TrackLastPatronActivityTriggers# Placing a hold on an item"
 msgstr "track last user activity."
 
@@ -14924,11 +14933,6 @@ msgstr "for the staff interface's favicon. (This should be a complete URL, start
 # Staff Client > Appearance
 msgid "staff_interface.pref#IntranetNav# Show the following HTML to the left of the More menu at the top of each page on the staff interface (should be a list of links or blank):"
 msgstr " Show the following HTML to the left of the More menu at the top of each page on the staff interface (should be a list of links or blank):"
-
-# Staff interface > Appearance > IntranetReportsHomeHTML
-# Staff Client > Appearance
-msgid "staff_interface.pref#IntranetReportsHomeHTML# Show the following HTML in its own div on the bottom of the home page of the reports module:"
-msgstr "Show the following HTML in its own div on the bottom of the home page of the reports module:"
 
 # Staff interface > Appearance > IntranetSlipPrinterJS
 # Staff Client > Appearance
@@ -16946,6 +16950,16 @@ msgstr "rows of a report requested via the reports web service."
 #~ msgid "interlibrary_loans.pref#ILLModuleCopyrightClearance# Adding text will enable the copyright clearance stage in request creation. The text you enter will be the text displayed. OPAC only."
 #~ msgstr " Adding text will enable the copyright clearance stage in request creation. The text you enter will be the text displayed."
 
+# Logging > Logging > NewsLog
+# Logging > Logging
+#~ msgid "logs.pref#NewsLog# Don't log"
+#~ msgstr "Don't log"
+
+# Logging > Logging > NewsLog
+# Logging > Logging
+#~ msgid "logs.pref#NewsLog# Log"
+#~ msgstr "Log"
+
 # OPAC > Policy > BlockExpiredPatronOpacActions
 # OPAC > Policy
 #~ msgid "opac.pref#BlockExpiredPatronOpacActions# Don't block"
@@ -17042,6 +17056,11 @@ msgstr "rows of a report requested via the reports web service."
 # Serials
 #~ msgid "serials.pref#RoutingSerials# the routing list feature in the serials module."
 #~ msgstr "the routing list feature in the serials module."
+
+# Staff interface > Appearance > IntranetReportsHomeHTML
+# Staff Client > Appearance
+#~ msgid "staff_interface.pref#IntranetReportsHomeHTML# Show the following HTML in its own div on the bottom of the home page of the reports module:"
+#~ msgstr "Show the following HTML in its own div on the bottom of the home page of the reports module:"
 
 # Staff interface > Appearance > IntranetmainUserblock
 # Staff Client > Appearance

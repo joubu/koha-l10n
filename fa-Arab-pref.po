@@ -1,7 +1,7 @@
 # Compendium of fa.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 25.05.03.005\n"
+"Project-Id-Version: Koha 25.05.03.008\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:12-0300\n"
 "PO-Revision-Date: 2024-12-11 03:00+0000\n"
@@ -4091,7 +4091,8 @@ msgstr "circulation.pref#تأیید کردن نگهداری های آتی# تأ�
 
 # Circulation > Holds policy > ConfirmFutureHolds
 # Circulation > Holds Policy
-msgid "circulation.pref#ConfirmFutureHolds# days from now) at checkin time. Note that this number of days will be used too in calculating the default end date for the Holds to pull-report. But it does not interfere with issuing, renewing or transferring items."
+#, fuzzy
+msgid "circulation.pref#ConfirmFutureHolds# days from now) at checkin time. Note that this number of days is used in determining which holds are considered as 'current holds'. It also sets the default end date for the Holds to pull-report. It still does not interfere with renewing items."
 msgstr "pref.circulation#تایید امانت برای آینده#(روزها از هم اکنون)در زمان تحویل امانت. توجه داشته باشید این تعداد روزها نیز استفاده خواهد شد برای محاسبه تاریخ پایان پیش فرض برای گزارش امانت ها. اما آن در انتشار، تمدید یا انتقال منابع مداخله نمی کند."
 
 # Circulation > Checkout policy > RentalFeesCheckoutConfirmation
@@ -8709,6 +8710,23 @@ msgstr "logs.pref#عمق تاثیر کارکرد لاگ ها# هنگام ثبت 
 msgid "logs.pref#ActionLogsTraceDepth# levels deep."
 msgstr "logs.pref#عمق تاثیر کارکرد لاگ ها# سطوح عمیق."
 
+# Logging > Logging > NewsLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#AdditionalContentLog#  changes to HTML customizations, news entries, pages, and other content managed in the additional content tools."
+msgstr "logs.pref#ثبت اخبار#  تغییرات در ورودی های خبری و سایر مطالب مدیریت شده در ابزار اخبار."
+
+# Logging > Logging > AcquisitionLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#AdditionalContentLog# Don't log"
+msgstr "logs.pref#ثبت ورود# وارد سیستم نشوید"
+
+# Tools > News > AdditionalContentsEditor
+#, fuzzy
+msgid "logs.pref#AdditionalContentLog# Log"
+msgstr "tools.pref#ویرایشگر مطالب اضافی# ."
+
 # Logging > Logging > AuthFailureLog
 # Logging > Logging
 msgid "logs.pref#AuthFailureLog#  authentication failures."
@@ -8936,21 +8954,6 @@ msgstr "logs.pref#شماره ورود# ثبت کردن"
 # Logging > Logging
 msgid "logs.pref#IssueLog# when items are checked out."
 msgstr "logs.pref#شماره ورود# هنگامی که منابع امانت داده می شوند."
-
-# Logging > Logging > NewsLog
-# Logging > Logging
-msgid "logs.pref#NewsLog#  changes to news entries and other contents managed in the news tool."
-msgstr "logs.pref#ثبت اخبار#  تغییرات در ورودی های خبری و سایر مطالب مدیریت شده در ابزار اخبار."
-
-# Logging > Logging > NewsLog
-# Logging > Logging
-msgid "logs.pref#NewsLog# Don't log"
-msgstr "logs.pref#ثبت اخبار# ثبت نکنید"
-
-# Logging > Logging > NewsLog
-# Logging > Logging
-msgid "logs.pref#NewsLog# Log"
-msgstr "logs.pref#ثبت اخبار# ثبت کنید"
 
 # Logging > Logging > NoticesLog
 # Logging > Logging
@@ -13023,6 +13026,12 @@ msgstr "patrons.pref#دنبال کردن آخرین فعالیت کاربر# و�
 
 # Patrons > General > TrackLastPatronActivity
 # Patrons > General
+#, fuzzy
+msgid "patrons.pref#TrackLastPatronActivityTriggers# Patron authentication via API"
+msgstr "patrons.pref#دنبال کردن آخرین فعالیت کاربر# ایجاد کاربر"
+
+# Patrons > General > TrackLastPatronActivity
+# Patrons > General
 msgid "patrons.pref#TrackLastPatronActivityTriggers# Placing a hold on an item"
 msgstr "patrons.pref#دنبال کردن آخرین فعالیت کاربر# درج منبع رزرو شده"
 
@@ -14571,11 +14580,6 @@ msgstr "staff_interface.pref#آیکون اینترانت# برای فاویکو�
 # Staff Client > Appearance
 msgid "staff_interface.pref#IntranetNav# Show the following HTML to the left of the More menu at the top of each page on the staff interface (should be a list of links or blank):"
 msgstr "staff_interface.pref#پیمایش اینترنت# نمایش HTML زیر در سمت چپ منوهای بیشتر در بالای هر صفحه در رابط کارکنان (باید یک فهرست از لینک ها یا خالی باشد):"
-
-# Staff interface > Appearance > IntranetReportsHomeHTML
-# Staff Client > Appearance
-msgid "staff_interface.pref#IntranetReportsHomeHTML# Show the following HTML in its own div on the bottom of the home page of the reports module:"
-msgstr "staff_interface.pref#گزارش های اینترانت صفحه اصلی HTML # HTML زیر را در قسمت اختصاصی خود در پایین صفحه اصلی ماژول گزارش ها نمایش دهید:"
 
 # Staff interface > Appearance > IntranetSlipPrinterJS
 # Staff Client > Appearance
@@ -16586,6 +16590,16 @@ msgstr "web_services.pref#حداکثر ردیف های گزارش Svc# ردیف 
 #~ msgid "logs.pref#DumpSearchQueryTemplate# dump search query as a template parameter, requires <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=DumpTemplateVars\">DumpTemplateVars</a>[interface] to be visible."
 #~ msgstr "logs.pref#تخلیه نمونه سوالات جستجو# تخلیه سوالات جستجو براساس نمونه های مشخص شده, نیاز به تخلیه زباله وارها[رابط] تا قابل مشاهده شود."
 
+# Logging > Logging > NewsLog
+# Logging > Logging
+#~ msgid "logs.pref#NewsLog# Don't log"
+#~ msgstr "logs.pref#ثبت اخبار# ثبت نکنید"
+
+# Logging > Logging > NewsLog
+# Logging > Logging
+#~ msgid "logs.pref#NewsLog# Log"
+#~ msgstr "logs.pref#ثبت اخبار# ثبت کنید"
+
 # OPAC > Policy > BlockExpiredPatronOpacActions
 # OPAC > Policy
 #~ msgid "opac.pref#BlockExpiredPatronOpacActions# Don't block"
@@ -16687,6 +16701,11 @@ msgstr "web_services.pref#حداکثر ردیف های گزارش Svc# ردیف 
 # Serials
 #~ msgid "serials.pref#RoutingSerials# the routing list feature in the serials module."
 #~ msgstr "serials.pref#فهرست مسیریابی#ویژگی فهرست مسیریابی در ماژول پیایندها."
+
+# Staff interface > Appearance > IntranetReportsHomeHTML
+# Staff Client > Appearance
+#~ msgid "staff_interface.pref#IntranetReportsHomeHTML# Show the following HTML in its own div on the bottom of the home page of the reports module:"
+#~ msgstr "staff_interface.pref#گزارش های اینترانت صفحه اصلی HTML # HTML زیر را در قسمت اختصاصی خود در پایین صفحه اصلی ماژول گزارش ها نمایش دهید:"
 
 # Staff interface > Appearance > IntranetmainUserblock
 # Staff Client > Appearance

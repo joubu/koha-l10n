@@ -1,7 +1,7 @@
 # Compendium of ga.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 25.05.03.005\n"
+"Project-Id-Version: Koha 25.05.03.008\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:13-0300\n"
 "PO-Revision-Date: 2022-05-01 09:44-0300\n"
@@ -3298,7 +3298,7 @@ msgid "circulation.pref#ConfirmFutureHolds# Confirm future hold requests (starti
 msgstr ""
 
 # Circulation > Holds policy > ConfirmFutureHolds
-msgid "circulation.pref#ConfirmFutureHolds# days from now) at checkin time. Note that this number of days will be used too in calculating the default end date for the Holds to pull-report. But it does not interfere with issuing, renewing or transferring items."
+msgid "circulation.pref#ConfirmFutureHolds# days from now) at checkin time. Note that this number of days is used in determining which holds are considered as 'current holds'. It also sets the default end date for the Holds to pull-report. It still does not interfere with renewing items."
 msgstr ""
 
 # Circulation > Checkout policy > ConsiderLibraryHoursInCirculation
@@ -7007,6 +7007,18 @@ msgstr ""
 msgid "logs.pref#ActionLogsTraceDepth# levels deep."
 msgstr ""
 
+# Logging > Logging > AdditionalContentLog
+msgid "logs.pref#AdditionalContentLog#  changes to HTML customizations, news entries, pages, and other content managed in the additional content tools."
+msgstr ""
+
+# Logging > Logging > AdditionalContentLog
+msgid "logs.pref#AdditionalContentLog# Don't log"
+msgstr ""
+
+# Logging > Logging > AdditionalContentLog
+msgid "logs.pref#AdditionalContentLog# Log"
+msgstr ""
+
 # Logging > Logging > AuthFailureLog
 msgid "logs.pref#AuthFailureLog#  authentication failures."
 msgstr ""
@@ -7185,18 +7197,6 @@ msgstr ""
 
 # Logging > Logging > IssueLog
 msgid "logs.pref#IssueLog# when items are checked out."
-msgstr ""
-
-# Logging > Logging > NewsLog
-msgid "logs.pref#NewsLog#  changes to news entries and other contents managed in the news tool."
-msgstr ""
-
-# Logging > Logging > NewsLog
-msgid "logs.pref#NewsLog# Don't log"
-msgstr ""
-
-# Logging > Logging > NewsLog
-msgid "logs.pref#NewsLog# Log"
 msgstr ""
 
 # Logging > Logging > NoticesLog
@@ -10498,6 +10498,10 @@ msgid "patrons.pref#TrackLastPatronActivityTriggers# Logging in"
 msgstr ""
 
 # Patrons > General > TrackLastPatronActivityTriggers
+msgid "patrons.pref#TrackLastPatronActivityTriggers# Patron authentication via API"
+msgstr ""
+
+# Patrons > General > TrackLastPatronActivityTriggers
 msgid "patrons.pref#TrackLastPatronActivityTriggers# Placing a hold on an item"
 msgstr ""
 
@@ -11739,10 +11743,6 @@ msgstr ""
 
 # Staff interface > Appearance > IntranetNav
 msgid "staff_interface.pref#IntranetNav# Show the following HTML to the left of the More menu at the top of each page on the staff interface (should be a list of links or blank):"
-msgstr ""
-
-# Staff interface > Appearance > IntranetReportsHomeHTML
-msgid "staff_interface.pref#IntranetReportsHomeHTML# Show the following HTML in its own div on the bottom of the home page of the reports module:"
 msgstr ""
 
 # Staff interface > Appearance > IntranetSlipPrinterJS

@@ -1,7 +1,7 @@
 # Compendium of bg.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 25.05.03.005\n"
+"Project-Id-Version: Koha 25.05.03.008\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:06-0300\n"
 "PO-Revision-Date: 2025-09-19 03:05+0000\n"
@@ -4039,7 +4039,8 @@ msgstr "Потвърдете заявките за резервации (зап�
 
 # Circulation > Holds policy > ConfirmFutureHolds
 # Circulation > Holds policy
-msgid "circulation.pref#ConfirmFutureHolds# days from now) at checkin time. Note that this number of days will be used too in calculating the default end date for the Holds to pull-report. But it does not interfere with issuing, renewing or transferring items."
+#, fuzzy
+msgid "circulation.pref#ConfirmFutureHolds# days from now) at checkin time. Note that this number of days is used in determining which holds are considered as 'current holds'. It also sets the default end date for the Holds to pull-report. It still does not interfere with renewing items."
 msgstr "дни) считано от деня на връщане. Обърнете внимание, че този брой дни ще бъде използван също и при изчисляване на крайната дата по подразбиране за резервациите за изтегляне на отчета. Но това не пречи на издаването, подновяването или прехвърлянето на книги."
 
 # Circulation > Checkout policy > RentalFeesCheckoutConfirmation
@@ -8582,6 +8583,23 @@ msgstr "Когато регистрирате действия, съхраняв
 msgid "logs.pref#ActionLogsTraceDepth# levels deep."
 msgstr "нива."
 
+# Logging > Logging > NewsLog
+#, fuzzy
+msgid "logs.pref#AdditionalContentLog#  changes to HTML customizations, news entries, pages, and other content managed in the additional content tools."
+msgstr "промени в записи за новини и друго съдържание, управлявано в инструмента за новини."
+
+# Logging > Logging > AcquisitionLog
+# Cataloging > Display
+#, fuzzy
+msgid "logs.pref#AdditionalContentLog# Don't log"
+msgstr "Не регистрирайте"
+
+# Tools > News > AdditionalContentsEditor
+# Tools > News
+#, fuzzy
+msgid "logs.pref#AdditionalContentLog# Log"
+msgstr "."
+
 # Logging > Logging > AuthFailureLog
 # Logging > Logging
 msgid "logs.pref#AuthFailureLog#  authentication failures."
@@ -8806,20 +8824,6 @@ msgstr "Регистрирайте"
 # Logging > Logging
 msgid "logs.pref#IssueLog# when items are checked out."
 msgstr "когато библиотечните документи се заемат."
-
-# Logging > Logging > NewsLog
-msgid "logs.pref#NewsLog#  changes to news entries and other contents managed in the news tool."
-msgstr "промени в записи за новини и друго съдържание, управлявано в инструмента за новини."
-
-# Logging > Logging > NewsLog
-# Logging > Logging
-msgid "logs.pref#NewsLog# Don't log"
-msgstr "Не регистрирайте"
-
-# Logging > Logging > NewsLog
-# Logging > Logging
-msgid "logs.pref#NewsLog# Log"
-msgstr "Регистрирайте"
 
 # Logging > Logging > NoticesLog
 msgid "logs.pref#NoticesLog#  changes to notice templates."
@@ -12834,6 +12838,12 @@ msgstr "Влизане"
 
 # Patrons > General > TrackLastPatronActivity
 # Patrons > General
+#, fuzzy
+msgid "patrons.pref#TrackLastPatronActivityTriggers# Patron authentication via API"
+msgstr "Създаване на читател"
+
+# Patrons > General > TrackLastPatronActivity
+# Patrons > General
 msgid "patrons.pref#TrackLastPatronActivityTriggers# Placing a hold on an item"
 msgstr "Направена резервация на екземпляр"
 
@@ -14346,11 +14356,6 @@ msgstr "за favicon в служебният интерфейс. (Това тр�
 # Staff interface > Appearance
 msgid "staff_interface.pref#IntranetNav# Show the following HTML to the left of the More menu at the top of each page on the staff interface (should be a list of links or blank):"
 msgstr "Показвайте следния HTML вляво от менюто 'Още' в горната част на всяка страница в служебният интерфейс (трябва да е списък с връзки или празен):"
-
-# Staff interface > Appearance > IntranetReportsHomeHTML
-# Staff interface > Appearance
-msgid "staff_interface.pref#IntranetReportsHomeHTML# Show the following HTML in its own div on the bottom of the home page of the reports module:"
-msgstr "Покажете следния HTML в собствения си div в долната част на началната страница на модула за отчети:"
 
 # Staff interface > Appearance > IntranetSlipPrinterJS
 # Staff interface > Appearance
@@ -16352,6 +16357,16 @@ msgstr "реда от доклад, поискан чрез уеб услуга�
 #~ msgid "logs.pref#DumpSearchQueryTemplate# dump search query as a template parameter, requires <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=DumpTemplateVars\">DumpTemplateVars</a>[interface] to be visible."
 #~ msgstr "заявката за търсене като параметър на шаблон, изисква <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=DumpTemplateVars\">DumpTemplateVars</a> [интерфейс] да бъде видим."
 
+# Logging > Logging > NewsLog
+# Logging > Logging
+#~ msgid "logs.pref#NewsLog# Don't log"
+#~ msgstr "Не регистрирайте"
+
+# Logging > Logging > NewsLog
+# Logging > Logging
+#~ msgid "logs.pref#NewsLog# Log"
+#~ msgstr "Регистрирайте"
+
 # OPAC > Policy > BlockExpiredPatronOpacActions
 # OPAC > Policy
 #~ msgid "opac.pref#BlockExpiredPatronOpacActions# Don't block"
@@ -16452,6 +16467,11 @@ msgstr "реда от доклад, поискан чрез уеб услуга�
 # Serials
 #~ msgid "serials.pref#RoutingSerials# the routing list feature in the serials module."
 #~ msgstr "функцията за списък на маршрутизиране в модула периодика."
+
+# Staff interface > Appearance > IntranetReportsHomeHTML
+# Staff interface > Appearance
+#~ msgid "staff_interface.pref#IntranetReportsHomeHTML# Show the following HTML in its own div on the bottom of the home page of the reports module:"
+#~ msgstr "Покажете следния HTML в собствения си div в долната част на началната страница на модула за отчети:"
 
 # Staff interface > Appearance > IntranetmainUserblock
 # Staff interface > Appearance

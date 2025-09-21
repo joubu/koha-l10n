@@ -1,7 +1,7 @@
 # Compendium of it.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 25.05.03.005\n"
+"Project-Id-Version: Koha 25.05.03.008\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:18-0300\n"
 "PO-Revision-Date: 2024-05-19 03:00+0000\n"
@@ -4193,7 +4193,8 @@ msgstr "Conferma le prenotazioni che partono dai prossimi giorni (ma non oltre"
 
 # Circulation > Holds policy > ConfirmFutureHolds
 # Circulation > Holds policy
-msgid "circulation.pref#ConfirmFutureHolds# days from now) at checkin time. Note that this number of days will be used too in calculating the default end date for the Holds to pull-report. But it does not interfere with issuing, renewing or transferring items."
+#, fuzzy
+msgid "circulation.pref#ConfirmFutureHolds# days from now) at checkin time. Note that this number of days is used in determining which holds are considered as 'current holds'. It also sets the default end date for the Holds to pull-report. It still does not interfere with renewing items."
 msgstr "giorni da adesso). Si noti che questo numero di giorni sarà anche usato per calcolare la data di default di fine per il report Prenotazioni da ritirare. Ma non interferisce con invii, rinnovi o trasferimento di copie."
 
 # Circulation > Checkout policy > RentalFeesCheckoutConfirmation
@@ -8987,6 +8988,24 @@ msgstr ""
 msgid "logs.pref#ActionLogsTraceDepth# levels deep."
 msgstr ""
 
+# Logging > Logging > NewsLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#AdditionalContentLog#  changes to HTML customizations, news entries, pages, and other content managed in the additional content tools."
+msgstr "i cambiamenti alle news e alle altre cose gestite nello strumento sulle news."
+
+# Logging > Logging > AcquisitionLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#AdditionalContentLog# Don't log"
+msgstr "Non registrare"
+
+# Tools > News > AdditionalContentsEditor
+# Tools > News
+#, fuzzy
+msgid "logs.pref#AdditionalContentLog# Log"
+msgstr " ."
+
 # Logging > Logging > AuthFailureLog
 # Logging > Logging
 msgid "logs.pref#AuthFailureLog#  authentication failures."
@@ -9216,21 +9235,6 @@ msgstr "Registra"
 # Logging > Logging
 msgid "logs.pref#IssueLog# when items are checked out."
 msgstr "i prestiti effettuati."
-
-# Logging > Logging > NewsLog
-# Logging > Logging
-msgid "logs.pref#NewsLog#  changes to news entries and other contents managed in the news tool."
-msgstr "i cambiamenti alle news e alle altre cose gestite nello strumento sulle news."
-
-# Logging > Logging > NewsLog
-# Logging > Logging
-msgid "logs.pref#NewsLog# Don't log"
-msgstr "Non registrare"
-
-# Logging > Logging > NewsLog
-# Logging > Logging
-msgid "logs.pref#NewsLog# Log"
-msgstr "Registra"
 
 # Logging > Logging > NoticesLog
 # Logging > Logging
@@ -13459,6 +13463,12 @@ msgstr "Traccia"
 # Patrons > General > TrackLastPatronActivity
 # Patrons > General
 #, fuzzy
+msgid "patrons.pref#TrackLastPatronActivityTriggers# Patron authentication via API"
+msgstr "Non tracciare"
+
+# Patrons > General > TrackLastPatronActivity
+# Patrons > General
+#, fuzzy
 msgid "patrons.pref#TrackLastPatronActivityTriggers# Placing a hold on an item"
 msgstr "la data dell'ultimo accesso online dell'utente."
 
@@ -15070,11 +15080,6 @@ msgstr "per l'icona dell'Opac (favicon) al posto di quella di Koha. Deve essere 
 # Staff interface > Appearance
 msgid "staff_interface.pref#IntranetNav# Show the following HTML to the left of the More menu at the top of each page on the staff interface (should be a list of links or blank):"
 msgstr "Mostra il seguente codice HTML a sinistra del menu Più in alto in tutte le pagine dell'interfaccia dello staff (deve essere una lista di link o nulla):"
-
-# Staff interface > Appearance > IntranetReportsHomeHTML
-# Staff interface > Appearance
-msgid "staff_interface.pref#IntranetReportsHomeHTML# Show the following HTML in its own div on the bottom of the home page of the reports module:"
-msgstr "Mostra il seguente codice HTML nella sua specifica div al fondo della homepage del modulo dei report:"
 
 # Staff interface > Appearance > IntranetSlipPrinterJS
 # Staff interface > Appearance
@@ -17110,6 +17115,16 @@ msgstr "linee di un report se richiesto attraverso il web service per i reports.
 #~ msgid "logs.pref#DumpSearchQueryTemplate# dump search query as a template parameter, requires <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=DumpTemplateVars\">DumpTemplateVars</a>[interface] to be visible."
 #~ msgstr "la query di ricerca come parametro di template, richiede la visibilità di<a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=DumpTemplateVars\">DumpTemplateVars</a>[interface]."
 
+# Logging > Logging > NewsLog
+# Logging > Logging
+#~ msgid "logs.pref#NewsLog# Don't log"
+#~ msgstr "Non registrare"
+
+# Logging > Logging > NewsLog
+# Logging > Logging
+#~ msgid "logs.pref#NewsLog# Log"
+#~ msgstr "Registra"
+
 # OPAC > Policy > BlockExpiredPatronOpacActions
 # OPAC > Policy
 #~ msgid "opac.pref#BlockExpiredPatronOpacActions# Don't block"
@@ -17197,6 +17212,11 @@ msgstr "linee di un report se richiesto attraverso il web service per i reports.
 # Serials
 #~ msgid "serials.pref#RoutingSerials# the routing list feature in the serials module."
 #~ msgstr "la funzionalità 'routing list' nel modulo seriali"
+
+# Staff interface > Appearance > IntranetReportsHomeHTML
+# Staff interface > Appearance
+#~ msgid "staff_interface.pref#IntranetReportsHomeHTML# Show the following HTML in its own div on the bottom of the home page of the reports module:"
+#~ msgstr "Mostra il seguente codice HTML nella sua specifica div al fondo della homepage del modulo dei report:"
 
 # Staff interface > Appearance > IntranetmainUserblock
 # Staff interface > Appearance

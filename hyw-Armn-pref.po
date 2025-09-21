@@ -1,7 +1,7 @@
 # Compendium of hyw.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 25.05.03.005\n"
+"Project-Id-Version: Koha 25.05.03.008\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:16-0300\n"
 "PO-Revision-Date: 2022-05-01 10:04-0300\n"
@@ -4316,7 +4316,7 @@ msgstr "circulation.pref#ConfirmFutureHolds# Հաստատիր ապագայի պ�
 # Circulation > Holds policy > ConfirmFutureHolds
 # Circulation > Holds Policy
 #, fuzzy
-msgid "circulation.pref#ConfirmFutureHolds# days from now) at checkin time. Note that this number of days will be used too in calculating the default end date for the Holds to pull-report. But it does not interfere with issuing, renewing or transferring items."
+msgid "circulation.pref#ConfirmFutureHolds# days from now) at checkin time. Note that this number of days is used in determining which holds are considered as 'current holds'. It also sets the default end date for the Holds to pull-report. It still does not interfere with renewing items."
 msgstr "circulation.pref#ConfirmFutureHolds# օրեր այսօրվանից) հետ ընդունման ժամանակից։ Նկատի առ որ այս օրերի քանակը կօգտագործվի Պահման ավարտի ամսաթվի լռակյաց արժեքի հաշվման համար։ Սակայն սա չի խառնվում գրքերի տրման, թարմացման կամ տեղափոխման հետ։"
 
 # Circulation > Checkout policy > RentalFeesCheckoutConfirmation
@@ -9141,6 +9141,22 @@ msgstr ""
 msgid "logs.pref#ActionLogsTraceDepth# levels deep."
 msgstr ""
 
+# Logging > Logging > AdditionalContentLog
+msgid "logs.pref#AdditionalContentLog#  changes to HTML customizations, news entries, pages, and other content managed in the additional content tools."
+msgstr ""
+
+# Logging > Logging > AcquisitionLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#AdditionalContentLog# Don't log"
+msgstr "logs.pref#SubscriptionLog# Մի գրանցվի"
+
+# Logging > Logging > AcquisitionLog
+# Logging > Logging
+#, fuzzy
+msgid "logs.pref#AdditionalContentLog# Log"
+msgstr "logs.pref#SubscriptionLog# Գրանցվի"
+
 # Logging > Logging > AuthFailureLog
 # Logging > Logging
 #, fuzzy
@@ -9376,22 +9392,6 @@ msgstr "logs.pref#IssueLog# Գրանցվի"
 # Logging > Logging
 msgid "logs.pref#IssueLog# when items are checked out."
 msgstr "logs.pref#IssueLog# երբ նյութերը դուրս են տրված։"
-
-# Logging > Logging > NewsLog
-msgid "logs.pref#NewsLog#  changes to news entries and other contents managed in the news tool."
-msgstr ""
-
-# Logging > Logging > NewsLog
-# Logging > Logging
-#, fuzzy
-msgid "logs.pref#NewsLog# Don't log"
-msgstr "logs.pref#FinesLog# Մի գրանցվի"
-
-# Logging > Logging > NewsLog
-# Logging > Logging
-#, fuzzy
-msgid "logs.pref#NewsLog# Log"
-msgstr "logs.pref#FinesLog# Գրանցվի"
 
 # Logging > Logging > NoticesLog
 # Logging > Logging
@@ -13713,6 +13713,12 @@ msgstr "patrons.pref#TrackLastPatronActivity# Արա"
 # Patrons > General > TrackLastPatronActivity
 # Patrons > General
 #, fuzzy
+msgid "patrons.pref#TrackLastPatronActivityTriggers# Patron authentication via API"
+msgstr "patrons.pref#TrackLastPatronActivity# Մի արա"
+
+# Patrons > General > TrackLastPatronActivity
+# Patrons > General
+#, fuzzy
 msgid "patrons.pref#TrackLastPatronActivityTriggers# Placing a hold on an item"
 msgstr "patrons.pref#TrackLastPatronActivity# հետևիր վերջին ընթերցողի ակտիվությանը։"
 
@@ -15367,12 +15373,6 @@ msgstr "staff_client.pref#IntranetFavicon# Աշխատակազմի հաճախոր
 #, fuzzy
 msgid "staff_interface.pref#IntranetNav# Show the following HTML to the left of the More menu at the top of each page on the staff interface (should be a list of links or blank):"
 msgstr "staff_client.pref#IntranetNav# Ցույց տուր հետևյալ HTML Ավելին ընտրացանկից ձախ, աշխատակազմի հաճախորդի յուրաքանչյուր էջի վերին մասում (պետք է լինի հղումների ցուցակ կամ դատարկ):"
-
-# Staff interface > Appearance > IntranetReportsHomeHTML
-# Staff Client > Appearance
-#, fuzzy
-msgid "staff_interface.pref#IntranetReportsHomeHTML# Show the following HTML in its own div on the bottom of the home page of the reports module:"
-msgstr "staff_client.pref#IntranetReportsHomeHTML# Ցույց տուր հետևյալ HTML սեփական div հաշվետվությունների մոդուլի տնային էջի նեռքևի մասում։"
 
 # Staff interface > Appearance > IntranetSlipPrinterJS
 # Staff Client > Appearance
@@ -17504,6 +17504,18 @@ msgstr "web_services.pref#SvcMaxReportRows# հաշվետվության տողե�
 #~ msgid "logs.pref#DumpSearchQueryTemplate# dump search query as a template parameter, requires <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=DumpTemplateVars\">DumpTemplateVars</a>[interface] to be visible."
 #~ msgstr "logs.pref#DumpSearchQueryTemplate# որոնման հարցումը որպես ձևանմուշի պարամետր դատարկելու համար, պահանջվում է DumpTemplateVars[interface] -ը լինի տեսանելի։"
 
+# Logging > Logging > NewsLog
+# Logging > Logging
+#, fuzzy
+#~ msgid "logs.pref#NewsLog# Don't log"
+#~ msgstr "logs.pref#FinesLog# Մի գրանցվի"
+
+# Logging > Logging > NewsLog
+# Logging > Logging
+#, fuzzy
+#~ msgid "logs.pref#NewsLog# Log"
+#~ msgstr "logs.pref#FinesLog# Գրանցվի"
+
 # OPAC > Policy > BlockExpiredPatronOpacActions
 # OPAC > Policy
 #~ msgid "opac.pref#BlockExpiredPatronOpacActions# Don't block"
@@ -17603,6 +17615,12 @@ msgstr "web_services.pref#SvcMaxReportRows# հաշվետվության տողե�
 # Serials
 #~ msgid "serials.pref#RoutingSerials# the routing list feature in the serials module."
 #~ msgstr "serials.pref#RoutingSerials# Պարբերականների մոդուլում շրջաբերական ցուցակի հնարավորություն։"
+
+# Staff interface > Appearance > IntranetReportsHomeHTML
+# Staff Client > Appearance
+#, fuzzy
+#~ msgid "staff_interface.pref#IntranetReportsHomeHTML# Show the following HTML in its own div on the bottom of the home page of the reports module:"
+#~ msgstr "staff_client.pref#IntranetReportsHomeHTML# Ցույց տուր հետևյալ HTML սեփական div հաշվետվությունների մոդուլի տնային էջի նեռքևի մասում։"
 
 # Staff interface > Appearance > IntranetmainUserblock
 # Staff Client > Appearance
