@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 25.05.03.007\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-09-26 03:05+0000\n"
-"PO-Revision-Date: 2025-09-24 03:05+0000\n"
+"PO-Revision-Date: 2025-09-27 03:05+0000\n"
 "Last-Translator: Rebeca Moura <rebecamoura@ibict.br>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: pt-BR\n"
@@ -2405,9 +2405,9 @@ msgid "Item had high holds"
 msgstr "O exemplar tinha muitas reservas"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/action-logs.inc:233
-#, fuzzy, c-format
+#, c-format
 msgid "Biblio was already issued"
-msgstr "A etiqueta já está em uso"
+msgstr "Biblio já está em uso"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/action-logs.inc:235
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:641
@@ -2416,9 +2416,9 @@ msgid "Patron is restricted"
 msgstr "Usuário está suspenso"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/action-logs.inc:237
-#, fuzzy, c-format
+#, c-format
 msgid "Renewal limit override"
-msgstr "Período de renovação"
+msgstr "Exceção ao limite de renovações"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/action-logs.inc:239
 #, fuzzy, c-format
@@ -2436,14 +2436,14 @@ msgid "Override auto-renew too late restriction"
 msgstr "Ultrapassar limitações de renovação:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/action-logs.inc:245
-#, fuzzy, c-format
+#, c-format
 msgid "Account expired override"
-msgstr "A conta expirou"
+msgstr "Exceção à expiração da conta"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/action-logs.inc:247
-#, fuzzy, c-format
+#, c-format
 msgid "Override Renew hold for another"
-msgstr "Em reserva para outro usuário"
+msgstr "Exceção para renovar reserva de outro usuário"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/action-logs.inc:249
 #, fuzzy, c-format
@@ -41190,9 +41190,8 @@ msgstr "Selecionar ou inserir uma razão"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/bookings/list.tt:70
-#, fuzzy
 msgid "Transform to checkout"
-msgstr "Não é possível emprestar"
+msgstr "Transformar em empréstimo"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/ISBDdetail.tt:34
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/MARCdetail.tt:35
@@ -43850,9 +43849,9 @@ msgid "Available:"
 msgstr "Disponível"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/addbooks.tt:159
-#, fuzzy, c-format
+#, c-format
 msgid "Unavailable:"
-msgstr "disponível:"
+msgstr "Indisponível:"
 
 #. %1$s:  FOREACH items_loo IN resultsloo.onloan_items_loop 
 #. %2$s:  IF (!items_loo.notforloan ) 
@@ -46121,9 +46120,9 @@ msgstr "Esse usuário não existe. "
 #. %4$s:  END 
 #. %5$s:  IF ( checkout_info.item.itemnotes ) 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation_batch_checkouts.tt:181
-#, fuzzy, c-format
+#, c-format
 msgid "%s %s, by %s%s%s - "
-msgstr "%s %s, por %s%s%s- "
+msgstr "%s %s, por %s%s%s - "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation_batch_checkouts.tt:197
 #, c-format
@@ -47276,7 +47275,7 @@ msgstr "Exemplares procurados"
 #. %3$s:  reserveloo.author | html 
 #. %4$s:  END 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/reserveratios.tt:83
-#, fuzzy, c-format
+#, c-format
 msgid "%s%sby %s%s "
 msgstr "%s%s por %s%s "
 
@@ -47712,9 +47711,9 @@ msgstr "e corrija todos os erros mostrados na aba \"Informações do sistema\""
 
 #. %1$s:  errmsgloo.data_corrupted | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:407
-#, fuzzy, c-format
+#, c-format
 msgid "Error: (%s) "
-msgstr "Erro: %s "
+msgstr "Erro: (%s) "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:427
 #, c-format
@@ -48133,9 +48132,9 @@ msgstr "Data do pedido"
 #. %4$s:  END 
 #. %5$s:  IF ( transfer.item.effective_itemtype ) 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/transfers_to_send.tt:64
-#, fuzzy, c-format
+#, c-format
 msgid "%s%sby %s%s %s("
-msgstr "%s %spor %s%s %s ("
+msgstr "%s %s por %s%s %s ("
 
 #. %1$s:  IF transfer.item.onloan 
 #. %2$s:  transfer.item.onloan | $KohaDates 
@@ -48205,9 +48204,9 @@ msgstr "Reservado para"
 #. %4$s:  END 
 #. %5$s:  IF ( reser.itemtype ) 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/transferstoreceive.tt:65
-#, fuzzy, c-format
+#, c-format
 msgid "%s %sby %s%s %s("
-msgstr "%s %spor %s%s %s ("
+msgstr "%s %s por %s%s %s ("
 
 #. %1$s:  BLOCK subject 
 #. %2$s:  END 
