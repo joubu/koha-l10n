@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 25.06.00.021\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-09-30 03:01+0000\n"
-"PO-Revision-Date: 2025-10-03 03:00+0000\n"
+"PO-Revision-Date: 2025-10-04 03:00+0000\n"
 "Last-Translator: Anneli Österman <anneli.osterman@koha-suomi.fi>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: fi-FI\n"
@@ -10056,7 +10056,7 @@ msgstr "Näytä tämä sisältö omana palstanaan virkailijaliittymän etusivull
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html-customization-help.inc:19
 #, c-format
 msgid "Include this content in its own section on the reports home page"
-msgstr "Näytä tämä sisältö omana palstanaan raporttiosion etusivulla"
+msgstr "Näytä tämä sisältö omana osionaan Raportit-moduulin etusivulla"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html-customization-help.inc:21
 #, c-format
@@ -10146,12 +10146,12 @@ msgstr "Lisää seuraava huomautus kaikkiin kiertolistojen kuitteihin. "
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html-customization-help.inc:57
 #, c-format
 msgid "Show this content on the web-based self-checkout screen. "
-msgstr "Näytä tämä sisältö verkkopohjaisen omatoimilainauksen näytöllä. "
+msgstr "Näytä tämä sisältö itsepalvelulainauksen näytöllä. "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html-customization-help.inc:59
 #, c-format
 msgid "Show this content on the Help page of the web-based self-checkout system. "
-msgstr "Näytä tämä sisältö verkkopohjaisen omatoimilainauksen Ohje-sivulla. "
+msgstr "Näytä tämä sisältö itsepalvelulainauksen Ohje-sivulla. "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html-customization-help.inc:61
 #, c-format
@@ -11907,7 +11907,7 @@ msgstr "Pakollinen kenttä 'tyyppi' puuttuu."
 #: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/edititem.inc:12
 #, c-format
 msgid "Edit ILL request item metadata"
-msgstr "Muokkaa kaukolainapyynnön niteen metadataa"
+msgstr "Muokkaa kaukolainapyynnön teoksen tietoja"
 
 #. INPUT type=submit
 #: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/edititem.inc:77
@@ -13555,24 +13555,24 @@ msgid "Confirm cancellation"
 msgstr "Vahvista poisto"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/modals/holds_table_modals.inc:52
-#, fuzzy, c-format
+#, c-format
 msgid "Suspend hold on "
-msgstr "Keskeytä kaikki varaukset"
+msgstr "Keskeytä varaus "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/modals/holds_table_modals.inc:60
-#, fuzzy, c-format
+#, c-format
 msgid "Suspend until: "
-msgstr "Keskeytä varaus "
+msgstr "Keskeytä varaus ja aktivoi se: "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/modals/holds_table_modals.inc:63
 #, c-format
 msgid "Clear date to suspend indefinitely"
-msgstr ""
+msgstr "Jos kentässä ei ole päivämäärää, keskeytyvät varaukset toistaiseksi"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/modals/holds_table_modals.inc:65
-#, fuzzy, c-format
+#, c-format
 msgid "Are you sure you want to suspend indefinitely?"
-msgstr "Haluatko varmasti poistaa "
+msgstr "Haluatko varmasti keskeyttää toistaiseksi?"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/modals/holds_table_modals.inc:70
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/housebound.tt:248
@@ -15997,7 +15997,7 @@ msgstr "Kirjautua itsepalvelupalautukseen. Huom: tämä oikeus estää asiakasta
 #: koha-tmpl/intranet-tmpl/prog/en/includes/permissions.inc:582
 #, c-format
 msgid "Perform self-checkout at the OPAC. It should be used for the patron matching the AutoSelfCheckID "
-msgstr "Tehdä itsepalvelulainausta verkkokirjastossa. Tätä tulisi käyttää käyttäjälle, joka on määritetty AutoSelfCheckID-järjestelmäasetukseen "
+msgstr "Tehdä itsepalvelulainausta verkkokirjastossa. Tätä tulisi käyttää asiakkaalle, joka on määritetty AutoSelfCheckID-järjestelmäasetukseen "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/permissions.inc:585
 #, c-format
@@ -21546,7 +21546,7 @@ msgstr "Tunnuksella, jota käytetään itsepalvelulainauksessa asiakasliittymäs
 #: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:581
 #, c-format
 msgid "The patron used for the self-checkout module at the OPAC has too many permissions. They should only have self_check => self_checkout_module. "
-msgstr "Itsepalvelulainausta asiakasliittymän puolella käyttäneellä asiakkaalla on liikaa oikeuksia. Pitäisi olla vain self_check => self_checkout_module. "
+msgstr "Itsepalvelulainauksessa verkkokirjastossa käytettävällä tunnuksella on liikaa oikeuksia. Pitäisi olla vain self_check => self_checkout_module. "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:587
 #, c-format
@@ -21576,7 +21576,7 @@ msgstr "Järjestelmäasetus 'NotifyPasswordChange' on päällä, mutta PASSWORD_
 #: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:601
 #, c-format
 msgid "Tools &gt; Notices and slips"
-msgstr "Työkalut &gt; Ilmoitukset ja kuitit -osiossa"
+msgstr "Työkalut &gt; Ilmoitukset ja kuitit"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:609
 #, c-format
@@ -22030,7 +22030,7 @@ msgstr "Camden County, USA"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:923
 #, c-format
 msgid "Cape Libraries Automated Materials Sharing (CLAMS), USA"
-msgstr "Cape Libraries Automated Materials Sharing (CLAMS), Yhdysvallat"
+msgstr "Cape Libraries Automated Materials Sharing (CLAMS), USA"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:924
 #, c-format
@@ -22653,7 +22653,7 @@ msgid "D3 JavaScript library for visualizing data v3.5.17"
 msgstr "D3 JavaScript-kirjasto tiedon visualisointiin v3.5.17"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/about.tt:1060
-#, fuzzy, c-format
+#, c-format
 msgid "ISC License"
 msgstr "ISC-lisenssi"
 
@@ -36305,7 +36305,7 @@ msgstr "Nidetyyppejä ei ole määritelty"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/koha2marclinks.tt:35
 #, c-format
 msgid "If you make any change to the mappings, you must ask your administrator to run misc/batchRebuildBiblioTables.pl and batchRebuildItemsTables.pl."
-msgstr "Jos muutat tätä kytköstä, pyydä järjestelmän ylläpitäjää ajamaan misc/batchRebuildBiblioTables.pl ja batchRebuildItemsTables.pl -ohjelmat."
+msgstr "Jos muutat näitä kytköksiä, pyydä järjestelmän ylläpitäjää ajamaan misc/batchRebuildBiblioTables.pl ja batchRebuildItemsTables.pl-ohjelmat."
 
 #. %1$s:  error_info | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/koha2marclinks.tt:40
@@ -40852,7 +40852,7 @@ msgstr "Tilisi on lukittu. %s "
 #: koha-tmpl/intranet-tmpl/prog/en/modules/auth.tt:115
 #, c-format
 msgid "Reset your password"
-msgstr "Vaihda salasanasi"
+msgstr "Palauta salasanasi"
 
 #. %1$s:  IF Koha.Preference('EnableExpiredPasswordReset') && Koha.Preference('OpacBaseURL') 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/auth.tt:110
@@ -41699,9 +41699,8 @@ msgstr "Valitse tai kirjoita syy"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/bookings/list.tt:70
-#, fuzzy
 msgid "Transform to checkout"
-msgstr "Ei voi lainata"
+msgstr "Muuta lainaukseksi"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/ISBDdetail.tt:34
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/MARCdetail.tt:35
@@ -44356,14 +44355,14 @@ msgid "(modified on %s)"
 msgstr "(muokattu %s)"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/addbooks.tt:143
-#, fuzzy, c-format
+#, c-format
 msgid "Available:"
-msgstr "Saatavana"
+msgstr "Saatavana:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/addbooks.tt:159
-#, fuzzy, c-format
+#, c-format
 msgid "Unavailable:"
-msgstr "saatavana:"
+msgstr "Ei saatavilla:"
 
 #. %1$s:  FOREACH items_loo IN resultsloo.onloan_items_loop 
 #. %2$s:  IF (!items_loo.notforloan ) 
@@ -44373,14 +44372,14 @@ msgstr "saatavana:"
 #. %6$s:  END 
 #. %7$s:  IF ( items_loo.location ) 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/addbooks.tt:164
-#, fuzzy, c-format
+#, c-format
 msgid "Checked out ( %s %s %s %s%s%s %s"
-msgstr "Lainattu %s %s paikassa %s asiakkaalle %s %s , eräpäivä %s "
+msgstr "Lainattu ( %s %s %s %s%s%s %s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/addbooks.tt:194
-#, fuzzy, c-format
+#, c-format
 msgid "Not for loan:"
-msgstr "Ei lainattavissa: "
+msgstr "Ei lainattavissa:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/addbooks.tt:217
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/addbooks.tt:282
@@ -48210,9 +48209,9 @@ msgid "Reminder: "
 msgstr "Muistutus: "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:403
-#, fuzzy, c-format
+#, c-format
 msgid "The item has not been checked in due to an issue in your system. Note the error below. An administrator may find further details by looking at the "
-msgstr "Nidettä ei palautettu järjestelmäasetuksen virheen vuoksi. Pyydä ylläpitäjää tarkistamaan "
+msgstr "Nidettä ei palautettu järjestelmävirheen vuoksi. Huomio alla oleva ilmoitus. Pyydä ylläpitäjää tarkistamaan "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:404
 #: koha-tmpl/intranet-tmpl/prog/en/modules/ill/ill-requests.tt:93
@@ -48221,15 +48220,15 @@ msgid "about page"
 msgstr "tietoja"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:404
-#, fuzzy, c-format
+#, c-format
 msgid "and correcting errors shown on the \"System information\" tab, or note the error below. "
-msgstr "ja korjaa virheet, jotka näkyvät \"Järjestelmätiedot\" -välilehdellä"
+msgstr "ja korjaamaan virheet, jotka näkyvät \"Järjestelmätiedot\" -välilehdellä, tai huomio alla näkyvä virheilmoitus. "
 
 #. %1$s:  errmsgloo.data_corrupted | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:407
-#, fuzzy, c-format
+#, c-format
 msgid "Error: (%s) "
-msgstr "Virhe: %s "
+msgstr "Virhe: (%s) "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:427
 #, c-format
@@ -49785,9 +49784,9 @@ msgstr "Vahvista kaukolainapyyntö %s"
 
 #. %1$s:  request.id_prefix _ request.illrequest_id | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/ill/ill-requests.tt:53
-#, fuzzy, c-format
+#, c-format
 msgid "Complete request %s"
-msgstr "Koko pyyntö "
+msgstr "Merkitse valmiiksi pyyntö %s"
 
 #. %1$s:  request.id_prefix _ request.illrequest_id | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/ill/ill-requests.tt:55
@@ -49891,7 +49890,7 @@ msgstr "Merkitse kaukolainapyyntö valmiiksi"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/ill/ill-requests.tt:126
 #, c-format
 msgid "Proceeding with this action will set this request to 'Completed'."
-msgstr "Jatkamalla tätä toimintoa, asetetaan tämä kaukolainapyyntö tilaan 'Valmis'."
+msgstr "Jatkamalla tätä toimintoa, asetetaan tämä pyyntö tilaan 'Valmis'."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/ill/ill-requests.tt:127
 #, c-format
@@ -54087,9 +54086,9 @@ msgid "Setting a value here will prevent patron from circulating materials and p
 msgstr "Mikäli näihin valittuna \"kyllä\", estyy asiakkaalta lainaaminen ja varausten tekeminen verkkokirjastossa"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/memberentrygen.tt:1307
-#, fuzzy, c-format
+#, c-format
 msgid "Address correction needed: "
-msgstr "1. osoiterivi: "
+msgstr "Osoitteen korjaus tarvitaan: "
 
 #. For the first occurrence,
 #. %1$s:  END 
@@ -54433,14 +54432,14 @@ msgid "flag is set for this patron. If this modification request resolves the is
 msgstr "-rajoite on asetettu tälle asiakkaalle. Jos tämä muutospyyntö ratkaisee ongelman, poista rajoite."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/members-update.tt:198
-#, fuzzy, c-format
+#, c-format
 msgid "Unset "
-msgstr "Pois päältä"
+msgstr "Ota pois "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/members-update.tt:198
-#, fuzzy, c-format
+#, c-format
 msgid "for this patron"
-msgstr "Asiakkaiden tuonti"
+msgstr "tälle asiakkaalle"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/members-update.tt:208
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/members-update.tt:241
@@ -55984,19 +55983,19 @@ msgid "which should be set up by your system administrator. "
 msgstr "järjestelmäsi ylläpitäjän tulisi asettaa nämä. "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/onboarding/onboardingstep2.tt:118
-#, fuzzy, c-format
+#, c-format
 msgid "Enrolment period (choose one): "
-msgstr "Voimassaoloaika: "
+msgstr "Ilmoittautumisaika (valitse yksi): "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/onboarding/onboardingstep2.tt:121
-#, fuzzy, c-format
+#, c-format
 msgid "In months"
-msgstr "Kuukausissa: "
+msgstr "Kuukausissa"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/onboarding/onboardingstep2.tt:129
-#, fuzzy, c-format
+#, c-format
 msgid "Until date"
-msgstr "Tähän päivään asti: "
+msgstr "Tähän päivään asti"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/onboarding/onboardingstep2.tt:137
 #, c-format
@@ -60978,9 +60977,9 @@ msgstr "Alkuperäiskappale"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:1503
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:1550
-#, fuzzy, c-format
+#, c-format
 msgid "Problem"
-msgstr "Ongelmia"
+msgstr "Ongelma"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:1509
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:1556
@@ -69546,9 +69545,9 @@ msgstr "Näytä tarkemmat tiedot"
 #. %1$s:  loopro.json.barcode | html 
 #. %2$s:  loopro.json.branchcode | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/viewlog.tt:342
-#, fuzzy, c-format
+#, c-format
 msgid "Item %s %s"
-msgstr "Nide %s"
+msgstr "Nide %s %s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/viewlog.tt:358
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/viewlog.tt:372
@@ -69606,9 +69605,9 @@ msgid "Sorry, you do not have permission to add items to this list."
 msgstr "Sinulla ei ole oikeuksia lisätä teoksia tähän listaan."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/virtualshelves/addbybiblionumber.tt:25
-#, fuzzy, c-format
+#, c-format
 msgid "The titles selected were not found"
-msgstr "Nidettä ei löytynyt"
+msgstr "Valittuja nimikkeitä ei löytynyt"
 
 #. %1$s:  ELSE 
 #. %2$s:  END 
