@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 25.06.00.021\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:12-0300\n"
-"PO-Revision-Date: 2025-10-03 03:00+0000\n"
+"PO-Revision-Date: 2025-10-04 03:00+0000\n"
 "Last-Translator: Anneli Österman <anneli.osterman@koha-suomi.fi>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: fi-FI\n"
@@ -5384,7 +5384,7 @@ msgstr "Kuljetettavana"
 
 # Circulation > Checkin policy > PreventWithdrawingItemsStatus
 msgid "circulation.pref#PreventWithdrawingItemsStatus# Prevent the ability to withdraw items with the following statuses:"
-msgstr "Estä niteen poistaminen kierrosta, kun sillä on seuraavat tilat:"
+msgstr "Estä niteen merkitseminen pois kierrosta -tilaan, kun niteellä on seuraavat tilat:"
 
 # Circulation > Checkout policy > PrintNoticesMaxLines
 # Circulation > Checkout policy
@@ -8650,7 +8650,7 @@ msgstr "tasoa."
 # Logging > Logging > NewsLog
 # Logging > Logging
 msgid "logs.pref#AdditionalContentLog#  changes to HTML customizations, news entries, pages, and other content managed in the additional content tools."
-msgstr "HTML-muokkauksiin, uutisin, sivuihin ja muihin sisältöihin tehdyt muutokset."
+msgstr "HTML-muokkauksiin, uutisiin, sivuihin ja muihin sisältöihin uutistyökalulla tehdyistä muutoksista."
 
 # Logging > Logging > AcquisitionLog
 # Logging > Logging
@@ -12793,7 +12793,7 @@ msgstr "vahvaa salasanaa henkilökunnalta ja asiakkailta"
 # Patrons > Membership expiry > MembershipExpiryDaysNotice
 # Patrons > General > LockExpiredDelay
 msgid "patrons.pref#RestrictPatronsWithFailedNotices# <br><strong>NOTE:</strong> This system preference requires the <code>misc/cronjobs/restrict_patrons_with_failed_notices.pl</code> cronjob. Ask your system administrator to schedule it. When run, the cronjob restricts any patron with a failed email or SMS message in the preceding 7 days."
-msgstr "<br><strong>Huomioi:</strong> Tämä järjestelmäasetus vaatii <code>misc/cronjobs/restrict_patrons_with_failed_notices.pl</code> -ajastetun ajon. Pyydä ylläpitäjää ajastamaan se. Kun ajo ajetaan, lisää se rajoitteen kaikille asiakkaille, joilla on epäonnistunut sähköposti- tai tekstiviesti edellisen seitsemän päivän ajalla."
+msgstr "<br><strong>Huomioi:</strong> Tämä järjestelmäasetus vaatii <code>misc/cronjobs/restrict_patrons_with_failed_notices.pl</code> -ajastetun ajon. Pyydä kehittäjiä ajastamaan se. Ajettaessa ajo lisää rajoituksen kaikille asiakkaille, joilla on epäonnistunut sähköpostin tai sms-viestin lähetys edellisen seitsemän päivän aikana."
 
 # Patrons > General > patronimages
 # Patrons > General
@@ -12919,9 +12919,8 @@ msgstr "Kirjauduttaessa"
 
 # Patrons > General > TrackLastPatronActivity
 # Patrons > General
-#, fuzzy
 msgid "patrons.pref#TrackLastPatronActivityTriggers# Patron authentication via API"
-msgstr "Asiakasta luodessa"
+msgstr "Asiakkaan autentikoituessa APIn kautta"
 
 # Patrons > General > TrackLastPatronActivity
 # Patrons > General
@@ -13167,12 +13166,12 @@ msgstr "."
 
 # Searching > Results display > AuthorLinkSortBy
 msgid "searching.pref#AuthorLinkSortBy# <br /><strong>NOTE:</strong> If you are using custom XSLT you need to make sure the system preference check is implemented."
-msgstr "<br /><strong>Huomaa:</strong> Jos käytät omaa XSLT-tiedostoa, varmista, että se pitää sisällään tämän järjestelmäasetuksen tarkistuksen."
+msgstr "<br /><strong>Huomioi:</strong> Jos käytössä on räätälöity XSLT, täytyy varmistaa, että toimitaan järjestelmäasetuksen mukaisesti."
 
 # Searching > Results display > defaultSortField
 # Searching > Results display
 msgid "searching.pref#AuthorLinkSortBy# By default, sort search results from author links in detail pages and result lists by"
-msgstr "Tekijälinkkien hakutulosten oletusjärjestys on"
+msgstr "Tekijälinkkien hakutulosten oletusjärjestys perustiedot-näytöllä ja hakutuloslistalla on"
 
 # Searching > Results display > defaultSortField
 # Searching > Results display
@@ -14367,16 +14366,16 @@ msgstr "muodon, kohdeyleisön ja aineistotyyppien kuvakkeet ja kuvaukset XSLT MA
 # Staff interface > Options > intranetbookbag
 # Staff interface > Options
 msgid "staff_interface.pref#FilterSearchResultsByLoggedInBranch# Do"
-msgstr "Lisää"
+msgstr "Näytä"
 
 # Staff interface > Options > intranetbookbag
 # Staff interface > Options
 msgid "staff_interface.pref#FilterSearchResultsByLoggedInBranch# Don't"
-msgstr "Älä lisää"
+msgstr "Älä näytä"
 
 # Staff interface > Options > FilterSearchResultsByLoggedInBranch
 msgid "staff_interface.pref#FilterSearchResultsByLoggedInBranch# add a filter to the location column on staff interface search results to filter items by the logged in user branch."
-msgstr "suodatusta hyllypaikkaan virkailijaliittymässä kun suodatetaan niteitä käyttäjän kirjautumiskirjaston mukaan."
+msgstr "hakutuloslistalla Sijainti-sarakkeen yläpuolella nappi, jolla voi suodattaa näkyville vain kirjautumiskirjaston niteet."
 
 # Staff interface > Options > HidePatronName
 # Staff interface > Options
