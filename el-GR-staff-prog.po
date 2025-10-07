@@ -1,9 +1,9 @@
 # Compendium of el.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.11.09.001\n"
+"Project-Id-Version: Koha 24.11.09.002\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-10-04 03:09+0000\n"
+"POT-Creation-Date: 2025-10-07 03:11+0000\n"
 "PO-Revision-Date: 2025-10-03 03:09+0000\n"
 "Last-Translator: George Katsamakis <gkatsam@hotmail.com>\n"
 "Language-Team: Koha Translation Team\n"
@@ -645,7 +645,7 @@ msgstr "Από μία υπάρχουσα εγγραφή: "
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/curbside_pickups.tt:474
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/pendingbookings.tt:102
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/pendingreserves.tt:294
-#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/renew.tt:235
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/renew.tt:238
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/set-library.tt:97
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/view_holdsqueue.tt:318
 #: koha-tmpl/intranet-tmpl/prog/en/modules/course_reserves/add_items-step1.tt:76
@@ -44109,7 +44109,7 @@ msgstr "Αντίτυπα για %s %s από %s %s (Εγγραφή #%s)"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/additem.tt:88
 #, fuzzy, c-format
-msgid "Jump to add item form"
+msgid "Jump to form"
 msgstr "Κάντε κλικ για να προσθέσετε το τεκμήριο"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/additem.tt:90
@@ -44909,15 +44909,22 @@ msgstr "Δε βρέθηκε τίποτα."
 msgid "Raw (any): "
 msgstr "Πρωτογενές (αν υπάρχει): "
 
-#. For the first occurrence,
 #. %1$s:  errcon.server | html 
 #. %2$s:  errcon.seq | html 
 #. %3$s:  PROCESS 'xslt-handler.inc' code=errcon.error 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/z3950_search.tt:125
-#: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/z3950_search.tt:126
 #, c-format
 msgid "%s record %s: %s"
 msgstr "%s εγγραφή %s: %s"
+
+#. %1$s:  errcon.error_msg | html 
+#. %2$s:  errcon.error | html 
+#. %3$s:  errcon.server | html 
+#. %4$s:  errcon.seq | html 
+#: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/z3950_search.tt:126
+#, fuzzy, c-format
+msgid "%s (ref. %s) for %s result %s"
+msgstr "%s Ναι %s Όχι %s Κληρονομήθηκε %s "
 
 #. %1$s:  current_page | html 
 #. %2$s:  total_pages | html 
@@ -47326,8 +47333,14 @@ msgstr ") τώρα η προθεσμία λήγει στις %s "
 msgid "Record renewal as unseen if appropriate: "
 msgstr ""
 
+#. A
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/renew.tt:236
+#, fuzzy
+msgid "Renewal settings"
+msgstr "Γενικές ρυθμίσεις"
+
 #. INPUT type=text name=hard_due_date
-#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/renew.tt:239
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/renew.tt:242
 #, fuzzy
 msgid "Renewal due date %s"
 msgstr "Ανανέωση ημερομηνίας λήξης %s:"
@@ -70548,9 +70561,6 @@ msgstr ""
 #, fuzzy, c-format
 #~ msgid "%s Write off an amount for %s %s Collect payment for %s %s &rsaquo; Patrons &rsaquo; Koha "
 #~ msgstr "Koha &rsaquo; Μέλη &rsaquo; %s Διαγραφή προστίμου για %s %s %s Είσπραξη προστίμου για %s %s %s"
-
-#~ msgid "%s Yes %s No %s Inherited %s "
-#~ msgstr "%s Ναι %s Όχι %s Κληρονομήθηκε %s "
 
 #, fuzzy
 #~ msgid "%s Yes %s no %s"

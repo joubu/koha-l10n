@@ -1,9 +1,9 @@
 # Compendium of ro.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.11.09.001\n"
+"Project-Id-Version: Koha 24.11.09.002\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-10-04 03:09+0000\n"
+"POT-Creation-Date: 2025-10-07 03:11+0000\n"
 "PO-Revision-Date: 2022-05-01 11:43-0300\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Koha Translation Team\n"
@@ -643,7 +643,7 @@ msgstr "De la o înregistrare nouă (goală)"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/curbside_pickups.tt:474
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/pendingbookings.tt:102
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/pendingreserves.tt:294
-#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/renew.tt:235
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/renew.tt:238
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/set-library.tt:97
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/view_holdsqueue.tt:318
 #: koha-tmpl/intranet-tmpl/prog/en/modules/course_reserves/add_items-step1.tt:76
@@ -44363,7 +44363,7 @@ msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/additem.tt:88
 #, fuzzy, c-format
-msgid "Jump to add item form"
+msgid "Jump to form"
 msgstr "Făceţi clic pentru a adăuga un articol"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/additem.tt:90
@@ -45165,15 +45165,22 @@ msgstr "%s linii găsite."
 msgid "Raw (any): "
 msgstr "Denumirea Fondului: "
 
-#. For the first occurrence,
 #. %1$s:  errcon.server | html 
 #. %2$s:  errcon.seq | html 
 #. %3$s:  PROCESS 'xslt-handler.inc' code=errcon.error 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/z3950_search.tt:125
-#: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/z3950_search.tt:126
 #, fuzzy, c-format
 msgid "%s record %s: %s"
 msgstr "%s înregistrări analizate"
+
+#. %1$s:  errcon.error_msg | html 
+#. %2$s:  errcon.error | html 
+#. %3$s:  errcon.server | html 
+#. %4$s:  errcon.seq | html 
+#: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/z3950_search.tt:126
+#, fuzzy, c-format
+msgid "%s (ref. %s) for %s result %s"
+msgstr "%s Da %s Nu %s "
 
 #. %1$s:  current_page | html 
 #. %2$s:  total_pages | html 
@@ -47589,8 +47596,14 @@ msgstr ": taxă %s "
 msgid "Record renewal as unseen if appropriate: "
 msgstr ""
 
+#. A
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/renew.tt:236
+#, fuzzy
+msgid "Renewal settings"
+msgstr "Generaţie"
+
 #. INPUT type=text name=hard_due_date
-#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/renew.tt:239
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/renew.tt:242
 #, fuzzy
 msgid "Renewal due date %s"
 msgstr "Data Taxei"
@@ -71033,10 +71046,6 @@ msgstr ""
 #, fuzzy, c-format
 #~ msgid "%s Write off an amount for %s %s Collect payment for %s %s &rsaquo; Patrons &rsaquo; Koha "
 #~ msgstr "<a1>Acasă</a> &rsaquo; <a2>Catalog</a> &rsaquo; Detaliile articolului pentru <i>"
-
-#, fuzzy
-#~ msgid "%s Yes %s No %s Inherited %s "
-#~ msgstr "%s Da %s Nu %s "
 
 #, fuzzy
 #~ msgid "%s Yes %s no %s"

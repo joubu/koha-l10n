@@ -1,9 +1,9 @@
 # Compendium of hy.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.11.09.001\n"
+"Project-Id-Version: Koha 24.11.09.002\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-10-04 03:09+0000\n"
+"POT-Creation-Date: 2025-10-07 03:11+0000\n"
 "PO-Revision-Date: 2025-10-05 03:08+0000\n"
 "Last-Translator: tigran <tigran@flib.sci.am>\n"
 "Language-Team: Koha Translation Team\n"
@@ -645,7 +645,7 @@ msgstr "Գոյություն ունեցող գրառումից։ "
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/curbside_pickups.tt:474
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/pendingbookings.tt:102
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/pendingreserves.tt:294
-#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/renew.tt:235
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/renew.tt:238
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/set-library.tt:97
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/view_holdsqueue.tt:318
 #: koha-tmpl/intranet-tmpl/prog/en/modules/course_reserves/add_items-step1.tt:76
@@ -43669,8 +43669,8 @@ msgid "Items for %s %s by %s%s (Record #%s)"
 msgstr "Նյութեր %s %s կողմից %s%s (Գրառում #%s)"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/additem.tt:88
-#, c-format
-msgid "Jump to add item form"
+#, fuzzy, c-format
+msgid "Jump to form"
 msgstr "Անցնել՝ նյութի ձևը ավելացնելու համար"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/additem.tt:90
@@ -44452,15 +44452,22 @@ msgstr "Ոչինչ չի գտնված։"
 msgid "Raw (any): "
 msgstr "Տող (որևէ)։ "
 
-#. For the first occurrence,
 #. %1$s:  errcon.server | html 
 #. %2$s:  errcon.seq | html 
 #. %3$s:  PROCESS 'xslt-handler.inc' code=errcon.error 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/z3950_search.tt:125
-#: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/z3950_search.tt:126
 #, c-format
 msgid "%s record %s: %s"
 msgstr "%s գրառում %s: %s"
+
+#. %1$s:  errcon.error_msg | html 
+#. %2$s:  errcon.error | html 
+#. %3$s:  errcon.server | html 
+#. %4$s:  errcon.seq | html 
+#: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/z3950_search.tt:126
+#, fuzzy, c-format
+msgid "%s (ref. %s) for %s result %s"
+msgstr "%s Այո %s Ոչ %s Ժառանգել %s "
 
 #. %1$s:  current_page | html 
 #. %2$s:  total_pages | html 
@@ -46858,8 +46865,14 @@ msgstr ") հիմա վերդարձվում է %s "
 msgid "Record renewal as unseen if appropriate: "
 msgstr "Գրառման թարմացում որպես չտեսած, եթե համապատասխան է․ "
 
+#. A
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/renew.tt:236
+#, fuzzy
+msgid "Renewal settings"
+msgstr "Ընդհանուր կարգավորումներ"
+
 #. INPUT type=text name=hard_due_date
-#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/renew.tt:239
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/renew.tt:242
 msgid "Renewal due date %s"
 msgstr "Թարմացման վերադարձի ամսաթիվ %s"
 
@@ -69986,9 +69999,6 @@ msgstr "_դատարկ"
 #, c-format
 #~ msgid "%s Write off an amount for %s %s Collect payment for %s %s &rsaquo; Patrons &rsaquo; Koha "
 #~ msgstr "%s Դուրս գրեք գումարը սրա համար %s %s Հավաքիր վճարումը սրա համար %s %s &rsaquo; Ընթերցողներ &rsaquo; Կոհա "
-
-#~ msgid "%s Yes %s No %s Inherited %s "
-#~ msgstr "%s Այո %s Ոչ %s Ժառանգել %s "
 
 #~ msgid "%s Yes %s no %s"
 #~ msgstr "%s Այո %s Ոչ %s"

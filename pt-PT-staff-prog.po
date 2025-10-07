@@ -1,9 +1,9 @@
 # Compendium of pt.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 24.11.09.001\n"
+"Project-Id-Version: Koha 24.11.09.002\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-10-04 03:09+0000\n"
+"POT-Creation-Date: 2025-10-07 03:11+0000\n"
 "PO-Revision-Date: 2025-09-04 03:11+0000\n"
 "Last-Translator: vfernandes <vfernandes@keep.pt>\n"
 "Language-Team: Koha Translation Team\n"
@@ -650,7 +650,7 @@ msgstr "A partir de um registo existente: "
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/curbside_pickups.tt:474
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/pendingbookings.tt:102
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/pendingreserves.tt:294
-#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/renew.tt:235
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/renew.tt:238
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/set-library.tt:97
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/view_holdsqueue.tt:318
 #: koha-tmpl/intranet-tmpl/prog/en/modules/course_reserves/add_items-step1.tt:76
@@ -43753,8 +43753,8 @@ msgid "Items for %s %s by %s%s (Record #%s)"
 msgstr "Exemplares para %s %s por %s%s (Registo nº%s)"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/additem.tt:88
-#, c-format
-msgid "Jump to add item form"
+#, fuzzy, c-format
+msgid "Jump to form"
 msgstr "Ir para o formulário de adição de exemplar"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/additem.tt:90
@@ -44537,15 +44537,22 @@ msgstr "Nenhum resultado."
 msgid "Raw (any): "
 msgstr "Formato (qualquer): "
 
-#. For the first occurrence,
 #. %1$s:  errcon.server | html 
 #. %2$s:  errcon.seq | html 
 #. %3$s:  PROCESS 'xslt-handler.inc' code=errcon.error 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/z3950_search.tt:125
-#: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/z3950_search.tt:126
 #, c-format
 msgid "%s record %s: %s"
 msgstr "%s registo %s: %s"
+
+#. %1$s:  errcon.error_msg | html 
+#. %2$s:  errcon.error | html 
+#. %3$s:  errcon.server | html 
+#. %4$s:  errcon.seq | html 
+#: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/z3950_search.tt:126
+#, fuzzy, c-format
+msgid "%s (ref. %s) for %s result %s"
+msgstr "%s Sim %s Não %s Herdado %s "
 
 #. %1$s:  current_page | html 
 #. %2$s:  total_pages | html 
@@ -46944,8 +46951,14 @@ msgstr ") com a data de devolução %s "
 msgid "Record renewal as unseen if appropriate: "
 msgstr "Registar renovação como não vista se apropriado: "
 
+#. A
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/renew.tt:236
+#, fuzzy
+msgid "Renewal settings"
+msgstr "Configurações gerais"
+
 #. INPUT type=text name=hard_due_date
-#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/renew.tt:239
+#: koha-tmpl/intranet-tmpl/prog/en/modules/circ/renew.tt:242
 msgid "Renewal due date %s"
 msgstr "Data de fim de renovação %s"
 
@@ -70127,9 +70140,6 @@ msgstr "_blank"
 #, c-format
 #~ msgid "%s Write off an amount for %s %s Collect payment for %s %s &rsaquo; Patrons &rsaquo; Koha "
 #~ msgstr "%s Perdoar um montante para %s %s Pagar multa para %s %s &rsaquo; Leitores &rsaquo; Koha "
-
-#~ msgid "%s Yes %s No %s Inherited %s "
-#~ msgstr "%s Sim %s Não %s Herdado %s "
 
 #, fuzzy
 #~ msgid "%s Yes %s no %s"
