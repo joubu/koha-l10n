@@ -1,9 +1,9 @@
 # Compendium of tr.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 25.06.00.024\n"
+"Project-Id-Version: Koha 25.06.00.025\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-10-15 03:01+0000\n"
+"POT-Creation-Date: 2025-10-17 03:01+0000\n"
 "PO-Revision-Date: 2025-04-25 03:00+0000\n"
 "Last-Translator: Onur Erdem <onurerdem@sdu.edu.tr>\n"
 "Language-Team: Koha Translation Team\n"
@@ -2132,6 +2132,7 @@ msgstr "Başlangıç tarihi"
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitleResource.vue:426
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/LicenseResource.vue:122
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:255
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:302
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Vendors/VendorResource.vue:898
 msgid "End date"
 msgstr "Bitiş tarihi"
@@ -2349,7 +2350,7 @@ msgstr "Gönder"
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsEBSCOPackageAgreements.vue:35
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsEBSCOPackagesShow.vue:108
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsEBSCOTitlesShow.vue:238
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:113
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:136
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessingsShow.vue:82
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainResource.vue:85
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ResourceShow.vue:106
@@ -3099,7 +3100,7 @@ msgid "Package created"
 msgstr "Paket oluşturuldu"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalPackageResource.vue:277
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:163
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:186
 #: koha-tmpl/intranet-tmpl/prog/js/vue/routes/erm.js:176
 #: koha-tmpl/intranet-tmpl/prog/js/vue/routes/erm.js:278
 msgid "Titles"
@@ -3397,7 +3398,7 @@ msgstr "Bu dosyayı kaldırmak istediğinizden emin misiniz?"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersCounterLogs.vue:50
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:159
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:199
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:222
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessings.vue:66
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessingsShow.vue:135
 #: koha-tmpl/intranet-tmpl/prog/js/vue/composables/base-resource.js:252
@@ -3406,7 +3407,7 @@ msgstr "Evet, sil"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersCounterLogs.vue:51
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:160
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:200
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:223
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessings.vue:67
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessingsShow.vue:136
 #: koha-tmpl/intranet-tmpl/prog/js/vue/composables/base-resource.js:253
@@ -3444,6 +3445,7 @@ msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersFileImport.vue:90
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:282
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:332
 msgid "Check job progress"
 msgstr ""
 
@@ -3540,15 +3542,17 @@ msgid "Last run"
 msgstr "Son çalıştırma"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:114
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:47
 msgid "Run now"
 msgstr "Şimdi çalıştır"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:120
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:36
 msgid "Test"
 msgstr "Test"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:156
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:196
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:219
 msgid "Are you sure you want to remove this data provider?"
 msgstr "Bu veri sağlayıcısını kaldırmak istediğinizden emin misiniz?"
 
@@ -3575,32 +3579,39 @@ msgid "Updated status for usage data provider %s"
 msgstr "Kullanım veri sağlayıcısı %s için durum güncellendi"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:232
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:279
 msgid "Are you sure you want to run the harvester for this data provider?"
 msgstr "Bu veri sağlayıcısı için toplayıcıyı çalıştırmak istediğinizden emin misiniz?"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:235
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:282
 msgid "Yes, run"
 msgstr "Evet, çalıştır"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:236
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:283
 msgid "No, do not run"
 msgstr "Hayır, çalıştırma"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:242
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:289
 msgid "Begin date"
 msgstr "Başlama tarihi"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:277
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:327
 #, javascript-format
 msgid "Job for report type <strong>%s</strong> has been queued"
 msgstr "Rapor türü <strong>%s</strong> için görev kuyruğa alındı"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:304
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:257
 #, javascript-format
 msgid "Harvester connection was successful for usage data provider %s"
 msgstr "Veri sağlayıcı %s için toplayıcı bağlantısı başarılı oldu"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:311
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:264
 #, javascript-format
 msgid "No connection for usage data provider %s, please check your credentials and try again."
 msgstr "Veri sağlayıcı %s için bağlantı yok, lütfen kimlik bilgilerinizi kontrol edin ve tekrar deneyin."
@@ -3609,39 +3620,39 @@ msgstr "Veri sağlayıcı %s için bağlantı yok, lütfen kimlik bilgilerinizi 
 msgid "This data provider is inactive - connection testing is not possible"
 msgstr "Bu veri sağlayıcısı pasif durumda - bağlantı testi mümkün değil"
 
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:30
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:53
 #, javascript-format
 msgid "Data provider #%s"
 msgstr "Veri sağlayıcı #%s"
 
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:44
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:67
 msgid "Detail"
 msgstr "Ayrıntı"
 
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:70
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:93
 msgid "Manual upload"
 msgstr "Manuel yükleme"
 
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:80
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:103
 msgid "Import logs"
 msgstr "Sistem günlüklerini içe aktar"
 
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:168
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:191
 #, fuzzy
 msgid "Platforms"
 msgstr "Formu temizle"
 
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:170
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:193
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainResource.vue:416
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/WaitingListResource.vue:176
 msgid "Items"
 msgstr "Materyaller"
 
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:174
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:197
 msgid "Databases"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:210
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:233
 #, javascript-format
 msgid "Usage data provider %s deleted"
 msgstr "Kullanım verisi sağlayıcı %s silindi"

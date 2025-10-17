@@ -1,9 +1,9 @@
 # Compendium of nl_NL.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 25.06.00.024\n"
+"Project-Id-Version: Koha 25.06.00.025\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-10-15 03:01+0000\n"
+"POT-Creation-Date: 2025-10-17 03:01+0000\n"
 "PO-Revision-Date: 2025-08-27 03:00+0000\n"
 "Last-Translator: Ronald Wijlens <r.j.wijlens@saxion.nl>\n"
 "Language-Team: Koha Translation Team\n"
@@ -2127,6 +2127,7 @@ msgstr "Startdatum"
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitleResource.vue:426
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/LicenseResource.vue:122
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:255
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:302
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Vendors/VendorResource.vue:898
 msgid "End date"
 msgstr "Einddatum"
@@ -2344,7 +2345,7 @@ msgstr "Indienen"
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsEBSCOPackageAgreements.vue:35
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsEBSCOPackagesShow.vue:108
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsEBSCOTitlesShow.vue:238
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:113
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:136
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessingsShow.vue:82
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainResource.vue:85
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ResourceShow.vue:106
@@ -3090,7 +3091,7 @@ msgid "Package created"
 msgstr "Pakket aangemaakt"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalPackageResource.vue:277
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:163
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:186
 #: koha-tmpl/intranet-tmpl/prog/js/vue/routes/erm.js:176
 #: koha-tmpl/intranet-tmpl/prog/js/vue/routes/erm.js:278
 msgid "Titles"
@@ -3386,7 +3387,7 @@ msgstr "Dit bestand verwijderen?"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersCounterLogs.vue:50
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:159
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:199
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:222
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessings.vue:66
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessingsShow.vue:135
 #: koha-tmpl/intranet-tmpl/prog/js/vue/composables/base-resource.js:252
@@ -3395,7 +3396,7 @@ msgstr "Ja, verwijder"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersCounterLogs.vue:51
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:160
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:200
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:223
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessings.vue:67
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessingsShow.vue:136
 #: koha-tmpl/intranet-tmpl/prog/js/vue/composables/base-resource.js:253
@@ -3433,6 +3434,7 @@ msgstr "Opdracht voor geüpload bestand staat klaar"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersFileImport.vue:90
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:282
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:332
 msgid "Check job progress"
 msgstr "Controleer voortang opdracht"
 
@@ -3525,15 +3527,17 @@ msgid "Last run"
 msgstr "Laatst gedraaid"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:114
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:47
 msgid "Run now"
 msgstr "Start nu"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:120
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:36
 msgid "Test"
 msgstr "Test"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:156
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:196
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:219
 msgid "Are you sure you want to remove this data provider?"
 msgstr "Deze data aanbieder verwijderen?"
 
@@ -3560,32 +3564,39 @@ msgid "Updated status for usage data provider %s"
 msgstr "Aangepaste status voor aanbieder gebruikscijfers %s"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:232
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:279
 msgid "Are you sure you want to run the harvester for this data provider?"
 msgstr "De harvester voor deze data aanbieder starten?"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:235
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:282
 msgid "Yes, run"
 msgstr "Ja, starten"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:236
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:283
 msgid "No, do not run"
 msgstr "Nee, niet starten"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:242
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:289
 msgid "Begin date"
 msgstr "Begindatum"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:277
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:327
 #, javascript-format
 msgid "Job for report type <strong>%s</strong> has been queued"
 msgstr "Opdracht voor rapporttype<strong>%s</strong> staat in wachtrij"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:304
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:257
 #, javascript-format
 msgid "Harvester connection was successful for usage data provider %s"
 msgstr "Harvester verbinding gelukt voor aanbieder gebruikscijfers %s"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:311
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:264
 #, javascript-format
 msgid "No connection for usage data provider %s, please check your credentials and try again."
 msgstr "Geen verbinding voor aanbieder gebruikscijfers %s, controleer de toegangsgegevens en probeer opnieuw."
@@ -3594,38 +3605,38 @@ msgstr "Geen verbinding voor aanbieder gebruikscijfers %s, controleer de toegang
 msgid "This data provider is inactive - connection testing is not possible"
 msgstr "Deze data aanbieder is inactief - testen van verbinding niet mogelijk"
 
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:30
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:53
 #, javascript-format
 msgid "Data provider #%s"
 msgstr "Data aanbieder #%s"
 
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:44
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:67
 msgid "Detail"
 msgstr "Detail"
 
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:70
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:93
 msgid "Manual upload"
 msgstr "Handmatige upload"
 
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:80
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:103
 msgid "Import logs"
 msgstr "Importeer logs"
 
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:168
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:191
 msgid "Platforms"
 msgstr "Platforms"
 
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:170
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:193
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainResource.vue:416
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/WaitingListResource.vue:176
 msgid "Items"
 msgstr "Exemplaren"
 
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:174
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:197
 msgid "Databases"
 msgstr "Databases"
 
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:210
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:233
 #, javascript-format
 msgid "Usage data provider %s deleted"
 msgstr "Aanbieder gebruikscijfers %s verwijderd"

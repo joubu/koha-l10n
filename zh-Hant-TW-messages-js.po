@@ -1,9 +1,9 @@
 # Compendium of zh_TW.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 25.06.00.024\n"
+"Project-Id-Version: Koha 25.06.00.025\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-10-15 03:01+0000\n"
+"POT-Creation-Date: 2025-10-17 03:01+0000\n"
 "PO-Revision-Date: 2025-07-08 03:00+0000\n"
 "Last-Translator: Frank Chou <frank@sris.com.tw>\n"
 "Language-Team: Koha Translation Team\n"
@@ -2125,6 +2125,7 @@ msgstr "開始日期"
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalTitleResource.vue:426
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/LicenseResource.vue:122
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:255
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:302
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Vendors/VendorResource.vue:898
 msgid "End date"
 msgstr "結束日期"
@@ -2342,7 +2343,7 @@ msgstr "送出"
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsEBSCOPackageAgreements.vue:35
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsEBSCOPackagesShow.vue:108
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsEBSCOTitlesShow.vue:238
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:113
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:136
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessingsShow.vue:82
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainResource.vue:85
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ResourceShow.vue:106
@@ -3088,7 +3089,7 @@ msgid "Package created"
 msgstr "套裝已建立"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/EHoldingsLocalPackageResource.vue:277
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:163
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:186
 #: koha-tmpl/intranet-tmpl/prog/js/vue/routes/erm.js:176
 #: koha-tmpl/intranet-tmpl/prog/js/vue/routes/erm.js:278
 msgid "Titles"
@@ -3384,7 +3385,7 @@ msgstr "您確實要刪除此文檔案嗎?"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersCounterLogs.vue:50
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:159
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:199
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:222
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessings.vue:66
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessingsShow.vue:135
 #: koha-tmpl/intranet-tmpl/prog/js/vue/composables/base-resource.js:252
@@ -3393,7 +3394,7 @@ msgstr "是的，刪除"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersCounterLogs.vue:51
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:160
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:200
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:223
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessings.vue:67
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessingsShow.vue:136
 #: koha-tmpl/intranet-tmpl/prog/js/vue/composables/base-resource.js:253
@@ -3431,6 +3432,7 @@ msgstr "上傳檔案的作業已依序執行"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersFileImport.vue:90
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:282
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:332
 msgid "Check job progress"
 msgstr "檢查工作進度"
 
@@ -3523,15 +3525,17 @@ msgid "Last run"
 msgstr "上次運行"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:114
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:47
 msgid "Run now"
 msgstr "立即執行"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:120
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:36
 msgid "Test"
 msgstr "測試"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:156
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:196
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:219
 msgid "Are you sure you want to remove this data provider?"
 msgstr "您確實要刪除該資料提供者嗎?"
 
@@ -3558,32 +3562,39 @@ msgid "Updated status for usage data provider %s"
 msgstr "已更新使用資料提供者 %s 的狀態"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:232
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:279
 msgid "Are you sure you want to run the harvester for this data provider?"
 msgstr "您確定要為此資料提供者執行擷取器？"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:235
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:282
 msgid "Yes, run"
 msgstr "是的, 執行"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:236
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:283
 msgid "No, do not run"
 msgstr "不, 不要執行"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:242
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:289
 msgid "Begin date"
 msgstr "開始日期"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:277
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:327
 #, javascript-format
 msgid "Job for report type <strong>%s</strong> has been queued"
 msgstr "報告類型 <strong>%s</strong> 的工作已依序執行"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:304
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:257
 #, javascript-format
 msgid "Harvester connection was successful for usage data provider %s"
 msgstr "使用資料提供者 %s 的 擷取器連線已成功"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersList.vue:311
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:264
 #, javascript-format
 msgid "No connection for usage data provider %s, please check your credentials and try again."
 msgstr "未連線使用資料提供者 %s, 請檢查您的憑證並重試."
@@ -3592,38 +3603,38 @@ msgstr "未連線使用資料提供者 %s, 請檢查您的憑證並重試."
 msgid "This data provider is inactive - connection testing is not possible"
 msgstr "此資料提供者處於非活動狀態 - 連線測試無法進行"
 
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:30
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:53
 #, javascript-format
 msgid "Data provider #%s"
 msgstr "資料提供者 #%s"
 
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:44
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:67
 msgid "Detail"
 msgstr "詳細資訊"
 
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:70
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:93
 msgid "Manual upload"
 msgstr "手動上傳"
 
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:80
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:103
 msgid "Import logs"
 msgstr "匯入日誌"
 
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:168
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:191
 msgid "Platforms"
 msgstr "平台"
 
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:170
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:193
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainResource.vue:416
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/WaitingListResource.vue:176
 msgid "Items"
 msgstr "館藏"
 
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:174
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:197
 msgid "Databases"
 msgstr "資料庫"
 
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:210
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:233
 #, javascript-format
 msgid "Usage data provider %s deleted"
 msgstr "使用資料提供者 %s 已刪除"
