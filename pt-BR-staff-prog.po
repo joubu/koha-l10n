@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 25.05.04.000\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-09-26 03:05+0000\n"
-"PO-Revision-Date: 2025-10-21 03:05+0000\n"
+"PO-Revision-Date: 2025-10-24 03:04+0000\n"
 "Last-Translator: Rebeca Moura <rebecamoura@ibict.br>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: pt-BR\n"
@@ -2319,35 +2319,35 @@ msgid "Renewal"
 msgstr "Renovar"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/action-logs.inc:197
-#, fuzzy, c-format
+#, c-format
 msgid "Item was issued to another patron prior to this checkout"
-msgstr "Este exemplar está emprestado para outra pessoa. %s Fazer devolução e emprestar? %s"
+msgstr "O item foi emprestado a outro usuário antes deste empréstimo"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/action-logs.inc:199
 #, c-format
 msgid "Max renewals reached"
-msgstr ""
+msgstr "Máximo de renovações alcançadas"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/action-logs.inc:201
-#, fuzzy, c-format
+#, c-format
 msgid "Too many checkout"
-msgstr "Limite de empréstimos atingido."
+msgstr "Excesso de empréstimos"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/action-logs.inc:203
-#, fuzzy, c-format
+#, c-format
 msgid "Patron was notified of previous issues"
-msgstr "O usuário optou por não "
+msgstr "O usuário foi notificado sobre empréstimos anteriores"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/action-logs.inc:205
 #: koha-tmpl/intranet-tmpl/prog/en/includes/action-logs.inc:207
-#, fuzzy, c-format
+#, c-format
 msgid "Item was not for loan"
-msgstr "Tipo de exemplar não é para empréstimo."
+msgstr "Exemplar não estava disponível para empréstimo"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/action-logs.inc:209
-#, fuzzy, c-format
+#, c-format
 msgid "Item was reported lost"
-msgstr "Exemplar estava reservado para "
+msgstr "Exemplar foi marcado como perdido"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/action-logs.inc:211
 #, c-format
@@ -2375,14 +2375,14 @@ msgid "Item was reserved"
 msgstr "Exemplar foi reservado"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/action-logs.inc:221
-#, fuzzy, c-format
+#, c-format
 msgid "Item was transferred"
-msgstr "%s %s transferido."
+msgstr "Exemplar foi transferido"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/action-logs.inc:223
-#, fuzzy, c-format
+#, c-format
 msgid "Item was in processing"
-msgstr "Processamento do exemplar:"
+msgstr "Exemplar em processamento"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/action-logs.inc:225
 #, c-format
@@ -2395,9 +2395,9 @@ msgid "Item was booked to another patron"
 msgstr "Este exemplar foi reservado para outro usuário"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/action-logs.inc:229
-#, fuzzy, c-format
+#, c-format
 msgid "Item has an age restriction"
-msgstr "Usuário tem uma restrição indefinida."
+msgstr "Exemplar possui restrição de idade"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/action-logs.inc:231
 #, c-format
@@ -2421,19 +2421,19 @@ msgid "Renewal limit override"
 msgstr "Exceção ao limite de renovações"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/action-logs.inc:239
-#, fuzzy, c-format
+#, c-format
 msgid "Override unseen item restriction"
-msgstr "Ultrapassar limitações de renovação:"
+msgstr "Ignorar restrição de exemplar não visto"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/action-logs.inc:241
-#, fuzzy, c-format
+#, c-format
 msgid "Override auto-renew too soon restriction"
-msgstr "Ultrapassar limitações de renovação:"
+msgstr "Ignorar restrição de renovação automática antecipada"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/action-logs.inc:243
-#, fuzzy, c-format
+#, c-format
 msgid "Override auto-renew too late restriction"
-msgstr "Ultrapassar limitações de renovação:"
+msgstr "Ignorar restrição de renovação automática tardia"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/action-logs.inc:245
 #, c-format
@@ -2446,9 +2446,9 @@ msgid "Override Renew hold for another"
 msgstr "Exceção para renovar reserva de outro usuário"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/action-logs.inc:249
-#, fuzzy, c-format
+#, c-format
 msgid "Override auto-renew too much owing restriction"
-msgstr "Ultrapassar limitações de renovação:"
+msgstr "Ignorar restrição de renovação automática por excesso de débitos"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/additional-fields-entry.inc:7
 #: koha-tmpl/intranet-tmpl/prog/en/includes/admin-menu.inc:180
@@ -4853,9 +4853,9 @@ msgstr "Nenhum exemplar modificado."
 
 #. %1$s:  report.errors.size | html 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/batch_item_record_modification.inc:19
-#, fuzzy, c-format
+#, c-format
 msgid "%s item(s) could not be modified."
-msgstr "%s item(ns) não pode(m) ser excluído(s): %s%s %s "
+msgstr "%s exemplar(es) não pode(m) ser modificado(s)."
 
 #. For the first occurrence,
 #. %1$s:  report.modified_itemnumbers.size | html 
@@ -9677,9 +9677,9 @@ msgid "Print hold/transfer slip"
 msgstr "Imprimir recibo de reserva/transferência"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/holds_table.inc:57
-#, fuzzy, c-format
+#, c-format
 msgid "Change priority to:"
-msgstr "Alterar prioridade"
+msgstr "Alterar prioridade para:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/holds_table.inc:70
 #, c-format
@@ -9712,9 +9712,9 @@ msgid "Waiting"
 msgstr "Aguardando"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/holds_table.inc:92
-#, fuzzy, c-format
+#, c-format
 msgid "Current priority: "
-msgstr "Biblioteca atual:"
+msgstr "Prioridade atual: "
 
 #. A
 #: koha-tmpl/intranet-tmpl/prog/en/includes/holds_table.inc:102
@@ -9899,9 +9899,9 @@ msgid "Include this content in its own section on the main page of the staff int
 msgstr "Incluir este conteúdo em sua própria seção na página principal da interface da equipe "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html-customization-help.inc:19
-#, fuzzy, c-format
+#, c-format
 msgid "Include this content in its own section on the reports home page"
-msgstr "Incluir este conteúdo em sua própria seção na página principal da interface da equipe "
+msgstr "Incluir este conteúdo em sua própria seção na página principal de relatórios"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/html-customization-help.inc:21
 #, c-format
@@ -11746,9 +11746,9 @@ msgid "Mandatory field 'type' is missing."
 msgstr "Campo obrigatório \"tipo\" está ausente."
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/edititem.inc:12
-#, fuzzy, c-format
+#, c-format
 msgid "Edit ILL request item metadata"
-msgstr "Editar pedido "
+msgstr "Editar metadados do item da solicitação de Empréstimo entre Bibliotecas (EEB)"
 
 #. INPUT type=submit
 #: koha-tmpl/intranet-tmpl/prog/en/includes/ill/backends/Standard/edititem.inc:77
@@ -13220,9 +13220,9 @@ msgid "Are you sure you want to delete this item?"
 msgstr "Tem a certeza que pretende excluir este exemplar?"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/modals/delete_item_confirmation.inc:17
-#, fuzzy, c-format
+#, c-format
 msgid "Delete serial issues linked to item "
-msgstr "Reivindicações de fascículos de periódicos atrasados"
+msgstr "Excluir fascículos de periódicos vinculados ao exemplar "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/modals/delete_vendor.inc:12
 #, c-format
@@ -13351,9 +13351,9 @@ msgid "Confirm cancellation"
 msgstr "Confirme cancelamento"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/modals/holds_table_modals.inc:52
-#, fuzzy, c-format
+#, c-format
 msgid "Suspend hold on "
-msgstr "Suspender todas as reservas"
+msgstr "Suspender a reserva em "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/modals/holds_table_modals.inc:60
 #, fuzzy, c-format
@@ -34445,9 +34445,9 @@ msgstr "Ordenação automática"
 #. %2$s:  ELSE 
 #. %3$s:  END 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/edi_accounts.tt:345
-#, fuzzy, c-format
+#, c-format
 msgid "%s BiC %s EDItEUR %s "
-msgstr "%sBiC%sEDItEUR%s"
+msgstr "%sBiC%sEDItEUR%s "
 
 #. For the first occurrence,
 #. %1$s:  IF account.quotes_enabled 
@@ -43844,9 +43844,9 @@ msgid "(modified on %s)"
 msgstr "(modificado em %s)"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/addbooks.tt:143
-#, fuzzy, c-format
+#, c-format
 msgid "Available:"
-msgstr "Disponível"
+msgstr "Disponível:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/addbooks.tt:159
 #, c-format
@@ -43861,14 +43861,14 @@ msgstr "Indisponível:"
 #. %6$s:  END 
 #. %7$s:  IF ( items_loo.location ) 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/addbooks.tt:164
-#, fuzzy, c-format
+#, c-format
 msgid "Checked out ( %s %s %s %s%s%s %s"
-msgstr "Emprestado %s %s %s de %s para %s %s %s : vencimento %s "
+msgstr "Emprestado ( %s %s %s %s%s%s %s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/addbooks.tt:194
-#, fuzzy, c-format
+#, c-format
 msgid "Not for loan:"
-msgstr "Não pode ser emprestado: "
+msgstr "Não pode ser emprestado:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/addbooks.tt:217
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/addbooks.tt:282
@@ -46260,7 +46260,7 @@ msgstr "O cartão do usuário foi perdido."
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation_batch_checkouts.tt:309
 #, c-format
 msgid "Patron is restricted."
-msgstr "Conta suspensa."
+msgstr "Usuário está suspenso."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation_batch_checkouts.tt:312
 #, c-format
@@ -46651,7 +46651,7 @@ msgstr "Filtrar em:"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/overdue.tt:197
 #, c-format
 msgid "Date due:"
-msgstr "Devolver até:"
+msgstr "Devolução até:"
 
 #. %1$s:  END 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/overdue.tt:204
@@ -47622,9 +47622,9 @@ msgstr "Exemplar perdido, não pode ser verificado."
 
 #. %1$s:  itemlost_description | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:355
-#, fuzzy, c-format
+#, c-format
 msgid "Item was %s, now found."
-msgstr "Exemplar estava perdido, agora encontrado."
+msgstr "Exemplar estava %s, agora encontrado."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:358
 #, c-format
@@ -47704,9 +47704,9 @@ msgid "about page"
 msgstr "sobre a página"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:404
-#, fuzzy, c-format
+#, c-format
 msgid "and correcting errors shown on the \"System information\" tab, or note the error below. "
-msgstr "e corrija todos os erros mostrados na aba \"Informações do sistema\""
+msgstr "e corrigindo os erros mostrados na aba 'Informações do sistema', ou observe o erro abaixo. "
 
 #. %1$s:  errmsgloo.data_corrupted | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:407
@@ -48443,9 +48443,9 @@ msgid "Enrollment start date:"
 msgstr "Data de início da inscrição:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/clubs/clubs-add-modify.tt:82
-#, fuzzy, c-format
+#, c-format
 msgid "Enrollment end date:"
-msgstr "Taxa de inscrição: "
+msgstr "Data final de inscrição:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/clubs/clubs.tt:41
 #: koha-tmpl/intranet-tmpl/prog/en/modules/clubs/clubs.tt:43
@@ -49268,9 +49268,9 @@ msgstr "Confirme o pedido %s"
 
 #. %1$s:  request.id_prefix _ request.illrequest_id | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/ill/ill-requests.tt:53
-#, fuzzy, c-format
+#, c-format
 msgid "Complete request %s"
-msgstr "Completar requisição "
+msgstr "Completar requisição %s"
 
 #. %1$s:  request.id_prefix _ request.illrequest_id | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/ill/ill-requests.tt:55
@@ -49367,9 +49367,9 @@ msgid "Confirm ILL request"
 msgstr "Confirme o pedido de Empréstimo entre Bibliotecas (EEB)"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/ill/ill-requests.tt:125
-#, fuzzy, c-format
+#, c-format
 msgid "Complete ILL request"
-msgstr "Completar requisição "
+msgstr "Completar requisição de Empréstimo entre Bibliotecas (EEB)"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/ill/ill-requests.tt:126
 #, fuzzy, c-format
@@ -49382,9 +49382,9 @@ msgid "You can select a status alias from the available options:"
 msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/ill/ill-requests.tt:141
-#, fuzzy, c-format
+#, c-format
 msgid "Complete request"
-msgstr "Completar requisição "
+msgstr "Completar requisição"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/ill/ill-requests.tt:146
 #, c-format
@@ -53896,9 +53896,9 @@ msgid "flag is set for this patron. If this modification request resolves the is
 msgstr "flag é definido para esse usuário. Se esta solicitação de modificação resolver o problema, desative a flag."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/members-update.tt:198
-#, fuzzy, c-format
+#, c-format
 msgid "Unset "
-msgstr "Desativar"
+msgstr "Desativar "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/members-update.tt:198
 #, c-format
@@ -55459,14 +55459,14 @@ msgid "Enrolment period (choose one): "
 msgstr "Período de inscrição (escolha um): "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/onboarding/onboardingstep2.tt:121
-#, fuzzy, c-format
+#, c-format
 msgid "In months"
-msgstr "Em meses: "
+msgstr "Em meses"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/onboarding/onboardingstep2.tt:129
-#, fuzzy, c-format
+#, c-format
 msgid "Until date"
-msgstr "Até dia: "
+msgstr "Até dia"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/onboarding/onboardingstep2.tt:137
 #, c-format
@@ -57351,9 +57351,9 @@ msgstr "Saída"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/orders_by_budget.tt:133
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/reserves_stats.tt:366
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/serials_stats.tt:114
-#, fuzzy, c-format
+#, c-format
 msgid "To screen in the browser: "
-msgstr "Exibir na tela:"
+msgstr "Exibir na tela: "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/acquisitions_stats.tt:306
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/bor_issues_top.tt:207
@@ -58558,9 +58558,9 @@ msgid "Your report will be generated with the following SQL statement."
 msgstr "Seu relatório será gerado com a seguinte instrução SQL."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/guided_reports_start.tt:800
-#, fuzzy, c-format
+#, c-format
 msgid "You will need to save the report before you can execute it."
-msgstr "Necessita de guardar o relatório antes de executar-lo"
+msgstr "Você precisa salvar o relatório antes de poder executá-lo."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reports/guided_reports_start.tt:817
 #, c-format
@@ -60977,7 +60977,7 @@ msgstr "Resumos da assinatura"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-collection.tt:97
 #, c-format
 msgid "Subscription num."
-msgstr "Número da assinatura"
+msgstr "Número da assinatura."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/serials/serials-collection.tt:116
 #, c-format
@@ -63525,9 +63525,9 @@ msgid "Delete records if no items remain."
 msgstr "Excluir registros que não tem exemplares."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/batchMod-del.tt:186
-#, fuzzy, c-format
+#, c-format
 msgid "Delete serial issues linked to items."
-msgstr "Reivindicações de fascículos de periódicos atrasados"
+msgstr "Excluir fascículos de periódicos vinculados aos itens."
 
 #. INPUT type=submit name=mainformsubmit
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/batchMod-del.tt:193
@@ -68623,9 +68623,9 @@ msgstr "Mostrar detalhes deste exemplar"
 #. %1$s:  loopro.json.barcode | html 
 #. %2$s:  loopro.json.branchcode | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/viewlog.tt:342
-#, fuzzy, c-format
+#, c-format
 msgid "Item %s %s"
-msgstr "Exemplar %s"
+msgstr "Exemplar %s%s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/viewlog.tt:358
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/viewlog.tt:372
