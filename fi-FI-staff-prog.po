@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 25.06.00.026\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-10-25 03:01+0000\n"
-"PO-Revision-Date: 2025-10-11 03:00+0000\n"
+"PO-Revision-Date: 2025-10-29 03:00+0000\n"
 "Last-Translator: Anneli Österman <anneli.osterman@koha-suomi.fi>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: fi-FI\n"
@@ -12,7 +12,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.13.2\n"
+"X-Generator: Weblate 5.13.3\n"
 "X-Pootle-Revision: 1\n"
 "X-Pootle-Path: /fi/22.11/fi-FI-staff-prog.po\n"
 "X-POOTLE-MTIME: 1699020046.258294\n"
@@ -2247,9 +2247,9 @@ msgid "Modify cardnumber"
 msgstr "Kirjastokortin numeron muokkaus"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/action-logs.inc:155
-#, fuzzy, c-format
+#, c-format
 msgid "Reset 2FA"
-msgstr "Tyhjennä"
+msgstr "Nollaa 2FA"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/action-logs.inc:164
 #: koha-tmpl/intranet-tmpl/prog/en/includes/prefs-menu.inc:192
@@ -2309,9 +2309,9 @@ msgid "Upgrade"
 msgstr "Päivitys"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/action-logs.inc:185
-#, fuzzy, c-format
+#, c-format
 msgid "Hold policy override"
-msgstr "Varaussääntö"
+msgstr "Varaussäännön ohitus"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/action-logs.inc:187
 #, c-format
@@ -2339,9 +2339,9 @@ msgid "Patron had overdues"
 msgstr "Asiakkaalla oli myöhässä olevia lainoja"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/action-logs.inc:197
-#, fuzzy, c-format
+#, c-format
 msgid "Patron had an indefinite restriction"
-msgstr "Asiakkaalla on toistaiseksi määrätty lainauskielto."
+msgstr "Asiakkaalla oli toistaiseksi voimassa oleva rajoitus"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/action-logs.inc:199
 #, c-format
@@ -2488,19 +2488,19 @@ msgid "Override auto-renew too much owing restriction"
 msgstr "Automaattisessa uusinnassa ohitettu lainakieltorajan ylittävät maksut"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/action-logs.inc:257
-#, fuzzy, c-format
+#, c-format
 msgid "Item is currently checked out to this patron"
-msgstr "Nide on jo lainassa tällä asiakkaalla. Uusitaanko laina?"
+msgstr "Nide on jo lainassa tällä asiakkaalla"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/action-logs.inc:259
-#, fuzzy, c-format
+#, c-format
 msgid "Unseen renewal"
-msgstr "Niteiden uusinnat"
+msgstr "Verkkokirjastouusinta"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/action-logs.inc:261
-#, fuzzy, c-format
+#, c-format
 msgid "Seen renewal"
-msgstr "Niteiden uusinnat"
+msgstr "Virkailijauusinta"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/additional-fields-entry.inc:7
 #: koha-tmpl/intranet-tmpl/prog/en/includes/admin-menu.inc:183
@@ -3458,9 +3458,9 @@ msgstr "SMTP-palvelimet"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/file_transports.tt:35
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/file_transports.tt:49
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/file_transports.tt:407
-#, fuzzy, c-format
+#, c-format
 msgid "File transports"
-msgstr "Epäonnistuneet tuonnit"
+msgstr "Tiedostonsiirrot"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/admin-menu.inc:165
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/admin-home.tt:281
@@ -5107,9 +5107,9 @@ msgid "SUSHI returned: %s %s"
 msgstr "SUSHI palautti: %s %s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/file_transport_test.inc:7
-#, fuzzy, c-format
+#, c-format
 msgid "Connection"
-msgstr "Kokoelma"
+msgstr "Yhteys"
 
 # Samasta työkalusta käytetty lataa ja lähetä. Lataa olisi loogisempi.
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/file_transport_test.inc:9
@@ -5128,7 +5128,7 @@ msgstr "Kokoelma"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/upload.tt:89
 #, c-format
 msgid "Upload"
-msgstr "Lataa"
+msgstr "Lähetys"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/file_transport_test.inc:11
 #: koha-tmpl/intranet-tmpl/prog/en/includes/reports-toolbar.inc:130
@@ -5139,42 +5139,42 @@ msgid "Download"
 msgstr "Lataa"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/file_transport_test.inc:13
-#, fuzzy, c-format
+#, c-format
 msgid "List files"
-msgstr "Syötä näytettävät kentät"
+msgstr "Listaa tiedostot"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/file_transport_test.inc:15
-#, fuzzy, c-format
+#, c-format
 msgid "Change directory"
-msgstr "Vaihda luokka"
+msgstr "Vaihda kansiota"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/file_transport_test.inc:25
-#, fuzzy, c-format
+#, c-format
 msgid "Connection test completed with errors "
-msgstr "Yhteys palvelimeen %s aikakatkaistiin"
+msgstr "Yhteystesti päättyi virheisiin "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/file_transport_test.inc:27
-#, fuzzy, c-format
+#, c-format
 msgid "Connection test completed without errors "
-msgstr "Yhteys palvelimeen %s aikakatkaistiin"
+msgstr "Yhteystesti onnistui virheettä "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/file_transport_test.inc:30
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/file_transport_test.inc:43
-#, fuzzy, c-format
+#, c-format
 msgid "The connection test was cancelled before it finished."
-msgstr "Ajo keskeytettiin ennen kuin se valmistui."
+msgstr "Yhteystesti peruutettiin ennen sen valmistumista."
 
 #. %1$s:  PROCESS operation_description 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/file_transport_test.inc:37
-#, fuzzy, c-format
+#, c-format
 msgid "%s failed. "
-msgstr "epäonnistui"
+msgstr "%s epäonnistui. "
 
 #. %1$s:  PROCESS operation_description 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/file_transport_test.inc:39
 #, c-format
 msgid "%s passed. "
-msgstr ""
+msgstr "%s onnistui. "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/background_jobs/import_from_kbart_file.inc:11
 #: koha-tmpl/intranet-tmpl/prog/en/modules/acqui/edifactmsgs.tt:47
