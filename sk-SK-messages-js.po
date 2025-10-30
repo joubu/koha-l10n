@@ -1,9 +1,9 @@
 # Compendium of sk.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 25.06.00.026\n"
+"Project-Id-Version: Koha 25.06.00.027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-10-25 03:01+0000\n"
+"POT-Creation-Date: 2025-10-30 03:01+0000\n"
 "PO-Revision-Date: 2025-07-08 03:00+0000\n"
 "Last-Translator: Viliam <viliam.polonec@gmail.com>\n"
 "Language-Team: Koha Translation Team\n"
@@ -671,7 +671,7 @@ msgstr "Predchádzajúce výpožičky"
 
 #: koha-tmpl/intranet-tmpl/prog/js/checkouts.js:173
 #: koha-tmpl/intranet-tmpl/prog/js/checkouts.js:1151
-#: koha-tmpl/intranet-tmpl/prog/js/holds.js:211
+#: koha-tmpl/intranet-tmpl/prog/js/holds.js:238
 msgid "by _AUTHOR_"
 msgstr "by _AUTHOR_"
 
@@ -1092,147 +1092,143 @@ msgstr "Fazeta '%s' už existuje"
 msgid "This pickup location is not allowed according to circulation rules"
 msgstr "Miesto vyzdvihnutia nie je povolené v nastaveniach výpožičiek"
 
-#: koha-tmpl/intranet-tmpl/prog/js/holds.js:241
-msgid "part of a hold group"
-msgstr ""
-
-#: koha-tmpl/intranet-tmpl/prog/js/holds.js:310
+#: koha-tmpl/intranet-tmpl/prog/js/holds.js:326
 msgid " (current) "
 msgstr " (aktuálne) "
 
-#: koha-tmpl/intranet-tmpl/prog/js/holds.js:396
+#: koha-tmpl/intranet-tmpl/prog/js/holds.js:412
 msgid "Resume"
 msgstr "Pokračovať"
 
-#: koha-tmpl/intranet-tmpl/prog/js/holds.js:405
+#: koha-tmpl/intranet-tmpl/prog/js/holds.js:421
 msgid "Suspend"
 msgstr "Prerušiť"
 
-#: koha-tmpl/intranet-tmpl/prog/js/holds.js:435
+#: koha-tmpl/intranet-tmpl/prog/js/holds.js:451
 msgid "Hold is <strong>suspended</strong>"
 msgstr "Rezervácia je <strong>prerušená</strong>"
 
-#: koha-tmpl/intranet-tmpl/prog/js/holds.js:440
+#: koha-tmpl/intranet-tmpl/prog/js/holds.js:456
 #, javascript-format
 msgid "until %s"
 msgstr "do %s"
 
-#: koha-tmpl/intranet-tmpl/prog/js/holds.js:448
+#: koha-tmpl/intranet-tmpl/prog/js/holds.js:464
 #, javascript-format
 msgid "Next available %s item"
 msgstr "Ďalší dostupný %s exemplár"
 
-#: koha-tmpl/intranet-tmpl/prog/js/holds.js:455
+#: koha-tmpl/intranet-tmpl/prog/js/holds.js:471
 #, fuzzy, javascript-format
 msgid "Next available item group <strong>%s</strong> item"
 msgstr "Ďalší dostupný %s exemplár"
 
-#: koha-tmpl/intranet-tmpl/prog/js/holds.js:464
+#: koha-tmpl/intranet-tmpl/prog/js/holds.js:480
 msgid "Item is <strong>waiting here</strong>"
 msgstr "Exemplár je <strong>pripravený</strong>"
 
-#: koha-tmpl/intranet-tmpl/prog/js/holds.js:469
-#: koha-tmpl/intranet-tmpl/prog/js/holds.js:479
 #: koha-tmpl/intranet-tmpl/prog/js/holds.js:485
+#: koha-tmpl/intranet-tmpl/prog/js/holds.js:495
+#: koha-tmpl/intranet-tmpl/prog/js/holds.js:501
 #, javascript-format
 msgid "at %s"
 msgstr "v %s"
 
-#: koha-tmpl/intranet-tmpl/prog/js/holds.js:475
+#: koha-tmpl/intranet-tmpl/prog/js/holds.js:491
 msgid "Item is <strong>waiting</strong>"
 msgstr "Exemplár sa <strong>očakáva</strong>"
 
-#: koha-tmpl/intranet-tmpl/prog/js/holds.js:495
+#: koha-tmpl/intranet-tmpl/prog/js/holds.js:511
 #, javascript-format
 msgid "Item is <strong>in transit</strong> from %s since %s"
 msgstr "Exemplár je <strong>na ceste</strong> z %s od %s"
 
-#: koha-tmpl/intranet-tmpl/prog/js/holds.js:505
+#: koha-tmpl/intranet-tmpl/prog/js/holds.js:521
 #, javascript-format
 msgid "Item hasn't been transferred yet from %s"
 msgstr "Exemplár ešte nebol presunutý z %s"
 
-#: koha-tmpl/intranet-tmpl/prog/js/holds.js:545
+#: koha-tmpl/intranet-tmpl/prog/js/holds.js:561
 msgid "Unable to resume, hold not found"
 msgstr "Nedarí sa pokračovať, rezervácia sa nenašla"
 
-#: koha-tmpl/intranet-tmpl/prog/js/holds.js:549
-#: koha-tmpl/intranet-tmpl/prog/js/holds.js:664
+#: koha-tmpl/intranet-tmpl/prog/js/holds.js:565
+#: koha-tmpl/intranet-tmpl/prog/js/holds.js:668
+#: koha-tmpl/intranet-tmpl/prog/js/holds.js:1207
 #, fuzzy
 msgid "Your request could not be processed. Check the logs for details."
 msgstr "Súbor nebolo možné odstrániť. Skontrolujte chybový denník."
 
-#: koha-tmpl/intranet-tmpl/prog/js/holds.js:660
+#: koha-tmpl/intranet-tmpl/prog/js/holds.js:664
 msgid "Unable to suspend, hold not found."
 msgstr "Nemožno prerušiť rezerváciu, rezervácia sa nenašla."
 
-#: koha-tmpl/intranet-tmpl/prog/js/holds.js:712
-#, fuzzy, javascript-format
-msgid "Suspend selected (%s)"
-msgstr "Označených čitateľov: %s"
-
-#: koha-tmpl/intranet-tmpl/prog/js/holds.js:713
+#: koha-tmpl/intranet-tmpl/prog/js/holds.js:716
 #, fuzzy
 msgid "selected holds"
 msgstr "Zarezervovať"
 
-#: koha-tmpl/intranet-tmpl/prog/js/holds.js:742
-#, fuzzy, javascript-format
-msgid "Cancel selected (%s)"
-msgstr "Označených čitateľov: %s"
-
-#: koha-tmpl/intranet-tmpl/prog/js/holds.js:743
+#: koha-tmpl/intranet-tmpl/prog/js/holds.js:740
 #, fuzzy, javascript-format
 msgid "Move selected (%s)"
 msgstr "Označených čitateľov: %s"
 
-#: koha-tmpl/intranet-tmpl/prog/js/holds.js:745
+#: koha-tmpl/intranet-tmpl/prog/js/holds.js:742
 #, javascript-format
 msgid "This action will cancel <span class='badge bg-danger'>%s</span> hold(s)."
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/js/holds.js:979
+#: koha-tmpl/intranet-tmpl/prog/js/holds.js:983
 msgid "Move all selected item level holds to this item"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/js/holds.js:988
+#: koha-tmpl/intranet-tmpl/prog/js/holds.js:992
 #, javascript-format
 msgid "No item found with barcode: %s"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/js/holds.js:1004
+#: koha-tmpl/intranet-tmpl/prog/js/holds.js:1008
 #, javascript-format
 msgid "%s is not a valid biblionumber"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/js/holds.js:1033
+#: koha-tmpl/intranet-tmpl/prog/js/holds.js:1037
 msgid "Move all selected record level holds to this record"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/js/holds.js:1041
+#: koha-tmpl/intranet-tmpl/prog/js/holds.js:1045
 #, javascript-format
 msgid "No record found with biblionumber: %s"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/js/holds.js:1083
+#: koha-tmpl/intranet-tmpl/prog/js/holds.js:1087
 msgid "Cannot move a waiting, in transit, or record level hold"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/js/holds.js:1088
-#: koha-tmpl/intranet-tmpl/prog/js/holds.js:1122
+#: koha-tmpl/intranet-tmpl/prog/js/holds.js:1092
 #: koha-tmpl/intranet-tmpl/prog/js/holds.js:1126
+#: koha-tmpl/intranet-tmpl/prog/js/holds.js:1130
 msgid "Biblionumber:"
 msgstr ""
 
-#: koha-tmpl/intranet-tmpl/prog/js/holds.js:1088
 #: koha-tmpl/intranet-tmpl/prog/js/holds.js:1092
+#: koha-tmpl/intranet-tmpl/prog/js/holds.js:1096
 #, fuzzy
 msgid "Itemnumber:"
 msgstr "September"
 
-#: koha-tmpl/intranet-tmpl/prog/js/holds.js:1116
+#: koha-tmpl/intranet-tmpl/prog/js/holds.js:1120
 msgid "Cannot move a waiting, in transit, or item level hold"
 msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/js/holds.js:1167
+msgid "Already grouped holds will be moved to the new group"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/js/holds.js:1203
+#, fuzzy
+msgid "Unable to group, hold not found."
+msgstr "Nemožno prerušiť rezerváciu, rezervácia sa nenašla."
 
 #: koha-tmpl/intranet-tmpl/prog/js/ill-autobackend.js:34
 #: koha-tmpl/opac-tmpl/bootstrap/js/ill-autobackend.js:34
@@ -5471,6 +5467,10 @@ msgstr ""
 #~ msgid "Are you sure you want to remove the selected items?"
 #~ msgstr "Naozaj chcete odobrať zvolené exempláre?"
 
+#, fuzzy, javascript-format
+#~ msgid "Cancel selected (%s)"
+#~ msgstr "Označených čitateľov: %s"
+
 #~ msgid "Clear date to suspend indefinitely"
 #~ msgstr "Vymazať dátum pre prerušenie na neurčito"
 
@@ -5551,6 +5551,10 @@ msgstr ""
 
 #~ msgid "Suspend hold on"
 #~ msgstr "Zrušiť žiadanku na"
+
+#, fuzzy, javascript-format
+#~ msgid "Suspend selected (%s)"
+#~ msgstr "Označených čitateľov: %s"
 
 #~ msgid "Suspend until:"
 #~ msgstr "Prerušiť do:"
