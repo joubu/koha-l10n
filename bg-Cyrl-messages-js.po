@@ -1,9 +1,9 @@
 # Compendium of bg.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 25.06.00.027\n"
+"Project-Id-Version: Koha 25.06.00.029\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-10-30 03:01+0000\n"
+"POT-Creation-Date: 2025-11-01 03:01+0000\n"
 "PO-Revision-Date: 2025-10-31 03:00+0000\n"
 "Last-Translator: Илиян Дамянов <aioiliyan@gmail.com>\n"
 "Language-Team: Koha Translation Team\n"
@@ -57,7 +57,7 @@ msgstr "Не можете да получите повече библиотеч�
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/KohaTable.vue:203
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainItemsTable.vue:321
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Vendors/VendorResource.vue:931
-#: koha-tmpl/intranet-tmpl/prog/js/vue/composables/base-resource.js:146
+#: koha-tmpl/intranet-tmpl/prog/js/vue/composables/base-resource.js:147
 msgid "Edit"
 msgstr "Редактиране"
 
@@ -71,7 +71,7 @@ msgstr "Редактиране"
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessingsShow.vue:14
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Vendors/VendorResource.vue:694
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Vendors/VendorResource.vue:935
-#: koha-tmpl/intranet-tmpl/prog/js/vue/composables/base-resource.js:152
+#: koha-tmpl/intranet-tmpl/prog/js/vue/composables/base-resource.js:153
 msgid "Delete"
 msgstr "Изтриване"
 
@@ -1451,7 +1451,7 @@ msgstr "Личен"
 
 #: koha-tmpl/intranet-tmpl/prog/js/modals/display_ticket.js:193
 #: koha-tmpl/intranet-tmpl/prog/js/modals/place_booking.js:110
-#: koha-tmpl/intranet-tmpl/prog/js/staff-global.js:803
+#: koha-tmpl/intranet-tmpl/prog/js/staff-global.js:813
 msgid "years"
 msgstr "години"
 
@@ -1759,6 +1759,15 @@ msgstr "Тестване..."
 msgid "AJAX error (%s alert)"
 msgstr "AJAX грешка (%s предупреждение)"
 
+#: koha-tmpl/intranet-tmpl/prog/js/patron-format.js:54
+#, javascript-format
+msgid "A patron from %s"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/js/patron-format.js:56
+msgid "A patron from another library"
+msgstr ""
+
 #: koha-tmpl/intranet-tmpl/prog/js/patron-webcam.js:125
 msgid "No camera detected."
 msgstr "Не е открита камера."
@@ -1803,7 +1812,7 @@ msgid "The recall may have already been expired. Please refresh the page."
 msgstr "The recall може вече да е изтекло. Моля, опреснете страницата."
 
 #: koha-tmpl/intranet-tmpl/prog/js/recalls.js:37
-#: koha-tmpl/intranet-tmpl/prog/js/staff-global.js:819
+#: koha-tmpl/intranet-tmpl/prog/js/staff-global.js:829
 #: koha-tmpl/intranet-tmpl/prog/js/tables/bookings.js:138
 #: koha-tmpl/intranet-tmpl/prog/js/tables/bookings.js:163
 msgid "Expired"
@@ -1896,12 +1905,14 @@ msgid "Searching…"
 msgstr "Търсене…"
 
 #: koha-tmpl/intranet-tmpl/prog/js/select2.js:35
-msgid "Remove all items"
-msgstr "Изтриване на всички екземпляри"
+#, fuzzy
+msgid "Clear selections"
+msgstr "Изберете ..."
 
 #: koha-tmpl/intranet-tmpl/prog/js/select2.js:38
-msgid "Remove item"
-msgstr "Изтриване на екземпляр"
+#, fuzzy
+msgid "Clear selection"
+msgstr "Изберете ..."
 
 #: koha-tmpl/intranet-tmpl/prog/js/serials-toolbar.js:14
 msgid "Are you sure you want to delete this subscription?"
@@ -1952,11 +1963,20 @@ msgstr "Моля, въведете десетично число във форм
 msgid "Back to top"
 msgstr "Върнете се в началото"
 
-#: koha-tmpl/intranet-tmpl/prog/js/staff-global.js:731
+#: koha-tmpl/intranet-tmpl/prog/js/staff-global.js:735
 msgid "An error occurred. Check the logs for details."
 msgstr "Възникна грешка. Проверете дневниците."
 
-#: koha-tmpl/intranet-tmpl/prog/js/staff-global.js:824
+#: koha-tmpl/intranet-tmpl/prog/js/staff-global.js:753
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/KohaTable.vue:215
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainItemsTable.vue:340
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsFormAddItem.vue:91
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsFormAddItems.vue:85
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/WaitingListResource.vue:259
+msgid "Remove"
+msgstr "Изтриване"
+
+#: koha-tmpl/intranet-tmpl/prog/js/staff-global.js:834
 msgid "Restricted"
 msgstr "Ограничен"
 
@@ -3348,7 +3368,7 @@ msgstr "Сигурни ли сте?"
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:222
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessings.vue:66
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessingsShow.vue:135
-#: koha-tmpl/intranet-tmpl/prog/js/vue/composables/base-resource.js:252
+#: koha-tmpl/intranet-tmpl/prog/js/vue/composables/base-resource.js:253
 msgid "Yes, delete"
 msgstr "Да, изтрийте"
 
@@ -3357,7 +3377,7 @@ msgstr "Да, изтрийте"
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:223
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessings.vue:67
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessingsShow.vue:136
-#: koha-tmpl/intranet-tmpl/prog/js/vue/composables/base-resource.js:253
+#: koha-tmpl/intranet-tmpl/prog/js/vue/composables/base-resource.js:254
 msgid "No, do not delete"
 msgstr "Не, не изтривайте"
 
@@ -3950,14 +3970,6 @@ msgstr "Проблем с доставчик"
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Islands/VendorMenu.vue:75
 msgid "Uncertain prices"
 msgstr "Неопределени цени"
-
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/KohaTable.vue:215
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainItemsTable.vue:340
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsFormAddItem.vue:91
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsFormAddItems.vue:85
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/WaitingListResource.vue:259
-msgid "Remove"
-msgstr "Изтриване"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/PatronSearch.vue:14
 msgid "Select user"
@@ -5344,8 +5356,14 @@ msgstr "Не можете да добавите повече маркери."
 #~ msgid "Related agreement %s"
 #~ msgstr "Свързано споразумение %s"
 
+#~ msgid "Remove all items"
+#~ msgstr "Изтриване на всички екземпляри"
+
 #~ msgid "Remove from this package"
 #~ msgstr "Премахнете от този пакет"
+
+#~ msgid "Remove item"
+#~ msgstr "Изтриване на екземпляр"
 
 #~ msgid "Remove this agreement"
 #~ msgstr "Премахнете споразумението"

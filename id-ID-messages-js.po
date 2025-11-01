@@ -1,9 +1,9 @@
 # Compendium of id.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 25.06.00.027\n"
+"Project-Id-Version: Koha 25.06.00.029\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-10-30 03:01+0000\n"
+"POT-Creation-Date: 2025-11-01 03:01+0000\n"
 "PO-Revision-Date: 2022-05-01 10:12-0300\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Koha Translation Team\n"
@@ -57,7 +57,7 @@ msgstr ""
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/KohaTable.vue:203
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainItemsTable.vue:321
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Vendors/VendorResource.vue:931
-#: koha-tmpl/intranet-tmpl/prog/js/vue/composables/base-resource.js:146
+#: koha-tmpl/intranet-tmpl/prog/js/vue/composables/base-resource.js:147
 msgid "Edit"
 msgstr "Sunting"
 
@@ -71,7 +71,7 @@ msgstr "Sunting"
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessingsShow.vue:14
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Vendors/VendorResource.vue:694
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Vendors/VendorResource.vue:935
-#: koha-tmpl/intranet-tmpl/prog/js/vue/composables/base-resource.js:152
+#: koha-tmpl/intranet-tmpl/prog/js/vue/composables/base-resource.js:153
 msgid "Delete"
 msgstr "Hapus"
 
@@ -1526,7 +1526,7 @@ msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/js/modals/display_ticket.js:193
 #: koha-tmpl/intranet-tmpl/prog/js/modals/place_booking.js:110
-#: koha-tmpl/intranet-tmpl/prog/js/staff-global.js:803
+#: koha-tmpl/intranet-tmpl/prog/js/staff-global.js:813
 #, fuzzy
 msgid "years"
 msgstr "%s tahun"
@@ -1852,6 +1852,15 @@ msgstr "Memroses..."
 msgid "AJAX error (%s alert)"
 msgstr ""
 
+#: koha-tmpl/intranet-tmpl/prog/js/patron-format.js:54
+#, javascript-format
+msgid "A patron from %s"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/js/patron-format.js:56
+msgid "A patron from another library"
+msgstr ""
+
 #: koha-tmpl/intranet-tmpl/prog/js/patron-webcam.js:125
 #, fuzzy
 msgid "No camera detected."
@@ -1902,7 +1911,7 @@ msgid "The recall may have already been expired. Please refresh the page."
 msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/js/recalls.js:37
-#: koha-tmpl/intranet-tmpl/prog/js/staff-global.js:819
+#: koha-tmpl/intranet-tmpl/prog/js/staff-global.js:829
 #: koha-tmpl/intranet-tmpl/prog/js/tables/bookings.js:138
 #: koha-tmpl/intranet-tmpl/prog/js/tables/bookings.js:163
 #, fuzzy
@@ -2006,14 +2015,13 @@ msgid "Searching…"
 msgstr "Cari"
 
 #: koha-tmpl/intranet-tmpl/prog/js/select2.js:35
-#, fuzzy
-msgid "Remove all items"
-msgstr "Hapus barang yang dipilih"
+msgid "Clear selections"
+msgstr ""
 
 #: koha-tmpl/intranet-tmpl/prog/js/select2.js:38
 #, fuzzy
-msgid "Remove item"
-msgstr "Memperbarui barang"
+msgid "Clear selection"
+msgstr "Klik untuk membukanya di jendela baru"
 
 #: koha-tmpl/intranet-tmpl/prog/js/serials-toolbar.js:14
 #, fuzzy
@@ -2071,12 +2079,22 @@ msgstr "Mohon masukkan nomor kartu anda:"
 msgid "Back to top"
 msgstr "Kembali ke lis"
 
-#: koha-tmpl/intranet-tmpl/prog/js/staff-global.js:731
+#: koha-tmpl/intranet-tmpl/prog/js/staff-global.js:735
 #, fuzzy
 msgid "An error occurred. Check the logs for details."
 msgstr "Sebuah kesalahan terjadi saat mencoba memproses penjodohan anda: {message}"
 
-#: koha-tmpl/intranet-tmpl/prog/js/staff-global.js:824
+#: koha-tmpl/intranet-tmpl/prog/js/staff-global.js:753
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/KohaTable.vue:215
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainItemsTable.vue:340
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsFormAddItem.vue:91
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsFormAddItems.vue:85
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/WaitingListResource.vue:259
+#, fuzzy
+msgid "Remove"
+msgstr "Memperbarui barang"
+
+#: koha-tmpl/intranet-tmpl/prog/js/staff-global.js:834
 #, fuzzy
 msgid "Restricted"
 msgstr "Memperbarui yang dipilih"
@@ -3556,7 +3574,7 @@ msgstr "Apakah anda yakin ingin menghapus daftar ini?"
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:222
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessings.vue:66
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessingsShow.vue:135
-#: koha-tmpl/intranet-tmpl/prog/js/vue/composables/base-resource.js:252
+#: koha-tmpl/intranet-tmpl/prog/js/vue/composables/base-resource.js:253
 msgid "Yes, delete"
 msgstr ""
 
@@ -3565,7 +3583,7 @@ msgstr ""
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:223
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessings.vue:67
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessingsShow.vue:136
-#: koha-tmpl/intranet-tmpl/prog/js/vue/composables/base-resource.js:253
+#: koha-tmpl/intranet-tmpl/prog/js/vue/composables/base-resource.js:254
 msgid "No, do not delete"
 msgstr ""
 
@@ -4191,15 +4209,6 @@ msgstr ""
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Islands/VendorMenu.vue:75
 msgid "Uncertain prices"
 msgstr ""
-
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/KohaTable.vue:215
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainItemsTable.vue:340
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsFormAddItem.vue:91
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsFormAddItems.vue:85
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/WaitingListResource.vue:259
-#, fuzzy
-msgid "Remove"
-msgstr "Memperbarui barang"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/PatronSearch.vue:14
 #, fuzzy
@@ -5557,6 +5566,14 @@ msgstr ""
 #, fuzzy, javascript-format
 #~ msgid "Packages (%s)"
 #~ msgstr "Edisi-edisi"
+
+#, fuzzy
+#~ msgid "Remove all items"
+#~ msgstr "Hapus barang yang dipilih"
+
+#, fuzzy
+#~ msgid "Remove item"
+#~ msgstr "Memperbarui barang"
 
 #, fuzzy
 #~ msgid "Remove this agreement"

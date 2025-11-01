@@ -1,9 +1,9 @@
 # Compendium of ar.
 msgid ""
 msgstr ""
-"Project-Id-Version: Koha 25.06.00.027\n"
+"Project-Id-Version: Koha 25.06.00.029\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-10-30 03:01+0000\n"
+"POT-Creation-Date: 2025-11-01 03:01+0000\n"
 "PO-Revision-Date: 2024-05-13 03:00+0000\n"
 "Last-Translator: \"KnowledgeWare Technologies Est.\" <massoudalshareef@kwareict.com>\n"
 "Language-Team: Koha Translation Team\n"
@@ -56,7 +56,7 @@ msgstr "لا يمكنك استلام المزيد من المواد"
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/KohaTable.vue:203
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainItemsTable.vue:321
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Vendors/VendorResource.vue:931
-#: koha-tmpl/intranet-tmpl/prog/js/vue/composables/base-resource.js:146
+#: koha-tmpl/intranet-tmpl/prog/js/vue/composables/base-resource.js:147
 msgid "Edit"
 msgstr "تحرير"
 
@@ -70,7 +70,7 @@ msgstr "تحرير"
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessingsShow.vue:14
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Vendors/VendorResource.vue:694
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Vendors/VendorResource.vue:935
-#: koha-tmpl/intranet-tmpl/prog/js/vue/composables/base-resource.js:152
+#: koha-tmpl/intranet-tmpl/prog/js/vue/composables/base-resource.js:153
 msgid "Delete"
 msgstr "حذف"
 
@@ -1478,7 +1478,7 @@ msgstr "خاص"
 
 #: koha-tmpl/intranet-tmpl/prog/js/modals/display_ticket.js:193
 #: koha-tmpl/intranet-tmpl/prog/js/modals/place_booking.js:110
-#: koha-tmpl/intranet-tmpl/prog/js/staff-global.js:803
+#: koha-tmpl/intranet-tmpl/prog/js/staff-global.js:813
 msgid "years"
 msgstr "عاماً"
 
@@ -1789,6 +1789,15 @@ msgstr "جاري الاختبار..."
 msgid "AJAX error (%s alert)"
 msgstr "خطأ أجاكس (%s تنبيه)"
 
+#: koha-tmpl/intranet-tmpl/prog/js/patron-format.js:54
+#, javascript-format
+msgid "A patron from %s"
+msgstr ""
+
+#: koha-tmpl/intranet-tmpl/prog/js/patron-format.js:56
+msgid "A patron from another library"
+msgstr ""
+
 #: koha-tmpl/intranet-tmpl/prog/js/patron-webcam.js:125
 msgid "No camera detected."
 msgstr "لم يتم الكشف عن أي كاميرا."
@@ -1833,7 +1842,7 @@ msgid "The recall may have already been expired. Please refresh the page."
 msgstr "قد يكون الاستدعاء قد انتهى بالفعل. يرجى تحديث الصفحة."
 
 #: koha-tmpl/intranet-tmpl/prog/js/recalls.js:37
-#: koha-tmpl/intranet-tmpl/prog/js/staff-global.js:819
+#: koha-tmpl/intranet-tmpl/prog/js/staff-global.js:829
 #: koha-tmpl/intranet-tmpl/prog/js/tables/bookings.js:138
 #: koha-tmpl/intranet-tmpl/prog/js/tables/bookings.js:163
 msgid "Expired"
@@ -1926,12 +1935,14 @@ msgid "Searching…"
 msgstr "جاري البحث..."
 
 #: koha-tmpl/intranet-tmpl/prog/js/select2.js:35
-msgid "Remove all items"
-msgstr "إزالة كل المواد"
+#, fuzzy
+msgid "Clear selections"
+msgstr "يرجى التحديد."
 
 #: koha-tmpl/intranet-tmpl/prog/js/select2.js:38
-msgid "Remove item"
-msgstr "إزالة المادة"
+#, fuzzy
+msgid "Clear selection"
+msgstr "يرجى التحديد."
 
 #: koha-tmpl/intranet-tmpl/prog/js/serials-toolbar.js:14
 msgid "Are you sure you want to delete this subscription?"
@@ -1985,11 +1996,20 @@ msgstr "يرجى إدخال السنة بالتنسيق YYYY"
 msgid "Back to top"
 msgstr "عودة إلى الأعلى"
 
-#: koha-tmpl/intranet-tmpl/prog/js/staff-global.js:731
+#: koha-tmpl/intranet-tmpl/prog/js/staff-global.js:735
 msgid "An error occurred. Check the logs for details."
 msgstr "لقد حدث خطأ. يرجى التحقق من السجلات للتفاصيل."
 
-#: koha-tmpl/intranet-tmpl/prog/js/staff-global.js:824
+#: koha-tmpl/intranet-tmpl/prog/js/staff-global.js:753
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/KohaTable.vue:215
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainItemsTable.vue:340
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsFormAddItem.vue:91
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsFormAddItems.vue:85
+#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/WaitingListResource.vue:259
+msgid "Remove"
+msgstr "إزالة"
+
+#: koha-tmpl/intranet-tmpl/prog/js/staff-global.js:834
 #, fuzzy
 msgid "Restricted"
 msgstr "مرفوض"
@@ -3432,7 +3452,7 @@ msgstr "هل أنت متأكد من أنك تريد إزالة هذا الملف
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:222
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessings.vue:66
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessingsShow.vue:135
-#: koha-tmpl/intranet-tmpl/prog/js/vue/composables/base-resource.js:252
+#: koha-tmpl/intranet-tmpl/prog/js/vue/composables/base-resource.js:253
 msgid "Yes, delete"
 msgstr "نعم، إحذف"
 
@@ -3441,7 +3461,7 @@ msgstr "نعم، إحذف"
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/ERM/UsageStatisticsDataProvidersShow.vue:223
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessings.vue:67
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/SettingsProcessingsShow.vue:136
-#: koha-tmpl/intranet-tmpl/prog/js/vue/composables/base-resource.js:253
+#: koha-tmpl/intranet-tmpl/prog/js/vue/composables/base-resource.js:254
 msgid "No, do not delete"
 msgstr "لا، لا تقم بالحذف"
 
@@ -4053,14 +4073,6 @@ msgstr "المزود"
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/Islands/VendorMenu.vue:75
 msgid "Uncertain prices"
 msgstr ""
-
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/KohaTable.vue:215
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainItemsTable.vue:340
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsFormAddItem.vue:91
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/TrainsFormAddItems.vue:85
-#: koha-tmpl/intranet-tmpl/prog/js/vue/components/Preservation/WaitingListResource.vue:259
-msgid "Remove"
-msgstr "إزالة"
 
 #: koha-tmpl/intranet-tmpl/prog/js/vue/components/PatronSearch.vue:14
 msgid "Select user"
@@ -5448,8 +5460,14 @@ msgstr "غير قادر على إضافة وسم واحد أو أكثر."
 #~ msgid "Related agreement %s"
 #~ msgstr "اتفاقيات ذات صلة %s"
 
+#~ msgid "Remove all items"
+#~ msgstr "إزالة كل المواد"
+
 #~ msgid "Remove from this package"
 #~ msgstr "إزالة من هذه الحزمة"
+
+#~ msgid "Remove item"
+#~ msgstr "إزالة المادة"
 
 #~ msgid "Remove this agreement"
 #~ msgstr "إزالة هذه الاتفاقية"
