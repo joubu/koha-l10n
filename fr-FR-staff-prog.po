@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 24.05.14.000\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-08-13 03:13+0000\n"
-"PO-Revision-Date: 2025-10-28 03:10+0000\n"
+"PO-Revision-Date: 2025-11-03 03:10+0000\n"
 "Last-Translator: mathsaby <mathsabypro@gmail.com>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: fr-FR\n"
@@ -6337,12 +6337,12 @@ msgstr "Total&nbsp;:"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/renew.tt:168
 #, c-format
 msgid "Renewal due date:"
-msgstr "Date de retour du renouvellement&nbsp;:"
+msgstr "Date de retour après renouvellement :"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/checkouts-table-footer.inc:14
 #, c-format
 msgid "On hold due date:"
-msgstr "Date de retour de la réservation :"
+msgstr "Date de retour des réservations :"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/checkouts-table-footer.inc:15
 #, c-format
@@ -13147,7 +13147,7 @@ msgstr "ou "
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patron_messages.inc:36
 #, c-format
 msgid "Set due date to expiry:"
-msgstr "Fixer la date de retour à l'expiration&nbsp;:"
+msgstr "Fixer la date de retour à la date d'échéance de l'abonnement de l'adhérent :"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/patron_messages.inc:36
 #, c-format
@@ -14248,7 +14248,7 @@ msgstr "Supprimer les anciens adhérents anciens et anonymiser l'historique de p
 #: koha-tmpl/intranet-tmpl/prog/en/includes/permissions.inc:526
 #, c-format
 msgid "Perform batch extend due dates "
-msgstr "Lancer la modification par lot des dates de retour "
+msgstr "Lancer la modification par lot des dates de retour des prêts "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/permissions.inc:531
 #, c-format
@@ -34416,7 +34416,7 @@ msgstr "Retour automatique : "
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/itemtypes.tt:259
 #, c-format
 msgid "If checked, items will be automatically checked in once they've reached their due date. This feature requires the "
-msgstr "S'ils sont cochés, les exemplaires seront automatiquement retournés quand leur date de retour est atteinte. Cette fonctionnalité requiert "
+msgstr "Si coché, les exemplaires seront automatiquement retournés lorsqu'ils auront atteint leur date de retour. Cette fonctionnalité requiert le script "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/itemtypes.tt:259
 #, c-format
@@ -34446,7 +34446,7 @@ msgstr "Coût du prêt par jour : "
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/itemtypes.tt:269
 #, c-format
 msgid "This fee is charged at checkout/renewal time for each day between the checkout/renewal date and due date for loans specified in days."
-msgstr "Ces frais sont facturés au moment du prêt ou du renouvellement pour chaque jour entre la date de prêt ou de renouvellement et la date de retour pour les prêts exprimé en jours."
+msgstr "Ce montant est facturé à l'utilisateur au moment du prêt/renouvellement pour chaque jour entre la date de prêt/renouvellement et la date de retour pour les prêts exprimé en jours."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/itemtypes.tt:272
 #, c-format
@@ -34466,7 +34466,7 @@ msgstr "Frais de location horaires : "
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/itemtypes.tt:283
 #, c-format
 msgid "This fee is charged at checkout/renewal time for each hour between the checkout/renewal date and due date for loans specified in hours."
-msgstr "Ces frais sont facturés au moment du prêt pour chaque heure entre la date de prêt ou de renouvellement et la date de retour pour les prêts spécifiés en heures."
+msgstr "Ce montant est facturé à l'utilisateur au moment du prêt/renouvellement pour chaque jour entre la date de prêt/renouvellement et la date de retour pour les prêts exprimé en heures."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/itemtypes.tt:286
 #, c-format
@@ -36777,7 +36777,7 @@ msgstr "Unité"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/smart-rules.tt:575
 #, c-format
 msgid "Hard due date"
-msgstr "Date de retour forcée"
+msgstr "Date de retour fixe"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/smart-rules.tt:120
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/smart-rules.tt:576
@@ -36951,7 +36951,7 @@ msgstr "Rappels sur étagère autorisés"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/smart-rules.tt:610
 #, c-format
 msgid "Recall due date interval (day)"
-msgstr "Intervalle de dates de rappel (jour)"
+msgstr "Intervalle de date de retour pour les rappels (jour)"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/smart-rules.tt:155
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/smart-rules.tt:611
@@ -43822,7 +43822,7 @@ msgstr "La période de prêt n'a pas été raccourcie en raison de l'outrepassem
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:94
 #, c-format
 msgid "Shortened due date would have been %s (%s days)."
-msgstr "La date d'échéance raccourcie aurait été %s (%s jours)."
+msgstr "La date de retour anticipée aurait été %s (%s jours)."
 
 #. For the first occurrence,
 #. %1$s:  INCLUDE 'patron-title.inc' patron = alert.RETURNED_FROM_ANOTHER.patron 
@@ -44363,7 +44363,7 @@ msgstr "L'exemplaire a été rappelé et est en transfert pour être récupéré
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:610
 #, c-format
 msgid "No open days found while calculating the due date. Check the library calendar."
-msgstr "Aucun jour d'ouverture trouvé au moment du calcul de la date de retour. Vérifiez le calendrier de la bibliothèque."
+msgstr "Pas de journée d'ouverture trouvée en calculant la date de retour. Vérifiez le calendrier de la bibliothèque."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:615
 #, c-format
@@ -44441,7 +44441,7 @@ msgstr "Paramètres de prêt"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:776
 #, c-format
 msgid "Specify due date %s: "
-msgstr "Préciser une date de retour %s : "
+msgstr "Spécifier une date de retour %s : "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:782
 #, c-format
@@ -44462,7 +44462,7 @@ msgstr "Ne pas diminuez la durée du prêt basé sur des réservations"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:844
 #, c-format
 msgid "On-site checkouts only. Automatic due date: "
-msgstr "Prêts sur place uniquement. Date de retour automatique&nbsp;: "
+msgstr "Prêts sur place seulement. Date de retour automatique : "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:850
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation.tt:852
@@ -44582,7 +44582,7 @@ msgstr "Ou utilisez un fichier : "
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation_batch_checkouts.tt:108
 #, c-format
 msgid "Specify due date: %s"
-msgstr "Préciser une date de retour prévu : %s"
+msgstr "Spécifier une date de retour : %s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/circulation_batch_checkouts.tt:136
 #, c-format
@@ -45588,7 +45588,7 @@ msgstr "Enregistrer le renouvellement comme \"non vu\" si approprié : "
 #. INPUT type=text name=hard_due_date
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/renew.tt:239
 msgid "Renewal due date %s"
-msgstr "Date de retour du renouvellement %s"
+msgstr "Date de retour après renouvellement %s"
 
 #. %1$s:  INCLUDE 'biblio-title.inc' link = 1 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/request-article.tt:97
@@ -47943,7 +47943,7 @@ msgstr "Date de retour :"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/ill/ill-requests.tt:273
 #, c-format
 msgid "If you do not specify a due date, it will be set according to circulation rules"
-msgstr "Si vous ne spécifiez pas de date de retour, elle sera calculée en fonction des règles de circulation"
+msgstr "Si vous ne spécifiez pas de date de retour, celle-ci sera calculée à partir des règles de circulation"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/ill/ill-requests.tt:291
 #: koha-tmpl/intranet-tmpl/prog/en/modules/ill/ill-requests.tt:309
@@ -50431,7 +50431,7 @@ msgstr "Description des charges"
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/pay.tt:92
 #, c-format
 msgid "Checkin date"
-msgstr "Date de retour"
+msgstr "Date de retour effectif"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/boraccount.tt:102
 #: koha-tmpl/intranet-tmpl/prog/en/modules/members/pay.tt:93
@@ -62581,22 +62581,22 @@ msgstr "Bibliothèques&nbsp;: "
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/batch_extend_due_dates.tt:118
 #, c-format
 msgid "Due date from: "
-msgstr "Date de retour à partir de&nbsp;: "
+msgstr "Date de retour à partir du : "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/batch_extend_due_dates.tt:123
 #, c-format
 msgid "Due date to:"
-msgstr "Date de retour jusqu'à&nbsp;:"
+msgstr "Date de retour jusqu'au :"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/batch_extend_due_dates.tt:129
 #, c-format
 msgid "New due date:"
-msgstr "Nouvelle date de retour&nbsp;:"
+msgstr "Nouvelle date de retour :"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/batch_extend_due_dates.tt:132
 #, c-format
 msgid "Hard due date: "
-msgstr "Date de retour forcée&nbsp;: "
+msgstr "Date de retour fixe : "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/batch_extend_due_dates.tt:137
 #, c-format
@@ -62641,7 +62641,7 @@ msgstr "Il n'y a pas de prêts avec ces critères. "
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/batch_extend_due_dates.tt:215
 #, c-format
 msgid "Due dates have been modified! "
-msgstr "Les dates de retour ont été modifiées&nbsp;! "
+msgstr "Les dates de retour ont été modifiées! "
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/batch_extend_due_dates.tt:261
@@ -62656,7 +62656,7 @@ msgstr "Vous devez saisir au moins une des deux dates"
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/batch_extend_due_dates.tt:261
 msgid "You must fill only one of the two due date options"
-msgstr "Vous devez ne saisir qu'une seule de ces deux dates"
+msgstr "Vous devez remplir seulement une des deux options de date de retour"
 
 #. %1$s:  message.mmtid | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/batch_record_modification.tt:70
