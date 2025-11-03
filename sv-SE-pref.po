@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 25.06.00.029\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:32-0300\n"
-"PO-Revision-Date: 2025-07-17 03:00+0000\n"
+"PO-Revision-Date: 2025-11-04 03:00+0000\n"
 "Last-Translator: plumflower <jeff_lindqvist@hotmail.com>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: sv-SE\n"
@@ -12,7 +12,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.11.4\n"
+"X-Generator: Weblate 5.13.3\n"
 "X-Pootle-Revision: 1\n"
 "X-Pootle-Path: /sv/22.11/sv-SE-pref.po\n"
 "X-POOTLE-MTIME: 1696315079.348994\n"
@@ -617,7 +617,6 @@ msgstr "Skattenivåer är"
 
 # Acquisitions > Policy > UniqueItemFields
 # Acquisitions > Policy
-#, fuzzy
 msgid "acquisitions.pref#UniqueItemFields# The following <a href='https://schema.koha-community.org/__VERSION__/tables/items.html' target='_blank'>database columns</a> should be unique in an item:"
 msgstr "Följande <a href='https://schema.koha-community.org/__VERSION__/tables/items.html' target='blank'>databas-kolumner</a> ska vara unika hos ett exemplar:"
 
@@ -3031,9 +3030,8 @@ msgid "circulation.pref#AllFinesNeedOverride# Require"
 msgstr "Kräv"
 
 # Circulation > Checkout policy > AllFinesNeedOverride
-#, fuzzy
 msgid "circulation.pref#AllFinesNeedOverride# staff to manually override all fines, even fines less than set in the <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=noissuescharge\">noissuescharge</a> system preference. Enabling this system preference will block all checkouts for patrons with fines both via the web-based self-checkout system and via SIP."
-msgstr "att personal manuellt åsidosätter alla avgifter, även avgifter som är mindre än vad som anges i systeminställningen <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=noissuescharge\">noissuescharge</a>. Aktivering av denna systeminställning kommer att blockera alla lån för låntagare med avgifter både via den webbaserade självbetjäningen och via SIP."
+msgstr "att personal manuellt åsidosätter alla avgifter, även avgifter som är lägre än vad som anges i systeminställningen <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=noissuescharge\">noissuescharge</a>. Aktivering av denna systeminställning kommer att blockera alla lån för låntagare med avgifter både via den webbaserade självbetjäningen och via SIP."
 
 # Circulation > Interface > AllowAllMessageDeletion
 # Circulation > Interface
@@ -3167,7 +3165,6 @@ msgstr "Tillåt inte"
 
 # Circulation > Checkout policy > AllowItemsOnHoldCheckoutSCO
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#AllowItemsOnHoldCheckoutSCO# checkouts of items reserved to someone else in the SCO module. If allowed do not generate RESERVE_WAITING and RESERVED warning. This allows self-checkouts for those items."
 msgstr "utlån av exemplar reserverade till någon annan i SCO-modulen. Om utlån tillåts, genera inte varningsmeddelandena RESERVE_WAITING och RESERVED. Det tillåter utlån av dessa exemplar."
 
@@ -3187,9 +3184,8 @@ msgid "circulation.pref#AllowItemsOnHoldCheckoutSIP# If allowed do not generate 
 msgstr "Om tillåtet, generera ingen RESERVED-varning."
 
 # Circulation > Checkout policy > AllowItemsOnHoldCheckoutSIP
-#, fuzzy
 msgid "circulation.pref#AllowItemsOnHoldCheckoutSIP# This allows self-checkouts for those items. If using the holds queue items with pending holds will be marked as \"unavailable\" if this set to \"Don't allow\"."
-msgstr "Detta tillåter självutlåning för dessa exemplar. Om du använder reservationskön kommer exemplar med väntande reservation att markeras som \"inte tillgänglig\" om detta är inställt på \"Tillåt inte\"."
+msgstr "Detta tillåter självutlåning för dessa exemplar. Om du använder reservationskön kommer exemplar med väntande reservation att markeras som \"inte tillgänglig(a)\" om detta är inställt på \"Tillåt inte\"."
 
 # Circulation > Checkout policy > AllowItemsOnHoldCheckoutSIP
 # Circulation > Checkout Policy
@@ -3213,7 +3209,6 @@ msgstr "Om tillåtet, generera inte varningen ISSUED_TO_ANOTHER."
 
 # Circulation > Checkout policy > AllowItemsOnHoldCheckoutSIP
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#AllowItemsOnLoanCheckoutSIP# This allows self-checkouts for those items."
 msgstr "Detta tillåter självutlån av dessa exemplar."
 
@@ -4041,7 +4036,6 @@ msgstr "Bekräfta framtida reservationer (med start senast"
 
 # Circulation > Holds policy > ConfirmFutureHolds
 # Circulation > Holds Policy
-#, fuzzy
 msgid "circulation.pref#ConfirmFutureHolds# days from now) at checkin time. Note that this number of days is used in determining which holds are considered as 'current holds'. It also sets the default end date for the Holds to pull-report. It still does not interfere with renewing items."
 msgstr "dagar från nu) vid återlämning. Detta antal dagar kommer även att användas för att beräkna normalt slutdatum för rapporten Plocklista. Men det påverkar inte utlån, omlån eller överföring av böcker."
 
@@ -4312,13 +4306,11 @@ msgstr "När du använder den automatiska processen för förlorade exemplar, ho
 
 # Circulation > Holds policy > DisplayMultiPlaceHold
 # Circulation > Holds policy
-#, fuzzy
 msgid "circulation.pref#DisplayAddHoldGroups# Don't enable"
 msgstr "Aktivera inte"
 
 # Circulation > Holds policy > DisplayMultiPlaceHold
 # Circulation > Holds policy
-#, fuzzy
 msgid "circulation.pref#DisplayAddHoldGroups# Enable"
 msgstr "Aktivera"
 
@@ -4395,13 +4387,11 @@ msgstr "när en låntagare har lagt en reservation."
 
 # Circulation > Stock rotation module > StockRotation
 # Circulation > Stock rotation module
-#, fuzzy
 msgid "circulation.pref#EnableBooking# Disable"
 msgstr "Inaktivera"
 
 # Circulation > Holds policy > EnableItemGroupHolds
 # Circulation > Interlibrary loans
-#, fuzzy
 msgid "circulation.pref#EnableBooking# Enable"
 msgstr "Aktivera"
 
