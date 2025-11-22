@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 25.05.05.001\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:13-0300\n"
-"PO-Revision-Date: 2025-11-22 03:05+0000\n"
+"PO-Revision-Date: 2025-11-23 03:04+0000\n"
 "Last-Translator: Caroline Cyr-La-Rose <caroline.cyr-la-rose@inlibro.com>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: fr-CA\n"
@@ -8393,11 +8393,11 @@ msgstr "Flux de travail"
 
 # Interlibrary loans > Workflow > AutoILLBackendPriority
 msgid "interlibrary_loans.pref#AutoILLBackendPriority# If no backend is selected, automatic backend selection will not take place."
-msgstr "Si aucune application dorsale n'est sélectionnée, il n'y aura pas de sélection automatique."
+msgstr "Si aucun connecteur n'est sélectionné, il n'y aura pas de sélection automatique."
 
 # Interlibrary loans > Workflow > AutoILLBackendPriority
 msgid "interlibrary_loans.pref#AutoILLBackendPriority# Select which backends will be queried for availability and in what order of priority. The first available backend will be suggested to place the request with.<br>"
-msgstr "Sélectionner les applications dorsales qui seront interrogées pour la disponibilité et dans quel ordre de priorité. La première application dorsale disponible sera suggérée pour y faire la demande.<br>"
+msgstr "Sélectionner les connecteurs qui seront interrogés pour la disponibilité et dans quel ordre de priorité. Le premier connecteur disponible sera suggéré pour y faire la demande.<br>"
 
 # Interlibrary loans > Features > CirculateILL
 # Circulation > Interlibrary loans
@@ -8427,7 +8427,7 @@ msgstr "Ne pas vérifier"
 # Interlibrary loans > Features > ILLCheckAvailability
 # Circulation > Interlibrary loans
 msgid "interlibrary_loans.pref#ILLCheckAvailability# external sources for availability during the request process."
-msgstr " la disponibilité avec des ressources externes lors du processus de demande."
+msgstr "la disponibilité avec des ressources externes lors du processus de demande."
 
 # Interlibrary loans > Features > ILLModule
 # Circulation > Interlibrary loans
@@ -8442,7 +8442,7 @@ msgstr "Dans les cas où la bibliothèque n'a pas d'adresse courriel, envoyer le
 # Interlibrary loans > Features > ILLHiddenRequestStatuses
 # Circulation > Interlibrary loans > ILLHiddenRequestStatuses
 msgid "interlibrary_loans.pref#ILLHiddenRequestStatuses# (separated with |). If left empty, all ILL requests will be displayed. The request codes are defined in the backends and additional aliases can be configured via the <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=ILL_STATUS_ALIAS\">ILL_STATUS_ALIAS</a> authorized value category."
-msgstr "(séparés par |). Si cette préférence système est vide, toutes les demandes de PEB seront affichées. Les codes de demande se trouvent dans l'application dorsale (backend) et des statuts additionnels peuvent être ajoutés à la catégorie de valeurs autorisées <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=ILL_STATUS_ALIAS\">ILL_STATUS_ALIAS</a>."
+msgstr "(séparés par |). Si cette préférence système est vide, toutes les demandes de PEB seront affichées. Les codes de demande se trouvent dans les connecteurs et des statuts additionnels peuvent être ajoutés à la catégorie de valeurs autorisées <a href=\"/cgi-bin/koha/admin/authorised_values.pl?searchfield=ILL_STATUS_ALIAS\">ILL_STATUS_ALIAS</a>."
 
 # Interlibrary loans > Features > ILLHiddenRequestStatuses
 # Circulation > Interlibrary loans
@@ -8451,34 +8451,32 @@ msgstr "Les statuts de PEB suivants sont considérés comme terminés et ne doiv
 
 # Interlibrary loans > Features > ILLCheckAvailability
 # Circulation > Interlibrary loans
-#, fuzzy
 msgid "interlibrary_loans.pref#ILLHistoryCheck# Check"
 msgstr "Vérifier"
 
 # Interlibrary loans > Features > ILLCheckAvailability
 # Circulation > Interlibrary loans
-#, fuzzy
 msgid "interlibrary_loans.pref#ILLHistoryCheck# Don't check"
 msgstr "Ne pas vérifier"
 
 # Interlibrary loans > Workflow > ILLHistoryCheck
 msgid "interlibrary_loans.pref#ILLHistoryCheck# if an ILL request has previously been placed by the same patron. Verification is done using one of the following identifier fields: DOI, Pubmed ID or ISBN."
-msgstr ""
+msgstr "si une demande de PEB a déjà été faite précédemment par le même utilisateur. La vérification est faite en utilisant un des identifiants suivants : DOI, identifiant Pubmed, ou ISBN."
 
 # Interlibrary loans > Features > ILLModule
 # Circulation > Interlibrary loans
 msgid "interlibrary_loans.pref#ILLModule# Disable"
-msgstr " Désactiver"
+msgstr "Désactiver"
 
 # Interlibrary loans > Features > ILLModule
 # Circulation > Interlibrary loans
 msgid "interlibrary_loans.pref#ILLModule# Enable"
-msgstr " Activer"
+msgstr "Activer"
 
 # Interlibrary loans > Features > ILLModule
 # Circulation > Interlibrary loans
 msgid "interlibrary_loans.pref#ILLModule# the interlibrary loans module (master switch)."
-msgstr " le module de prêts entre bibliothèques (interrupteur principal)."
+msgstr "le module de prêts entre bibliothèques (interrupteur principal)."
 
 # Interlibrary loans > Workflow > ILLModuleDisclaimerByType
 msgid "interlibrary_loans.pref#ILLModuleDisclaimerByType# &nbsp;&nbsp;&lt;h2&gt;HTML title&lt;/h2&gt;<br>"
@@ -8544,7 +8542,7 @@ msgstr "Pour chaque type de demande, vous pouvez avoir 3 options de configuratio
 
 # Interlibrary loans > Workflow > ILLModuleDisclaimerByType
 msgid "interlibrary_loans.pref#ILLModuleDisclaimerByType# If the ILL backend supports it, adding YAML will enable the request type disclaimer stage in request creation, prompting the user with a request type specific disclaimer as defined (staff interface and OPAC)."
-msgstr "Si l'application dorsale de PEB le permet, ajouter du YAML activera l'étape de décharge par type de demande lors de la création d'une demande de PEB, affichant dans l'OPAC et l'intranet un texte de décharge différent selon le type de demande."
+msgstr "Si le connecteur le permet, ajouter du YAML activera l'étape de décharge par type de demande lors de la création d'une demande de PEB, affichant dans l'OPAC et l'intranet un texte de décharge différent selon le type de demande."
 
 # Interlibrary loans > Features > ILLModule
 # Circulation > Interlibrary loans
@@ -8564,35 +8562,32 @@ msgstr "Activer"
 # Interlibrary loans > Features > ILLModuleUnmediated
 # Circulation > Interlibrary loans
 msgid "interlibrary_loans.pref#ILLModuleUnmediated# unmediated interlibrary loan requests. If enabled and the ILL backend supports it, the newly created requests are immediately requested by backend."
-msgstr "les demandes de prêt entre bibliothèques sans intermédiaire. Si activé et que le service de PEB le supporte, les demandes créées sont immédiatement envoyées au service."
+msgstr "les demandes de prêt entre bibliothèques sans intermédiaire. Si cette option est activée et que le connecteur le supporte, les demandes créées sont immédiatement envoyées par le connecteur."
 
 # Interlibrary loans > Features > ILLModuleUnmediated
 # Circulation > Interlibrary loans
-#, fuzzy
 msgid "interlibrary_loans.pref#ILLOpacUnauthenticatedRequest# Allow"
-msgstr "Activer"
+msgstr "Permettre"
 
 # Interlibrary loans > Features > ILLModuleUnmediated
 # Circulation > Interlibrary loans
-#, fuzzy
 msgid "interlibrary_loans.pref#ILLOpacUnauthenticatedRequest# Don't allow"
-msgstr "Activer"
+msgstr "Interdire"
 
 # Interlibrary loans > Features > CirculateILL
 # Circulation > Interlibrary loans
-#, fuzzy
 msgid "interlibrary_loans.pref#ILLOpacUnauthenticatedRequest# OPAC users to place ILL requests without having to be logged in."
-msgstr "comme partenaires chez qui demander les prêts entre bibliothèques."
+msgstr "aux utilisateurs de l'OPAC de faire des demandes de PEB sans avoir besoin de d'être connectés."
 
 # Interlibrary loans > OPAC > ILLOpacbackends
 # Circulation > Interlibrary loans
 msgid "interlibrary_loans.pref#ILLOpacbackends# (separated with |). If left empty, all installed backends will be enabled."
-msgstr "(séparé par un |). Si laissé vide, toutes les applications dorsales de PEB seront activées."
+msgstr "(séparés par un |). Si ce champ est laissé vide, tous les connecteur seront activés."
 
 # Interlibrary loans > OPAC > ILLOpacbackends
 # Circulation > Interlibrary loans
 msgid "interlibrary_loans.pref#ILLOpacbackends# Enabled ILL backends for OPAC initiated requests:"
-msgstr "Service PEB activé afin de permettre les demandes sur l'OPAC:"
+msgstr "Connecteurs activés afin de permettre les demandes à l'OPAC :"
 
 # Interlibrary loans > Features > ILLModule
 # Circulation > Interlibrary loans
@@ -8606,65 +8601,56 @@ msgstr "comme partenaires chez qui demander les prêts entre bibliothèques."
 
 # Interlibrary loans > Features > ILLRequestsTabs
 msgid "interlibrary_loans.pref#ILLRequestsTabs# <pre>    - ANOTHER_ORDER_STATUS</pre>"
-msgstr ""
+msgstr "<pre>    - AUTRE_STATUT</pre>"
 
 # Interlibrary loans > Features > ILLModule
 # Circulation > Interlibrary loans
-#, fuzzy
 msgid "interlibrary_loans.pref#ILLRequestsTabs# <pre>    - CHK</pre>"
-msgstr " Désactiver"
+msgstr "<pre>    - CHK</pre>"
 
 # Interlibrary loans > Features > ILLModule
 # Circulation > Interlibrary loans
-#, fuzzy
 msgid "interlibrary_loans.pref#ILLRequestsTabs# <pre>    - COMP</pre>"
-msgstr " Désactiver"
+msgstr "<pre>    - COMP</pre>"
 
 # Interlibrary loans > Features > ILLModule
 # Circulation > Interlibrary loans
-#, fuzzy
 msgid "interlibrary_loans.pref#ILLRequestsTabs# <pre>    - REQ</pre>"
-msgstr " Activer"
+msgstr "<pre>    - REQ</pre>"
 
 # Interlibrary loans > Features > ILLModule
 # Circulation > Interlibrary loans
-#, fuzzy
 msgid "interlibrary_loans.pref#ILLRequestsTabs# <pre>  status:</pre>"
-msgstr " Désactiver"
+msgstr "<pre>  status:</pre>"
 
 # Interlibrary loans > Features > ILLModule
 # Circulation > Interlibrary loans
-#, fuzzy
 msgid "interlibrary_loans.pref#ILLRequestsTabs# <pre>- name: Closed</pre>"
-msgstr " Activer"
+msgstr "<pre>- name: Fermées</pre>"
 
 # Interlibrary loans > Features > ILLModule
 # Circulation > Interlibrary loans
-#, fuzzy
 msgid "interlibrary_loans.pref#ILLRequestsTabs# <pre>- name: On loan</pre>"
-msgstr " Activer"
+msgstr "<pre>- name: Prêtées</pre>"
 
 # Interlibrary loans > Features > ILLModule
 # Circulation > Interlibrary loans
-#, fuzzy
 msgid "interlibrary_loans.pref#ILLRequestsTabs# <pre>- name: Ordered</pre>"
-msgstr " Activer"
+msgstr "<pre>- name: Commandées</pre>"
 
 # Interlibrary loans > Features > ILLModule
 # Circulation > Interlibrary loans
-#, fuzzy
 msgid "interlibrary_loans.pref#ILLRequestsTabs# Add customizable tabs to interlibrary loan requests list:"
-msgstr " le module de prêts entre bibliothèques (interrupteur principal)."
+msgstr "Ajouter des onglets personnalisés à la liste des demandes de PEB :"
 
 # Interlibrary loans > Features > ILLModule
 # Circulation > Interlibrary loans
-#, fuzzy
 msgid "interlibrary_loans.pref#ILLRequestsTabs# Examples:<br/>"
-msgstr " Activer"
+msgstr "Par exemple :<br/>"
 
 # Interlibrary loans > Features > ILLRequestsTabs
 msgid "interlibrary_loans.pref#ILLRequestsTabs# This is a list that defines tab names and statuses that will be sorted under that tab.<br/><br/>"
-msgstr ""
+msgstr "C'est une liste qui définit les noms des onglets et les statuts qui seront affichés dans cet onglet.<br/><br/>"
 
 # Interlibrary loans > Notifications > ILLSendStaffNotices
 # Circulation > Interlibrary loans
