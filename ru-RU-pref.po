@@ -4,15 +4,15 @@ msgstr ""
 "Project-Id-Version: Koha 22.11.32.000\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: \n"
-"PO-Revision-Date: 2025-10-11 03:16+0000\n"
-"Last-Translator: \"Igor A. Sychev\" <Igor.A.Sychev@mail.ru>\n"
+"PO-Revision-Date: 2025-11-28 03:15+0000\n"
+"Last-Translator: bibliochip <t.goverdovski@bibliotheca.ru>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: ru-RU\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Weblate 5.13.2\n"
+"X-Generator: Weblate 5.13.3\n"
 "X-Pootle-Path: /ru/22.11/ru-RU-pref.po\n"
 "X-Pootle-Revision: 1\n"
 "X-POOTLE-MTIME: 1686193179.754513\n"
@@ -479,7 +479,7 @@ msgstr "Поисковый движок"
 
 # Administration > Share anonymous usage statistics
 msgid "admin.pref Share anonymous usage statistics"
-msgstr "Выложить в общее пользование статистику анонимного использования"
+msgstr "Поделиться статистикой использования"
 
 # Administration > Interface options
 msgid "admin.pref#AddressForFailedOverdueNotices# Email address failed overdue notices are sent to: "
@@ -587,7 +587,7 @@ msgstr "Вид по умолчанию при редактировании ув�
 
 # Administration > Interface options
 msgid "admin.pref#DefaultToLoggedInLibraryNoticesSlips# The logged-in library"
-msgstr "Библиотека вошедшего в систему"
+msgstr "Библиотека авторизованного в системе"
 
 # Administration > Interface options
 msgid "admin.pref#DefaultToLoggedInLibraryOverdueTriggers# All libraries"
@@ -823,11 +823,11 @@ msgstr "."
 
 # Administration > Share anonymous usage statistics
 msgid "admin.pref#UsageStats# <br><strong>NOTE:</strong> The other <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=UsageStats\">UsageStats</a> system preferences have no effect if this system preference is set to \"No\" (don't share)."
-msgstr "<br><strong>ВНИМАНИЕ:</strong> Другие системные настройки <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=UsageStats\">UsageStats</a> не действуют, если для них установлено значение \"Нет\" (не предоставлять общий доступ)."
+msgstr "<br><strong>ВНИМАНИЕ:</strong> Системные настройки <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=UsageStats\">UsageStats</a> не действуют, если для этого параметра установлено значение \"Нет\" (не делиться)."
 
 # Administration > Share anonymous usage statistics
 msgid "admin.pref#UsageStats# <br><strong>NOTE:</strong> This system preference requires the <code>misc/cronjobs/share_usage_with_koha_community.pl</code> cronjob. Ask your system administrator to schedule it."
-msgstr "<br><strong>Примечание:</strong> Эта системная настройка требует <code>misc/cronjobs/share_usage_with_koha_community.pl</code> cronjob. Обратитесь к вашему системному администратору, чтобы установить эту задачу в расписание."
+msgstr "<br><strong>Внимание:</strong> Эта системная настройка требует планировщик заданий <code>misc/cronjobs/share_usage_with_koha_community.pl</code> . Обратитесь к вашему системному администратору, чтобы установить это задание в расписание."
 
 # Administration > Share anonymous usage statistics
 msgid "admin.pref#UsageStats# <br><strong>NOTE:</strong> Use the <a href=\"/cgi-bin/koha/admin/usage_statistics.pl\">dedicated configuration page</a> to edit the statistics you share."
@@ -835,7 +835,7 @@ msgstr "<br><strong>Примечание:</strong> Использовать <a h
 
 # Administration > Share anonymous usage statistics
 msgid "admin.pref#UsageStats# <br>Website where usage statistics are published: <a href=\"https://hea.koha-community.org\">Hea Koha community website</a>."
-msgstr "<br>Сайт, на котором публикуется статистика использования: <a href=\"https://hea.koha-community.org\">Сайт сообщества Hea Koha</a>."
+msgstr "<br>Сайт публикации статистики использования: <a href=\"https://hea.koha-community.org\">Сообщество Hea Koha</a>."
 
 # Administration > Share anonymous usage statistics
 msgid "admin.pref#UsageStats# No"
@@ -1859,7 +1859,7 @@ msgstr "Использовать следующий текст, чтобы от�
 
 # Authorities > General
 msgid "authorities.pref#AuthorityMergeLimit# <br><strong>NOTE:</strong> This system preference requires the <code>misc/cronjobs/merge_authorities.pl</code> cronjob. Ask your system administrator to schedule it."
-msgstr "<br><strong>Примечание:</strong> Эта системная настройка требует <code>misc/cronjobs/merge_authorities.pl</code> cronjob. Обратитесь к вашему системному администратору, чтобы установить эту задачу в расписание."
+msgstr "<br><strong>Внимание:</strong> Эта системная настройка требует планировщик заданий<code>misc/cronjobs/merge_authorities.pl</code>. Обратитесь к вашему системному администратору, чтобы установить это задание в расписание."
 
 # Authorities > General
 msgid "authorities.pref#AuthorityMergeLimit# When modifying an authority record, do not update attached bibliographic records if the number exceeds"
@@ -3357,7 +3357,7 @@ msgstr "разрешать автоматическое снятие огран�
 
 # Circulation > Holds policy
 msgid "circulation.pref#AutoResumeSuspendedHolds# <br><strong>NOTE:</strong> This system preference requires the <code>misc/cronjobs/holds/auto_unsuspend_holds.pl</code> cronjob. Ask your system administrator to schedule it."
-msgstr "<br><strong>Примечание:</strong> Эта системная настройка требует<code>misc/cronjobs/holds/auto_unsuspend_holds.pl</code> cronjob. Обратитесь к вашему системному администратору, чтобы установить эту задачу в расписание."
+msgstr "<br><strong>Внимание:</strong> Эта системная настройка требует планировщик заданий<code>misc/cronjobs/holds/auto_unsuspend_holds.pl</code>. Обратитесь к вашему системному администратору, чтобы установить это задание в расписание."
 
 # Circulation > Holds policy
 msgid "circulation.pref#AutoResumeSuspendedHolds# Allow"
@@ -3785,7 +3785,7 @@ msgstr "<br>(Используется, когда скрипт longoverdue.pl в
 
 # Circulation > Checkout policy
 msgid "circulation.pref#DefaultLongOverdueChargeValue# <br><strong>NOTE:</strong> This system preference requires the <code>misc/cronjobs/longoverdue.pl</code> cronjob. Ask your system administrator to schedule it."
-msgstr "<br><strong>Примечание:</strong> Эта системная настройка требует <code>misc/cronjobs/longoverdue.pl</code> cronjob. Обратитесь к вашему системному администратору, чтобы установить эту задачу в расписание."
+msgstr "<br><strong>Внимание:</strong> Эта системная настройка требует планировщик заданий <code>misc/cronjobs/longoverdue.pl</code>. Обратитесь к вашему системному администратору, чтобы установить это задание в расписание."
 
 # Circulation > Checkout policy
 msgid "circulation.pref#DefaultLongOverdueChargeValue# <br>Leave this field empty if you don't want to charge the patron for lost items."
@@ -3801,7 +3801,7 @@ msgstr "<br>(Используется, когда скрипт longoverdue.pl в
 
 # Circulation > Checkout policy
 msgid "circulation.pref#DefaultLongOverdueLostValue# <br><strong>NOTE:</strong> This system preference requires the <code>misc/cronjobs/longoverdue.pl</code> cronjob. Ask your system administrator to schedule it."
-msgstr "<br><strong>Примечание:</strong> Эта системная настройка требует <code>misc/cronjobs/longoverdue.pl</code> cronjob. Обратитесь к вашему системному администратору, чтобы установить эту задачу в расписание."
+msgstr "<br><strong>Внимание:</strong> Эта системная настройка требует планировщик заданий<code>misc/cronjobs/longoverdue.pl</code>. Обратитесь к вашему системному администратору, чтобы установить это задание в расписание."
 
 # Circulation > Checkout policy
 msgid "circulation.pref#DefaultLongOverdueLostValue# <br>Example: [1] [30] Sets an item to the LOST value 1 when it has been overdue for more than 30 days."
@@ -3909,7 +3909,7 @@ msgstr "При отсутствии электронной почты элект
 
 # Circulation > Holds policy
 msgid "circulation.pref#ExpireReservesMaxPickUpDelay# <br><strong>NOTE:</strong> These system preferences require the <code>misc/cronjobs/holds/cancel_expired_holds.pl</code> cronjob. Ask your system administrator to schedule it.<br>"
-msgstr "<br><strong>Обратите внимание:</strong> Эта системная настройка требует <code>misc/cronjobs/holds/cancel_expired_holds.pl</code> cronjob. Обратитесь к вашему системному администратору. <br>"
+msgstr "<br><strong>Внимание:</strong> Эта системная настройка требует планировщик заданий <code>misc/cronjobs/holds/cancel_expired_holds.pl</code>. Обратитесь к вашему системному администратору, чтобы установить это задание в расписание. <br>"
 
 # Circulation > Holds Policy
 msgid "circulation.pref#ExpireReservesMaxPickUpDelay# Allow"
@@ -4796,7 +4796,7 @@ msgstr "блокировать"
 
 # Circulation > Checkout policy
 msgid "circulation.pref#RestrictionBlockRenewing# renewing of items from the staff interface and via the <code>misc/cronjobs/automatic_renewals.pl</code> cronjob."
-msgstr "обновление экземпляров из интерфейса персонала и через<code>misc/cronjobs/automatic_renewals.pl</code> cronjob."
+msgstr "продление срока выдачи экземпляров в служебном интерфейсе и посредством планировщика заданий <code>misc/cronjobs/automatic_renewals.pl</code>."
 
 # Circulation > Checkout policy
 msgid "circulation.pref#ReturnBeforeExpiry# Don't require"
@@ -5044,7 +5044,7 @@ msgstr "(коды подразделений, через запятую, есл�
 
 # Circulation > Holds policy
 msgid "circulation.pref#StaticHoldsQueueWeight# <br><strong>NOTE:</strong> This system preference requires the <code>misc/cronjobs/holds/build_holds_queue.pl</code> cronjob. Ask your system administrator to schedule it."
-msgstr "<br><strong>Примечание:</strong> Эта системная настройка требует <code>misc/cronjobs/holds/build_holds_queue.pl</code> cronjob. Обратитесь к вашему системному администратору, чтобы установить эту задачу в расписание."
+msgstr "<br><strong>Примечание:</strong> Эта системная настройка требует планировщик заданий <code>misc/cronjobs/holds/build_holds_queue.pl</code>. Обратитесь к вашему системному администратору, чтобы установить это задание в расписание."
 
 # Circulation > Holds policy
 msgid "circulation.pref#StaticHoldsQueueWeight# Satisfy holds using items from the libraries"
@@ -5509,7 +5509,7 @@ msgstr "при расчете периода штрафов."
 
 # Circulation > Fines Policy
 msgid "circulation.pref#finesMode# <br><strong>NOTE:</strong> If the cronjobs/fines.pl cronjob is being run, accruing and final fines will be calculated when the cron runs and accruing fines will be finalized when an item is returned. If <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=CalculateFinesOnReturn\">CalculateFinesOnReturn</a> is enabled, final fines will be calculated when an item is returned.<br/>"
-msgstr "<br><strong>Примечание:</strong> Если cronjobs/fines.pl cronjob запущен, начисляемые и окончательные штрафы будут рассчитываться при запуске cron и начисляемые штрафы будут завершены при возврате экземпляра. Если <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=CalculateFinesOnReturn\">CalculateFinesOnReturn</a> включен, окончательные штрафы будут рассчитаны при возврате экземпляра.<br/>"
+msgstr "<br><strong>Внимание:</strong> Если планировщик заданий cronjobs/fines.pl запущен, начисляемые и окончательные штрафы будут рассчитываться при запуске cron и начисляемые штрафы будут завершены при возврате экземпляра. Если <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=CalculateFinesOnReturn\">CalculateFinesOnReturn</a> включен, окончательные штрафы будут рассчитаны при возврате экземпляра.<br/>"
 
 # Circulation > Fines Policy
 msgid "circulation.pref#finesMode# Calculate and charge"
@@ -6995,7 +6995,7 @@ msgstr "Регистрировать"
 
 # Logging > Logging
 msgid "logs.pref#CronjobLog# information from cron jobs."
-msgstr "информацию из cron задач."
+msgstr "информация от планировщика заданий."
 
 # Logging > Debugging
 msgid "logs.pref#DumpSearchQueryTemplate# Do"
@@ -7308,7 +7308,7 @@ msgstr "<br/><a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=
 
 # OPAC > Appearance
 msgid "opac.pref#COinSinOPACResults# <br/>If you want to display a link to an OpenURL resolver, look at the following system preferences:"
-msgstr "<br/> Если вы хотите отобразить ссылку на преобразователь OpenURL, просмотрите следующие системные настройки:"
+msgstr "<br/> Если вы хотите отображать ссылку на преобразователь OpenURL, настройте следующие системные параметры:"
 
 # OPAC > Appearance
 msgid "opac.pref#COinSinOPACResults# COinS / OpenURL / Z39.88 in OPAC search results.  <br/>Warning: Enabling this feature will slow OPAC search response times."
@@ -8090,7 +8090,7 @@ msgstr "интерфейс для просмотра всех хранений, 
 
 # OPAC > Features
 msgid "opac.pref#OpacBrowser# <br><strong>NOTE:</strong> This system preference requires the <code>misc/cronjobs/build_browser_and_cloud.pl</code> cronjob. Ask your system administrator to schedule it."
-msgstr "<br><strong>Примечание:</strong> Эта системная настройка требует <code>misc/cronjobs/build_browser_and_cloud.pl</code> cron задачи. Обратитесь к вашему системному администратору, чтобы установить эту задачу в расписание."
+msgstr "<br><strong>Внимание:</strong> Эта системная настройка требует планировщика заданий <code>misc/cronjobs/build_browser_and_cloud.pl</code>. Обратитесь к вашему системному администратору, чтобы установить это задание в расписание."
 
 # OPAC > Features
 msgid "opac.pref#OpacBrowser# Allow"
@@ -8106,7 +8106,7 @@ msgstr "читателям просматривать предметные ав�
 
 # OPAC > Features
 msgid "opac.pref#OpacCloud# <br><strong>NOTE:</strong> This system preference requires the <code>misc/cronjobs/build_browser_and_cloud.pl</code> cronjob. Ask your system administrator to schedule it."
-msgstr "<br><strong>Примечание:</strong> Эта системная настройка требует <code>misc/cronjobs/build_browser_and_cloud.pl</code> cron задачи. Обратитесь к вашему системному администратору, чтобы установить эту задачу в расписание."
+msgstr "<br><strong>Внимание:</strong> Эта системная настройка требует планировщик заданий <code>misc/cronjobs/build_browser_and_cloud.pl</code>. Обратитесь к вашему системному администратору, чтобы установить это задание в расписание."
 
 # OPAC > Features
 msgid "opac.pref#OpacCloud# Don't show"
@@ -8262,7 +8262,7 @@ msgstr "Показать переключатель языка "
 
 # OPAC > Appearance
 msgid "opac.pref#OpacLangSelectorMode# both top and footer"
-msgstr "и вверху и внизу"
+msgstr "вверху и внизу"
 
 # OPAC > Appearance
 msgid "opac.pref#OpacLangSelectorMode# only footer"
@@ -8646,7 +8646,7 @@ msgstr "адрес электронной почты пользователя (b
 
 # OPAC > Self registration and modification
 msgid "opac.pref#PatronSelfRegistrationExpireTemporaryAccountsDelay# <br><strong>NOTE:</strong> This system preference requires the <code>misc/cronjobs/cleanup_database.pl</code> cronjob. Ask your system administrator to schedule it.<br>No patrons will be deleted if you set the pref to zero or make it empty."
-msgstr "<br><strong>Примечание:</strong> Эта системная настройка требует <code>misc/cronjobs/cleanup_database.pl</code> cron задачи. Обратитесь к вашему системному администратору, чтобы установить эту задачу в расписание.<br>Читатели не будут удалены, если вы установите префикс равным нулю или сделаете его пустым."
+msgstr "<br><strong>Внимание:</strong> Эта системная настройка требует планировщик заданий <code>misc/cronjobs/cleanup_database.pl</code>. Обратитесь к вашему системному администратору, чтобы установить это задание в расписание.<br>Пользователи не будут удалены, если вы введете в поле 0 (ноль) или оставите его незаполненым."
 
 # OPAC > Self registration and modification
 msgid "opac.pref#PatronSelfRegistrationExpireTemporaryAccountsDelay# Delete patrons still in the category indicated by <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=PatronSelfRegistrationDefaultCategory\">PatronSelfRegistrationDefaultCategory</a>"
@@ -8682,7 +8682,7 @@ msgstr "формуляр с паролем и именем пользовате�
 
 # OPAC > Self registration and modification
 msgid "opac.pref#PatronSelfRegistrationVerifyByEmail# <br><strong>NOTE:</strong> This system preference requires the <code>misc/cronjobs/cleanup_database.pl</code> cronjob. Ask your system administrator to schedule it."
-msgstr "<br><strong>Примечание:</strong> Эта системная настройка требует <code>misc/cronjobs/cleanup_database.pl</code> cron задачи. Обратитесь к вашему системному администратору, чтобы установить эту задачу в расписание."
+msgstr "<br><strong>Внимание:</strong> Эта системная настройка требует планировщик заданий <code>misc/cronjobs/cleanup_database.pl</code>. Обратитесь к вашему системному администратору, чтобы установить это задание в расписание."
 
 # OPAC > Self registration and modification
 msgid "opac.pref#PatronSelfRegistrationVerifyByEmail# Don't require"
@@ -8694,23 +8694,23 @@ msgstr "Требовать"
 
 # OPAC > Self registration and modification
 msgid "opac.pref#PatronSelfRegistrationVerifyByEmail# that a self-registering patron verify themselves via email."
-msgstr "чтобы саморегистрирующийся читатель подтверждал себя по e-mail."
+msgstr "подтверждения электронной почты после заполнения формы саморегистрации пользователя."
 
 # OPAC > Features
 msgid "opac.pref#QuoteOfTheDay# OPAC"
-msgstr "электронного каталога"
+msgstr "в электронном каталоге"
 
 # OPAC > Features
 msgid "opac.pref#QuoteOfTheDay# Show quote of the day in the"
-msgstr "Показать цитату дня на главной странице"
+msgstr "Показывать цитату дня"
 
 # OPAC > Features
 msgid "opac.pref#QuoteOfTheDay# main page."
-msgstr "."
+msgstr "на главной странице"
 
 # OPAC > Features
 msgid "opac.pref#QuoteOfTheDay# staff interface"
-msgstr "служебного интерфейса"
+msgstr "в служебном интерфейсе"
 
 # OPAC > Appearance > Reference_NFL_Statuses
 msgid "opac.pref#Reference_NFL_Statuses# (Use | as delimiter.)"
@@ -9302,7 +9302,7 @@ msgstr "<br><strong>Примечание:</strong> Это относится т�
 
 # Patrons > Notices and notifications
 msgid "patrons.pref#EnhancedMessagingPreferences# <br><strong>NOTE:</strong> This system preference requires the <code>misc/cronjobs/process_message_queue.pl</code> and the <code>misc/cronjobs/advance_notices.pl</code> cronjob. Ask your system administrator to schedule them."
-msgstr "<br><strong>Примечание:</strong> Эта системная настройка требует <code>misc/cronjobs/process_message_queue.pl</code> и <code>misc/cronjobs/advance_notices.pl</code> cronjob. Обратитесь к вашему системному администратору, чтобы установить эти задачи в расписание."
+msgstr "<br><strong>Внимание:</strong> Эта системная настройка требует планировщики заданий <code>misc/cronjobs/process_message_queue.pl</code> и <code>misc/cronjobs/advance_notices.pl</code>. Обратитесь к вашему системному администратору, чтобы установить эти задания в расписание."
 
 # Patrons > General
 msgid "patrons.pref#EnhancedMessagingPreferences# Allow"
@@ -9402,7 +9402,7 @@ msgstr "удалить списки."
 
 # <br><strong>Примечание:</strong> Эта системная настройка требует <code>misc/cronjobs/cleanup_database.pl</code> cronjob. Обратитесь к вашему системному администратору, чтобы установить эту задачу в расписание.
 msgid "patrons.pref#LockExpiredDelay# <br><strong>NOTE:</strong> This system preference requires the misc/cronjobs/cleanup_database.pl cronjob. Ask your system administrator to schedule it."
-msgstr "<br><strong>Примечание:</strong> Эта системная настройка требует misc/cronjobs/cleanup_database.pl cronjob. Обратитесь к вашему системному администратору, чтобы установить эту задачу в расписание."
+msgstr "<br><strong>Внимание:</strong> Эта системная настройка требует планировщик заданий misc/cronjobs/cleanup_database.pl. Обратитесь к вашему системному администратору, чтобы установить это задание в расписание."
 
 # Patrons > Privacy
 msgid "patrons.pref#LockExpiredDelay# Lock expired patrons after"
@@ -9426,7 +9426,7 @@ msgstr "[% local_currency %]."
 
 # Patrons > Membership expiry
 msgid "patrons.pref#MembershipExpiryDaysNotice# <br><strong>NOTE:</strong> This system preference requires the <code>misc/cronjobs/membership_expiry.pl</code> cronjob. Ask your system administrator to schedule it."
-msgstr "<br><strong>Примечание:</strong> Эта системная настройка требует <code>misc/cronjobs/membership_expiry.pl</code> cronjob. Обратитесь к вашему системному администратору, чтобы установить эту задачу в расписание."
+msgstr "<br><strong>Внимание:</strong> Эта системная настройка требует планировщик заданий <code>misc/cronjobs/membership_expiry.pl</code>. Обратитесь к вашему системному администратору, чтобы установить это задание в расписание."
 
 # Patrons > Membership expiry
 msgid "patrons.pref#MembershipExpiryDaysNotice# Send an account expiration notice when a patron's card will expire in"
