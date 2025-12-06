@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 25.05.06.000\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:08-0300\n"
-"PO-Revision-Date: 2025-11-23 03:04+0000\n"
+"PO-Revision-Date: 2025-12-07 03:04+0000\n"
 "Last-Translator: Katrin Fischer <katrin.fischer@bsz-bw.de>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: de-DE\n"
@@ -4050,9 +4050,8 @@ msgid "Notice failure suspension"
 msgstr "Sperre wegen fehlgeschlagener Benachrichtigung"
 
 #: installer/data/mysql/en/mandatory/patron_restriction_types.yml:restriction_types:1:row:6
-#, fuzzy
 msgid "Fines suspension"
-msgstr "Suspendierung"
+msgstr "Gebührensuspendierung"
 
 #: installer/data/mysql/en/mandatory/sample_frequencies.yml:description:1
 msgid "Sample frequencies for subscriptions"
@@ -4711,29 +4710,24 @@ msgid "OAI harvest report for [% servername %]"
 msgstr "OAI-Harvest-Bericht für [% Servername %]"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:3
-#, fuzzy
 msgid "Recall for pickup at %s%s"
-msgstr "Rückruf zur Abholung in %s"
+msgstr "Rückruf zur Abholung in %s%s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:9
-#, fuzzy
 msgid "ITEM RECALLED%s"
-msgstr "EXEMPLAR ZURÜCKGERUFEN"
+msgstr "EXEMPLAR ZURÜCKGERUFEN%s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:10
-#, fuzzy
 msgid "%s%s by %s%s%s"
-msgstr "%s%sFax: %s%s%s"
+msgstr "%s%s von %s%s%s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:12
-#, fuzzy
 msgid "%s Callnumber: %s%s%s"
-msgstr "%s%sAusweisnummer: %s%s%s"
+msgstr "%s Signatur: %s%s%s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:13
-#, fuzzy
 msgid "Waiting since: %s%s"
-msgstr "Abholbereit seit: %s"
+msgstr "Abholbereit seit: %s%s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:100:mul:14
 msgid "%sNotes: %s%s%s"
@@ -5272,9 +5266,8 @@ msgid "According to our current records, you have items that are overdue."
 msgstr "Nach unserem Kenntnisstand, haben Sie überfällige Ausleihen."
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:32:mul:5
-#, fuzzy
 msgid "Please return or renew your overdue items at the library as soon as possible."
-msgstr "Bitte geben Sie diese in der unten genannten Bibliothek sobald möglich zurück."
+msgstr "Bitte verängern oder returnieren Sie Ihre überfälligen Medien in der Bibliothek sobald mölgich."
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:32:mul:10
 msgid "Phone: %s"
@@ -5795,9 +5788,8 @@ msgid "Change service requested"
 msgstr "Änderung des Service angefordert"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:79:mul:1
-#, fuzzy
 msgid "A hold has been placed on the following item: %s (%s) by the user %s."
-msgstr "Das folgende Exemplare wurde vorgemerkt: %s (%s) BenutzerIn: %s %s (%s)."
+msgstr "Das folgende Exemplar wurde vorgemerkt: %s (%s) durch %s."
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:7:mul:4
 msgid "The library has now marked your concern with %s as resolved.%s"
@@ -5808,9 +5800,8 @@ msgid "The following comment was left: %s"
 msgstr "Der nachfolgende Kommentar wurde hinterlassen: %s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:80:mul:1
-#, fuzzy
 msgid "The patron picking up %s (%s) has changed to %s."
-msgstr "Die Person für die Abholung von %s (%s) hat sich geändert zu %s %s (%s)."
+msgstr "Die Person für die Abholung von %s (%s) hat sich geändert zu %s."
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:80:mul:2
 msgid "Please update the hold information for this item."
@@ -6063,9 +6054,8 @@ msgid "was renewed until %s"
 msgstr "wurde verlängert bis %s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:1
-#, fuzzy
 msgid "Date: %s%s"
-msgstr "%sDatum: %s%s"
+msgstr "Datum: %s%s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:96:mul:5
 msgid "A recall has been placed on the following item:%s%s/ %s%s (%s). The due date has been updated, and is now %s. Please return the item before the due date.%s"
@@ -6076,14 +6066,12 @@ msgid "A recall that you requested on the following item: %s%s / %s%s (%s) is no
 msgstr "Das Exemplar %s%s / %s%s (%s) , welches Sie zurückgerufen haben, ist jetzt bereit zur Abholung in %s. Bitte holen Sie das Exemplar zum %s ab. %s"
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:98:mul:1
-#, fuzzy
 msgid "Your item has been recalled: %s (%s). Please return by %s."
 msgstr "Ihr Exemplar wurde zurückgerufen: %s (%s). Bitte geben sie es bis zum %s zurück."
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:99:mul:1
-#, fuzzy
 msgid "A recalled item: %s(%s) is ready for you to pick up at %s. Please collect by %s."
-msgstr "Das zurückgerufene Exemplar %s / %s (%s) ist bereit zur Abholung in %s. Bitte holen Sie das Exemplar bis zum %s ab."
+msgstr "Zurückgerufenes Exemplar %s(%s) ist bereit zur Abholung in %s. Bitte holen Sie das Exemplar bis zum %s ab."
 
 #: installer/data/mysql/en/mandatory/sample_notices.yml:letter:1:row:9:mul:4
 msgid "%s reported the following concern with %s%s%s%s"
@@ -6319,7 +6307,7 @@ msgstr "Erwerbung"
 
 #: installer/data/mysql/en/optional/auth_val.yml:authorised_values:5:row:5
 msgid "Accounts"
-msgstr "Gebühren"
+msgstr "Konten"
 
 #: installer/data/mysql/en/optional/auth_val.yml:authorised_values:5:row:6
 msgid "Serials"
