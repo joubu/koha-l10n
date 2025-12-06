@@ -5,7 +5,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-05-02 07:08-0300\n"
 "PO-Revision-Date: 2025-12-07 03:00+0000\n"
-"Last-Translator: Nicolas Hunstein <nicolas.hunstein@bsz-bw.de>\n"
+"Last-Translator: Katrin Fischer <katrin.fischer@bsz-bw.de>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: de-DE\n"
 "MIME-Version: 1.0\n"
@@ -621,9 +621,8 @@ msgstr "Steuerraten sind"
 
 # Acquisitions > Policy > UniqueItemFields
 # Acquisitions > Policy
-#, fuzzy
 msgid "acquisitions.pref#UniqueItemFields# The following <a href='https://schema.koha-community.org/__VERSION__/tables/items.html' target='_blank'>database columns</a> should be unique in an item:"
-msgstr "Die folgenden <a href='http://schema.koha-community.org/__VERSION__/tables/items.html' target='blank'>Datenbankfelder</a> dürfen in einem Exemplar nur ein mal vorkommen:"
+msgstr "Die folgenden <a href='http://schema.koha-community.org/__VERSION__/tables/items.html' target='blank'>Datenbankspalten</a> müssen im Exemplar einmalig sein:"
 
 # Acquisitions > Policy > UseACQFrameworkForBiblioRecords
 # Acquisitions > Policy
@@ -2919,7 +2918,7 @@ msgstr "(getrennt mit Kommas) in die korrekten Autoren-Felder beim Import über 
 
 # Circulation
 msgid "circulation.pref"
-msgstr "Ausleihe"
+msgstr " "
 
 # Circulation
 # Circulation > Article requests
@@ -2933,9 +2932,8 @@ msgstr "Stapelverbuchung"
 
 # Circulation
 # Circulation > Housebound module
-#, fuzzy
 msgid "circulation.pref Booking module"
-msgstr "Aufsuchende Bibliotheksarbeit"
+msgstr "Buchungsmodul"
 
 # Circulation
 # Circulation > Checkin policy
@@ -3013,7 +3011,6 @@ msgstr "Selbstrückgabe"
 
 # Circulation
 # Circulation > Self check-out module
-#, fuzzy
 msgid "circulation.pref Self-checkout module"
 msgstr "Selbstausleihe"
 
@@ -3059,7 +3056,6 @@ msgstr "Erfordere,"
 
 # Circulation > Checkout policy > AllFinesNeedOverride
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#AllFinesNeedOverride# staff to manually override all fines, even fines less than set in the <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=noissuescharge\">noissuescharge</a> system preference. Enabling this system preference will block all checkouts for patrons with fines both via the web-based self-checkout system and via SIP."
 msgstr "dass Mitarbeitenden Gebührenwarnungen übergehen müssen, auch wenn die Gebühren geringer als der angegebene Wert in <a href=\"/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=noissuescharge\">noissuescharge</a> sind. Durch das Aktivieren dieses Systemparameters werden alle Ausleihen für BenutzerInnen mit Gebühren blockiert, sowohl über die webbasierte Selbstausleihe als auch über SIP."
 
@@ -3195,7 +3191,6 @@ msgstr "Erlaube nicht"
 
 # Circulation > Checkout policy > AllowItemsOnHoldCheckoutSCO
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#AllowItemsOnHoldCheckoutSCO# checkouts of items reserved to someone else in the SCO module. If allowed do not generate RESERVE_WAITING and RESERVED warning. This allows self-checkouts for those items."
 msgstr "die Ausleihe von Exemplaren in der Selbstausleihe wenn diese für jemand anderes vorgemerkt sind. Falls erlaubt, generiere nicht eine Warnung RESERVE_WAITING und RESERVED. Damit wird die Selbstausleihe für diese Exemplare erlaubt."
 
@@ -3216,7 +3211,6 @@ msgstr "Wenn erlaubt, wird keine Warnung für RESERVED ausgegeben."
 
 # Circulation > Checkout policy > AllowItemsOnHoldCheckoutSIP
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#AllowItemsOnHoldCheckoutSIP# This allows self-checkouts for those items. If using the holds queue items with pending holds will be marked as \"unavailable\" if this set to \"Don't allow\"."
 msgstr "Dies erlaubt die Selbstausleihe für diese Exemplare. Wenn die Liste der Vormerkungen verwendet wird und dies auf \"Erlaube nicht\" gesetzt ist, werden Exemplare mit offenen Vormerkungen als \"nicht verfügbar\" angezeigt."
 
@@ -3242,7 +3236,6 @@ msgstr "Wenn erlaubt, wird keine Warnung für ISSUED_TO_ANOTHER ausgegeben."
 
 # Circulation > Checkout policy > AllowItemsOnHoldCheckoutSIP
 # Circulation > Checkout policy
-#, fuzzy
 msgid "circulation.pref#AllowItemsOnLoanCheckoutSIP# This allows self-checkouts for those items."
 msgstr "Dies erlaubt die Selbstausleihe dieser Exemplare."
 
@@ -3689,7 +3682,6 @@ msgstr "und dieses Passwort"
 
 # Circulation > Self check-out module > AutoSelfCheckAllowed
 # Circulation > Self check-out module
-#, fuzzy
 msgid "circulation.pref#AutoSelfCheckAllowed# the web-based self-checkout system to automatically log in with this staff login"
 msgstr "dass die webbasierte Selbstausleihe automatisch die Anmeldung mit dem Benutzernamen"
 
@@ -4070,9 +4062,8 @@ msgstr "Erfülle Vormerkungen mit einem Vormerkdatum in der Zukunft (nicht mehr 
 
 # Circulation > Holds policy > ConfirmFutureHolds
 # Circulation > Holds policy
-#, fuzzy
 msgid "circulation.pref#ConfirmFutureHolds# days from now) at checkin time. Note that this number of days is used in determining which holds are considered as 'current holds'. It also sets the default end date for the Holds to pull-report. It still does not interfere with renewing items."
-msgstr "Tage von heute) bei der Rückgabe. Bitte beachten Sie, dass diese Angabe verwendet wird, um das Enddatum für den Report zu erledigender Vormerkungen verwendet wird. Sie beeinflusst aber nicht die Ausleihe, die Verlängerung oder den Transport von Exemplaren."
+msgstr "Tage von heute) bei der Rückgabe. Bitte beachten Sie, dass diese Angabe verwendet wird, um zu bestimmen, bei wechen Vormerkungen es sich um 'aktuelle Vormerkungen' handelt. Es wird auch als voreingestelltes Enddatum im Report 'Liste der Vormerkungen' verwendet. Es beeinflusst aber nicht die Verlängerung von Exemplaren."
 
 # Circulation > Checkout policy > RentalFeesCheckoutConfirmation
 # Circulation > Checkout policy
@@ -4340,21 +4331,18 @@ msgstr "Wenn die automatische Verlust-Bearbeitung verwendet wird, dann übergehe
 
 # Circulation > Holds policy > DisplayMultiPlaceHold
 # Circulation > Holds policy
-#, fuzzy
 msgid "circulation.pref#DisplayAddHoldGroups# Don't enable"
 msgstr "Deaktiviere"
 
 # Circulation > Holds policy > DisplayMultiPlaceHold
 # Circulation > Holds policy
-#, fuzzy
 msgid "circulation.pref#DisplayAddHoldGroups# Enable"
 msgstr "Aktiviere"
 
 # Circulation > Holds policy > EnableItemGroupHolds
 # Circulation > Holds policy
-#, fuzzy
 msgid "circulation.pref#DisplayAddHoldGroups# the ability to create hold groups which are fulfilled by one item"
-msgstr "Vormerkungen auf Exemplargruppen."
+msgstr "Vormerkungen auf Exemplargruppen"
 
 # Circulation > Interface > DisplayClearScreenButton
 # Circulation > Interface
@@ -4423,21 +4411,18 @@ msgstr "E-Mail-Benachrichtigungen an Benutzer, wenn eine Vormerkung eingetragen 
 
 # Circulation > Stock rotation module > StockRotation
 # Circulation > Stock rotation module
-#, fuzzy
 msgid "circulation.pref#EnableBooking# Disable"
 msgstr "Deaktiviere"
 
 # Circulation > Holds policy > EnableItemGroupHolds
 # Circulation > Interlibrary loans
-#, fuzzy
 msgid "circulation.pref#EnableBooking# Enable"
 msgstr "Aktiviere"
 
 # Circulation > Stock rotation module > StockRotation
 # Circulation > Stock rotation module
-#, fuzzy
 msgid "circulation.pref#EnableBooking# the booking module."
-msgstr "das Modul für Bestandsrotation."
+msgstr "die Buchungsfunktionen."
 
 # Circulation > Holds policy > EnableItemGroupHolds
 # Circulation > Holds policy
@@ -5398,19 +5383,17 @@ msgstr "wenn ein Bestellposten aus einem Anschaffungsvorschlag angelegt wird."
 
 # Circulation > Checkin policy > BlockReturnOfWithdrawnItems
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#PreventWithdrawingItemsStatus# Checked out"
-msgstr "Verhindere"
+msgstr "Ausgeliehen"
 
 # Circulation > Checkin policy > BlockReturnOfWithdrawnItems
 # Circulation > Checkin policy
-#, fuzzy
 msgid "circulation.pref#PreventWithdrawingItemsStatus# In-transit"
-msgstr "Verhindere nicht"
+msgstr "Im Transport"
 
 # Circulation > Checkin policy > PreventWithdrawingItemsStatus
 msgid "circulation.pref#PreventWithdrawingItemsStatus# Prevent the ability to withdraw items with the following statuses:"
-msgstr "circulation.pref#PreventWithdrawingItemsStatus# Verhindern Sie das Ausscheiden von Exemplaren mit folgendem Status:"
+msgstr "Verhindern Sie das Ausscheiden von Exemplaren mit folgendem Status:"
 
 # Circulation > Checkout policy > PrintNoticesMaxLines
 # Circulation > Checkout policy
@@ -5694,13 +5677,11 @@ msgstr "Deaktiviere"
 
 # Circulation > Self check-out module > SCOAllowCheckin
 # Circulation > Self check-out module
-#, fuzzy
 msgid "circulation.pref#SCOAllowCheckin# patrons to return items through web-based self-checkout system."
-msgstr "die Rückgabefunktion für Benutzer in der webbasierten Selbstausleihe."
+msgstr ", dass Benutzer Exemplare über die webbasierte Selbstausleihe zurückzugeben."
 
 # Circulation > Batch checkout > BatchCheckoutsValidCategories
 # Circulation > Batch checkout
-#, fuzzy
 msgid "circulation.pref#SCOBatchCheckoutsValidCategories# Patron categories allowed to check out in a batch while logged into the self-checkout system:"
 msgstr "Benutzertypen, welche die stapelweise Ausleihe in der webbasierten Selbstverbuchung nutzen können:"
 
@@ -8225,7 +8206,7 @@ msgstr "Formatiere Uhrzeiten im"
 
 # I18N/L10N > Global > FacetSortingLocale
 msgid "i18n_l10n.pref#FacetSortingLocale# locale when FacetOrder is set to Alphabetical. This enables proper Unicode-aware sorting of accented characters and locale-specific alphabetical ordering."
-msgstr "i18n_l10n.pref#FacetSortingLocale# lokal, wenn FacetOrder auf „Alphabetisch“ gesetzt ist. Dies ermöglicht eine korrekte Unicode-konforme Sortierung von Zeichen mit Akzenten und eine lokalspezifische alphabetische Reihenfolge."
+msgstr "Gebietsschema, wenn FacetOrder auf alphabetisch gesetzt ist. Dies ermöglicht eine korrekte Unicode-konforme Sortierung von Zeichen mit Akzenten und eine länderspezifsche alphabetische Sortierung."
 
 # I18N/L10N > Global > OPACLanguages
 # I18N/L10N
@@ -8705,9 +8686,8 @@ msgstr "Keine Aufzeichnung"
 
 # Tools > News > AdditionalContentsEditor
 # Tools > News
-#, fuzzy
 msgid "logs.pref#AdditionalContentLog# Log"
-msgstr "."
+msgstr ""
 
 # Logging > Logging > AuthFailureLog
 # Logging > Logging
@@ -12931,7 +12911,7 @@ msgstr ""
 
 # Patrons > General > ShowPatronFirstnameIfDifferentThanPreferredname
 msgid "patrons.pref#ShowPatronFirstnameIfDifferentThanPreferredname# a patron's firstname in search results if their preferred name is different."
-msgstr "patrons.pref#ShowPatronFirstnameIfDifferentThanPreferredname# den Vornamen eines/einer Benutzer*in in den Suchergebnissen anzeigen, wenn er vom bevorzugten Namen abweicht."
+msgstr "den Vornamen eines/einer Benutzer*in in den Suchergebnissen anzeigen, wenn er vom bevorzugten Namen abweicht."
 
 # Patrons > General > StatisticsFields
 # Patrons > General
@@ -14168,7 +14148,7 @@ msgstr "Zeige den"
 
 # Serials > Features > DisplayPublishedDate
 msgid "serials.pref#DisplayPublishedDate# date published for a serial issue (item) on OPAC or staff detail page."
-msgstr "serials.pref#DisplayPublishedDate# Veröffentlichungsdatum für ein Zeitschriftenheft (Exemplar) im OPAC oder der Dienstoberfläche."
+msgstr "Veröffentlichungsdatum für ein Zeitschriftenheft (Exemplar) im OPAC oder der Dienstoberfläche."
 
 # Serials > Features > OPACSerialIssueDisplayCount
 # Serials
@@ -14470,7 +14450,7 @@ msgstr "Zeige nicht"
 
 # Staff interface > Options > FilterSearchResultsByLoggedInBranch
 msgid "staff_interface.pref#FilterSearchResultsByLoggedInBranch# add a filter to the location column on staff interface search results to filter items by the logged in user branch."
-msgstr "staff_interface.pref#FilterSearchResultsByLoggedInBranch# Fügen Sie einen Filter zur Spalte „Standort“ in den Suchergebnissen der Dienstoberfläche hinzu, um Exemplare nach der Zweigstelle des/der angemeldeten Benutzer*in zu filtern."
+msgstr "füge einen Filter zur Standort-Spalte in den Suchergebnissen der Dienstoberfläche hinzu, um Exemplare nach der Bibliothek, unter der ein Benutzer angemeldet ist, filtern zu können."
 
 # Staff interface > Options > HidePatronName
 # Staff interface > Options
