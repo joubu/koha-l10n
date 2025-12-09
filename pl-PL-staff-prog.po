@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Koha 25.11.00.000\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-12-03 03:01+0000\n"
-"PO-Revision-Date: 2025-12-09 03:00+0000\n"
+"PO-Revision-Date: 2025-12-10 05:59+0000\n"
 "Last-Translator: Urszula <matoga@biblos.pk.edu.pl>\n"
 "Language-Team: Koha Translation Team\n"
 "Language: pl-PL\n"
@@ -2361,9 +2361,9 @@ msgid "Renewal"
 msgstr "Prolongata"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/action-logs.inc:203
-#, fuzzy, c-format
+#, c-format
 msgid "Item was issued to another patron prior to this checkout"
-msgstr "Egzemplarz jest wypożyczony innemu użytkownikowi. %s Przyjąć i wypożyczyć? %s"
+msgstr "Egzemplarz został wydany innemu użytkownikowi przed tym wypożyczeniem"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/action-logs.inc:205
 #, c-format
@@ -2503,9 +2503,9 @@ msgid "Unseen renewal"
 msgstr "Niewidoczna prolongata"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/action-logs.inc:261
-#, fuzzy, c-format
+#, c-format
 msgid "Seen renewal"
-msgstr "Prolongaty egzemplarza"
+msgstr "Widoczna prolongata"
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/additional-fields-entry.inc:7
 #: koha-tmpl/intranet-tmpl/prog/en/includes/admin-menu.inc:186
@@ -15601,7 +15601,7 @@ msgstr "Modyfikowanie wszystkich egzemplarzy, łącznie z tymi, których modyfik
 #: koha-tmpl/intranet-tmpl/prog/en/includes/permissions.inc:291
 #, c-format
 msgid "Limit item modification to subfields defined in the SubfieldsToAllowForRestrictedEditing preference (please note that edit_items is still required) "
-msgstr "Ograniczenie modyfikacji egzemplarzy do podpól zdefiniowanych w opcji systemowej SubfieldsToAllowForRestrictedEditing (należy pamiętać, że edit_items jest nadal wymagane). "
+msgstr "Ograniczenie modyfikacji egzemplarza do podpól zdefiniowanych w opcji systemowej SubfieldsToAllowForRestrictedEditing (uwaga: edit_item jest nadal wymagane) "
 
 #: koha-tmpl/intranet-tmpl/prog/en/includes/permissions.inc:294
 #, c-format
@@ -38196,9 +38196,9 @@ msgid "OPAC mandatory: "
 msgstr "Wymagany w OPAC: "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/patron-attr-types.tt:203
-#, fuzzy, c-format
+#, c-format
 msgid "Check to make this attribute mandatory when creating or editing a patron from the OPAC. Requires 'Editable in OPAC.'"
-msgstr "Zaznacz, aby atrybut był obowiązkowy przy tworzeniu lub modyfikowaniu konta użytkownika w OPAC."
+msgstr "Zaznacz, aby atrybut był obowiązkowy przy tworzeniu lub modyfikowaniu konta użytkownika w OPAC. Wymaga \"Modyfikowalny w OPAC\"."
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/admin/patron-attr-types.tt:206
 #, c-format
@@ -41947,9 +41947,8 @@ msgstr "Wybierz lub wprowadź powód"
 
 #. SCRIPT
 #: koha-tmpl/intranet-tmpl/prog/en/modules/bookings/list.tt:69
-#, fuzzy
 msgid "Transform to checkout"
-msgstr "Nie można wypożyczyć"
+msgstr "Przekształć aby wypożyczyć"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/ISBDdetail.tt:34
 #: koha-tmpl/intranet-tmpl/prog/en/modules/catalogue/MARCdetail.tt:35
@@ -44638,14 +44637,14 @@ msgstr "Niedostępne:"
 #. %6$s:  END 
 #. %7$s:  IF ( items_loo.location ) 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/addbooks.tt:164
-#, fuzzy, c-format
+#, c-format
 msgid "Checked out ( %s %s %s %s%s%s %s"
-msgstr "Wypożyczony %s %s przez %s do %s %s: termin zwrotu %s "
+msgstr "Wypożyczony ( %s %s %s %s%s%s %s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/addbooks.tt:194
-#, fuzzy, c-format
+#, c-format
 msgid "Not for loan:"
-msgstr "Nie można wypożyczyć: "
+msgstr "Nie można wypożyczyć:"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/addbooks.tt:217
 #: koha-tmpl/intranet-tmpl/prog/en/modules/cataloguing/addbooks.tt:282
@@ -48480,9 +48479,9 @@ msgid "Reminder: "
 msgstr "Przypomnienie: "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:403
-#, fuzzy, c-format
+#, c-format
 msgid "The item has not been checked in due to an issue in your system. Note the error below. An administrator may find further details by looking at the "
-msgstr "Egzemplarz nie został przyjęty z powodu problemu z konfiguracją systemu. Musisz poprosić administratora, aby sprawdził stronę "
+msgstr "Egzemplarz nie został przyjęty z powodu problemu w systemie. Sprawdź poniższy błąd. Administrator może znaleźć dalsze szczegóły, przeglądając "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:404
 #: koha-tmpl/intranet-tmpl/prog/en/modules/ill/ill-requests.tt:93
@@ -48491,15 +48490,15 @@ msgid "about page"
 msgstr "O Koha"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:404
-#, fuzzy, c-format
+#, c-format
 msgid "and correcting errors shown on the \"System information\" tab, or note the error below. "
-msgstr "i poprawił wszystkie błędy widoczne w zakładce „Informacje o systemie”"
+msgstr "i poprawiając błędy widoczne w zakładce „Informacje o systemie” lub błąd z poniższej uwagi. "
 
 #. %1$s:  errmsgloo.data_corrupted | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:407
-#, fuzzy, c-format
+#, c-format
 msgid "Error: (%s) "
-msgstr "Błąd: %s "
+msgstr "Błąd: (%s) "
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/circ/returns.tt:427
 #, c-format
@@ -57449,16 +57448,16 @@ msgid "Search for plugins"
 msgstr "Szukaj wtyczki"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/plugins/plugins-home.tt:89
-#, fuzzy, c-format
+#, c-format
 msgid "Search errors"
-msgstr "Szukaj dostawców"
+msgstr "Szukaj błędów"
 
 #. %1$s:  error.repo.name | html 
 #. %2$s:  error.error | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/plugins/plugins-home.tt:92
-#, fuzzy, c-format
+#, c-format
 msgid "Cannot search repository %s: %s"
-msgstr "Nie można wypożyczać! %s "
+msgstr "Nie można przeszukać repozytorium %s: %s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/plugins/plugins-home.tt:106
 #, c-format
@@ -60686,7 +60685,7 @@ msgstr "Błąd podczas składania zamówienia"
 #. %3$s:  biblio.author | html 
 #. %4$s:  END 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:289
-#, fuzzy, c-format
+#, c-format
 msgid "Place hold on %s %sby %s%s"
 msgstr "Zamów %s %saut. %s%s"
 
@@ -61296,9 +61295,9 @@ msgid "Update hold(s)"
 msgstr "Aktualizuj zamówienia"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:1304
-#, fuzzy, c-format
+#, c-format
 msgid "Cancel selected ("
-msgstr "Anuluj wybrane (%s)"
+msgstr "Anuluj wybrane ("
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/reserve/request.tt:1322
 #, c-format
@@ -69935,22 +69934,21 @@ msgstr "Pokaż szczegóły egzemplarza"
 #. %1$s:  loopro.json.barcode | html 
 #. %2$s:  loopro.json.branchcode | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/viewlog.tt:342
-#, fuzzy, c-format
+#, c-format
 msgid "Item %s %s"
-msgstr "Egzemplarz %s"
+msgstr "Egzemplarz %s %s"
 
 #. A
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/viewlog.tt:355
-#, fuzzy
 msgid "Display holds for this record"
-msgstr "Za dużo zamówień dla tego rekordu:"
+msgstr "Wyświetl zamówienia dla tego rekordu"
 
 #. %1$s:  loopro.json.hold | html 
 #. %2$s:  loopro.json.biblionumber | html 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/viewlog.tt:356
-#, fuzzy, c-format
+#, c-format
 msgid "Hold %s on biblio %s"
-msgstr "Kolejka zamówień dla rekordów "
+msgstr "Zamówienie %s na rekord %s"
 
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/viewlog.tt:380
 #: koha-tmpl/intranet-tmpl/prog/en/modules/tools/viewlog.tt:394
